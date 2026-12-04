@@ -231,7 +231,7 @@
       const opt = (q.options || []).find(o => o.letter === letter);
       if (!opt) return `<td class="as-cell na"></td>`;
       const hasCorr = (q.correct || []).length > 0;
-      const correct = (q.correct || []).includes(letter);
+      const correct = keyFor(q, [...picksOf(j)]).includes(letter);
       const picked = picksOf(j).has(letter);
       let cls = 'as-cell', mark = '';
       if (!hasCorr) { if (picked) { cls += ' picked'; mark = '•'; } }   // no official correction
@@ -308,6 +308,23 @@
   }
 
   // Same grading rules as the viewer's evaluate()/evaluateExamLocal().
+  // A question may accept several answers: "Correction officielle - X Q8 =
+  // B,C,D,E | B,C,D" gives q.correct = [B,C,D,E] and q.alts = [[B,C,D]]. An
+  // answer is graded against the accepted key it matches exactly, else
+  // against the main key (q.correct).
+  function keyFor(q, pickedArr) {
+    const main = (q && q.correct) || [];
+    if (!q || !q.alts || !q.alts.length || !pickedArr) return main;
+    const got = new Set(pickedArr);
+    const hit = [main, ...q.alts].find(k => k.length === got.size && k.every(l => got.has(l)));
+    return hit || main;
+  }
+  // "B, C, D, E ou B, C, D" — every accepted answer, for display.
+  function keyText(q, sep = ', ') {
+    const ks = [(q && q.correct) || [], ...((q && q.alts) || [])].filter(k => k.length);
+    return ks.map(k => k.join(sep)).join(' ou ');
+  }
+
   function gradePick(correctArr, pickedArr) {
     const correct = new Set(correctArr || []);
     const got = new Set(pickedArr || []);
@@ -336,12 +353,12 @@
       const qIdx = parseInt(qIdxStr, 10);
       const q = questions[qIdx];
       if (!q) continue;
-      const verdict = gradePick(q.correct, rec.picked);
+      const verdict = gradePick(keyFor(q, rec.picked), rec.picked);
       if (verdict === 'wrong' || verdict === 'partial') {
         items.push({
           qIdx, source: 'Entraînement', verdict,
           exam: q.exam, qn: q.qn, topic: q.topic, text: q.text,
-          options: q.options || [], correct: q.correct || [], picked: rec.picked || [],
+          options: q.options || [], correct: keyFor(q, rec.picked), picked: rec.picked || [],
         });
       }
     }
@@ -354,14 +371,14 @@
         const li = parseInt(liStr, 10);
         const q = grp.questions[li];
         if (!q) continue;
-        const verdict = gradePick(q.correct, pickedArr);
+        const verdict = gradePick(keyFor(q, pickedArr), pickedArr);
         if (verdict === 'wrong' || verdict === 'partial') {
           items.push({
             qIdx: (examStarts[ei] || 0) + li,
             source: `Examen : ${grp.name}${sess.submitted ? ' (soumis)' : ' (brouillon)'}`,
             verdict,
             exam: q.exam, qn: q.qn, topic: q.topic, text: q.text,
-            options: q.options || [], correct: q.correct || [], picked: pickedArr || [],
+            options: q.options || [], correct: keyFor(q, pickedArr), picked: pickedArr || [],
           });
         }
       }
@@ -1750,6 +1767,7 @@
     // question the faculty cancelled (q.annulled): it is still corrected and
     // scored like any other question, with the key written next to the word
     // ("A,C,D,E (Annulée)"), and only flagged by a banner above the question.
+    // Several accepted answers are separated by "|" ("B,C,D,E | B,C,D").
     const keyRe     = /^[A-E](?:[\s,;\/+-]*[A-E])*$/i;
     const annulRe   = /annul/i;
 
@@ -1814,8 +1832,12 @@
           target.annulled = true;
           key = val.replace(/\(?\s*annul\S*\s*\)?/ig, '').trim();
         }
-        if (target && keyRe.test(key)) {
-          target.correct = Array.from(new Set(key.toUpperCase().match(/[A-E]/g)));
+        // "B,C,D,E | B,C,D": several accepted answers, the first is the main key.
+        const keys = key.split('|').map(k => k.trim()).filter(k => keyRe.test(k))
+          .map(k => Array.from(new Set(k.toUpperCase().match(/[A-E]/g))));
+        if (target && keys.length) {
+          target.correct = keys[0];
+          if (keys.length > 1) target.alts = keys.slice(1);
           target.hasCorrection = true;
         }
         prevType = 'correction';
@@ -2462,7 +2484,7 @@
 
     function evaluate() {
       const q = currentQ();
-      const correct = new Set(q.correct || []);
+      const correct = new Set(keyFor(q, [...picked]));
       const got = picked;
       if (correct.size === 0) {
         return { correct: false, partial: false, unknown: true };
@@ -2830,7 +2852,7 @@
 
       const optionsHtml = (q.options || []).map((o) => {
         const isPicked = picked.has(o.letter);
-        const isCorrect = (q.correct || []).includes(o.letter);
+        const isCorrect = keyFor(q, [...picked]).includes(o.letter);
         let cls = 'opt';
         if (!checked && isPicked) cls += ' selected';
         if (checked) {
@@ -2850,7 +2872,7 @@
       const answeredCount = Object.values(answers).filter(a => a.checked).length;
       const pct = total ? (answeredCount / total) * 100 : 0;
 
-      const correctLetters = (q.correct && q.correct.length) ? q.correct.join(', ') : '—';
+      const correctLetters = (q.correct && q.correct.length) ? keyText(q) : '—';
       // Estimate badge for questions with no official key (Correction probable).
       const probTag = (q.isProbable ? ` <span class="prob-tag" title="Réponse estimée — pas de correction officielle">≈ probable</span>` : '');
       let feedback = '';
@@ -3028,7 +3050,7 @@
       const grp = exams[ei];
       const q = grp.questions[localIdx];
       const got = sess.picked[localIdx] || [];
-      const correct = q.correct || [];
+      const correct = keyFor(q, got);
       if (correct.length === 0) return { kind: got.length ? 'unknown' : 'skipped' };
       if (got.length === 0) return { kind: 'skipped' };
       const setG = new Set(got), setC = new Set(correct);
@@ -3430,7 +3452,7 @@
       const items = grp.questions.map((q, j) => {
         const ev = evaluateExamLocal(ei, j);
         const picks = new Set(sess.picked[j] || []);
-        const correctSet = new Set(q.correct || []);
+        const correctSet = new Set(keyFor(q, [...picks]));
         let verdict = ev.kind;
         const optsHtml = (q.options || []).map(o => {
           let cls = 'ri-opt';
@@ -3929,7 +3951,7 @@
       // (training-mode checked, or exam-review). Never leak during exam-run.
       const correctionVisible = (viewMode === 'training' && checked) || viewMode === 'exam-review';
       if (cfg.showCorrectionOnCopy && correctionVisible && q.correct && q.correct.length) {
-        p += `### Correction officielle\n${q.correct.join(', ')}\n\n`;
+        p += `### Correction officielle\n${keyText(q)}\n\n`;
       }
       p += `### Ta mission (Markdown)\n`;
       p += `1. **Verdict** : la (ou les) bonne(s) réponse(s) en gras.\n`;
@@ -3962,7 +3984,7 @@
       p += `### Question\n${q.text}\n\n`;
       p += `### Propositions\n${optsList}\n\n`;
       p += `### Ma réponse\n${fmtLetters(picks)}\n\n`;
-      p += `### Correction officielle\n${(q.correct && q.correct.length) ? fmtLetters(q.correct) : '(non disponible)'}\n\n`;
+      p += `### Correction officielle\n${(q.correct && q.correct.length) ? [q.correct, ...(q.alts || [])].map(fmtLetters).join(' ou ') : '(non disponible)'}\n\n`;
       p += `### Ta mission (Markdown)\n`;
       p += `1. **Verdict** : la (ou les) bonne(s) réponse(s) en gras.\n`;
       p += `2. **Diagnostic / cadre** : identifie la pathologie ou le mécanisme central.\n`;

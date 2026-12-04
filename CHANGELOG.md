@@ -41,6 +41,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - For Gynéco, a question counts in the element of its part of the real paper. The parts come from the official annales (`el` in the classification). If the part is unknown, it counts in the sous-module of its cours.
 - ⊘ **Annulled questions** (owner's choice): corrected and scored like any other question. The faculty's key is kept next to the word (`B,D (Annulée)`), and only a dark « ⊘ Question annulée » banner above the question (training, exam, correction) marks them. Annulled questions without a key stay without a correction.
 
+- 📚 **9 S9 papers added from the official annales** (450 questions), appended at the end of each module so saved progress stays in place:
+  - Gynéco: Septembre 2020, Rattrapage Juin 2017, Décembre 2016.
+  - Santé mentale: Septembre 2020, Juin 2017, Janvier 2017.
+  - ORL: Juin 2017.
+  - Urgences: Rattrapage Juin 2018, Juin 2017.
+- Each new paper includes its clinical-case text, its official key with the rectifications applied, and a cours for every question (from the "par cours" annales).
+- Santé mentale keys were checked against the "par cours" correction tables: 150/150 agree.
+- Gynéco Septembre 2020, ORL Juin 2017 and Urgences Rattrapage Juin 2018 have no official grid. Questions identical to one already in the app get its answer as a « Correction probable » (42 questions); the others have no correction.
+- ✅ **Several accepted answers per question:** `= B,C,D,E | B,C,D`. Any accepted answer counts as fully correct, in training and in exams, and the correction shows "B, C, D, E ou B, C, D". First use: Gynéco Décembre 2016 Q8 (hématome rétroplacentaire), owner's decision. Gynéco Rattrapage Juin 2017 Q13 is annulled (struck on the scan).
+
 ### Changed
 - 🏷️ **S9 exams renamed to their real session names**, as in the official annales, so the app and the annales match:
   - "Normal 2025" → "Février 2025" in all 4 modules.

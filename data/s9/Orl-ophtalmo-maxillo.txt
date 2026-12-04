@@ -1,6 +1,6 @@
 Orl-ophtalmo-maxillo
 
-total number of question = 822, between Normal 2026 to Janvier 2017 + Qe ophtalmologie regrouper 1 + 2
+total number of question = 872, between Normal 2026 to Janvier 2017 + Qe ophtalmologie regrouper 1 + 2
 
 Normal 2026 = 50/50 Questions
 Février 2025 = 50/50 Questions
@@ -17,6 +17,7 @@ Janvier 2020 = 50/50 Questions
 Mai 2018 = 50/50 Questions
 Mai 2017 = 50/50 Questions
 Qe ophthalmologie regrouper 1 = 50/50 Questions
+Juin 2017 = 50/50 Questions
 Qe ophtalmologie regrouper 2 = 72/72 Questions
 
 ---
@@ -9936,3 +9937,622 @@ D] le lavage doit être réalisé sur les lieux de I'accident
 E] Ie Iavage des voies lacrymales n'est pas obligatoire
 
 Correction probable - Qe ophtalmologie regrouper 2 Q72 = A,C,D
+
+---
+
+# Juin 2017 Q1 - Otites moyennes chroniques simples
+
+1. Les signes cliniques suivants sont en faveur d'une otite moyenne chronique muqueuse à tympan ouvert :
+
+A] Une otorrhée fétide et tenace
+B] Une fièvre
+C] Une otorrhée récidivante à chaque baignade
+D] Une perforation marginale à l'otoscopie
+E] La présence de débris épidermiques à l'otoscopie
+
+Correction officielle - Juin 2017 Q1 = [pending]
+
+# Juin 2017 Q2 - Otites moyennes chroniques simples
+
+2. Les signes cliniques et paracliniques suivants doivent faire penser à une otite séromuqueuse :
+
+A] Une otorrhée chronique traînante sans cholestéatome à l'otoscopie
+B] Un tympanogramme plat
+C] La présence de bulles d'air rétrotympanique
+D] Un tympan mat à l'otoscopie
+E] Une épreuve de Rinne positive
+
+Correction officielle - Juin 2017 Q2 = [pending]
+
+# Juin 2017 Q3 - Otites moyennes chroniques simples
+
+3. Devant une otite séromuqueuse bilatérale chez un enfant de 4 ans responsable d'une perte auditive de 40 dB dans les deux oreilles la conduite à tenir est :
+
+A] Une tympanoplastie
+B] Une antibiothérapie seule
+C] La mise en place de drain transtympanique
+D] Une corticothérapie seule
+E] Une paracentèse avec des prélèvements bactériologiques
+
+Correction officielle - Juin 2017 Q3 = [pending]
+
+# Juin 2017 Q4 - Otites moyennes chroniques simples
+
+4. Un parmi les signes suivants n'est pas en faveur d'une otite chronique avec perforation tympanique séquellaire :
+
+A] Une perforation marginale à l'otoscopie
+B] Une surdité de transmission à l'audiogramme
+C] Une épreuve de Weber latéralisée du côté sourd
+D] L'absence de débris épidermiques à l'otoscopie
+E] Une épreuve de Rinne négative
+
+Correction officielle - Juin 2017 Q4 = [pending]
+
+# Juin 2017 Q5 - Otospongiose
+
+5. Les signes cliniques et paracliniques suivants sont en faveur d'une otospongiose :
+
+A] Une surdité de transmission à l'audiogramme
+B] Une épreuve de Rinne négative
+C] Une tympanosclérose à l'otoscopie
+D] Un tympanogramme de compliance diminuée
+E] Une manœuvre de Valsalva négative
+
+Correction officielle - Juin 2017 Q5 = [pending]
+
+# Juin 2017 Q6 - CAT devant un nodule thyroïdien
+
+6. Devant un nodule thyroïdien à l'échographie, quand le bilan initial note une baisse de la TSHu, que faut-il demander :
+
+A] Une cytoponction du nodule
+B] Le dosage de la calcémie
+C] Le dosage de la T3 et de la T4 libre
+D] Le dosage de la calcitonine
+E] Le dosage de la thyroglobuline
+
+Correction officielle - Juin 2017 Q6 = [pending]
+
+# Juin 2017 Q7 - CAT devant une adénopathie cervicale
+
+7. Devant une adénopathie cervicale chronique associée à une épistaxis homolatérale le diagnostic le plus probable est :
+
+A] Une tuberculose ganglionnaire
+B] Une hémopathie maligne
+C] Une syphilis
+D] Un cancer du cavum
+E] Une mononucléose infectieuse
+
+Correction officielle - Juin 2017 Q7 = [pending]
+
+# Juin 2017 Q8 - Paralysie faciale périphérique
+
+8. Devant une paralysie faciale périphérique, les examens permettant de faire le diagnostic de gravité sont :
+
+A] L'étude des réflexes stapédiens
+B] Le testing musculaire
+C] Le test de Schirmer
+D] L'électromyographie faciale
+E] L'électroneurographie faciale
+
+Correction officielle - Juin 2017 Q8 = [pending]
+
+# Juin 2017 Q9 - Paralysie faciale périphérique
+
+9. Devant une paralysie faciale périphérique, les éléments suivants font évoquer l'atteinte de la portion tympanique du nerf facial :
+
+A] L'absence des réflexes stapédiens
+B] La diminution de la gustation des deux tiers antérieurs de l'hémilangue homolatérale
+C] La diminution des sécrétions lacrymales au test de Schirmer
+D] L'absence d'activité musculaire à l'électromyographie faciale
+E] L'absence de potentiel d'action à l'électroneurographie faciale
+
+Correction officielle - Juin 2017 Q9 = [pending]
+
+# Juin 2017 Q10 - Otites moyennes chroniques simples
+
+10. Parmi les éléments suivants quels sont ceux qui ne relèvent pas de séquelles d'une otite moyenne chronique simple :
+
+A] La tympanosclérose
+B] La rupture de la chaîne ossiculaire
+C] La perforation tympanique séquellaire
+D] La présence de débris épidermiques à l'otoscopie
+E] L'otorrhée fétide et tenace
+
+Correction officielle - Juin 2017 Q10 = [pending]
+
+# Juin 2017 Q11 - Otite moyenne aiguë
+
+11. Devant une otite moyenne aiguë les indications d'une paracentèse sont :
+
+A] Une otite moyenne aiguë hyperalgique
+B] Une otite moyenne aiguë compliquée
+C] La persistance de la fièvre malgré le traitement
+D] L'âge du nourrisson inférieur à 3 mois
+E] Une otite moyenne aiguë congestive
+
+Correction officielle - Juin 2017 Q11 = [pending]
+Correction probable - Juin 2017 Q11 = A,B,C,D
+
+# Juin 2017 Q12 - Rhinite allergique
+
+12. La rhinite allergique :
+
+A] Est une hypersensibilité de type I
+B] L'allergène est souvent de type pneumallergènes
+C] Est classiquement décrite en deux phases
+D] Le dosage des IgE spécifiques est fondamental pour le diagnostic
+E] Des tests cutanés positifs confirment le diagnostic
+
+Correction officielle - Juin 2017 Q12 = [pending]
+
+# Juin 2017 Q13 - Rhinite allergique
+
+13. Le traitement d'une rhinite intermittente légère repose sur :
+
+A] Les antihistaminiques locaux
+B] Les antihistaminiques généraux
+C] La corticothérapie générale
+D] La corticothérapie locale
+E] Les vasoconstricteurs
+
+Correction officielle - Juin 2017 Q13 = [pending]
+
+# Juin 2017 Q14 - Les rhinosinusites
+
+14. La sinusite maxillaire aiguë :
+
+A] Est évoquée devant des céphalées positionnelles
+B] La présence du pus au niveau du méat moyen conforte le diagnostic
+C] Le bilan radiologique est systématique
+D] Peut se compliquer par une cellulite orbitaire
+E] Le traitement est toujours médical
+
+Correction officielle - Juin 2017 Q14 = [pending]
+
+# Juin 2017 Q15 - Rhinopharyngite de l'enfant
+
+15. La rhinopharyngite :
+
+A] Touche exclusivement l'enfant
+B] La carence martiale est un facteur de risque de récurrence
+C] Peut se compliquer d'une otite séromuqueuse
+D] L'antibiothérapie doit être systématique
+E] L'adénoïdectomie peut prévenir les récidives
+
+Correction officielle - Juin 2017 Q15 = [pending]
+
+# Juin 2017 Q16 - Les angines
+
+16. Les complications locales des angines sont :
+
+A] Phlegmon péri-amygdalien
+B] Abcès rétropharyngien
+C] Aphtose buccale
+D] Sinusite maxillaire
+E] Glomérulonéphrite aiguë
+
+Correction officielle - Juin 2017 Q16 = [pending]
+
+# Juin 2017 Q17 - Cancer du larynx
+
+17. Dans le bilan d'un cancer du larynx, la laryngoscopie directe :
+
+A] Permet de vérifier la mobilité des cordes vocales
+B] Permet d'apprécier l'extension de la tumeur
+C] Permet de faire des biopsies
+D] Se fait sous anesthésie locale
+E] Est indispensable dans la démarche diagnostique
+
+Correction officielle - Juin 2017 Q17 = [pending]
+Correction probable - Juin 2017 Q17 = B,C,E
+
+# Juin 2017 Q18 - Cancer du larynx
+
+18. Les contre-indications de la chirurgie partielle dans le cancer du larynx sont :
+
+A] Un mauvais état respiratoire
+B] Des aryténoïdes fixés
+C] Une extension sous-glottique
+D] Une extension massive à l'espace pré-épiglottique
+E] Une extension à la commissure antérieure
+
+Correction officielle - Juin 2017 Q18 = [pending]
+Correction probable - Juin 2017 Q18 = A,B,C,D
+
+# Juin 2017 Q19 - Otites moyennes chroniques simples
+
+19. Devant une otite séromuqueuse unilatérale de l'adulte, il faut éliminer en premier :
+
+A] Un cancer du larynx
+B] Un cancer de la base de langue
+C] Un cancer du palais
+D] Un cancer amygdalien
+E] Un cancer du rhinopharynx
+
+Correction officielle - Juin 2017 Q19 = [pending]
+
+# Juin 2017 Q20 - Cancer de la langue
+
+20. Les moyens thérapeutiques dans le cancer de la langue mobile :
+
+A] L'irathérapie
+B] La glossectomie
+C] Le curage ganglionnaire
+D] La radiothérapie externe
+E] La chimiothérapie Questions 21 – 35 OPHTALMOLOGIE II - Ophtalmologie
+
+Correction officielle - Juin 2017 Q20 = [pending]
+
+# Juin 2017 Q21 - Rétinopathie diabétique
+
+21. Dans la rétinopathie diabétique :
+
+A] L'hyperglycémie chronique est le facteur primordial
+B] La lésion anatomopathologique initiale est la raréfaction des cellules de Müller
+C] Le premier signe ophtalmoscopique observé est l'hémorragie rétinienne
+D] Le laser est le meilleur traitement préventif
+E] La classification se base sur l'existence ou non d'une néovascularisation
+
+Correction officielle - Juin 2017 Q21 = [pending]
+Correction probable - Juin 2017 Q21 = A,D,E
+
+# Juin 2017 Q22 - Œil rouge
+
+22. L'allergie oculaire :
+
+A] Se caractérise par une dégranulation des mastocytes
+B] L'œdème conjonctival et le prurit
+C] L'existence toujours d'un allergène
+D] Le traitement toujours par corticoïdes locaux
+E] Le traitement par les antihistaminiques
+
+Correction officielle - Juin 2017 Q22 = [pending]
+Correction probable - Juin 2017 Q22 = A,B,E
+
+# Juin 2017 Q23 - Œil rouge
+
+23. Les papilles géantes au cours de l'allergie s'observent dans :
+
+A] La conjonctivite printanière
+B] L'allergie aux lentilles de contact
+C] La conjonctivite allergique perannuelle
+D] La conjonctivite virale
+E] La conjonctivite bactérienne
+
+Correction officielle - Juin 2017 Q23 = [pending]
+
+# Juin 2017 Q24 - Les cataractes
+
+24. La cataracte sous-capsulaire postérieure s'observe dans :
+
+A] Le diabète
+B] Les cataractes cortisoniques
+C] Les cataractes post-traumatiques contusives
+D] Les cataractes séniles
+E] Les cataractes rompues
+
+Correction officielle - Juin 2017 Q24 = [pending]
+
+# Juin 2017 Q25 - Les cataractes
+
+25. La cataracte congénitale :
+
+A] Ne doit être traitée qu'à l'âge de 4 ans
+B] Peut être dans le cadre d'un syndrome polymalformatif
+C] N'est jamais associée à la trisomie 21
+D] La rubéole peut être la cause
+E] Son traitement est seulement chirurgical
+
+Correction officielle - Juin 2017 Q25 = [pending]
+
+# Juin 2017 Q26 - Les troubles de réfraction
+
+26. L'amblyopie :
+
+A] Est la perte anatomique du globe oculaire
+B] Survient chez l'adulte
+C] Est une complication de la cataracte congénitale
+D] Peut donner un strabisme
+E] Peut être d'origine strabique
+
+Correction officielle - Juin 2017 Q26 = [pending]
+
+# Juin 2017 Q27 - Greffe de cornée et don d'organes
+
+27. L'étiologie la plus fréquente des greffes de la cornée est :
+
+A] Traumatismes oculaires
+B] Les complications de chirurgie de cataracte
+C] Les infections herpétiques cornéennes
+D] Les dystrophies de la cornée
+E] Le kératocône
+
+Correction officielle - Juin 2017 Q27 = [pending]
+
+# Juin 2017 Q28 - Les glaucomes
+
+28. Le glaucome chronique se caractérise par :
+
+A] Une obstruction à l'écoulement de l'humeur aqueuse au niveau de la pupille
+B] Un ralentissement de la résorption de l'humeur aqueuse au niveau du trabéculum
+C] Son traitement est toujours médical
+D] Représente une cause de cécité dans le monde
+E] Le traitement médical repose sur les bêtamimétiques
+
+Correction officielle - Juin 2017 Q28 = [pending]
+
+# Juin 2017 Q29 - Les glaucomes
+
+29. La crise de GFA se caractérise par :
+
+A] Un blocage trabéculaire
+B] Une fermeture de l'angle irido-cornéen
+C] Un myosis serré
+D] Une hypertonie modérée
+E] Un blocage pupillaire
+
+Correction officielle - Juin 2017 Q29 = [pending]
+
+# Juin 2017 Q30 - Les glaucomes
+
+30. Le traitement d'une crise de glaucome par fermeture de l'angle repose sur :
+
+A] Hospitalisation
+B] L'administration d'acétazolamide par voie générale
+C] L'administration de collyres myotiques
+D] La réalisation d'une iridectomie périphérique
+E] L'administration d'atropine
+
+Correction officielle - Juin 2017 Q30 = [pending]
+
+# Juin 2017 Q31 - Les glaucomes
+
+31. Les thérapeutiques du glaucome sont :
+
+A] Les bêtabloquants
+B] Les alpha-bloquants
+C] Les alpha-adrénergiques
+D] Les inhibiteurs de l'anhydrase carbonique
+E] Les analogues de prostaglandines
+
+Correction officielle - Juin 2017 Q31 = [pending]
+
+# Juin 2017 Q32 - Les traumatismes du globe oculaire
+
+32. Cas clinique (Q32–Q35) : Un patient de 32 ans consulte suite à un traumatisme de l'œil droit par un fil de fer. Il accuse une douleur importante, photophobie et blépharospasme. — Quelle sera votre conduite en urgence :
+
+A] Rassurer le patient et le mettre en confiance
+B] Mettre un pansement et reporter l'examen au lendemain
+C] Faire une échographie vu que le patient ne peut ouvrir son œil
+D] Essayer d'ouvrir et d'examiner le globe
+E] Hospitalisation et surveillance du patient
+
+Correction officielle - Juin 2017 Q32 = [pending]
+
+# Juin 2017 Q33 - Les traumatismes du globe oculaire
+
+33. Cas clinique (Q32–Q35) : Un patient de 32 ans consulte suite à un traumatisme de l'œil droit par un fil de fer. Il accuse une douleur importante, photophobie et blépharospasme. — L'examen montre un hypopion remplissant la moitié de la chambre antérieure avec une infiltration blanchâtre de la cornée de 5 mm de diamètre sans perforation cornéenne. Quel est le diagnostic le plus probable (plusieurs réponses possibles) :
+
+A] Une taie de cornée
+B] Un abcès de cornée
+C] Une endophtalmie
+D] Une phtyse
+E] Un complément d'exploration est nécessaire pour avoir un diagnostic
+
+Correction officielle - Juin 2017 Q33 = [pending]
+
+# Juin 2017 Q34 - Les traumatismes du globe oculaire
+
+34. Cas clinique (Q32–Q35) : Un patient de 32 ans consulte suite à un traumatisme de l'œil droit par un fil de fer. Il accuse une douleur importante, photophobie et blépharospasme. — Quelle est votre conduite à tenir en urgence :
+
+A] Faire des prélèvements oculaires et attendre le résultat
+B] Faire des prélèvements oculaires et démarrer une antibiothérapie
+C] Une hospitalisation est nécessaire
+D] Mettre le patient sous corticothérapie afin de calmer la douleur et surveillance
+E] Une greffe de cornée en urgence
+
+Correction officielle - Juin 2017 Q34 = [pending]
+
+# Juin 2017 Q35 - Les traumatismes du globe oculaire
+
+35. Cas clinique (Q32–Q35) : Un patient de 32 ans consulte suite à un traumatisme de l'œil droit par un fil de fer. Il accuse une douleur importante, photophobie et blépharospasme. — Quelles complications risque le patient :
+
+A] Une taie de cornée
+B] Une perte anatomique de l'œil
+C] Une perte fonctionnelle de l'œil
+D] Un décollement de rétine rhegmatogène
+E] Une exophtalmie Questions 36 – 50 CHIRURGIE MAXILLO-FACIALE III - Chirurgie Maxillo-Faciale
+
+Correction officielle - Juin 2017 Q35 = [pending]
+
+# Juin 2017 Q36 - Fracture mandibulaire
+
+36. Parmi les éléments cliniques suivants, on peut suspecter une fracture de la branche horizontale mandibulaire devant :
+
+A] Un choc centro-facial
+B] Une épistaxis
+C] Une hypoesthésie labio-mentonnière
+D] Une paralysie faciale
+E] Une limitation de l'ouverture buccale
+
+Correction officielle - Juin 2017 Q36 = [pending]
+Correction probable - Juin 2017 Q36 = C
+
+# Juin 2017 Q37 - Fractures du massif facial
+
+37. Quels sont les signes cliniques qu'on peut rencontrer dans la fracture du plancher de l'orbite ?
+
+A] Hypoesthésie frontale (V1)
+B] Anesthésie dans le territoire du nerf sous-orbitaire (V2)
+C] Diplopie
+D] Hémorragie sous-conjonctivale
+E] Trouble de l'articulé dentaire
+
+Correction officielle - Juin 2017 Q37 = [pending]
+Correction probable - Juin 2017 Q37 = B,C,D
+
+# Juin 2017 Q38 - Fracture mandibulaire
+
+38. Le blocage maxillo-mandibulaire peut être indiqué dans le traitement de :
+
+A] Fracture de l'os malaire
+B] Fracture du plancher de l'orbite
+C] Fracture des os propres du nez
+D] Fracture de l'arcade zygomatique
+E] Fracture mandibulaire
+
+Correction officielle - Juin 2017 Q38 = [pending]
+Correction probable - Juin 2017 Q38 = E
+
+# Juin 2017 Q39 - Fracture mandibulaire
+
+39. Quels sont les risques d'une fracture mandibulaire condylienne chez l'enfant ?
+
+A] L'ankylose temporo-mandibulaire
+B] Gêne respiratoire
+C] La dysmorphose mandibulo-faciale
+D] L'ostéite
+E] L'hypoesthésie du V3
+
+Correction officielle - Juin 2017 Q39 = [pending]
+
+# Juin 2017 Q40 - Fractures du massif facial
+
+40. L'articulé dentaire correspond à :
+
+A] L'ouverture buccale
+B] La relation occlusale entre les dentures maxillaire et mandibulaire
+C] La limitation de l'ouverture buccale
+D] Le retard d'éruption dentaire
+E] La propulsion mandibulaire
+
+Correction officielle - Juin 2017 Q40 = [pending]
+Correction probable - Juin 2017 Q40 = B
+
+# Juin 2017 Q41 - Fractures du massif facial
+
+41. Quelle est l'exploration utile pour évaluer une fracture du massif facial ?
+
+A] L'orthopantomogramme
+B] Le scanner
+C] La radio face basse
+D] Radio de la face en incidence de Blondeau
+E] Tomographie faciale
+
+Correction officielle - Juin 2017 Q41 = [pending]
+Correction probable - Juin 2017 Q41 = B
+
+# Juin 2017 Q42 - Cancers de la cavité buccale
+
+42. Cas clinique (Q42–Q44) : Un homme alcoolo-tabagique de 60 ans consulte pour une ulcération du plancher buccal : — Identifier par l'examen les signes de malignité de cette lésion :
+
+A] Saignement au contact
+B] Induration à la palpation
+C] Bords surélevés et mal limités
+D] Aspect purulent
+E] Tendance à la guérison spontanée
+
+Correction officielle - Juin 2017 Q42 = [pending]
+
+# Juin 2017 Q43 - Cancers de la cavité buccale
+
+43. Cas clinique (Q42–Q44) : Un homme alcoolo-tabagique de 60 ans consulte pour une ulcération du plancher buccal : — Quelle est l'exploration utile pour la confirmation diagnostique ?
+
+A] Radio panoramique
+B] Examen tomodensitométrique
+C] Scintigraphie
+D] Endoscopie
+E] Biopsie avec examen anatomopathologique
+
+Correction officielle - Juin 2017 Q43 = [pending]
+Correction probable - Juin 2017 Q43 = E
+
+# Juin 2017 Q44 - Cancers de la cavité buccale
+
+44. Cas clinique (Q42–Q44) : Un homme alcoolo-tabagique de 60 ans consulte pour une ulcération du plancher buccal : — Quel est votre premier diagnostic histologique ?
+
+A] Améloblastome
+B] Mélanome malin
+C] Carcinome épidermoïde
+D] Schwannome malin
+E] Dyskératose
+
+Correction officielle - Juin 2017 Q44 = [pending]
+Correction probable - Juin 2017 Q44 = C
+
+# Juin 2017 Q45 - Limitation de l'ouverture buccale
+
+45. Parmi les étiologies de la constriction permanente des mâchoires :
+
+A] L'ankylose temporo-mandibulaire
+B] La maladie de Langenbeck
+C] Le tétanos
+D] La sclérose des parties molles post-radique
+E] L'hématome calcifié du muscle temporal
+
+Correction officielle - Juin 2017 Q45 = [pending]
+Correction probable - Juin 2017 Q45 = A,B,D,E
+
+# Juin 2017 Q46 - Ankylose temporo-mandibulaire
+
+46. Une ankylose temporo-mandibulaire bilatérale chez l'enfant :
+
+A] Est souvent secondaire à une fracture sous-condylienne
+B] Évolue spontanément vers la guérison
+C] Entraîne une micro-rétrognathie asymétrique
+D] Retentit sur l'hygiène bucco-dentaire
+E] Le diagnostic positif est radio-clinique
+
+Correction officielle - Juin 2017 Q46 = [pending]
+Correction probable - Juin 2017 Q46 = A,D,E
+
+# Juin 2017 Q47 - La pathologie des glandes salivaires
+
+47. Un adénome pléomorphe de la parotide (tumeur mixte) est suspecté, outre son siège dans l'aire parotidienne sur :
+
+A] Sa très grande fréquence parmi les tumeurs parotidiennes
+B] Sa consistance molle
+C] Son caractère douloureux spontanément
+D] L'absence de paralysie faciale
+E] L'absence d'adénopathies satellites
+
+Correction officielle - Juin 2017 Q47 = [pending]
+Correction probable - Juin 2017 Q47 = A,D,E
+
+# Juin 2017 Q48 - La pathologie des glandes salivaires
+
+48. Quelle(s) est (sont) le (les) mode(s) de révélation possible(s) des lithiases salivaires ?
+
+A] La hernie salivaire
+B] La colique salivaire
+C] La whartonite
+D] La sous-mandibulite aiguë
+E] La sténonite
+
+Correction officielle - Juin 2017 Q48 = [pending]
+Correction probable - Juin 2017 Q48 = A,B,C,D,E
+
+# Juin 2017 Q49 - Les cellulites cervico-faciales d'origine dentaire
+
+49. Une cellulite cervico-faciale d'origine dentaire peut s'exprimer par :
+
+A] Une adénopathie sous-maxillaire
+B] Un comblement vestibulaire
+C] Une gêne à l'ouverture buccale (trismus)
+D] Une épistaxis
+E] Un écoulement de pus par le collet de la dent
+
+Correction officielle - Juin 2017 Q49 = [pending]
+Correction probable - Juin 2017 Q49 = A,B,C,E
+
+# Juin 2017 Q50 - Les tumeurs malignes des maxillaires
+
+50. Les signes radiologiques de malignité des tumeurs maxillo-mandibulaires sont :
+
+A] La soufflure des corticales
+B] La rupture des corticales
+C] Le refoulement du nerf alvéolaire inférieur
+D] La rhizalyse (résorption des racines)
+E] Aspect de dents flottantes avec intégrité des racines Grille de correction officielle : non fournie dans le document source pour cette session.
+
+Correction officielle - Juin 2017 Q50 = [pending]

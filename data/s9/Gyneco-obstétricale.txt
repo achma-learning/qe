@@ -1,6 +1,6 @@
 Gyneco-obstétricale
 
-total number of question = 750, between Normal 2026 to Décembre 2017
+total number of question = 900, between Normal 2026 to Décembre 2017
 
 Normal 2026 = 50/50 Questions
 Février 2025 = 50/50 Questions
@@ -17,6 +17,9 @@ Juillet 2021 = 50/50 Questions
 Février 2020 = 50/50 Questions
 Janvier 2019 = 50/50 Questions
 Décembre 2017 = 50/50 Questions
+Septembre 2020 = 50/50 Questions
+Rattrapage Juin 2017 = 50/50 Questions
+Décembre 2016 = 50/50 Questions
 
 ---
 
@@ -9083,3 +9086,1826 @@ D] La cicatrice segmentaire
 E] L'insertion placentaire sur la cicatrice
 
 Correction officielle - Décembre 2017 Q50 = A,B,E
+
+---
+
+# Septembre 2020 Q1 - Suivi de la grossesse et consultations prénatales
+
+1. Au cours de la surveillance de la grossesse, l'échographie du troisième trimestre :
+
+A] Doit se faire à 39 semaines d'aménorrhée
+B] Permet la vérification de la quantité du liquide amniotique
+C] Est précise pour la datation de la grossesse
+D] A comme principal objectif l'étude de la morphologie fœtale
+E] Précise la localisation placentaire
+
+Correction officielle - Septembre 2020 Q1 = [pending]
+Correction probable - Septembre 2020 Q1 = B,E
+
+# Septembre 2020 Q2 - Grossesse normale
+
+2. Dans la grossesse normale :
+
+A] La pression artérielle augmente au 1er trimestre
+B] Le volume plasmatique baisse tout au long de la grossesse
+C] L'hormone chorionique gonadotrope (HCG) est sécrétée par le corps jaune jusqu'à 12 semaines de grossesse
+D] Le surfactant pulmonaire est sécrété à partir de 20 SA
+E] Les facteurs de coagulation baissent au 3ème trimestre
+
+Correction officielle - Septembre 2020 Q2 = [pending]
+Correction probable - Septembre 2020 Q2 = B,D
+
+# Septembre 2020 Q3 - Les avortements spontanés
+
+3. Face à une menace d'avortement au 1er trimestre :
+
+A] Une tocolyse d'urgence doit être entreprise
+B] Un cerclage est souvent indiqué
+C] L'échographie est systématique
+D] La connaissance du groupage de la patiente est nécessaire
+E] Le misoprostol constitue le médicament de choix
+
+Correction officielle - Septembre 2020 Q3 = [pending]
+Correction probable - Septembre 2020 Q3 = C,D
+
+# Septembre 2020 Q4 - Délivrance normale et pathologique
+
+4. Les facteurs de risque de l'hémorragie du post-partum immédiat sont :
+
+A] La présence d'une cicatrice utérine
+B] Le dépassement de terme
+C] La grossesse gémellaire
+D] Le placenta prævia
+E] Le travail prolongé
+
+Correction officielle - Septembre 2020 Q4 = [pending]
+Correction probable - Septembre 2020 Q4 = A,C,D,E
+
+# Septembre 2020 Q5 - Délivrance normale et pathologique
+
+5. La délivrance dirigée :
+
+A] Est contre-indiquée en cas d'utérus cicatriciel
+B] Permet de raccourcir le délai de la délivrance
+C] Consiste à injecter 10 UI de syntocinon en intraveineux après expulsion du placenta
+D] Permet de diminuer la fréquence des hémorragies de la délivrance
+E] Permet si réalisée avec succès de se passer de l'examen du délivre
+
+Correction officielle - Septembre 2020 Q5 = [pending]
+Correction probable - Septembre 2020 Q5 = B,D
+
+# Septembre 2020 Q6 - Délivrance normale et pathologique
+
+6. Parmi ces causes d'hémorragies du post-partum, quelle est la cause la plus fréquente :
+
+A] La rupture utérine
+B] Les anomalies constitutionnelles de la coagulation
+C] La rétention placentaire
+D] L'inertie utérine
+E] La rupture d'un vaisseau prævia
+
+Correction officielle - Septembre 2020 Q6 = [pending]
+Correction probable - Septembre 2020 Q6 = D
+
+# Septembre 2020 Q7 - Délivrance normale et pathologique
+
+7. Devant une hémorragie de la délivrance :
+
+A] Il faut réaliser une délivrance rapide par traction sur le cordon
+B] La révision utérine est systématique
+C] La chirurgie peut être indiquée d'emblée si l'état hémodynamique est critique
+D] L'utilisation d'ocytocine est contre-indiquée en cas de déchirure cervico-vaginale
+E] L'examen sous valve peut être omis s'il s'agit d'une inertie utérine
+
+Correction officielle - Septembre 2020 Q7 = [pending]
+Correction probable - Septembre 2020 Q7 = B,C
+
+# Septembre 2020 Q8 - Procidence du cordon
+
+8. Concernant la procidence du cordon :
+
+A] Le diagnostic repose sur l'échographie
+B] Les anomalies du RCF peuvent être un signe révélateur
+C] Le degré II correspond à un cordon affleurant la vulve
+D] La césarienne est souvent indiquée
+E] La corticothérapie peut améliorer le pronostic fœtal
+
+Correction officielle - Septembre 2020 Q8 = [pending]
+Correction probable - Septembre 2020 Q8 = B,C,D
+
+# Septembre 2020 Q9 - Aménorrhée
+
+9. Devant une aménorrhée primaire avec douleurs cycliques, les diagnostics à évoquer sont :
+
+A] Un syndrome de Rokitansky-Kuster-Hauser
+B] Une imperforation de l'hymen
+C] Un syndrome des ovaires polykystiques précoce
+D] Une tuberculose génitale pré-pubertaire
+E] Une cloison transversale du vagin
+
+Correction officielle - Septembre 2020 Q9 = [pending]
+
+# Septembre 2020 Q10 - Suites de couches normales et pathologiques
+
+10. L'endométrite des suites de couches :
+
+A] Se déclare souvent vers le 4-5ème jour
+B] Peut se compliquer d'abcès pelvien
+C] Les douleurs pelviennes sont inconstantes
+D] Est rare après accouchement par voie basse
+E] L'antibiothérapie n'est pas obligatoire
+
+Correction officielle - Septembre 2020 Q10 = [pending]
+Correction probable - Septembre 2020 Q10 = A,B,C
+
+# Septembre 2020 Q11 - Suites de couches normales et pathologiques
+
+11. Le colostrum est :
+
+A] Riche en graisses
+B] De faible volume
+C] Riche en anticorps
+D] Est adapté aux besoins du nouveau-né durant le 1er mois de vie
+E] Facilite l'adaptation respiratoire du nouveau-né
+
+Correction officielle - Septembre 2020 Q11 = [pending]
+
+# Septembre 2020 Q12 - Suites de couches normales et pathologiques
+
+12. Après un accouchement normal, les consignes à donner à la patiente lors de sa sortie sont :
+
+A] Prescrire une pilule œstroprogestative minidosée si la femme ne désire pas d'allaitement
+B] Une rééducation périnéale peut être commencée 6 semaines après l'accouchement
+C] L'antibiothérapie est systématique en cas d'extraction instrumentale
+D] L'héparine de bas poids moléculaire doit être systématique
+E] Les lochies anormales peuvent faire suspecter une infection urinaire
+
+Correction officielle - Septembre 2020 Q12 = [pending]
+
+# Septembre 2020 Q13 - Fibromes utérins
+
+13. Les complications des fibromes associés à la grossesse sont :
+
+A] Des troubles de la contraction utérine au cours du travail
+B] Un placenta bas inséré
+C] Des hémorragies du post-partum
+D] Un avortement spontané
+E] Dépassement de terme
+
+Correction officielle - Septembre 2020 Q13 = [pending]
+
+# Septembre 2020 Q14 - Fibromes utérins
+
+14. Les moyens thérapeutiques des fibromes utérins sont :
+
+A] Abstention
+B] Progestatifs de synthèse
+C] Myomectomie
+D] Hystérectomie
+E] Œstrogènes
+
+Correction officielle - Septembre 2020 Q14 = [pending]
+
+# Septembre 2020 Q15 - Grossesse extra-utérine (GEU)
+
+15. Devant une suspicion de grossesse extra-utérine avec un examen physique normal, que faut-il faire :
+
+A] Faire une cœlioscopie
+B] Demander un taux sérique de bêta-HCG et une échographie pelvienne
+C] Faire une laparotomie en urgence
+D] Reconvoquer la patiente une semaine plus tard
+E] Donner un traitement à base de méthotrexate
+
+Correction officielle - Septembre 2020 Q15 = [pending]
+
+# Septembre 2020 Q16 - Cancer de l'endomètre
+
+16. Patiente âgée de 54 ans ménopausée depuis 6 ans, présente des métrorragies ; l'examen au spéculum est normal, l'échographie montre un utérus polymyomateux ; de quoi il peut s'agir :
+
+A] Un cancer du col utérin ?
+B] Une adénomyose ?
+C] Un fibrome sous-séreux ?
+D] Un cancer de l'endomètre ?
+E] Des troubles du cycle menstruel ?
+
+Correction officielle - Septembre 2020 Q16 = [pending]
+
+# Septembre 2020 Q17 - HTA gravidique
+
+17. Les moyens thérapeutiques de la prééclampsie sont :
+
+A] Un régime sans sel
+B] Les inhibiteurs calciques
+C] Les inhibiteurs de l'enzyme de conversion
+D] Les diurétiques
+E] Le sulfate de magnésium
+
+Correction officielle - Septembre 2020 Q17 = [pending]
+
+# Septembre 2020 Q18 - Les endométrioses
+
+18. Les facteurs de risque de l'endométriose externe sont :
+
+A] Les malformations utérines
+B] Les facteurs héréditaires
+C] La race blanche
+D] La multiparité
+E] Le traitement progestatif prolongé
+
+Correction officielle - Septembre 2020 Q18 = [pending]
+
+# Septembre 2020 Q19 - Maladie trophoblastique gestationnelle
+
+19. Les signes de la môle hydatiforme sont :
+
+A] Augmentation de la taille de l'utérus
+B] Masses latéro-utérines
+C] Absence des structures embryonnaires
+D] Kystes ovariens
+E] Ascite de moyenne abondance
+
+Correction officielle - Septembre 2020 Q19 = [pending]
+
+# Septembre 2020 Q20 - Présentations céphaliques défléchies
+
+20. Dans la présentation de la face :
+
+A] Le repère est la racine du nez
+B] La désolidarisation tête-tronc est obligatoire pour l'accouchement
+C] La rotation du menton en avant est nécessaire pour l'accouchement
+D] La césarienne est indiquée en cas de bassin limite
+E] La dystocie dynamique est fréquente
+
+Correction officielle - Septembre 2020 Q20 = [pending]
+
+# Septembre 2020 Q21 - Présentation de siège
+
+21. Dans la présentation du siège :
+
+A] La fréquence est environ 3% des accouchements
+B] La fréquence est plus élevée en cas de prématuré
+C] Le repère de la présentation est le sacrum
+D] La césarienne est systématique
+E] L'aplasie du cotyle est fréquente
+
+Correction officielle - Septembre 2020 Q21 = [pending]
+
+# Septembre 2020 Q22 - Maladie trophoblastique gestationnelle
+
+22. Les complications de la môle hydatiforme sont :
+
+A] Les hémorragies utérines
+B] Les troubles de l'hémostase
+C] Hyperthyroïdie
+D] Le choriocarcinome
+E] Le cystadéno-carcinome ovarien
+
+Correction officielle - Septembre 2020 Q22 = [pending]
+
+# Septembre 2020 Q23 - Rupture prématurée des membranes
+
+23. Chez une patiente qui présente une rupture prématurée des membranes à 32 SA, la prise en charge est basée sur :
+
+A] Hospitalisation
+B] Surveillance en ambulatoire
+C] Réalisation d'un bilan infectieux
+D] Extraction fœtale en urgence
+E] Antibiothérapie systématique si présence du streptocoque B sur le prélèvement vaginal
+
+Correction officielle - Septembre 2020 Q23 = [pending]
+Correction probable - Septembre 2020 Q23 = A,C,E
+
+# Septembre 2020 Q24 - Travail normal
+
+24. Les contractions utérines (CU) :
+
+A] Efficaces si entraînent un effacement et une dilatation du col
+B] Douloureuses à partir de 25 mmHg
+C] Pour être efficace il faut avoir 4 CU toutes les 10 minutes
+D] Efficaces si entraînent une rupture de la poche des eaux
+E] Efficaces si sont perceptibles de façon continue sans intervalle entre les CU
+
+Correction officielle - Septembre 2020 Q24 = [pending]
+Correction probable - Septembre 2020 Q24 = A,B
+
+# Septembre 2020 Q25 - Les éléments mécaniques de l'accouchement
+
+25. Un bassin permettant d'accepter un accouchement normal :
+
+A] Peut être exploré par une scannopelvimétrie systématiquement pratiquée chez toutes les femmes
+B] Le toucher vaginal n'a pas d'intérêt dans l'exploration
+C] Le bassin normal si l'indice de Magnin est supérieur à 22 cm
+D] Le bassin est normal si le diamètre promonto-rétro-pubien est inférieur à 8,5 cm
+E] La scannopelvimétrie doit être réalisée systématiquement si l'examen du bassin est suspect
+
+Correction officielle - Septembre 2020 Q25 = [pending]
+
+# Septembre 2020 Q26 - Menace d'accouchement prématuré (MAP)
+
+26. Les facteurs de risque de la menace d'accouchement prématuré :
+
+A] Antécédent d'accouchement prématuré
+B] Grossesses multiples
+C] Une malformation utérine
+D] Une anencéphalie
+E] Hydramnios
+
+Correction officielle - Septembre 2020 Q26 = [pending]
+Correction probable - Septembre 2020 Q26 = A,B,C,E
+
+# Septembre 2020 Q27 - Infections et grossesse
+
+27. La séroconversion toxoplasmique :
+
+A] Le diagnostic est basé sur la positivité des IgG et des IgM initialement négatives
+B] Le risque de cette séroconversion est stable au cours de toute la durée de la grossesse
+C] L'interruption médicale de grossesse est obligatoire
+D] La surveillance sérologique du nouveau-né après l'accouchement est obligatoire
+E] Expose au risque de fœtopathie
+
+Correction officielle - Septembre 2020 Q27 = [pending]
+
+# Septembre 2020 Q28 - Infections et grossesse
+
+28. La grossesse et sida :
+
+A] L'accouchement par voie basse peut être autorisé quelle que soit la charge virale
+B] La conduite obstétricale dépend de la charge virale
+C] La césarienne est la règle si le diagnostic de positivité est fait au cours de la grossesse
+D] L'allaitement est autorisé
+E] Le traitement antirétroviral doit être poursuivi pendant la grossesse
+
+Correction officielle - Septembre 2020 Q28 = [pending]
+
+# Septembre 2020 Q29 - Infections et grossesse
+
+29. L'hépatite virale B et grossesse :
+
+A] La conduite obstétricale dépend de la charge virale
+B] L'AgHBs permet de faire le dépistage au cours de la grossesse
+C] L'allaitement maternel est contre-indiqué
+D] Peut être responsable de malformations létales
+E] Le nouveau-né doit être vacciné dès la naissance
+
+Correction officielle - Septembre 2020 Q29 = [pending]
+Correction probable - Septembre 2020 Q29 = A,B,E
+
+# Septembre 2020 Q30 - Grossesses prolongées et dépassement de terme
+
+30. Parmi les conséquences du dépassement du terme :
+
+A] La macrosomie
+B] L'hypoxie fœtale
+C] La souffrance fœtale chronique
+D] L'hydramnios
+E] La mort fœtale in utero
+
+Correction officielle - Septembre 2020 Q30 = [pending]
+Correction probable - Septembre 2020 Q30 = A,B,C,E
+
+# Septembre 2020 Q31 - Cancer de la vulve
+
+31. Le cancer de la vulve :
+
+A] Est le premier cancer de la femme
+B] Peut être causé par le virus HPV oncogène
+C] Peut survenir sur un lichen scléreux qui est une lésion précancéreuse
+D] Peut survenir avec ou sans l'existence d'une infection à HPV
+E] L'adénocarcinome est le type le plus fréquent dans le cancer de la vulve
+
+Correction officielle - Septembre 2020 Q31 = [pending]
+
+# Septembre 2020 Q32 - Cardiopathies et grossesse
+
+32. Concernant la grossesse chez la cardiaque :
+
+A] Le pronostic dépend du stade de la NYHA de la dyspnée
+B] La chirurgie cardiaque avec radiologie interventionnelle est possible au cours de la grossesse
+C] Le risque thromboembolique est majoré
+D] L'accouchement par voie basse est contre-indiqué
+E] L'analgésie péridurale est indiquée au cours de l'accouchement
+
+Correction officielle - Septembre 2020 Q32 = [pending]
+Correction probable - Septembre 2020 Q32 = A,C,E
+
+# Septembre 2020 Q33 - Cardiopathies et grossesse
+
+33. Si une grossesse débutante est associée à une cardiopathie stade IV (ou VI) :
+
+A] Un accouchement par césarienne est programmé
+B] Une interruption médicale de la grossesse est indiquée
+C] Si âge gestationnel est inférieur à 12 SA une mini-césarienne est indiquée d'emblée
+D] La prise en charge multidisciplinaire est obligatoire
+E] Le risque de décompensation cardiaque est majeur
+
+Correction officielle - Septembre 2020 Q33 = [pending]
+Correction probable - Septembre 2020 Q33 = B,D,E
+
+# Septembre 2020 Q34 - Cancer du col de l'utérus
+
+34. Concernant le cancer du col stade Ib1 :
+
+A] C'est un stade préinvasif
+B] Il est limité au col utérin
+C] Il peut être traité par une hystérectomie simple
+D] Il nécessite toujours une chimiothérapie
+E] Il est de mauvais pronostic
+
+Correction officielle - Septembre 2020 Q34 = [pending]
+
+# Septembre 2020 Q35 - Cancer du col de l'utérus
+
+35. Le dépistage du cancer du col peut se faire par :
+
+A] La colposcopie
+B] La biopsie du col
+C] Le typage viral
+D] Le frottis cervical conventionnel
+E] Le frottis cervical en milieu liquide
+
+Correction officielle - Septembre 2020 Q35 = [pending]
+
+# Septembre 2020 Q36 - Mort fœtale intra-utérine (MFIU)
+
+36. Concernant les morts fœtales in utero :
+
+A] Sont souvent d'origine vasculaire
+B] Sont inévitables
+C] Nécessitent une césarienne en urgence
+D] Peuvent engendrer des complications hémorragiques
+E] Demeurent un problème de santé publique
+
+Correction officielle - Septembre 2020 Q36 = [pending]
+
+# Septembre 2020 Q37 - Rythme cardiaque fœtal et hypoxie fœtale
+
+37. Ces anomalies nécessitent une extraction fœtale :
+
+A] Une fréquence cardiaque de base à 110 bat/min
+B] Des accélérations répétées
+C] Un rythme sinusoïdal
+D] Des décélérations répétées
+E] Un doppler utérin pathologique
+
+Correction officielle - Septembre 2020 Q37 = [pending]
+
+# Septembre 2020 Q38 - Tumeurs du sein
+
+38. Cas clinique (Q38–Q41) : mobile par rapport aux plans superficiel et profond : — Quels sont les diagnostics à évoquer à ce stade :
+
+A] Un kyste mammaire simple
+B] Un mélanome
+C] Une tumeur phyllode
+D] Un carcinome mammaire
+E] Une tuberculose mammaire
+
+Correction officielle - Septembre 2020 Q38 = [pending]
+
+# Septembre 2020 Q39 - Tumeurs du sein
+
+39. Cas clinique (Q38–Q41) : mobile par rapport aux plans superficiel et profond : — En faveur d'un carcinome mammaire, il faut rechercher :
+
+A] La nulliparité
+B] Les antécédents familiaux de cancer du sein
+C] L'absence d'allaitement
+D] Une ménopause précoce
+E] L'antécédent de thrombose veineuse
+
+Correction officielle - Septembre 2020 Q39 = [pending]
+
+# Septembre 2020 Q40 - Tumeurs du sein
+
+40. Cas clinique (Q38–Q41) : mobile par rapport aux plans superficiel et profond : — Quels sont les examens complémentaires à demander chez cette patiente :
+
+A] La lymphographie
+B] La tomodensitométrie mammaire
+C] La mammographie
+D] L'échographie mammaire
+E] La thermographie
+
+Correction officielle - Septembre 2020 Q40 = [pending]
+
+# Septembre 2020 Q41 - Tumeurs du sein
+
+41. Cas clinique (Q38–Q41) : mobile par rapport aux plans superficiel et profond : — L'imagerie a conclu à un nodule solide d'allure bénigne ; vous préconiseriez :
+
+A] Un contrôle dans 6 mois
+B] Un contrôle dans un an
+C] Une microbiopsie au trucut
+D] Une mastectomie
+E] Un traitement médical
+
+Correction officielle - Septembre 2020 Q41 = [pending]
+
+# Septembre 2020 Q42 - Tumeurs du sein
+
+42. Cas clinique (Q42–Q43) : mois, il mesure 3 cm ; il est ferme et mobile par rapport aux 2 plans ; il n'y a pas d'antécédents de cancer du sein dans la famille. — Le diagnostic le plus probable est :
+
+A] Tumeur phyllode
+B] Kyste mammaire
+C] Adénofibrome mammaire
+D] Carcinome mammaire
+E] Sarcome mammaire
+
+Correction officielle - Septembre 2020 Q42 = [pending]
+
+# Septembre 2020 Q43 - Tumeurs du sein
+
+43. Cas clinique (Q42–Q43) : mois, il mesure 3 cm ; il est ferme et mobile par rapport aux 2 plans ; il n'y a pas d'antécédents de cancer du sein dans la famille. — Vous demanderez en premier :
+
+A] Une échographie mammaire
+B] Une mammographie
+C] Le couple écho-mammographie
+D] Une IRM mammaire
+E] Aucun de ces examens
+
+Correction officielle - Septembre 2020 Q43 = [pending]
+
+# Septembre 2020 Q44 - Contraception
+
+44. La contraception d'urgence ou du lendemain :
+
+A] Est recommandée en cas de contre-indication du stérilet
+B] Est recommandée en cas de contre-indication de la pilule
+C] N'est pas commercialisée au Maroc
+D] Est plus efficace lorsqu'elle est prise 3 jours après le rapport sexuel
+E] N'est pas toujours efficace
+
+Correction officielle - Septembre 2020 Q44 = [pending]
+
+# Septembre 2020 Q45 - Contraception
+
+45. La contraception du post-partum :
+
+A] Ne doit débuter qu'après le retour des couches
+B] Se base essentiellement sur les œstroprogestatifs
+C] Se base essentiellement sur les microprogestatifs
+D] Est contre-indiquée en cas d'allaitement
+E] Est responsable d'infertilité
+
+Correction officielle - Septembre 2020 Q45 = [pending]
+
+# Septembre 2020 Q46 - Contraception
+
+46. Parmi ces méthodes contraceptives laquelle est la plus efficace :
+
+A] La contraception d'urgence
+B] L'utilisation du préservatif
+C] Le dispositif intra-utérin
+D] La contraception œstroprogestative par voie orale
+E] L'utilisation de spermicide
+
+Correction officielle - Septembre 2020 Q46 = [pending]
+
+# Septembre 2020 Q47 - Maladies inflammatoires du pelvis
+
+47. À propos de la maladie inflammatoire du pelvis :
+
+A] Elle est plus grave chez la femme jeune
+B] Nécessite souvent une cœlioscopie pour le diagnostic
+C] La fièvre est toujours présente
+D] Le traitement ne doit débuter qu'après la confirmation du diagnostic
+E] Elle est souvent secondaire à la tuberculose
+
+Correction officielle - Septembre 2020 Q47 = [pending]
+
+# Septembre 2020 Q48 - Hématome rétro-placentaire (HRP)
+
+48. Les facteurs de risque de l'hématome rétroplacentaire sont :
+
+A] L'antécédent de mort fœtale in utero
+B] Le tabagisme avec une relation dose-effet
+C] La nulliparité
+D] La thrombophilie
+E] L'âge maternel avancé
+
+Correction officielle - Septembre 2020 Q48 = [pending]
+
+# Septembre 2020 Q49 - Hématome rétro-placentaire (HRP)
+
+49. En cas d'hématome rétroplacentaire, l'examen clinique peut révéler :
+
+A] Une contracture utérine paroxystique
+B] Une hyperesthésie cutanée
+C] Des ecchymoses
+D] Un tableau de prééclampsie
+E] Un saignement rougeâtre
+
+Correction officielle - Septembre 2020 Q49 = [pending]
+
+# Septembre 2020 Q50 - Accouchement sur utérus cicatriciel
+
+50. Les contre-indications de l'épreuve utérine spécifique à la cicatrice sont :
+
+A] La cicatrice de rupture utérine
+B] La cicatrice de myomectomie
+C] La cicatrice corporéale
+D] La cicatrice segmentaire basse
+E] L'insertion placentaire sur la cicatrice
+
+Correction officielle - Septembre 2020 Q50 = [pending]
+
+---
+
+# Rattrapage Juin 2017 Q1 - Travail normal
+
+1. Les contractions utérines efficaces :
+
+A] Sont intermittentes rythmées avec un relâchement
+B] Entraînent effacement et dilatation du col
+C] Sont des contractions de Braxton Hicks
+D] Entraînent la formation de la poche des eaux
+E] Peuvent être évaluées par tocographie interne
+
+Correction officielle - Rattrapage Juin 2017 Q1 = A,B,D,E
+
+# Rattrapage Juin 2017 Q2 - Les éléments mécaniques de l'accouchement
+
+2. Un bassin cliniquement suspect :
+
+A] Doit être exploré systématiquement au cours de la grossesse.
+B] Nécessite la réalisation systématique d'une exploration scannopelvimétrique.
+C] Est une situation incompatible avec un accouchement par voie basse
+D] Le recours à la césarienne est la seule solution.
+E] L'accouchement par voie basse peut être autorisé.
+
+Correction officielle - Rattrapage Juin 2017 Q2 = A,B,E
+
+# Rattrapage Juin 2017 Q3 - Travail normal
+
+3. Le partogramme :
+
+A] Est un document médico-légal.
+B] Sa réalisation est obligatoire au cours du travail.
+C] Toute anomalie détectée nécessite le recours à une césarienne.
+D] Permet de surveiller les différentes phases du travail.
+E] Permet de diagnostiquer une dystocie dynamique.
+
+Correction officielle - Rattrapage Juin 2017 Q3 = A,B,D,E
+
+# Rattrapage Juin 2017 Q4 - Menace d'accouchement prématuré (MAP)
+
+4. La menace d'accouchement prématuré :
+
+A] Son évolution vers l'accouchement prématuré peut être évitable
+B] S'accompagne toujours de modifications cervicales.
+C] Le pronostic est lié à la longueur cervicale mesurée par échographie endovaginale.
+D] L'échographie obstétricale fait partie du bilan étiologique
+E] La malformation utérine est la première cause de la MAP.
+
+Correction officielle - Rattrapage Juin 2017 Q4 = A,C,D
+
+# Rattrapage Juin 2017 Q5 - Rupture prématurée des membranes
+
+5. Devant une rupture prématurée des membranes :
+
+A] Le diagnostic est surtout clinique.
+B] Le recours aux tests diagnostiques est systématique
+C] L'hospitalisation est obligatoire.
+D] La corticothérapie est systématique quel que soit le terme.
+E] La réalisation d'un bilan infectieux est systématique.
+
+Correction officielle - Rattrapage Juin 2017 Q5 = A,C,E
+
+# Rattrapage Juin 2017 Q6 - Infections et grossesse
+
+6. La sérologie de la rubéole :
+
+A] Fait partie du bilan prénatal systématique.
+B] La séroconversion peut être responsable de malformations fœtales sévères.
+C] Le risque de transmission est plus important au cours du premier trimestre de la grossesse.
+D] La sérologie doit être demandée le plus tôt possible au cours de la grossesse.
+E] La séroconversion correspond à un taux d'IgG élevé et d'IgM négatif.
+
+Correction officielle - Rattrapage Juin 2017 Q6 = A,B,C,D
+
+# Rattrapage Juin 2017 Q7 - Infections et grossesse
+
+7. La sérologie toxoplasmique :
+
+A] Doit être réalisée systématiquement au cours de la grossesse
+B] La séroconversion toxoplasmique peut être responsable de malformations fœtales
+C] La positivité des IgM initialement négatives définit la séroconversion
+D] Les mesures d'hygiène doivent être prescrites systématiquement si la sérologie est négative
+E] La surveillance doit être maintenue jusqu'au début du 3ème trimestre.
+
+Correction officielle - Rattrapage Juin 2017 Q7 = A,B,C,D,E
+
+# Rattrapage Juin 2017 Q8 - Cancer de l'endomètre
+
+8. Le type le plus fréquent des cancers de l'endomètre est :
+
+A] L'adénocarcinome
+B] Le sarcome
+C] Le carcinome épidermoïde
+D] Le mélanome
+E] Le choriocarcinome
+
+Correction officielle - Rattrapage Juin 2017 Q8 = A
+
+# Rattrapage Juin 2017 Q9 - Cancer de l'endomètre
+
+9. Des métrorragies post-ménopausiques avec un examen clinique normal nécessitent :
+
+A] Un traitement progestatif
+B] Une échographie endovaginale
+C] Une hystérectomie
+D] Une hystéroscopie
+E] Une biopsie de l'endomètre
+
+Correction officielle - Rattrapage Juin 2017 Q9 = B,D,E
+
+# Rattrapage Juin 2017 Q10 - Fibromes utérins
+
+10. Le fibrome utérin :
+
+A] Est toujours unique
+B] Est de petite taille
+C] Est bénin
+D] Sa vascularisation est riche
+E] Est souvent de siège interstitiel
+
+Correction officielle - Rattrapage Juin 2017 Q10 = E
+
+# Rattrapage Juin 2017 Q11 - Fibromes utérins
+
+11. Les complications des fibromes utérins sont :
+
+A] L'anémie
+B] Les compressions digestives
+C] Les avortements spontanés
+D] La douleur pelvienne
+E] La grossesse ectopique
+
+Correction officielle - Rattrapage Juin 2017 Q11 = A,B,C,D
+
+# Rattrapage Juin 2017 Q12 - Grossesse extra-utérine (GEU)
+
+12. Les facteurs de risque de la grossesse ectopique sont :
+
+A] Les salpingites
+B] La chirurgie pelvienne
+C] Les inducteurs d'ovulation
+D] L'âge de 20 à 25 ans
+E] La multiparité
+
+Correction officielle - Rattrapage Juin 2017 Q12 = A,B,C
+
+# Rattrapage Juin 2017 Q13 - Grossesse extra-utérine (GEU)
+
+13. Les caractéristiques de la douleur pelvienne typique en cas de grossesse ectopique sont :
+
+A] Toujours très intense
+B] Toujours permanente
+C] À irradiations vers la face interne de la cuisse
+D] S'accompagne toujours de retard de règles
+E] S'accompagne toujours de métrorragies
+
+Correction officielle - Rattrapage Juin 2017 Q13 = Annulée
+
+# Rattrapage Juin 2017 Q14 - Grossesse extra-utérine (GEU)
+
+14. Devant une suspicion de grossesse extra-utérine avec un taux de bêta-HCG à 800 UI/L et un utérus vide à l'échographie, que proposeriez-vous :
+
+A] Surveillance de la patiente en consultation
+B] Faire une laparotomie
+C] Faire une cœlioscopie
+D] Demander un dosage de bêta-HCG 48 heures plus tard
+E] Refaire une échographie endo-vaginale 15 jours plus tard
+
+Correction officielle - Rattrapage Juin 2017 Q14 = D
+
+# Rattrapage Juin 2017 Q15 - Les endométrioses
+
+15. L'endométriose externe :
+
+A] Touche surtout la femme africaine
+B] Est toujours accompagnée de douleurs pelviennes
+C] S'accompagne toujours d'infertilité
+D] Est une pathologie adhérentielle
+E] Est une pathologie de la femme ménopausée
+
+Correction officielle - Rattrapage Juin 2017 Q15 = D
+
+# Rattrapage Juin 2017 Q16 - Les endométrioses
+
+16. Devant une forme sévère d'endométriose externe avec infertilité, que proposeriez- vous comme moyens thérapeutiques :
+
+A] Des analogues LH-RH
+B] Une cœliochirurgie
+C] Une assistance médicale à la procréation
+D] L'abstention thérapeutique
+E] Des œstro-progestatifs
+
+Correction officielle - Rattrapage Juin 2017 Q16 = A,B,C
+
+# Rattrapage Juin 2017 Q17 - HTA gravidique
+
+17. Les antihypertenseurs indiqués dans la pré-éclampsie sont :
+
+A] L'alpha-méthyl-dopa
+B] L'hydralazine
+C] Les inhibiteurs calciques
+D] Les inhibiteurs de l'enzyme de conversion
+E] Les diurétiques
+
+Correction officielle - Rattrapage Juin 2017 Q17 = A,B,C
+
+# Rattrapage Juin 2017 Q18 - Tumeurs de l'ovaire
+
+18. Les séminomes ovariens :
+
+A] Sont des tumeurs du sinus endodermique
+B] Touchent souvent les femmes jeunes
+C] Sont souvent radiosensibles
+D] Se propagent par voie hématogène
+E] Sont très lymphophiles
+
+Correction officielle - Rattrapage Juin 2017 Q18 = B,C,E
+
+# Rattrapage Juin 2017 Q19 - Allo-immunisation fœto-maternelle
+
+19. Au cours d'une allo-immunisation fœto-maternelle (AFM) :
+
+A] Les hématies fœtales ne passent jamais dans la circulation maternelle au cours du 1er trimestre
+B] Le risque de passage des hématies fœtales est maximal pendant l'accouchement
+C] Les alloAc concernés au cours d'une première grossesse sont les IgA
+D] Le système Kell peut être concerné
+E] L'incompatibilité dans le système ABO peut être responsable d'une anémie fœtale
+
+Correction officielle - Rattrapage Juin 2017 Q19 = B,D
+
+# Rattrapage Juin 2017 Q20 - Allo-immunisation fœto-maternelle
+
+20. La prévention de l'allo-immunisation fœto-maternelle chez une femme enceinte Rhésus négatif :
+
+A] Est systématique au 7ème mois
+B] Est systématique après un cerclage utérin
+C] Est systématique en cas de grossesse extra-utérine
+D] Se fait uniquement en cas de RAI positifs
+E] N'est pas obligatoire après une fausse couche spontanée.
+
+Correction officielle - Rattrapage Juin 2017 Q20 = A,B,C
+
+# Rattrapage Juin 2017 Q21 - Allo-immunisation fœto-maternelle
+
+21. Dans la prise en charge de l'AFM :
+
+A] La cordocentèse est obligatoire avant toute décision
+B] Le doppler cérébral permet d'apprécier le degré d'anémie fœtale
+C] La décision d'extraction peut uniquement porter sur le titrage des AC
+D] Il ne faut extraire que s'il y a apparition de l'anasarque fœto-placentaire
+E] L'extraction se fait toujours par césarienne
+
+Correction officielle - Rattrapage Juin 2017 Q21 = B
+
+# Rattrapage Juin 2017 Q22 - Anomalies du liquide amniotique
+
+22. Au cours de la formation du liquide amniotique (LA) :
+
+A] La voie de production concerne uniquement la diurèse fœtale à partir de 20 SA
+B] La déglutition fœtale est la principale voie de résorption du LA
+C] Le placenta et le cordon participent à la formation du LA
+D] La voie trans-membranaire est unidirectionnelle
+E] Une production excessive peut résulter d'un myéloméningocèle
+
+Correction officielle - Rattrapage Juin 2017 Q22 = B,C,E
+
+# Rattrapage Juin 2017 Q23 - Anomalies du liquide amniotique
+
+23. Dans l'oligoamnios :
+
+A] La mesure de la grande citerne est inférieure à 2 cm
+B] L'index amniotique est inférieur à 8 cm
+C] La polykystose rénale est un diagnostic à évoquer
+D] La mesure de la TA et la protéinurie est obligatoire
+E] Le pronostic est toujours sombre
+
+Correction officielle - Rattrapage Juin 2017 Q23 = A,C,D
+
+# Rattrapage Juin 2017 Q24 - Rythme cardiaque fœtal et hypoxie fœtale
+
+24. Dans l'interprétation de l'enregistrement cardiaque fœtal :
+
+A] La variabilité normale est comprise entre 5 et 25 bpm
+B] L'accélération est une augmentation de la fréquence cardiaque de plus de 15 bpm et plus de 15 secondes.
+C] La décélération est dite prolongée lorsqu'elle dépasse 10 minutes
+D] L'absence d'accélération impose l'extraction fœtale
+E] Les ralentissements variables sont à risque majeur d'acidose fœtale
+
+Correction officielle - Rattrapage Juin 2017 Q24 = A,B,E
+
+# Rattrapage Juin 2017 Q25 - Présentation du sommet
+
+25. Dans la présentation de sommet :
+
+A] Le repère est la fontanelle antérieure
+B] Le diamètre est le sous-occipito-bregmatique
+C] La variété occipito-iliaque gauche postérieure est la plus fréquente
+D] La flexion est maximale
+E] Le toucher vaginal permet le diagnostic de la variété
+
+Correction officielle - Rattrapage Juin 2017 Q25 = B,D,E
+
+# Rattrapage Juin 2017 Q26 - Présentation du sommet
+
+26. Dans l'accouchement en présentation de sommet :
+
+A] L'asynclitisme est un mécanisme utilisé lors de la traversée du détroit supérieur
+B] La descente et la rotation se font au niveau du détroit moyen
+C] Le diagnostic de l'engagement se fait par le toucher vaginal
+D] L'épisiotomie est obligatoire
+E] Le dégagement peut se faire en occipito-sacré
+
+Correction officielle - Rattrapage Juin 2017 Q26 = A,B,C,E
+
+# Rattrapage Juin 2017 Q27 - Tuberculose génitale
+
+27. La tuberculose génitale chez la femme :
+
+A] Est une pathologie fréquente
+B] L'agent pathogène est le Mycobacterium tuberculosis
+C] Peut être cause d'infertilité
+D] Peut se manifester par une aménorrhée primaire
+E] La cœlioscopie a uniquement un rôle diagnostique
+
+Correction officielle - Rattrapage Juin 2017 Q27 = B,C,D
+
+# Rattrapage Juin 2017 Q28 - Hématome rétro-placentaire (HRP)
+
+28. L'hématome rétroplacentaire peut être dû à :
+
+A] Une ischémie utéro-placentaire
+B] Une torsion ischémique de l'annexe
+C] Une évacuation brutale d'un hydramnios
+D] Une tocolyse
+E] Une amniocentèse
+
+Correction officielle - Rattrapage Juin 2017 Q28 = A,C,E
+
+# Rattrapage Juin 2017 Q29 - Hématome rétro-placentaire (HRP)
+
+29. Les objectifs de la prise en charge de l'HRP sont :
+
+A] Faire la césarienne en urgence
+B] Traitement du choc et lutte contre l'hypovolémie.
+C] Évacuer l'utérus quel que soit l'âge de la grossesse
+D] Corriger les troubles de l'hémostase.
+E] Commencer la transfusion si Hb inférieure à 10 g/dl
+
+Correction officielle - Rattrapage Juin 2017 Q29 = B,C,D
+
+# Rattrapage Juin 2017 Q30 - Placenta praevia
+
+30. Les facteurs de risque du placenta prævia :
+
+A] Primiparité.
+B] Âge maternel supérieur à 30 ans.
+C] Tabagisme.
+D] Grossesse multiple.
+E] Antécédents de placenta prævia.
+
+Correction officielle - Rattrapage Juin 2017 Q30 = B,C,D,E
+
+# Rattrapage Juin 2017 Q31 - Placenta praevia
+
+31. Les complications obstétricales en cas d'un placenta prævia sont :
+
+A] L'hydramnios
+B] Le placenta accreta
+C] L'accouchement prématuré
+D] Les anomalies de présentation
+E] La macrosomie
+
+Correction officielle - Rattrapage Juin 2017 Q31 = B,C,D
+
+# Rattrapage Juin 2017 Q32 - Prolapsus génitaux
+
+32. Les objectifs de prise en charge chirurgicale des prolapsus génitaux sont :
+
+A] Améliorer la qualité de vie.
+B] Faire une hystérectomie
+C] Restaurer l'anatomie
+D] Prévenir les récidives
+E] Éviter la kinésithérapie
+
+Correction officielle - Rattrapage Juin 2017 Q32 = A,C,D
+
+# Rattrapage Juin 2017 Q33 - Mort maternelle
+
+33. Le taux élevé de la mortalité maternelle au Maroc est en rapport avec :
+
+A] Les difficultés d'accès aux soins obstétricaux
+B] Les disparités entre milieux et entre régions
+C] L'insuffisance en ressources humaines
+D] L'accueil et la qualité de prise en charge insuffisante
+E] L'absence d'une stratégie nationale de lutte contre la mortalité maternelle
+
+Correction officielle - Rattrapage Juin 2017 Q33 = A,B,C,D
+
+# Rattrapage Juin 2017 Q34 - Suites de couches normales et pathologiques
+
+34. Durant la période des suites de couches :
+
+A] L'involution utérine est complète au 5ème jour du post-partum
+B] La rééducation périnéale doit être entreprise immédiatement après l'accouchement
+C] La thromboprophylaxie par héparine de bas poids moléculaire doit être systématique pour toutes les patientes
+D] La psychose puerpérale est souvent spontanément résolutive.
+E] L'allaitement maternel peut être poursuivi même si la patiente prend une pilule microprogestative
+
+Correction officielle - Rattrapage Juin 2017 Q34 = E
+
+# Rattrapage Juin 2017 Q35 - Délivrance normale et pathologique
+
+35. Les facteurs de risque de l'hémorragie du post-partum immédiat sont :
+
+A] La présence d'une cicatrice utérine
+B] Le dépassement de terme
+C] La grossesse gémellaire
+D] Le placenta prævia
+E] Le travail prolongé
+
+Correction officielle - Rattrapage Juin 2017 Q35 = A,C,D,E
+
+# Rattrapage Juin 2017 Q36 - Les avortements spontanés
+
+36. Les avortements spontanés du 1er trimestre :
+
+A] Sont le plus fréquemment secondaires à des malformations utérines
+B] Le diagnostic de certitude repose sur la cinétique des bêta-HCG
+C] Nécessitent toujours un curetage si le terme de la grossesse dépasse 6 SA
+D] L'examen anatomo-pathologique du produit de conception n'est systématique qu'en cas d'avortements à répétition
+E] Nécessitent une vérification échographique après expulsion.
+
+Correction officielle - Rattrapage Juin 2017 Q36 = E
+
+# Rattrapage Juin 2017 Q37 - Les avortements spontanés
+
+37. Face à une menace d'avortement au 1er trimestre :
+
+A] Une tocolyse d'urgence doit être entreprise
+B] Un cerclage est souvent indiqué
+C] L'échographie est systématique
+D] La connaissance du groupage de la patiente est nécessaire
+E] Le misoprostol constitue le médicament de choix
+
+Correction officielle - Rattrapage Juin 2017 Q37 = C,D
+
+# Rattrapage Juin 2017 Q38 - Délivrance normale et pathologique
+
+38. Face à l'absence de délivrance spontanée 30 min après l'accouchement :
+
+A] Une délivrance dirigée doit être faite
+B] La délivrance artificielle est systématique
+C] Une expectative est possible
+D] Le massage utérin est nuisible
+E] Le risque hémorragique est négligeable
+
+Correction officielle - Rattrapage Juin 2017 Q38 = B
+
+# Rattrapage Juin 2017 Q39 - Contraception
+
+39. Pour la contraception du post-partum immédiat chez une femme qui désire allaiter au sein, vous proposeriez :
+
+A] Progestatifs injectables
+B] Stérilet aux progestatifs
+C] Pilule microprogestative
+D] Méthode MAMA
+E] Pilule œstroprogestative minidosée
+
+Correction officielle - Rattrapage Juin 2017 Q39 = C,D
+
+# Rattrapage Juin 2017 Q40 - Tumeurs du sein
+
+40. Le paramètre pronostique le plus important d'un cancer du sein est :
+
+A] Le siège du cancer
+B] L'aspect spiculé ou nodulaire
+C] L'âge de la patiente
+D] Le nombre de ganglions envahis par le cancer
+E] Le degré de différenciation cellulaire
+
+Correction officielle - Rattrapage Juin 2017 Q40 = D
+
+# Rattrapage Juin 2017 Q41 - Aménorrhée
+
+41. Dans une aménorrhée secondaire, un taux de FSH, LH et œstradiol très bas est compatible avec les diagnostics suivants :
+
+A] Une origine hypothalamique
+B] Synéchie utérine
+C] Syndrome des ovaires polykystiques
+D] Syndrome de Sheehan (insuffisance hypophysaire)
+E] Adénome à prolactine
+
+Correction officielle - Rattrapage Juin 2017 Q41 = D,E
+
+# Rattrapage Juin 2017 Q42 - Diabète et grossesse
+
+42. Quelles sont, parmi les suivantes, les complications qui peuvent se rencontrer lors d'une grossesse chez une femme diabétique ?
+
+A] Macrosomie
+B] Hydramnios
+C] Infection urinaire
+D] Une prééclampsie
+E] Souffrance fœtale chronique
+
+Correction officielle - Rattrapage Juin 2017 Q42 = A,B,C,D,E
+
+# Rattrapage Juin 2017 Q43 - Ménopause
+
+43. La ménopause :
+
+A] Le dosage de la FSH est systématique pour confirmer la ménopause
+B] Doit être traitée systématiquement par un traitement hormonal substitutif
+C] Correspond à un vieillissement ovarien
+D] L'âge moyen de survenue est 40 ans
+E] Le traitement hormonal substitutif de la ménopause comporte un léger sur-risque de cancer du sein
+
+Correction officielle - Rattrapage Juin 2017 Q43 = C,E
+
+# Rattrapage Juin 2017 Q44 - Accouchement sur utérus cicatriciel
+
+44. La rupture utérine :
+
+A] L'hystérectomie doit être réalisée dans tous les cas.
+B] Est peu fréquente dans notre contexte
+C] Traduit une mauvaise surveillance de la grossesse et de l'accouchement
+D] Peut être diagnostiquée après l'accouchement.
+E] Le diagnostic est essentiellement échographique
+
+Correction officielle - Rattrapage Juin 2017 Q44 = C,D
+
+# Rattrapage Juin 2017 Q45 - Maladies inflammatoires du pelvis
+
+45. Parmi les propositions suivantes concernant la maladie inflammatoire du pelvis, laquelle (lesquelles) retenez-vous ?
+
+A] Elles justifient la pratique systématique d'une cœlioscopie
+B] Elles augmentent le risque de la grossesse extra-utérine
+C] Elles se compliquent d'algies pelviennes chroniques
+D] Une hystérosalpingographie doit être pratiquée en cas de difficultés diagnostiques
+E] L'apparition d'une masse pelvienne doit faire évoquer le diagnostic de pyosalpinx
+
+Correction officielle - Rattrapage Juin 2017 Q45 = A,C,E
+
+# Rattrapage Juin 2017 Q46 - Cardiopathies et grossesse
+
+46. Au cours de grossesse chez la cardiaque :
+
+A] Le pronostic de la grossesse dépend du stade de la NYHA de la dyspnée
+B] Le débit cardiaque augmente de 80%
+C] La césarienne est toujours indiquée
+D] Le risque thrombo-embolique est augmenté
+E] L'interruption de la grossesse est toujours indiquée
+
+Correction officielle - Rattrapage Juin 2017 Q46 = A,D
+
+# Rattrapage Juin 2017 Q47 - Cancer du col de l'utérus
+
+47. Le cancer du col utérin :
+
+A] Est secondaire à une infection virale
+B] Est diagnostiqué par frottis cervico-vaginal
+C] La nullipare est un facteur de risque
+D] Est d'évolution locorégionale pendant longtemps
+E] Peut être traité par radio-chimiothérapie
+
+Correction officielle - Rattrapage Juin 2017 Q47 = A,D,E
+
+# Rattrapage Juin 2017 Q48 - Cancer du col de l'utérus
+
+48. Le cancer du col utérin :
+
+A] Est le deuxième cancer de la femme au Maroc
+B] Le carcinome épidermoïde est le plus fréquent
+C] Peut se manifester par des métrorragies provoquées
+D] Le dépistage est très difficile
+E] Est toujours précédé de lésions précancéreuses
+
+Correction officielle - Rattrapage Juin 2017 Q48 = A,B,C,E
+
+# Rattrapage Juin 2017 Q49 - RCIU
+
+49. Le retard de croissance in utero harmonieux :
+
+A] Est souvent d'origine vasculaire
+B] Est précoce
+C] Toutes les mesures de la biométrie sont atteintes
+D] Est le plus fréquent
+E] Le pronostic est réservé
+
+Correction officielle - Rattrapage Juin 2017 Q49 = B,C,E
+
+# Rattrapage Juin 2017 Q50 - RCIU
+
+50. Parmi les conséquences du retard de croissance in utero :
+
+A] L'oligurie fœtale
+B] La souffrance fœtale chronique
+C] La macrosomie
+D] La mort fœtale in utero
+E] L'hydramnios
+
+Correction officielle - Rattrapage Juin 2017 Q50 = A,B,D
+
+---
+
+# Décembre 2016 Q1 - Procidence du cordon
+
+1. Parmi les causes de la procidence du cordon, on peut citer :
+
+A] L'oligoamnios
+B] L'amniotomie sur présentation non engagée
+C] La grossesse gémellaire
+D] Un placenta postérieur
+E] Le dépassement de terme
+
+Correction officielle - Décembre 2016 Q1 = B,C
+
+# Décembre 2016 Q2 - Procidence du cordon
+
+2. En cas de procidence du cordon en début de travail les mesures d'attente comportent :
+
+A] Une perfusion d'ocytocine
+B] Une position de Trendelenbourg
+C] Refoulement de la présentation
+D] Version par manœuvre externe
+E] Antibioprophylaxie
+
+Correction officielle - Décembre 2016 Q2 = B,C
+
+# Décembre 2016 Q3 - Suites de couches normales et pathologiques
+
+3. Après un accouchement par voie basse, les consignes de sortie comportent :
+
+A] Une rééducation périnéale peut être commencée 2 semaines après l'accouchement
+B] Une antibiothérapie en cas de rupture prématurée des membranes
+C] Une contraception œstro-progestative à démarrer 2 semaines après l'accouchement
+D] L'abstinence de tous rapports sexuels durant 40 jours
+E] Les soins du périnée en cas d'épisiotomie
+
+Correction officielle - Décembre 2016 Q3 = B,E
+
+# Décembre 2016 Q4 - Suites de couches normales et pathologiques
+
+4. Concernant l'allaitement maternel :
+
+A] Le colostrum est riche en acides gras
+B] La montée laiteuse survient à partir du 5ème jour chez la primipare
+C] Le lait maternel peut être conservé à température ambiante pendant 4 heures
+D] Les crevasses peuvent être favorisées par une mauvaise position du bébé
+E] La lymphangite constitue une contre-indication à la poursuite de l'allaitement
+
+Correction officielle - Décembre 2016 Q4 = C,D
+
+# Décembre 2016 Q5 - Grossesse normale
+
+5. Dans la grossesse normale :
+
+A] La pression artérielle augmente au 1er trimestre
+B] Le volume plasmatique baisse tout au long de la grossesse
+C] L'hormone chorionique gonadotrope (HCG) est sécrétée par le corps jaune jusqu'à 12 semaines de grossesse
+D] Le surfactant pulmonaire est sécrété à partir de 24 SA
+E] Les facteurs de coagulation baissent au 3ème trimestre
+
+Correction officielle - Décembre 2016 Q5 = [pending]
+Correction probable - Décembre 2016 Q5 = B,D
+
+# Décembre 2016 Q6 - Délivrance normale et pathologique
+
+6. Les facteurs de risque de l'hémorragie du post-partum par inertie utérine sont :
+
+A] La présence d'une cicatrice utérine
+B] La grossesse gémellaire
+C] La présentation de siège
+D] La macrosomie
+E] Le dépassement de terme
+
+Correction officielle - Décembre 2016 Q6 = B,D
+
+# Décembre 2016 Q7 - Hématome rétro-placentaire (HRP)
+
+7. Les facteurs de risque de l'hématome rétroplacentaire sont :
+
+A] Les antécédents de mort fœtale in utero
+B] Le tabagisme avec une relation dose-effet
+C] La nulliparité
+D] La thrombophilie
+E] L'âge maternel avancé
+
+Correction officielle - Décembre 2016 Q7 = A,B,D,E
+
+# Décembre 2016 Q8 - Hématome rétro-placentaire (HRP)
+
+8. En cas d'hématome rétroplacentaire, l'examen clinique peut révéler :
+
+A] Une contracture utérine paroxystique
+B] Une hyperesthésie cutanée
+C] Des ecchymoses
+D] Un tableau de prééclampsie
+E] Un saignement rougeâtre
+
+Correction officielle - Décembre 2016 Q8 = B,C,D,E | B,C,D
+
+# Décembre 2016 Q9 - Placenta praevia
+
+9. Chez une patiente césarisée pour placenta prævia hémorragique avec MFIU, la prescription dans les suites de couches doit comporter systématiquement :
+
+A] Une correction de l'anémie
+B] Une contraception œstroprogestative
+C] Une prévention de l'iso-immunisation s'il y a lieu
+D] Un arrêt médicamenteux de la montée laiteuse.
+E] Une héparine de bas poids moléculaire (HBPM)
+
+Correction officielle - Décembre 2016 Q9 = A,C,D,E
+
+# Décembre 2016 Q10 - Prolapsus génitaux
+
+10. Le mécanisme physiopathologique d'un prolapsus génital peut être en rapport avec :
+
+A] Une augmentation de la pression abdominale
+B] Des douleurs abdominales chroniques
+C] Une anomalie morphologique des viscères
+D] Une dégradation du conjonctif de soutien
+E] Une prise prolongée des neuroleptiques
+
+Correction officielle - Décembre 2016 Q10 = A,C,D
+
+# Décembre 2016 Q11 - Prolapsus génitaux
+
+11. Les objectifs de l'examen clinique au cours d'un prolapsus génital sont :
+
+A] Dresser le bilan lésionnel
+B] Identifier les causes éventuelles
+C] Identifier les possibilités thérapeutiques
+D] Prescrire le bilan paraclinique pour le diagnostic
+E] Identifier les troubles associés (IUE)
+
+Correction officielle - Décembre 2016 Q11 = A,B,C,E
+
+# Décembre 2016 Q12 - Accouchement sur utérus cicatriciel
+
+12. Les contre-indications de l'épreuve utérine liées à la cicatrice utérine sont :
+
+A] Cicatrice corporéale
+B] Cicatrisation de la myomectomie
+C] Cicatrice de rupture utérine
+D] Insertion placentaire sur la cicatrice
+E] Cicatrice de césarienne segmentaire de plus de 2 ans
+
+Correction officielle - Décembre 2016 Q12 = A,C,D
+
+# Décembre 2016 Q13 - Mort maternelle
+
+13. La définition de la mortalité maternelle est le décès d'une femme survenu au cours de la grossesse ou dans un délai de 42 jours et en rapport avec :
+
+A] Une cause obstétricale directe
+B] Un accident de la voie publique
+C] Une erreur de prise en charge
+D] Un état de choc causé par une grossesse extra-utérine
+E] Une aggravation d'une cardiopathie
+
+Correction officielle - Décembre 2016 Q13 = A,C,D,E
+
+# Décembre 2016 Q14 - Grossesses prolongées et dépassement de terme
+
+14. Parmi les conséquences du dépassement du terme :
+
+A] La macrosomie
+B] L'hypoxie fœtale
+C] La souffrance fœtale chronique
+D] L'hydramnios
+E] La mort fœtale in utero
+
+Correction officielle - Décembre 2016 Q14 = A,B,C,E
+
+# Décembre 2016 Q15 - Cardiopathies et grossesse
+
+15. Concernant la grossesse chez la cardiaque :
+
+A] Le pronostic dépend du stade de la NYHA de la dyspnée
+B] Toute chirurgie cardiaque est impossible au cours de la grossesse
+C] L'accouchement et la délivrance sont des périodes à haut risque
+D] La césarienne est toujours indiquée
+E] L'interruption de la grossesse est toujours indiquée
+
+Correction officielle - Décembre 2016 Q15 = A,C
+
+# Décembre 2016 Q16 - Cancer du col de l'utérus
+
+16. Concernant le cancer du col utérin :
+
+A] C'est le deuxième cancer de la femme au Maroc
+B] L'adénocarcinome est le plus fréquent
+C] Peut se manifester par des métrorragies provoquées
+D] Le dépistage est impossible
+E] L'agent responsable est le papillomavirus humain
+
+Correction officielle - Décembre 2016 Q16 = A,C,E
+
+# Décembre 2016 Q17 - Cancer du col de l'utérus
+
+17. Le diagnostic de confirmation du cancer du col se fait par :
+
+A] Le frottis cervico-utérin
+B] L'inspection visuelle à l'acide acétique
+C] La recherche du virus HPV
+D] La biopsie du col avec étude anatomopathologique
+E] L'étude anatomo-pathologique d'une pièce de conisation
+
+Correction officielle - Décembre 2016 Q17 = D,E
+
+# Décembre 2016 Q18 - RCIU
+
+18. Le retard de croissance in utero disharmonieux :
+
+A] Est souvent d'origine vasculaire
+B] Est précoce
+C] Toutes les mesures de la biométrie sont atteintes.
+D] Est le plus fréquent
+E] Le pronostic est réservé
+
+Correction officielle - Décembre 2016 Q18 = A,D
+
+# Décembre 2016 Q19 - RCIU
+
+19. Parmi les étiologies du retard de croissance in utero (RCIU) :
+
+A] Les malformations fœtales sont les plus fréquentes
+B] Le RCIU idiopathique constitue 30% des étiologies
+C] La prééclampsie constitue le 1/3 des RCIU
+D] Les infections virales peuvent donner un RCIU
+E] Le tabagisme est un facteur de risque
+
+Correction officielle - Décembre 2016 Q19 = B,C,D,E
+
+# Décembre 2016 Q20 - Tumeurs de l'ovaire
+
+20. Le kyste ovarien organique a :
+
+A] Une paroi fine et régulière
+B] Des cloisons
+C] Un contenu échogène
+D] Un diamètre de moins de 6 cm
+E] Des végétations intrakystiques
+
+Correction officielle - Décembre 2016 Q20 = B,C,E
+
+# Décembre 2016 Q21 - Grossesse extra-utérine (GEU)
+
+21. Les indications du traitement médical de la grossesse extra-utérine sont :
+
+A] Une activité cardiaque embryonnaire positive
+B] Un taux de bêta-HCG à 15 000 UI/L
+C] Un hémopéritoine de moyenne abondance
+D] Un diamètre du sac gestationnel inférieur à 3 cm
+E] Un état hémodynamique stable
+
+Correction officielle - Décembre 2016 Q21 = D,E
+
+# Décembre 2016 Q22 - Fibromes utérins
+
+22. Les indications chirurgicales des fibromes utérins sont :
+
+A] Le fibrome sous-muqueux
+B] Le diamètre du fibrome de 10 cm
+C] Plus de 2 fibromes utérins
+D] L'âge de la femme
+E] La nulliparité
+
+Correction officielle - Décembre 2016 Q22 = A,B
+
+# Décembre 2016 Q23 - Maladie trophoblastique gestationnelle
+
+23. Les complications de la môle hydatiforme sont :
+
+A] L'hyperthyroïdie
+B] Les troubles respiratoires
+C] Les métastases pulmonaires
+D] Les troubles de l'hémostase
+E] Les malformations fœtales
+
+Correction officielle - Décembre 2016 Q23 = A,B,C,D
+
+# Décembre 2016 Q24 - Maladie trophoblastique gestationnelle
+
+24. La surveillance des bêta-HCG après une aspiration d'une môle hydatiforme :
+
+A] Doit se faire sous contraception
+B] Doit être quantitative
+C] Le taux devient négatif avant 12 semaines
+D] Est hebdomadaire jusqu'à la négativation des bêta-HCG
+E] Est semestrielle pendant 2 ans
+
+Correction officielle - Décembre 2016 Q24 = A,B,D
+
+# Décembre 2016 Q25 - Les endométrioses
+
+25. Les signes cliniques faisant évoquer une endométriose externe sont :
+
+A] Des nodules douloureux perçus au niveau du cul-de-sac de Douglas.
+B] Une rétroversion utérine fixée.
+C] Un ovaire augmenté de volume et douloureux
+D] Un utérus augmenté de taille
+E] Une lésion vaginale rougeâtre
+
+Correction officielle - Décembre 2016 Q25 = A,B,C,E
+
+# Décembre 2016 Q26 - Les endométrioses
+
+26. L'examen complémentaire de choix dans le bilan de l'endométriose externe est :
+
+A] L'échographie pelvienne
+B] L'hystérosalpingographie
+C] L'imagerie par résonance magnétique
+D] La tomodensitométrie abdominale
+E] L'hystéroscopie
+
+Correction officielle - Décembre 2016 Q26 = C
+
+# Décembre 2016 Q27 - Les endométrioses
+
+27. Les moyens thérapeutiques de l'endométriose externe sont :
+
+A] Les œstroprogestatifs
+B] Les progestatifs de synthèse
+C] Les analogues LH-RH
+D] Le dispositif intra-utérin à base de cuivre
+E] La cœliochirurgie
+
+Correction officielle - Décembre 2016 Q27 = A,B,C,E
+
+# Décembre 2016 Q28 - Cycle menstruel
+
+28. Les métrorragies du 1er trimestre de grossesse font évoquer :
+
+A] Une grossesse extra-utérine
+B] Une môle hydatiforme
+C] Une rupture utérine
+D] Un avortement
+E] Un cancer du col utérin
+
+Correction officielle - Décembre 2016 Q28 = A,B,D,E
+
+# Décembre 2016 Q29 - Cancer de l'endomètre
+
+29. Les facteurs pronostiques du cancer de l'endomètre sont :
+
+A] L'âge de la patiente
+B] Le grade histo-pronostique
+C] Le stade de la FIGO
+D] La ménopause
+E] L'opérabilité de la patiente
+
+Correction officielle - Décembre 2016 Q29 = A,B,C,E
+
+# Décembre 2016 Q30 - Présentation de siège
+
+30. Les indications de césarienne dans la présentation du siège sont :
+
+A] La déflexion primitive de la tête
+B] Le poids fœtal de plus de 3800 grammes
+C] Le siège décomplété
+D] Le bassin limite
+E] L'âge gestationnel à 39 SA
+
+Correction officielle - Décembre 2016 Q30 = A,B,D
+
+# Décembre 2016 Q31 - Présentations céphaliques défléchies
+
+31. Dans la présentation du front :
+
+A] Le repère est la bouche
+B] L'accouchement par voie vaginale est contre-indiqué
+C] Le diamètre de la présentation est sincipito-mentonnier
+D] Le diamètre de la présentation est de 12,5 cm
+E] Au toucher vaginal on trouve le menton
+
+Correction officielle - Décembre 2016 Q31 = B,C
+
+# Décembre 2016 Q32 - Présentations céphaliques défléchies
+
+32. Dans la présentation de la face :
+
+A] Le repère de la présentation est le menton
+B] La déflexion de la tête est intermédiaire
+C] La césarienne est systématique
+D] Le diamètre de la présentation est le sous-menton-bregmatique
+E] Le diamètre de la présentation mesure 9,5 cm
+
+Correction officielle - Décembre 2016 Q32 = A,D,E
+
+# Décembre 2016 Q33 - HTA gravidique
+
+33. Le HELLP syndrome se définit par :
+
+A] Une cytolyse hépatique
+B] Une thrombopénie
+C] Une hémolyse
+D] Une protéinurie de 24 heures supérieure à 5 g
+E] Des céphalées intenses
+
+Correction officielle - Décembre 2016 Q33 = A,B,C
+
+# Décembre 2016 Q34 - Travail normal
+
+34. Les contractions utérines (CU) :
+
+A] Sont efficaces si elles entraînent un effacement et une dilatation du col.
+B] Sont douloureuses à partir de 25 mmHg.
+C] Pour être efficace il faut avoir 2 CU toutes les 10 minutes.
+D] Sont efficaces si elles entraînent une rupture de la poche des eaux.
+E] Sont efficaces si elles sont perceptibles de façon continue sans intervalle.
+
+Correction officielle - Décembre 2016 Q34 = A,B
+
+# Décembre 2016 Q35 - Travail normal
+
+35. L'étude des CU peut se faire :
+
+A] De façon manuelle par une simple palpation du fond utérin
+B] Facilement par tocographie externe
+C] La tocographie interne est la meilleure méthode pour évaluer l'intensité.
+D] La tocographie externe ne peut être mise en place qu'après rupture de la poche des eaux.
+E] La mise en place de la tocographie interne expose au risque infectieux.
+
+Correction officielle - Décembre 2016 Q35 = B,C,E
+
+# Décembre 2016 Q36 - Les éléments mécaniques de l'accouchement
+
+36. Un bassin permettant d'accepter un accouchement normal :
+
+A] Peut être exploré par une scannopelvimétrie systématiquement pratiquée chez toutes les femmes.
+B] Peut être exploré par le toucher vaginal.
+C] Le bassin est normal si l'indice de Magnin est supérieur à 22 cm
+D] Le bassin est normal si le diamètre promonto-rétro-pubien est inférieur à 8,5 cm.
+E] L'exploration radiologique du bassin doit être systématique
+
+Correction officielle - Décembre 2016 Q36 = B,C
+
+# Décembre 2016 Q37 - Menace d'accouchement prématuré (MAP)
+
+37. Les facteurs de risque de la menace d'accouchement prématurée :
+
+A] Antécédent d'accouchement prématuré.
+B] Grossesses multiples.
+C] Une malformation utérine.
+D] Une anencéphalie.
+E] Un hydramnios
+
+Correction officielle - Décembre 2016 Q37 = A,B,C,E
+
+# Décembre 2016 Q38 - Menace d'accouchement prématuré (MAP)
+
+38. Dans la menace d'accouchement prématurée :
+
+A] L'antibiothérapie est systématique.
+B] La corticothérapie est systématique si l'âge gestationnel est inférieur à 34 SA.
+C] L'échographie endovaginale permet de diminuer les hospitalisations inutiles.
+D] La nifédipine est le traitement tocolytique de choix.
+E] Le traitement étiologique permet de prévenir la récidive.
+
+Correction officielle - Décembre 2016 Q38 = B,C,D,E
+
+# Décembre 2016 Q39 - Rupture prématurée des membranes
+
+39. Concernant la rupture prématurée des membranes :
+
+A] La procidence du cordon est plus fréquente.
+B] La chorioamniotite est une complication redoutable.
+C] La réalisation d'un bilan infectieux n'est pas systématique.
+D] L'extraction fœtale est toujours réalisée par césarienne après 24h de rupture.
+E] L'hospitalisation jusqu'à l'accouchement est obligatoire.
+
+Correction officielle - Décembre 2016 Q39 = A,B,E
+
+# Décembre 2016 Q40 - Infections et grossesse
+
+40. Dans la séroconversion toxoplasmique :
+
+A] Le risque de transmission est maximal en périconceptionnel.
+B] Le traitement prophylactique est systématique.
+C] Le traitement repose sur l'interruption médicale de grossesse.
+D] La transmission materno-fœtale est transplacentaire.
+E] Expose au risque de fœtopathie.
+
+Correction officielle - Décembre 2016 Q40 = D,E
+
+# Décembre 2016 Q41 - Infections et grossesse
+
+41. Dans la grossesse et infection à VIH :
+
+A] La césarienne est systématique
+B] La charge virale ne peut être interprétée
+C] L'allaitement est autorisé.
+D] Le traitement antirétroviral doit être poursuivi pendant la grossesse.
+E] Le traitement antirétroviral du nouveau-né n'est pas systématique
+
+Correction officielle - Décembre 2016 Q41 = D
+
+# Décembre 2016 Q42 - Infections et grossesse
+
+42. Dans l'hépatite virale B et grossesse :
+
+A] La conduite obstétricale dépend de la charge virale.
+B] L'AgHBs permet de faire le dépistage au cours de la grossesse.
+C] L'allaitement maternel est contre-indiqué.
+D] Peut être responsable de malformations létales
+E] Le nouveau-né doit être vacciné dès la naissance.
+
+Correction officielle - Décembre 2016 Q42 = B,E
+
+# Décembre 2016 Q43 - Aménorrhée
+
+43. Parmi les causes des aménorrhées primaires on note :
+
+A] La ménopause précoce
+B] Le syndrome de Turner
+C] Agénésie utéro-vaginale
+D] Les synéchies totales traumatiques
+E] La tuberculose génitale prépubertaire
+
+Correction officielle - Décembre 2016 Q43 = B,C,E
+
+# Décembre 2016 Q44 - Maladies inflammatoires du pelvis
+
+44. Vous êtes amené à voir en urgence une femme de 25 ans qui se plaint depuis plusieurs heures d'une douleur abdominale basse. Elle a 38,5 °C et elle a vomi à deux reprises. À l'examen, son ventre est plat et sans cicatrice : la douleur est au maximum dans la région sus-pubienne avec une légère défense. Au toucher rectal, le cul-de-sac de Douglas est douloureux à droite. Quel(s) diagnostic(s) peut-on évoquer ?
+
+A] Cholécystite aiguë
+B] Salpingite aiguë
+C] Recto-colite hémorragique
+D] Appendicite aiguë
+E] Colique néphrétique droite
+
+Correction officielle - Décembre 2016 Q44 = B,D
+
+# Décembre 2016 Q45 - Contraception
+
+45. Une plaquette œstroprogestative contient 21 pilules identiques associant 30 microgrammes d'éthinylestradiol et un progestatif, il s'agit :
+
+A] D'une minidosée biphasique
+B] D'une pilule triphasique
+C] D'une pilule biphasique
+D] D'une minidosée combinée
+E] D'une séquentielle
+
+Correction officielle - Décembre 2016 Q45 = D
+
+# Décembre 2016 Q46 - Diabète et grossesse
+
+46. Citez les pathologies dont la fréquence est accrue chez les enfants nouveau-nés de mère diabétique :
+
+A] Malformations cardio-vasculaires
+B] Choriorétinite
+C] Acidocétose
+D] Maladie des membranes hyalines
+E] Hypoglycémie
+
+Correction officielle - Décembre 2016 Q46 = A,D,E
+
+# Décembre 2016 Q47 - Aménorrhée
+
+47. L'apparition des règles après l'administration de progestérone, chez une femme aménorrhéique, permet d'affirmer que :
+
+A] Le rétrocontrôle positif de LH aux hormones sexuelles est intact
+B] L'endomètre est atrophique
+C] La FSH est normale
+D] L'imprégnation œstrogénique est présente
+E] Le taux de prolactine est normal
+
+Correction officielle - Décembre 2016 Q47 = D
+
+# Décembre 2016 Q48 - Tumeurs du sein
+
+48. Le type histologique le plus fréquent des cancers mammaires est :
+
+A] Le sarcome
+B] L'adénocarcinome
+C] Le carcinome pavimenteux
+D] Le tératome
+E] L'angiosarcome
+
+Correction officielle - Décembre 2016 Q48 = B
+
+# Décembre 2016 Q49 - Aménorrhée
+
+49. Durant la phase folliculaire :
+
+A] La sécrétion de FSH et d'œstrogènes augmentent.
+B] De multiples follicules antraux commencent à augmenter de taille et à sécréter des œstrogènes.
+C] La concentration plasmatique des œstrogènes commence à s'abaisser.
+D] Un follicule devient dominant et sécrète de très grandes quantités d'œstrogènes
+E] Un follicule devient dominant et sécrète de très grandes quantités de progestérone
+
+Correction officielle - Décembre 2016 Q49 = A,B,D
+
+# Décembre 2016 Q50 - Maladies inflammatoires du pelvis
+
+50. Quel germe est le plus fréquemment responsable de la maladie inflammatoire du pelvis :
+
+A] Staphylocoque
+B] Streptocoque
+C] Chlamydia
+D] Gardnerella
+E] Escherichia coli
+
+Correction officielle - Décembre 2016 Q50 = C

@@ -1,6 +1,6 @@
 Urgence-rea-soins-palliatifs-plastique
 
-total number of question = 750, between Normal 2026 to Rattrapage Juin 2019
+total number of question = 850, between Normal 2026 to Rattrapage Juin 2019
 
 Normal 2026 = 50/50 Questions
 Février 2025 = 50/50 Questions
@@ -17,6 +17,8 @@ Février 2020 = 50/50 Questions
 Septembre 2020 = 50/50 Questions
 Mai 2018 = 50/50 Questions
 Rattrapage Juin 2019 = 50/50 Questions
+Rattrapage Juin 2018 = 50/50 Questions
+Juin 2017 = 50/50 Questions
 
 ---
 
@@ -9066,3 +9068,1215 @@ D] Nécessitent une asepsie rigoureuse
 E] Doivent être protégés par un pansement occlusif asséchant
 
 Correction officielle - Rattrapage Juin 2019 Q50 = A,D,E
+
+---
+
+# Rattrapage Juin 2018 Q1 - Choc cardiogénique
+
+1. La cause la plus fréquente du choc cardiogénique chez l'homme est :
+
+A] L'insuffisance cardiaque
+B] Le syndrome coronarien aigu
+C] Les endocardites
+D] Les cardiomyopathies
+E] L'embolie pulmonaire
+
+Correction officielle - Rattrapage Juin 2018 Q1 = [pending]
+
+# Rattrapage Juin 2018 Q2 - Choc hypovolémique
+
+2. Le traitement d'un choc hémorragique fait appel à :
+
+A] L'adrénaline en bolus
+B] La dobutamine
+C] Le geste d'hémostase
+D] La transfusion sanguine
+E] Le remplissage vasculaire
+
+Correction officielle - Rattrapage Juin 2018 Q2 = [pending]
+
+# Rattrapage Juin 2018 Q3 - Choc septique
+
+3. Le mécanisme physiopathologique essentiel du choc septique est :
+
+A] La perturbation membranaire
+B] La dysfonction plaquettaire
+C] L'atteinte de l'endothélium vasculaire
+D] L'hypovolémie
+E] La fièvre
+
+Correction officielle - Rattrapage Juin 2018 Q3 = [pending]
+Correction probable - Rattrapage Juin 2018 Q3 = C
+
+# Rattrapage Juin 2018 Q4 - Choc anaphylactique
+
+4. Le traitement du choc anaphylactique comprend :
+
+A] La corticothérapie orale
+B] Les antihistaminiques
+C] Le remplissage vasculaire
+D] L'adrénaline
+E] Le salbutamol inhalé
+
+Correction officielle - Rattrapage Juin 2018 Q4 = [pending]
+
+# Rattrapage Juin 2018 Q5 - Choc septique
+
+5. Dans quel type de choc, la distribution d'oxygène est altérée profondément ?
+
+A] Cardiogénique
+B] Toxique
+C] Septique
+D] Anaphylactique
+E] Hypovolémique
+
+Correction officielle - Rattrapage Juin 2018 Q5 = [pending]
+Correction probable - Rattrapage Juin 2018 Q5 = C
+
+# Rattrapage Juin 2018 Q6 - Choc septique
+
+6. La corticothérapie indiquée dans le choc septique est à base de :
+
+A] Prednisone à faible dose
+B] Hydrocortisone
+C] Dexaméthasone
+D] Bétaméthasone
+E] Méthylprednisolone
+
+Correction officielle - Rattrapage Juin 2018 Q6 = [pending]
+Correction probable - Rattrapage Juin 2018 Q6 = B
+
+# Rattrapage Juin 2018 Q7 - Choc septique
+
+7. Le SIRS :
+
+A] Est toujours secondaire à un processus infectieux
+B] Est l'étape initiale des états septiques
+C] Se définit par une fièvre supérieure à 40 °C
+D] Se définit par une thrombopénie sévère
+E] Peut survenir au cours des pancréatites
+
+Correction officielle - Rattrapage Juin 2018 Q7 = [pending]
+
+# Rattrapage Juin 2018 Q8 - États de choc : généralités
+
+8. L'élévation des lactates artériels témoigne de :
+
+A] Alcalose métabolique sévère
+B] La sévérité de l'état de choc
+C] La bonne évolution du patient
+D] Acidose métabolique
+E] La défaillance rénale
+
+Correction officielle - Rattrapage Juin 2018 Q8 = [pending]
+
+# Rattrapage Juin 2018 Q9 - États de choc : généralités
+
+9. L'exploration hémodynamique lors des états de choc fait appel à :
+
+A] Échographie cardiaque
+B] Radiographie du thorax
+C] La mesure du débit cardiaque
+D] Électrocardiogramme
+E] La mesure de la pression artérielle
+
+Correction officielle - Rattrapage Juin 2018 Q9 = [pending]
+Correction probable - Rattrapage Juin 2018 Q9 = A,C
+
+# Rattrapage Juin 2018 Q10 - Choc hypovolémique
+
+10. En cas de choc hémorragique en attendant de débuter une transfusion sanguine démarrez quel médicament en urgence ?
+
+A] Acide tranexamique
+B] Amoxicilline - acide clavulanique
+C] Noradrénaline en perfusion continue
+D] Soluté de bicarbonate
+E] Sérum antitétanique
+
+Correction officielle - Rattrapage Juin 2018 Q10 = [pending]
+
+# Rattrapage Juin 2018 Q11 - Dysnatrémies
+
+11. Quels sont les deux principaux mécanismes de régulation de la balance hydrique ?
+
+A] Le système rénine-angiotensine-aldostérone
+B] L'hormone antidiurétique
+C] La sensation de soif
+D] Les facteurs natriurétiques
+E] Le système minéralocorticoïde
+
+Correction officielle - Rattrapage Juin 2018 Q11 = [pending]
+
+# Rattrapage Juin 2018 Q12 - Dysnatrémies
+
+12. de son diabète. Sa glycémie est de 5 g/L. On vous appelle pour une hyponatrémie (Na+ = 120 mmol/L). Comment peut-on qualifier cette hyponatrémie ?
+
+A] Hypo-osmolaire
+B] Iso-osmolaire
+C] Hyperosmolaire
+D] Fausse hyponatrémie
+E] Pseudohyponatrémie
+
+Correction officielle - Rattrapage Juin 2018 Q12 = [pending]
+
+# Rattrapage Juin 2018 Q13 - Dysnatrémies
+
+13. Quelle est la valeur la plus probable de la natrémie corrigée (la plus proche) ?
+
+A] 112 mmol/L
+B] 122 mmol/L
+C] 132 mmol/L
+D] 145 mmol/L
+E] 150 mmol/L
+
+Correction officielle - Rattrapage Juin 2018 Q13 = [pending]
+
+# Rattrapage Juin 2018 Q14 - Dysnatrémies
+
+14. admission en neurochirurgie pour traumatisme crânien. Sa TDM cérébrale initiale avait montré des foyers de contusions fronto-temporo-pariétaux bilatéraux. Il présente un syndrome polyuro-polydipsique. Son examen clinique est normal. Son ionogramme montre une hypernatrémie à 151 mmol/L. Sa glycémie est de 1,1 g/L. Quelle est la cause la plus probable de ce trouble ? (Une seule réponse)
+
+A] Polyurie osmotique
+B] Sécrétion inappropriée d'arginine vasopressine
+C] Syndrome de perte de sels
+D] Polydipsie primaire
+E] Diabète insipide
+
+Correction officielle - Rattrapage Juin 2018 Q14 = [pending]
+
+# Rattrapage Juin 2018 Q15 - Dysnatrémies
+
+15. Quel est le traitement le plus approprié ? (Une seule réponse)
+
+A] Apport de solutés hypotoniques
+B] Apport de sérum salé 0,9 %
+C] Restriction hydrique
+D] Restriction hydro-sodée
+E] Apport de Desmopressine
+
+Correction officielle - Rattrapage Juin 2018 Q15 = [pending]
+
+# Rattrapage Juin 2018 Q16 - Dyskaliémies
+
+16. Vous prenez en charge un touriste qui présente une diarrhée des voyageurs avec une hypokaliémie à 2,5 mmol/L. Quels sont les signes ECG que peut présenter ce patient ?
+
+A] Onde Delta
+B] Dépression diffuse du segment ST
+C] Ondes T amples et symétriques
+D] Sus-décalage du segment ST en V1, V2 et V3
+E] Onde U
+
+Correction officielle - Rattrapage Juin 2018 Q16 = [pending]
+
+# Rattrapage Juin 2018 Q17 - SDRA
+
+17. respiratoire aigu (SDRA) consécutif à une pneumopathie infectieuse. Parmi les éléments ci-dessous quels sont ceux faisant partie de la physiopathologie du SDRA ?
+
+A] Processus inflammatoire pulmonaire diffus et hétérogène
+B] Augmentation de la pression auriculaire gauche
+C] Destruction des pneumocytes de type I et type II
+D] Possibilité d'évolution vers la fibrose pulmonaire
+E] Possibilité de régénération intégrale du parenchyme pulmonaire
+
+Correction officielle - Rattrapage Juin 2018 Q17 = [pending]
+
+# Rattrapage Juin 2018 Q18 - SDRA
+
+18. Parmi les critères ci-dessous quels sont ceux faisant partie des critères diagnostiques du SDRA ?
+
+A] Début brutal en moins de 48 heures
+B] Hypoxémie avec rapport PaO2 / FiO2 (mmHg) inférieur à 300
+C] Présence d'une étiologie infectieuse
+D] La défaillance respiratoire est expliquée par une insuffisance cardiaque
+E] Opacités bilatérales sur la radiographie thoracique
+
+Correction officielle - Rattrapage Juin 2018 Q18 = [pending]
+
+# Rattrapage Juin 2018 Q19 - SDRA
+
+19. Une gazométrie du sang artériel réalisée chez le patient précédent permet de calculer un rapport PaO2 / FiO2 (mmHg) = 89. Quel est le niveau de sévérité du SDRA ?
+
+A] SDRA mineur
+B] SDRA modéré
+C] SDRA sévère
+D] SDRA suraigu
+E] SDRA mixte
+
+Correction officielle - Rattrapage Juin 2018 Q19 = [pending]
+
+# Rattrapage Juin 2018 Q20 - Insuffisance respiratoire aiguë (détresse respiratoire aiguë)
+
+20. Quels sont les moyens thérapeutiques que vous instaurez chez ce patient ?
+
+A] Ventilation artificielle protectrice
+B] Administration de bêta-2 mimétiques inhalés
+C] Antibiothérapie
+D] Anticoagulation curative
+E] Position de Trendelenburg
+
+Correction officielle - Rattrapage Juin 2018 Q20 = [pending]
+
+# Rattrapage Juin 2018 Q21 - Intoxications aiguës
+
+21. En cas d'intoxication aiguë grave par le paracétamol vue précocement, quelle est l'affirmation vraie ?
+
+A] Les transaminases sont élevées à au moins 20 fois la normale dès l'admission
+B] Un ictère est fréquent dès le premier jour
+C] Une encéphalopathie hépatique est constante
+D] On peut traiter les douleurs épigastriques par des anti-inflammatoires
+E] Il faut administrer le plus tôt possible de la N-acétylcystéine
+
+Correction officielle - Rattrapage Juin 2018 Q21 = [pending]
+
+# Rattrapage Juin 2018 Q22 - Intoxications aiguës
+
+22. Une affirmation parmi les suivantes est vraie. Les intoxications par le monoxyde de carbone (CO) :
+
+A] Ne sont jamais mortelles
+B] Peuvent être négligées chez la femme enceinte
+C] Requièrent comme traitement unique l'arrêt de l'exposition au CO
+D] Ne surviennent qu'au cours des incendies
+E] Sont dues à un gaz inodore, incolore, et insipide
+
+Correction officielle - Rattrapage Juin 2018 Q22 = [pending]
+
+# Rattrapage Juin 2018 Q23 - Envenimation par morsure de serpent
+
+23. La morsure de vipère est caractérisée par (une réponse est vraie) :
+
+A] Le syndrome de loge est rare
+B] Les troubles de la coagulation sont fréquents, peuvent être mis en évidence par le test de coagulation en tube, au lit du malade
+C] Une parésie des muscles respiratoires
+D] Le sérum anti-venin (sérothérapie) est disponible au Maroc, mais très peu efficace
+E] Le traitement fait appel à la dobutamine
+
+Correction officielle - Rattrapage Juin 2018 Q23 = [pending]
+Correction probable - Rattrapage Juin 2018 Q23 = B
+
+# Rattrapage Juin 2018 Q24 - Brûlés graves : prise en charge
+
+24. Enfant de 5 ans, pesant 18 kg, sa surface corporelle est de 0,7 m2. Victime d'une brûlure par le lait chaud estimée à 30 %. Admis au service de réanimation pédiatrique pour prise en charge. Une réponse est vraie :
+
+A] Les volumes à passer sont de 1400 ml de G5 % avec électrolytes + 1050 ml de SS 0,9 % sur les 24 premières heures
+B] Ce patient doit recevoir 1400 ml de SS 0,9 % durant les 8 premières heures et 1400 ml de SS 0,9 % durant les 16 heures restantes
+C] La diurèse ne fait pas partie des éléments de surveillance
+D] Devant la gravité de la brûlure, l'âge et le mécanisme, l'antibiothérapie est obligatoire
+E] Cet enfant peut être pris en charge en ambulatoire
+
+Correction officielle - Rattrapage Juin 2018 Q24 = [pending]
+
+# Rattrapage Juin 2018 Q25 - PEC locale des brûlures à la phase aiguë
+
+25. Au cours de la brûlure cervicale par flamme, choisissez la proposition vraie :
+
+A] La brûlure est rarement associée à une inhalation de fumée
+B] L'œdème cervical asphyxiant est fréquent
+C] La diurèse ne fait pas partie des éléments de surveillance
+D] Le choc du brûlé est un choc hypovolémique avec hémodilution
+E] L'intubation trachéale est rarement nécessaire
+
+Correction officielle - Rattrapage Juin 2018 Q25 = [pending]
+
+# Rattrapage Juin 2018 Q26 - Intoxications aiguës
+
+26. L'intoxication aiguë aux opiacés est responsable (une réponse est vraie) :
+
+A] D'un myosis bilatéral
+B] D'une HTA
+C] D'une tachycardie
+D] D'une polypnée
+E] D'une mydriase bilatérale aréactive
+
+Correction officielle - Rattrapage Juin 2018 Q26 = [pending]
+Correction probable - Rattrapage Juin 2018 Q26 = A
+
+# Rattrapage Juin 2018 Q27 - Intoxications aiguës
+
+27. Au cours des intoxications médicamenteuses volontaires, quelle est l'affirmation vraie ?
+
+A] Le lavage gastrique et l'administration de charbon activé sont systématiques
+B] La principale toxicité du paracétamol est neurologique
+C] La N-acétylcystéine est indiquée dans les intoxications au paracétamol
+D] Le syndrome opiacé est caractérisé par une tachypnée, une tachycardie et une mydriase
+E] Il n'existe pas de contre-indication à l'utilisation du flumazénil (Anexate)
+
+Correction officielle - Rattrapage Juin 2018 Q27 = [pending]
+
+# Rattrapage Juin 2018 Q28 - Intoxications aiguës
+
+28. Face à une intoxication volontaire, la présence d'un coma avec hypertonie et la constatation à l'ECG d'un élargissement des QRS de plus de 120 msec peut être observée au cours d'une intoxication par (une réponse est vraie) :
+
+A] Benzodiazépines
+B] Cocaïne
+C] Paracétamol
+D] Antidépresseurs tricycliques
+E] Opiacés
+
+Correction officielle - Rattrapage Juin 2018 Q28 = [pending]
+Correction probable - Rattrapage Juin 2018 Q28 = D
+
+# Rattrapage Juin 2018 Q29 - Intoxications aiguës
+
+29. Parmi les signes suivants, lequel peut typiquement appartenir au tableau d'intoxication aiguë aux benzodiazépines ?
+
+A] Un coma hypotonique aréflexique
+B] Une mydriase unilatérale aréflexique
+C] Une respiration de Cheyne-Stokes
+D] Une asymétrie de tonus
+E] Un allongement du QT sur l'ECG
+
+Correction officielle - Rattrapage Juin 2018 Q29 = [pending]
+
+# Rattrapage Juin 2018 Q30 - Intoxications aiguës
+
+30. Parmi les toxiques suivants quel est le toxique qui nécessite une hémodialyse ?
+
+A] Paraphénylène diamine
+B] Paracétamol
+C] Digitaline
+D] Antidépresseurs tricycliques
+E] Lithium
+
+Correction officielle - Rattrapage Juin 2018 Q30 = [pending]
+
+# Rattrapage Juin 2018 Q31 - Prise en charge du coma
+
+31. Un homme de 50 ans retrouvé comateux dans sa maison est amené par les pompiers aux urgences. Le patient n'ouvre pas les yeux, fait un mouvement stéréotypé en extension (décérébration) et ne prononce aucun mot à la stimulation douloureuse. Quel est son Glasgow Coma Scale ?
+
+A] 3/15
+B] 4/15
+C] 5/15
+D] 6/15
+E] 7/15
+
+Correction officielle - Rattrapage Juin 2018 Q31 = [pending]
+
+# Rattrapage Juin 2018 Q32 - Prise en charge du coma
+
+32. Quelle est la première action à réaliser chez ce Monsieur ?
+
+A] Faire un prélèvement sanguin
+B] Intubation et ventilation mécanique
+C] Mettre une minerve
+D] Faire une glycémie capillaire
+E] Mettre une voie veineuse centrale
+
+Correction officielle - Rattrapage Juin 2018 Q32 = [pending]
+
+# Rattrapage Juin 2018 Q33 - Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)
+
+33. Après mise en condition, le diagnostic de céto-acidose diabétique est posé. Parmi les propositions de traitement suivantes, laquelle est fausse ?
+
+A] Sérum Salé 0,9 % : un litre en une heure
+B] Insuline rapide analogue sous-cutanée 0,2 UI/kg/2h après vérification d'une kaliémie normale
+C] Insuline rapide analogue intraveineuse 0,1 UI/kg/h après vérification d'une kaliémie normale
+D] Potassium : 2 g/L de sérum perfusé après vérification d'une kaliémie normale
+E] Pas d'insuline si Kaliémie inférieure à 3,5 mmol/L
+
+Correction officielle - Rattrapage Juin 2018 Q33 = [pending]
+
+# Rattrapage Juin 2018 Q34 - Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)
+
+34. Après début du traitement, quelle est l'orientation première la plus appropriée pour ce patient ?
+
+A] Vous réalisez une TDM cérébrale
+B] Vous l'hospitalisez au service d'endocrinologie
+C] Vous l'hospitalisez au service de réanimation
+D] Vous attendez le résultat des troponines pour décider de l'orientation
+E] Vous déclarez la sortie après avis spécialisé et enquête étiologique négative
+
+Correction officielle - Rattrapage Juin 2018 Q34 = [pending]
+
+# Rattrapage Juin 2018 Q35 - Prise en charge d'un traumatisme grave
+
+35. accident de la voie publique. La victime est obnubilée et présente à l'examen un impact thoracique gauche avec sensation de fractures de côtes, un tympanisme à la percussion et un emphysème sous-cutané ; un bassin stable et une fracture fermée déplacée du fémur. Le moniteur montre une FC : 110/min, SpO2 : 98 %, PA : 110/65 mmHg. Quelle est la première action à réaliser ?
+
+A] Titration de morphine jusqu'à EVA inférieure à 4
+B] Pose d'un collier cervical
+C] Réduction de la fracture
+D] Exsufflation au 2ème espace intercostal gauche
+E] Pose d'une ceinture pelvienne
+
+Correction officielle - Rattrapage Juin 2018 Q35 = [pending]
+
+# Rattrapage Juin 2018 Q36 - Prise en charge d'un traumatisme grave
+
+36. Après mise en condition, vous appelez la régulation pour bilan et orientation. Sachant que l'hôpital provincial (bloc opératoire disponible) est à 10 minutes et que le centre hospitalier universitaire (CHU) est à 30 minutes, quelle orientation proposez-vous en priorité ?
+
+A] Vous demandez à transporter le patient vers la salle d'accueil des urgences de l'hôpital provincial
+B] Vous demandez à transporter le patient vers la salle d'accueil des urgences du CHU
+C] Vous demandez à transporter le patient directement au bloc opératoire de l'hôpital provincial
+D] Vous demandez à transporter le patient directement à la radiologie du CHU
+E] Vous demandez à transporter le patient directement au bloc opératoire du CHU
+
+Correction officielle - Rattrapage Juin 2018 Q36 = [pending]
+
+# Rattrapage Juin 2018 Q37 - Prise en charge d'un traumatisme grave
+
+37. Avant de transporter la victime, quelle est la proposition juste concernant l'utilisation de la morphine ?
+
+A] La morphine est contre-indiquée, le patient est obnubilé
+B] Après une titration appropriée, la dose suivante sera administrée à chaque demande de la victime
+C] Vous allez l'administrer par voie veineuse mais diluée : 1 ml = 1 mg
+D] Lors de la titration, vous surveillez la saturation en oxygène en priorité
+E] Vous arrêtez la titration quand l'EVA est inférieure à 5
+
+Correction officielle - Rattrapage Juin 2018 Q37 = [pending]
+
+# Rattrapage Juin 2018 Q38 - Prise en charge de la douleur aiguë
+
+38. Vous recevez en maternité Mme Malika, 24 ans, 1G, 1P. Admise pour accouchement à terme en travail à 3 cm de dilatation. Quelle technique analgésique appropriée lui proposez-vous ?
+
+A] La péridurale
+B] La morphine en titration
+C] Le MEOPA
+D] La péri-rachi analgésie combinée
+E] Aucune, trop tôt !
+
+Correction officielle - Rattrapage Juin 2018 Q38 = [pending]
+
+# Rattrapage Juin 2018 Q39 - Arrêt cardiaque (ACR)
+
+39. Juste après la rupture de la poche des eaux, Malika perd conscience et présente des gasps. Chaque minute de retard des compressions thoraciques réduit les chances de survie de Malika de :
+
+A] 2 à 5 %
+B] 5 à 10 %
+C] 10 à 15 %
+D] 15 à 20 %
+E] 20 à 25 %
+
+Correction officielle - Rattrapage Juin 2018 Q39 = [pending]
+
+# Rattrapage Juin 2018 Q40 - Arrêt cardiaque (ACR)
+
+40. Lors de la réanimation cardio-respiratoire (RCR) de Malika, les actions suivantes sont correctes sauf une, laquelle ?
+
+A] Placer la main plus haut sur le sternum
+B] Récliner à la main l'utérus vers la droite
+C] Enlever le monitorage fœtal pendant la RCR
+D] Mettre les électrodes de défibrillation en antéro-postérieur
+E] Extraire le fœtus si RCR pendant 4 minutes Questions 41 – 48 CHIRURGIE PLASTIQUE CHIRURGIE PLASTIQUE :
+
+Correction officielle - Rattrapage Juin 2018 Q40 = [pending]
+
+# Rattrapage Juin 2018 Q41 - La cicatrisation cutanée
+
+41. La cicatrisation de deuxième intention :
+
+A] Correspond à la suture chirurgicale
+B] Correspond à la suture secondaire
+C] Est indiquée en cas de plaies avec perte de substance importante
+D] Fait appel aux pansements
+E] Passe par trois phases : détersion, bourgeonnement et épithélialisation
+
+Correction officielle - Rattrapage Juin 2018 Q41 = [pending]
+
+# Rattrapage Juin 2018 Q42 - Les pansements
+
+42. Les hydrocolloïdes :
+
+A] Sont des pansements à base d'algues
+B] Transforment les exsudats en gel « Pus-like »
+C] Peuvent être appliqués lors des plaies infectées
+D] Peuvent être gardés jusqu'à une semaine sur la plaie
+E] Sont très utiles en cas de brûlures superficielles
+
+Correction officielle - Rattrapage Juin 2018 Q42 = [pending]
+
+# Rattrapage Juin 2018 Q43 - Les pansements
+
+43. Les alginates :
+
+A] Sont des pansements à base de charbon
+B] Peuvent être appliqués dans toutes les phases de la cicatrisation
+C] Sont indiqués lors des plaies très exsudatives
+D] Peuvent être utilisés sur les plaies infectées
+E] Sont des pansements hémostatiques
+
+Correction officielle - Rattrapage Juin 2018 Q43 = [pending]
+
+# Rattrapage Juin 2018 Q44 - PEC locale des brûlures à la phase aiguë
+
+44. Lors d'une brûlure thermique de troisième degré circulaire de l'avant-bras :
+
+A] Il y a une destruction partielle des couches de la peau
+B] Une cicatrisation spontanée est possible par les annexes épidermiques
+C] La greffe cutanée est toujours indiquée
+D] L'excision-greffe précoce est le meilleur moyen de cicatrisation
+E] Une aponévrotomie doit être réalisée en urgence
+
+Correction officielle - Rattrapage Juin 2018 Q44 = [pending]
+
+# Rattrapage Juin 2018 Q45 - PEC locale des brûlures à la phase aiguë
+
+45. Le score Unité de Brûlure Standard (UBS) :
+
+A] Est intéressant lors des brûlures superficielles
+B] Prend en considération l'âge du patient brûlé
+C] Est la somme de l'âge et la surface corporelle brûlée
+D] Est grave si supérieur à 100
+E] Aucune proposition n'est juste
+
+Correction officielle - Rattrapage Juin 2018 Q45 = [pending]
+
+# Rattrapage Juin 2018 Q46 - PEC locale des brûlures à la phase aiguë
+
+46. Les escarrotomies :
+
+A] Sont indiquées lors des brûlures thermiques profondes circulaires
+B] Consistent à inciser la peau, le fascia superficiel et l'aponévrose profonde
+C] Doivent être toujours réalisées sous anesthésie générale
+D] Nécessitent une asepsie rigoureuse
+E] Doivent être protégées par un pansement occlusif asséchant
+
+Correction officielle - Rattrapage Juin 2018 Q46 = [pending]
+Correction probable - Rattrapage Juin 2018 Q46 = A,D,E
+
+# Rattrapage Juin 2018 Q47 - La cicatrisation cutanée
+
+47. Quelle est (ou quelles sont) la (ou les) proposition(s) juste(s) parmi les suivantes ?
+
+A] Un lambeau est un transfert tissulaire qui garde son pédicule vasculaire
+B] Une greffe cutanée est un transfert tissulaire sans pédicule vasculaire propre
+C] Le diabète retarde la cicatrisation cutanée
+D] La corticothérapie accélère la cicatrisation cutanée
+E] L'antibiothérapie locale favorise le processus de cicatrisation
+
+Correction officielle - Rattrapage Juin 2018 Q47 = [pending]
+
+# Rattrapage Juin 2018 Q48 - La cicatrisation cutanée
+
+48. Parmi les facteurs intrinsèques retardant la cicatrisation on note :
+
+A] Les anomalies constitutionnelles du tissu conjonctif
+B] L'insuffisance veineuse
+C] L'utilisation d'antiseptiques
+D] Le jeune âge
+E] La dégénérescence maligne
+
+Correction officielle - Rattrapage Juin 2018 Q48 = [pending]
+
+# Rattrapage Juin 2018 Q49 - Asthme aigu grave
+
+49. Le diagnostic de l'AAG :
+
+A] Se fait par le dosage d'histamine
+B] Est purement paraclinique
+C] Est purement clinique
+D] Doit se faire sans délai
+E] Peut se faire par mesure de la capnie
+
+Correction officielle - Rattrapage Juin 2018 Q49 = [pending]
+
+# Rattrapage Juin 2018 Q50 - Asthme aigu grave
+
+50. Lors d'un AAG, on parle d'amélioration du patient lorsque :
+
+A] Le DEP diminue
+B] La saturation augmente
+C] La fréquence cardiaque augmente
+D] Le patient vous annonce qu'il se sent mieux
+E] La position assise est bien tolérée
+
+Correction officielle - Rattrapage Juin 2018 Q50 = [pending]
+
+---
+
+# Juin 2017 Q1 - États de choc : généralités
+
+1. Le taux de lactates artériels lors d'un état de choc renseigne sur :
+
+A] La cause du choc
+B] Le degré d'alcalose
+C] Le degré d'acidose
+D] La sévérité du choc
+E] Le pronostic du choc
+
+Correction officielle - Juin 2017 Q1 = C,D,E
+
+# Juin 2017 Q2 - États de choc : généralités
+
+2. L'exploration hémodynamique au cours d'un état de choc permet de :
+
+A] Différencier entre choc hypovolémique et choc cardiogénique
+B] Différencier entre choc hypovolémique et choc hémorragique
+C] Différencier entre choc septique et choc allergique
+D] Différencier entre choc septique et choc hypovolémique
+E] Différencier entre choc cardiogénique et insuffisance cardiaque
+
+Correction officielle - Juin 2017 Q2 = A
+
+# Juin 2017 Q3 - États de choc : généralités
+
+3. L'exploration hémodynamique dans les états de choc comprend :
+
+A] ECG
+B] Échographie cardiaque trans-œsophagienne
+C] Rx pulmonaire
+D] Mesure du débit cardiaque
+E] Gazométrie artérielle
+
+Correction officielle - Juin 2017 Q3 = B,D
+
+# Juin 2017 Q4 - États de choc : généralités
+
+4. La définition d'un état de choc est d'ordre :
+
+A] Clinique
+B] Sémiologique
+C] Métabolique
+D] Radiologique
+E] Épidémiologique
+
+Correction officielle - Juin 2017 Q4 = A,C
+
+# Juin 2017 Q5 - Choc septique
+
+5. La corticothérapie dans le choc septique repose sur :
+
+A] La prednisone
+B] Hydrocortisone
+C] Dexaméthasone
+D] Bétaméthasone
+E] Méthylprednisolone
+
+Correction officielle - Juin 2017 Q5 = B
+
+# Juin 2017 Q6 - SDRA
+
+6. Parmi les étiologies du SDRA, on retrouve :
+
+A] Les brûlures graves
+B] Les thrombophlébites
+C] Les infections pulmonaires
+D] La cirrhose décompensée
+E] La pancréatite aiguë
+
+Correction officielle - Juin 2017 Q6 = A,C,E
+
+# Juin 2017 Q7 - SDRA
+
+7. La difficulté du traitement du SDRA s'explique par :
+
+A] L'hétérogénéité des lésions pulmonaires
+B] L'homogénéité des lésions pulmonaires
+C] L'atteinte pleurale associée
+D] Le risque de barotraumatisme
+E] La thrombopénie toujours associée
+
+Correction officielle - Juin 2017 Q7 = A,D
+
+# Juin 2017 Q8 - SDRA
+
+8. La ventilation au cours du SDRA est :
+
+A] Systématique
+B] Se fait toujours à l'oxygène pur
+C] Anodine
+D] Dirigée contre l'atteinte alvéolaire
+E] Se fait à pression expiratoire positive
+
+Correction officielle - Juin 2017 Q8 = A,D,E
+
+# Juin 2017 Q9 - SDRA
+
+9. Le traitement du SDRA repose toujours sur :
+
+A] Antibiothérapie
+B] Ventilation artificielle
+C] Les diurétiques
+D] Les cathécholamines
+E] Les bronchodilatateurs en nébulisation
+
+Correction officielle - Juin 2017 Q9 = B
+
+# Juin 2017 Q10 - Asthme aigu grave
+
+10. Au cours de l'asthme aigu grave (AAG), l'hospitalisation en réanimation est justifiée devant :
+
+A] Des râles sibilants bilatéraux
+B] L'échec de la nébulisation de bronchodilatateurs
+C] Fréquence cardiaque à 110/min
+D] DEP effondré à 100 ml/min
+E] Des expectorations purulentes
+
+Correction officielle - Juin 2017 Q10 = B,D
+
+# Juin 2017 Q11 - Asthme aigu grave
+
+11. Lors d'un AAG, on parle d'amélioration du patient lorsque :
+
+A] Le DEP diminue
+B] La saturation augmente
+C] La toux diminue
+D] La position assise est bien tolérée
+E] Le patient vous répond qu'il se sent mieux
+
+Correction officielle - Juin 2017 Q11 = B,D,E
+
+# Juin 2017 Q12 - Asthme aigu grave
+
+12. Le traitement de l'AAG repose sur :
+
+A] Une cascade thérapeutique
+B] Oxygène à très faible débit
+C] Salbutamol en nébulisation
+D] Les macrolides injectables
+E] Corticothérapie intraveineuse
+
+Correction officielle - Juin 2017 Q12 = A,C,E
+
+# Juin 2017 Q13 - Dyskaliémies
+
+13. Les transferts de potassium sont régulés par :
+
+A] État acidobasique
+B] Insuline
+C] Catécholamines
+D] ADH
+E] Aldostérone
+
+Correction officielle - Juin 2017 Q13 = A,B,C,E
+
+# Juin 2017 Q14 - Dyskaliémies
+
+14. Le potassium :
+
+A] Est présent dans plusieurs aliments
+B] A une concentration plasmatique normale entre 2,5 et 5 mmol/L
+C] Est principalement excrété par le tube digestif
+D] Est très abondant dans le compartiment extracellulaire
+E] Est très abondant dans le compartiment intracellulaire
+
+Correction officielle - Juin 2017 Q14 = A,E
+
+# Juin 2017 Q15 - Traumatismes crâniens graves (phase précoce)
+
+15. La prise en charge du traumatisme crânien grave à la phase initiale :
+
+A] Débute en préhospitalier
+B] Doit être précoce et discontinue
+C] Repose sur la ventilation artificielle et la sédation adaptée
+D] Nécessite l'administration de corticoïdes
+E] Nécessite l'administration de diurétiques
+
+Correction officielle - Juin 2017 Q15 = A,C
+
+# Juin 2017 Q16 - Traumatismes crâniens graves (phase précoce)
+
+16. Au cours de la phase initiale du traumatisme crânien grave :
+
+A] La détresse circulatoire doit être corrigée d'emblée
+B] L'objectif tensionnel est : PAS à 100 mmHg et PAM à 50 mmHg
+C] L'objectif tensionnel est : PAS à 120 mmHg et PAM à 90 mmHg
+D] Le sérum glucosé doit être utilisé systématiquement
+E] L'antibiothérapie doit être systématique
+
+Correction officielle - Juin 2017 Q16 = A,C
+
+# Juin 2017 Q17 - Asthme aigu grave
+
+17. Les signes d'alarme précédant l'arrêt cardiaque au cours de l'AAG :
+
+A] Collapsus
+B] Silence auscultatoire
+C] Hypocapnie
+D] DEP inférieur à 150 L/min
+E] Polypnée supérieure à 30 cycles/min
+
+Correction officielle - Juin 2017 Q17 = A,B
+
+# Juin 2017 Q18 - Asthme aigu grave
+
+18. Le traitement de l'AAG repose sur :
+
+A] Oxygénothérapie à débit supérieur à 5 L/min
+B] Salbutamol en IV d'emblée
+C] Salbutamol en nébulisation à dose de 5 mg en 15 à 20 min à la première heure
+D] Le sulfate d'ipratropium inhalé
+E] La ventilation artificielle d'emblée
+
+Correction officielle - Juin 2017 Q18 = A,C,D
+
+# Juin 2017 Q19 - Asthme aigu grave
+
+19. Les signes de gravité définissant l'AAG :
+
+A] Mise en jeu aux deux temps respiratoires des muscles SCM
+B] Pouls paradoxal supérieur à 15 mmHg
+C] Troubles psychiques
+D] Bradycardie sinusale supérieure à 120 bat/min
+E] DEP inférieur à 150 L/min
+
+Correction officielle - Juin 2017 Q19 = A,B,C,E
+
+# Juin 2017 Q20 - Dysnatrémies
+
+20. Les dysnatrémies :
+
+A] Sont un désordre métabolique rare
+B] Témoignent d'un trouble de l'homéostasie hydrosodée
+C] Constituent un facteur pronostique
+D] Nécessitent une correction adaptée
+E] Leur mécanisme doit être soigneusement analysé
+
+Correction officielle - Juin 2017 Q20 = B,C,D,E
+
+# Juin 2017 Q21 - Dysnatrémies
+
+21. L'hypernatrémie :
+
+A] Témoigne d'une déshydratation extracellulaire
+B] Survient souvent chez les patients à terrains particuliers
+C] Correspond à une natrémie inférieure à 145 mmol/L
+D] Son diagnostic est à la fois clinique et biologique
+E] Osmolarité plasmatique supérieure à 300 mosm/L
+
+Correction officielle - Juin 2017 Q21 = B,D
+
+# Juin 2017 Q22 - Dysnatrémies
+
+22. L'hyponatrémie :
+
+A] Est fréquente en pratique clinique
+B] Souvent grave et symptomatique
+C] Natrémie inférieure à 145 mmol/L
+D] Son diagnostic est clinique
+E] Peut être dangereuse
+
+Correction officielle - Juin 2017 Q22 = A,E
+
+# Juin 2017 Q23 - PEC d'un patient en état de mort encéphalique
+
+23. La définition du coma associe :
+
+A] Une altération de la vigilance
+B] Une somnolence réversible
+C] Une abolition de la conscience
+D] Une connaissance de soi-même et de l'environnement
+E] Une présence du langage
+
+Correction officielle - Juin 2017 Q23 = A,C
+
+# Juin 2017 Q24 - Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)
+
+24. Parmi les circonstances de survenue d'une cétoacidose diabétique, on retrouve :
+
+A] Un surdosage en insuline
+B] Une infection urinaire
+C] Un syndrome coronarien aigu
+D] Un jeûne prolongé
+E] Un accident vasculaire cérébral
+
+Correction officielle - Juin 2017 Q24 = B,C,E
+
+# Juin 2017 Q25 - Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)
+
+25. Une cétoacidose diabétique se manifeste par :
+
+A] Une installation volontiers brutale
+B] Une polypnée ample et profonde
+C] Une haleine avec une odeur de pomme pourrie
+D] Un coma agité
+E] Des vomissements fréquents
+
+Correction officielle - Juin 2017 Q25 = B,C,E
+
+# Juin 2017 Q26 - Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)
+
+26. Le traitement d'une cétoacidose diabétique repose sur :
+
+A] L'insulinothérapie par bolus itératifs dès la pose du diagnostic
+B] Une perfusion de 4 à 7 litres par jour
+C] Un apport systématique du potassium quelle que soit la valeur de la kaliémie
+D] Pas d'insulinothérapie si kaliémie inférieure à 3,5 mmol/L
+E] Le potassium à la seringue électrique après avoir vérifié la diurèse et l'absence d'insuffisance rénale sévère Questions 27 – 30 DOULEURS & SOINS PALLIATIFS DOULEURS ET SOINS PALLIATIFS :
+
+Correction officielle - Juin 2017 Q26 = B,D,E
+
+# Juin 2017 Q27 - Douleur : physiopathologie et évaluation
+
+27. Quelle est parmi ces propositions, la définition de l'hyperalgésie ?
+
+A] Un stimulus dont l'intensité entraîne des réactions de défense visant à sauvegarder l'intégrité de l'organisme
+B] Une expérience sensorielle et émotionnelle désagréable, associée à une lésion tissulaire réelle ou potentielle ou décrite en des termes évoquant une telle lésion
+C] Une douleur chronique secondaire à des lésions nerveuses
+D] Une douleur provoquée par un stimulus non douloureux
+E] Une réponse exagérée à une stimulation douloureuse
+
+Correction officielle - Juin 2017 Q27 = E
+
+# Juin 2017 Q28 - Prise en charge de la douleur aiguë
+
+28. Toutes les affirmations suivantes concernant la douleur aiguë sont vraies sauf une, laquelle ?
+
+A] Elle est utile et protectrice
+B] Son installation est récente
+C] Son mécanisme est unifactoriel
+D] Elle est volontiers associée à une dépression
+E] L'objectif de son traitement est curatif
+
+Correction officielle - Juin 2017 Q28 = D
+
+# Juin 2017 Q29 - Douleur : physiopathologie et évaluation
+
+29. Toutes les affirmations suivantes sont vraies sauf une, laquelle ?
+
+A] Il faut traiter toute douleur en urgence
+B] Le traitement rapide d'une douleur aux urgences peut masquer un diagnostic ou une complication
+C] Il faut prévenir et traiter les douleurs induites par les soins
+D] Il faut évaluer l'intensité de la douleur en urgence
+E] La prescription précoce de morphiniques ne perturbe ni le diagnostic final, ni le pronostic des patients
+
+Correction officielle - Juin 2017 Q29 = B
+
+# Juin 2017 Q30 - Douleur : physiopathologie et évaluation
+
+30. Quelles sont parmi les propositions suivantes, les critères d'arrêt d'une titration de morphine chez un adulte traumatisé grave ?
+
+A] Une EVA ou EN inférieure à 3
+B] Une somnolence excessive
+C] Une FR inférieure à 10/min
+D] Une SpO2 inférieure à 94 %
+E] Une fracture de plus de 3 côtes Questions 31 – 45 URGENCES-RÉANIMATION URGENCES-RÉANIMATION :
+
+Correction officielle - Juin 2017 Q30 = A,B,C,D
+
+# Juin 2017 Q31 - Prise en charge d'un traumatisme grave
+
+31. Les critères de gravité de Vittel pour le triage des patients traumatisés tiennent compte des éléments suivants, sauf un, lequel ?
+
+A] Les éléments de haute cinétique et de violence du traumatisme
+B] Le type de lésions anatomiques cliniquement décelables
+C] Le type de véhicule incriminé
+D] La réanimation préhospitalière entamée
+E] Le terrain de la victime
+
+Correction officielle - Juin 2017 Q31 = C
+
+# Juin 2017 Q32 - Prise en charge d'un traumatisme grave
+
+32. Les 4 étapes de la prise en charge préhospitalière du traumatisé grave sont :
+
+A] Reconnaître et traiter les détresses vitales
+B] Examen clinique et gestes d'hémostase rapide
+C] L'échographie F.A.S.T
+D] Bilan et orientation vers l'hôpital le plus adapté
+E] Transport médicalisé et continuité des soins pendant le transport
+
+Correction officielle - Juin 2017 Q32 = A,B,D,E
+
+# Juin 2017 Q33 - Intoxications aiguës
+
+33. En cas d'intoxication aiguë grave par le paracétamol vue précocement, quelle est l'affirmation vraie ?
+
+A] Les transaminases sont élevées à au moins 20 fois la normale dès l'admission
+B] Un ictère est fréquent dès le premier jour
+C] Une encéphalopathie hépatique est constante
+D] Une dépression respiratoire est constante
+E] Il faut administrer le plus tôt possible de la N-acétylcystéine
+
+Correction officielle - Juin 2017 Q33 = E
+
+# Juin 2017 Q34 - Intoxications aiguës
+
+34. Face à une intoxication volontaire, la présence d'un coma avec hypertonie et la constatation à l'ECG d'un élargissement des QRS de plus de 120 msec peut être observée au cours d'une intoxication par :
+
+A] Barbituriques
+B] Benzodiazépines
+C] Antidépresseurs tricycliques
+D] Opiacés
+E] Paracétamol
+
+Correction officielle - Juin 2017 Q34 = C
+
+# Juin 2017 Q35 - Intoxications aiguës
+
+35. Parmi les signes suivants, lequel peut typiquement appartenir au tableau d'intoxication aiguë aux benzodiazépines ?
+
+A] Un coma hypotonique calme
+B] Une mydriase unilatérale aréflexique
+C] Une respiration de type acidosique
+D] Une hypertonie axiale
+E] Un allongement du QT sur l'ECG
+
+Correction officielle - Juin 2017 Q35 = A
+
+# Juin 2017 Q36 - Intoxications aiguës
+
+36. Concernant l'intoxication au monoxyde de carbone (CO), quelle est la réponse exacte ?
+
+A] Une hospitalisation en urgence est nécessaire
+B] Au cours d'une grossesse, le fœtus est protégé par la barrière placentaire
+C] En cas de céphalées, un traitement ambulatoire est suffisant
+D] L'oxygénothérapie n'est pas indiquée en cas de récupération neurologique complète après une perte de connaissance initiale
+E] Un taux de carboxyhémoglobine inférieur à 30 % contre-indique l'oxygénothérapie
+
+Correction officielle - Juin 2017 Q36 = A
+
+# Juin 2017 Q37 - Intoxications aiguës
+
+37. Quel est l'antidote d'une intoxication par la morphine ?
+
+A] La naloxone
+B] Le flumazénil
+C] Le N-acétylcystéine
+D] La vitamine K
+E] L'atropine
+
+Correction officielle - Juin 2017 Q37 = A
+
+# Juin 2017 Q38 - Intoxications aiguës
+
+38. Le lavage gastrique est réalisé (trois propositions vraies) :
+
+A] Avec une sonde de gros calibre
+B] Avec de l'eau salée
+C] Chez un patient intubé s'il est comateux
+D] Chez un patient couché sur le dos
+E] Lors de l'ingestion de produits caustiques
+
+Correction officielle - Juin 2017 Q38 = A,B,C
+
+# Juin 2017 Q39 - Envenimation par morsure de serpent
+
+39. La morsure de cobra est caractérisée par :
+
+A] Une douleur importante
+B] Une parésie des muscles respiratoires
+C] Une thrombopénie
+D] Des troubles majeurs d'hémostase
+E] Le sérum anti-venin (sérothérapie) est non efficace
+
+Correction officielle - Juin 2017 Q39 = B
+
+# Juin 2017 Q40 - Envenimation par piqûre de scorpion
+
+40. La piqûre de scorpion est caractérisée par (trois propositions vraies) :
+
+A] Une mortalité plus élevée chez l'enfant
+B] Un choc hypovolémique
+C] Un choc cardiogénique
+D] Son traitement fait appel principalement à la dobutamine
+E] Son traitement fait appel principalement à la dopamine
+
+Correction officielle - Juin 2017 Q40 = A,C,D
+
+# Juin 2017 Q41 - Brûlés graves : prise en charge
+
+41. Patient de 35 ans, pesant 60 kg. Victime d'une brûlure par flamme estimée à 40 % :
+
+A] Ce patient doit recevoir 1600 ml d'albumine en préhospitalier à la 1ère heure
+B] Ce patient doit recevoir 500 ml de SS 0,9 % en préhospitalier à la 1ère heure
+C] Ce patient doit recevoir 4800 ml de SS 0,9 % durant les 8 premières heures et 4800 ml de SS 0,9 % durant les 16 heures restantes
+D] La diurèse ne fait pas partie des éléments de surveillance
+E] Devant la gravité de la brûlure et le mécanisme, l'antibiothérapie est obligatoire
+
+Correction officielle - Juin 2017 Q41 = C
+
+# Juin 2017 Q42 - Brûlés graves : prise en charge
+
+42. Quelle est la proposition exacte concernant un grand brûlé ?
+
+A] Le choc hypovolémique des premières 24h est un choc hypovolémique avec hémodilution secondaire à la fuite protéique
+B] Le choc hypovolémique des premières 24h est un choc hypovolémique avec hémoconcentration
+C] Le remplissage fait appel essentiellement au sérum glucosé durant les premières 8 heures
+D] L'évaluation de la surface brûlée à l'extérieur de l'hôpital fait appel au tableau de Lund et Browder
+E] Les brûlures de 20 % chez un enfant sont à traiter en ambulatoire
+
+Correction officielle - Juin 2017 Q42 = B
+
+# Juin 2017 Q43 - PEC locale des brûlures à la phase aiguë
+
+43. flammes de butane dans un milieu clos. Localement, il présente des brûlures au deuxième degré profond intéressant 30 % de la surface corporelle totale. Concernant la surface brûlée du patient :
+
+A] Est calculée par la règle de Wallace
+B] Est calculée par la formule de Carvajal
+C] Peut être estimée en utilisant la paume de la main du patient
+D] Est précisée par la table de Lund et Browder
+E] Est calculée par la formule d'Evans
+
+Correction officielle - Juin 2017 Q43 = C,D
+
+# Juin 2017 Q44 - PEC locale des brûlures à la phase aiguë
+
+44. Les signes en faveur d'inhalation de fumée sont :
+
+A] Une diminution de l'ampliation thoracique
+B] De la suie dans les expectorations
+C] Un œdème de la face
+D] Une érosion de la muqueuse bronchique
+E] Une raucité de la voix
+
+Correction officielle - Juin 2017 Q44 = B,D,E
+
+# Juin 2017 Q45 - PEC locale des brûlures à la phase aiguë
+
+45. À propos du remplissage hydroélectrolytique du patient :
+
+A] La quantité à perfuser est calculée par la formule d'Evans
+B] La quantité à perfuser est de 1645 ml/24 heures
+C] La quantité à perfuser est de 1845 ml/24 heures
+D] La quantité à perfuser est de 822 ml les premières huit heures
+E] Elle ne peut se faire que par des solutés hypertoniques Questions 46 – 50 CHIRURGIE PLASTIQUE CHIRURGIE PLASTIQUE :
+
+Correction officielle - Juin 2017 Q45 = B,D
+
+# Juin 2017 Q46 - La cicatrisation cutanée
+
+46. La cicatrisation de deuxième intention :
+
+A] Correspond à la suture chirurgicale
+B] Correspond à la maturation cicatricielle
+C] Est indiquée en cas de plaies avec perte de substance importante
+D] Est indiquée en cas de plaie linéaire avec berges non contuses
+E] Passe par trois phases : détersion, bourgeonnement et épithélialisation
+
+Correction officielle - Juin 2017 Q46 = C,E
+
+# Juin 2017 Q47 - La cicatrisation cutanée
+
+47. Les cicatrices chéloïdes :
+
+A] Sont des tumeurs fibreuses
+B] Traduisent une activité fibroblastique excessive
+C] Peuvent régresser spontanément
+D] Sont favorisées par l'âge et l'ethnie
+E] L'exérèse chirurgicale totale est le traitement de référence
+
+Correction officielle - Juin 2017 Q47 = A,B,C,D
+
+# Juin 2017 Q48 - Les pansements
+
+48. Les alginates :
+
+A] Sont des pansements à base de charbon
+B] Peuvent être appliqués dans toutes les phases de la cicatrisation
+C] Sont indiqués lors des plaies très exsudatives
+D] Peuvent être utilisés sur les plaies infectées
+E] Sont des pansements hémostatiques
+
+Correction officielle - Juin 2017 Q48 = C,D,E
+
+# Juin 2017 Q49 - Les pansements
+
+49. Les tulles gras de nouvelle génération :
+
+A] Sont des pansements pro-inflammatoires
+B] Peuvent être appliqués dans toutes les phases de la cicatrisation
+C] Ont un pouvoir absorbant supérieur aux tulles gras traditionnels
+D] Nécessitent un pansement secondaire de protection
+E] Peuvent être imprégnés d'antibiotiques ou de corticoïdes
+
+Correction officielle - Juin 2017 Q49 = A,B,C,D,E
+
+# Juin 2017 Q50 - Les pansements
+
+50. Les hydrocolloïdes :
+
+A] Sont des pansements à base de vaseline
+B] Transforment les exsudats en gel « Pus-like »
+C] Sont indiqués lors des plaies infectées
+D] Peuvent être gardés jusqu'à une semaine sur la plaie
+E] Sont très utiles en cas de bourgeon hypertrophique
+
+Correction officielle - Juin 2017 Q50 = B,D
