@@ -4989,8 +4989,8 @@
       <div class="container dl-page">
         <div class="hero dl-hero">
           <h1>🗂️ Data — liens utiles</h1>
-          <p>Ressources externes utiles pour réviser : archives de cours, fiches
-             S-ECN, chaînes YouTube et pages de liens des promos. ${total} lien${total > 1 ? 's' : ''}
+          <p>Ressources externes utiles pour réviser : archives de cours, applications
+             hors ligne (PC &amp; Android), fiches S-ECN, chaînes YouTube et pages de liens des promos. ${total} lien${total > 1 ? 's' : ''}
              — tous s'ouvrent dans un nouvel onglet.</p>
         </div>
         ${LINK_GROUPS.map(renderGroup).join('')}
