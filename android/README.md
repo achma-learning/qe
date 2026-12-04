@@ -76,8 +76,10 @@ change, refresh the assets before building:
 
 ```sh
 cp index.html report.html high-yield.html curriculum.html playlist-fmpm.html \
-   data.html planner.html manifest.webmanifest icon.svg \
+   data.html planner.html validation.html manifest.webmanifest icon.svg \
    android/app/src/main/assets/
+mkdir -p android/app/src/main/assets/docs/validation
+cp docs/validation/*.pdf android/app/src/main/assets/docs/validation/
 cp -r assets/app.js assets/modules.js assets/style.css android/app/src/main/assets/assets/
 cp data/_counts.js data/_topics.js data/_lessons.js data/*.data.js android/app/src/main/assets/data/
 cp "data/liste cours/_curriculum.js" "android/app/src/main/assets/data/liste cours/"

@@ -30,7 +30,7 @@ import java.nio.charset.StandardCharsets;
 /**
  * The whole app is the static site from the repo root (index.html and its
  * sibling pages: report.html, high-yield.html, curriculum.html,
- * playlist-fmpm.html, data.html, planner.html, and the per-module viewers
+ * playlist-fmpm.html, data.html, planner.html, validation.html, and the per-module viewers
  * under modules/). This activity is a thin WebView shell around it — no
  * network, no server, no separate native UI to keep in sync with the site.
  * Every page already works from file:// (see CONTEXT.md), so nothing in the
@@ -93,6 +93,24 @@ public class MainActivity extends AppCompatActivity {
         public void setVolumeNav(boolean on) {
             volumeNav = on;
             prefs.edit().putBoolean(PREF_VOLUME_NAV, on).apply();
+        }
+
+        /**
+         * "Partager" on a bundled document (validation.html): the WebView has
+         * no Web Share API, so the page hands us the file's URL path
+         * ("/android_asset/docs/validation/x.pdf") and we open the system
+         * share sheet with the file itself attached.
+         */
+        @JavascriptInterface
+        public void shareAsset(final String urlPath, final String title) {
+            final String assetPath = AssetDocs.assetPathFromUrlPath(urlPath);
+            runOnUiThread(new Runnable() {
+                @Override
+                public void run() {
+                    if (assetPath == null) toast("Fichier introuvable dans l'application");
+                    else shareAssetFile(assetPath, title);
+                }
+            });
         }
     }
 
@@ -276,6 +294,38 @@ public class MainActivity extends AppCompatActivity {
                             startActivity(open);
                         } catch (ActivityNotFoundException e) {
                             toast("Aucune application installée pour ouvrir ce type de fichier");
+                        }
+                    }
+                });
+            }
+        }).start();
+    }
+
+    private void shareAssetFile(final String assetPath, final String title) {
+        new Thread(new Runnable() {
+            @Override
+            public void run() {
+                final File ready = copyAssetToCache(assetPath);
+                runOnUiThread(new Runnable() {
+                    @Override
+                    public void run() {
+                        if (ready == null) {
+                            toast("Fichier introuvable dans l'application");
+                            return;
+                        }
+                        Uri shared = FileProvider.getUriForFile(
+                                MainActivity.this, getPackageName() + ".fileprovider", ready);
+                        String subject = title == null || title.isEmpty() ? ready.getName() : title;
+                        Intent send = new Intent(Intent.ACTION_SEND)
+                                .setType(AssetDocs.mimeFor(assetPath))
+                                .putExtra(Intent.EXTRA_STREAM, shared)
+                                .putExtra(Intent.EXTRA_SUBJECT, subject)
+                                .putExtra(Intent.EXTRA_TITLE, subject)
+                                .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+                        try {
+                            startActivity(Intent.createChooser(send, "Partager « " + subject + " »"));
+                        } catch (ActivityNotFoundException e) {
+                            toast("Aucune application pour partager ce fichier");
                         }
                     }
                 });

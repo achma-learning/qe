@@ -1,17 +1,16 @@
 // Auto-generated module manifest. Kept in JS so all pages can use it.
 // `cur` = this module's name in the FMPM curriculum (data/liste cours/<sem> liste cours.txt);
 // tools/build-lessons.js uses it to map each question's topic onto a curriculum lesson.
-// `exam` (optional) = this module's own correction rules in exam mode, replacing
-// the default "≥ 10/20 on the barème" verdict:
-//   { val, comp }                     → one rule for the whole paper
-//   { subs: [{ name, groups, val, comp }] } → one rule per sous-module; `groups` are
-//     sous-module names from the curriculum, and each question goes to its sous-module
-//     through its classified cours (data/_lessons.js).
-// `val` / `comp` are the share of fully correct answers needed to validate /
-// compensate, written as the official fraction (13/25 = 13 of 25). They scale with
-// the questions actually in the paper, rounded up: 13/25 of 25 → 13, of 24 → 13.
-// Verdict: validé if every part reaches `val`; compensable if every part reaches
-// `comp`; otherwise non validé.
+// `exam` (optional) = how the paper splits into "éléments de module" for the exam-mode
+// verdict (FMPM rules, see validation.html): { subs: [{ name, groups }] }. `groups` are
+// sous-module names from the curriculum; each question goes to its element through its
+// classified cours (data/_lessons.js). Each element needs ≥ 7/20 (never compensated) and
+// counts for its validation at ≥ 10/20; thresholds scale with its questions in that paper,
+// rounded up (25 Q → 13 / 9, 40 → 20 / 14, 10 → 5 / 4). Optional `val` / `comp` per element
+// override the 10/20 and 7/20 shares. Without `subs` the paper is one element graded on
+// the official barème (50 Q: validation 30, compensation 22). `nq` (number or [min, max])
+// = the usual number of questions of the paper / element — display only (validation.html,
+// exam picker); the verdict always counts the questions actually in the paper.
 window.QE_MODULES = [
   { sem: "s5",  slug: "s5-anatomie-pathologique",          name: "Anatomie Pathologique",              file: "data/s5/Anatomie Pathologique.txt", cur: "Anatomie pathologique" },
   { sem: "s5",  slug: "s5-parasito-maladie-infectieuse",   name: "Parasito - Maladie Infectieuse",     file: "data/s5/Parasito - Maladie Infectieuse.txt", cur: "Parasitologie - Mycologie - Maladies infectieuses" },
@@ -32,23 +31,23 @@ window.QE_MODULES = [
   { sem: "s8",  slug: "s8-immuno-genetique-med-interne",   name: "Immuno - Génétique - Med Interne",   file: "data/s8/Immuno - Génétique - Med Interne.txt", cur: "Immunopathologie - Génétique médicale - Maladies de système" },
 
   { sem: "s9",  slug: "s9-gyneco-obstetricale",            name: "Gynéco - Obstétricale",              file: "data/s9/Gyneco-obstétricale.txt", cur: "Gynécologie - Obstétrique",
-    exam: { subs: [
-      { name: "Gynécologie", groups: ["Gynécologie"], val: 13/25, comp: 9/25 },
-      { name: "Obstétrique", groups: ["Obstétrique"], val: 13/25, comp: 9/25 },
+    exam: { nq: 50, subs: [
+      { name: "Gynécologie", groups: ["Gynécologie"], nq: 25 },
+      { name: "Obstétrique", groups: ["Obstétrique"], nq: 25 },
     ] } },
   { sem: "s9",  slug: "s9-orl-ophtalmo-maxillo",           name: "ORL - Ophtalmo - Maxillo",           file: "data/s9/Orl-ophtalmo-maxillo.txt", cur: "ORL - Maxillo-facial - Ophtalmologie",
-    // Question count per sous-module varies each year (≈ ORL 17–18, Maxillo 14–15, Ophtalmo 18).
-    exam: { subs: [
-      { name: "ORL",      groups: ["ORL"],            val: 50/100, comp: 35/100 },
-      { name: "Maxillo",  groups: ["Maxillo-facial"], val: 50/100, comp: 35/100 },
-      { name: "Ophtalmo", groups: ["Ophtalmologie"],  val: 50/100, comp: 35/100 },
+    // Question count per sous-module varies each year (≈ ORL 17–19, Maxillo 13–15, Ophtalmo 17–18).
+    exam: { nq: 50, subs: [
+      { name: "ORL",      groups: ["ORL"],            nq: [17, 19] },
+      { name: "Maxillo",  groups: ["Maxillo-facial"], nq: [13, 15] },
+      { name: "Ophtalmo", groups: ["Ophtalmologie"],  nq: [17, 18] },
     ] } },
   { sem: "s9",  slug: "s9-sante-mentale",                  name: "Santé Mentale",                      file: "data/s9/Santé Mentale.txt", cur: "Santé mentale",
-    exam: { val: 30/50, comp: 22/50 } },
+    exam: { nq: 50 } },
   { sem: "s9",  slug: "s9-urgence-rea-soins-palliatifs",   name: "Urgence - Réa - Soins Palliatifs - Plastique", file: "data/s9/Urgence-rea-soins-palliatifs-plastique.txt", cur: "Urgences - Réanimation - Soins palliatifs - Chirurgie plastique",
-    exam: { subs: [
-      { name: "Urgences Réa + Chir plastique", groups: ["Urgences - Réanimation", "Chirurgie plastique"], val: 20/40, comp: 14/40 },
-      { name: "Soins palliatifs",              groups: ["Soins palliatifs"],                             val: 5/10,  comp: 4/10 },
+    exam: { nq: 50, subs: [
+      { name: "Urgences Réa + Chir plastique", groups: ["Urgences - Réanimation", "Chirurgie plastique"], nq: 40 },
+      { name: "Soins palliatifs",              groups: ["Soins palliatifs"],                              nq: 10 },
     ] } },
 
   { sem: "s10", slug: "s10-med-legal-ethique",             name: "Med Légal - Éthique - Travail - Déontologie", file: "data/s10/Med Legal-éthique-travail-deontology.txt", cur: "Médecine légale - Éthique - Médecine du travail" },
