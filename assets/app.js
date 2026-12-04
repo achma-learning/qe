@@ -172,6 +172,14 @@
     return t50[c50] || 0;
   }
 
+  // Dark banner above a question the faculty annulled (still corrected and
+  // scored as a normal question).
+  function annulBannerHtml(q) {
+    return q && q.annulled
+      ? `<div class="annul-banner" title="Question annulée par la faculté — corrigée ici comme une question normale">⊘ Question annulée</div>`
+      : '';
+  }
+
   // Fewest good answers whose barème note reaches `note20` on a `total`-question paper.
   function examGradeThreshold(total, note20) {
     for (let c = 0; c <= total; c++) if (examGrade(c, total) >= note20) return c;
@@ -235,8 +243,7 @@
     };
     const rowFor = (j) => {
       const q = grp.questions[j];
-      if (q.annulled) return `<tr class="as-annul" title="Question annulée"><td class="as-qn">Q${q.qn}</td>${LETTERS.map(() => '<td class="as-cell na"></td>').join('')}</tr>`;
-      return `<tr><td class="as-qn">Q${q.qn}</td>${LETTERS.map(L => cellFor(q, j, L)).join('')}</tr>`;
+      return `<tr${q.annulled ? ' class="as-annul" title="Question annulée (corrigée normalement)"' : ''}><td class="as-qn">Q${q.qn}</td>${LETTERS.map(L => cellFor(q, j, L)).join('')}</tr>`;
     };
     const head = `<tr><th class="as-qn"></th>${LETTERS.map(L => `<th>${L}</th>`).join('')}</tr>`;
     const colTable = (from, to) => `
@@ -1740,8 +1747,9 @@
     // A key counts only if it is letters A–E and separators ("A,B,D", "B, C").
     // Anything else ("[pending]", "?") means no key — its letters must not be
     // read as an answer ("[pending]" used to become D,E). "Annulée" marks a
-    // question the faculty cancelled (q.annulled); a following "Correction
-    // probable" line may still give an estimate to train on.
+    // question the faculty cancelled (q.annulled): it is still corrected and
+    // scored like any other question, with the key written next to the word
+    // ("A,C,D,E (Annulée)"), and only flagged by a banner above the question.
     const keyRe     = /^[A-E](?:[\s,;\/+-]*[A-E])*$/i;
     const annulRe   = /annul/i;
 
@@ -1801,9 +1809,13 @@
         else for (let j = questions.length - 1; j >= 0; j--) {
           if (questions[j].exam === examName && questions[j].qn === qn) { target = questions[j]; break; }
         }
-        if (target && annulRe.test(val)) target.annulled = true;
-        else if (target && keyRe.test(val)) {
-          target.correct = Array.from(new Set(val.toUpperCase().match(/[A-E]/g)));
+        let key = val;
+        if (target && annulRe.test(val)) {
+          target.annulled = true;
+          key = val.replace(/\(?\s*annul\S*\s*\)?/ig, '').trim();
+        }
+        if (target && keyRe.test(key)) {
+          target.correct = Array.from(new Set(key.toUpperCase().match(/[A-E]/g)));
           target.hasCorrection = true;
         }
         prevType = 'correction';
@@ -2840,14 +2852,11 @@
 
       const correctLetters = (q.correct && q.correct.length) ? q.correct.join(', ') : '—';
       // Estimate badge for questions with no official key (Correction probable).
-      const probTag = (q.annulled ? ` <span class="prob-tag annul" title="Question annulée par la faculté (barrée sur la grille officielle) — non comptée à l'examen">⊘ annulée</span>` : '')
-        + (q.isProbable ? ` <span class="prob-tag" title="Réponse estimée — pas de correction officielle">≈ probable</span>` : '');
+      const probTag = (q.isProbable ? ` <span class="prob-tag" title="Réponse estimée — pas de correction officielle">≈ probable</span>` : '');
       let feedback = '';
       if (checked) {
         const ev = evaluate();
-        if (ev.unknown && q.annulled) {
-          feedback = `<div class="feedback show">⊘ Question annulée par la faculté — pas de correction.<small>${escapeHtml(q.exam)} — Q${q.qn} · non comptée à l'examen</small></div>`;
-        } else if (ev.unknown) {
+        if (ev.unknown) {
           feedback = `<div class="feedback show">No official correction recorded for this question.<small>Choices revealed only · select an answer and try the next one.</small></div>`;
         } else if (ev.correct) {
           feedback = `<div class="feedback show ok">✓ Correct! (${correctLetters})${probTag}<small>${escapeHtml(q.exam)} — Q${q.qn}</small></div>`;
@@ -2873,6 +2882,7 @@
               ${q.topic ? `<div class="qtopic">${escapeHtml(q.topic)}</div>` : ''}
             </div>
             ${filterBarHtml()}
+            ${annulBannerHtml(q)}
             <div class="qtext">${escapeHtml(q.text)}</div>
             <div class="options">${optionsHtml}</div>
             ${feedback}
@@ -2974,7 +2984,7 @@
       const perQMs = Math.round((sess.durationSec * 1000) / Math.max(1, grp.questions.length));
       for (let j = 0; j < grp.questions.length; j++) {
         const ev = evaluateExamLocal(ei, j);
-        if (ev.kind === 'skipped' || ev.kind === 'annulled') continue;
+        if (ev.kind === 'skipped') continue;
         logActivity(ev.kind === 'correct', perQMs);
       }
       // FMPM barème: note /20, validation at ≥ 10/20 (e.g. ≥ 30/50 correct).
@@ -3019,7 +3029,6 @@
       const q = grp.questions[localIdx];
       const got = sess.picked[localIdx] || [];
       const correct = q.correct || [];
-      if (q.annulled) return { kind: 'annulled' };   // cancelled by the faculty: not scored
       if (correct.length === 0) return { kind: got.length ? 'unknown' : 'skipped' };
       if (got.length === 0) return { kind: 'skipped' };
       const setG = new Set(got), setC = new Set(correct);
@@ -3035,7 +3044,7 @@
     function pctOf(n, d) { return d > 0 ? Math.round((n / d) * 100) : 0; }
     function examScore(ei) {
       const grp = exams[ei];
-      let correct = 0, partial = 0, wrong = 0, skipped = 0, unknown = 0, annulled = 0;
+      let correct = 0, partial = 0, wrong = 0, skipped = 0, unknown = 0;
       for (let j = 0; j < grp.questions.length; j++) {
         const ev = evaluateExamLocal(ei, j);
         if (ev.kind === 'correct') correct++;
@@ -3043,10 +3052,8 @@
         else if (ev.kind === 'wrong') wrong++;
         else if (ev.kind === 'skipped') skipped++;
         else if (ev.kind === 'unknown') unknown++;
-        else if (ev.kind === 'annulled') annulled++;
       }
-      // Annulled questions leave the paper: the note is computed on the rest.
-      return { correct, partial, wrong, skipped, unknown, annulled, total: grp.questions.length - annulled };
+      return { correct, partial, wrong, skipped, unknown, total: grp.questions.length };
     }
 
     // ===== FMPM validation rules (docs/validation: "La réforme médicale") =====
@@ -3083,7 +3090,6 @@
         parts = examRule.subs.map(d => ({ name: d.name, val: d.val || VAL20 / 20, comp: d.comp || ELIM20 / 20, n: 0, correct: 0 }));
         for (let j = 0; j < grp.questions.length; j++) {
           const kind = evaluateExamLocal(ei, j).kind;
-          if (kind === 'annulled') continue;
           const si = ruleSubOf(start + j);
           if (si < 0) { unassigned++; continue; }
           parts[si].n++;
@@ -3288,6 +3294,7 @@
               <div class="qmeta">Q <b>${q.qn}</b> / ${total}</div>
               ${q.topic ? `<div class="qtopic">${escapeHtml(q.topic)}</div>` : ''}
             </div>
+            ${annulBannerHtml(q)}
             <div class="qtext">${escapeHtml(q.text)}</div>
             <div class="options">${optionsHtml}</div>
             <div class="controls">
@@ -3402,7 +3409,7 @@
           <div class="ev-grade">${f2(rv.note)}<small>/20</small></div>
           <div class="ev-main">
             <div class="ev-title">${verdictIcon}${escapeHtml(grp.name)} — ${verdictWord}</div>
-            <div class="ev-sub">${scoreLine}${s.annulled ? ` · ${s.annulled} question(s) annulée(s) non comptée(s)` : ''}</div>
+            <div class="ev-sub">${scoreLine}</div>
             <div class="ev-why">${why} <a href="${relRoot}validation.html#${encodeURIComponent(module.slug)}">Règles de validation ›</a></div>
             ${rulesHtml}
           </div>
@@ -3414,7 +3421,7 @@
           if (qIdx < start || qIdx >= start + grp.questions.length) return { kind: 'untouched' };
           const li = qIdx - start;
           const ev = evaluateExamLocal(ei, li);
-          if (ev.kind === 'skipped' || ev.kind === 'annulled') return { kind: 'untouched' };
+          if (ev.kind === 'skipped') return { kind: 'untouched' };
           return { kind: ev.kind };
         },
         currentGlobal: inExam ? idx : -1,
@@ -3443,6 +3450,7 @@
               ${q.topic ? `<span class="topic">${escapeHtml(q.topic)}</span>` : ''}
               <button class="ri-copy" type="button" title="Copier le prompt de correction (énoncé + ma réponse + correction officielle)">📋 Copier</button>
             </div>
+            ${annulBannerHtml(q)}
             <div class="ri-q">${escapeHtml(q.text)}</div>
             <div class="ri-opts">${optsHtml}</div>
           </div>
@@ -3483,7 +3491,7 @@
             <div class="review-head">
               <div>
                 <h2>📊 ${escapeHtml(grp.name)} — Results</h2>
-                <div class="sub">${s.correct} correct · ${s.partial} partial · ${s.wrong} wrong · ${s.skipped} skipped${s.unknown ? ' · ' + s.unknown + ' no-correction' : ''}${s.annulled ? ' · ' + s.annulled + ' annulée(s)' : ''}${dur ? ' · ' + durM + ':' + durS + ' taken' : ''} · Note ${rv.note.toFixed(2)}/20</div>
+                <div class="sub">${s.correct} correct · ${s.partial} partial · ${s.wrong} wrong · ${s.skipped} skipped${s.unknown ? ' · ' + s.unknown + ' no-correction' : ''}${dur ? ' · ' + durM + ':' + durS + ' taken' : ''} · Note ${rv.note.toFixed(2)}/20</div>
                 <div class="review-actions">
                   <button id="btn-exit-exam">‹ Pick another exam</button>
                   <button id="btn-restart-exam">↻ Retake this exam</button>
@@ -3631,7 +3639,6 @@
         wrong:   '✗ Wrong',
         skipped: '— Skipped',
         unknown: '? No official correction',
-        annulled: '⊘ Annulée (non comptée)',
       })[k] || k;
     }
 
@@ -5383,7 +5390,7 @@
         <section class="dl-group">
           <h2 class="dl-group-title">🎯 Seuils par module</h2>
           <p class="dl-group-note">En nombre de bonnes réponses. Élément : validation ⌈50 %⌉, élimination sous ⌈35 %⌉ des questions.
-            Épreuve unique de 50 Q au barème : 30 = 10,00/20 · 22 = 7,25/20. Les questions annulées par la faculté sont retirées du total.
+            Épreuve unique de 50 Q au barème : 30 = 10,00/20 · 22 = 7,25/20. Les questions annulées par la faculté sont pour l'instant corrigées comme les autres (bandeau « Question annulée »).
             Quand le nombre de questions d'un élément varie d'une année à l'autre, le mode Examen recalcule les seuils sur l'épreuve réelle.</p>
           ${semKeys.map(semBlock).join('')}
         </section>

@@ -39,7 +39,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   - Every other module: one paper on the barème.
 - The exam picker of every module shows its validation line, with a link to the page.
 - For Gynéco, a question counts in the element of its part of the real paper. The parts come from the official annales (`el` in the classification). If the part is unknown, it counts in the sous-module of its cours.
-- ⊘ **Annulled questions:** a key `annulée` in the data marks a question annulled by the faculty. It is struck in the answer sheet, left out of the score and the total, and shown as "Question annulée" in training.
+- ⊘ **Annulled questions** (owner's choice): corrected and scored like any other question. The faculty's key is kept next to the word (`B,D (Annulée)`), and only a dark « ⊘ Question annulée » banner above the question (training, exam, correction) marks them. Annulled questions without a key stay without a correction.
 
 ### Fixed
 - **S9 corrections:** 37 corrections were checked against the official annales and their rectifications, the orange "correction of the correction". The list is in the PR.

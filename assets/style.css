@@ -554,7 +554,6 @@ html.light .hero-stats .stat { background: rgba(0,0,0,.025); }
 .feedback.partial { background: rgba(245,158,11,.10); color: var(--warn); border: 1px solid var(--warn); }
 .feedback small { display: block; margin-top: 4px; font-weight: 400; color: var(--text-dim); }
 .prob-tag { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: .02em; vertical-align: middle; background: rgba(245,158,11,.16); color: var(--warn); border: 1px solid var(--warn); }
-.prob-tag.annul { background: rgba(239,68,68,.10); color: var(--bad); border-color: var(--bad); }
 
 /* ============== DYNAMIC ISLAND TIMER ============== */
 #qe-island {
@@ -728,7 +727,6 @@ html.light .hero-stats .stat { background: rgba(0,0,0,.025); }
 .review-item.wrong   { border-left-color: var(--bad); }
 .review-item.skipped { border-left-color: var(--text-faint); }
 .review-item.unknown { border-left-color: var(--accent-2); }
-.review-item.annulled { border-left-color: var(--text-faint); opacity: .75; }
 /* Keyboard-focused correction card (↑↓ / J K). Hover gets the same hint so it's
    clear Alt+C will copy whichever card you're on. */
 .review-item.focused { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -750,7 +748,6 @@ html.light .hero-stats .stat { background: rgba(0,0,0,.025); }
 .review-item .ri-head .verdict.wrong   { color: var(--bad); }
 .review-item .ri-head .verdict.skipped { color: var(--text-faint); }
 .review-item .ri-head .verdict.unknown { color: var(--accent-2); }
-.review-item .ri-head .verdict.annulled { color: var(--text-faint); }
 .review-item .ri-head .topic { font-family: var(--mono); font-size: 11px; color: var(--text-dim); margin-left: auto; }
 .review-item .ri-q { font-size: 14px; line-height: 1.5; margin: 4px 0 8px; white-space: pre-wrap; }
 .review-item .ri-opts { display: flex; flex-direction: column; gap: 4px; }
@@ -1292,9 +1289,6 @@ a.reminder:hover { border-color: var(--accent); text-decoration: none; transform
 .answer-sheet .as-qn { text-align: left; color: var(--text-dim); font-size: 11px; padding-right: 6px; white-space: nowrap; }
 .answer-sheet .as-cell { width: 24px; height: 19px; border: 1px solid var(--border); border-radius: 4px; color: transparent; font-weight: 800; font-size: 12px; line-height: 1; text-align: center; vertical-align: middle; }
 .answer-sheet .as-cell.na { border-style: dashed; opacity: .35; }
-.answer-sheet tr.as-annul td { position: relative; }
-.answer-sheet tr.as-annul td:not(.as-qn)::after { content: ""; position: absolute; left: -2px; right: -2px; top: 50%; border-top: 1.5px solid var(--bad); }
-.answer-sheet tr.as-annul .as-qn { text-decoration: line-through; color: var(--bad); }
 .answer-sheet .as-cell.picked { border-color: var(--accent); color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
 .answer-sheet .as-cell.got { background: var(--ok); border-color: var(--ok); color: #fff; }
 .answer-sheet .as-cell.missed { border-color: var(--ok); color: var(--ok); box-shadow: inset 0 0 0 1px var(--ok); }
@@ -1725,3 +1719,12 @@ html.light .pl-row:nth-child(even) { background: rgba(0,0,0,.018); }
 .exam-rule-info { margin-top: 8px; font-size: 12.5px; line-height: 1.6; color: var(--text-dim); }
 .exam-rule-info a { color: var(--link); }
 @media (max-width: 600px) { .va-mods { grid-template-columns: 1fr; } .va-calc input { width: 72px; } }
+
+/* Question annulée par la faculté — corrigée normalement, signalée par un bandeau sombre */
+.annul-banner {
+  display: inline-block; margin: 0 0 8px; padding: 4px 12px; border-radius: 6px;
+  background: #111827; color: #f3f4f6; border: 1px solid #4b5563;
+  font-size: 12.5px; font-weight: 700; letter-spacing: .02em;
+}
+.review-item .annul-banner { margin: 6px 0 4px; }
+.answer-sheet tr.as-annul .as-qn::after { content: " ⊘"; color: var(--text-dim); }
