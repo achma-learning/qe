@@ -2931,7 +2931,12 @@
       // FMPM barème: note /20, validation at ≥ 10/20 (e.g. ≥ 30/50 correct).
       const sc = examScore(ei);
       const grade20 = examGrade(sc.correct, sc.total);
-      if (grade20 >= 10) {
+      const rv = examRuleVerdict(ei);
+      if (rv) {
+        const detail = rv.split ? ' · ' + rv.parts.map(p => `${p.name} ${p.correct}/${p.n}`).join(' · ') : '';
+        const icon = rv.overall === 'val' ? '✅' : rv.overall === 'comp' ? '🟠' : '❌';
+        toast(`${icon} ${grp.name} ${rv.overall === 'val' ? 'validée' : rv.overall === 'comp' ? 'compensable' : 'non validée'} — ${sc.correct}/${sc.total}${detail}`, rv.overall === 'val' ? 'ok' : 'warn');
+      } else if (grade20 >= 10) {
         toast(`✅ ${grp.name} validée — ${grade20.toFixed(2)}/20 (${sc.correct}/${sc.total})`, 'ok');
       } else {
         toast(`❌ ${grp.name} non validée — ${grade20.toFixed(2)}/20 (${sc.correct}/${sc.total})`, 'warn');
@@ -2999,6 +3004,47 @@
       return { correct, partial, wrong, skipped, unknown, total: grp.questions.length };
     }
 
+    // ===== Module-specific correction rules (assets/modules.js `exam`) =====
+    // Replaces the default "≥ 10/20" verdict with the faculty's own validation /
+    // compensation thresholds, per sous-module where the paper is split. Each
+    // question goes to the sous-module of its first classified cours (qKeys
+    // order = lessonInfo targets). Thresholds are fractions of the questions
+    // that sous-module actually has in this paper, rounded up.
+    const examRule = module.exam || null;
+    const ruleNeed = (r, n) => Math.max(0, Math.ceil(r * n - 1e-9));
+    function ruleSubOf(qIdx) {
+      if (!examRule.subs) return 0;
+      if (!lessonInfo) return -1;
+      const gk = qKeys[qIdx].find(k => k[0] === 'g');
+      if (!gk) return -1;
+      const gName = lessonInfo.groups[parseInt(gk.slice(1), 10)];
+      return examRule.subs.findIndex(s => (s.groups || [s.name]).includes(gName));
+    }
+    function examRuleVerdict(ei) {
+      if (!examRule || (examRule.subs && !lessonInfo)) return null;
+      const grp = exams[ei], start = examStarts[ei];
+      const defs = examRule.subs || [{ name: null, val: examRule.val, comp: examRule.comp }];
+      const parts = defs.map(d => ({ name: d.name, val: d.val, comp: d.comp, n: 0, correct: 0 }));
+      let unassigned = 0;
+      for (let j = 0; j < grp.questions.length; j++) {
+        const si = ruleSubOf(start + j);
+        if (si < 0) { unassigned++; continue; }
+        parts[si].n++;
+        if (evaluateExamLocal(ei, j).kind === 'correct') parts[si].correct++;
+      }
+      const judged = parts.filter(p => p.n > 0);
+      judged.forEach(p => {
+        p.needVal = ruleNeed(p.val, p.n);
+        p.needComp = ruleNeed(p.comp, p.n);
+        p.status = p.correct >= p.needVal ? 'val' : p.correct >= p.needComp ? 'comp' : 'fail';
+      });
+      const overall = !judged.length ? 'fail'
+        : judged.every(p => p.status === 'val') ? 'val'
+        : judged.some(p => p.status === 'fail') ? 'fail' : 'comp';
+      return { parts: judged, overall, unassigned, split: !!examRule.subs };
+    }
+    const RULE_LABEL = { val: 'validé', comp: 'compensable', fail: 'non validé' };
+
     function renderExamPicker() {
       stopTimer(); hideIsland();
       const tiles = exams.map((grp, ei) => {
@@ -3007,7 +3053,8 @@
         let status = '', statusCls = 'fresh';
         if (sess.submitted) {
           const s = examScore(ei);
-          status = `✓ ${s.correct}/${s.total} (${pctOf(s.correct, s.total)}%)`;
+          const rv = examRuleVerdict(ei);
+          status = `✓ ${s.correct}/${s.total} (${pctOf(s.correct, s.total)}%)${rv ? ' · ' + RULE_LABEL[rv.overall] : ''}`;
           statusCls = 'done';
         } else if (picks > 0) {
           status = `… ${picks}/${grp.questions.length} answered (in progress)`;
@@ -3229,19 +3276,42 @@
       const scoreCls = score100 >= 70 ? 'good' : score100 >= 50 ? 'mid' : 'bad';
       // FMPM barème grade + validation + bubble-sheet correction (template PDF).
       const grade20 = examGrade(s.correct, s.total);
-      const validated = grade20 >= 10;
+      const rv = examRuleVerdict(ei);
+      const validated = rv ? rv.overall === 'val' : grade20 >= 10;
+      const verdictCls = rv ? { val: 'ok', comp: 'comp', fail: 'no' }[rv.overall] : (validated ? 'ok' : 'no');
       const threshold = examPassThreshold(s.total);
       const answerSheetHtml = buildExamAnswerSheet(grp, sess, {
         module: module.name,
         niveau: (module.sem || '').toUpperCase(),
         session: grp.name,
       });
+      // Module rules (validation / compensation, maybe per sous-module) win
+      // over the default 10/20; the barème note /20 is still shown.
+      const ruleRow = (p) => {
+        const missV = Math.max(0, p.needVal - p.correct);
+        return `<tr class="${p.status}">
+            ${rv.split ? `<td class="er-name">${escapeHtml(p.name)}</td>` : ''}
+            <td class="er-num"><b>${p.correct}</b>/${p.n}</td>
+            <td class="er-num">≥ ${p.needVal}</td>
+            <td class="er-num">≥ ${p.needComp}</td>
+            <td><span class="er-chip ${p.status}">${RULE_LABEL[p.status]}</span>${missV ? ` <small>· manque ${missV}</small>` : ''}</td>
+          </tr>`;
+      };
+      const rulesHtml = !rv ? '' : `
+            <table class="exam-rules">
+              <thead><tr>${rv.split ? '<th>Sous-module</th>' : ''}<th>Bonnes</th><th>Validation</th><th>Compensation</th><th></th></tr></thead>
+              <tbody>${rv.parts.map(ruleRow).join('')}</tbody>
+            </table>
+            ${rv.split ? `<div class="ev-note">Sous-module de chaque question = son cours dans le curriculum ; seuils proportionnels au nombre de questions du sous-module dans cette épreuve.${rv.unassigned ? ` ${rv.unassigned} question(s) sans sous-module, non comptée(s).` : ''}${rv.parts.length > 1 ? ' Module validé si chaque sous-module est validé, compensable si aucun n’est sous la compensation.' : ''}</div>` : ''}`;
+      const verdictWord = rv ? { val: 'validée', comp: 'compensable', fail: 'non validée' }[rv.overall] : (validated ? 'validée' : 'non validée');
+      const verdictIcon = { ok: '✅ ', comp: '🟠 ', no: '❌ ' }[verdictCls];
       const verdictHtml = `
-        <div class="exam-verdict ${validated ? 'ok' : 'no'}">
+        <div class="exam-verdict ${verdictCls}">
           <div class="ev-grade">${grade20.toFixed(2)}<small>/20</small></div>
           <div class="ev-main">
-            <div class="ev-title">${validated ? '✅ ' : '❌ '}${escapeHtml(grp.name)} ${validated ? 'validée' : 'non validée'}</div>
-            <div class="ev-sub">${s.correct}/${s.total} bonnes réponses · seuil de validation 10/20 (≥ ${threshold}/${s.total})${validated ? '' : ` · il manque ${Math.max(0, threshold - s.correct)} bonne(s) réponse(s)`}</div>
+            <div class="ev-title">${verdictIcon}${escapeHtml(grp.name)} ${verdictWord}</div>
+            <div class="ev-sub">${s.correct}/${s.total} bonnes réponses · ${rv ? 'note barème /20' : `seuil de validation 10/20 (≥ ${threshold}/${s.total})${validated ? '' : ` · il manque ${Math.max(0, threshold - s.correct)} bonne(s) réponse(s)`}`}</div>
+            ${rulesHtml}
           </div>
         </div>`;
 

@@ -16,7 +16,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-_Nothing yet._
+### Added
+- 📝 S9 exam correction uses each module's own validation / compensation thresholds instead of the generic ≥ 10/20. They are set in `assets/modules.js` (`exam` field) and checked per sous-module where the paper is split: Gynéco (Gynécologie / Obstétrique, 13/25 · 9/25 each), Santé mentale (30/50 · 22/50), Urgences (Urgences-Réa + Chir plastique 20/40 · 14/40, Soins palliatifs 5/10 · 4/10), ORL-Maxillo-Ophtalmo (50 % · 35 % per sous-module). Each question's sous-module comes from its classified cours. Thresholds scale with the number of questions the sous-module has in that paper, rounded up. The verdict reads validée / compensable / non validée, with a per-sous-module table. The barème note /20 is still shown. The website only: the Android app gets it with its next asset sync.
 
 ---
 
