@@ -16,7 +16,39 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-_Nothing yet._
+### Added
+- ⚖️ **validation.html** — new page, also in the top bar and the command palette (Ctrl+K). It has:
+  - the 4 official documents in `docs/validation/`: modalités de validation, barème de correction, feuille de réponses QCM, éléments de réponse. Each can be opened, downloaded or shared. The 15.6 MB modalités scan was re-rendered to 0.5 MB.
+  - the FMPM rules in short: how a module is acquired or compensated, TD/TP, capitalisation, and what happens after the délibération.
+  - a calculator for the note /20, on the barème or linear.
+  - the thresholds of every module, S9 first, then S10, then S5–S8.
+- 🔗 **Partager:**
+  - In the Android app, a new `QEAndroid.shareAsset` call opens the system share sheet with the PDF attached.
+  - In a browser, the Web Share API shares the file when the browser allows it, else the link; otherwise the link is copied.
+  - The service worker caches the page and the PDFs for offline use.
+- 📝 **Exam mode follows the FMPM rules** from the modalités document:
+  - Validated: module ≥ 10/20 and every element ≥ 7/20.
+  - Element à repasser: module ≥ 10 but one element < 7.
+  - Compensable: module 7–10 with no element < 7.
+  - Rattrapage: otherwise.
+- S9 elements are set in `assets/modules.js` (`exam.subs`, `nq`):
+  - Gynéco: Gynécologie / Obstétrique, 13/25 and 9/25 each.
+  - Urgences: Urgences-Réa + Chir plastique 20/40 and 14/40; Soins palliatifs 5/10 and 4/10.
+  - ORL / Maxillo / Ophtalmo: 50 % and 35 % each.
+  - Santé mentale: one paper on the barème, 30/50 and 22/50.
+  - Every other module: one paper on the barème.
+- The exam picker of every module shows its validation line, with a link to the page.
+- For Gynéco, a question counts in the element of its part of the real paper. The parts come from the official annales (`el` in the classification). If the part is unknown, it counts in the sous-module of its cours.
+- ⊘ **Annulled questions:** a key `annulée` in the data marks a question annulled by the faculty. It is struck in the answer sheet, left out of the score and the total, and shown as "Question annulée" in training.
+
+### Fixed
+- **S9 corrections:** 37 corrections were checked against the official annales and their rectifications, the orange "correction of the correction". The list is in the PR.
+  - Gynéco: 12 · Santé mentale: 11 · ORL: 2 · Urgences: 12.
+  - This includes annulled questions and Santé mentale Novembre 2024 Q37, which was rewritten from the paper.
+- **Parser:** a `Probable answer: [pending]` key was read as the letters D, E, because of the "d" and "e" in "pending". This affected 36 questions in S5–S10, which showed a fake "probable" answer. Only real letter lists are now accepted.
+
+### Android
+- versionName 1.6 / versionCode 7: the share bridge, and an asset sync with all of the above.
 
 ---
 

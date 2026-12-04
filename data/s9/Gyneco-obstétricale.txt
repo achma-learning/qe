@@ -2549,7 +2549,7 @@ C] Une aplasie vaginale
 D] Une tumeur virilisante de la surrénale
 E] Dystrophie ovarienne (ou OPK)
 
-Correction officielle - Juillet 2024 Q9 = A,B,C,E
+Correction officielle - Juillet 2024 Q9 = A,B,D,E
 
 # Juillet 2024 Q10 - cancers du col uterin
 
@@ -2669,7 +2669,7 @@ C] un rythme réactif
 D] des décélérations précoces au cours de l'expulsion
 E] des ralentissements répétés persistants
 
-Correction officielle - Juillet 2024 Q19 = A,B,C,D
+Correction officielle - Juillet 2024 Q19 = E
 
 # Juillet 2024 Q20 - HTA gravidique
 
@@ -3189,7 +3189,7 @@ C] Douleurs à la mobilisation de l'utérus.
 D] Col utérin fermé.
 E] Globe utérin tonique.
 
-Correction officielle - Octobre 2024 Q12 = C,D
+Correction officielle - Octobre 2024 Q12 = B,C
 
 # Octobre 2024 Q13 - delivrance normale et pathologique
 
@@ -3877,7 +3877,7 @@ C] un rythme réactif
 D] des décélérations précoces au cours de l'expulsion
 E] des ralentissements répétés persistants
 
-Correction officielle - Novembre 2024 Q19 = A,B,C,D
+Correction officielle - Novembre 2024 Q19 = E
 
 # Novembre 2024 Q20 - HTA gravidique
 
@@ -4397,7 +4397,7 @@ C] La cystocèle correspond à une descente de la paroi vaginale postérieur
 D] La chirurgie est toujours indiquée
 E] La rééducation périnéale est un moyen préventif
 
-Correction officielle - Janvier 2023 Q12 = [pending]
+Correction officielle - Janvier 2023 Q12 = Annulée
 
 # Janvier 2023 Q13 - MFIU
 
@@ -4421,7 +4421,7 @@ C] un rythme aréactif et sinusoïdal a 34 SA
 D] des décélérations précoces au cours de l'expulsion
 E] des ralentissements répétés persistants
 
-Correction officielle - Janvier 2023 Q14 = A,B,D,E
+Correction officielle - Janvier 2023 Q14 = A,C,E
 
 # Janvier 2023 Q15 - diabete et grossesse
 
@@ -4769,7 +4769,8 @@ C] L'hormone cborionique gonadotrope (HCG) est sécrété par le corps jaune jus
 D] Le surfactant pulmonaire est sécrété à partir de 20 SA
 E] les facteurs de coagulation baissent au 3ème trimestre
 
-Correction officielle - Janvier 2023 Q43 = A,C,D,E
+Correction officielle - Janvier 2023 Q43 = Annulée
+Correction probable - Janvier 2023 Q43 = A,C,D,E
 
 # Janvier 2023 Q44 - placenta praevia
 
@@ -4841,7 +4842,7 @@ C] Consiste à injecter 10 UI de syntocinon en Intraveineux apres expulsion du p
 D] permet de diminuer la fréquence des hémorragies de la délivrance
 E] Permet si réaliser avec succès de se passer de l'examen du délivre
 
-Correction officielle - Janvier 2023 Q49 = C,D
+Correction officielle - Janvier 2023 Q49 = B,D
 
 # Janvier 2023 Q50 - accouchement sur uterus cicatricielle
 
@@ -4853,7 +4854,8 @@ C] Le placenta postérieur
 D] La présentation de siège
 E] La primiparité
 
-Correction officielle - Janvier 2023 Q50 = C,D
+Correction officielle - Janvier 2023 Q50 = Annulée
+Correction probable - Janvier 2023 Q50 = C,D
 
 ---
 
@@ -7610,7 +7612,7 @@ C] La surveillance doit être entretenue toute la durée de la grossesse.
 D] L'interruption médicale de grossesse est obligatoire si séroconversion.
 E] La surveillance sérologique tous les mois est obligatoire si sérologie négative.
 
-Correction officielle - Janvier 2020 Q28 = A,B,C
+Correction officielle - Janvier 2020 Q28 = A,B,C,E
 
 # Janvier 2020 Q29 - hepatite virales et grossesse
 
@@ -8298,7 +8300,8 @@ C] Une contraception oestro-progestative à démarrer 2 semaines après l'accouc
 D] L'abstinence de tout rapports sexuels durant 40 jours
 E] Une supplémentation en calcium
 
-Correction officielle - Janvier 2019 Q35 = B,D
+Correction officielle - Janvier 2019 Q35 = Annulée
+Correction probable - Janvier 2019 Q35 = B,D
 
 # Janvier 2019 Q36 - delivrance normale et pathologique
 
@@ -8310,7 +8313,8 @@ C] L'hormone chorionique gonadotrope (HCG) est sécrétée par le corps jaune ju
 D] Le surfactant pulmonaire est sécrété à partir de 24 SA
 E] les facteurs de coagulation baissent au 3ème trimestre
 
-Correction officielle - Janvier 2019 Q36 = B,D
+Correction officielle - Janvier 2019 Q36 = Annulée
+Correction probable - Janvier 2019 Q36 = B,D
 
 # Janvier 2019 Q37 - accouchement sur uterus cicatricielle
 

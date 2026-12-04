@@ -865,7 +865,7 @@ C] Insulinothérapie IV jusqu'à normalisation de la glycémie
 D] Supplémentation potassique
 E] Surveillance neurologique rapprochée
 
-Correction officielle - Normal 2025 Q21 = [pending]
+Correction officielle - Normal 2025 Q21 = Annulée
 
 # Normal 2025 Q22 - Intoxication
 
@@ -1929,7 +1929,7 @@ C] L'IRA peut-être due à une atteinte de la fonction pompe cardiaque
 D] L'IRA peut-être due à une anomalie de l'extraction de l'oxygène
 E] Toutes les réponses sont justes
 
-Correction officielle - Juin 2024 Q9 = A,B,C,D,E
+Correction officielle - Juin 2024 Q9 = E
 
 # Juin 2024 Q10 - Rea Cardio-Respiratoire
 
@@ -1989,7 +1989,7 @@ C] Atropine
 D] Noradrénaline
 E] Adrénaline
 
-Correction officielle - Juin 2024 Q14 = E
+Correction officielle - Juin 2024 Q14 = A
 
 # Juin 2024 Q15 - État de choc
 
@@ -3065,7 +3065,7 @@ C] Une Benzodiazépine si convulsion
 D] L'administration de Flumazénil en urgence
 E] Sérum glucosé à 30%, si QRS est allongé.
 
-Correction officielle - Octobre 2024 Q3 = A,C
+Correction officielle - Octobre 2024 Q3 = C
 
 # Octobre 2024 Q4 - Intoxication
 
@@ -3113,7 +3113,7 @@ C] Cyanose
 D] Silence auscultatoire
 E] Pauses respiratoires
 
-Correction officielle - Octobre 2024 Q7 = B,D,E
+Correction officielle - Octobre 2024 Q7 = B,C,D,E
 
 # Octobre 2024 Q8 - Rea Cardio-Respiratoire
 
@@ -3293,7 +3293,7 @@ C] A l'état d'équilibre la concentration des différents milieux est égale
 D] La pression oncotique est la pression osmotique qui attire l'eau en direction des protéines
 E] Le bilan d'eau est nul à l'état d'équilibre
 
-Correction officielle - Octobre 2024 Q22 = A,D,E
+Correction officielle - Octobre 2024 Q22 = A,C,D,E
 
 # Octobre 2024 Q23 - Trouble du milieu intérieur
 
@@ -3317,7 +3317,7 @@ C] La correction doit être rapide
 D] Peut faire appel à une hyperhydratation intracellulaire
 E] La correction doit être lente
 
-Correction officielle - Octobre 2024 Q24 = B,E
+Correction officielle - Octobre 2024 Q24 = B,D,E
 
 # Octobre 2024 Q25 - Trouble du milieu intérieur
 
@@ -3605,7 +3605,7 @@ C] Fait intervenir les fibres D
 D] Fait intervenir les fibres A et C
 E] n'est jamais associée à une douleur neuropathique
 
-Correction officielle - Octobre 2024 Q48 = B,D
+Correction officielle - Octobre 2024 Q48 = D
 
 # Octobre 2024 Q49 - Douleurs
 
@@ -3909,7 +3909,7 @@ C] Sa régulation rénale fait appel à l’ ADH
 D] L’hyperkaliémie met en jeu le pronostic vital par les troubles de rythme cardiaque
 E] L’hypokaliémie met en jeu le pronostic vital par les troubles de rythme cardiaque
 
-Correction officielle - Janvier 2023 Q23 = A,B,E
+Correction officielle - Janvier 2023 Q23 = A,B,D
 
 # Janvier 2023 Q24 - Traumatisme et coma
 
@@ -4209,7 +4209,7 @@ C] Fait intervenir les fibres D
 D] Fait intervenir les fibres A et C
 E] n’est jamais associée à une douleur neuropathique
 
-Correction officielle - Janvier 2023 Q48 = B,D
+Correction officielle - Janvier 2023 Q48 = A,D
 
 # Janvier 2023 Q49 - Douleurs
 
@@ -5589,7 +5589,7 @@ C] Atropine
 D] Adrénaline
 E] Remplissage vasculaire massif
 
-Correction officielle - Janvier 2021 Q12 = [pending]
+Correction officielle - Janvier 2021 Q12 = Annulée
 
 # Janvier 2021 Q13 - État de choc
 
@@ -8053,7 +8053,7 @@ C] Vous demandez à transporter le patient directement à la radiologie de l'hô
 D] Vous demandez à transporter le patient directement à la radiologie du CHU
 E] Vous demandez à transporter le patient directement au bloc opératoire de l'hôpital provincial
 
-Correction officielle - Janvier 2019 Q16 = [pending]
+Correction officielle - Janvier 2019 Q16 = Annulée
 
 # Janvier 2019 Q17 - Traumatisme et coma
 

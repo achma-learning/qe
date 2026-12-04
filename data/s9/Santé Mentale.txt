@@ -986,7 +986,7 @@ C] La forte culpabilité.
 D] Le délire centré sur l'enfant.
 E] Aucune réponse n'est juste
 
-Correction officielle - Normal 2025 Q30 = B,D
+Correction officielle - Normal 2025 Q30 = B,E
 
 # Normal 2025 Q31 - Trouble de la femme enceinte
 
@@ -2230,7 +2230,7 @@ C] Les pensées intrusives sont appelées des compulsions.
 D] Les pensées intrusives sont à l'origine d'une lutte anxieuse.
 E] Sa prise en charge peut faire appel aux médicaments, à la psychothérapie voire à la chirurgie.
 
-Correction officielle - Janvier 2024 Q33 = A,B,C,D
+Correction officielle - Janvier 2024 Q33 = A,B,D,E
 
 # Janvier 2024 Q34 - tspt
 
@@ -4081,17 +4081,17 @@ E] L'évolution vers un trouble bipolaire.
 
 Correction officielle - Novembre 2024 Q36 = A,B,D
 
-# Novembre 2024 Q37 - Essai clinique randomisée
+# Novembre 2024 Q37 - Trouble panique
 
-37. La randomisation correspond à (1 seule réponse):
+37. Le trouble panique :
 
-A] La constitution d'un échantillon probabiliste
-B] La constitution d'un échantillon non probabiliste
-C] La constitution de deux groupes identiques
-D] La répartition aléatoire des sujets en 2 groupes
-E] Toutes les réponses sont justes
+A] Peut se compliquer d'une dépression en l'absence de traitement
+B] La comorbidité avec un autre trouble anxieux est impossible
+C] Est un trouble phobique
+D] Une prédominance féminine est observée
+E] Les antidépresseurs sont prescrits uniquement en cas de comorbidité dépressive
 
-Correction probable - Novembre 2024 Q37 = D
+Correction officielle - Novembre 2024 Q37 = A,D
 
 # Novembre 2024 Q38 - toc
 
@@ -4311,7 +4311,7 @@ C] Récidive
 D] Chronicité
 E] Virage maniaque
 
-Correction officielle - Janvier 2023 Q5 = A,B,C,D
+Correction officielle - Janvier 2023 Q5 = A,B,C,D,E
 
 # Janvier 2023 Q6 - Depression
 
@@ -7231,7 +7231,7 @@ C] Le signalement vise à désigner l'auteur du sévice
 D] Le signalement se fait aux parents.
 E] Le signalement se fait aux autorités judiciaires compétentes
 
-Correction officielle - Janvier 2021 Q47 = B,D
+Correction officielle - Janvier 2021 Q47 = B,E
 
 # Janvier 2021 Q48 - depression de l'enfant et de l'adolescent
 
@@ -8139,7 +8139,7 @@ C] Les déficits sensoriels chez l'enfant
 D] La précocité intellectuelle chez l'enfant
 E] Les troubles anxieux de l'enfant
 
-Correction officielle - janvier 2020 Q22 = A,B,C,D,E
+Correction officielle - janvier 2020 Q22 = A,B,C,D
 
 # janvier 2020 Q23 - maltraitance et sevices aux enfants
 
@@ -8151,7 +8151,7 @@ C] Antécédents de maltraitance chez les parents
 D] Les difficultés financières
 E] Les troubles physique ou psychique chez un parent
 
-Correction officielle - janvier 2020 Q23 = A,B,C,D,E
+Correction officielle - janvier 2020 Q23 = A,B,C,D
 
 # janvier 2020 Q24 - Patient qui délire
 
@@ -8247,7 +8247,7 @@ C] Comprend un délire centré sur le bébé
 D] Est spontanément résolutive en 4 à 7 jours
 E] Se caractérise par une labilité de l'humeur
 
-Correction officielle - janvier 2020 Q31 = A,C,E
+Correction officielle - janvier 2020 Q31 = A,C
 
 # janvier 2020 Q32 - Trouble des conduites
 
@@ -8283,7 +8283,7 @@ C] L'hyperactivité physique
 D] Le surpoids
 E] L'amaigrissement
 
-Correction officielle - janvier 2020 Q34 = A,B,C,E
+Correction officielle - janvier 2020 Q34 = B,C,E
 
 # janvier 2020 Q35 - Trouble des conduites
 
@@ -8307,7 +8307,7 @@ C] Le coit est réalisé dans d'étranges circonstances
 D] Les actes sexuels peuvent causer du tort à une autre personne
 E] La recherche de partenaires sexuels multiples est prépondérante
 
-Correction officielle - janvier 2020 Q36 = A,B,C,D
+Correction officielle - janvier 2020 Q36 = A,C,D
 
 # janvier 2020 Q37 - Patient qui délire
 
@@ -8343,7 +8343,7 @@ C] Adopter une attitude neutre et bienveillante.
 D] Ne pas rejeter ni mépriser le patient.
 E] Ne pas médicaliser à outrances.
 
-Correction officielle - janvier 2020 Q39 = A,B,C,D,E
+Correction officielle - janvier 2020 Q39 = B,C,D,E
 
 # janvier 2020 Q40 - Patient qui délire
 

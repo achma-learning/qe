@@ -1947,13 +1947,9 @@
   },
   "Novembre 2024#37": {
    "c": [
-    "Psychopharmacologie"
+    "Trouble panique"
    ],
-   "flags": [
-    "not_found",
-    "other_module"
-   ],
-   "why": "Randomisation = méthodologie/épidémiologie, hors santé mentale"
+   "why": "Q37 réelle (trouble panique) — remplace une question de santé publique copiée par erreur"
   },
   "Novembre 2024#38": {
    "c": [

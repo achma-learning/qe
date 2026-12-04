@@ -171,10 +171,44 @@
     const c50 = Math.max(0, Math.min(50, Math.round((c / total) * 50)));
     return t50[c50] || 0;
   }
-  // Minimum number of correct answers needed to reach 10/20 (validation).
-  function examPassThreshold(total) {
-    for (let c = 0; c <= total; c++) if (examGrade(c, total) >= 10) return c;
+
+  // Fewest good answers whose barème note reaches `note20` on a `total`-question paper.
+  function examGradeThreshold(total, note20) {
+    for (let c = 0; c <= total; c++) if (examGrade(c, total) >= note20) return c;
     return total;
+  }
+
+  // ----- FMPM validation thresholds (docs/validation, validation.html) -----
+  // Validation ≥ 10/20, compensation ≥ 7/20 — and 7/20 is also the floor every
+  // élément de module must reach (no compensation between elements). An
+  // element is graded linearly (correct / n × 20), so its thresholds are
+  // ⌈50 % · n⌉ and ⌈35 % · n⌉ (25 Q → 13 / 9, 40 → 20 / 14, 10 → 5 / 4); a
+  // single paper uses the official barème (50 Q → 30 / 22).
+  const RULE_VAL20 = 10, RULE_ELIM20 = 7;
+  const ruleNeed = (r, n) => Math.max(0, Math.ceil(r * n - 1e-9));
+  // `nq` from assets/modules.js: a number, or [min, max] when it varies by year.
+  function ruleNqRange(nq) { return Array.isArray(nq) ? nq : (nq ? [nq, nq] : null); }
+  function ruleSpan(a, b) { return a === b ? String(a) : `${a}–${b}`; }
+  // One row per element of the module's paper (or a single row for one paper):
+  //   { name, nq: '25' | '17–19' | '', val, comp }  (val / comp in good answers)
+  function moduleRuleRows(m) {
+    const ex = (m && m.exam) || {};
+    if (ex.subs && ex.subs.length) {
+      return ex.subs.map(d => {
+        const r = ruleNqRange(d.nq);
+        const vr = d.val || RULE_VAL20 / 20, cr = d.comp || RULE_ELIM20 / 20;
+        return {
+          name: d.name,
+          nq: r ? ruleSpan(r[0], r[1]) : '',
+          val: r ? ruleSpan(ruleNeed(vr, r[0]), ruleNeed(vr, r[1])) : Math.round(vr * 100) + ' %',
+          comp: r ? ruleSpan(ruleNeed(cr, r[0]), ruleNeed(cr, r[1])) : Math.round(cr * 100) + ' %',
+          linear: true,
+        };
+      });
+    }
+    const n = ex.nq || 50;
+    return [{ name: 'Épreuve unique', nq: String(n), val: String(examGradeThreshold(n, RULE_VAL20)),
+              comp: String(examGradeThreshold(n, RULE_ELIM20)), linear: false }];
   }
 
   // Build a bubble-sheet style correction grid that mirrors the FMPM answer
@@ -201,6 +235,7 @@
     };
     const rowFor = (j) => {
       const q = grp.questions[j];
+      if (q.annulled) return `<tr class="as-annul" title="Question annulée"><td class="as-qn">Q${q.qn}</td>${LETTERS.map(() => '<td class="as-cell na"></td>').join('')}</tr>`;
       return `<tr><td class="as-qn">Q${q.qn}</td>${LETTERS.map(L => cellFor(q, j, L)).join('')}</tr>`;
     };
     const head = `<tr><th class="as-qn"></th>${LETTERS.map(L => `<th>${L}</th>`).join('')}</tr>`;
@@ -842,6 +877,7 @@
       { key: 'curriculum', href: navBase + 'curriculum.html',    label: 'Curriculum', title: 'Programme officiel FMPM (S1–S10) par semestre' },
       { key: 'playlist',   href: navBase + 'playlist-fmpm.html', label: 'Playlist',   title: 'Playlist FMPM — Cours par semestre YouTube & Teams' },
       { key: 'data',       href: navBase + 'data.html',          label: 'Data',       title: 'Liens utiles — archives, drives et linktrees' },
+      { key: 'validation', href: navBase + 'validation.html',    label: 'Validation', title: 'Règles de validation FMPM, seuils par module et documents officiels' },
     ].filter(n => n.key !== opts.active)
      .map(n => `<a class="topbar-link" href="${n.href}" title="${escapeHtml(n.title)}">${n.label}</a>`).join('');
     top.innerHTML = `
@@ -1535,6 +1571,7 @@
     items.push({ icon: '🧠', title: 'AI report — fix my mistakes', sub: 'build a prompt from your wrong answers', run: go(onViewer ? '../report.html' : 'report.html') });
     items.push({ icon: '📈', title: 'High-yield analysis', sub: 'ranked high-yield docs per module', run: go(onViewer ? '../high-yield.html' : 'high-yield.html') });
     items.push({ icon: '🗂️', title: 'Data — liens utiles', sub: 'archives, drives, linktrees', run: go(onViewer ? '../data.html' : 'data.html') });
+    items.push({ icon: '⚖️', title: 'Validation des modules', sub: 'règles FMPM, seuils par module, barème, documents à partager', run: go(onViewer ? '../validation.html' : 'validation.html') });
     items.push({ icon: '⚙️', title: 'Settings', hint: 'S', run: showSettings });
     items.push({ icon: '⌨️', title: 'Keyboard shortcuts', hint: '?', run: showHelp });
     items.push({ icon: '🍅', title: (pomo.running ? 'Pause' : 'Start') + ' pomodoro', hint: 'P', run: pomoToggle });
@@ -1700,6 +1737,13 @@
     // UI can present it as an estimate rather than the official correction.
     const corrProbRe = /^Correction\s+probable\s*-\s*(.+?)\s+Q\s*(\d+)(?:\s*-\s*.+?)?\s*=\s*(.+)$/i;
     const numRe     = /^(\d+)[\.\)]\s+(.*)$/;
+    // A key counts only if it is letters A–E and separators ("A,B,D", "B, C").
+    // Anything else ("[pending]", "?") means no key — its letters must not be
+    // read as an answer ("[pending]" used to become D,E). "Annulée" marks a
+    // question the faculty cancelled (q.annulled); a following "Correction
+    // probable" line may still give an estimate to train on.
+    const keyRe     = /^[A-E](?:[\s,;\/+-]*[A-E])*$/i;
+    const annulRe   = /annul/i;
 
     let cur = null;
     let prevType = 'none'; // none | option | correction | url | separator | text | header
@@ -1751,14 +1795,15 @@
       if (cm) {
         const examName = cm[1].trim();
         const qn = parseInt(cm[2], 10);
-        const letters = (cm[3].toUpperCase().match(/[A-E]/g) || []);
+        const val = cm[3].trim();
         let target = null;
         if (cur && cur.exam === examName && cur.qn === qn) target = cur;
         else for (let j = questions.length - 1; j >= 0; j--) {
           if (questions[j].exam === examName && questions[j].qn === qn) { target = questions[j]; break; }
         }
-        if (target) {
-          target.correct = Array.from(new Set(letters));
+        if (target && annulRe.test(val)) target.annulled = true;
+        else if (target && keyRe.test(val)) {
+          target.correct = Array.from(new Set(val.toUpperCase().match(/[A-E]/g)));
           target.hasCorrection = true;
         }
         prevType = 'correction';
@@ -1770,13 +1815,14 @@
       if (pm) {
         const examName = pm[1].trim();
         const qn = parseInt(pm[2], 10);
-        const letters = (pm[3].toUpperCase().match(/[A-E]/g) || []);
+        const pval = pm[3].trim();
+        const letters = keyRe.test(pval) ? pval.toUpperCase().match(/[A-E]/g) : [];
         let target = null;
         if (cur && cur.exam === examName && cur.qn === qn) target = cur;
         else for (let j = questions.length - 1; j >= 0; j--) {
           if (questions[j].exam === examName && questions[j].qn === qn) { target = questions[j]; break; }
         }
-        if (target && !target.hasCorrection) {
+        if (target && !target.hasCorrection && letters.length) {
           target.correct = Array.from(new Set(letters));
           target.hasCorrection = true;
           target.isProbable = true;
@@ -2794,11 +2840,14 @@
 
       const correctLetters = (q.correct && q.correct.length) ? q.correct.join(', ') : '—';
       // Estimate badge for questions with no official key (Correction probable).
-      const probTag = q.isProbable ? ` <span class="prob-tag" title="Réponse estimée — pas de correction officielle">≈ probable</span>` : '';
+      const probTag = (q.annulled ? ` <span class="prob-tag annul" title="Question annulée par la faculté (barrée sur la grille officielle) — non comptée à l'examen">⊘ annulée</span>` : '')
+        + (q.isProbable ? ` <span class="prob-tag" title="Réponse estimée — pas de correction officielle">≈ probable</span>` : '');
       let feedback = '';
       if (checked) {
         const ev = evaluate();
-        if (ev.unknown) {
+        if (ev.unknown && q.annulled) {
+          feedback = `<div class="feedback show">⊘ Question annulée par la faculté — pas de correction.<small>${escapeHtml(q.exam)} — Q${q.qn} · non comptée à l'examen</small></div>`;
+        } else if (ev.unknown) {
           feedback = `<div class="feedback show">No official correction recorded for this question.<small>Choices revealed only · select an answer and try the next one.</small></div>`;
         } else if (ev.correct) {
           feedback = `<div class="feedback show ok">✓ Correct! (${correctLetters})${probTag}<small>${escapeHtml(q.exam)} — Q${q.qn}</small></div>`;
@@ -2925,17 +2974,15 @@
       const perQMs = Math.round((sess.durationSec * 1000) / Math.max(1, grp.questions.length));
       for (let j = 0; j < grp.questions.length; j++) {
         const ev = evaluateExamLocal(ei, j);
-        if (ev.kind === 'skipped') continue;
+        if (ev.kind === 'skipped' || ev.kind === 'annulled') continue;
         logActivity(ev.kind === 'correct', perQMs);
       }
       // FMPM barème: note /20, validation at ≥ 10/20 (e.g. ≥ 30/50 correct).
       const sc = examScore(ei);
-      const grade20 = examGrade(sc.correct, sc.total);
-      if (grade20 >= 10) {
-        toast(`✅ ${grp.name} validée — ${grade20.toFixed(2)}/20 (${sc.correct}/${sc.total})`, 'ok');
-      } else {
-        toast(`❌ ${grp.name} non validée — ${grade20.toFixed(2)}/20 (${sc.correct}/${sc.total})`, 'warn');
-      }
+      const rv = examRuleVerdict(ei);
+      const detail = rv.split ? ' · ' + rv.parts.map(p => `${p.name} ${p.correct}/${p.n}`).join(' · ') : ` (${sc.correct}/${sc.total})`;
+      const icon = { val: '✅', elem: '🟠', comp: '🟠', fail: '❌' }[rv.overall];
+      toast(`${icon} ${grp.name} — ${RULE_LABEL[rv.overall]} — ${rv.note.toFixed(2)}/20${detail}`, rv.overall === 'val' ? 'ok' : 'warn');
       viewMode = 'exam-review';
       stopExamTimer();
       reviewFilter = 'all';
@@ -2972,6 +3019,7 @@
       const q = grp.questions[localIdx];
       const got = sess.picked[localIdx] || [];
       const correct = q.correct || [];
+      if (q.annulled) return { kind: 'annulled' };   // cancelled by the faculty: not scored
       if (correct.length === 0) return { kind: got.length ? 'unknown' : 'skipped' };
       if (got.length === 0) return { kind: 'skipped' };
       const setG = new Set(got), setC = new Set(correct);
@@ -2987,7 +3035,7 @@
     function pctOf(n, d) { return d > 0 ? Math.round((n / d) * 100) : 0; }
     function examScore(ei) {
       const grp = exams[ei];
-      let correct = 0, partial = 0, wrong = 0, skipped = 0, unknown = 0;
+      let correct = 0, partial = 0, wrong = 0, skipped = 0, unknown = 0, annulled = 0;
       for (let j = 0; j < grp.questions.length; j++) {
         const ev = evaluateExamLocal(ei, j);
         if (ev.kind === 'correct') correct++;
@@ -2995,8 +3043,86 @@
         else if (ev.kind === 'wrong') wrong++;
         else if (ev.kind === 'skipped') skipped++;
         else if (ev.kind === 'unknown') unknown++;
+        else if (ev.kind === 'annulled') annulled++;
       }
-      return { correct, partial, wrong, skipped, unknown, total: grp.questions.length };
+      // Annulled questions leave the paper: the note is computed on the rest.
+      return { correct, partial, wrong, skipped, unknown, annulled, total: grp.questions.length - annulled };
+    }
+
+    // ===== FMPM validation rules (docs/validation: "La réforme médicale") =====
+    // Élément de module (sous-module) note = correct / n × 20. It cannot be
+    // acquired below 7/20, and elements never compensate each other.
+    // Module note = the official barème for a single paper; for a paper split
+    // into elements (assets/modules.js `exam.subs`), the mean of the element
+    // notes weighted by their number of questions.
+    //   validé       : module ≥ 10 and every element ≥ 7
+    //   élément(s)   : module ≥ 10 but an element < 7 → only it is retaken
+    //   compensable  : 7 ≤ module < 10, every element ≥ 7 (needs a yearly
+    //                  average ≥ 10, at most 2 modules)
+    //   rattrapage   : anything else
+    // Each question goes to its element on the real paper (lessonInfo.el), else
+    // to the sous-module of its first classified cours; element
+    // thresholds scale with the questions it has in this paper, rounded up
+    // (25 → 13 / 9, 40 → 20 / 14, 10 → 5 / 4, 17 → 9 / 6).
+    const VAL20 = RULE_VAL20, ELIM20 = RULE_ELIM20;
+    const examRule = module.exam || {};
+    const ruleSplit = !!(examRule.subs && lessonInfo);
+    function ruleSubOf(qIdx) {
+      const q = questions[qIdx];
+      const elG = lessonInfo.el && lessonInfo.el[q.exam + '#' + q.qn];   // element on the real paper
+      const gk = elG != null ? 'g' + elG : qKeys[qIdx].find(k => k[0] === 'g');
+      if (!gk) return -1;
+      const gName = lessonInfo.groups[parseInt(gk.slice(1), 10)];
+      return examRule.subs.findIndex(s => (s.groups || [s.name]).includes(gName));
+    }
+    function examRuleVerdict(ei) {
+      const grp = exams[ei], start = examStarts[ei];
+      const sc = examScore(ei);
+      let parts = [], unassigned = 0, note;
+      if (ruleSplit) {
+        parts = examRule.subs.map(d => ({ name: d.name, val: d.val || VAL20 / 20, comp: d.comp || ELIM20 / 20, n: 0, correct: 0 }));
+        for (let j = 0; j < grp.questions.length; j++) {
+          const kind = evaluateExamLocal(ei, j).kind;
+          if (kind === 'annulled') continue;
+          const si = ruleSubOf(start + j);
+          if (si < 0) { unassigned++; continue; }
+          parts[si].n++;
+          if (kind === 'correct') parts[si].correct++;
+        }
+        parts = parts.filter(p => p.n > 0);
+        parts.forEach(p => {
+          p.note = 20 * p.correct / p.n;
+          p.needVal = ruleNeed(p.val, p.n);
+          p.needComp = ruleNeed(p.comp, p.n);
+          p.status = p.correct >= p.needVal ? 'val' : p.correct >= p.needComp ? 'comp' : 'fail';
+        });
+        const nn = parts.reduce((a, p) => a + p.n, 0);
+        note = nn ? 20 * parts.reduce((a, p) => a + p.correct, 0) / nn : 0;
+      } else {
+        note = examGrade(sc.correct, sc.total);
+      }
+      const elim = parts.filter(p => p.status === 'fail');
+      const overall = note >= VAL20 ? (elim.length ? 'elem' : 'val')
+        : (note >= ELIM20 && !elim.length ? 'comp' : 'fail');
+      return {
+        parts, overall, note, unassigned, split: ruleSplit && parts.length > 0, elim,
+        needVal: examGradeThreshold(sc.total, VAL20), needComp: examGradeThreshold(sc.total, ELIM20),
+      };
+    }
+    const RULE_LABEL = { val: 'validé', elem: 'élément à repasser', comp: 'compensable', fail: 'rattrapage' };
+    const PART_LABEL = { val: '≥ 10', comp: '7 – 10', fail: '< 7 éliminatoire' };
+
+    // One line under the picker title: what this module's paper needs.
+    function examRuleInfoHtml() {
+      const rows = moduleRuleRows(module);
+      const relRoot = /\/modules\//.test(location.pathname) ? '../' : '';
+      const link = `<a href="${relRoot}validation.html#${encodeURIComponent(module.slug)}">Règles de validation ›</a>`;
+      if (rows[0].linear) {
+        const parts = rows.map(r => `<b>${escapeHtml(r.name)}</b>${r.nq ? ` (${escapeHtml(r.nq)} Q)` : ''} ≥ ${escapeHtml(r.val)} · non élim. ≥ ${escapeHtml(r.comp)}`).join(' &nbsp;|&nbsp; ');
+        return `<div class="exam-rule-info">⚖️ ${rows.length} éléments, chacun noté sur 20 : ${parts}. Module validé à ≥ 10/20 avec chaque élément ≥ 7/20 ; compensable entre 7 et 10. ${link}</div>`;
+      }
+      const r = rows[0];
+      return `<div class="exam-rule-info">⚖️ Épreuve unique au barème FMPM : <b>validation</b> ≥ 10/20 (${escapeHtml(r.val)}/${escapeHtml(r.nq)}) · <b>compensable</b> ≥ 7/20 (${escapeHtml(r.comp)}/${escapeHtml(r.nq)}, si moyenne annuelle ≥ 10) · en dessous : rattrapage. ${link}</div>`;
     }
 
     function renderExamPicker() {
@@ -3007,7 +3133,8 @@
         let status = '', statusCls = 'fresh';
         if (sess.submitted) {
           const s = examScore(ei);
-          status = `✓ ${s.correct}/${s.total} (${pctOf(s.correct, s.total)}%)`;
+          const rv = examRuleVerdict(ei);
+          status = `✓ ${s.correct}/${s.total} (${pctOf(s.correct, s.total)}%)${rv ? ' · ' + RULE_LABEL[rv.overall] : ''}`;
           statusCls = 'done';
         } else if (picks > 0) {
           status = `… ${picks}/${grp.questions.length} answered (in progress)`;
@@ -3033,6 +3160,7 @@
           <div class="head">
             <h2>📝 Exam Mode — ${escapeHtml(module.name)}</h2>
             <p>Pick an exam to take. You'll answer every question in one sitting, with no feedback. Submit at the end to see the full correction.</p>
+            ${examRuleInfoHtml()}
             <div class="hint">
               <kbd>1</kbd>–<kbd>9</kbd> open · <kbd>↑↓←→</kbd> focus · <kbd>Enter</kbd> start ·
               <kbd>Esc</kbd> / <kbd>0</kbd> dashboard ·
@@ -3227,21 +3355,56 @@
       const dur = sess.durationSec || 0;
       const durM = Math.floor(dur / 60), durS = String(dur % 60).padStart(2, '0');
       const scoreCls = score100 >= 70 ? 'good' : score100 >= 50 ? 'mid' : 'bad';
-      // FMPM barème grade + validation + bubble-sheet correction (template PDF).
-      const grade20 = examGrade(s.correct, s.total);
-      const validated = grade20 >= 10;
-      const threshold = examPassThreshold(s.total);
+      // FMPM verdict (validé / élément / compensable / rattrapage) + bubble-sheet correction.
+      const rv = examRuleVerdict(ei);
+      const verdictCls = { val: 'ok', elem: 'comp', comp: 'comp', fail: 'no' }[rv.overall];
       const answerSheetHtml = buildExamAnswerSheet(grp, sess, {
         module: module.name,
         niveau: (module.sem || '').toUpperCase(),
         session: grp.name,
       });
+      const f2 = (x) => x.toFixed(2);
+      const names = (ps) => ps.map(p => escapeHtml(p.name)).join(', ');
+      const why = {
+        val: `Note ≥ 10/20${rv.split ? ' et aucun élément sous 7/20' : ''} : module acquis.`,
+        elem: `Note du module ≥ 10/20 mais ${names(rv.elim)} &lt; 7/20 (éliminatoire) : seul cet élément se repasse au rattrapage.`,
+        comp: `7 ≤ note &lt; 10 : module compensable si la moyenne générale de l’année est ≥ 10/20 (2 modules compensés au maximum). Sinon rattrapage.`,
+        fail: rv.note < ELIM20
+          ? `Note &lt; 7/20 : pas de compensation possible, module à repasser au rattrapage.`
+          : `Note &lt; 10/20 avec ${names(rv.elim)} &lt; 7/20 : pas de compensation, module à repasser au rattrapage.`,
+      }[rv.overall];
+      const missVal = Math.max(0, rv.needVal - s.correct);
+      const scoreLine = rv.split
+        ? `${s.correct}/${s.total} bonnes réponses · note du module = moyenne des éléments pondérée par leur nombre de questions`
+        : `${s.correct}/${s.total} bonnes réponses · validation ≥ ${rv.needVal}/${s.total} (10/20) · compensation ≥ ${rv.needComp}/${s.total} (7/20)${missVal ? ` · il manque ${missVal} pour valider` : ''}`;
+      const ruleRow = (p) => {
+        const missV = Math.max(0, p.needVal - p.correct);
+        return `<tr class="${p.status}">
+            <td class="er-name">${escapeHtml(p.name)}</td>
+            <td class="er-num"><b>${p.correct}</b>/${p.n}</td>
+            <td class="er-num">${f2(p.note)}</td>
+            <td class="er-num">≥ ${p.needVal}</td>
+            <td class="er-num">≥ ${p.needComp}</td>
+            <td><span class="er-chip ${p.status}">${PART_LABEL[p.status]}</span>${missV ? ` <small>· manque ${missV}</small>` : ''}</td>
+          </tr>`;
+      };
+      const rulesHtml = !rv.split ? '' : `
+            <table class="exam-rules">
+              <thead><tr><th>Élément</th><th>Bonnes</th><th>/20</th><th>Valid. 10</th><th>Élim. 7</th><th></th></tr></thead>
+              <tbody>${rv.parts.map(ruleRow).join('')}</tbody>
+            </table>
+            <div class="ev-note">Élément de chaque question = sa partie dans l’épreuve (annales), à défaut le sous-module de son cours ; seuils proportionnels à son nombre de questions dans cette épreuve.${rv.unassigned ? ` ${rv.unassigned} question(s) sans élément, non comptée(s).` : ''}</div>`;
+      const verdictWord = { val: 'module validé', elem: 'élément à repasser', comp: 'module compensable', fail: 'non validé — rattrapage' }[rv.overall];
+      const verdictIcon = { ok: '✅ ', comp: '🟠 ', no: '❌ ' }[verdictCls];
+      const relRoot = /\/modules\//.test(location.pathname) ? '../' : '';
       const verdictHtml = `
-        <div class="exam-verdict ${validated ? 'ok' : 'no'}">
-          <div class="ev-grade">${grade20.toFixed(2)}<small>/20</small></div>
+        <div class="exam-verdict ${verdictCls}">
+          <div class="ev-grade">${f2(rv.note)}<small>/20</small></div>
           <div class="ev-main">
-            <div class="ev-title">${validated ? '✅ ' : '❌ '}${escapeHtml(grp.name)} ${validated ? 'validée' : 'non validée'}</div>
-            <div class="ev-sub">${s.correct}/${s.total} bonnes réponses · seuil de validation 10/20 (≥ ${threshold}/${s.total})${validated ? '' : ` · il manque ${Math.max(0, threshold - s.correct)} bonne(s) réponse(s)`}</div>
+            <div class="ev-title">${verdictIcon}${escapeHtml(grp.name)} — ${verdictWord}</div>
+            <div class="ev-sub">${scoreLine}${s.annulled ? ` · ${s.annulled} question(s) annulée(s) non comptée(s)` : ''}</div>
+            <div class="ev-why">${why} <a href="${relRoot}validation.html#${encodeURIComponent(module.slug)}">Règles de validation ›</a></div>
+            ${rulesHtml}
           </div>
         </div>`;
 
@@ -3251,7 +3414,7 @@
           if (qIdx < start || qIdx >= start + grp.questions.length) return { kind: 'untouched' };
           const li = qIdx - start;
           const ev = evaluateExamLocal(ei, li);
-          if (ev.kind === 'skipped') return { kind: 'untouched' };
+          if (ev.kind === 'skipped' || ev.kind === 'annulled') return { kind: 'untouched' };
           return { kind: ev.kind };
         },
         currentGlobal: inExam ? idx : -1,
@@ -3320,7 +3483,7 @@
             <div class="review-head">
               <div>
                 <h2>📊 ${escapeHtml(grp.name)} — Results</h2>
-                <div class="sub">${s.correct} correct · ${s.partial} partial · ${s.wrong} wrong · ${s.skipped} skipped${s.unknown ? ' · ' + s.unknown + ' no-correction' : ''}${dur ? ' · ' + durM + ':' + durS + ' taken' : ''} · Note ${grade20.toFixed(2)}/20</div>
+                <div class="sub">${s.correct} correct · ${s.partial} partial · ${s.wrong} wrong · ${s.skipped} skipped${s.unknown ? ' · ' + s.unknown + ' no-correction' : ''}${s.annulled ? ' · ' + s.annulled + ' annulée(s)' : ''}${dur ? ' · ' + durM + ':' + durS + ' taken' : ''} · Note ${rv.note.toFixed(2)}/20</div>
                 <div class="review-actions">
                   <button id="btn-exit-exam">‹ Pick another exam</button>
                   <button id="btn-restart-exam">↻ Retake this exam</button>
@@ -3468,6 +3631,7 @@
         wrong:   '✗ Wrong',
         skipped: '— Skipped',
         unknown: '? No official correction',
+        annulled: '⊘ Annulée (non comptée)',
       })[k] || k;
     }
 
@@ -5020,6 +5184,268 @@
     }, true);
   }
 
+  // ====================  VALIDATION PAGE (validation.html)  ============
+  // The FMPM rules for acquiring / compensating a module, the thresholds of
+  // every module's exam (from assets/modules.js `exam`), a note calculator on
+  // the official barème, and the official documents (docs/validation/) with
+  // open / download / share. Sharing: the Android app's QEAndroid.shareAsset
+  // (system share sheet with the PDF attached), else the Web Share API (the
+  // file itself when the browser can, else the link), else copy the link.
+  const VALIDATION_DOCS = [
+    { file: 'docs/validation/modalites-validation-fmpm.pdf', title: 'Modalités de validation — FMPM',
+      desc: '« La réforme médicale — quelques questions pratiques » : acquérir un module, compensation, TD/TP, capitalisation, algorithme après délibération.', tag: 'PDF · 1 p.' },
+    { file: 'docs/validation/bareme-correction-fmpm.pdf', title: 'Barème de correction des QCM',
+      desc: 'Note /20 selon le nombre de bonnes réponses, pour les épreuves de 50, 40, 30 et 20 questions (30/50 = 10/20).', tag: 'PDF · 1 p.' },
+    { file: 'docs/validation/feuille-reponses-qcm.pdf', title: 'Feuille de réponses QCM (entraînement)',
+      desc: 'Feuille de réponses A4 au format de l’examen (Q1–Q50, A–E), à imprimer pour s’entraîner en conditions réelles.', tag: 'PDF · A4' },
+    { file: 'docs/validation/elements-de-reponse.pdf', title: 'Éléments de réponse — modèle',
+      desc: 'Modèle vierge de la grille « CORRECTION » (éléments de réponse) utilisée pour corriger les copies.', tag: 'PDF · A4' },
+  ];
+
+  async function shareFile(href, title) {
+    const abs = new URL(href, location.href);
+    const name = decodeURIComponent(abs.pathname.split('/').pop());
+    if (IN_APP) {
+      if (typeof window.QEAndroid.shareAsset === 'function') {
+        try { window.QEAndroid.shareAsset(decodeURIComponent(abs.pathname), title); return; } catch {}
+      }
+      toast("Mets l'app à jour (v1.6+) pour partager le fichier", 'bad');
+      return;
+    }
+    if (navigator.share) {
+      try {
+        if (navigator.canShare && /^https?:$/.test(location.protocol)) {
+          const blob = await shareFile.fetch(abs.href);
+          const file = blob && new File([blob], name, { type: blob.type || 'application/pdf' });
+          if (file && navigator.canShare({ files: [file] })) {
+            await navigator.share({ files: [file], title, text: title + ' — FMPM' });
+            return;
+          }
+        }
+        await navigator.share({ title, text: title + ' — FMPM', url: abs.href });
+        return;
+      } catch (e) { if (e && e.name === 'AbortError') return; }
+    }
+    const ok = await copyText(abs.href);
+    toast(ok ? '📋 Lien copié — colle-le pour partager' : '❌ Partage impossible', ok ? 'ok' : 'bad');
+  }
+  // The PDF is fetched as soon as the finger / pointer goes down, so the
+  // click's share() still runs inside the browser's user-activation window.
+  shareFile.cache = new Map();
+  shareFile.fetch = (url) => {
+    if (!shareFile.cache.has(url)) {
+      shareFile.cache.set(url, fetch(url).then(r => (r.ok ? r.blob() : null)).catch(() => null));
+    }
+    return shareFile.cache.get(url);
+  };
+
+  function bootValidation() {
+    buildTopbar({ search: false, active: 'validation', crumbHtml: `<a href="index.html">Dashboard</a> · <b>Validation</b>` });
+    const root = document.getElementById('qe-root') || document.body.appendChild(Object.assign(document.createElement('div'), { id: 'qe-root' }));
+    const mods = window.QE_MODULES || [];
+    const sems = window.QE_SEMESTERS || {};
+
+    const docCard = (d) => `
+      <div class="dl-card">
+        <div class="dl-card-main">
+          <div class="dl-card-head">
+            <a class="dl-title" href="${escapeHtml(d.file)}" target="_blank" rel="noopener">${escapeHtml(d.title)}</a>
+            <span class="dl-tag">${escapeHtml(d.tag)}</span>
+          </div>
+          <p class="dl-desc">${escapeHtml(d.desc)}</p>
+        </div>
+        <div class="dl-card-actions">
+          <a class="dl-btn" href="${escapeHtml(d.file)}" target="_blank" rel="noopener">Ouvrir ↗</a>
+          ${IN_APP ? '' : `<a class="dl-copy" href="${escapeHtml(d.file)}" download>⬇ Télécharger</a>`}
+          <button class="dl-copy va-share" type="button" data-file="${escapeHtml(d.file)}" data-title="${escapeHtml(d.title)}">↗ Partager</button>
+        </div>
+      </div>`;
+
+    // S9 first, then S10, then the rest in order.
+    const ORDER = ['s9', 's10'];
+    const semKeys = Object.keys(sems).sort((a, b) => {
+      const ia = ORDER.indexOf(a), ib = ORDER.indexOf(b);
+      return (ia < 0 ? 9 : ia) - (ib < 0 ? 9 : ib) || (parseInt(a.slice(1), 10) - parseInt(b.slice(1), 10));
+    });
+    const modRow = (m) => {
+      const rows = moduleRuleRows(m);
+      const split = rows[0].linear;
+      const body = rows.map(r => `
+        <tr>
+          <td>${escapeHtml(r.name)}</td>
+          <td class="er-num">${escapeHtml(r.nq || '—')}</td>
+          <td class="er-num"><span class="er-chip val">≥ ${escapeHtml(r.val)}</span></td>
+          <td class="er-num"><span class="er-chip comp">≥ ${escapeHtml(r.comp)}</span></td>
+        </tr>`).join('');
+      return `
+        <div class="va-mod" id="${escapeHtml(m.slug)}">
+          <div class="va-mod-head">
+            <a href="modules/${escapeHtml(m.slug)}.html">${escapeHtml(m.name)}</a>
+            <span class="va-mod-kind">${split ? rows.length + ' éléments · note linéaire par élément' : 'épreuve unique · barème officiel'}</span>
+          </div>
+          <table class="exam-rules va-rules">
+            <thead><tr><th>${split ? 'Élément' : 'Épreuve'}</th><th>Questions</th><th>Validation ≥ 10/20</th><th>${split ? 'Non éliminatoire ≥ 7/20' : 'Compensation ≥ 7/20'}</th></tr></thead>
+            <tbody>${body}</tbody>
+          </table>
+        </div>`;
+    };
+    const semBlock = (k) => {
+      const list = mods.filter(m => m.sem === k);
+      if (!list.length) return '';
+      const hasSplit = list.some(m => m.exam && m.exam.subs);
+      return `
+        <section class="dl-group va-sem">
+          <h3 class="dl-group-title">${escapeHtml(sems[k] || k.toUpperCase())}</h3>
+          ${hasSplit ? '' : `<p class="dl-group-note">Une épreuve par module, notée au barème officiel. Les sous-modules de ce semestre ne sont pas encore renseignés comme éléments séparés : la règle « élément &lt; 7/20 » ne s'applique donc qu'au module entier.</p>`}
+          <div class="va-mods">${list.map(modRow).join('')}</div>
+        </section>`;
+    };
+
+    root.innerHTML = `
+      <div class="container dl-page va-page">
+        <div class="hero dl-hero">
+          <h1>⚖️ Validation des modules — FMPM</h1>
+          <p>Comment un module est acquis, compensé ou à repasser, les seuils de chaque épreuve
+             (S9 en premier) et les documents officiels à ouvrir, télécharger ou partager. Ces règles
+             sont celles qu'applique le <b>mode Examen</b> à la correction.</p>
+          <div class="va-hero-actions">
+            <button class="dl-btn va-share-page" type="button">↗ Partager cette page</button>
+          </div>
+        </div>
+
+        <section class="dl-group">
+          <h2 class="dl-group-title">📄 Documents officiels</h2>
+          <p class="dl-group-note">Disponibles hors ligne. « Partager » envoie le PDF lui-même quand l'appareil le permet (WhatsApp, Drive, e-mail…), sinon son lien.</p>
+          <div class="dl-cards">${VALIDATION_DOCS.map(docCard).join('')}</div>
+        </section>
+
+        <section class="dl-group">
+          <h2 class="dl-group-title">📐 Les règles en bref</h2>
+          <div class="va-grid">
+            <div class="va-card">
+              <h4>✅ Acquérir un module</h4>
+              <ul>
+                <li>Module acquis si sa note est <b>≥ 10/20</b> <i>et</i> chaque élément de module <b>≥ 7/20</b>.</li>
+                <li>Un élément <b>&lt; 7/20</b> n'est jamais acquis, quelle que soit la note du module.</li>
+                <li>Module ≥ 10 mais un élément &lt; 7 : seul cet élément est refait au rattrapage.</li>
+                <li>Module &lt; 10 : <b>tous</b> ses éléments sont refaits, même ceux ≥ 10.</li>
+              </ul>
+            </div>
+            <div class="va-card">
+              <h4>🔁 Compenser</h4>
+              <ul>
+                <li>Pas de compensation entre les éléments d'un même module.</li>
+                <li>Un module se compense s'il a <b>≥ 7/20</b> et si la <b>moyenne générale de l'année ≥ 10/20</b>.</li>
+                <li><b>2 modules</b> compensés au maximum ; jamais à la fin du 1<sup>er</sup> partiel.</li>
+                <li>On peut repasser un module compensé (demande écrite au Vice-Doyen) : la meilleure note est gardée.</li>
+              </ul>
+            </div>
+            <div class="va-card">
+              <h4>🧪 TD / TP</h4>
+              <ul>
+                <li>10 à 20 % de la note du module (fixé par l'enseignant).</li>
+                <li>TD/TP &lt; 7/20 : jamais acquis — contacter l'enseignant responsable.</li>
+                <li>Écrit à repasser si module &lt; 10 ; la note de TD/TP ≥ 7 est gardée.</li>
+              </ul>
+            </div>
+            <div class="va-card">
+              <h4>📦 Capitalisation (redoublement)</h4>
+              <ul>
+                <li>Module <b>majeur ≥ 12/20</b> : acquis pour l'année suivante.</li>
+                <li>Module <b>mineur / complémentaire ≥ 10/20</b> : acquis définitivement.</li>
+                <li>Les stages cliniques ne sont pas capitalisés.</li>
+              </ul>
+            </div>
+            <div class="va-card va-wide">
+              <h4>🗓️ Déroulé</h4>
+              <p>Fin du 1<sup>er</sup> partiel : notes validées et affichées, sans compensation. Fin du 2<sup>e</sup> partiel,
+                 après délibération : <span class="er-chip val">réussite</span> · <span class="er-chip comp">réussite par compensation</span>
+                 · <span class="er-chip fail">rattrapage</span>. Après rattrapage : réussite · réussite par compensation · échec
+                 (→ modalités de capitalisation).</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="dl-group">
+          <h2 class="dl-group-title">🧮 Calculateur de note</h2>
+          <p class="dl-group-note">Épreuve unique : barème officiel (colonnes 50 / 40 / 30 / 20 Q, les autres tailles ramenées sur 50).
+            Élément de module : note linéaire, bonnes ÷ questions × 20.</p>
+          <div class="va-calc">
+            <label>Questions <input id="va-n" type="number" min="1" max="200" value="50" inputmode="numeric"></label>
+            <label>Bonnes réponses <input id="va-c" type="number" min="0" max="200" value="30" inputmode="numeric"></label>
+            <label>Notation
+              <select id="va-mode"><option value="bareme">Barème (épreuve unique)</option><option value="lin">Linéaire (élément)</option></select>
+            </label>
+            <div class="va-out" id="va-out" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <section class="dl-group">
+          <h2 class="dl-group-title">🎯 Seuils par module</h2>
+          <p class="dl-group-note">En nombre de bonnes réponses. Élément : validation ⌈50 %⌉, élimination sous ⌈35 %⌉ des questions.
+            Épreuve unique de 50 Q au barème : 30 = 10,00/20 · 22 = 7,25/20. Les questions annulées par la faculté sont retirées du total.
+            Quand le nombre de questions d'un élément varie d'une année à l'autre, le mode Examen recalcule les seuils sur l'épreuve réelle.</p>
+          ${semKeys.map(semBlock).join('')}
+        </section>
+
+
+        <div class="dl-foot">Source : Faculté de Médecine et de Pharmacie de Marrakech — en cas de doute, l'affichage officiel de la faculté fait foi.</div>
+      </div>
+    `;
+
+    // Calculator
+    const nI = root.querySelector('#va-n'), cI = root.querySelector('#va-c'), mI = root.querySelector('#va-mode'), out = root.querySelector('#va-out');
+    function calc() {
+      const n = Math.max(1, Math.min(200, parseInt(nI.value, 10) || 0));
+      const c = Math.max(0, Math.min(n, parseInt(cI.value, 10) || 0));
+      const lin = mI.value === 'lin';
+      const note = lin ? 20 * c / n : examGrade(c, n);
+      const needV = lin ? ruleNeed(0.5, n) : examGradeThreshold(n, RULE_VAL20);
+      const needC = lin ? ruleNeed(0.35, n) : examGradeThreshold(n, RULE_ELIM20);
+      const cls = note >= RULE_VAL20 ? 'val' : note >= RULE_ELIM20 ? 'comp' : 'fail';
+      const word = note >= RULE_VAL20 ? 'validé' : note >= RULE_ELIM20 ? (lin ? 'élément acquis, module à compléter' : 'compensable') : (lin ? 'élément éliminatoire' : 'rattrapage');
+      out.innerHTML = `<b class="va-note ${cls}">${note.toFixed(2)}<small>/20</small></b>
+        <span class="er-chip ${cls}">${escapeHtml(word)}</span>
+        <span class="va-need">validation ≥ ${needV} · ${lin ? 'élimination &lt; ' + needC : 'compensation ≥ ' + needC} sur ${n}</span>`;
+    }
+    [nI, cI, mI].forEach(el => el.addEventListener('input', calc));
+    calc();
+
+    root.addEventListener('pointerdown', (e) => {
+      const b = e.target.closest('.va-share');
+      if (b && !IN_APP && navigator.canShare && /^https?:$/.test(location.protocol)) shareFile.fetch(new URL(b.dataset.file, location.href).href);
+    });
+    root.addEventListener('click', (e) => {
+      const b = e.target.closest('.va-share');
+      if (b) { shareFile(b.dataset.file, b.dataset.title); return; }
+      if (e.target.closest('.va-share-page')) {
+        const url = location.href.split('#')[0];
+        if (!IN_APP && navigator.share) {
+          navigator.share({ title: 'Validation des modules — FMPM', url }).catch(err => {
+            if (!err || err.name !== 'AbortError') copyText(url).then(ok => ok && toast('📋 Lien copié', 'ok'));
+          });
+        } else if (IN_APP) {
+          shareFile(VALIDATION_DOCS[0].file, VALIDATION_DOCS[0].title);
+        } else {
+          copyText(url).then(ok => toast(ok ? '📋 Lien copié' : '❌ Copie impossible', ok ? 'ok' : 'bad'));
+        }
+      }
+    });
+
+    if (location.hash) {
+      const t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (t) { t.classList.add('va-hit'); setTimeout(() => t.scrollIntoView({ block: 'center' }), 50); }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K')) { e.preventDefault(); toggleCommandPalette(); return; }
+      if (handleOverlayKeys(e)) return;
+      if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT')) return;
+      if (handleGlobalKeys(e)) return;
+      if (e.key === '0' || (e.key === 'd' && !e.ctrlKey && !e.metaKey)) { e.preventDefault(); window.location.href = 'index.html'; }
+    }, true);
+  }
+
   function escapeHtml(s) {
     return String(s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   }
@@ -5273,6 +5699,7 @@
     bootCurriculum,
     bootPlaylistFMPM,
     bootData,
+    bootValidation,
     bootPlanner,
     showHelp,
     showSettings,
