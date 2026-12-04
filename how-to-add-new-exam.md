@@ -67,6 +67,8 @@ Piece by piece:
 - **Question text** — one or more lines, right under the header.
 - **Options** — one per line, starting with `A]` `B]` `C]` … (`A.` or `A)` also work). Up to `E`.
 - **Correction** *(optional)* — `Correction officielle - <Exam> Q<number> = <letters>`. List every correct letter: `A`, or `A C`, or `ACE` — all fine.
+  - **Several accepted answers:** separate them with `|`, the main one first: `= B,C,D,E | B,C,D`. Each one counts as fully correct.
+  - **Question annulled by the faculty:** add `(Annulée)` after the key, e.g. `= A,C,D,E (Annulée)`, or write just `= Annulée` when there is no key. The question is still corrected and scored normally, with a dark « Question annulée » banner above it.
 
 A question with **no** correction line still works; it just won't count toward your accuracy (the app marks it "no official answer" on purpose).
 
