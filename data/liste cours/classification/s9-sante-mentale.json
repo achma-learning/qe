@@ -302,81 +302,81 @@
    "conf": "low",
    "why": "Lévomépromazine, neuroleptique sédatif; could be hypnotiques context"
   },
-  "Normal 2025#1": {
+  "Février 2025#1": {
    "c": [
     "Les troubles bipolaires"
    ],
    "case": "Normal 2025#1-4"
   },
-  "Normal 2025#2": {
+  "Février 2025#2": {
    "c": [
     "Les troubles bipolaires"
    ],
    "case": "Normal 2025#1-4"
   },
-  "Normal 2025#3": {
+  "Février 2025#3": {
    "c": [
     "Les troubles bipolaires"
    ],
    "case": "Normal 2025#1-4"
   },
-  "Normal 2025#4": {
+  "Février 2025#4": {
    "c": [
     "Les troubles bipolaires"
    ],
    "case": "Normal 2025#1-4"
   },
-  "Normal 2025#5": {
+  "Février 2025#5": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Normal 2025#6": {
+  "Février 2025#6": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Normal 2025#7": {
+  "Février 2025#7": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Normal 2025#8": {
+  "Février 2025#8": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Normal 2025#9": {
+  "Février 2025#9": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Normal 2025#10": {
+  "Février 2025#10": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Normal 2025#11": {
+  "Février 2025#11": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Normal 2025#12": {
+  "Février 2025#12": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Normal 2025#13": {
+  "Février 2025#13": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Normal 2025#14": {
+  "Février 2025#14": {
    "c": [
     "Les addictions aux produits"
    ]
   },
-  "Normal 2025#15": {
+  "Février 2025#15": {
    "c": [
     "Delirium tremens"
    ],
@@ -385,55 +385,55 @@
    ],
    "why": "Delirium tremens has its own cours"
   },
-  "Normal 2025#16": {
+  "Février 2025#16": {
    "c": [
     "Trouble du spectre de l'autisme (TSA)"
    ]
   },
-  "Normal 2025#17": {
+  "Février 2025#17": {
    "c": [
     "Maltraitance et sévices"
    ]
   },
-  "Normal 2025#18": {
+  "Février 2025#18": {
    "c": [
     "TDAH"
    ]
   },
-  "Normal 2025#19": {
+  "Février 2025#19": {
    "c": [
     "L'échec scolaire (difficultés scolaires)"
    ]
   },
-  "Normal 2025#20": {
+  "Février 2025#20": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ]
   },
-  "Normal 2025#21": {
+  "Février 2025#21": {
    "c": [
     "Les schizophrénies"
    ]
   },
-  "Normal 2025#22": {
+  "Février 2025#22": {
    "c": [
     "Les délires chroniques non dissociatifs"
    ],
    "case": "Normal 2025#22-24"
   },
-  "Normal 2025#23": {
+  "Février 2025#23": {
    "c": [
     "Les délires chroniques non dissociatifs"
    ],
    "case": "Normal 2025#22-24"
   },
-  "Normal 2025#24": {
+  "Février 2025#24": {
    "c": [
     "Les délires chroniques non dissociatifs"
    ],
    "case": "Normal 2025#22-24"
   },
-  "Normal 2025#25": {
+  "Février 2025#25": {
    "c": [
     "Hystérie"
    ],
@@ -442,7 +442,7 @@
    ],
    "why": "Trouble de conversion = hystérie, not délire"
   },
-  "Normal 2025#26": {
+  "Février 2025#26": {
    "c": [
     "Hystérie"
    ],
@@ -451,32 +451,32 @@
    ],
    "why": "Traitement de l'hystérie, not délire"
   },
-  "Normal 2025#27": {
+  "Février 2025#27": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "Normal 2025#28": {
+  "Février 2025#28": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "Normal 2025#29": {
+  "Février 2025#29": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "Normal 2025#30": {
+  "Février 2025#30": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ]
   },
-  "Normal 2025#31": {
+  "Février 2025#31": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ]
   },
-  "Normal 2025#32": {
+  "Février 2025#32": {
    "c": [
     "Les troubles psychosomatiques"
    ],
@@ -485,96 +485,96 @@
    ],
    "why": "Prise en charge des troubles psychosomatiques, not neurologique"
   },
-  "Normal 2025#33": {
+  "Février 2025#33": {
    "c": [
     "Trouble obsessionnel compulsif (TOC)"
    ]
   },
-  "Normal 2025#34": {
+  "Février 2025#34": {
    "c": [
     "Trouble obsessionnel compulsif (TOC)"
    ]
   },
-  "Normal 2025#35": {
+  "Février 2025#35": {
    "c": [
     "Trouble panique"
    ]
   },
-  "Normal 2025#36": {
+  "Février 2025#36": {
    "c": [
     "Trouble de stress post-traumatique (PTSD)"
    ]
   },
-  "Normal 2025#37": {
+  "Février 2025#37": {
    "c": [
     "Troubles phobiques"
    ]
   },
-  "Normal 2025#38": {
+  "Février 2025#38": {
    "c": [
     "Trouble anxieux généralisé (TAG)"
    ]
   },
-  "Normal 2025#39": {
+  "Février 2025#39": {
    "c": [
     "Trouble anxieux généralisé (TAG)"
    ]
   },
-  "Normal 2025#40": {
+  "Février 2025#40": {
    "c": [
     "Trouble panique"
    ],
    "case": "Normal 2025#40-41"
   },
-  "Normal 2025#41": {
+  "Février 2025#41": {
    "c": [
     "Trouble panique"
    ],
    "case": "Normal 2025#40-41"
   },
-  "Normal 2025#42": {
+  "Février 2025#42": {
    "c": [
     "Trouble de stress post-traumatique (PTSD)"
    ]
   },
-  "Normal 2025#43": {
+  "Février 2025#43": {
    "c": [
     "Les antidépresseurs"
    ]
   },
-  "Normal 2025#44": {
+  "Février 2025#44": {
    "c": [
     "Les antidépresseurs"
    ]
   },
-  "Normal 2025#45": {
+  "Février 2025#45": {
    "c": [
     "Les antidépresseurs"
    ],
    "conf": "low",
    "why": "Serotonin physiology, framed within ATD course"
   },
-  "Normal 2025#46": {
+  "Février 2025#46": {
    "c": [
     "Les antidépresseurs"
    ]
   },
-  "Normal 2025#47": {
+  "Février 2025#47": {
    "c": [
     "Les antipsychotiques"
    ]
   },
-  "Normal 2025#48": {
+  "Février 2025#48": {
    "c": [
     "Les antipsychotiques"
    ]
   },
-  "Normal 2025#49": {
+  "Février 2025#49": {
    "c": [
     "Sismothérapie et stimulation magnétique transcrânienne (SMT)"
    ]
   },
-  "Normal 2025#50": {
+  "Février 2025#50": {
    "c": [
     "Sismothérapie et stimulation magnétique transcrânienne (SMT)"
    ]
@@ -1165,75 +1165,75 @@
     "Les thymorégulateurs"
    ]
   },
-  "Juin 2024#1": {
+  "Rattrapage Septembre 2024#1": {
    "c": [
     "Les états dépressifs"
    ],
    "case": "Juin 2024#1-3"
   },
-  "Juin 2024#2": {
+  "Rattrapage Septembre 2024#2": {
    "c": [
     "Les états dépressifs"
    ],
    "case": "Juin 2024#1-3"
   },
-  "Juin 2024#3": {
+  "Rattrapage Septembre 2024#3": {
    "c": [
     "Les états dépressifs"
    ],
    "case": "Juin 2024#1-3"
   },
-  "Juin 2024#4": {
+  "Rattrapage Septembre 2024#4": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Juin 2024#5": {
+  "Rattrapage Septembre 2024#5": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Juin 2024#6": {
+  "Rattrapage Septembre 2024#6": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Juin 2024#7": {
+  "Rattrapage Septembre 2024#7": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Juin 2024#8": {
+  "Rattrapage Septembre 2024#8": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Juin 2024#9": {
+  "Rattrapage Septembre 2024#9": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Juin 2024#10": {
+  "Rattrapage Septembre 2024#10": {
    "c": [
     "Les addictions aux produits"
    ]
   },
-  "Juin 2024#11": {
+  "Rattrapage Septembre 2024#11": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Juin 2024#12": {
+  "Rattrapage Septembre 2024#12": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Juin 2024#13": {
+  "Rattrapage Septembre 2024#13": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Juin 2024#14": {
+  "Rattrapage Septembre 2024#14": {
    "c": [
     "Delirium tremens"
    ],
@@ -1242,7 +1242,7 @@
    ],
    "why": "Delirium tremens has its own cours"
   },
-  "Juin 2024#15": {
+  "Rattrapage Septembre 2024#15": {
    "c": [
     "Risques et conduites suicidaires"
    ],
@@ -1251,57 +1251,57 @@
    ],
    "why": "Tentatives de suicide, not depression itself"
   },
-  "Juin 2024#16": {
+  "Rattrapage Septembre 2024#16": {
    "c": [
     "Trouble du spectre de l'autisme (TSA)"
    ]
   },
-  "Juin 2024#17": {
+  "Rattrapage Septembre 2024#17": {
    "c": [
     "Trouble du spectre de l'autisme (TSA)"
    ]
   },
-  "Juin 2024#18": {
+  "Rattrapage Septembre 2024#18": {
    "c": [
     "TDAH"
    ]
   },
-  "Juin 2024#19": {
+  "Rattrapage Septembre 2024#19": {
    "c": [
     "L'échec scolaire (difficultés scolaires)"
    ]
   },
-  "Juin 2024#20": {
+  "Rattrapage Septembre 2024#20": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ]
   },
-  "Juin 2024#21": {
+  "Rattrapage Septembre 2024#21": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ]
   },
-  "Juin 2024#22": {
+  "Rattrapage Septembre 2024#22": {
    "c": [
     "Accès psychotique aigu"
    ]
   },
-  "Juin 2024#23": {
+  "Rattrapage Septembre 2024#23": {
    "c": [
     "Accès psychotique aigu"
    ]
   },
-  "Juin 2024#24": {
+  "Rattrapage Septembre 2024#24": {
    "c": [
     "Les schizophrénies"
    ]
   },
-  "Juin 2024#25": {
+  "Rattrapage Septembre 2024#25": {
    "c": [
     "Les schizophrénies"
    ]
   },
-  "Juin 2024#26": {
+  "Rattrapage Septembre 2024#26": {
    "c": [
     "Hystérie"
    ],
@@ -1310,7 +1310,7 @@
    ],
    "why": "Question explicitly about hystérie"
   },
-  "Juin 2024#27": {
+  "Rattrapage Septembre 2024#27": {
    "c": [
     "Hystérie"
    ],
@@ -1319,100 +1319,100 @@
    ],
    "why": "Douleurs conversives = hystérie"
   },
-  "Juin 2024#28": {
+  "Rattrapage Septembre 2024#28": {
    "c": [
     "Manifestations psychiatriques de l'épilepsie"
    ]
   },
-  "Juin 2024#29": {
+  "Rattrapage Septembre 2024#29": {
    "c": [
     "Les délires chroniques non dissociatifs"
    ]
   },
-  "Juin 2024#30": {
+  "Rattrapage Septembre 2024#30": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "Juin 2024#31": {
+  "Rattrapage Septembre 2024#31": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "Juin 2024#32": {
+  "Rattrapage Septembre 2024#32": {
    "c": [
     "Les troubles des conduites sexuelles"
    ]
   },
-  "Juin 2024#33": {
+  "Rattrapage Septembre 2024#33": {
    "c": [
     "Trouble panique"
    ]
   },
-  "Juin 2024#34": {
+  "Rattrapage Septembre 2024#34": {
    "c": [
     "Trouble panique"
    ]
   },
-  "Juin 2024#35": {
+  "Rattrapage Septembre 2024#35": {
    "c": [
     "Troubles phobiques"
    ]
   },
-  "Juin 2024#36": {
+  "Rattrapage Septembre 2024#36": {
    "c": [
     "Troubles phobiques"
    ]
   },
-  "Juin 2024#37": {
+  "Rattrapage Septembre 2024#37": {
    "c": [
     "Troubles phobiques"
    ]
   },
-  "Juin 2024#38": {
+  "Rattrapage Septembre 2024#38": {
    "c": [
     "Trouble obsessionnel compulsif (TOC)"
    ]
   },
-  "Juin 2024#39": {
+  "Rattrapage Septembre 2024#39": {
    "c": [
     "Trouble obsessionnel compulsif (TOC)"
    ]
   },
-  "Juin 2024#40": {
+  "Rattrapage Septembre 2024#40": {
    "c": [
     "Trouble de stress post-traumatique (PTSD)"
    ]
   },
-  "Juin 2024#41": {
+  "Rattrapage Septembre 2024#41": {
    "c": [
     "Trouble anxieux généralisé (TAG)"
    ]
   },
-  "Juin 2024#42": {
+  "Rattrapage Septembre 2024#42": {
    "c": [
     "Trouble anxieux généralisé (TAG)"
    ]
   },
-  "Juin 2024#43": {
+  "Rattrapage Septembre 2024#43": {
    "c": [
     "Les hypnotiques"
    ],
    "case": "Juin 2024#43-46"
   },
-  "Juin 2024#44": {
+  "Rattrapage Septembre 2024#44": {
    "c": [
     "Les hypnotiques"
    ],
    "case": "Juin 2024#43-46"
   },
-  "Juin 2024#45": {
+  "Rattrapage Septembre 2024#45": {
    "c": [
     "Les hypnotiques"
    ],
    "case": "Juin 2024#43-46"
   },
-  "Juin 2024#46": {
+  "Rattrapage Septembre 2024#46": {
    "c": [
     "Les antipsychotiques"
    ],
@@ -1423,47 +1423,47 @@
    "conf": "low",
    "why": "Lévomépromazine, sedative neuroleptic as alternative to hypnotic"
   },
-  "Juin 2024#47": {
+  "Rattrapage Septembre 2024#47": {
    "c": [
     "Les antidépresseurs"
    ]
   },
-  "Juin 2024#48": {
+  "Rattrapage Septembre 2024#48": {
    "c": [
     "Les antidépresseurs"
    ],
    "conf": "low",
    "why": "Serotonin role; taught in antidepressant pharmacology"
   },
-  "Juin 2024#49": {
+  "Rattrapage Septembre 2024#49": {
    "c": [
     "Les antipsychotiques"
    ]
   },
-  "Juin 2024#50": {
+  "Rattrapage Septembre 2024#50": {
    "c": [
     "Les antipsychotiques"
    ]
   },
-  "Octobre 2024#1": {
+  "Exceptionnelle Octobre 2024#1": {
    "c": [
     "Les états dépressifs"
    ],
    "case": "Octobre 2024#1-5"
   },
-  "Octobre 2024#2": {
+  "Exceptionnelle Octobre 2024#2": {
    "c": [
     "Les états dépressifs"
    ],
    "case": "Octobre 2024#1-5"
   },
-  "Octobre 2024#3": {
+  "Exceptionnelle Octobre 2024#3": {
    "c": [
     "Les états dépressifs"
    ],
    "case": "Octobre 2024#1-5"
   },
-  "Octobre 2024#4": {
+  "Exceptionnelle Octobre 2024#4": {
    "c": [
     "Les troubles bipolaires"
    ],
@@ -1474,7 +1474,7 @@
    "conf": "low",
    "why": "Virage maniaque under antidepressant; bipolar vs antidépresseurs"
   },
-  "Octobre 2024#5": {
+  "Exceptionnelle Octobre 2024#5": {
    "c": [
     "Les troubles bipolaires"
    ],
@@ -1485,47 +1485,47 @@
    "conf": "low",
    "why": "CAT of virage maniaque: stop antidepressant"
   },
-  "Octobre 2024#6": {
+  "Exceptionnelle Octobre 2024#6": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Octobre 2024#7": {
+  "Exceptionnelle Octobre 2024#7": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Octobre 2024#8": {
+  "Exceptionnelle Octobre 2024#8": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Octobre 2024#9": {
+  "Exceptionnelle Octobre 2024#9": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Octobre 2024#10": {
+  "Exceptionnelle Octobre 2024#10": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Octobre 2024#11": {
+  "Exceptionnelle Octobre 2024#11": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Octobre 2024#12": {
+  "Exceptionnelle Octobre 2024#12": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Octobre 2024#13": {
+  "Exceptionnelle Octobre 2024#13": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Octobre 2024#14": {
+  "Exceptionnelle Octobre 2024#14": {
    "c": [
     "Psychothérapie"
    ],
@@ -1534,12 +1534,12 @@
    ],
    "why": "TCC is psychotherapy, not psychopharmacology"
   },
-  "Octobre 2024#15": {
+  "Exceptionnelle Octobre 2024#15": {
    "c": [
     "Les addictions aux produits"
    ]
   },
-  "Octobre 2024#16": {
+  "Exceptionnelle Octobre 2024#16": {
    "c": [
     "Delirium tremens"
    ],
@@ -1548,85 +1548,85 @@
    ],
    "why": "Delirium tremens has its own cours"
   },
-  "Octobre 2024#17": {
+  "Exceptionnelle Octobre 2024#17": {
    "c": [
     "Trouble du spectre de l'autisme (TSA)"
    ]
   },
-  "Octobre 2024#18": {
+  "Exceptionnelle Octobre 2024#18": {
    "c": [
     "Trouble du spectre de l'autisme (TSA)"
    ]
   },
-  "Octobre 2024#19": {
+  "Exceptionnelle Octobre 2024#19": {
    "c": [
     "TDAH"
    ]
   },
-  "Octobre 2024#20": {
+  "Exceptionnelle Octobre 2024#20": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ],
    "case": "Octobre 2024#20-22"
   },
-  "Octobre 2024#21": {
+  "Exceptionnelle Octobre 2024#21": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ],
    "case": "Octobre 2024#20-22"
   },
-  "Octobre 2024#22": {
+  "Exceptionnelle Octobre 2024#22": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ],
    "case": "Octobre 2024#20-22"
   },
-  "Octobre 2024#23": {
+  "Exceptionnelle Octobre 2024#23": {
    "c": [
     "Accès psychotique aigu"
    ]
   },
-  "Octobre 2024#24": {
+  "Exceptionnelle Octobre 2024#24": {
    "c": [
     "Accès psychotique aigu"
    ]
   },
-  "Octobre 2024#25": {
+  "Exceptionnelle Octobre 2024#25": {
    "c": [
     "Les schizophrénies"
    ]
   },
-  "Octobre 2024#26": {
+  "Exceptionnelle Octobre 2024#26": {
    "c": [
     "Les schizophrénies"
    ]
   },
-  "Octobre 2024#27": {
+  "Exceptionnelle Octobre 2024#27": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "Octobre 2024#28": {
+  "Exceptionnelle Octobre 2024#28": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "Octobre 2024#29": {
+  "Exceptionnelle Octobre 2024#29": {
    "c": [
     "Les troubles des conduites sexuelles"
    ]
   },
-  "Octobre 2024#30": {
+  "Exceptionnelle Octobre 2024#30": {
    "c": [
     "Les troubles des conduites sexuelles"
    ]
   },
-  "Octobre 2024#31": {
+  "Exceptionnelle Octobre 2024#31": {
    "c": [
     "Les délires chroniques non dissociatifs"
    ]
   },
-  "Octobre 2024#32": {
+  "Exceptionnelle Octobre 2024#32": {
    "c": [
     "Hystérie"
    ],
@@ -1635,75 +1635,75 @@
    ],
    "why": "Trouble de conversion = hystérie"
   },
-  "Octobre 2024#33": {
+  "Exceptionnelle Octobre 2024#33": {
    "c": [
     "Trouble obsessionnel compulsif (TOC)"
    ]
   },
-  "Octobre 2024#34": {
+  "Exceptionnelle Octobre 2024#34": {
    "c": [
     "Trouble anxieux généralisé (TAG)"
    ]
   },
-  "Octobre 2024#35": {
+  "Exceptionnelle Octobre 2024#35": {
    "c": [
     "Trouble panique"
    ]
   },
-  "Octobre 2024#36": {
+  "Exceptionnelle Octobre 2024#36": {
    "c": [
     "Trouble de stress post-traumatique (PTSD)"
    ]
   },
-  "Octobre 2024#37": {
+  "Exceptionnelle Octobre 2024#37": {
    "c": [
     "Trouble panique"
    ]
   },
-  "Octobre 2024#38": {
+  "Exceptionnelle Octobre 2024#38": {
    "c": [
     "Troubles phobiques"
    ]
   },
-  "Octobre 2024#39": {
+  "Exceptionnelle Octobre 2024#39": {
    "c": [
     "Troubles phobiques"
    ]
   },
-  "Octobre 2024#40": {
+  "Exceptionnelle Octobre 2024#40": {
    "c": [
     "Trouble panique"
    ]
   },
-  "Octobre 2024#41": {
+  "Exceptionnelle Octobre 2024#41": {
    "c": [
     "Trouble anxieux généralisé (TAG)"
    ]
   },
-  "Octobre 2024#42": {
+  "Exceptionnelle Octobre 2024#42": {
    "c": [
     "Trouble de stress post-traumatique (PTSD)"
    ]
   },
-  "Octobre 2024#43": {
+  "Exceptionnelle Octobre 2024#43": {
    "c": [
     "Les antidépresseurs"
    ],
    "case": "Octobre 2024#43-50"
   },
-  "Octobre 2024#44": {
+  "Exceptionnelle Octobre 2024#44": {
    "c": [
     "Les antidépresseurs"
    ],
    "case": "Octobre 2024#43-50"
   },
-  "Octobre 2024#45": {
+  "Exceptionnelle Octobre 2024#45": {
    "c": [
     "Les antidépresseurs"
    ],
    "case": "Octobre 2024#43-50"
   },
-  "Octobre 2024#46": {
+  "Exceptionnelle Octobre 2024#46": {
    "c": [
     "Les anxiolytiques"
    ],
@@ -1713,7 +1713,7 @@
    ],
    "why": "Alprazolam as anxiolytic adjuvant"
   },
-  "Octobre 2024#47": {
+  "Exceptionnelle Octobre 2024#47": {
    "c": [
     "Les antipsychotiques"
    ],
@@ -1723,7 +1723,7 @@
    ],
    "why": "Olanzapine for severe agitated depression"
   },
-  "Octobre 2024#48": {
+  "Exceptionnelle Octobre 2024#48": {
    "c": [
     "Les antipsychotiques"
    ],
@@ -1733,7 +1733,7 @@
    ],
    "why": "Contraindication of olanzapine"
   },
-  "Octobre 2024#49": {
+  "Exceptionnelle Octobre 2024#49": {
    "c": [
     "Les antipsychotiques"
    ],
@@ -1743,7 +1743,7 @@
    ],
    "why": "Lévomépromazine for agitation and insomnia"
   },
-  "Octobre 2024#50": {
+  "Exceptionnelle Octobre 2024#50": {
    "c": [
     "Les antipsychotiques"
    ],
@@ -1754,75 +1754,75 @@
    "conf": "low",
    "why": "Anticholinergic side effect of prescribed olanzapine"
   },
-  "Novembre 2024#1": {
+  "Exceptionnelle Novembre 2024#1": {
    "c": [
     "Les états dépressifs"
    ],
    "case": "Novembre 2024#1-3"
   },
-  "Novembre 2024#2": {
+  "Exceptionnelle Novembre 2024#2": {
    "c": [
     "Les états dépressifs"
    ],
    "case": "Novembre 2024#1-3"
   },
-  "Novembre 2024#3": {
+  "Exceptionnelle Novembre 2024#3": {
    "c": [
     "Les états dépressifs"
    ],
    "case": "Novembre 2024#1-3"
   },
-  "Novembre 2024#4": {
+  "Exceptionnelle Novembre 2024#4": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Novembre 2024#5": {
+  "Exceptionnelle Novembre 2024#5": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Novembre 2024#6": {
+  "Exceptionnelle Novembre 2024#6": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Novembre 2024#7": {
+  "Exceptionnelle Novembre 2024#7": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Novembre 2024#8": {
+  "Exceptionnelle Novembre 2024#8": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Novembre 2024#9": {
+  "Exceptionnelle Novembre 2024#9": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Novembre 2024#10": {
+  "Exceptionnelle Novembre 2024#10": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Novembre 2024#11": {
+  "Exceptionnelle Novembre 2024#11": {
    "c": [
     "Les addictions aux produits"
    ]
   },
-  "Novembre 2024#12": {
+  "Exceptionnelle Novembre 2024#12": {
    "c": [
     "Les addictions aux produits"
    ]
   },
-  "Novembre 2024#13": {
+  "Exceptionnelle Novembre 2024#13": {
    "c": [
     "Les addictions aux produits"
    ]
   },
-  "Novembre 2024#14": {
+  "Exceptionnelle Novembre 2024#14": {
    "c": [
     "Alcoolisme"
    ],
@@ -1831,92 +1831,92 @@
    ],
    "why": "Coma alcoolique = intoxication alcoolique aiguë"
   },
-  "Novembre 2024#15": {
+  "Exceptionnelle Novembre 2024#15": {
    "c": [
     "TDAH"
    ]
   },
-  "Novembre 2024#16": {
+  "Exceptionnelle Novembre 2024#16": {
    "c": [
     "Trouble du spectre de l'autisme (TSA)"
    ]
   },
-  "Novembre 2024#17": {
+  "Exceptionnelle Novembre 2024#17": {
    "c": [
     "L'échec scolaire (difficultés scolaires)"
    ]
   },
-  "Novembre 2024#18": {
+  "Exceptionnelle Novembre 2024#18": {
    "c": [
     "Dépression de l'enfant et de l'adolescent"
    ]
   },
-  "Novembre 2024#19": {
+  "Exceptionnelle Novembre 2024#19": {
    "c": [
     "Maltraitance et sévices"
    ]
   },
-  "Novembre 2024#20": {
+  "Exceptionnelle Novembre 2024#20": {
    "c": [
     "Accès psychotique aigu"
    ]
   },
-  "Novembre 2024#21": {
+  "Exceptionnelle Novembre 2024#21": {
    "c": [
     "Accès psychotique aigu"
    ]
   },
-  "Novembre 2024#22": {
+  "Exceptionnelle Novembre 2024#22": {
    "c": [
     "Les schizophrénies"
    ]
   },
-  "Novembre 2024#23": {
+  "Exceptionnelle Novembre 2024#23": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ]
   },
-  "Novembre 2024#24": {
+  "Exceptionnelle Novembre 2024#24": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ]
   },
-  "Novembre 2024#25": {
+  "Exceptionnelle Novembre 2024#25": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "Novembre 2024#26": {
+  "Exceptionnelle Novembre 2024#26": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "Novembre 2024#27": {
+  "Exceptionnelle Novembre 2024#27": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "Novembre 2024#28": {
+  "Exceptionnelle Novembre 2024#28": {
    "c": [
     "Les troubles des conduites sexuelles"
    ]
   },
-  "Novembre 2024#29": {
+  "Exceptionnelle Novembre 2024#29": {
    "c": [
     "Les troubles des conduites sexuelles"
    ]
   },
-  "Novembre 2024#30": {
+  "Exceptionnelle Novembre 2024#30": {
    "c": [
     "Les délires chroniques non dissociatifs"
    ]
   },
-  "Novembre 2024#31": {
+  "Exceptionnelle Novembre 2024#31": {
    "c": [
     "Les délires chroniques non dissociatifs"
    ]
   },
-  "Novembre 2024#32": {
+  "Exceptionnelle Novembre 2024#32": {
    "c": [
     "Hystérie"
    ],
@@ -1925,99 +1925,99 @@
    ],
    "why": "Prise en charge de l'hystérie, not délire"
   },
-  "Novembre 2024#33": {
+  "Exceptionnelle Novembre 2024#33": {
    "c": [
     "Trouble obsessionnel compulsif (TOC)"
    ]
   },
-  "Novembre 2024#34": {
+  "Exceptionnelle Novembre 2024#34": {
    "c": [
     "Trouble anxieux généralisé (TAG)"
    ]
   },
-  "Novembre 2024#35": {
+  "Exceptionnelle Novembre 2024#35": {
    "c": [
     "Trouble panique"
    ]
   },
-  "Novembre 2024#36": {
+  "Exceptionnelle Novembre 2024#36": {
    "c": [
     "Trouble de stress post-traumatique (PTSD)"
    ]
   },
-  "Novembre 2024#37": {
+  "Exceptionnelle Novembre 2024#37": {
    "c": [
     "Trouble panique"
    ],
    "why": "Q37 réelle (trouble panique) — remplace une question de santé publique copiée par erreur"
   },
-  "Novembre 2024#38": {
+  "Exceptionnelle Novembre 2024#38": {
    "c": [
     "Trouble obsessionnel compulsif (TOC)"
    ],
    "case": "Novembre 2024#38-39"
   },
-  "Novembre 2024#39": {
+  "Exceptionnelle Novembre 2024#39": {
    "c": [
     "Trouble obsessionnel compulsif (TOC)"
    ],
    "case": "Novembre 2024#38-39"
   },
-  "Novembre 2024#40": {
+  "Exceptionnelle Novembre 2024#40": {
    "c": [
     "Troubles phobiques"
    ],
    "case": "Novembre 2024#40-41"
   },
-  "Novembre 2024#41": {
+  "Exceptionnelle Novembre 2024#41": {
    "c": [
     "Troubles phobiques"
    ],
    "case": "Novembre 2024#40-41"
   },
-  "Novembre 2024#42": {
+  "Exceptionnelle Novembre 2024#42": {
    "c": [
     "Trouble de stress post-traumatique (PTSD)"
    ]
   },
-  "Novembre 2024#43": {
+  "Exceptionnelle Novembre 2024#43": {
    "c": [
     "Les antidépresseurs"
    ]
   },
-  "Novembre 2024#44": {
+  "Exceptionnelle Novembre 2024#44": {
    "c": [
     "Les antidépresseurs"
    ],
    "conf": "low",
    "why": "Sérotonine, neurotransmission générale; closest antidépresseurs"
   },
-  "Novembre 2024#45": {
+  "Exceptionnelle Novembre 2024#45": {
    "c": [
     "Les antipsychotiques"
    ]
   },
-  "Novembre 2024#46": {
+  "Exceptionnelle Novembre 2024#46": {
    "c": [
     "Les antipsychotiques"
    ]
   },
-  "Novembre 2024#47": {
+  "Exceptionnelle Novembre 2024#47": {
    "c": [
     "Les thymorégulateurs"
    ]
   },
-  "Novembre 2024#48": {
+  "Exceptionnelle Novembre 2024#48": {
    "c": [
     "Les anxiolytiques"
    ]
   },
-  "Novembre 2024#49": {
+  "Exceptionnelle Novembre 2024#49": {
    "c": [
     "Les hypnotiques"
    ]
   },
-  "Novembre 2024#50": {
+  "Exceptionnelle Novembre 2024#50": {
    "c": [
     "Sismothérapie et stimulation magnétique transcrânienne (SMT)"
    ]
@@ -2598,76 +2598,76 @@
    ],
    "why": "Alprazolam adjuvant = anxiolytique"
   },
-  "Janvier 2022#1": {
+  "Mai 2022#1": {
    "c": [
     "Les troubles bipolaires"
    ],
    "case": "Janvier 2022#1-4"
   },
-  "Janvier 2022#2": {
+  "Mai 2022#2": {
    "c": [
     "Les troubles bipolaires"
    ],
    "case": "Janvier 2022#1-4"
   },
-  "Janvier 2022#3": {
+  "Mai 2022#3": {
    "c": [
     "Les troubles bipolaires"
    ],
    "case": "Janvier 2022#1-4"
   },
-  "Janvier 2022#4": {
+  "Mai 2022#4": {
    "c": [
     "Les troubles bipolaires"
    ],
    "case": "Janvier 2022#1-4"
   },
-  "Janvier 2022#5": {
+  "Mai 2022#5": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Janvier 2022#6": {
+  "Mai 2022#6": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Janvier 2022#7": {
+  "Mai 2022#7": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Janvier 2022#8": {
+  "Mai 2022#8": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Janvier 2022#9": {
+  "Mai 2022#9": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Janvier 2022#10": {
+  "Mai 2022#10": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Janvier 2022#11": {
+  "Mai 2022#11": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Janvier 2022#12": {
+  "Mai 2022#12": {
    "c": [
     "Les addictions aux produits"
    ]
   },
-  "Janvier 2022#13": {
+  "Mai 2022#13": {
    "c": [
     "Les addictions aux produits"
    ]
   },
-  "Janvier 2022#14": {
+  "Mai 2022#14": {
    "c": [
     "Alcoolisme",
     "Les états dépressifs"
@@ -2678,71 +2678,71 @@
    ],
    "why": "Dépression secondaire chez l'alcoolique"
   },
-  "Janvier 2022#15": {
+  "Mai 2022#15": {
    "c": [
     "TDAH"
    ]
   },
-  "Janvier 2022#16": {
+  "Mai 2022#16": {
    "c": [
     "Trouble du spectre de l'autisme (TSA)"
    ]
   },
-  "Janvier 2022#17": {
+  "Mai 2022#17": {
    "c": [
     "Dépression de l'enfant et de l'adolescent"
    ]
   },
-  "Janvier 2022#18": {
+  "Mai 2022#18": {
    "c": [
     "L'échec scolaire (difficultés scolaires)"
    ]
   },
-  "Janvier 2022#19": {
+  "Mai 2022#19": {
    "c": [
     "Maltraitance et sévices"
    ]
   },
-  "Janvier 2022#20": {
+  "Mai 2022#20": {
    "c": [
     "Accès psychotique aigu"
    ],
    "case": "Janvier 2022#20-23"
   },
-  "Janvier 2022#21": {
+  "Mai 2022#21": {
    "c": [
     "Accès psychotique aigu"
    ],
    "case": "Janvier 2022#20-23"
   },
-  "Janvier 2022#22": {
+  "Mai 2022#22": {
    "c": [
     "Accès psychotique aigu"
    ],
    "case": "Janvier 2022#20-23"
   },
-  "Janvier 2022#23": {
+  "Mai 2022#23": {
    "c": [
     "Accès psychotique aigu"
    ],
    "case": "Janvier 2022#20-23"
   },
-  "Janvier 2022#24": {
+  "Mai 2022#24": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "Janvier 2022#25": {
+  "Mai 2022#25": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "Janvier 2022#26": {
+  "Mai 2022#26": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "Janvier 2022#27": {
+  "Mai 2022#27": {
    "c": [
     "Hystérie"
    ],
@@ -2751,7 +2751,7 @@
    ],
    "why": "Crise conversive = hystérie, not délire"
   },
-  "Janvier 2022#28": {
+  "Mai 2022#28": {
    "c": [
     "Hystérie"
    ],
@@ -2760,134 +2760,134 @@
    ],
    "why": "Trouble de conversion = hystérie, not délire"
   },
-  "Janvier 2022#29": {
+  "Mai 2022#29": {
    "c": [
     "Les schizophrénies"
    ]
   },
-  "Janvier 2022#30": {
+  "Mai 2022#30": {
    "c": [
     "Les troubles des conduites sexuelles"
    ]
   },
-  "Janvier 2022#31": {
+  "Mai 2022#31": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ]
   },
-  "Janvier 2022#32": {
+  "Mai 2022#32": {
    "c": [
     "Les délires chroniques non dissociatifs"
    ]
   },
-  "Janvier 2022#33": {
+  "Mai 2022#33": {
    "c": [
     "Troubles phobiques"
    ],
    "case": "Janvier 2022#33-35"
   },
-  "Janvier 2022#34": {
+  "Mai 2022#34": {
    "c": [
     "Troubles phobiques"
    ],
    "case": "Janvier 2022#33-35"
   },
-  "Janvier 2022#35": {
+  "Mai 2022#35": {
    "c": [
     "Troubles phobiques"
    ],
    "case": "Janvier 2022#33-35"
   },
-  "Janvier 2022#36": {
+  "Mai 2022#36": {
    "c": [
     "Troubles phobiques"
    ]
   },
-  "Janvier 2022#37": {
+  "Mai 2022#37": {
    "c": [
     "Trouble panique"
    ]
   },
-  "Janvier 2022#38": {
+  "Mai 2022#38": {
    "c": [
     "Trouble panique"
    ]
   },
-  "Janvier 2022#39": {
+  "Mai 2022#39": {
    "c": [
     "Trouble anxieux généralisé (TAG)"
    ]
   },
-  "Janvier 2022#40": {
+  "Mai 2022#40": {
    "c": [
     "Trouble anxieux généralisé (TAG)"
    ]
   },
-  "Janvier 2022#41": {
+  "Mai 2022#41": {
    "c": [
     "Trouble obsessionnel compulsif (TOC)"
    ]
   },
-  "Janvier 2022#42": {
+  "Mai 2022#42": {
    "c": [
     "Trouble obsessionnel compulsif (TOC)"
    ]
   },
-  "Janvier 2022#43": {
+  "Mai 2022#43": {
    "c": [
     "Les antidépresseurs"
    ]
   },
-  "Janvier 2022#44": {
+  "Mai 2022#44": {
    "c": [
     "Les antidépresseurs"
    ],
    "conf": "low",
    "why": "Rôle de la sérotonine, pharmacologie générale"
   },
-  "Janvier 2022#45": {
+  "Mai 2022#45": {
    "c": [
     "Les antipsychotiques"
    ]
   },
-  "Janvier 2022#46": {
+  "Mai 2022#46": {
    "c": [
     "Les antipsychotiques"
    ]
   },
-  "Janvier 2022#47": {
+  "Mai 2022#47": {
    "c": [
     "Les thymorégulateurs"
    ]
   },
-  "Janvier 2022#48": {
+  "Mai 2022#48": {
    "c": [
     "Les anxiolytiques"
    ]
   },
-  "Janvier 2022#49": {
+  "Mai 2022#49": {
    "c": [
     "Les hypnotiques"
    ]
   },
-  "Janvier 2022#50": {
+  "Mai 2022#50": {
    "c": [
     "Sismothérapie et stimulation magnétique transcrânienne (SMT)"
    ]
   },
-  "Juin 2022#1": {
+  "Juillet 2022#1": {
    "c": [
     "Les états dépressifs"
    ],
    "case": "Juin 2022#1-4"
   },
-  "Juin 2022#2": {
+  "Juillet 2022#2": {
    "c": [
     "Les états dépressifs"
    ],
    "case": "Juin 2022#1-4"
   },
-  "Juin 2022#3": {
+  "Juillet 2022#3": {
    "c": [
     "Les troubles bipolaires"
    ],
@@ -2897,7 +2897,7 @@
    ],
    "why": "Virage maniaque sous antidépresseur = bipolaire type III"
   },
-  "Juin 2022#4": {
+  "Juillet 2022#4": {
    "c": [
     "Les troubles bipolaires"
    ],
@@ -2907,47 +2907,47 @@
    ],
    "why": "CAT d'un virage maniaque induit"
   },
-  "Juin 2022#5": {
+  "Juillet 2022#5": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Juin 2022#6": {
+  "Juillet 2022#6": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Juin 2022#7": {
+  "Juillet 2022#7": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Juin 2022#8": {
+  "Juillet 2022#8": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Juin 2022#9": {
+  "Juillet 2022#9": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Juin 2022#10": {
+  "Juillet 2022#10": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Juin 2022#11": {
+  "Juillet 2022#11": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Juin 2022#12": {
+  "Juillet 2022#12": {
    "c": [
     "Les addictions aux produits"
    ]
   },
-  "Juin 2022#13": {
+  "Juillet 2022#13": {
    "c": [
     "Troubles de la personnalité"
    ],
@@ -2956,32 +2956,32 @@
    ],
    "why": "Diagnostic de trouble de personnalité, not neurologique"
   },
-  "Juin 2022#14": {
+  "Juillet 2022#14": {
    "c": [
     "Alcoolisme"
    ]
   },
-  "Juin 2022#15": {
+  "Juillet 2022#15": {
    "c": [
     "Dépression de l'enfant et de l'adolescent"
    ]
   },
-  "Juin 2022#16": {
+  "Juillet 2022#16": {
    "c": [
     "Trouble du spectre de l'autisme (TSA)"
    ]
   },
-  "Juin 2022#17": {
+  "Juillet 2022#17": {
    "c": [
     "TDAH"
    ]
   },
-  "Juin 2022#18": {
+  "Juillet 2022#18": {
    "c": [
     "Trouble du spectre de l'autisme (TSA)"
    ]
   },
-  "Juin 2022#19": {
+  "Juillet 2022#19": {
    "c": [
     "Psychothérapie"
    ],
@@ -2990,70 +2990,70 @@
    ],
    "why": "TCC = psychothérapie, not psychopharmacologie"
   },
-  "Juin 2022#20": {
+  "Juillet 2022#20": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ],
    "case": "Juin 2022#20-22"
   },
-  "Juin 2022#21": {
+  "Juillet 2022#21": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ],
    "case": "Juin 2022#20-22"
   },
-  "Juin 2022#22": {
+  "Juillet 2022#22": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ],
    "case": "Juin 2022#20-22"
   },
-  "Juin 2022#23": {
+  "Juillet 2022#23": {
    "c": [
     "Accès psychotique aigu"
    ]
   },
-  "Juin 2022#24": {
+  "Juillet 2022#24": {
    "c": [
     "Accès psychotique aigu"
    ]
   },
-  "Juin 2022#25": {
+  "Juillet 2022#25": {
    "c": [
     "Les schizophrénies"
    ]
   },
-  "Juin 2022#26": {
+  "Juillet 2022#26": {
    "c": [
     "Les schizophrénies"
    ]
   },
-  "Juin 2022#27": {
+  "Juillet 2022#27": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "Juin 2022#28": {
+  "Juillet 2022#28": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "Juin 2022#29": {
+  "Juillet 2022#29": {
    "c": [
     "Les troubles des conduites sexuelles"
    ]
   },
-  "Juin 2022#30": {
+  "Juillet 2022#30": {
    "c": [
     "Les troubles des conduites sexuelles"
    ]
   },
-  "Juin 2022#31": {
+  "Juillet 2022#31": {
    "c": [
     "Les délires chroniques non dissociatifs"
    ]
   },
-  "Juin 2022#32": {
+  "Juillet 2022#32": {
    "c": [
     "Hystérie"
    ],
@@ -3062,99 +3062,99 @@
    ],
    "why": "Trouble de conversion = hystérie, not délire"
   },
-  "Juin 2022#33": {
+  "Juillet 2022#33": {
    "c": [
     "Trouble anxieux généralisé (TAG)"
    ],
    "case": "Juin 2022#33-35"
   },
-  "Juin 2022#34": {
+  "Juillet 2022#34": {
    "c": [
     "Trouble anxieux généralisé (TAG)"
    ],
    "case": "Juin 2022#33-35"
   },
-  "Juin 2022#35": {
+  "Juillet 2022#35": {
    "c": [
     "Trouble anxieux généralisé (TAG)"
    ],
    "case": "Juin 2022#33-35"
   },
-  "Juin 2022#36": {
+  "Juillet 2022#36": {
    "c": [
     "Trouble de stress post-traumatique (PTSD)"
    ],
    "case": "Juin 2022#36-39"
   },
-  "Juin 2022#37": {
+  "Juillet 2022#37": {
    "c": [
     "Trouble de stress post-traumatique (PTSD)"
    ],
    "case": "Juin 2022#36-39"
   },
-  "Juin 2022#38": {
+  "Juillet 2022#38": {
    "c": [
     "Trouble de stress post-traumatique (PTSD)"
    ],
    "case": "Juin 2022#36-39"
   },
-  "Juin 2022#39": {
+  "Juillet 2022#39": {
    "c": [
     "Trouble de stress post-traumatique (PTSD)"
    ],
    "case": "Juin 2022#36-39"
   },
-  "Juin 2022#40": {
+  "Juillet 2022#40": {
    "c": [
     "Trouble panique"
    ]
   },
-  "Juin 2022#41": {
+  "Juillet 2022#41": {
    "c": [
     "Trouble panique"
    ]
   },
-  "Juin 2022#42": {
+  "Juillet 2022#42": {
    "c": [
     "Trouble obsessionnel compulsif (TOC)"
    ]
   },
-  "Juin 2022#43": {
+  "Juillet 2022#43": {
    "c": [
     "Les antidépresseurs"
    ]
   },
-  "Juin 2022#44": {
+  "Juillet 2022#44": {
    "c": [
     "Les antidépresseurs"
    ]
   },
-  "Juin 2022#45": {
+  "Juillet 2022#45": {
    "c": [
     "Les antipsychotiques"
    ]
   },
-  "Juin 2022#46": {
+  "Juillet 2022#46": {
    "c": [
     "Les antipsychotiques"
    ]
   },
-  "Juin 2022#47": {
+  "Juillet 2022#47": {
    "c": [
     "Les thymorégulateurs"
    ]
   },
-  "Juin 2022#48": {
+  "Juillet 2022#48": {
    "c": [
     "Les anxiolytiques"
    ]
   },
-  "Juin 2022#49": {
+  "Juillet 2022#49": {
    "c": [
     "Les hypnotiques"
    ]
   },
-  "Juin 2022#50": {
+  "Juillet 2022#50": {
    "c": [
     "Les antidépresseurs",
     "Les antipsychotiques"
@@ -3164,104 +3164,104 @@
    ],
    "why": "Allongement QT: tricycliques et antipsychotiques sédatifs"
   },
-  "Janvier 2021#1": {
+  "Mai 2021#1": {
    "c": [
     "Les troubles bipolaires"
    ],
    "case": "Janvier 2021#1-4"
   },
-  "Janvier 2021#2": {
+  "Mai 2021#2": {
    "c": [
     "Les troubles bipolaires"
    ],
    "case": "Janvier 2021#1-4"
   },
-  "Janvier 2021#3": {
+  "Mai 2021#3": {
    "c": [
     "Les troubles bipolaires"
    ],
    "case": "Janvier 2021#1-4"
   },
-  "Janvier 2021#4": {
+  "Mai 2021#4": {
    "c": [
     "Les troubles bipolaires"
    ],
    "case": "Janvier 2021#1-4"
   },
-  "Janvier 2021#5": {
+  "Mai 2021#5": {
    "c": [
     "Les états dépressifs"
    ],
    "case": "Janvier 2021#5-7"
   },
-  "Janvier 2021#6": {
+  "Mai 2021#6": {
    "c": [
     "Les états dépressifs"
    ],
    "case": "Janvier 2021#5-7"
   },
-  "Janvier 2021#7": {
+  "Mai 2021#7": {
    "c": [
     "Les états dépressifs"
    ],
    "case": "Janvier 2021#5-7"
   },
-  "Janvier 2021#8": {
+  "Mai 2021#8": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Janvier 2021#9": {
+  "Mai 2021#9": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Janvier 2021#10": {
+  "Mai 2021#10": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "Janvier 2021#11": {
+  "Mai 2021#11": {
    "c": [
     "Les troubles bipolaires"
    ]
   },
-  "Janvier 2021#12": {
+  "Mai 2021#12": {
    "c": [
     "Alcoolisme"
    ]
   },
-  "Janvier 2021#13": {
+  "Mai 2021#13": {
    "c": [
     "Alcoolisme"
    ]
   },
-  "Janvier 2021#14": {
+  "Mai 2021#14": {
    "c": [
     "Les addictions aux produits"
    ]
   },
-  "Janvier 2021#15": {
+  "Mai 2021#15": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ]
   },
-  "Janvier 2021#16": {
+  "Mai 2021#16": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ]
   },
-  "Janvier 2021#17": {
+  "Mai 2021#17": {
    "c": [
     "Les troubles des conduites sexuelles"
    ]
   },
-  "Janvier 2021#18": {
+  "Mai 2021#18": {
    "c": [
     "Les troubles des conduites sexuelles"
    ]
   },
-  "Janvier 2021#19": {
+  "Mai 2021#19": {
    "c": [
     "Hystérie"
    ],
@@ -3270,7 +3270,7 @@
    ],
    "why": "Douleurs conversives = hystérie, not délire"
   },
-  "Janvier 2021#20": {
+  "Mai 2021#20": {
    "c": [
     "Hystérie"
    ],
@@ -3279,161 +3279,161 @@
    ],
    "why": "Prise en charge de l'hystérie, not délire"
   },
-  "Janvier 2021#21": {
+  "Mai 2021#21": {
    "c": [
     "Accès psychotique aigu"
    ]
   },
-  "Janvier 2021#22": {
+  "Mai 2021#22": {
    "c": [
     "Les délires chroniques non dissociatifs"
    ]
   },
-  "Janvier 2021#23": {
+  "Mai 2021#23": {
    "c": [
     "Les schizophrénies"
    ]
   },
-  "Janvier 2021#24": {
+  "Mai 2021#24": {
    "c": [
     "Les schizophrénies"
    ]
   },
-  "Janvier 2021#25": {
+  "Mai 2021#25": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "Janvier 2021#26": {
+  "Mai 2021#26": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "Janvier 2021#27": {
+  "Mai 2021#27": {
    "c": [
     "Manifestations psychiatriques de l'épilepsie"
    ]
   },
-  "Janvier 2021#28": {
+  "Mai 2021#28": {
    "c": [
     "Trouble panique"
    ]
   },
-  "Janvier 2021#29": {
+  "Mai 2021#29": {
    "c": [
     "Trouble panique"
    ]
   },
-  "Janvier 2021#30": {
+  "Mai 2021#30": {
    "c": [
     "Trouble de stress post-traumatique (PTSD)"
    ],
    "case": "Janvier 2021#30-32"
   },
-  "Janvier 2021#31": {
+  "Mai 2021#31": {
    "c": [
     "Trouble de stress post-traumatique (PTSD)"
    ],
    "case": "Janvier 2021#30-32"
   },
-  "Janvier 2021#32": {
+  "Mai 2021#32": {
    "c": [
     "Trouble de stress post-traumatique (PTSD)"
    ],
    "case": "Janvier 2021#30-32"
   },
-  "Janvier 2021#33": {
+  "Mai 2021#33": {
    "c": [
     "Trouble obsessionnel compulsif (TOC)"
    ]
   },
-  "Janvier 2021#34": {
+  "Mai 2021#34": {
    "c": [
     "Trouble obsessionnel compulsif (TOC)"
    ]
   },
-  "Janvier 2021#35": {
+  "Mai 2021#35": {
    "c": [
     "Troubles phobiques"
    ]
   },
-  "Janvier 2021#36": {
+  "Mai 2021#36": {
    "c": [
     "Troubles phobiques"
    ]
   },
-  "Janvier 2021#37": {
+  "Mai 2021#37": {
    "c": [
     "Trouble anxieux généralisé (TAG)"
    ]
   },
-  "Janvier 2021#38": {
+  "Mai 2021#38": {
    "c": [
     "Les hypnotiques"
    ],
    "case": "Janvier 2021#38-41"
   },
-  "Janvier 2021#39": {
+  "Mai 2021#39": {
    "c": [
     "Les hypnotiques"
    ],
    "case": "Janvier 2021#38-41"
   },
-  "Janvier 2021#40": {
+  "Mai 2021#40": {
    "c": [
     "Les hypnotiques"
    ],
    "case": "Janvier 2021#38-41"
   },
-  "Janvier 2021#41": {
+  "Mai 2021#41": {
    "c": [
     "Les hypnotiques"
    ],
    "case": "Janvier 2021#38-41"
   },
-  "Janvier 2021#42": {
+  "Mai 2021#42": {
    "c": [
     "Les thymorégulateurs"
    ]
   },
-  "Janvier 2021#43": {
+  "Mai 2021#43": {
    "c": [
     "Les antidépresseurs"
    ]
   },
-  "Janvier 2021#44": {
+  "Mai 2021#44": {
    "c": [
     "Les antipsychotiques"
    ]
   },
-  "Janvier 2021#45": {
+  "Mai 2021#45": {
    "c": [
     "Les anxiolytiques"
    ]
   },
-  "Janvier 2021#46": {
+  "Mai 2021#46": {
    "c": [
     "Trouble du spectre de l'autisme (TSA)"
    ]
   },
-  "Janvier 2021#47": {
+  "Mai 2021#47": {
    "c": [
     "Maltraitance et sévices"
    ]
   },
-  "Janvier 2021#48": {
+  "Mai 2021#48": {
    "c": [
     "Dépression de l'enfant et de l'adolescent"
    ],
    "case": "Janvier 2021#48-50"
   },
-  "Janvier 2021#49": {
+  "Mai 2021#49": {
    "c": [
     "Dépression de l'enfant et de l'adolescent"
    ],
    "case": "Janvier 2021#48-50"
   },
-  "Janvier 2021#50": {
+  "Mai 2021#50": {
    "c": [
     "Dépression de l'enfant et de l'adolescent"
    ],
@@ -3731,99 +3731,99 @@
     "Trouble du spectre de l'autisme (TSA)"
    ]
   },
-  "janvier 2020#1": {
+  "Juillet 2020#1": {
    "c": [
     "Les troubles bipolaires"
    ],
    "case": "janvier 2020#1-4"
   },
-  "janvier 2020#2": {
+  "Juillet 2020#2": {
    "c": [
     "Les troubles bipolaires"
    ],
    "case": "janvier 2020#1-4"
   },
-  "janvier 2020#3": {
+  "Juillet 2020#3": {
    "c": [
     "Les troubles bipolaires"
    ],
    "case": "janvier 2020#1-4"
   },
-  "janvier 2020#4": {
+  "Juillet 2020#4": {
    "c": [
     "Les troubles bipolaires"
    ],
    "case": "janvier 2020#1-4"
   },
-  "janvier 2020#5": {
+  "Juillet 2020#5": {
    "c": [
     "Les états dépressifs"
    ],
    "case": "janvier 2020#5-7"
   },
-  "janvier 2020#6": {
+  "Juillet 2020#6": {
    "c": [
     "Les états dépressifs"
    ],
    "case": "janvier 2020#5-7"
   },
-  "janvier 2020#7": {
+  "Juillet 2020#7": {
    "c": [
     "Les états dépressifs"
    ],
    "case": "janvier 2020#5-7"
   },
-  "janvier 2020#8": {
+  "Juillet 2020#8": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "janvier 2020#9": {
+  "Juillet 2020#9": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "janvier 2020#10": {
+  "Juillet 2020#10": {
    "c": [
     "Les états dépressifs"
    ]
   },
-  "janvier 2020#11": {
+  "Juillet 2020#11": {
    "c": [
     "Les antidépresseurs"
    ]
   },
-  "janvier 2020#12": {
+  "Juillet 2020#12": {
    "c": [
     "Les antidépresseurs"
    ]
   },
-  "janvier 2020#13": {
+  "Juillet 2020#13": {
    "c": [
     "Les antidépresseurs"
    ]
   },
-  "janvier 2020#14": {
+  "Juillet 2020#14": {
    "c": [
     "Les thymorégulateurs"
    ]
   },
-  "janvier 2020#15": {
+  "Juillet 2020#15": {
    "c": [
     "Les anxiolytiques"
    ]
   },
-  "janvier 2020#16": {
+  "Juillet 2020#16": {
    "c": [
     "Les addictions aux produits"
    ]
   },
-  "janvier 2020#17": {
+  "Juillet 2020#17": {
    "c": [
     "Les addictions aux produits"
    ]
   },
-  "janvier 2020#18": {
+  "Juillet 2020#18": {
    "c": [
     "Delirium tremens"
    ],
@@ -3832,107 +3832,107 @@
    ],
    "why": "Question entirely on delirium tremens"
   },
-  "janvier 2020#19": {
+  "Juillet 2020#19": {
    "c": [
     "Trouble du spectre de l'autisme (TSA)"
    ]
   },
-  "janvier 2020#20": {
+  "Juillet 2020#20": {
    "c": [
     "Trouble du spectre de l'autisme (TSA)"
    ]
   },
-  "janvier 2020#21": {
+  "Juillet 2020#21": {
    "c": [
     "TDAH"
    ]
   },
-  "janvier 2020#22": {
+  "Juillet 2020#22": {
    "c": [
     "L'échec scolaire (difficultés scolaires)"
    ]
   },
-  "janvier 2020#23": {
+  "Juillet 2020#23": {
    "c": [
     "Maltraitance et sévices"
    ]
   },
-  "janvier 2020#24": {
+  "Juillet 2020#24": {
    "c": [
     "Accès psychotique aigu"
    ]
   },
-  "janvier 2020#25": {
+  "Juillet 2020#25": {
    "c": [
     "Accès psychotique aigu"
    ]
   },
-  "janvier 2020#26": {
+  "Juillet 2020#26": {
    "c": [
     "Les antipsychotiques"
    ]
   },
-  "janvier 2020#27": {
+  "Juillet 2020#27": {
    "c": [
     "Les antipsychotiques"
    ]
   },
-  "janvier 2020#28": {
+  "Juillet 2020#28": {
    "c": [
     "Les schizophrénies"
    ]
   },
-  "janvier 2020#29": {
+  "Juillet 2020#29": {
    "c": [
     "Les schizophrénies"
    ]
   },
-  "janvier 2020#30": {
+  "Juillet 2020#30": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ]
   },
-  "janvier 2020#31": {
+  "Juillet 2020#31": {
    "c": [
     "Les troubles psychologiques de la grossesse et du post-partum"
    ]
   },
-  "janvier 2020#32": {
+  "Juillet 2020#32": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "janvier 2020#33": {
+  "Juillet 2020#33": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "janvier 2020#34": {
+  "Juillet 2020#34": {
    "c": [
     "Troubles des conduites alimentaires (TCA)"
    ]
   },
-  "janvier 2020#35": {
+  "Juillet 2020#35": {
    "c": [
     "Les troubles des conduites sexuelles"
    ]
   },
-  "janvier 2020#36": {
+  "Juillet 2020#36": {
    "c": [
     "Les troubles des conduites sexuelles"
    ]
   },
-  "janvier 2020#37": {
+  "Juillet 2020#37": {
    "c": [
     "Les délires chroniques non dissociatifs"
    ]
   },
-  "janvier 2020#38": {
+  "Juillet 2020#38": {
    "c": [
     "Les délires chroniques non dissociatifs"
    ]
   },
-  "janvier 2020#39": {
+  "Juillet 2020#39": {
    "c": [
     "Hystérie"
    ],
@@ -3941,7 +3941,7 @@
    ],
    "why": "Hysteria management tagged 'patient qui délire'"
   },
-  "janvier 2020#40": {
+  "Juillet 2020#40": {
    "c": [
     "Hystérie"
    ],
@@ -3950,54 +3950,54 @@
    ],
    "why": "Conversion pain = hysteria"
   },
-  "janvier 2020#41": {
+  "Juillet 2020#41": {
    "c": [
     "Les antipsychotiques"
    ]
   },
-  "janvier 2020#42": {
+  "Juillet 2020#42": {
    "c": [
     "Trouble panique"
    ],
    "case": "janvier 2020#42-43"
   },
-  "janvier 2020#43": {
+  "Juillet 2020#43": {
    "c": [
     "Trouble panique"
    ],
    "case": "janvier 2020#42-43"
   },
-  "janvier 2020#44": {
+  "Juillet 2020#44": {
    "c": [
     "Trouble panique"
    ]
   },
-  "janvier 2020#45": {
+  "Juillet 2020#45": {
    "c": [
     "Troubles phobiques"
    ]
   },
-  "janvier 2020#46": {
+  "Juillet 2020#46": {
    "c": [
     "Trouble de stress post-traumatique (PTSD)"
    ]
   },
-  "janvier 2020#47": {
+  "Juillet 2020#47": {
    "c": [
     "Trouble de stress post-traumatique (PTSD)"
    ]
   },
-  "janvier 2020#48": {
+  "Juillet 2020#48": {
    "c": [
     "Troubles phobiques"
    ]
   },
-  "janvier 2020#49": {
+  "Juillet 2020#49": {
    "c": [
     "Trouble obsessionnel compulsif (TOC)"
    ]
   },
-  "janvier 2020#50": {
+  "Juillet 2020#50": {
    "c": [
     "Trouble obsessionnel compulsif (TOC)"
    ]

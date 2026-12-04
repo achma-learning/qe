@@ -3,19 +3,19 @@ Santé Mentale
 total number of question = 750, between Normal 2026 to Janvier 2018
 
 Normal 2026 = 50/50 Questions
-Normal 2025 = 50/50 Questions
+Février 2025 = 50/50 Questions
 2025 Rattrapage = 50/50 Questions
 Janvier 2024 = 50/50 Questions
-Juin 2024 = 50/50 Questions
-Octobre 2024 = 50/50 Questions
-Novembre 2024 = 50/50 Questions
+Rattrapage Septembre 2024 = 50/50 Questions
+Exceptionnelle Octobre 2024 = 50/50 Questions
+Exceptionnelle Novembre 2024 = 50/50 Questions
 Janvier 2023 = 50/50 Questions
 Juin 2023 = 50/50 Questions
-Janvier 2022 = 50/50 Questions
-Juin 2022 = 50/50 Questions
-Janvier 2021 = 50/50 Questions
+Mai 2022 = 50/50 Questions
+Juillet 2022 = 50/50 Questions
+Mai 2021 = 50/50 Questions
 Juin 2021 = 50/50 Questions
-janvier 2020 = 50/50 Questions
+Juillet 2020 = 50/50 Questions
 Janvier 2019 = 50/50 Questions
 Janvier 2018 = 50/50 Questions
 
@@ -625,9 +625,9 @@ Correction officielle - Normal 2026 Q50 = B
 
 ---
 
-// Normal 2025 (Correction officielle) : https://www.e-qe.online/exam/03bbaf86-6fdb-4d1d-abc4-2df9381d2386
+// Février 2025 (Correction officielle) : https://www.e-qe.online/exam/03bbaf86-6fdb-4d1d-abc4-2df9381d2386
 
-# Normal 2025 Q1 - Bipolarité
+# Février 2025 Q1 - Bipolarité
 
 1. Patiente âgée de 45 ans, mère de 2 enfants, amenée seule aux urgences en grande agitation psychomotrice, tenue extravagante, contact familier, l’entretien trouve une patiente délirante (délire de persécution et délire mégalomaniaque), logorrhéique, avec projets multiples, rapporte une fuite des idées, une insomnie sans fatigue et des dépenses excessives. La symptomatologie évolue depuis une semaine.
 Quels sont les diagnostics à évoquer ?
@@ -638,9 +638,9 @@ C] Trouble bipolaire
 D] Tumeur cérébrale
 E] Neurosyphilis
 
-Correction officielle - Normal 2025 Q1 = C,D,E
+Correction officielle - Février 2025 Q1 = C,D,E
 
-# Normal 2025 Q2 - Bipolarité
+# Février 2025 Q2 - Bipolarité
 
 2. Quel est votre conduite à tenir ?
 
@@ -650,9 +650,9 @@ C] Demander un dosage des neurotransmetteurs
 D] Pas besoin de bilan
 E] Mettre sous antidépresseur
 
-Correction officielle - Normal 2025 Q2 = A,B
+Correction officielle - Février 2025 Q2 = A,B
 
-# Normal 2025 Q3 - Bipolarité
+# Février 2025 Q3 - Bipolarité
 
 3. Le bilan fait s'est révélé normal, la famille rapporte plusieurs accès similaires dans les antécédants quel est le diagnostic à retenir ?
 
@@ -662,9 +662,9 @@ C] Trouble bipolaire
 D] Tumeur cérébrale
 E] Neurosyphilis
 
-Correction officielle - Normal 2025 Q3 = C
+Correction officielle - Février 2025 Q3 = C
 
-# Normal 2025 Q4 - Bipolarité
+# Février 2025 Q4 - Bipolarité
 
 4. Quel est votre prise en charge :
 
@@ -674,9 +674,9 @@ C] Mettre sous antibiotique
 D] Mettre sous thymorégulateur
 E] Indiquer une sismothérapie
 
-Correction officielle - Normal 2025 Q4 = A,D
+Correction officielle - Février 2025 Q4 = A,D
 
-# Normal 2025 Q5 - Bipolarité
+# Février 2025 Q5 - Bipolarité
 
 5. Parmi les risques liés à la manie on note :
 
@@ -686,9 +686,9 @@ C] Le suicide
 D] La dilapidation du capital financier
 E] Rapports sexuels non protégés
 
-Correction officielle - Normal 2025 Q5 = A,B,C,D,E
+Correction officielle - Février 2025 Q5 = A,B,C,D,E
 
-# Normal 2025 Q6 - Bipolarité
+# Février 2025 Q6 - Bipolarité
 
 6. Sous traitement thymorégulateur un trouble bipolaire peut évoluer vers :
 
@@ -698,9 +698,9 @@ C] La diminution de la durée des accès
 D] Un trouble schizoaffectif
 E] La disparition total des accès
 
-Correction officielle - Normal 2025 Q6 = A,B,C,E
+Correction officielle - Février 2025 Q6 = A,B,C,E
 
-# Normal 2025 Q7 - Bipolarité
+# Février 2025 Q7 - Bipolarité
 
 7. Il faut rechercher P'hypomanie parce que :
 
@@ -710,9 +710,9 @@ C] Perçus comme socialement avantageux
 D] Non associés à une souffrance psychique
 E] Il oriente vers le diagnostic de trouble bipolaire
 
-Correction officielle - Normal 2025 Q7 = A,B,C,D,E
+Correction officielle - Février 2025 Q7 = A,B,C,D,E
 
-# Normal 2025 Q8 - Depression
+# Février 2025 Q8 - Depression
 
 8. La souffrance morale comprend :
 
@@ -722,9 +722,9 @@ C] Un sentiment d'abandon
 D] De la culpabilité
 E] Une vision pessimiste de soi
 
-Correction officielle - Normal 2025 Q8 = A,B,C,D,E
+Correction officielle - Février 2025 Q8 = A,B,C,D,E
 
-# Normal 2025 Q9 - Depression
+# Février 2025 Q9 - Depression
 
 9. Parmi les symptômes associés au syndrome dépressif on note :
 
@@ -734,9 +734,9 @@ C] De l'hypersomnie
 D] Des troubles sexuels
 E] Des idées délirantes
 
-Correction officielle - Normal 2025 Q9 = A,B,C,D,E
+Correction officielle - Février 2025 Q9 = A,B,C,D,E
 
-# Normal 2025 Q10 - Depression
+# Février 2025 Q10 - Depression
 
 10. Parmi les facteurs explicatifs de la dépression on note :
 
@@ -746,9 +746,9 @@ C] La baisse des neurotransmetteurs
 D] L'augmentation du BDNF
 E] La personnalité du patient
 
-Correction officielle - Normal 2025 Q10 = A,B,C,E
+Correction officielle - Février 2025 Q10 = A,B,C,E
 
-# Normal 2025 Q11 - Depression
+# Février 2025 Q11 - Depression
 
 11. La tristesse au cours d'un syndrome dépressif est :
 
@@ -758,9 +758,9 @@ C] Peu accessible au raisonnement
 D] Envahit tous les champs de la vie mentale
 E] Entraine une impotence fonctionnelle
 
-Correction officielle - Normal 2025 Q11 = A,B,C,D,E
+Correction officielle - Février 2025 Q11 = A,B,C,D,E
 
-# Normal 2025 Q12 - Depression
+# Février 2025 Q12 - Depression
 
 12. L'évolution sous traitement d'une dépression peut se faire vers :
 
@@ -770,9 +770,9 @@ C] Une récidive
 D] La chronicité
 E] Un virage manique
 
-Correction officielle - Normal 2025 Q12 = A,B,C,D,E
+Correction officielle - Février 2025 Q12 = A,B,C,D,E
 
-# Normal 2025 Q13 - Depression
+# Février 2025 Q13 - Depression
 
 13. En l'absence de traitement une dépression peut évoluer vers :
 
@@ -782,9 +782,9 @@ C] Une récidive
 D] La chronicité
 E] Une schizophrénie
 
-Correction officielle - Normal 2025 Q13 = A,B,C,D
+Correction officielle - Février 2025 Q13 = A,B,C,D
 
-# Normal 2025 Q14 - Addictions
+# Février 2025 Q14 - Addictions
 
 14. Parmi les troubles neuropsychiatriques du cannabis on note :
 
@@ -794,9 +794,9 @@ C] L'accès psychotique aigue
 D] L'attaque de panique
 E] Le syndrome de dépersonnalisation
 
-Correction officielle - Normal 2025 Q14 = A,B,C,D,E
+Correction officielle - Février 2025 Q14 = A,B,C,D,E
 
-# Normal 2025 Q15 - Addictions
+# Février 2025 Q15 - Addictions
 
 15. Le delirium tremens :
 
@@ -806,9 +806,9 @@ C] Est une urgence médico-psychiatrique
 D] Est due à un sevrage complet d'alcool
 E] Est due à une alcoolisation massive
 
-Correction officielle - Normal 2025 Q15 = B,C,D,E
+Correction officielle - Février 2025 Q15 = B,C,D,E
 
-# Normal 2025 Q16 - trouble du spectre de l'autisme
+# Février 2025 Q16 - trouble du spectre de l'autisme
 
 16. Dans le trouble du spectre de l'autisme, la triade autistique comprend:
 
@@ -818,9 +818,9 @@ C] Des hallucinations
 D] Un trouble de communication verbale et non verbale
 E] Un comportement répétitif et stéréotypé
 
-Correction officielle - Normal 2025 Q16 = B,D,E
+Correction officielle - Février 2025 Q16 = B,D,E
 
-# Normal 2025 Q17 - maltraitance et sevices aux enfants
+# Février 2025 Q17 - maltraitance et sevices aux enfants
 
 17. Parmi les facteurs de risque de maltraitances et sévices à enfant on note :
 
@@ -830,9 +830,9 @@ C] Les difficultés financières
 D] L'éclatement de la cellule familiale
 E] La facilité d'accès à l'alcool et aux drogues
 
-Correction officielle - Normal 2025 Q17 = A,B,C,D,E
+Correction officielle - Février 2025 Q17 = A,B,C,D,E
 
-# Normal 2025 Q18 - tdah
+# Février 2025 Q18 - tdah
 
 18. Le trouble déficit de l'attention/ hyperactivité (TDAH) est définit par l'association de 3 types de symptômes :
 
@@ -842,9 +842,9 @@ C] Hyperactivité motrice
 D] Impulsivité
 E] Trouble du langage
 
-Correction officielle - Normal 2025 Q18 = A,C,D
+Correction officielle - Février 2025 Q18 = A,C,D
 
-# Normal 2025 Q19 - difficulté scolaire
+# Février 2025 Q19 - difficulté scolaire
 
 19. Parmi les causes de l'échec scolaires on note :
 
@@ -854,9 +854,9 @@ C] Manque de moyen
 D] Manque d'utilisation des moyens
 E] Causes psychologiques
 
-Correction officielle - Normal 2025 Q19 = A,B,C,D,E
+Correction officielle - Février 2025 Q19 = A,B,C,D,E
 
-# Normal 2025 Q20 - Trouble de la femme enceinte
+# Février 2025 Q20 - Trouble de la femme enceinte
 
 20. Le dépistage des troubles psychiques de la grossesse et du post partum :
 
@@ -866,9 +866,9 @@ C] Implique tous les intervenants de santé périnatale
 D] Impose la recherche des facteurs de risque maternels
 E] Doit être une priorité de santé publique
 
-Correction officielle - Normal 2025 Q20 = A,B,C,D,E
+Correction officielle - Février 2025 Q20 = A,B,C,D,E
 
-# Normal 2025 Q21 - Patient qui délire
+# Février 2025 Q21 - Patient qui délire
 
 21. Pour améliorer la prise en charge des patient schizophrènes, le médecin généraliste doit :
 
@@ -878,9 +878,9 @@ C] Evaluer l'observance médicamenteuse
 D] Reconnaitre les signes de rechute
 E] Aucune réponse n'est juste
 
-Correction officielle - Normal 2025 Q21 = A,B,C,D
+Correction officielle - Février 2025 Q21 = A,B,C,D
 
-# Normal 2025 Q22 - Patient qui délire
+# Février 2025 Q22 - Patient qui délire
 
 22. Mr S âgé de 40 ans, ramené aux urgences suite à une agressivité physique envers sa femme. Il est persuadé qu'elle le trompe avec son voisin, et ce depuis un an. Pourtant il ne l'a jamais vu avec lui et n'a aucune preuve A l'examen Mr S est tendu, il dit que c'est à travers le comportement de sa femme qu'il est arrivé à savoir qu'elle le trompe: elle envoie des signes au voisin par la fenêtre. Si elle met du temps pour ouvrir la porte ; c'est pour permettre à son amant pour prendre la fuite par la porte de derrière .Quel est le délire que présente ce patient :
 
@@ -890,9 +890,9 @@ C] Un délire de jalousie
 D] Un délire érotomaniaque
 E] Un délire hypochondriaque
 
-Correction officielle - Normal 2025 Q22 = C
+Correction officielle - Février 2025 Q22 = C
 
-# Normal 2025 Q23 - Patient qui délire
+# Février 2025 Q23 - Patient qui délire
 
 23. Quel est le mécanisme de ce délire :
 
@@ -902,9 +902,9 @@ C] Imaginatif
 D] Intuitif
 E] Aucun mécanisme n'est précisé
 
-Correction officielle - Normal 2025 Q23 = A
+Correction officielle - Février 2025 Q23 = A
 
-# Normal 2025 Q24 - Patient qui délire
+# Février 2025 Q24 - Patient qui délire
 
 24. Mr S n'a pas d'autres délires, il travaille toujours, il a de bonnes relations avec ses amis et il fait ses activités habituelles. L'examen neurologique et la TDM cérébrale sont normaux. Quel diagnostic évoquez-vous :
 
@@ -914,9 +914,9 @@ C] Une démence d'Alzheimer
 D] Une neurosyphilis
 E] Une schizophrénie
 
-Correction officielle - Normal 2025 Q24 = B
+Correction officielle - Février 2025 Q24 = B
 
-# Normal 2025 Q25 - Patient qui délire
+# Février 2025 Q25 - Patient qui délire
 
 25. Le trouble de conversion comporte :
 
@@ -926,9 +926,9 @@ C] Des symptomes neurovégétatifs
 D] Une dépersonnalisation
 E] Une amnésie dissociative
 
-Correction officielle - Normal 2025 Q25 = A,B,C
+Correction officielle - Février 2025 Q25 = A,B,C
 
-# Normal 2025 Q26 - Patient qui délire
+# Février 2025 Q26 - Patient qui délire
 
 26. Pour traiter l'hystérie il faut :
 
@@ -938,9 +938,9 @@ C] Utiliser l'éther et les gifles lors de la crise aigüe.
 D] Prescrire un anxiolytique au long cours.
 E] Prescrire un antidépresseur si dépression associée.
 
-Correction officielle - Normal 2025 Q26 = A,B,E
+Correction officielle - Février 2025 Q26 = A,B,E
 
-# Normal 2025 Q27 - Trouble des conduites
+# Février 2025 Q27 - Trouble des conduites
 
 27. La boulimie est caractérisée par:
 
@@ -950,9 +950,9 @@ C] Des complications somatiques liées aux vomissements
 D] Un poids normal
 E] Aucune réponse n'est juste
 
-Correction officielle - Normal 2025 Q27 = B,C,D
+Correction officielle - Février 2025 Q27 = B,C,D
 
-# Normal 2025 Q28 - Trouble des conduites
+# Février 2025 Q28 - Trouble des conduites
 
 28. Dans l'anorexie mentale, les examens complémentaires ont pour but de :
 
@@ -962,9 +962,9 @@ C] Poser le diagnostic positif
 D] Chercher les troubles de la croissance
 E] Chercher les conséquences du déficit œstroprogestatif
 
-Correction officielle - Normal 2025 Q28 = B,D,E
+Correction officielle - Février 2025 Q28 = B,D,E
 
-# Normal 2025 Q29 - Trouble des conduites
+# Février 2025 Q29 - Trouble des conduites
 
 29. Les complications de la boulimie sont :
 
@@ -974,9 +974,9 @@ C] Le virage hypomaniaque
 D] Les conduites toxicomaniaques
 E] La chronicité
 
-Correction officielle - Normal 2025 Q29 = A,B,D,E
+Correction officielle - Février 2025 Q29 = A,B,D,E
 
-# Normal 2025 Q30 - Trouble de la femme enceinte
+# Février 2025 Q30 - Trouble de la femme enceinte
 
 30. La psychose puerpérale est caractérisée par :
 
@@ -986,9 +986,9 @@ C] La forte culpabilité.
 D] Le délire centré sur l'enfant.
 E] Aucune réponse n'est juste
 
-Correction officielle - Normal 2025 Q30 = B,E
+Correction officielle - Février 2025 Q30 = B,E
 
-# Normal 2025 Q31 - Trouble de la femme enceinte
+# Février 2025 Q31 - Trouble de la femme enceinte
 
 31. Parmi les signes d'une dépression mélancolique du post partum on trouve :
 
@@ -998,9 +998,9 @@ C] Des angoisses de mort
 D] Une souffrance morale importante
 E] Un risque majeur d'infanticide.
 
-Correction officielle - Normal 2025 Q31 = A,C,D,E
+Correction officielle - Février 2025 Q31 = A,C,D,E
 
-# Normal 2025 Q32 - Trouble neurologique
+# Février 2025 Q32 - Trouble neurologique
 
 32. Les principes de prise en charge des troubles psychosomatiques :
 
@@ -1010,9 +1010,9 @@ C] Demander des examens paracliniques exhaustifs
 D] Rassurer le patient en lui disant que « c'est dans sa tête »
 E] Privilégier l'approche corporelle et les psychothérapies
 
-Correction officielle - Normal 2025 Q32 = A,B,E
+Correction officielle - Février 2025 Q32 = A,B,E
 
-# Normal 2025 Q33 - toc
+# Février 2025 Q33 - toc
 
 33. Dans le trouble obsessionnel compulsif :
 
@@ -1022,9 +1022,9 @@ C] Rituels ou compulsions peuvent correspondre à des actes de lavage ou des vé
 D] La prise en charge fait appel aux médicaments et à la psychothérapie.
 E] La durée du traitement antidépresseur ne doit pas dépasser 3 mois.
 
-Correction officielle - Normal 2025 Q33 = B,C,D
+Correction officielle - Février 2025 Q33 = B,C,D
 
-# Normal 2025 Q34 - toc
+# Février 2025 Q34 - toc
 
 34. Le trouble obsessionnel compulsif :
 
@@ -1034,9 +1034,9 @@ C] Dans les obsessions phobiques, la peur existe même en dehors de l'objet phob
 D] Les obsessions idéatives correspondent à la peur de commettre un acte ridicule contre sa volonté.
 E] Le sujet reconnait que les idées obsédantes émanent de sa propre activité psychique.
 
-Correction officielle - Normal 2025 Q34 = A,C,E
+Correction officielle - Février 2025 Q34 = A,C,E
 
-# Normal 2025 Q35 - Trouble panique
+# Février 2025 Q35 - Trouble panique
 
 35. L'attaque de panique :
 
@@ -1046,9 +1046,9 @@ C] Les palpitations et la gêne respiratoire sont des symptômes tréquents.
 D] Se traduit sur le plan psychique par un sentiment de mort imminente.
 E] Un comportement d'agitation ou d'inhibition peut accompagner la crise.
 
-Correction officielle - Normal 2025 Q35 = C,D,E
+Correction officielle - Février 2025 Q35 = C,D,E
 
-# Normal 2025 Q36 - tspt
+# Février 2025 Q36 - tspt
 
 36. Le trouble stress post traumatique peut se manifester cliniquement par :
 
@@ -1058,9 +1058,9 @@ C] Des comportements phobiques et d'évitement.
 D] Un émoussement affectif.
 E] Des rituels de vérification.
 
-Correction officielle - Normal 2025 Q36 = A,B,C,D
+Correction officielle - Février 2025 Q36 = A,B,C,D
 
-# Normal 2025 Q37 - Trouble phobique
+# Février 2025 Q37 - Trouble phobique
 
 37. L'agoraphobie :
 
@@ -1070,9 +1070,9 @@ C] Peut se voir en dehors du trouble panique.
 D] Une durée minimale d'un mois est nécessaire pour retenir le diagnostic.
 E] La confrontation des endroits redoutés peut déclencher une véritable attaque de panique.
 
-Correction officielle - Normal 2025 Q37 = A,B,C,E
+Correction officielle - Février 2025 Q37 = A,B,C,E
 
-# Normal 2025 Q38 - Trouble anxieux
+# Février 2025 Q38 - Trouble anxieux
 
 38. Le trouble anxiété généralisée :
 
@@ -1082,9 +1082,9 @@ C] La prise en charge comprend des mesures hygiéno-diététiques.
 D] Le traitement de fond repose sur des antidépresseurs.
 E] Le traitement de fond repose sur des anxiolytiques.
 
-Correction officielle - Normal 2025 Q38 = A,B,C,D
+Correction officielle - Février 2025 Q38 = A,B,C,D
 
-# Normal 2025 Q39 - Trouble anxieux
+# Février 2025 Q39 - Trouble anxieux
 
 39. Le trouble anxiété généralisée peut se manifester cliniquement par :
 
@@ -1094,9 +1094,9 @@ C] Des troubles de mémoire et de concentration.
 D] Des évitements situationnels.
 E] Un sentiment d'être « survolté» ou « à bout ».
 
-Correction officielle - Normal 2025 Q39 = A,B,C,E
+Correction officielle - Février 2025 Q39 = A,B,C,E
 
-# Normal 2025 Q40 - Trouble panique
+# Février 2025 Q40 - Trouble panique
 
 40. Vous recevez au cabinet Mme D.M, une patiente de 30 ans sans antécédents pathologiques, avec un bilan paraclinique normal. Elle vous décrit une symptomatologie typique d'une attaque de panique. Elle vous rapporte qu'elle avait présenté une première crise similaire dans un supermarché une semaine auparavant. La patiente présente :
 
@@ -1106,9 +1106,9 @@ C] Attaques de paniques avec agoraphobie.
 D] Un trouble anxiété généralisée.
 E] Attaques de panique sans trouble panique ni agoraphobie.
 
-Correction officielle - Normal 2025 Q40 = E
+Correction officielle - Février 2025 Q40 = E
 
-# Normal 2025 Q41 - Trouble panique
+# Février 2025 Q41 - Trouble panique
 
 41. Quelle attitude thérapeutique adoptez-vous pour Mme D.M ?
 
@@ -1118,9 +1118,9 @@ C] Des conseils psychothérapeutiques avec éventuellement un anxiolytique de co
 D] Un anxiolytique associé à un antidépresseur.
 E] Un antidépresseur associé à une thérapie cognitivo-comportementale.
 
-Correction officielle - Normal 2025 Q41 = B
+Correction officielle - Février 2025 Q41 = B
 
-# Normal 2025 Q42 - tspt
+# Février 2025 Q42 - tspt
 
 42. Dans le trouble stress post traumatique :
 
@@ -1130,9 +1130,9 @@ C] La phase de latence ne dure que quelques jours
 D] Les réviviscences font partie de l'expression clinique du trouble.
 E] Les psychothérapies sont des moyens de prise en charge.
 
-Correction officielle - Normal 2025 Q42 = A,B,D,E
+Correction officielle - Février 2025 Q42 = A,B,D,E
 
-# Normal 2025 Q43 - Thérapeutique
+# Février 2025 Q43 - Thérapeutique
 
 43. Les antidépresseurs sont des psychotropes qui remontent l'humeur chez les patients déprimés. Comment Delay et Deniker ont qualifié cette classe thérapeutique ?
 
@@ -1142,9 +1142,9 @@ C] Thymoleptiques
 D] Thymoquinones
 E] Thymorégulateurs
 
-Correction officielle - Normal 2025 Q43 = A
+Correction officielle - Février 2025 Q43 = A
 
-# Normal 2025 Q44 - Thérapeutique
+# Février 2025 Q44 - Thérapeutique
 
 44. Les antidépresseurs (ATD) modulent les neurotransmetteurs monoaminergiques. Il existe deux catégories de ces derniers. Quel est le neurotransmetteur qui fait partie des catécholamines ?
 
@@ -1154,9 +1154,9 @@ C] La Dopamine (DA)
 D] La Sérotonine (5 - HT)
 E] Le Glutamate
 
-Correction officielle - Normal 2025 Q44 = C
+Correction officielle - Février 2025 Q44 = C
 
-# Normal 2025 Q45 - Thérapeutique
+# Février 2025 Q45 - Thérapeutique
 
 45. La sérotonine, appelée encore 5 Hydroxytryptamine (5-HT) est un neurotransmetteur impliqué dans l'humeur. Quelle est l'autre fonction dont elle est responsable ?
 
@@ -1166,9 +1166,9 @@ C] La motivation
 D] La vigilance
 E] Le renforcement
 
-Correction officielle - Normal 2025 Q45 = B
+Correction officielle - Février 2025 Q45 = B
 
-# Normal 2025 Q46 - Thérapeutique
+# Février 2025 Q46 - Thérapeutique
 
 46. Les antidepresseurs ISRS sont censés être des psychotropes efficaces et tolérés. En les prescivant à un patient quel est l'effet secondaire le plus redouté ?
 
@@ -1178,9 +1178,9 @@ C] Nausées
 D] Perte d'intérêt et du plaisir
 E] Tics et dyskinésies
 
-Correction officielle - Normal 2025 Q46 = A
+Correction officielle - Février 2025 Q46 = A
 
-# Normal 2025 Q47 - Thérapeutique
+# Février 2025 Q47 - Thérapeutique
 
 47. Les Antipsychotiques sont de deux classes chimiques: les neuroleptiques conventionnels et les ATP de deuxième génération dits atypiques. Quelle est la molécule qui fait partie des NL classiques ?
 
@@ -1190,9 +1190,9 @@ C] Olanzapine (Zyprexa®,
 D] Palipéridone (xeplion®)
 E] Rispéridone(Risperdal®.
 
-Correction officielle - Normal 2025 Q47 = B
+Correction officielle - Février 2025 Q47 = B
 
-# Normal 2025 Q48 - Thérapeutique
+# Février 2025 Q48 - Thérapeutique
 
 48. La mise d'un patient sous traitement à base d'antipsychotique (ATP) implique une surveillance clinique. Quel est l'effet secondaire anticholinergique à rechercher ?
 
@@ -1202,9 +1202,9 @@ C] Sècheressebuccale
 D] Surpoids
 E] Syndrome parkinsonien
 
-Correction officielle - Normal 2025 Q48 = C
+Correction officielle - Février 2025 Q48 = C
 
-# Normal 2025 Q49 - Thérapeutique
+# Février 2025 Q49 - Thérapeutique
 
 49. La sismothérapie est un acte médical qui, sous anesthésie générale, permet de provoquer une stimulation électrique du cerveau durant quelques dixième de seconde. Quelles sont parmi les propositions suivantes celles qui font partie de son mécanisme d'action ?
 
@@ -1214,9 +1214,9 @@ C] Effet anticonvulsivant
 D] Inhibition de la neurotransmission dopaminergique
 E] Inhibition de la neurotransmission sérotoninergique
 
-Correction officielle - Normal 2025 Q49 = A,B,C
+Correction officielle - Février 2025 Q49 = A,B,C
 
-# Normal 2025 Q50 - Thérapeutique
+# Février 2025 Q50 - Thérapeutique
 
 50. Dans le cadre de la réalisation de séances de sismothérapie, Quels sont les examens complémentaires à demander pour le bilan pré-thérapeutique ?
 
@@ -1226,7 +1226,7 @@ C] Electro-cardiogramme(ECG)
 D] Electro-encéphalogramme (EEG)
 E] Electro-myogramme (EMG)
 
-Correction officielle - Normal 2025 Q50 = C,D
+Correction officielle - Février 2025 Q50 = C,D
 
 ---
 
@@ -2438,9 +2438,9 @@ Correction officielle - Janvier 2024 Q50 = D
 
 ---
 
-// Juin 2024 (Correction officielle) : https://www.e-qe.online/exam/73398605-b2b4-4edf-9945-fe95807d17e1
+// Rattrapage Septembre 2024 (Correction officielle) : https://www.e-qe.online/exam/73398605-b2b4-4edf-9945-fe95807d17e1
 
-# Juin 2024 Q1 - Depression
+# Rattrapage Septembre 2024 Q1 - Depression
 
 1. Patient âgé de 44 ans, père de 3 enfants, depuis 2 mois devenue triste, anhedonique. insomniaque, avec perte d'appétit, diminution de la libido, idées noires. L'entretien trouve un patient délirant (syndrome de Cotard et délire de persécution avec persécuteur désigné). Quel est le diagnostic le plus probable?
 
@@ -2450,9 +2450,9 @@ C] Trouble de panique
 D] Dysthymie
 E] Trouble bipolaire
 
-Correction officielle - Juin 2024 Q1 = B
+Correction officielle - Rattrapage Septembre 2024 Q1 = B
 
-# Juin 2024 Q2 - Depression
+# Rattrapage Septembre 2024 Q2 - Depression
 
 2. Quel est votre conduite à tenir ?
 
@@ -2462,9 +2462,9 @@ C] Mettre sous thymorégulateur
 D] Demander un bilan
 E] Mettre sous antidépresseur
 
-Correction officielle - Juin 2024 Q2 = A,B,D,E
+Correction officielle - Rattrapage Septembre 2024 Q2 = A,B,D,E
 
-# Juin 2024 Q3 - Depression
+# Rattrapage Septembre 2024 Q3 - Depression
 
 3. Quels sont les autres symptômes à demander?
 
@@ -2474,9 +2474,9 @@ C] ATCD personnel d'accès maniaque
 D] ATCD personnels d'accès hypomaniaque
 E] ATCD personnels de tentative de suicide
 
-Correction officielle - Juin 2024 Q3 = A,B,C,D,E
+Correction officielle - Rattrapage Septembre 2024 Q3 = A,B,C,D,E
 
-# Juin 2024 Q4 - Depression
+# Rattrapage Septembre 2024 Q4 - Depression
 
 4. Parmi les facteurs explicatifs de la dépression on note:
 
@@ -2486,9 +2486,9 @@ C] La baisse des neurotransmetteurs
 D] L'augmentation du BDNF
 E] La personnalité du patient
 
-Correction officielle - Juin 2024 Q4 = A,B,C,E
+Correction officielle - Rattrapage Septembre 2024 Q4 = A,B,C,E
 
-# Juin 2024 Q5 - Depression
+# Rattrapage Septembre 2024 Q5 - Depression
 
 5. La tristesse au cours d'un syndrome dépressif est :
 
@@ -2498,9 +2498,9 @@ C] Peu accessible au raisonnement
 D] Envahit tous les champs de la vie mentale
 E] Entraine une impotence fonctionnelle
 
-Correction officielle - Juin 2024 Q5 = A,B,C,D,E
+Correction officielle - Rattrapage Septembre 2024 Q5 = A,B,C,D,E
 
-# Juin 2024 Q6 - Depression
+# Rattrapage Septembre 2024 Q6 - Depression
 
 6. La dysthymie:
 
@@ -2510,9 +2510,9 @@ C] Caractérisé par une comorbidité importante
 D] Se traite par les antidépresseurs
 E] Son traitement dure 6 mois
 
-Correction officielle - Juin 2024 Q6 = C,D
+Correction officielle - Rattrapage Septembre 2024 Q6 = C,D
 
-# Juin 2024 Q7 - Depression
+# Rattrapage Septembre 2024 Q7 - Depression
 
 7. La mélancolie:
 
@@ -2522,9 +2522,9 @@ C] Est caractérisé par un réveil matinal précoce
 D] Est caractérisé par une anhédonie généralisée
 E] Est caractérisé par une aréactivité aux stimuli agréable
 
-Correction officielle - Juin 2024 Q7 = A,C,D,E
+Correction officielle - Rattrapage Septembre 2024 Q7 = A,C,D,E
 
-# Juin 2024 Q8 - Depression
+# Rattrapage Septembre 2024 Q8 - Depression
 
 8. L'évolution sous traitement d'une dépression peut se faire vers:
 
@@ -2534,9 +2534,9 @@ C] Une récidive
 D] La chronicité
 E] Un virage manique
 
-Correction officielle - Juin 2024 Q8 = A,B,C,D,E
+Correction officielle - Rattrapage Septembre 2024 Q8 = A,B,C,D,E
 
-# Juin 2024 Q9 - Depression
+# Rattrapage Septembre 2024 Q9 - Depression
 
 9. En l'absence de traitement une dépression peut évoluer vers:
 
@@ -2546,9 +2546,9 @@ C] Une récidive
 D] La chronicité
 E] Une schizophrénie
 
-Correction officielle - Juin 2024 Q9 = A,B,C,D
+Correction officielle - Rattrapage Septembre 2024 Q9 = A,B,C,D
 
-# Juin 2024 Q10 - Addictions
+# Rattrapage Septembre 2024 Q10 - Addictions
 
 10. L'addiction au cannabis peut entrainer:
 
@@ -2558,9 +2558,9 @@ C] Un accès psychotique aiguë
 D] Une schizophrénie
 E] Des perturbations cognitives
 
-Correction officielle - Juin 2024 Q10 = B,C,E
+Correction officielle - Rattrapage Septembre 2024 Q10 = B,C,E
 
-# Juin 2024 Q11 - Bipolarité
+# Rattrapage Septembre 2024 Q11 - Bipolarité
 
 11. Parmi les risques liés à la manie on note:
 
@@ -2570,9 +2570,9 @@ C] Les rapports sexuels non protégés
 D] Le développement des addictions
 E] La dilapidation du capital financier
 
-Correction officielle - Juin 2024 Q11 = B,C,D,E
+Correction officielle - Rattrapage Septembre 2024 Q11 = B,C,D,E
 
-# Juin 2024 Q12 - Bipolarité
+# Rattrapage Septembre 2024 Q12 - Bipolarité
 
 12. L'accès maniaque se caractérise par :
 
@@ -2582,9 +2582,9 @@ C] Une humeur triste
 D] Des dépenses exagérées
 E] Un ralentissement psychomoteur
 
-Correction officielle - Juin 2024 Q12 = A,B,D
+Correction officielle - Rattrapage Septembre 2024 Q12 = A,B,D
 
-# Juin 2024 Q13 - Bipolarité
+# Rattrapage Septembre 2024 Q13 - Bipolarité
 
 13. Sous traitement thymorégulateur un trouble bipolaire peut évoluer vers:
 
@@ -2594,9 +2594,9 @@ C] La diminution de la durée des accès
 D] Un trouble schizoaffectif
 E] La disparition total des accès
 
-Correction officielle - Juin 2024 Q13 = A,B,C,E
+Correction officielle - Rattrapage Septembre 2024 Q13 = A,B,C,E
 
-# Juin 2024 Q14 - Addictions
+# Rattrapage Septembre 2024 Q14 - Addictions
 
 14. Le delirium tremens :
 
@@ -2606,9 +2606,9 @@ C] Est une urgence médico-psychiatrique
 D] Est due à un sevrage complet d'alcool
 E] Est due à une alcoolisation massive
 
-Correction officielle - Juin 2024 Q14 = B,C,D,E
+Correction officielle - Rattrapage Septembre 2024 Q14 = B,C,D,E
 
-# Juin 2024 Q15 - Depression
+# Rattrapage Septembre 2024 Q15 - Depression
 
 15. Parmi les propositions suivantes sur les tentatives de suicide lesquelles sont vraies :
 
@@ -2618,9 +2618,9 @@ C] Toute tentative de suicide expose à la répétition
 D] La fréquence des tentatives de suicide signale une souffrance psychique
 E] Ne jamais banaliser la fréquence des tentatives de suicide
 
-Correction officielle - Juin 2024 Q15 = A,B,C,D,E
+Correction officielle - Rattrapage Septembre 2024 Q15 = A,B,C,D,E
 
-# Juin 2024 Q16 - trouble du spectre de l'autisme
+# Rattrapage Septembre 2024 Q16 - trouble du spectre de l'autisme
 
 16. Dans le trouble du spectre de l'autisme, la triade autistique comprend:
 
@@ -2630,9 +2630,9 @@ C] Un syndrome délirant
 D] Un trouble de communication verbale et non verbale
 E] Un comportement répétitif et stéréotypé
 
-Correction officielle - Juin 2024 Q16 = A,D,E
+Correction officielle - Rattrapage Septembre 2024 Q16 = A,D,E
 
-# Juin 2024 Q17 - trouble du spectre de l'autisme
+# Rattrapage Septembre 2024 Q17 - trouble du spectre de l'autisme
 
 17. L'enfant autiste :
 
@@ -2642,9 +2642,9 @@ C] Utilise le langage de façon écholalique
 D] Arrive à exprimer ses émotions
 E] N'apprécie pas les changements
 
-Correction officielle - Juin 2024 Q17 = A,C,E
+Correction officielle - Rattrapage Septembre 2024 Q17 = A,C,E
 
-# Juin 2024 Q18 - tdah
+# Rattrapage Septembre 2024 Q18 - tdah
 
 18. Le trouble déficit de l'attention/ hyperactivité (TDAH) est définit par l'association de 3 types de symptômes :
 
@@ -2654,9 +2654,9 @@ C] Hyperactivité motrice
 D] Impulsivité
 E] Trouble du langage
 
-Correction officielle - Juin 2024 Q18 = A,C,D
+Correction officielle - Rattrapage Septembre 2024 Q18 = A,C,D
 
-# Juin 2024 Q19 - difficulté scolaire
+# Rattrapage Septembre 2024 Q19 - difficulté scolaire
 
 19. Parmi les causes de l'échec scolaires on note:
 
@@ -2666,9 +2666,9 @@ C] Manque de moyen
 D] Manque d'utilisation des moyens
 E] Causes psychologiques
 
-Correction officielle - Juin 2024 Q19 = A,B,C,D,E
+Correction officielle - Rattrapage Septembre 2024 Q19 = A,B,C,D,E
 
-# Juin 2024 Q20 - Trouble de la femme enceinte
+# Rattrapage Septembre 2024 Q20 - Trouble de la femme enceinte
 
 20. Le dépistage des troubles psychiques de la grossesse et du post partum :
 
@@ -2678,9 +2678,9 @@ C] Implique tous les intervenants de santé périnatale
 D] Impose la recherche des facteurs de risque maternels
 E] Doit être une priorité de santé publique
 
-Correction officielle - Juin 2024 Q20 = A,B,C,D,E
+Correction officielle - Rattrapage Septembre 2024 Q20 = A,B,C,D,E
 
-# Juin 2024 Q21 - Trouble de la femme enceinte
+# Rattrapage Septembre 2024 Q21 - Trouble de la femme enceinte
 
 21. La psychose du post-partum :
 
@@ -2690,9 +2690,9 @@ C] Est un trouble léger et transitoire
 D] Est spontanément résolutive en 4 à 7 jours.
 E] Impose l'hospitalisation en urgence en milieu psychiatrique
 
-Correction officielle - Juin 2024 Q21 = A,B,E
+Correction officielle - Rattrapage Septembre 2024 Q21 = A,B,E
 
-# Juin 2024 Q22 - Patient qui délire
+# Rattrapage Septembre 2024 Q22 - Patient qui délire
 
 22. Il faut suspecter une origine organique devant un accès psychotique aigu si:
 
@@ -2702,9 +2702,9 @@ C] Hallucinations visuelles et illusions présents.
 D] Bonne réponse aux neuroleptiques.
 E] Présence de troubles cognitifs sévères
 
-Correction officielle - Juin 2024 Q22 = A,C,E
+Correction officielle - Rattrapage Septembre 2024 Q22 = A,C,E
 
-# Juin 2024 Q23 - Patient qui délire
+# Rattrapage Septembre 2024 Q23 - Patient qui délire
 
 23. L'Accès psychotique aigu :
 
@@ -2714,9 +2714,9 @@ C] Comprend un délire de mécanismes polymorphes
 D] Comprend un délire systématisé
 E] Comprend un syndrome dépressif
 
-Correction officielle - Juin 2024 Q23 = A,B,C
+Correction officielle - Rattrapage Septembre 2024 Q23 = A,B,C
 
-# Juin 2024 Q24 - Patient qui délire
+# Rattrapage Septembre 2024 Q24 - Patient qui délire
 
 24. Les prodromes de début de la schizophrénie :
 
@@ -2726,9 +2726,9 @@ C] Comprennent des troubles cognitifs
 D] Comprennent un manque de motivation
 E] Comprennent un syndrome délirant manifeste
 
-Correction officielle - Juin 2024 Q24 = B,C,D
+Correction officielle - Rattrapage Septembre 2024 Q24 = B,C,D
 
-# Juin 2024 Q25 - Patient qui délire
+# Rattrapage Septembre 2024 Q25 - Patient qui délire
 
 25. Les défis dans la prise en charge de la schizophrénie :
 
@@ -2738,9 +2738,9 @@ C] L'abus de substance.
 D] L'aggravation de la maladie par la fréquence des rechutes
 E] Aucune proposition n'est juste
 
-Correction officielle - Juin 2024 Q25 = A,B,C,D
+Correction officielle - Rattrapage Septembre 2024 Q25 = A,B,C,D
 
-# Juin 2024 Q26 - Patient qui délire
+# Rattrapage Septembre 2024 Q26 - Patient qui délire
 
 26. Quelles sont les propositions vraies concernant l'hystérie:
 
@@ -2750,9 +2750,9 @@ C] Les bénéfices primaires et secondaires
 D] La prédominance masculine
 E] La fréquence de comorbidités psychiatriques
 
-Correction officielle - Juin 2024 Q26 = B,C,E
+Correction officielle - Rattrapage Septembre 2024 Q26 = B,C,E
 
-# Juin 2024 Q27 - Patient qui délire
+# Rattrapage Septembre 2024 Q27 - Patient qui délire
 
 27. Les douleurs conversives:
 
@@ -2762,9 +2762,9 @@ C] Perturbent le sommeil
 D] Causent une impotence fonctionnelle importante
 E] Sont améliorées par les antalgiques
 
-Correction officielle - Juin 2024 Q27 = A,B,D
+Correction officielle - Rattrapage Septembre 2024 Q27 = A,B,D
 
-# Juin 2024 Q28 - Trouble neurologique
+# Rattrapage Septembre 2024 Q28 - Trouble neurologique
 
 28. Les caractéristiques des troubles mentaux critiques sont :
 
@@ -2774,9 +2774,9 @@ C] Des troubles de la vigilance
 D] Une amnésie post critique
 E] Une récidive sur le même mode
 
-Correction officielle - Juin 2024 Q28 = A,B,C,D,E
+Correction officielle - Rattrapage Septembre 2024 Q28 = A,B,C,D,E
 
-# Juin 2024 Q29 - Patient qui délire
+# Rattrapage Septembre 2024 Q29 - Patient qui délire
 
 29. Les caractéristiques de délire paranoïaque d'interprétation systématisé :
 
@@ -2786,9 +2786,9 @@ C] Le délire peut entraîner l'adhésion d'autrui
 D] Le délire est structuré en secteur
 E] La possibilité d'actes médico-légaux.
 
-Correction officielle - Juin 2024 Q29 = A,C,E
+Correction officielle - Rattrapage Septembre 2024 Q29 = A,C,E
 
-# Juin 2024 Q30 - Trouble des conduites
+# Rattrapage Septembre 2024 Q30 - Trouble des conduites
 
 30. La crise de boulimie est caractérisée par :
 
@@ -2798,9 +2798,9 @@ C] Les vomissements provoqués qui la suivent.
 D] Une fin associée à un sentiment de malaise physique
 E] Sa survenue uniquement chez les obèses.
 
-Correction officielle - Juin 2024 Q30 = A,B,C,D
+Correction officielle - Rattrapage Septembre 2024 Q30 = A,B,C,D
 
-# Juin 2024 Q31 - Trouble des conduites
+# Rattrapage Septembre 2024 Q31 - Trouble des conduites
 
 31. Les formes cliniques de l'anorexie mentale sont :
 
@@ -2810,9 +2810,9 @@ C] L'anorexie prépubère
 D] L'anorexie avec boulimie
 E] Aucune proposition n'est juste
 
-Correction officielle - Juin 2024 Q31 = B,C,D
+Correction officielle - Rattrapage Septembre 2024 Q31 = B,C,D
 
-# Juin 2024 Q32 - Trouble des conduites
+# Rattrapage Septembre 2024 Q32 - Trouble des conduites
 
 32. Il faut aborder le sujet de la sexualité du patient :
 
@@ -2822,9 +2822,9 @@ C] En période de ménopause
 D] Si facteurs de risque cardiovasculaires
 E] En période de grossesse et post-partum
 
-Correction officielle - Juin 2024 Q32 = A,B,C,D,E
+Correction officielle - Rattrapage Septembre 2024 Q32 = A,B,C,D,E
 
-# Juin 2024 Q33 - Trouble panique
+# Rattrapage Septembre 2024 Q33 - Trouble panique
 
 33. L'attaque de panique se manifeste par :
 
@@ -2834,9 +2834,9 @@ C] Une sensation de catastrophe imminente.
 D] Une agitation motrice.
 E] Une crainte de perdre le contrôle.
 
-Correction officielle - Juin 2024 Q33 = A,B,C,D,E
+Correction officielle - Rattrapage Septembre 2024 Q33 = A,B,C,D,E
 
-# Juin 2024 Q34 - Trouble panique
+# Rattrapage Septembre 2024 Q34 - Trouble panique
 
 34. Le Trouble panique :
 
@@ -2846,9 +2846,9 @@ C] Peut être comorbide avec d'autres troubles anxieux.
 D] Peut se compliquer d'une dépression.
 E] Son évolution peut être favorable sous traitement.
 
-Correction officielle - Juin 2024 Q34 = A,B,C,D,E
+Correction officielle - Rattrapage Septembre 2024 Q34 = A,B,C,D,E
 
-# Juin 2024 Q35 - Trouble phobique
+# Rattrapage Septembre 2024 Q35 - Trouble phobique
 
 35. Les troubles phobiques comprennent :
 
@@ -2858,9 +2858,9 @@ C] Les phobies spécifiques.
 D] L'agoraphobie.
 E] L'ensemble des propositions précédentes.
 
-Correction officielle - Juin 2024 Q35 = A,C,D
+Correction officielle - Rattrapage Septembre 2024 Q35 = A,C,D
 
-# Juin 2024 Q36 - Trouble phobique
+# Rattrapage Septembre 2024 Q36 - Trouble phobique
 
 36. Parmi les phobies spécifiques on peut citer :
 
@@ -2870,9 +2870,9 @@ C] La phobie des insectes.
 D] La phobie des chats
 E] La phobie des orages.
 
-Correction officielle - Juin 2024 Q36 = A,B,C,D,E
+Correction officielle - Rattrapage Septembre 2024 Q36 = A,B,C,D,E
 
-# Juin 2024 Q37 - Trouble phobique
+# Rattrapage Septembre 2024 Q37 - Trouble phobique
 
 37. Dans les troubles phobiques :
 
@@ -2882,9 +2882,9 @@ C] La peur est déclenchée même en l'absence de l'objet phobogène.
 D] La personne est consciente du caractère pathologique de sa crainte.
 E] Le traitement repose uniquement sur les médicaments.
 
-Correction officielle - Juin 2024 Q37 = A,B,D
+Correction officielle - Rattrapage Septembre 2024 Q37 = A,B,D
 
-# Juin 2024 Q38 - toc
+# Rattrapage Septembre 2024 Q38 - toc
 
 38. Les obsessions peuvent correspondre :
 
@@ -2894,9 +2894,9 @@ C] A une obsession représentation mentale.
 D] A une obsession doute.
 E] A une obsession impulsion.
 
-Correction officielle - Juin 2024 Q38 = A,B,C,D,E
+Correction officielle - Rattrapage Septembre 2024 Q38 = A,B,C,D,E
 
-# Juin 2024 Q39 - toc
+# Rattrapage Septembre 2024 Q39 - toc
 
 39. Le trouble obsessionnel compulsif :
 
@@ -2906,9 +2906,9 @@ C] Les hommes sont autant concernés que les femmes.
 D] Le traitement repose sur les antidépresseurs.
 E] Le traitement repose sur les thérapies cognitivo comportementales.
 
-Correction officielle - Juin 2024 Q39 = A,B,C,D,E
+Correction officielle - Rattrapage Septembre 2024 Q39 = A,B,C,D,E
 
-# Juin 2024 Q40 - tspt
+# Rattrapage Septembre 2024 Q40 - tspt
 
 40. Le trouble stress post traumatique :
 
@@ -2918,9 +2918,9 @@ C] Les hommes sont autant concernés que les femmes.
 D] Le traitement repose sur les antidépresseurs.
 E] Le traitement repose sur les thérapies cognitivo comportementales.
 
-Correction officielle - Juin 2024 Q40 = A,B,D,E
+Correction officielle - Rattrapage Septembre 2024 Q40 = A,B,D,E
 
-# Juin 2024 Q41 - Trouble anxieux
+# Rattrapage Septembre 2024 Q41 - Trouble anxieux
 
 41. Le trouble anxiété généralisée TAG:
 
@@ -2930,9 +2930,9 @@ C] La comorbidité dépressive est fréquente.
 D] Un traitement antidépresseur est justifié en dehors d'une dépression associée.
 E] Les TCC sont aussi efficaces que les médicaments.
 
-Correction officielle - Juin 2024 Q41 = A,B,C,D,E
+Correction officielle - Rattrapage Septembre 2024 Q41 = A,B,C,D,E
 
-# Juin 2024 Q42 - Trouble anxieux
+# Rattrapage Septembre 2024 Q42 - Trouble anxieux
 
 42. L'anxiété généralisée TAG se caractérise par :
 
@@ -2942,9 +2942,9 @@ C] Une tension anxieuse permanente.
 D] Un état d'hypervigilance.
 E] Des idées intrusives.
 
-Correction officielle - Juin 2024 Q42 = B,C,D
+Correction officielle - Rattrapage Septembre 2024 Q42 = B,C,D
 
-# Juin 2024 Q43 - Thérapeutique
+# Rattrapage Septembre 2024 Q43 - Thérapeutique
 
 43. Mr A.B, 44 ans, marié, père de deux enfants, chauffeur de bus, consulte la première fois en psychiatrie pour des troubles du sommeil évoluant depuis dix jours. Il est tabagique chronique et consomme occasionnellement de l'alcool.Vous posez l'indication d'un traitement hypnotique.Quelle est la contre-indication absolue à rechercher chez Mr A.B avant la prescription ?
 
@@ -2954,9 +2954,9 @@ C] Une insuffisance cardiaque sévère,
 D] Une maladie hématologique
 E] Une maladie métabolique
 
-Correction officielle - Juin 2024 Q43 = A
+Correction officielle - Rattrapage Septembre 2024 Q43 = A
 
-# Juin 2024 Q44 - Thérapeutique
+# Rattrapage Septembre 2024 Q44 - Thérapeutique
 
 44. Quelle est la durée maximale de votre prescription pour Mr A.B?
 
@@ -2966,9 +2966,9 @@ C] 2 semaines
 D] 3 semaines
 E] > 4 semaines
 
-Correction officielle - Juin 2024 Q44 = D
+Correction officielle - Rattrapage Septembre 2024 Q44 = D
 
-# Juin 2024 Q45 - Thérapeutique
+# Rattrapage Septembre 2024 Q45 - Thérapeutique
 
 45. Vous prescrivez le Zolpidem (Stilnox° 10mg/j). Quel est l'effet indésirable que vousredoutez chez Mr A.B?
 
@@ -2978,9 +2978,9 @@ C] Une anorexie
 D] Une anosmie
 E] Une asthénie
 
-Correction officielle - Juin 2024 Q45 = B
+Correction officielle - Rattrapage Septembre 2024 Q45 = B
 
-# Juin 2024 Q46 - Thérapeutique
+# Rattrapage Septembre 2024 Q46 - Thérapeutique
 
 46. Quelle est l'autre molécule qui pourrait être indiquée dans le cas de Mr A.B?
 
@@ -2990,9 +2990,9 @@ C] Olanzapine (Medizapin°)
 D] Risperidone (Risperdal°)
 E] Sertraline (Zoloft°)
 
-Correction officielle - Juin 2024 Q46 = B
+Correction officielle - Rattrapage Septembre 2024 Q46 = B
 
-# Juin 2024 Q47 - Thérapeutique
+# Rattrapage Septembre 2024 Q47 - Thérapeutique
 
 47. Concernant les antidépresseurs en général, Quelles sont leurs actions sur la neurotransmission?
 
@@ -3002,9 +3002,9 @@ C] Anti-dopaminergiques D2
 D] Antihistaminiques
 E] Augmentation des concentrations intra synaptique des monoamines
 
-Correction officielle - Juin 2024 Q47 = A,B,D,E
+Correction officielle - Rattrapage Septembre 2024 Q47 = A,B,D,E
 
-# Juin 2024 Q48 - Thérapeutique
+# Rattrapage Septembre 2024 Q48 - Thérapeutique
 
 48. Quel est le neurotransmetteur impliqué dans l'humeur, l'anxiété, l'agressivité, l'impulsivité, l'activité motrice et le versant somatique ?
 
@@ -3014,9 +3014,9 @@ C] Mélatonine
 D] Noradrénaline
 E] Sérotonine
 
-Correction officielle - Juin 2024 Q48 = E
+Correction officielle - Rattrapage Septembre 2024 Q48 = E
 
-# Juin 2024 Q49 - Thérapeutique
+# Rattrapage Septembre 2024 Q49 - Thérapeutique
 
 49. Les psychotropes suivants sont des antipsychotiques. Quelles sont les molécules qui font partie des antipsychotiques de deuxième génération?
 
@@ -3026,9 +3026,9 @@ C] Levomepromazine (Nozinan°)
 D] Olanzapine (Zyprexa°)
 E] Palipéridone (Xeplion)
 
-Correction officielle - Juin 2024 Q49 = A,D,E
+Correction officielle - Rattrapage Septembre 2024 Q49 = A,D,E
 
-# Juin 2024 Q50 - Thérapeutique
+# Rattrapage Septembre 2024 Q50 - Thérapeutique
 
 50. La mise d'un patient sous traitement à base d'antipsychotique (ATP) implique une surveillance clinique. Quels sont les effets secondaires anticholinergiques à rechercher ?
 
@@ -3038,13 +3038,13 @@ C] Sécheresse buccale
 D] Surpoids
 E] Syndrome parkinsonien
 
-Correction officielle - Juin 2024 Q50 = A,C
+Correction officielle - Rattrapage Septembre 2024 Q50 = A,C
 
 ---
 
-// Octobre 2024 (Correction collective) : https://www.e-qe.online/exam/aae2ac5c-f6e1-4c92-b0b2-d9c16b421d08
+// Exceptionnelle Octobre 2024 (Correction collective) : https://www.e-qe.online/exam/aae2ac5c-f6e1-4c92-b0b2-d9c16b421d08
 
-# Octobre 2024 Q1 - Depression
+# Exceptionnelle Octobre 2024 Q1 - Depression
 
 1. Patiente âgé de 41 ans, instituteur, père de 3 enfants, depuis 2 mois, refuse d'aller au travail, devenue triste, insomniaque avec réveil au petit matin, anhedonique, avec perte d'appétit, diminution de la libido, tendance à l'isolement, l'entretien trouve un patient délirant (délire de culpabilité et de persécution avec persécuteur désigné)
 Quel est le diagnostic le plus probable?
@@ -3055,9 +3055,9 @@ C] dépression brève récurrente
 D] Schizophrenic
 E] Trouble bipolaire type I
 
-Correction probable - Octobre 2024 Q1 = B
+Correction probable - Exceptionnelle Octobre 2024 Q1 = B
 
-# Octobre 2024 Q2 - Depression
+# Exceptionnelle Octobre 2024 Q2 - Depression
 
 2. Quel est votre conduite à tenir ?
 
@@ -3067,9 +3067,9 @@ C] Mettre sous thymorégulateur
 D] Mettre sous neuroleptique
 E] Mettre sous antidépresseur
 
-Correction probable - Octobre 2024 Q2 = A,B,E
+Correction probable - Exceptionnelle Octobre 2024 Q2 = A,B,E
 
-# Octobre 2024 Q3 - Depression
+# Exceptionnelle Octobre 2024 Q3 - Depression
 
 3. Que faut il surveiller chez ce patient?
 
@@ -3079,9 +3079,9 @@ C] Le risque d'un acte médicolégale
 D] Le risque de fugue
 E] Aucun risque
 
-Correction probable - Octobre 2024 Q3 = A,C
+Correction probable - Exceptionnelle Octobre 2024 Q3 = A,C
 
-# Octobre 2024 Q4 - Bipolarité
+# Exceptionnelle Octobre 2024 Q4 - Bipolarité
 
 4. une semaine après traitement le patient est devenu excité, joviale, logorrhéique, hyperactif, délirant avec délire mégalomaniaque et délire de persécution, quel est votre diagnostic?
 
@@ -3091,9 +3091,9 @@ C] trouble bipolaire type I
 D] Dépression délirante
 E] Virage maniaque sous antidépresseur
 
-Correction probable - Octobre 2024 Q4 = E
+Correction probable - Exceptionnelle Octobre 2024 Q4 = E
 
-# Octobre 2024 Q5 - Bipolarité
+# Exceptionnelle Octobre 2024 Q5 - Bipolarité
 
 5. Quelle est votre conduite à tenir :
 
@@ -3103,9 +3103,9 @@ C] Arrêter les antidépresseurs
 D] Mettre sous antidépresseur
 E] Sismothérapie
 
-Correction probable - Octobre 2024 Q5 = C
+Correction probable - Exceptionnelle Octobre 2024 Q5 = C
 
-# Octobre 2024 Q6 - Depression
+# Exceptionnelle Octobre 2024 Q6 - Depression
 
 6. La mélancolie:
 
@@ -3115,9 +3115,9 @@ C] Est caractérisé par une culpabilité excessive
 D] Est caractérisé par une anhédonie généralisée
 E] Est caractérisé par une aréactivité aux stimuli agréable
 
-Correction probable - Octobre 2024 Q6 = A,C,D,E
+Correction probable - Exceptionnelle Octobre 2024 Q6 = A,C,D,E
 
-# Octobre 2024 Q7 - Depression
+# Exceptionnelle Octobre 2024 Q7 - Depression
 
 7. Parmi les indications d'hospitalisation d'une dépression on note:
 
@@ -3127,9 +3127,9 @@ C] Quand c'est mieux pour le patient
 D] En cas de dépression saisonière
 E] En cas de dysthymie
 
-Correction probable - Octobre 2024 Q7 = A,B,C
+Correction probable - Exceptionnelle Octobre 2024 Q7 = A,B,C
 
-# Octobre 2024 Q8 - Bipolarité
+# Exceptionnelle Octobre 2024 Q8 - Bipolarité
 
 8. Concernant les troubles bipolaires :
 
@@ -3139,9 +3139,9 @@ C] Le délai moyen avant le premier traitement est de 5 à 10 ans
 D] Le pic de fréquence est entre 15 et 30 ans
 E] L'abus de substance associé est fréquente (60,7%)
 
-Correction probable - Octobre 2024 Q8 = A,B,C,D,E
+Correction probable - Exceptionnelle Octobre 2024 Q8 = A,B,C,D,E
 
-# Octobre 2024 Q9 - Bipolarité
+# Exceptionnelle Octobre 2024 Q9 - Bipolarité
 
 9. L'accès maniaque se caractérise par :
 
@@ -3151,9 +3151,9 @@ C] Une humeur triste
 D] Des dépenses exagérées
 E] Une hypersyntonie
 
-Correction probable - Octobre 2024 Q9 = A,B,D,E
+Correction probable - Exceptionnelle Octobre 2024 Q9 = A,B,D,E
 
-# Octobre 2024 Q10 - Bipolarité
+# Exceptionnelle Octobre 2024 Q10 - Bipolarité
 
 10. Sous traitement thymorégulateur un trouble bipolaire peut évoluer vers:
 
@@ -3163,9 +3163,9 @@ C] La diminution de la durée des accès
 D] Un trouble schizoaffectif
 E] La disparition total des accès
 
-Correction probable - Octobre 2024 Q10 = A,B,C
+Correction probable - Exceptionnelle Octobre 2024 Q10 = A,B,C
 
-# Octobre 2024 Q11 - Bipolarité
+# Exceptionnelle Octobre 2024 Q11 - Bipolarité
 
 11. Parmi les risques liés à la manie on note:
 
@@ -3175,9 +3175,9 @@ C] Le suicide
 D] L'errances
 E] Rapports sexuels non protégés
 
-Correction probable - Octobre 2024 Q11 = A,B,C,D,E
+Correction probable - Exceptionnelle Octobre 2024 Q11 = A,B,C,D,E
 
-# Octobre 2024 Q12 - Bipolarité
+# Exceptionnelle Octobre 2024 Q12 - Bipolarité
 
 12. l'hypomanie se caractérise par :
 
@@ -3187,9 +3187,9 @@ C] Moins d'heure de sommeil
 D] plus d'activité sociales
 E] Plus de projets et d'idées créatives
 
-Correction probable - Octobre 2024 Q12 = A,C,D,E
+Correction probable - Exceptionnelle Octobre 2024 Q12 = A,C,D,E
 
-# Octobre 2024 Q13 - Bipolarité
+# Exceptionnelle Octobre 2024 Q13 - Bipolarité
 
 13. Il faut rechercher l'hypomanie parce que :
 
@@ -3199,9 +3199,9 @@ C] Perçus comme socialement avantageux
 D] Non associés à une souffrance psychique
 E] Il oriente vers le diagnostic de trouble bipolaire
 
-Correction probable - Octobre 2024 Q13 = A,B,C,D,E
+Correction probable - Exceptionnelle Octobre 2024 Q13 = A,B,C,D,E
 
-# Octobre 2024 Q14 - Thérapeutique
+# Exceptionnelle Octobre 2024 Q14 - Thérapeutique
 
 14. La thérapie cognitivo-comportementales:
 
@@ -3211,9 +3211,9 @@ C] A pour but le déconditionnement du malade
 D] Est une thérapie à court terme (sur 3 à 4 mois)
 E] Est une thérapie directive
 
-Correction probable - Octobre 2024 Q14 = A,C,D,E
+Correction probable - Exceptionnelle Octobre 2024 Q14 = A,C,D,E
 
-# Octobre 2024 Q15 - Addictions
+# Exceptionnelle Octobre 2024 Q15 - Addictions
 
 15. Parmi les troubles neuropsychiatriques du cannabis on note:
 
@@ -3223,9 +3223,9 @@ C] L'accès psychotique aigue
 D] L'attaque de panique
 E] Le syndrome de dépersonnalisation
 
-Correction probable - Octobre 2024 Q15 = A,B,C,D,E
+Correction probable - Exceptionnelle Octobre 2024 Q15 = A,B,C,D,E
 
-# Octobre 2024 Q16 - Addictions
+# Exceptionnelle Octobre 2024 Q16 - Addictions
 
 16. Le delirium tremens :
 
@@ -3235,9 +3235,9 @@ C] Est une urgence médico-psychiatrique
 D] Est due à un sevrage complet d'alcool
 E] Est due à une alcoolisation massive
 
-Correction probable - Octobre 2024 Q16 = A,B,C,D
+Correction probable - Exceptionnelle Octobre 2024 Q16 = A,B,C,D
 
-# Octobre 2024 Q17 - trouble du spectre de l'autisme
+# Exceptionnelle Octobre 2024 Q17 - trouble du spectre de l'autisme
 
 17. Dans le trouble du spectre de l'autisme, la triade autistique comprend:
 
@@ -3247,9 +3247,9 @@ C] Un syndrome délirant
 D] Un trouble de communication verbale et non verbale
 E] Un comportement répétitif et stéréotypé
 
-Correction probable - Octobre 2024 Q17 = A,D,E
+Correction probable - Exceptionnelle Octobre 2024 Q17 = A,D,E
 
-# Octobre 2024 Q18 - trouble du spectre de l'autisme
+# Exceptionnelle Octobre 2024 Q18 - trouble du spectre de l'autisme
 
 18. L'enfant autiste :
 
@@ -3259,9 +3259,9 @@ C] Utilise le langage de façon echolalique
 D] Arrive à exprimer ses émotions
 E] N'apprécie pas les changements
 
-Correction probable - Octobre 2024 Q18 = A,C,E
+Correction probable - Exceptionnelle Octobre 2024 Q18 = A,C,E
 
-# Octobre 2024 Q19 - tdah
+# Exceptionnelle Octobre 2024 Q19 - tdah
 
 19. Le trouble déficit de l'attention/ hyperactivité (TDAH) est définit par l'association de 3 types de symptômes :
 
@@ -3271,9 +3271,9 @@ C] Hyperactivité motrice
 D] Impulsivité
 E] Trouble du langage
 
-Correction probable - Octobre 2024 Q19 = A,C,D
+Correction probable - Exceptionnelle Octobre 2024 Q19 = A,C,D
 
-# Octobre 2024 Q20 - Trouble de la femme enceinte
+# Exceptionnelle Octobre 2024 Q20 - Trouble de la femme enceinte
 
 20. Vous recevez une parturiente de 24 ans, qui a présenté à J3 du post partum, de façon brutale : une insomnie, agitation, agressivité envers son bébé ; elle dit qu'il est le diable et qu'elle doit se débarrasser de lui. Elle voit des monstres voulant la tuer, elle verbalise des propos incohérents. Quel est le premier diagnostic auquel vous devez penser?
 
@@ -3283,9 +3283,9 @@ C] Une schizophrénie
 D] Une mélancolie du post partum
 E] Une manie du post partum
 
-Correction probable - Octobre 2024 Q20 = B
+Correction probable - Exceptionnelle Octobre 2024 Q20 = B
 
-# Octobre 2024 Q21 - Trouble de la femme enceinte
+# Exceptionnelle Octobre 2024 Q21 - Trouble de la femme enceinte
 
 21. L'examen somatique et les examens paracliniques sont normaux, notamment l'angio IRM cérébrale. La patiente est euthymique. Quel diagnostic retenez-vous?
 
@@ -3295,9 +3295,9 @@ C] Une schizophrénie
 D] Une mélancolie du post partum
 E] Une manie du post partum
 
-Correction probable - Octobre 2024 Q21 = B
+Correction probable - Exceptionnelle Octobre 2024 Q21 = B
 
-# Octobre 2024 Q22 - Trouble de la femme enceinte
+# Exceptionnelle Octobre 2024 Q22 - Trouble de la femme enceinte
 
 22. Quelle est votre conduite à tenir ?
 
@@ -3307,9 +3307,9 @@ C] Prescrire un antidépresseur
 D] Prescrire un thymorégulateur
 E] Prescrire l'ECT si résistance au traitement
 
-Correction probable - Octobre 2024 Q22 = A,B,D,E
+Correction probable - Exceptionnelle Octobre 2024 Q22 = A,B,D,E
 
-# Octobre 2024 Q23 - Patient qui délire
+# Exceptionnelle Octobre 2024 Q23 - Patient qui délire
 
 23. Il faut suspecter une origine organique devant un accès psychotique aigu si:
 
@@ -3319,9 +3319,9 @@ C] Hallucinations visuelles et illusions présentes.
 D] Bonne réponse aux neuroleptiques.
 E] Présence de troubles cognitifs sévères
 
-Correction probable - Octobre 2024 Q23 = A,C,E
+Correction probable - Exceptionnelle Octobre 2024 Q23 = A,C,E
 
-# Octobre 2024 Q24 - Patient qui délire
+# Exceptionnelle Octobre 2024 Q24 - Patient qui délire
 
 24. L'Accès psychotique aigu:
 
@@ -3331,9 +3331,9 @@ C] Comprend un délire de mécanismes polymorphes
 D] Comprend un délire systématisé
 E] Se manifeste par un mode de début chronique
 
-Correction probable - Octobre 2024 Q24 = A,B,C
+Correction probable - Exceptionnelle Octobre 2024 Q24 = A,B,C
 
-# Octobre 2024 Q25 - Patient qui délire
+# Exceptionnelle Octobre 2024 Q25 - Patient qui délire
 
 25. Les prodromes de début de la schizophrénie :
 
@@ -3343,9 +3343,9 @@ C] Comprennent des troubles cognitifs
 D] Comprennent un manque de motivation
 E] Comprennent un syndrome délirant manifeste
 
-Correction probable - Octobre 2024 Q25 = B,C,D
+Correction probable - Exceptionnelle Octobre 2024 Q25 = B,C,D
 
-# Octobre 2024 Q26 - Patient qui délire
+# Exceptionnelle Octobre 2024 Q26 - Patient qui délire
 
 26. Les défis dans la prise en charge de la schizophrénie:
 
@@ -3355,9 +3355,9 @@ C] L'abus de substance
 D] L'aggravation de la maladie par la fréquence des rechutes
 E] Aucune proposition n'est juste
 
-Correction probable - Octobre 2024 Q26 = A,B,C,D
+Correction probable - Exceptionnelle Octobre 2024 Q26 = A,B,C,D
 
-# Octobre 2024 Q27 - Trouble des conduites
+# Exceptionnelle Octobre 2024 Q27 - Trouble des conduites
 
 27. La crise de boulimie est caractérisée par :
 
@@ -3367,9 +3367,9 @@ C] Les vomissements provoqués qui la suivent.
 D] Une fin associée à un sentiment de malaise physique
 E] Sa survenue uniquement chez les obèses.
 
-Correction probable - Octobre 2024 Q27 = A,B,C,D
+Correction probable - Exceptionnelle Octobre 2024 Q27 = A,B,C,D
 
-# Octobre 2024 Q28 - Trouble des conduites
+# Exceptionnelle Octobre 2024 Q28 - Trouble des conduites
 
 28. Les formes cliniques de l'anorexie mentale sont :
 
@@ -3379,9 +3379,9 @@ C] L'anorexie prépubère
 D] L'anorexie avec boulimie
 E] Aucune proposition n'est juste
 
-Correction probable - Octobre 2024 Q28 = A,B,C,D
+Correction probable - Exceptionnelle Octobre 2024 Q28 = A,B,C,D
 
-# Octobre 2024 Q29 - Trouble des conduites
+# Exceptionnelle Octobre 2024 Q29 - Trouble des conduites
 
 29. Il faut aborder le sujet de la sexualité du patient :
 
@@ -3391,9 +3391,9 @@ C] En période de ménopause
 D] Si facteurs de risque cardiovasculaires
 E] En période de grossesse et post-partum
 
-Correction probable - Octobre 2024 Q29 = A,B,C,D,E
+Correction probable - Exceptionnelle Octobre 2024 Q29 = A,B,C,D,E
 
-# Octobre 2024 Q30 - Trouble des conduites
+# Exceptionnelle Octobre 2024 Q30 - Trouble des conduites
 
 30. En consultation, évoquer les problèmes de la sexualité :
 
@@ -3403,9 +3403,9 @@ C] Est entravé par le manque de formation du médecin
 D] Entraîne la crainte d'être jugé pour le patient
 E] Impose l'utilisation de termes simples et précis
 
-Correction probable - Octobre 2024 Q30 = C,D,E
+Correction probable - Exceptionnelle Octobre 2024 Q30 = C,D,E
 
-# Octobre 2024 Q31 - Patient qui délire
+# Exceptionnelle Octobre 2024 Q31 - Patient qui délire
 
 31. Une personne ayant un délire érotomaniaque :
 
@@ -3415,9 +3415,9 @@ C] Est convaincue de l'infidélité du conjoint
 D] Est convaincue qu'une personne inaccessible l'aime
 E] Présente un syndrome dissociatif
 
-Correction probable - Octobre 2024 Q31 = A,B,D
+Correction probable - Exceptionnelle Octobre 2024 Q31 = A,B,D
 
-# Octobre 2024 Q32 - Patient qui délire
+# Exceptionnelle Octobre 2024 Q32 - Patient qui délire
 
 32. Dans l'hystérie, le trouble de conversion comprend :
 
@@ -3427,9 +3427,9 @@ C] Des symptômes neurovégétatifs
 D] Une dépersonnalisation
 E] Une déréalisation
 
-Correction probable - Octobre 2024 Q32 = A,B,C
+Correction probable - Exceptionnelle Octobre 2024 Q32 = A,B,C
 
-# Octobre 2024 Q33 - toc
+# Exceptionnelle Octobre 2024 Q33 - toc
 
 33. Le trouble obsessionnel compulsif :
 
@@ -3439,9 +3439,9 @@ C] Les pensées intrusives sont appelées des compulsions.
 D] Les pensées intrusives sont à l'origine d'une lutte anxieuse.
 E] Sa prise en charge peut faire appel aux médicaments, à la psychothérapie voire à la chirurgie.
 
-Correction probable - Octobre 2024 Q33 = A,B,D,E
+Correction probable - Exceptionnelle Octobre 2024 Q33 = A,B,D,E
 
-# Octobre 2024 Q34 - Trouble anxieux
+# Exceptionnelle Octobre 2024 Q34 - Trouble anxieux
 
 34. La clinique du trouble anxiété généralisée TAG se caractérise par:
 
@@ -3451,9 +3451,9 @@ C] Une tension anxieuse permanente.
 D] Un état d'hypervigilance.
 E] Des idées intrusives.
 
-Correction probable - Octobre 2024 Q34 = A,B,C,D
+Correction probable - Exceptionnelle Octobre 2024 Q34 = A,B,C,D
 
-# Octobre 2024 Q35 - Trouble panique
+# Exceptionnelle Octobre 2024 Q35 - Trouble panique
 
 35. Le trouble panique se défini par :
 
@@ -3463,9 +3463,9 @@ C] Des idées absurdes, intrusives et parasites.
 D] Une crainte dépassant un mois d'avoir une nouvelle attaque de panique.
 E] Des crises d'angoisse dans les transports publics et les espaces vides.
 
-Correction probable - Octobre 2024 Q35 = A,D
+Correction probable - Exceptionnelle Octobre 2024 Q35 = A,D
 
-# Octobre 2024 Q36 - tspt
+# Exceptionnelle Octobre 2024 Q36 - tspt
 
 36. Parmi les complications du trouble stress post-traumatique on cite :
 
@@ -3475,9 +3475,9 @@ C] L'évolution vers une schizophrénie.
 D] L'isolement social.
 E] Une conduite suicidaire.
 
-Correction probable - Octobre 2024 Q36 = A,B,D,E
+Correction probable - Exceptionnelle Octobre 2024 Q36 = A,B,D,E
 
-# Octobre 2024 Q37 - Trouble panique
+# Exceptionnelle Octobre 2024 Q37 - Trouble panique
 
 37. Le trouble panique :
 
@@ -3487,9 +3487,9 @@ C] Les anxiolytiques sont le traitement de fond.
 D] La psychothérapie n'a pas de place dans le traitement.
 E] Les antidépresseurs sont prescrits même en dehors d'une dépression associée.
 
-Correction probable - Octobre 2024 Q37 = A,E
+Correction probable - Exceptionnelle Octobre 2024 Q37 = A,E
 
-# Octobre 2024 Q38 - Trouble phobique
+# Exceptionnelle Octobre 2024 Q38 - Trouble phobique
 
 38. Dans les troubles phobiques :
 
@@ -3499,9 +3499,9 @@ C] La peur entraine des comportements d'évitement.
 D] La peur est présente mêmes en l'absence de l'objet ou la situation redoutés.
 E] La réaction du sujet face à l'objet ou la situation peut correspondre à une véritable attaque de panique.
 
-Correction probable - Octobre 2024 Q38 = C,D,E
+Correction probable - Exceptionnelle Octobre 2024 Q38 = C,D,E
 
-# Octobre 2024 Q39 - Trouble phobique
+# Exceptionnelle Octobre 2024 Q39 - Trouble phobique
 
 39. Pour une patiente qui présente une phobie spécifique vous allez proposer:
 
@@ -3511,9 +3511,9 @@ C] Un anxiolytique ponctuel associé à un antidépresseur.
 D] Un antidépresseur associé à une thérapie cognitivo comportementale TCC.
 E] Une technique d'exposition en thérapie cognitivo comportementale seule.
 
-Correction probable - Octobre 2024 Q39 = E
+Correction probable - Exceptionnelle Octobre 2024 Q39 = E
 
-# Octobre 2024 Q40 - Trouble panique
+# Exceptionnelle Octobre 2024 Q40 - Trouble panique
 
 40. L'attaque de panique :
 
@@ -3523,9 +3523,9 @@ C] Atteint son acmé après plusieurs heures.
 D] Se manifeste toujours sur le plan comportemental par une agitation motrice.
 E] Peut régresser spontanément.
 
-Correction probable - Octobre 2024 Q40 = A,B,E
+Correction probable - Exceptionnelle Octobre 2024 Q40 = A,B,E
 
-# Octobre 2024 Q41 - Trouble anxieux
+# Exceptionnelle Octobre 2024 Q41 - Trouble anxieux
 
 41. Le trouble anxiété généralisée TAG :
 
@@ -3535,9 +3535,9 @@ C] La comorbidité dépressive est fréquente.
 D] Un traitement antidépresseur est justifié uniquement en cas de dépression associée.
 E] Les TCC sont aussi efficaces que les médicaments.
 
-Correction probable - Octobre 2024 Q41 = A,C,E
+Correction probable - Exceptionnelle Octobre 2024 Q41 = A,C,E
 
-# Octobre 2024 Q42 - tspt
+# Exceptionnelle Octobre 2024 Q42 - tspt
 
 42. Dans le trouble stress post traumatique :
 
@@ -3547,9 +3547,9 @@ C] La phase de latence dure entre 2 jours et 4 semaines
 D] Les cauchemars traumatiques sont obligatoires pour le diagnostic
 E] La phase de latence est toujours libre de tout symptôme
 
-Correction probable - Octobre 2024 Q42 = A,C
+Correction probable - Exceptionnelle Octobre 2024 Q42 = A,C
 
-# Octobre 2024 Q43 - Thérapeutique
+# Exceptionnelle Octobre 2024 Q43 - Thérapeutique
 
 43. Mr B. D, 50 ans, marié, père de deux enfants, banquier de fonction, consulte son médecin de famille pour une fatigue et une perte de poids importante. L'entretien psychiatrique objective l'existence d'une humeur dépressive avec une anhédonie, une anxiété importante, des plaintes somatiques variées et des troubles du sommeil. La symptomatologie évolue depuis plus d'un mois. Il a un antécédent d'un état dépressif majeur il y'à deux ans. Vous diagnostiquez un état dépressif majeur (EDM) d'intensité modérée et vous posez l'indication d'un traitement antidépresseur (ATD).Parmi les psychotropes suivants, quelle est la molécule qui fait partie des antidépresseurs (ATD) et que vous pouvez prescrire pour Mr B. D? (Une réponse)
 
@@ -3559,9 +3559,9 @@ C] Olanzapine (Zyprexa°)
 D] Risperidone (Risperdal°)
 E] Sertraline (Zoloft°)
 
-Correction probable - Octobre 2024 Q43 = E
+Correction probable - Exceptionnelle Octobre 2024 Q43 = E
 
-# Octobre 2024 Q44 - Thérapeutique
+# Exceptionnelle Octobre 2024 Q44 - Thérapeutique
 
 44. Quelle est la posologie journalière (mg/jour) que vous allez préconiser pour Mr B.D? (Une réponse)
 
@@ -3571,9 +3571,9 @@ C] 30-60mg/jour
 D] 40-80mg/jour
 E] 50-200mg/jour
 
-Correction probable - Octobre 2024 Q44 = E
+Correction probable - Exceptionnelle Octobre 2024 Q44 = E
 
-# Octobre 2024 Q45 - Thérapeutique
+# Exceptionnelle Octobre 2024 Q45 - Thérapeutique
 
 45. Le traitement ATD choisi et prescrit s'avère efficace. Quelle est la durée de votre prescription pour Mr B.D?
 
@@ -3583,9 +3583,9 @@ C] 18 mois
 D] 24 mois
 E] > 24 mois
 
-Correction probable - Octobre 2024 Q45 = A
+Correction probable - Exceptionnelle Octobre 2024 Q45 = A
 
-# Octobre 2024 Q46 - Thérapeutique
+# Exceptionnelle Octobre 2024 Q46 - Thérapeutique
 
 46. Quelle est la molécule adjuvante qui pourrait être indiquée dans le cas de Mr B. D pour gérer son anxiété ? (Une réponse)
 
@@ -3595,9 +3595,9 @@ C] Olanzapine (Médizapin°)
 D] Risperidone (Risperdal°)
 E] Venlafaxine (Effexor°)
 
-Correction probable - Octobre 2024 Q46 = A
+Correction probable - Exceptionnelle Octobre 2024 Q46 = A
 
-# Octobre 2024 Q47 - Thérapeutique
+# Exceptionnelle Octobre 2024 Q47 - Thérapeutique
 
 47. Vous recevez Mr B. D. après un mois de traitement pour une consultation de contrôle. Il est cette fois accompagné par son épouse qui vous renseigne que son état s'est aggravé. L'intensité est sévère avec une agitation importante. L'examen retrouve aussi des velléités mortifères avec un projet suicidaire. Le patient est alors hospitalisé en urgence en milieu psychiatrique. Quelle est la molécule que vous allez préconiser dans ce cas précis ? (Une réponse)
 
@@ -3607,9 +3607,9 @@ C] Fluoxétine (Fluoxet°)
 D] Paroxétine (Deroxat°)
 E] Olanzapine (Zyprexa°)
 
-Correction probable - Octobre 2024 Q47 = E
+Correction probable - Exceptionnelle Octobre 2024 Q47 = E
 
-# Octobre 2024 Q48 - Thérapeutique
+# Exceptionnelle Octobre 2024 Q48 - Thérapeutique
 
 48. Quelle est la contre-indication absolue à éliminer avant de prescrire cette molécule ? (Une réponse)
 
@@ -3619,9 +3619,9 @@ C] Une insuffisance cardiaque sévère
 D] Une maladie hématologique
 E] Une maladie métabolique
 
-Correction probable - Octobre 2024 Q48 = D
+Correction probable - Exceptionnelle Octobre 2024 Q48 = D
 
-# Octobre 2024 Q49 - Thérapeutique
+# Exceptionnelle Octobre 2024 Q49 - Thérapeutique
 
 49. Quelle est la molécule que vous préconiser pour juguler l'agitation et les troubles graves du sommeil ? (Une réponse)
 
@@ -3631,9 +3631,9 @@ C] Olanzapine (Médizapin°)
 D] Rispéridone (Risperdal°)
 E] Sertraline (Zoloft°)
 
-Correction probable - Octobre 2024 Q49 = B
+Correction probable - Exceptionnelle Octobre 2024 Q49 = B
 
-# Octobre 2024 Q50 - Thérapeutique
+# Exceptionnelle Octobre 2024 Q50 - Thérapeutique
 
 50. Quel est l'effet anticholinergique indésirable que vous redoutez chez Mr B. D? (Une réponse)
 
@@ -3643,13 +3643,13 @@ C] Dyskinésie aigue
 D] Goutte
 E] Surpoids
 
-Correction probable - Octobre 2024 Q50 = B
+Correction probable - Exceptionnelle Octobre 2024 Q50 = B
 
 ---
 
-// Novembre 2024 (Correction officielle) : https://www.e-qe.online/exam/5581a16e-f3dc-4322-96eb-c803e99b4f79
+// Exceptionnelle Novembre 2024 (Correction officielle) : https://www.e-qe.online/exam/5581a16e-f3dc-4322-96eb-c803e99b4f79
 
-# Novembre 2024 Q1 - Depression
+# Exceptionnelle Novembre 2024 Q1 - Depression
 
 1. Patiente âgée de 30 ans, femme au foyer, mère de 3 enfants, depuis 2 mois, devenue triste, avec trouble du sommeil (hypersomnie la journée et réveil au petit matin), anhedonique, avec perte d'appétit, diminution de la libido, tendance à l'isolement, l'entretien trouve une patiente ralentic, délirante (délire de culpabilité et d'ensorcellement) avec idées suicidaires (suicide altruiste).Quel est le diagnostic le plus probable?
 
@@ -3659,9 +3659,9 @@ C] Mélancolie
 D] Schizophrénic
 E] Trouble bipolaire type I
 
-Correction officielle - Novembre 2024 Q1 = B
+Correction officielle - Exceptionnelle Novembre 2024 Q1 = B
 
-# Novembre 2024 Q2 - Depression
+# Exceptionnelle Novembre 2024 Q2 - Depression
 
 2. Quelle est votre conduite à tenir ?
 
@@ -3671,9 +3671,9 @@ C] Mettre sous thymorégulateur
 D] Mettre sous neuroleptique
 E] Mettre sous antidépresseur
 
-Correction officielle - Novembre 2024 Q2 = D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q2 = D,E
 
-# Novembre 2024 Q3 - Depression
+# Exceptionnelle Novembre 2024 Q3 - Depression
 
 3. Que faut-il surveiller chez cette patiente?
 
@@ -3683,9 +3683,9 @@ C] Le risque d'un acte médicolégale
 D] Le risque de fugue
 E] Le risque de virage maniaque
 
-Correction officielle - Novembre 2024 Q3 = A,B,C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q3 = A,B,C,D,E
 
-# Novembre 2024 Q4 - Depression
+# Exceptionnelle Novembre 2024 Q4 - Depression
 
 4. Parmi les symptômes associés dans le syndrome dépressif on trouve:
 
@@ -3695,9 +3695,9 @@ C] Des plaintes somatiques
 D] Une fuite d'idée
 E] Des projets multiples
 
-Correction officielle - Novembre 2024 Q4 = A,B,C
+Correction officielle - Exceptionnelle Novembre 2024 Q4 = A,B,C
 
-# Novembre 2024 Q5 - Depression
+# Exceptionnelle Novembre 2024 Q5 - Depression
 
 5. Les plaintes somatiques au cours d'une dépression sont :
 
@@ -3707,9 +3707,9 @@ C] Améliorées par les neuroleptiques
 D] De différent type
 E] Non expliquées par une pathologie organique
 
-Correction officielle - Novembre 2024 Q5 = A,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q5 = A,D,E
 
-# Novembre 2024 Q6 - Depression
+# Exceptionnelle Novembre 2024 Q6 - Depression
 
 6. La mélancolie:
 
@@ -3719,9 +3719,9 @@ C] Est caractérisé par un réveil matinal précoce
 D] Est caractérisé par une anhédonie généralisée
 E] Est caractérisé par une aréactivité aux stimuli agréable
 
-Correction officielle - Novembre 2024 Q6 = C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q6 = C,D,E
 
-# Novembre 2024 Q7 - Bipolarité
+# Exceptionnelle Novembre 2024 Q7 - Bipolarité
 
 7. Le trouble bipolaire type I est définit par la récurrence:
 
@@ -3731,9 +3731,9 @@ C] D'épisodes de dépression et d'hypomanies
 D] D'épisodes dépressifs uniquement
 E] D'épisodes de cyclothymie avec ou sans épisodes dépressifs
 
-Correction officielle - Novembre 2024 Q7 = B,C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q7 = B,C,D,E
 
-# Novembre 2024 Q8 - Bipolarité
+# Exceptionnelle Novembre 2024 Q8 - Bipolarité
 
 8. Concernant les troubles bipolaires:
 
@@ -3743,9 +3743,9 @@ C] Le délai moyen avant le premier traitement est de 5 à 10 ans
 D] La tranche d'âge de début est de 15 à 19 ans
 E] L'abus de substance associé est fréquente (60,7%)
 
-Correction officielle - Novembre 2024 Q8 = B,C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q8 = B,C,D,E
 
-# Novembre 2024 Q9 - Bipolarité
+# Exceptionnelle Novembre 2024 Q9 - Bipolarité
 
 9. Les troubles bipolaires à cycles rapide sont définies par :
 
@@ -3755,9 +3755,9 @@ C] Un virage maniaque sous antidépresseur
 D] Une hypomanie pendant une période d'au moins deux ans
 E] Une dépression d'intensité minime durant au moins deux ans
 
-Correction officielle - Novembre 2024 Q9 = B
+Correction officielle - Exceptionnelle Novembre 2024 Q9 = B
 
-# Novembre 2024 Q10 - Bipolarité
+# Exceptionnelle Novembre 2024 Q10 - Bipolarité
 
 10. parmi les facteurs de risque liés à la prise en charge du trouble bipolaire on note:
 
@@ -3767,9 +3767,9 @@ C] L'utilisation itérative d'antidépresseur
 D] Le retard diagnostic
 E] Les limites d'efficacité des thymorégulateurs
 
-Correction officielle - Novembre 2024 Q10 = A,B,C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q10 = A,B,C,D,E
 
-# Novembre 2024 Q11 - Addictions
+# Exceptionnelle Novembre 2024 Q11 - Addictions
 
 11. Parmi les critères DSM V du trouble de l'usage des substances psychoactives on note:
 
@@ -3779,9 +3779,9 @@ C] Substance prise en quantité plus importante et pendant une période plus lon
 D] Désir persistant, effets infructueux pour arrêter ou contrôler l'usage de la substance
 E] L'existence d'un craving
 
-Correction officielle - Novembre 2024 Q11 = A,B,C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q11 = A,B,C,D,E
 
-# Novembre 2024 Q12 - Addictions
+# Exceptionnelle Novembre 2024 Q12 - Addictions
 
 12. Le syndrome de sevrage au benzodiazépine comprend:
 
@@ -3791,9 +3791,9 @@ C] Un état dépressif
 D] Des crampes abdominales
 E] Une faiblesse musculaire
 
-Correction officielle - Novembre 2024 Q12 = A,B,C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q12 = A,B,C,D,E
 
-# Novembre 2024 Q13 - Addictions
+# Exceptionnelle Novembre 2024 Q13 - Addictions
 
 13. Le syndrome de sevrage au opiacés comprend :
 
@@ -3803,9 +3803,9 @@ C] Des douleurs abdominales, lombaire et thoraciques
 D] Des nausées, diarrhées, vomissement
 E] Une confusion
 
-Correction officielle - Novembre 2024 Q13 = A,B,C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q13 = A,B,C,D,E
 
-# Novembre 2024 Q14 - Addictions
+# Exceptionnelle Novembre 2024 Q14 - Addictions
 
 14. Le coma alcoolique :
 
@@ -3815,9 +3815,9 @@ C] Une mydriase bilatérale aréactive
 D] Une hyperglycémie
 E] Une hypothermie
 
-Correction officielle - Novembre 2024 Q14 = A,B,C,E
+Correction officielle - Exceptionnelle Novembre 2024 Q14 = A,B,C,E
 
-# Novembre 2024 Q15 - tdah
+# Exceptionnelle Novembre 2024 Q15 - tdah
 
 15. Un enfant avec TDHA:
 
@@ -3827,9 +3827,9 @@ C] Il a une mémoire normale
 D] Il a une bonne estime de soi
 E] A moins de trouble dans les situations nouvelles
 
-Correction officielle - Novembre 2024 Q15 = A,B,C,E
+Correction officielle - Exceptionnelle Novembre 2024 Q15 = A,B,C,E
 
-# Novembre 2024 Q16 - trouble du spectre de l'autisme
+# Exceptionnelle Novembre 2024 Q16 - trouble du spectre de l'autisme
 
 16. Parmi les signes d'alerte chez un enfant suspectant un autisme on note:
 
@@ -3839,9 +3839,9 @@ C] Absence de pointage ni d'attention conjointe
 D] Utiliser la main de l'adulte comme un outil
 E] N'utilise pas spontanément les mots significatifs (papa, maman)
 
-Correction officielle - Novembre 2024 Q16 = A,B,C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q16 = A,B,C,D,E
 
-# Novembre 2024 Q17 - difficulté scolaire
+# Exceptionnelle Novembre 2024 Q17 - difficulté scolaire
 
 17. Parmi les causes psychologiques de l'échec scolaire chez l'enfant on note:
 
@@ -3851,9 +3851,9 @@ C] Les troubles anxieux
 D] Le trouble obsessionnel compulsif
 E] Les troubles de comportement
 
-Correction officielle - Novembre 2024 Q17 = A,B,C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q17 = A,B,C,D,E
 
-# Novembre 2024 Q18 - depression de l'enfant et de l'adolescent
+# Exceptionnelle Novembre 2024 Q18 - depression de l'enfant et de l'adolescent
 
 18. Concernant la dépression chez l'enfant :
 
@@ -3863,9 +3863,9 @@ C] La symptomatologie est variable selon la maturation cognitive
 D] La symptomatologie ne dépend pas de la maturation affective de l'enfant
 E] On retrouve souvent des troubles associés
 
-Correction officielle - Novembre 2024 Q18 = A,B,C,E
+Correction officielle - Exceptionnelle Novembre 2024 Q18 = A,B,C,E
 
-# Novembre 2024 Q19 - maltraitance et sevices aux enfants
+# Exceptionnelle Novembre 2024 Q19 - maltraitance et sevices aux enfants
 
 19. Parmi les facteurs de risque de maltraitances et sévices à enfant on note:
 
@@ -3875,9 +3875,9 @@ C] Les difficultés financières
 D] L'éclatement de la cellule familiale
 E] La facilité d'accès à l'alcool et aux drogues
 
-Correction officielle - Novembre 2024 Q19 = A,B,C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q19 = A,B,C,D,E
 
-# Novembre 2024 Q20 - Patient qui délire
+# Exceptionnelle Novembre 2024 Q20 - Patient qui délire
 
 20. Le traitement de l'accès psychotique aigu repose sur :
 
@@ -3887,9 +3887,9 @@ C] Les antidépresseurs en première intention
 D] Les benzodiazépines pour calmer l'agitation
 E] Une dose maximale de neuroleptiques d'emblée
 
-Correction officielle - Novembre 2024 Q20 = A,D
+Correction officielle - Exceptionnelle Novembre 2024 Q20 = A,D
 
-# Novembre 2024 Q21 - Patient qui délire
+# Exceptionnelle Novembre 2024 Q21 - Patient qui délire
 
 21. Quelles sont les propositions justes concernant l'Accès psychotique aigue:
 
@@ -3899,9 +3899,9 @@ C] Peut être de cause organique
 D] Est une urgence psychiatrique
 E] Est d'évolution imprévisible
 
-Correction officielle - Novembre 2024 Q21 = C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q21 = C,D,E
 
-# Novembre 2024 Q22 - Patient qui délire
+# Exceptionnelle Novembre 2024 Q22 - Patient qui délire
 
 22. Dans la prise en charge de la schizophrénie, le médecin généraliste :
 
@@ -3911,9 +3911,9 @@ C] Doit promouvoir une bonne hygiène de vie des patients
 D] Peut reconnaître précocement les signes d'une rechute
 E] Travaille en complémentarité avec le psychiatre
 
-Correction officielle - Novembre 2024 Q22 = A,B,C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q22 = A,B,C,D,E
 
-# Novembre 2024 Q23 - Trouble de la femme enceinte
+# Exceptionnelle Novembre 2024 Q23 - Trouble de la femme enceinte
 
 23. Le dépistage des troubles psychiques de la grossesse et du post partum :
 
@@ -3923,9 +3923,9 @@ C] Se fait lors des premières semaines du post-partum
 D] Impose la recherche des facteurs de risque maternels
 E] Doit être une priorité de santé publique
 
-Correction officielle - Novembre 2024 Q23 = A,B,C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q23 = A,B,C,D,E
 
-# Novembre 2024 Q24 - Trouble de la femme enceinte
+# Exceptionnelle Novembre 2024 Q24 - Trouble de la femme enceinte
 
 24. La mélancolie du post partum:
 
@@ -3935,9 +3935,9 @@ C] Comprend un délire centré sur le bébé
 D] Est spontanément résolutive en 4 à 7 jours
 E] Se caractérise par une labilité de l'humeur
 
-Correction officielle - Novembre 2024 Q24 = A,C
+Correction officielle - Exceptionnelle Novembre 2024 Q24 = A,C
 
-# Novembre 2024 Q25 - Trouble des conduites
+# Exceptionnelle Novembre 2024 Q25 - Trouble des conduites
 
 25. Les troubles des conduites alimentaires :
 
@@ -3947,9 +3947,9 @@ C] Sont souvent diagnostiqués tardivement
 D] Touchent surtout le sexe masculin
 E] Débutent souvent à un âge tardif
 
-Correction officielle - Novembre 2024 Q25 = A,B,C
+Correction officielle - Exceptionnelle Novembre 2024 Q25 = A,B,C
 
-# Novembre 2024 Q26 - Trouble des conduites
+# Exceptionnelle Novembre 2024 Q26 - Trouble des conduites
 
 26. L'hyperphagie boulimique est caractérisée par:
 
@@ -3959,9 +3959,9 @@ C] Un poids normal
 D] La frénésie alimentaire (binge eating).
 E] Des complications somatiques liées aux vomissements
 
-Correction officielle - Novembre 2024 Q26 = B,D
+Correction officielle - Exceptionnelle Novembre 2024 Q26 = B,D
 
-# Novembre 2024 Q27 - Trouble des conduites
+# Exceptionnelle Novembre 2024 Q27 - Trouble des conduites
 
 27. L'anorexie mentale comprend cliniquement:
 
@@ -3971,9 +3971,9 @@ C] L'hyperactivité physique
 D] Le surpoids
 E] L'amaigrissement
 
-Correction officielle - Novembre 2024 Q27 = A,B,C,E
+Correction officielle - Exceptionnelle Novembre 2024 Q27 = A,B,C,E
 
-# Novembre 2024 Q28 - Trouble des conduites
+# Exceptionnelle Novembre 2024 Q28 - Trouble des conduites
 
 28. Les difficultés pour le médecin généraliste d'aborder le sujet de la sexualité sont
 
@@ -3983,9 +3983,9 @@ C] La différence d'âge et de genre avec le patient
 D] La crainte des réactions des patients
 E] La difficulté de décrypter les non-dits
 
-Correction officielle - Novembre 2024 Q28 = A,B,C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q28 = A,B,C,D,E
 
-# Novembre 2024 Q29 - Trouble des conduites
+# Exceptionnelle Novembre 2024 Q29 - Trouble des conduites
 
 29. Dans les troubles paraphiliques:
 
@@ -3995,9 +3995,9 @@ C] Le coït est réalisé dans d'étranges circonstances
 D] Les actes sexuels peuvent causer du tort à une autre personne
 E] La recherche de partenaires sexuels multiples est prépondérante
 
-Correction officielle - Novembre 2024 Q29 = A,C,D
+Correction officielle - Exceptionnelle Novembre 2024 Q29 = A,C,D
 
-# Novembre 2024 Q30 - Patient qui délire
+# Exceptionnelle Novembre 2024 Q30 - Patient qui délire
 
 30. Les caractéristiques communes des délires chroniques non dissociatifs sont:
 
@@ -4007,9 +4007,9 @@ C] La présence de dissociation de la pensée
 D] La mauvaise réponse au traitement neuroleptique
 E] Le maintien d'un bon fonctionnement sans traitement
 
-Correction officielle - Novembre 2024 Q30 = A,B,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q30 = A,B,D,E
 
-# Novembre 2024 Q31 - Patient qui délire
+# Exceptionnelle Novembre 2024 Q31 - Patient qui délire
 
 31. Une personne ayant un délire érotomaniaque :
 
@@ -4019,9 +4019,9 @@ C] Est convaincue de l'infidélité du conjoint
 D] Est convaincue qu'une personne inaccessible l'aime
 E] Revendique une faute médicale.
 
-Correction officielle - Novembre 2024 Q31 = B,D
+Correction officielle - Exceptionnelle Novembre 2024 Q31 = B,D
 
-# Novembre 2024 Q32 - Patient qui délire
+# Exceptionnelle Novembre 2024 Q32 - Patient qui délire
 
 32. Quelles sont les propositions vraies concernant la prise en charge de l'hystérie:
 
@@ -4031,9 +4031,9 @@ C] Adopter une attitude neutre et bienveillante.
 D] Ne pas rejeter ni mépriser le patient.
 E] Ne pas médicaliser à outrances
 
-Correction officielle - Novembre 2024 Q32 = A,B,C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q32 = A,B,C,D,E
 
-# Novembre 2024 Q33 - toc
+# Exceptionnelle Novembre 2024 Q33 - toc
 
 33. Le trouble obsessionnel compulsif :
 
@@ -4043,9 +4043,9 @@ C] Les pensées intrusives sont appelées des obsessions.
 D] Les pensées intrusives sont à l'origine d'une lutte anxieuse.
 E] Sa prise en charge peut faire appel aux médicaments antidépresseurs.
 
-Correction officielle - Novembre 2024 Q33 = B,C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q33 = B,C,D,E
 
-# Novembre 2024 Q34 - Trouble anxieux
+# Exceptionnelle Novembre 2024 Q34 - Trouble anxieux
 
 34. La clinique du trouble anxiété généralisée TAG se caractérise par :
 
@@ -4055,9 +4055,9 @@ C] Une tension anxieuse permanente.
 D] Un état d'hypervigilance.
 E] Des idées intrusives.
 
-Correction officielle - Novembre 2024 Q34 = A,B,C,D
+Correction officielle - Exceptionnelle Novembre 2024 Q34 = A,B,C,D
 
-# Novembre 2024 Q35 - Trouble panique
+# Exceptionnelle Novembre 2024 Q35 - Trouble panique
 
 35. Le trouble panique :
 
@@ -4067,9 +4067,9 @@ C] Peut faire appel aux anxiolytiques en début du traitement.
 D] Fait partie des troubles anxieux.
 E] Les thérapies cognitivo-comportementales sont un des moyens de prise en charge.
 
-Correction officielle - Novembre 2024 Q35 = A,B,C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q35 = A,B,C,D,E
 
-# Novembre 2024 Q36 - tspt
+# Exceptionnelle Novembre 2024 Q36 - tspt
 
 36. Parmi les complications du trouble stress post traumatique on cite :
 
@@ -4079,9 +4079,9 @@ C] L'évolution vers une schizophrénie.
 D] L'isolement social.
 E] L'évolution vers un trouble bipolaire.
 
-Correction officielle - Novembre 2024 Q36 = A,B,D
+Correction officielle - Exceptionnelle Novembre 2024 Q36 = A,B,D
 
-# Novembre 2024 Q37 - Trouble panique
+# Exceptionnelle Novembre 2024 Q37 - Trouble panique
 
 37. Le trouble panique :
 
@@ -4091,9 +4091,9 @@ C] Est un trouble phobique
 D] Une prédominance féminine est observée
 E] Les antidépresseurs sont prescrits uniquement en cas de comorbidité dépressive
 
-Correction officielle - Novembre 2024 Q37 = A,D
+Correction officielle - Exceptionnelle Novembre 2024 Q37 = A,D
 
-# Novembre 2024 Q38 - toc
+# Exceptionnelle Novembre 2024 Q38 - toc
 
 38. Mme Z.B souffre depuis des années d'une peur excessive et disproportionnée de contamination et adopte par conséquent des comportements de lavages excessifs dont elle ne peut s'empêcher d'effectuer. Mme Z.B présente :
 
@@ -4103,9 +4103,9 @@ C] Une obsession phobique.
 D] Une phobie sociale.
 E] Une phobie simple.
 
-Correction officielle - Novembre 2024 Q38 = C
+Correction officielle - Exceptionnelle Novembre 2024 Q38 = C
 
-# Novembre 2024 Q39 - toc
+# Exceptionnelle Novembre 2024 Q39 - toc
 
 39. Les comportements adoptés par Mme Z.B sont appelés:
 
@@ -4115,9 +4115,9 @@ C] Des compulsions
 D] Des évitements situationnels
 E] Des vérifications
 
-Correction officielle - Novembre 2024 Q39 = C
+Correction officielle - Exceptionnelle Novembre 2024 Q39 = C
 
-# Novembre 2024 Q40 - Trouble phobique
+# Exceptionnelle Novembre 2024 Q40 - Trouble phobique
 
 40. Mme D.M souffre depuis des années d'une peur et une gêne excessives et disproportionnées lorsqu'elle est amenée à présenter un travail en public. Elle adopte par conséquent la stratégie de laisser toujours sa collègue présenter à sa place. Mme D.M présente :
 
@@ -4127,9 +4127,9 @@ C] Une obsession phobique.
 D] Une phobie sociale.
 E] Une phobie simple.
 
-Correction officielle - Novembre 2024 Q40 = D
+Correction officielle - Exceptionnelle Novembre 2024 Q40 = D
 
-# Novembre 2024 Q41 - Trouble phobique
+# Exceptionnelle Novembre 2024 Q41 - Trouble phobique
 
 41. Les comportements adoptés par Mme D.M sont appelés:
 
@@ -4139,9 +4139,9 @@ C] Des compulsions.
 D] Des évitements situationnels.
 E] Des vérifications.
 
-Correction officielle - Novembre 2024 Q41 = D
+Correction officielle - Exceptionnelle Novembre 2024 Q41 = D
 
-# Novembre 2024 Q42 - tspt
+# Exceptionnelle Novembre 2024 Q42 - tspt
 
 42. Dans le trouble stress post traumatique :
 
@@ -4151,9 +4151,9 @@ C] La phase de latence peut durer plusieurs semaines.
 D] Les cauchemars traumatiques font partie de l'expression clinique du trouble.
 E] Les psychothérapies sont des moyens de prise en charge.
 
-Correction officielle - Novembre 2024 Q42 = A,B,C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q42 = A,B,C,D,E
 
-# Novembre 2024 Q43 - Thérapeutique
+# Exceptionnelle Novembre 2024 Q43 - Thérapeutique
 
 43. Concernant les antidépresseurs en général, Quelles sont leurs actions sur la neurotransmission?
 
@@ -4163,9 +4163,9 @@ C] Anti-dopaminergiques D2
 D] Antihistaminiques
 E] Augmentation des concentrations intrasynaptique des monoamines
 
-Correction officielle - Novembre 2024 Q43 = A,B,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q43 = A,B,D,E
 
-# Novembre 2024 Q44 - Thérapeutique
+# Exceptionnelle Novembre 2024 Q44 - Thérapeutique
 
 44. Quel est le neurotransmetteur impliqué dans l'humeur, l'anxiété, l'agressivité, l'impulsivité, l'activité motrice et le versant somatique ?
 
@@ -4175,9 +4175,9 @@ C] Mélatonine
 D] Noradrénaline
 E] Sérotonine
 
-Correction officielle - Novembre 2024 Q44 = E
+Correction officielle - Exceptionnelle Novembre 2024 Q44 = E
 
-# Novembre 2024 Q45 - Thérapeutique
+# Exceptionnelle Novembre 2024 Q45 - Thérapeutique
 
 45. Les psychotropes suivants sont des antipsychotiques. Quelles sont les molécules qui font partie des antipsychotiques de deuxième génération?
 
@@ -4187,9 +4187,9 @@ C] Levomepromazine (Nozinan°)
 D] Olanzapine (Zyprexa°)
 E] Palipéridone (Xéplion°)
 
-Correction officielle - Novembre 2024 Q45 = A,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q45 = A,D,E
 
-# Novembre 2024 Q46 - Thérapeutique
+# Exceptionnelle Novembre 2024 Q46 - Thérapeutique
 
 46. La mise d'un patient sous traitement à base d'un antipsychotique (ATP) implique une surveillance clinique. Quels sont les effets secondaires anticholinergiques à rechercher ?
 
@@ -4199,9 +4199,9 @@ C] Sécheresse buccale
 D] Surpoids
 E] Syndrome parkinsonien
 
-Correction officielle - Novembre 2024 Q46 = A,C
+Correction officielle - Exceptionnelle Novembre 2024 Q46 = A,C
 
-# Novembre 2024 Q47 - Thérapeutique
+# Exceptionnelle Novembre 2024 Q47 - Thérapeutique
 
 47. Chez les patients atteints de trouble bipolaire, les traitements à visée thymorégulatrice sont de différentes classes. Parmi les 5 molécules suivantes, quelles sont celles qui font partie des anticonvulsivants?
 
@@ -4211,9 +4211,9 @@ C] Lamotrigine (Lamictal°)
 D] Valproate de Sodium (Dépakine°)
 E] Risperidone (Risperdal°)
 
-Correction officielle - Novembre 2024 Q47 = C,D
+Correction officielle - Exceptionnelle Novembre 2024 Q47 = C,D
 
-# Novembre 2024 Q48 - Thérapeutique
+# Exceptionnelle Novembre 2024 Q48 - Thérapeutique
 
 48. Parmi les psychotropes suivants, quelles sont les molécules qui font partie des anxiolytiques benzodiazepines ?
 
@@ -4223,9 +4223,9 @@ C] Etifoxine (Stresam°)
 D] Hydroxyzine (Atarax°)
 E] Lorazepam (Temesta°)
 
-Correction officielle - Novembre 2024 Q48 = A,E
+Correction officielle - Exceptionnelle Novembre 2024 Q48 = A,E
 
-# Novembre 2024 Q49 - Thérapeutique
+# Exceptionnelle Novembre 2024 Q49 - Thérapeutique
 
 49. Dans le cadre des troubles du sommeil, quelles sont parmi les molécules suivantes celles qui peuvent être utilisées à visée hypnotique ?
 
@@ -4235,9 +4235,9 @@ C] Levomepromazine (Nozinan°)
 D] Rispéridone (Risperdal°)
 E] Zolpidem (Stilnox°)
 
-Correction officielle - Novembre 2024 Q49 = A,C,E
+Correction officielle - Exceptionnelle Novembre 2024 Q49 = A,C,E
 
-# Novembre 2024 Q50 - Thérapeutique
+# Exceptionnelle Novembre 2024 Q50 - Thérapeutique
 
 50. Dans le cadre de la réalisation de séances de sismothérapie, Quels sont les examens complémentaires à demander pour le bilan pré-thérapeutique ?
 
@@ -4247,7 +4247,7 @@ C] Electro-encéphalogramme (EEG)
 D] Electro-cardiogramme (ECG)
 E] Tomodensitométrie cérébrale (TDM)
 
-Correction officielle - Novembre 2024 Q50 = C,D,E
+Correction officielle - Exceptionnelle Novembre 2024 Q50 = C,D,E
 
 ---
 
@@ -5459,9 +5459,9 @@ Correction officielle - Juin 2023 Q50 = A
 
 ---
 
-// Janvier 2022 (Correction officielle) : https://www.e-qe.online/exam/75e74002-acc3-47fb-8add-f6088aab776c
+// Mai 2022 (Correction officielle) : https://www.e-qe.online/exam/75e74002-acc3-47fb-8add-f6088aab776c
 
-# Janvier 2022 Q1 - Bipolarité
+# Mai 2022 Q1 - Bipolarité
 
 1. Patient âgé de 40 ans, se présente seul au urgence en extrême agitation psychomotrice, excité, jovial, logorrhéique, contact familier et hautin, délirant avec délire de persécution (menace de tuer son voisin) et délire mégalomaniaque : 1. Quels sont les diagnostics à évoquer ?
 
@@ -5471,9 +5471,9 @@ C] Un APA post toxique
 D] Une neurosyphilis
 E] Un trouble bipolaire
 
-Correction officielle - Janvier 2022 Q1 = B,C,D,E
+Correction officielle - Mai 2022 Q1 = B,C,D,E
 
-# Janvier 2022 Q2 - Bipolarité
+# Mai 2022 Q2 - Bipolarité
 
 2. Quel est le bilan à demander?
 
@@ -5483,9 +5483,9 @@ C] Recherche de toxique dans le sang
 D] Recherche de neurotransmetteur
 E] Aucun bilan à demander
 
-Correction officielle - Janvier 2022 Q2 = A,B,C
+Correction officielle - Mai 2022 Q2 = A,B,C
 
-# Janvier 2022 Q3 - Bipolarité
+# Mai 2022 Q3 - Bipolarité
 
 3. Le bilan s'est révélé normal, quel est votre diagnostic ?
 
@@ -5495,9 +5495,9 @@ C] Un APA post toxique
 D] Une neurosyphilis
 E] Un trouble bipolaire
 
-Correction officielle - Janvier 2022 Q3 = E
+Correction officielle - Mai 2022 Q3 = E
 
-# Janvier 2022 Q4 - Bipolarité
+# Mai 2022 Q4 - Bipolarité
 
 4. Quelle est votre conduite à tenir ?
 
@@ -5507,9 +5507,9 @@ C] Mettre le patient sous antidépresseur
 D] Mettre le patient thymorégulateur
 E] Mettre le patient sous antibiotique
 
-Correction officielle - Janvier 2022 Q4 = A,B,D
+Correction officielle - Mai 2022 Q4 = A,B,D
 
-# Janvier 2022 Q5 - Depression
+# Mai 2022 Q5 - Depression
 
 5. Parmi les facteurs explicatifs de la dépression on note:
 
@@ -5519,9 +5519,9 @@ C] La baisse des neurotransmetteurs
 D] L'augmentation du BDNF
 E] La diminution du BDNF
 
-Correction officielle - Janvier 2022 Q5 = A,B,C,E
+Correction officielle - Mai 2022 Q5 = A,B,C,E
 
-# Janvier 2022 Q6 - Depression
+# Mai 2022 Q6 - Depression
 
 6. La prévalence de l'épisode dépressif majeur selon l'étude marocaine de 2014 est de:
 
@@ -5531,9 +5531,9 @@ C] 12%
 D] 25%
 E] 6%
 
-Correction officielle - Janvier 2022 Q6 = B
+Correction officielle - Mai 2022 Q6 = B
 
-# Janvier 2022 Q7 - Depression
+# Mai 2022 Q7 - Depression
 
 7. La souffrance morale comprend :
 
@@ -5543,9 +5543,9 @@ C] Un sentiment d'abandon
 D] De la culpabilité
 E] Une vision pessimiste de soi
 
-Correction officielle - Janvier 2022 Q7 = A,B,C,D,E
+Correction officielle - Mai 2022 Q7 = A,B,C,D,E
 
-# Janvier 2022 Q8 - Depression
+# Mai 2022 Q8 - Depression
 
 8. Parmi les symptômes associés au syndrome dépressif on note:
 
@@ -5555,9 +5555,9 @@ C] De l'hypersomnie
 D] Des troubles sexuels
 E] Des idées délirantes
 
-Correction officielle - Janvier 2022 Q8 = A,B,C,D,E
+Correction officielle - Mai 2022 Q8 = A,B,C,D,E
 
-# Janvier 2022 Q9 - Depression
+# Mai 2022 Q9 - Depression
 
 9. La dépression chez le sujet âgé se caractérise par :
 
@@ -5567,9 +5567,9 @@ C] Des troubles mnésiques
 D] Des plaintes somatiques
 E] Une culpabilité excessive
 
-Correction officielle - Janvier 2022 Q9 = A,B,C,D
+Correction officielle - Mai 2022 Q9 = A,B,C,D
 
-# Janvier 2022 Q10 - Bipolarité
+# Mai 2022 Q10 - Bipolarité
 
 10. Le trouble bipolaire type I est défini par la récurrence :
 
@@ -5579,9 +5579,9 @@ C] D'épisode maniaque sans épisode dépressif
 D] D'épisodes dépressif et d'épisode hypomaniaque
 E] D'épisode unipolaire récurrent
 
-Correction officielle - Janvier 2022 Q10 = A,B,C
+Correction officielle - Mai 2022 Q10 = A,B,C
 
-# Janvier 2022 Q11 - Bipolarité
+# Mai 2022 Q11 - Bipolarité
 
 11. Un trouble bipolaire non traité peut évoluer vers:
 
@@ -5591,9 +5591,9 @@ C] Des actes médico-légaux
 D] Une addiction
 E] Une ruine économique
 
-Correction officielle - Janvier 2022 Q11 = A,B,C,D,E
+Correction officielle - Mai 2022 Q11 = A,B,C,D,E
 
-# Janvier 2022 Q12 - Addictions
+# Mai 2022 Q12 - Addictions
 
 12. Parmi les troubles neuropsychiatriques du cannabis on note:
 
@@ -5603,9 +5603,9 @@ C] Les réactions paranoïaques
 D] Les atteintes des facultés cognitives
 E] La perte de l'initiative à l'action
 
-Correction officielle - Janvier 2022 Q12 = A,B,C,D,E
+Correction officielle - Mai 2022 Q12 = A,B,C,D,E
 
-# Janvier 2022 Q13 - Addictions
+# Mai 2022 Q13 - Addictions
 
 13. Le syndrome de sevrage aux opiacés comprend :
 
@@ -5615,9 +5615,9 @@ C] Une mydriase bilatérale
 D] Des douleurs abdominales et lombaires
 E] Une confusion
 
-Correction officielle - Janvier 2022 Q13 = B,C,D,E
+Correction officielle - Mai 2022 Q13 = B,C,D,E
 
-# Janvier 2022 Q14 - Depression
+# Mai 2022 Q14 - Depression
 
 14. La dépression chez un alcoolique :
 
@@ -5627,9 +5627,9 @@ C] Est principalement secondaire
 D] Est expliqué par une modification négative des taux cérébraux de sérotonine
 E] Dans 5% des cas il s'agit d'un EDM
 
-Correction officielle - Janvier 2022 Q14 = A,B,C,D,E
+Correction officielle - Mai 2022 Q14 = A,B,C,D,E
 
-# Janvier 2022 Q15 - tdah
+# Mai 2022 Q15 - tdah
 
 15. Le TDAH est définit par l'association de 3 types de symptômes :
 
@@ -5639,9 +5639,9 @@ C] Des hallucinations
 D] Un syndrome déficitaire
 E] Impulsivité
 
-Correction officielle - Janvier 2022 Q15 = A,B,E
+Correction officielle - Mai 2022 Q15 = A,B,E
 
-# Janvier 2022 Q16 - trouble du spectre de l'autisme
+# Mai 2022 Q16 - trouble du spectre de l'autisme
 
 16. La triade autistique comprend :
 
@@ -5651,9 +5651,9 @@ C] Un syndrome dépressif
 D] Un déficit de la communication verbale et non verbale
 E] Un comportement répétitif et stéréotypé
 
-Correction officielle - Janvier 2022 Q16 = A,D,E
+Correction officielle - Mai 2022 Q16 = A,D,E
 
-# Janvier 2022 Q17 - depression de l'enfant et de l'adolescent
+# Mai 2022 Q17 - depression de l'enfant et de l'adolescent
 
 17. Parmi les facteurs de risque de dépression chez l'enfant on note:
 
@@ -5663,9 +5663,9 @@ C] Les événements de vie stressants
 D] La sévérité éducative
 E] Une mauvaise qualité des interactions mère-enfant
 
-Correction officielle - Janvier 2022 Q17 = A,B,C,D,E
+Correction officielle - Mai 2022 Q17 = A,B,C,D,E
 
-# Janvier 2022 Q18 - difficulté scolaire
+# Mai 2022 Q18 - difficulté scolaire
 
 18. Parmi les causes de l'échec scolaire on note:
 
@@ -5675,9 +5675,9 @@ C] La présence de maladie grave d'un parent
 D] Les troubles de l'efficience intellectuelle
 E] La dépression chez l'enfant
 
-Correction officielle - Janvier 2022 Q18 = A,B,C,D,E
+Correction officielle - Mai 2022 Q18 = A,B,C,D,E
 
-# Janvier 2022 Q19 - maltraitance et sevices aux enfants
+# Mai 2022 Q19 - maltraitance et sevices aux enfants
 
 19. Devant la suspicion de maltraitance d'un enfant il faut :
 
@@ -5687,9 +5687,9 @@ C] Chercher des lésions cliniques suspectes
 D] Chercher les troubles neurologiques suspects
 E] Chercher des troubles psychiques suspects
 
-Correction officielle - Janvier 2022 Q19 = A,B,C,D,E
+Correction officielle - Mai 2022 Q19 = A,B,C,D,E
 
-# Janvier 2022 Q20 - Patient qui délire
+# Mai 2022 Q20 - Patient qui délire
 
 20. Vous recevez un patient de 18 ans aux urgences suite à une agitation psychomotrice. Il présente depuis une semaine une insomnie, il est devenu méfiant, dit qu'il entend ses voisins comploter contre lui, qu'il a une mission divine, il voit Dieu. Il était en fugue depuis 3 jours À l'entretien, le patient était angoissé, convaincu de ses dires, bien orienté dans le temps et dans l'espace.Quels sont les symptômes que présente le patient :
 
@@ -5699,9 +5699,9 @@ C] Des hallucinations visuelles
 D] Des hallucinations auditives
 E] Un délire mystique
 
-Correction officielle - Janvier 2022 Q20 = B,C,D,E
+Correction officielle - Mai 2022 Q20 = B,C,D,E
 
-# Janvier 2022 Q21 - Patient qui délire
+# Mai 2022 Q21 - Patient qui délire
 
 21. L'anamnèse avec la famille ne retrouve pas d'antécédents psychiatriques ou toxiques ou médicaux personnels. Il n'existe pas d'antécédents familiaux psychiatriques. Quels bilans paracliniques vous allez demander ?
 
@@ -5711,9 +5711,9 @@ C] Une TDM cérébrale
 D] Une angio IRM cérébrale
 E] Aucune réponse n'est juste
 
-Correction officielle - Janvier 2022 Q21 = A,B,C
+Correction officielle - Mai 2022 Q21 = A,B,C
 
-# Janvier 2022 Q22 - Patient qui délire
+# Mai 2022 Q22 - Patient qui délire
 
 22. Le bilan paraclinique et clinique sont normaux. Quel diagnostic retenez-vous ?
 
@@ -5723,9 +5723,9 @@ C] Un accès maniaque
 D] Un épisode dépressif majeur
 E] Un délire non dissociatif
 
-Correction officielle - Janvier 2022 Q22 = B
+Correction officielle - Mai 2022 Q22 = B
 
-# Janvier 2022 Q23 - Patient qui délire
+# Mai 2022 Q23 - Patient qui délire
 
 23. Quelle est votre conduite à tenir ?
 
@@ -5735,9 +5735,9 @@ C] Prescrire une benzodiazépine
 D] Prescrire un thymorégulateur  
 E] Mettre le patient d'emblée sous contention  
 
-Correction officielle - Janvier 2022 Q23 = A, B, C
+Correction officielle - Mai 2022 Q23 = A, B, C
 
-# Janvier 2022 Q24 - Trouble des conduites
+# Mai 2022 Q24 - Trouble des conduites
 
 24. Cliniquement, l'anorexie mentale se caractérise par :
 
@@ -5747,9 +5747,9 @@ C] Une sélection des aliments selon la valeur énergétique
 D] Une aménorrhée
 E] Une hyperactivité physique
 
-Correction officielle - Janvier 2022 Q24 = A,B,C,D,E
+Correction officielle - Mai 2022 Q24 = A,B,C,D,E
 
-# Janvier 2022 Q25 - Trouble des conduites
+# Mai 2022 Q25 - Trouble des conduites
 
 25. Les complications des troubles des conduites alimentaires sont :
 
@@ -5759,9 +5759,9 @@ C] Les complications somatiques
 D] Les comportements suicidaires
 E] Le virage hypomaniaque
 
-Correction officielle - Janvier 2022 Q25 = A,B,C,D
+Correction officielle - Mai 2022 Q25 = A,B,C,D
 
-# Janvier 2022 Q26 - Trouble des conduites
+# Mai 2022 Q26 - Trouble des conduites
 
 26. L'hyperphagie boulimique est caractérisée par :
 
@@ -5771,9 +5771,9 @@ C] La crise boulimique
 D] Un poids normal
 E] La frénésie alimentaire (binge eating).
 
-Correction officielle - Janvier 2022 Q26 = B,E
+Correction officielle - Mai 2022 Q26 = B,E
 
-# Janvier 2022 Q27 - Patient qui délire
+# Mai 2022 Q27 - Patient qui délire
 
 27. Devant une crise conversive, il faut :
 
@@ -5783,9 +5783,9 @@ C] Prescrire un anxiolytique au long cours
 D] Proposez systématiquement l'hospitalisation
 E] Éliminer une étiologie organique en premier
 
-Correction officielle - Janvier 2022 Q27 = A,B,E
+Correction officielle - Mai 2022 Q27 = A,B,E
 
-# Janvier 2022 Q28 - Patient qui délire
+# Mai 2022 Q28 - Patient qui délire
 
 28. Dans l'hystérie, le trouble de conversion comprend :
 
@@ -5795,9 +5795,9 @@ C] Des symptômes neurovégétatifs
 D] Une dépersonnalisation
 E] Une déréalisation
 
-Correction officielle - Janvier 2022 Q28 = A,B,C
+Correction officielle - Mai 2022 Q28 = A,B,C
 
-# Janvier 2022 Q29 - Patient qui délire
+# Mai 2022 Q29 - Patient qui délire
 
 29. Dans la schizophrénie, le médecin généraliste :
 
@@ -5807,9 +5807,9 @@ C] Conseille une bonne hygiène de vie aux patients
 D] Peut reconnaître les signes de début d'une rechute
 E] Travaille en complémentarité avec le psychiatre
 
-Correction officielle - Janvier 2022 Q29 = A,B,C,D,E
+Correction officielle - Mai 2022 Q29 = A,B,C,D,E
 
-# Janvier 2022 Q30 - Trouble des conduites
+# Mai 2022 Q30 - Trouble des conduites
 
 30. Les dysfonctions sexuelles chez l'homme comprennent :
 
@@ -5819,9 +5819,9 @@ C] Le trouble paraphilique
 D] Le trouble hypersexualité
 E] Le trouble de l'érection
 
-Correction officielle - Janvier 2022 Q30 = A,B,E
+Correction officielle - Mai 2022 Q30 = A,B,E
 
-# Janvier 2022 Q31 - Trouble de la femme enceinte
+# Mai 2022 Q31 - Trouble de la femme enceinte
 
 31. La psychose du post-partum :
 
@@ -5831,9 +5831,9 @@ C] Est un trouble léger et transitoire
 D] Peut se compliquer de suicide
 E] Peut se compliquer d'infanticide
 
-Correction officielle - Janvier 2022 Q31 = A,B,D,E
+Correction officielle - Mai 2022 Q31 = A,B,D,E
 
-# Janvier 2022 Q32 - Patient qui délire
+# Mai 2022 Q32 - Patient qui délire
 
 32. Les caractéristiques communes des délires chroniques non dissociatifs sont :
 
@@ -5843,9 +5843,9 @@ C] La présence de dissociation de la pensée
 D] La bonne réponse au traitement neuroleptique
 E] Le risque majeur de passage à l'acte
 
-Correction officielle - Janvier 2022 Q32 = A,E
+Correction officielle - Mai 2022 Q32 = A,E
 
-# Janvier 2022 Q33 - Trouble phobique
+# Mai 2022 Q33 - Trouble phobique
 
 33. Monsieur X, 35 ans, ingénieur informaticien, préfère travailler seul sur son ordinateur car il se sent très gêné en présence d'autres collègues. Cette gêne importante remonte à son adolescence et ressentie chaque fois qu'il doit interagir avec des personnes non familières. Elle limite considérablement ses capacités.
 
@@ -5855,9 +5855,9 @@ C] Monsieur X souffre très probablement d'une anxiété sociale.
 D] Monsieur X souffre très probablement d'une anxiété généralisée.
 E] La gêne de Monsieur X est un phénomène normal sans signification pathologique.
 
-Correction officielle - Janvier 2022 Q33 = C
+Correction officielle - Mai 2022 Q33 = C
 
-# Janvier 2022 Q34 - Trouble phobique
+# Mai 2022 Q34 - Trouble phobique
 
 34. Monsieur X réalise des projets informatiques intéressants mais demande toujours à son collègue de les présenter, à sa place, lors des réunions. Il s'absente très souvent les jours de réunions pour différents motifs.
 
@@ -5867,9 +5867,9 @@ C] Le comportement adopté par Monsieur X correspond à une conduite d'évitemen
 D] Le comportement adopté par Monsieur X favorise l'amélioration de son trouble.
 E] Le comportement adopté par Monsieur X favorise la persistance de son trouble.
 
-Correction officielle - Janvier 2022 Q34 = C,E
+Correction officielle - Mai 2022 Q34 = C,E
 
-# Janvier 2022 Q35 - Trouble phobique
+# Mai 2022 Q35 - Trouble phobique
 
 35. Vous pouvez proposer au patient comme prise en charge:
 
@@ -5879,9 +5879,9 @@ C] Un traitement béta bloqueur de durée suffisante.
 D] Une prise en charge TCC.
 E] Un traitement antidépresseur et une prise en charge TCC.
 
-Correction officielle - Janvier 2022 Q35 = B,D,E
+Correction officielle - Mai 2022 Q35 = B,D,E
 
-# Janvier 2022 Q36 - Trouble phobique
+# Mai 2022 Q36 - Trouble phobique
 
 36. Les troubles phobiques comprennent
 
@@ -5891,9 +5891,9 @@ C] Les phobies spécifiques.
 D] Les obsessions phobiques.
 E] La phobie sociale.
 
-Correction officielle - Janvier 2022 Q36 = A,C,E
+Correction officielle - Mai 2022 Q36 = A,C,E
 
-# Janvier 2022 Q37 - Trouble panique
+# Mai 2022 Q37 - Trouble panique
 
 37. Le Trouble Panique
 
@@ -5903,9 +5903,9 @@ C] Se caractérise par une modification du comportement en lien avec les attaque
 D] Un traitement anxiolytique ponctuel peut être prescrit.
 E] La durée du traitement de fond est de 06 mois.
 
-Correction officielle - Janvier 2022 Q37 = B,C,D
+Correction officielle - Mai 2022 Q37 = B,C,D
 
-# Janvier 2022 Q38 - Trouble panique
+# Mai 2022 Q38 - Trouble panique
 
 38. Une attaque de panique
 
@@ -5915,9 +5915,9 @@ C] Un abord relationnel peut à lui seul faire céder la crise.
 D] Une benzodiazépine peut être administrée.
 E] Un traitement antidépresseur est le traitement de fond.
 
-Correction officielle - Janvier 2022 Q38 = A,B,C,D
+Correction officielle - Mai 2022 Q38 = A,B,C,D
 
-# Janvier 2022 Q39 - Trouble anxieux
+# Mai 2022 Q39 - Trouble anxieux
 
 39. Le Trouble Anxiété Généralisé TAG peut se manifester cliniquement par :
 
@@ -5927,9 +5927,9 @@ C] Des troubles de mémoire et de concentration.
 D] Un sentiment d'être « survolté » ou à bout.
 E] Une agitation.
 
-Correction officielle - Janvier 2022 Q39 = A,B,C,D,E
+Correction officielle - Mai 2022 Q39 = A,B,C,D,E
 
-# Janvier 2022 Q40 - Trouble anxieux
+# Mai 2022 Q40 - Trouble anxieux
 
 40. Le TAG
 
@@ -5939,9 +5939,9 @@ C] La prise en charge comprend des mesures hygiéno-diététiques.
 D] Un antidépresseur ISRS ou IRSNa est un traitement de fond.
 E] Une automédication aux benzodiazépines peut exposer au risque de dépendance.
 
-Correction officielle - Janvier 2022 Q40 = A,B,C,D,E
+Correction officielle - Mai 2022 Q40 = A,B,C,D,E
 
-# Janvier 2022 Q41 - toc
+# Mai 2022 Q41 - toc
 
 41. Le Trouble Obsessionnel Compulsif TOC
 
@@ -5951,9 +5951,9 @@ C] Une perte de temps considérable fait partie des critères diagnostiques.
 D] Les obsessions sont des actes répétés par le sujet comme de vérifications et des lavages.
 E] L'obsession idéative peut correspondre à une peur de contamination et de souillure.
 
-Correction officielle - Janvier 2022 Q41 = A,B,C
+Correction officielle - Mai 2022 Q41 = A,B,C
 
-# Janvier 2022 Q42 - toc
+# Mai 2022 Q42 - toc
 
 42. Le TOC
 
@@ -5963,9 +5963,9 @@ C] Le délai d'action des antidépresseurs est rapide et sa durée est limitée.
 D] Un traitement adjuvant antipsychotique est parfois prescrit.
 E] Des techniques de neurochirurgie sont parfois utilisées.
 
-Correction officielle - Janvier 2022 Q42 = A,B,D,E
+Correction officielle - Mai 2022 Q42 = A,B,D,E
 
-# Janvier 2022 Q43 - Thérapeutique
+# Mai 2022 Q43 - Thérapeutique
 
 43. Concernant les antidépresseurs en général, Quelles sont leurs actions sur la neurotransmission?
 
@@ -5975,9 +5975,9 @@ C] Anti-dopaminergiques D2
 D] Antihistaminiques
 E] Augmentation des concentrations intra synaptique des monoamines
 
-Correction officielle - Janvier 2022 Q43 = C
+Correction officielle - Mai 2022 Q43 = C
 
-# Janvier 2022 Q44 - Thérapeutique
+# Mai 2022 Q44 - Thérapeutique
 
 44. Quel est le neurotransmetteur impliqué dans l'humeur, l'anxiété, l'agressivité, l'impulsivité, l'activité motrice et le versant somatique ?
 
@@ -5987,9 +5987,9 @@ C] Mélatonine
 D] Noradrénaline
 E] Sérotonine
 
-Correction officielle - Janvier 2022 Q44 = E
+Correction officielle - Mai 2022 Q44 = E
 
-# Janvier 2022 Q45 - Thérapeutique
+# Mai 2022 Q45 - Thérapeutique
 
 45. Les psychotropes suivants sont des antipsychotiques. Quelles sont les molécules qui font partie des antipsychotiques de deuxième génération?
 
@@ -5999,9 +5999,9 @@ C] Levomepromazine (Nozinan°)
 D] Olanzapine (Zyprexa°)
 E] Palipéridone (Xéplion)
 
-Correction officielle - Janvier 2022 Q45 = A,D,E
+Correction officielle - Mai 2022 Q45 = A,D,E
 
-# Janvier 2022 Q46 - Thérapeutique
+# Mai 2022 Q46 - Thérapeutique
 
 46. La mise d'un patient sous traitement à base d'antipsychotique (ATP) implique une surveillance clinique. Quels sont les effets secondaires anticholinergiques à rechercher ?
 
@@ -6011,9 +6011,9 @@ C] Sècheresse buccale
 D] Surpoids
 E] Syndrome parkinsonien
 
-Correction officielle - Janvier 2022 Q46 = A,C
+Correction officielle - Mai 2022 Q46 = A,C
 
-# Janvier 2022 Q47 - Thérapeutique
+# Mai 2022 Q47 - Thérapeutique
 
 47. Chez les patients atteints de trouble bipolaire, les traitements à visée thymorégulatrice sont de différentes classes. Parmi les 5 molécules suivantes, quelles sont celles qui font partie des anticonvulsivants?
 
@@ -6023,9 +6023,9 @@ C] Lamotrigine (Lamictal°)
 D] Valproate de Sodium (Dépakine°)
 E] Risperidone (Risperdal°)
 
-Correction officielle - Janvier 2022 Q47 = C,D
+Correction officielle - Mai 2022 Q47 = C,D
 
-# Janvier 2022 Q48 - Thérapeutique
+# Mai 2022 Q48 - Thérapeutique
 
 48. Parmi les psychotropes suivants, quelles sont les molécules qui font partie des anxiolytiques benzodiazépines?
 
@@ -6035,9 +6035,9 @@ C] Etifoxine (Stresam°)
 D] Hydroxyzine (Atarax°)
 E] Lorazepam (Temesta°)
 
-Correction officielle - Janvier 2022 Q48 = A,E
+Correction officielle - Mai 2022 Q48 = A,E
 
-# Janvier 2022 Q49 - Thérapeutique
+# Mai 2022 Q49 - Thérapeutique
 
 49. Dans le cadre des troubles du sommeil, quelles sont parmi les molécules suivantes celles qui peuvent être utilisées à visée hypnotique ?
 
@@ -6047,9 +6047,9 @@ C] Levomepromazine (Nozinan°)
 D] Risperidone (Risperdal°)
 E] Zolpidem (Stilnox°)
 
-Correction officielle - Janvier 2022 Q49 = A,C,E
+Correction officielle - Mai 2022 Q49 = A,C,E
 
-# Janvier 2022 Q50 - Thérapeutique
+# Mai 2022 Q50 - Thérapeutique
 
 50. Dans le cadre de la réalisation de séances de sismothérapie, Quels sont les examens complémentaires à demander pour le bilan pré-thérapeutique ?
 
@@ -6059,13 +6059,13 @@ C] Electro-encéphalogramme (EEG)
 D] Electro-cardiogramme (ECG)
 E] Tomodensitométrie cérébrale (TDM)
 
-Correction officielle - Janvier 2022 Q50 = C,D,E
+Correction officielle - Mai 2022 Q50 = C,D,E
 
 ---
 
-// Juin 2022 (Correction officielle) : https://www.e-qe.online/exam/fa28072f-014d-4857-9702-e179210cf675
+// Juillet 2022 (Correction officielle) : https://www.e-qe.online/exam/fa28072f-014d-4857-9702-e179210cf675
 
-# Juin 2022 Q1 - Depression
+# Juillet 2022 Q1 - Depression
 
 1. Patiente âgée de 35 ans, mariée, mère de 2 enfants, institutrice, sans ATCD psychiatrique, devenue depuis 2 mois triste, insomniaque, angoissée, irritable (ne supporte plus le bruit de ses enfants elle les frappe), anhédonique, avec une fatigue extrême et des idées noirs, elle se culpabilise car elle ne s'occupe plus de ses enfants comme avant : Quels sont les diagnostics à évoquer ?
 
@@ -6075,9 +6075,9 @@ C] Un épisode dépressif majeur
 D] Une schizophrénie
 E] Un trouble d'anxiété généralisé
 
-Correction officielle - Juin 2022 Q1 = C
+Correction officielle - Juillet 2022 Q1 = C
 
-# Juin 2022 Q2 - Depression
+# Juillet 2022 Q2 - Depression
 
 2. Quel est votre traitement ?
 
@@ -6087,9 +6087,9 @@ C] Un antidépresseur seul
 D] Un thymorégulateur
 E] Une psychothérapie seule
 
-Correction officielle - Juin 2022 Q2 = C
+Correction officielle - Juillet 2022 Q2 = C
 
-# Juin 2022 Q3 - Depression
+# Juillet 2022 Q3 - Depression
 
 3. Après 5 jours de traitement, la patiente est devenue excitée, euphorique, hyperactive, avec des dépenses exagérées et des idées délirantes de mégalomanie et de persécution (menace de tuer son mari car il lui veut du mal) Quel est votre diagnostic?
 
@@ -6099,9 +6099,9 @@ C] Une cyclothymie
 D] Un trouble bipolaire type III
 E] Un trouble bipolaire type II
 
-Correction officielle - Juin 2022 Q3 = D
+Correction officielle - Juillet 2022 Q3 = D
 
-# Juin 2022 Q4 - Depression
+# Juillet 2022 Q4 - Depression
 
 4. Quelle est votre conduite à tenir ?
 
@@ -6111,9 +6111,9 @@ C] Mettre sous antidépresseur
 D] Mettre sous thymorégulateur
 E] Arrêter l'antidépresseur
 
-Correction officielle - Juin 2022 Q4 = A,B,D,E
+Correction officielle - Juillet 2022 Q4 = A,B,D,E
 
-# Juin 2022 Q5 - Depression
+# Juillet 2022 Q5 - Depression
 
 5. L'évolution sous traitement d'une dépression peut se faire vers:
 
@@ -6123,9 +6123,9 @@ C] Une rémission
 D] La chronicité
 E] Une récidive
 
-Correction officielle - Juin 2022 Q5 = A,B,C,D,E
+Correction officielle - Juillet 2022 Q5 = A,B,C,D,E
 
-# Juin 2022 Q6 - Depression
+# Juillet 2022 Q6 - Depression
 
 6. En l'absence de traitement une dépression peut évoluer vers:
 
@@ -6135,9 +6135,9 @@ C] Une récidive
 D] La chronicité
 E] Une schizophrénie
 
-Correction officielle - Juin 2022 Q6 = A,B,C,D
+Correction officielle - Juillet 2022 Q6 = A,B,C,D
 
-# Juin 2022 Q7 - Bipolarité
+# Juillet 2022 Q7 - Bipolarité
 
 7. Parmi les risques liés à la manic on note:
 
@@ -6147,9 +6147,9 @@ C] Les rapports sexuels non protégés
 D] Le développement des addictions
 E] La dilapidation du capital financier
 
-Correction officielle - Juin 2022 Q7 = B,C,D,E
+Correction officielle - Juillet 2022 Q7 = B,C,D,E
 
-# Juin 2022 Q8 - Bipolarité
+# Juillet 2022 Q8 - Bipolarité
 
 8. Parmi les signes suivant lesquelles caractérisent un accès maniaque:
 
@@ -6159,9 +6159,9 @@ C] L'exaltation de l'humeur
 D] La bradypsychie
 E] La logorrhée
 
-Correction officielle - Juin 2022 Q8 = A,B,C,E
+Correction officielle - Juillet 2022 Q8 = A,B,C,E
 
-# Juin 2022 Q9 - Bipolarité
+# Juillet 2022 Q9 - Bipolarité
 
 9. Parmi les facteurs de gravité d'un trouble bipolaire on note:
 
@@ -6171,9 +6171,9 @@ C] La présence de symptômes non congruents à l'humeur
 D] La comorbidité avec les conduites addictives
 E] L'utilisation itérative d'antidépresseurs
 
-Correction officielle - Juin 2022 Q9 = C,D,E
+Correction officielle - Juillet 2022 Q9 = C,D,E
 
-# Juin 2022 Q10 - Bipolarité
+# Juillet 2022 Q10 - Bipolarité
 
 10. Le traitement de l'accès maniaque peut comprendre :
 
@@ -6183,9 +6183,9 @@ C] Des antidépresseurs
 D] Des anxiolytiques seules
 E] Une psychothérapie seule
 
-Correction officielle - Juin 2022 Q10 = A,B
+Correction officielle - Juillet 2022 Q10 = A,B
 
-# Juin 2022 Q11 - Depression
+# Juillet 2022 Q11 - Depression
 
 11. Devant une dépression il faut chercher :
 
@@ -6195,9 +6195,9 @@ C] Les antécédents familiaux de troubles bipolaires
 D] Les antécédents personnels de tentative de suicide
 E] Les antécédents personnels et familiaux d'autre trouble de l'humeur
 
-Correction officielle - Juin 2022 Q11 = A,B,C,D,E
+Correction officielle - Juillet 2022 Q11 = A,B,C,D,E
 
-# Juin 2022 Q12 - Addictions
+# Juillet 2022 Q12 - Addictions
 
 12. L'addiction au cannabis peut entraîner:
 
@@ -6207,9 +6207,9 @@ C] Un accès psychotique aiguë
 D] Une schizophrénie
 E] Des perturbations cognitives
 
-Correction officielle - Juin 2022 Q12 = B,C,E
+Correction officielle - Juillet 2022 Q12 = B,C,E
 
-# Juin 2022 Q13 - Trouble neurologique
+# Juillet 2022 Q13 - Trouble neurologique
 
 13. Pour poser le diagnostic d'un trouble de personnalité on évalue les domaines suivants :
 
@@ -6219,9 +6219,9 @@ C] L'affectivité
 D] L'état physique
 E] La cognition
 
-Correction officielle - Juin 2022 Q13 = A,B,C,E
+Correction officielle - Juillet 2022 Q13 = A,B,C,E
 
-# Juin 2022 Q14 - Addictions
+# Juillet 2022 Q14 - Addictions
 
 14. Le syndrome de sevrage alcoolique se manifeste par :
 
@@ -6231,9 +6231,9 @@ C] Des vomissements
 D] Une hypotension
 E] Une insomnie
 
-Correction officielle - Juin 2022 Q14 = A,B,C,D,E
+Correction officielle - Juillet 2022 Q14 = A,B,C,D,E
 
-# Juin 2022 Q15 - depression de l'enfant et de l'adolescent
+# Juillet 2022 Q15 - depression de l'enfant et de l'adolescent
 
 15. La dépression chez l'enfant se caractérise par:
 
@@ -6243,9 +6243,9 @@ C] Un ralentissement psychomoteur
 D] Un sentiment d'ennui
 E] Une perte de l'estime de soi
 
-Correction officielle - Juin 2022 Q15 = A,B,C,D,E
+Correction officielle - Juillet 2022 Q15 = A,B,C,D,E
 
-# Juin 2022 Q16 - trouble du spectre de l'autisme
+# Juillet 2022 Q16 - trouble du spectre de l'autisme
 
 16. L'autisme est un trouble précoce de développement qui se caractérise par :
 
@@ -6255,9 +6255,9 @@ C] Un trouble de la socialisation
 D] Un comportement répétitif et stéréotypé
 E] Un trouble neurodéveloppemental
 
-Correction officielle - Juin 2022 Q16 = B,C,D,E
+Correction officielle - Juillet 2022 Q16 = B,C,D,E
 
-# Juin 2022 Q17 - tdah
+# Juillet 2022 Q17 - tdah
 
 17. Le Trouble Déficit d'Attention avec Hyperactivité (TDAH):
 
@@ -6267,9 +6267,9 @@ C] Se caractérise par une triade symptomatique-
 D] 50 à 60% conservent le trouble à l'âge adulte
 E] Le diagnostic est clinique
 
-Correction officielle - Juin 2022 Q17 = A,B,C,D,E
+Correction officielle - Juillet 2022 Q17 = A,B,C,D,E
 
-# Juin 2022 Q18 - trouble du spectre de l'autisme
+# Juillet 2022 Q18 - trouble du spectre de l'autisme
 
 18. L'enfant autiste peut aussi avoir :
 
@@ -6279,9 +6279,9 @@ C] Des difficultés alimentaires
 D] Des problèmes sphinctériens
 E] Des particularités sensorielles
 
-Correction officielle - Juin 2022 Q18 = A,B,C,D,E
+Correction officielle - Juillet 2022 Q18 = A,B,C,D,E
 
-# Juin 2022 Q19 - Thérapeutique
+# Juillet 2022 Q19 - Thérapeutique
 
 19. La thérapie cognitivo-comportemental :
 
@@ -6291,9 +6291,9 @@ C] Est une thérapie à court terme
 D] Est un traitement directif
 E] Utilise l'hypnose
 
-Correction officielle - Juin 2022 Q19 = B,C,D
+Correction officielle - Juillet 2022 Q19 = B,C,D
 
-# Juin 2022 Q20 - Trouble de la femme enceinte
+# Juillet 2022 Q20 - Trouble de la femme enceinte
 
 20. Vous recevez une parturiente de 24 ans, qui a présenté à J3 du post partum, de façon brutale : une insomnie, agitation, agressivité envers son bébé ; elle dit qu'il est le diable et qu'elle doit se débarrasser de lui. Elle voit des monstres voulant la tuer, elle verbalise des propos incohérents. Quel est le premier diagnostic auquel vous devez penser ?
 
@@ -6303,9 +6303,9 @@ C] Une schizophrénie
 D] Une mélancolie du post partum
 E] Une manie du post partum
 
-Correction officielle - Juin 2022 Q20 = A
+Correction officielle - Juillet 2022 Q20 = A
 
-# Juin 2022 Q21 - Trouble de la femme enceinte
+# Juillet 2022 Q21 - Trouble de la femme enceinte
 
 21. L'examen somatique et les examens paracliniques sont normaux, notamment l'angio IRM cérébrale. La patiente est euthymique.Quel diagnostic retenez-vous ?
 
@@ -6315,9 +6315,9 @@ C] Une schizophrénie
 D] Une mélancolie du post partum
 E] Une manie du post partum
 
-Correction officielle - Juin 2022 Q21 = B
+Correction officielle - Juillet 2022 Q21 = B
 
-# Juin 2022 Q22 - Trouble de la femme enceinte
+# Juillet 2022 Q22 - Trouble de la femme enceinte
 
 22. Quelle est votre conduite à tenir ?
 
@@ -6327,9 +6327,9 @@ C] Prescrire un antidépresseur
 D] Prescrire un thymorégulateur  
 E] Prescrire l'ECT si résistance au traitement  
 
-Correction officielle - Juin 2022 Q22 = A, B, E
+Correction officielle - Juillet 2022 Q22 = A, B, E
 
-# Juin 2022 Q23 - Patient qui délire
+# Juillet 2022 Q23 - Patient qui délire
 
 23. Il faut suspecter une origine organique devant un accès psychotique aigu si:
 
@@ -6339,9 +6339,9 @@ C] Hallucinations visuelles et illusions présents.
 D] Bonne réponse aux neuroleptiques.
 E] Présence de troubles cognitifs sévères
 
-Correction officielle - Juin 2022 Q23 = A,C,E
+Correction officielle - Juillet 2022 Q23 = A,C,E
 
-# Juin 2022 Q24 - Patient qui délire
+# Juillet 2022 Q24 - Patient qui délire
 
 24. L'Accès psychotique aigu :
 
@@ -6351,9 +6351,9 @@ C] Comprend un délire de mécanismes polymorphes
 D] Comprend un délire systématisé
 E] se manifeste par un mode de début chronique
 
-Correction officielle - Juin 2022 Q24 = A,B,C
+Correction officielle - Juillet 2022 Q24 = A,B,C
 
-# Juin 2022 Q25 - Patient qui délire
+# Juillet 2022 Q25 - Patient qui délire
 
 25. Les prodromes de début de la schizophrénie :
 
@@ -6363,9 +6363,9 @@ C] Comprennent des troubles cognitifs
 D] Comprennent un manque de motivation
 E] Comprennent un syndrome délirant manifeste
 
-Correction officielle - Juin 2022 Q25 = B,C,D
+Correction officielle - Juillet 2022 Q25 = B,C,D
 
-# Juin 2022 Q26 - Patient qui délire
+# Juillet 2022 Q26 - Patient qui délire
 
 26. Les défis dans la prise en charge de la schizophrénie :
 
@@ -6375,9 +6375,9 @@ C] L'abus de substance
 D] L'aggravation de la maladie par la fréquence des rechutes
 E] Aucune proposition n'est juste
 
-Correction officielle - Juin 2022 Q26 = A,B,C,D
+Correction officielle - Juillet 2022 Q26 = A,B,C,D
 
-# Juin 2022 Q27 - Trouble des conduites
+# Juillet 2022 Q27 - Trouble des conduites
 
 27. La crise de boulimie est caractérisée par :
 
@@ -6387,9 +6387,9 @@ C] Les vomissements provoqués qui la suivent.
 D] Une fin associée à un sentiment de malaise physique
 E] Sa survenue uniquement chez les obèses.
 
-Correction officielle - Juin 2022 Q27 = A,B,C,D
+Correction officielle - Juillet 2022 Q27 = A,B,C,D
 
-# Juin 2022 Q28 - Trouble des conduites
+# Juillet 2022 Q28 - Trouble des conduites
 
 28. Les formes cliniques de l'anorexie mentale sont :
 
@@ -6399,9 +6399,9 @@ C] L'anorexie prépubère
 D] L'anorexie avec boulimie
 E] Aucune proposition n'est juste
 
-Correction officielle - Juin 2022 Q28 = A,B,C,D
+Correction officielle - Juillet 2022 Q28 = A,B,C,D
 
-# Juin 2022 Q29 - Trouble des conduites
+# Juillet 2022 Q29 - Trouble des conduites
 
 29. Il faut aborder le sujet de la sexualité du patient:
 
@@ -6411,9 +6411,9 @@ C] En période de ménopause
 D] Si facteurs de risque cardiovasculaires
 E] En période de grossesse et post-partum
 
-Correction officielle - Juin 2022 Q29 = A,B,C,D,E
+Correction officielle - Juillet 2022 Q29 = A,B,C,D,E
 
-# Juin 2022 Q30 - Trouble des conduites
+# Juillet 2022 Q30 - Trouble des conduites
 
 30. En consultation, évoquer les problèmes de la sexualité :
 
@@ -6423,9 +6423,9 @@ C] Est entravé par le manque de formation du médecin
 D] Entraîne la crainte d'être jugé pour le patient
 E] Impose l'utilisation de termes simples et précis
 
-Correction officielle - Juin 2022 Q30 = C,D,E
+Correction officielle - Juillet 2022 Q30 = C,D,E
 
-# Juin 2022 Q31 - Patient qui délire
+# Juillet 2022 Q31 - Patient qui délire
 
 31. Une personne ayant un délire érotomaniaque :
 
@@ -6435,9 +6435,9 @@ C] Est convaincue de l'infidélité du conjoint
 D] Est convaincue qu'une personne inaccessible l'aime
 E] Présente un syndrome dissociatif
 
-Correction officielle - Juin 2022 Q31 = A,B,D
+Correction officielle - Juillet 2022 Q31 = A,B,D
 
-# Juin 2022 Q32 - Patient qui délire
+# Juillet 2022 Q32 - Patient qui délire
 
 32. Dans l'hystérie, le trouble de conversion comprend :
 
@@ -6447,9 +6447,9 @@ C] Des symptômes neurovégétatifs
 D] Une dépersonnalisation
 E] Une déréalisation
 
-Correction officielle - Juin 2022 Q32 = A,B,C
+Correction officielle - Juillet 2022 Q32 = A,B,C
 
-# Juin 2022 Q33 - Trouble anxieux
+# Juillet 2022 Q33 - Trouble anxieux
 
 33. Mme M. Touria 33 ans, femme au foyer, consulte à la demande de son mari. << Elle ne cesse de m'appeler plusieurs fois au bureau pour savoir si tout va bien » rapporte le mari. << Elle appelle aussi l'école de ses enfants ». Leur santé et leur avenir la préoccupent énormément. Toute difficulté de routine constitue pour elle un véritable problème. Cela dure depuis quelques années et la rend tendue et irritable. L'examen somatique et le bilan paraclinique sont normaux.Quel est le diagnostic le plus probable?
 
@@ -6459,9 +6459,9 @@ C] Un trouble d'anxiété sociale.
 D] Un trouble anxiété généralisée.
 E] Un trouble obsessionnel compulsif.
 
-Correction officielle - Juin 2022 Q33 = D
+Correction officielle - Juillet 2022 Q33 = D
 
-# Juin 2022 Q34 - Trouble anxieux
+# Juillet 2022 Q34 - Trouble anxieux
 
 34. Le trouble présenté par Mme M. Touria
 
@@ -6471,9 +6471,9 @@ C] Se caractérise par une anxiété importante à l'exposition au regard d'autr
 D] Se caractérise par des idées obsédantes de doutes.
 E] se caractérise par la peur de se retrouver dans des espaces vides.
 
-Correction officielle - Juin 2022 Q34 = B
+Correction officielle - Juillet 2022 Q34 = B
 
-# Juin 2022 Q35 - Trouble anxieux
+# Juillet 2022 Q35 - Trouble anxieux
 
 35. Vous pouvez proposer à la patiente comme prise en charge:
 
@@ -6483,9 +6483,9 @@ C] Des mesures hygiéno-diététiques.
 D] Une prise en charge TCC n'a pas de place dans la prise en charge.
 E] Mme M. Touria n'a pas besoin de prise en charge spécifique.
 
-Correction officielle - Juin 2022 Q35 = B,C
+Correction officielle - Juillet 2022 Q35 = B,C
 
-# Juin 2022 Q36 - tspt
+# Juillet 2022 Q36 - tspt
 
 36. Monsieur X.Y a été victime il y a 2 semaines d'un AVP grave où il a pu mourir. La scène de l'accident lui revient de façon intrusive le long de la journée et même dans ses rêves l'empêchant de dormir. Il se sent tout le temps en alerte et sursaute au moindre bruit.Quels éléments sémiologiques pouvez-vous relever de la vignette clinique?
 
@@ -6495,9 +6495,9 @@ C] L'insomnie.
 D] L'hypervigilance.
 E] La dissociation péritraumatique.
 
-Correction officielle - Juin 2022 Q36 = C,D
+Correction officielle - Juillet 2022 Q36 = C,D
 
-# Juin 2022 Q37 - tspt
+# Juillet 2022 Q37 - tspt
 
 37. Quel est votre diagnostic le plus probable?
 
@@ -6507,9 +6507,9 @@ C] Un trouble stress post-traumatique.
 D] Un trouble stress aigu.
 E] Une agoraphobie.
 
-Correction officielle - Juin 2022 Q37 = D
+Correction officielle - Juillet 2022 Q37 = D
 
-# Juin 2022 Q38 - tspt
+# Juillet 2022 Q38 - tspt
 
 38. Vous revoyez Monsieur X.Y 6 semaines après la première consultation. Il vous rapporte la persistance de la même symptomatologie.
 
@@ -6519,9 +6519,9 @@ C] Vous changez le diagnostic pour un trouble stress post-traumatique.
 D] Vous changez le diagnostic pour un trouble stress aigu.
 E] Vous changez le diagnostic pour une agoraphobie.
 
-Correction officielle - Juin 2022 Q38 = C
+Correction officielle - Juillet 2022 Q38 = C
 
-# Juin 2022 Q39 - tspt
+# Juillet 2022 Q39 - tspt
 
 39. Vous pouvez proposer pour Monsieur X.Y
 
@@ -6531,9 +6531,9 @@ C] Un traitement Neuroleptique comme traitement de fond.
 D] Vous conseillez une psychothérapie type EPR (exposition avec prévention de la réponse ritualisée).
 E] Vous conseillez une psychothérapie type EMDR (désensibilisation par mouvements oculaires).
 
-Correction officielle - Juin 2022 Q39 = B,E
+Correction officielle - Juillet 2022 Q39 = B,E
 
-# Juin 2022 Q40 - Trouble panique
+# Juillet 2022 Q40 - Trouble panique
 
 40. Le Trouble panique :
 
@@ -6543,9 +6543,9 @@ C] Se caractérise par une anxiété anticipatoire entre les crises d'angoisse.
 D] Se caractérise par une modification du comportement en lien avec les attaques de panique ou leurs conséquences.
 E] Un traitement anxiolytique seul est suffisant pour son traitement.
 
-Correction officielle - Juin 2022 Q40 = C,D
+Correction officielle - Juillet 2022 Q40 = C,D
 
-# Juin 2022 Q41 - Trouble panique
+# Juillet 2022 Q41 - Trouble panique
 
 41. Le Trouble panique
 
@@ -6555,9 +6555,9 @@ C] L'attaque de panique peut s'accompagner d'un sentiment de dépersonnalisation
 D] Un dérèglement du système de neurotransmission est l'une des hypothèses étiopathogéniques.
 E] Des facteurs génétiques jouent un rôle dans l'étiopathogénie.
 
-Correction officielle - Juin 2022 Q41 = A,B,C,D,E
+Correction officielle - Juillet 2022 Q41 = A,B,C,D,E
 
-# Juin 2022 Q42 - toc
+# Juillet 2022 Q42 - toc
 
 42. Le Trouble Obsessionnel Compulsif TOC
 
@@ -6567,9 +6567,9 @@ C] L'obsession phobique est une crainte de commettre un acte absurde contre sa v
 D] Les obsessions sont à l'origine d'une lutte anxieuse.
 E] Les antidépresseurs représentent le traitement de fond.
 
-Correction officielle - Juin 2022 Q42 = B,D,E
+Correction officielle - Juillet 2022 Q42 = B,D,E
 
-# Juin 2022 Q43 - Thérapeutique
+# Juillet 2022 Q43 - Thérapeutique
 
 43. La paroxétine type (Deroxat°) est un psychotrope parmi la classe des antidépresseurs. Parmi les propositions suivantes, quelles sont celles qui sont correctes?
 
@@ -6579,9 +6579,9 @@ C] La paroxétine est un Imipraminique
 D] La paroxétine est un antidépresseur sédatif
 E] La paroxétine est un antidépresseur intermédiaire
 
-Correction officielle - Juin 2022 Q43 = A,D
+Correction officielle - Juillet 2022 Q43 = A,D
 
-# Juin 2022 Q44 - Thérapeutique
+# Juillet 2022 Q44 - Thérapeutique
 
 44. Vous posez l'indication d'un traitement antidépresseur du type Inhibiteur Sélectif de la Recapture de la Sérotonine ISRS. Quelle est la molécule que vous allez prescrire et à quelle posologie (une proposition est juste) ? (mg/jour)
 
@@ -6591,9 +6591,9 @@ C] Fluoxétine(Prozac) 50 à 200 mg/j
 D] Paroxetine(Deroxat) 50 à 200 mg/j
 E] Venlafaxine(Effexor) 75 à 150 mg/j
 
-Correction officielle - Juin 2022 Q44 = B
+Correction officielle - Juillet 2022 Q44 = B
 
-# Juin 2022 Q45 - Thérapeutique
+# Juillet 2022 Q45 - Thérapeutique
 
 45. L'antagonisme anti-dopaminergique des antipsychotiques est responsable des effets thérapeutiques et des effets secondaires. Quels sont parmi les effets suivants, ceux qui sont justes?
 
@@ -6603,9 +6603,9 @@ C] Effet endocrinien
 D] Effet extrapyramidal
 E] Troubles mnésiques
 
-Correction officielle - Juin 2022 Q45 = A,C,D
+Correction officielle - Juillet 2022 Q45 = A,C,D
 
-# Juin 2022 Q46 - Thérapeutique
+# Juillet 2022 Q46 - Thérapeutique
 
 46. La mise d'un patient sous traitement à base d'un antipsychotique (ATP) implique une surveillance clinique. Quels sont les effets secondaires extrapyramidaux à rechercher ?
 
@@ -6615,9 +6615,9 @@ C] Sécheresse buccale
 D] Surpoids
 E] Syndrome parkinsonien
 
-Correction officielle - Juin 2022 Q46 = A,B,E
+Correction officielle - Juillet 2022 Q46 = A,B,E
 
-# Juin 2022 Q47 - Thérapeutique
+# Juillet 2022 Q47 - Thérapeutique
 
 47. Le Lithium est un thymorégulateur utilisé chez les patients atteints de trouble bipolaire. Parmi les 5 mécanismes d'actions suivants, quels sont ceux qui sont relatifs au Lithium ?
 
@@ -6627,9 +6627,9 @@ C] Diminue la libération des catécholamines
 D] Facilite l'activité du système GABA
 E] Facilite la neurotransmission sérotoninergique
 
-Correction officielle - Juin 2022 Q47 = A,B,C,D,E
+Correction officielle - Juillet 2022 Q47 = A,B,C,D,E
 
-# Juin 2022 Q48 - Thérapeutique
+# Juillet 2022 Q48 - Thérapeutique
 
 48. Quelle est la durée maximale de prescription d'un traitement anxiolytique ?
 
@@ -6639,9 +6639,9 @@ C] 08 semaines
 D] 10 semaines
 E] 12 semaines
 
-Correction officielle - Juin 2022 Q48 = E
+Correction officielle - Juillet 2022 Q48 = E
 
-# Juin 2022 Q49 - Thérapeutique
+# Juillet 2022 Q49 - Thérapeutique
 
 49. Quelle est la contre-indication absolue à rechercher avant la prescription d'un traitement hypnotique?
 
@@ -6651,9 +6651,9 @@ C] Une insuffisance cardiaque sévère
 D] Une maladie hématologique
 E] Une maladie métabolique
 
-Correction officielle - Juin 2022 Q49 = A
+Correction officielle - Juillet 2022 Q49 = A
 
-# Juin 2022 Q50 - Thérapeutique
+# Juillet 2022 Q50 - Thérapeutique
 
 50. Quels sont les traitements qui provoquent un allongement du QT sur l'EEG?
 
@@ -6663,13 +6663,13 @@ C] Benzodiazépines
 D] Inhibiteurs Sélectifs de la Recapture de la Sérotonine
 E] Inhibiteurs Sélectifs de la Recapture de la Sérotonine et de la Noradrénaline
 
-Correction officielle - Juin 2022 Q50 = A,B
+Correction officielle - Juillet 2022 Q50 = A,B
 
 ---
 
-// Janvier 2021 (Correction officielle) : https://www.e-qe.online/exam/95aa214c-b909-4df6-97a1-1c395268edf0
+// Mai 2021 (Correction officielle) : https://www.e-qe.online/exam/95aa214c-b909-4df6-97a1-1c395268edf0
 
-# Janvier 2021 Q1 - Bipolarité
+# Mai 2021 Q1 - Bipolarité
 
 1. Patient âgé de 50 ans, amené par sa famille aux urgences pour avoir agresser sa femme, à l'entretien patient agité, délirant avec délire de persécution (persécuteur désigné : sa femme) et délire mégalomaniaque, contact familier et hautin, logorrhéique avec des projets multiples . Quels sont les diagnostics à évoquer ?
 
@@ -6679,9 +6679,9 @@ C] Une mélancolie
 D] Une tumeur Frontale
 E] Un trouble bipolaire
 
-Correction officielle - Janvier 2021 Q1 = A,B,D,E
+Correction officielle - Mai 2021 Q1 = A,B,D,E
 
-# Janvier 2021 Q2 - Bipolarité
+# Mai 2021 Q2 - Bipolarité
 
 2. Quelle est votre conduite à tenir?
 
@@ -6691,9 +6691,9 @@ C] Faire un bilan à la recherche de prise de toxiques
 D] Mettre sous sédatif
 E] Mettre sous antidépresseur
 
-Correction officielle - Janvier 2021 Q2 = A,B,C,D
+Correction officielle - Mai 2021 Q2 = A,B,C,D
 
-# Janvier 2021 Q3 - Bipolarité
+# Mai 2021 Q3 - Bipolarité
 
 3. Le bilan s'est révélé normal. Quel est le diagnostic à retenir ?
 
@@ -6703,9 +6703,9 @@ C] Une mélancolie
 D] Une tumeur Frontale
 E] Un trouble bipolaire
 
-Correction officielle - Janvier 2021 Q3 = E
+Correction officielle - Mai 2021 Q3 = E
 
-# Janvier 2021 Q4 - Bipolarité
+# Mai 2021 Q4 - Bipolarité
 
 4. Quelle est votre conduite à tenir thérapeutique ?
 
@@ -6715,9 +6715,9 @@ C] Mettre sous thymorégulateur
 D] Mettre sous antidépresseur
 E] Mettre sous antibiotique
 
-Correction officielle - Janvier 2021 Q4 = A,B,C
+Correction officielle - Mai 2021 Q4 = A,B,C
 
-# Janvier 2021 Q5 - Depression
+# Mai 2021 Q5 - Depression
 
 5. Patiente de 34 ans, présente depuis 2 mois; une anhédonie, ralentissement psychomoteur, humeur triste, insomnie, céphalées .quel est le diagnostic le plus probable?
 
@@ -6727,9 +6727,9 @@ C] Episode dépressif majeur (EDM)
 D] Trouble bipolaire
 E] Phobie sociale
 
-Correction officielle - Janvier 2021 Q5 = C
+Correction officielle - Mai 2021 Q5 = C
 
-# Janvier 2021 Q6 - Depression
+# Mai 2021 Q6 - Depression
 
 6. Avant de donner un traitement, Quels sont les autres éléments à demander?
 
@@ -6739,9 +6739,9 @@ C] ATCD personnel d'accès maniaque
 D] ATCD personnels d'accès hypomaniaque
 E] Des hallucinations congruentes à l'humeur
 
-Correction officielle - Janvier 2021 Q6 = A,B,C,D,E
+Correction officielle - Mai 2021 Q6 = A,B,C,D,E
 
-# Janvier 2021 Q7 - Depression
+# Mai 2021 Q7 - Depression
 
 7. La patiente rapporte des hallucinations auditives (des voix qui lui disent qu'elle ne vaut rien et lui ordonnent de se suicider); sans ATCD personnels ni familiaux particuliers, quel est votre conduite à tenir?
 
@@ -6751,9 +6751,9 @@ C] Mettre sous neuroleptique
 D] Mettre sous thymorégulateur
 E] Traitement ambulatoire
 
-Correction officielle - Janvier 2021 Q7 = A,B,C
+Correction officielle - Mai 2021 Q7 = A,B,C
 
-# Janvier 2021 Q8 - Depression
+# Mai 2021 Q8 - Depression
 
 8. L'évolution sous traitement d'un épisode dépressif majeur peut se faire vers :
 
@@ -6763,9 +6763,9 @@ C] Une récidive
 D] Une rechute
 E] Une schizophrénie
 
-Correction officielle - Janvier 2021 Q8 = A,B,C,D
+Correction officielle - Mai 2021 Q8 = A,B,C,D
 
-# Janvier 2021 Q9 - Depression
+# Mai 2021 Q9 - Depression
 
 9. Parmi les facteurs explicatifs de la dépression on note:
 
@@ -6775,9 +6775,9 @@ C] La baisse des neurotransmetteurs
 D] L'augmentation du BDNF
 E] La diminution du BDNF
 
-Correction officielle - Janvier 2021 Q9 = A,B,C,E
+Correction officielle - Mai 2021 Q9 = A,B,C,E
 
-# Janvier 2021 Q10 - Depression
+# Mai 2021 Q10 - Depression
 
 10. Un épisode dépressif majeur peut comprendre :
 
@@ -6787,9 +6787,9 @@ C] Des idées délirantes
 D] Des idées suicidaires
 E] Des troubles du sommeil
 
-Correction officielle - Janvier 2021 Q10 = B,C,D,E
+Correction officielle - Mai 2021 Q10 = B,C,D,E
 
-# Janvier 2021 Q11 - Bipolarité
+# Mai 2021 Q11 - Bipolarité
 
 11. Parmi les risques liés à la manie on note:
 
@@ -6799,9 +6799,9 @@ C] Les rapports sexuels non protégés
 D] Le développement des addictions
 E] La dilapidation du capital financier
 
-Correction officielle - Janvier 2021 Q11 = B,C,D,E
+Correction officielle - Mai 2021 Q11 = B,C,D,E
 
-# Janvier 2021 Q12 - Addictions
+# Mai 2021 Q12 - Addictions
 
 12. Parmi les complications liées au sevrage brutal d'alcool on note:
 
@@ -6811,9 +6811,9 @@ C] Le delirium tremens
 D] La schizophrénie
 E] Le trouble bipolaire
 
-Correction officielle - Janvier 2021 Q12 = A,B,C
+Correction officielle - Mai 2021 Q12 = A,B,C
 
-# Janvier 2021 Q13 - Addictions
+# Mai 2021 Q13 - Addictions
 
 13. Quel est le médicament à prescrire pour éviter les complications du sevrage brutal d'alcool?
 
@@ -6823,9 +6823,9 @@ C] Les antidépresseurs
 D] Les antibiotiques
 E] Les benzodiazépines
 
-Correction officielle - Janvier 2021 Q13 = E
+Correction officielle - Mai 2021 Q13 = E
 
-# Janvier 2021 Q14 - Addictions
+# Mai 2021 Q14 - Addictions
 
 14. L'addiction au cannabis peut entrainer :
 
@@ -6835,9 +6835,9 @@ C] Un accès psychotique aiguë
 D] Une schizophrénie
 E] Des perturbations cognitives
 
-Correction officielle - Janvier 2021 Q14 = B,C,E
+Correction officielle - Mai 2021 Q14 = B,C,E
 
-# Janvier 2021 Q15 - Trouble de la femme enceinte
+# Mai 2021 Q15 - Trouble de la femme enceinte
 
 15. Les troubles psychiques du premier trimestre de la grossesse regroupent:
 
@@ -6847,9 +6847,9 @@ C] Modifications des conduites alimentaires
 D] Inquiétudes se rapportant à la grossesse.
 E] Labilité émotionnelle
 
-Correction officielle - Janvier 2021 Q15 = C,D,E
+Correction officielle - Mai 2021 Q15 = C,D,E
 
-# Janvier 2021 Q16 - Trouble de la femme enceinte
+# Mai 2021 Q16 - Trouble de la femme enceinte
 
 16. Le dépistage des troubles psychiques de la grossesse et du post partum :
 
@@ -6859,9 +6859,9 @@ C] Implique tous les intervenants de santé périnatale
 D] Impose la recherche des facteurs de risque maternels
 E] Doit être une priorité de santé publique
 
-Correction officielle - Janvier 2021 Q16 = A,B,C,D,E
+Correction officielle - Mai 2021 Q16 = A,B,C,D,E
 
-# Janvier 2021 Q17 - Trouble des conduites
+# Mai 2021 Q17 - Trouble des conduites
 
 17. Dans les troubles des conduites sexuelles, le médecin généraliste :
 
@@ -6871,9 +6871,9 @@ C] Éduque et informe sur la sexualité
 D] Encourage la communication au sein du couple
 E] Doit traiter en fonction de ses compétences
 
-Correction officielle - Janvier 2021 Q17 = B,C,D,E
+Correction officielle - Mai 2021 Q17 = B,C,D,E
 
-# Janvier 2021 Q18 - Trouble des conduites
+# Mai 2021 Q18 - Trouble des conduites
 
 18. Les dysfonctions sexuelles ont pour conséquences :
 
@@ -6883,9 +6883,9 @@ C] Des conflits au sein du couple
 D] Des difficultés professionnelles
 E] Des sanctions légales
 
-Correction officielle - Janvier 2021 Q18 = A,B,C,D
+Correction officielle - Mai 2021 Q18 = A,B,C,D
 
-# Janvier 2021 Q19 - Patient qui délire
+# Mai 2021 Q19 - Patient qui délire
 
 19. Les douleurs conversives :
 
@@ -6895,9 +6895,9 @@ C] Ne perturbent pas le sommeil.
 D] Causent une impotence fonctionnelle.
 E] Sont améliorées par le traitement symptomatique.
 
-Correction officielle - Janvier 2021 Q19 = A,B,C,D
+Correction officielle - Mai 2021 Q19 = A,B,C,D
 
-# Janvier 2021 Q20 - Patient qui délire
+# Mai 2021 Q20 - Patient qui délire
 
 20. Quelles sont les propositions vraies concernant la prise en charge de l'hystérie:
 
@@ -6907,9 +6907,9 @@ C] Prescrire un antidépresseur d'emblée.
 D] Prescrire un anxiolytique au long cours.
 E] Éliminer un problème somatique en premier.
 
-Correction officielle - Janvier 2021 Q20 = A,E
+Correction officielle - Mai 2021 Q20 = A,E
 
-# Janvier 2021 Q21 - Patient qui délire
+# Mai 2021 Q21 - Patient qui délire
 
 21. Les caractéristiques suggérant l'étiologie organique d'un accès psychotique aigu sont :
 
@@ -6919,9 +6919,9 @@ C] La mauvaise réponse au neuroleptique
 D] La sévérité des troubles cognitifs.
 E] L'âge de début tardif.
 
-Correction officielle - Janvier 2021 Q21 = B,C,D,E
+Correction officielle - Mai 2021 Q21 = B,C,D,E
 
-# Janvier 2021 Q22 - Patient qui délire
+# Mai 2021 Q22 - Patient qui délire
 
 22. Les caractéristiques communes des délires chroniques non dissociatifs sont:
 
@@ -6931,9 +6931,9 @@ C] La présence de dissociation de la pensée
 D] La mauvaise réponse au traitement neuroleptique
 E] Le maintien d'un bon fonctionnement sans traitement
 
-Correction officielle - Janvier 2021 Q22 = A,D,E
+Correction officielle - Mai 2021 Q22 = A,D,E
 
-# Janvier 2021 Q23 - Patient qui délire
+# Mai 2021 Q23 - Patient qui délire
 
 23. Les prodromes de début de la schizophrénie :
 
@@ -6943,9 +6943,9 @@ C] Comprennent des troubles cognitifs
 D] Comprennent un manque de motivation
 E] Comprennent des troubles du comportement
 
-Correction officielle - Janvier 2021 Q23 = B,C,D,E
+Correction officielle - Mai 2021 Q23 = B,C,D,E
 
-# Janvier 2021 Q24 - Patient qui délire
+# Mai 2021 Q24 - Patient qui délire
 
 24. Les facteurs de bon pronostic dans la schizophrénie sont :
 
@@ -6955,9 +6955,9 @@ C] La mauvaise adaptation prémorbide
 D] L'absence de réponse aux neuroleptiques
 E] La prise en charge précoce
 
-Correction officielle - Janvier 2021 Q24 = A,B,E
+Correction officielle - Mai 2021 Q24 = A,B,E
 
-# Janvier 2021 Q25 - Trouble des conduites
+# Mai 2021 Q25 - Trouble des conduites
 
 25. L'hyperphagie boulimique est caractérisée par :
 
@@ -6967,9 +6967,9 @@ C] Des préoccupations pour le poids
 D] Des complications somatiques liées aux vomissements
 E] Nécessite souvent l'hospitalisation en psychiatrie.
 
-Correction officielle - Janvier 2021 Q25 = A,B,C
+Correction officielle - Mai 2021 Q25 = A,B,C
 
-# Janvier 2021 Q26 - Trouble des conduites
+# Mai 2021 Q26 - Trouble des conduites
 
 26. La crise de boulimie est caractérisée par :
 
@@ -6979,9 +6979,9 @@ C] Les vomissements provoqués qui la suivent.
 D] Une fin associée à un sentiment de malaise physique
 E] Sa survenue uniquement chez les obèses.
 
-Correction officielle - Janvier 2021 Q26 = A,B,C,D
+Correction officielle - Mai 2021 Q26 = A,B,C,D
 
-# Janvier 2021 Q27 - Trouble neurologique
+# Mai 2021 Q27 - Trouble neurologique
 
 27. Les troubles mentaux critiques sont caractérisés par :
 
@@ -6991,9 +6991,9 @@ C] Des troubles de la vigilance.
 D] Une amnésie post critique.
 E] Une récidive sur le même mode.
 
-Correction officielle - Janvier 2021 Q27 = B,C,D,E
+Correction officielle - Mai 2021 Q27 = B,C,D,E
 
-# Janvier 2021 Q28 - Trouble panique
+# Mai 2021 Q28 - Trouble panique
 
 28. Le trouble panique :
 
@@ -7003,9 +7003,9 @@ C] L'attaque de panique se manifeste par une anxiété anticipatoire
 D] Les attaques de paniques peuvent être à l'origine d'une modification du comportement
 E] La crise d'angoisse aiguë peut simuler une urgence médicale ou chirurgicale
 
-Correction officielle - Janvier 2021 Q28 = B,D,E
+Correction officielle - Mai 2021 Q28 = B,D,E
 
-# Janvier 2021 Q29 - Trouble panique
+# Mai 2021 Q29 - Trouble panique
 
 29. Le traitement du trouble panique :
 
@@ -7015,9 +7015,9 @@ C] Fait appel aux antidépresseurs comme traitement de fond
 D] Est prescrit pour une durée de 06 mois
 E] Peut associer des techniques de psychothérapie
 
-Correction officielle - Janvier 2021 Q29 = C,E
+Correction officielle - Mai 2021 Q29 = C,E
 
-# Janvier 2021 Q30 - tspt
+# Mai 2021 Q30 - tspt
 
 30. Vous recevez une patiente victime deux semaines auparavant d'un grave accident où un motocycliste a percuté violemment sa voiture. A sa sortie de son véhicule << l'homme qui baignait dans son sang rend son dernier souffle » vous décrit la patiente. Cette image provoque immédiatement chez elle un sentiment d'impuissance et d'horreur. Elle présente alors une crise hystériforme avec cris et pleurs ayant durée presque deux heures.
 
@@ -7027,9 +7027,9 @@ C] La réaction présentée par la patiente est une réaction de stress adapté
 D] La réaction présentée par la patiente est une dissociation péritraumatique
 E] La réaction hystérique correspond à une réaction immédiate brève
 
-Correction officielle - Janvier 2021 Q30 = A,B,E
+Correction officielle - Mai 2021 Q30 = A,B,E
 
-# Janvier 2021 Q31 - tspt
+# Mai 2021 Q31 - tspt
 
 31. Parmi les manifestations cliniques immédiates que la patiente aurait pu présenter dans les heures suivant l'accident on peut citer :
 
@@ -7039,9 +7039,9 @@ C] Un accès confuso-onirique
 D] Un état de sidération
 E] Des réactions agressives
 
-Correction officielle - Janvier 2021 Q31 = A,C,D,E
+Correction officielle - Mai 2021 Q31 = A,C,D,E
 
-# Janvier 2021 Q32 - tspt
+# Mai 2021 Q32 - tspt
 
 32. La patiente vous précise aussi que depuis une semaine, elle n'arrive plus à dormir ; l'image de l'homme décédé lui revient en permanence, même dans ses rêves et la réveille en sursaut.
 
@@ -7051,9 +7051,9 @@ C] Le tableau clinique est en faveur d'un trouble stress post-traumatique
 D] Le traitement de fond de la patiente fera appel aux antidépresseurs
 E] Un traitement anxiolytique ponctuel peut être proposé pour cette patiente
 
-Correction officielle - Janvier 2021 Q32 = A,E
+Correction officielle - Mai 2021 Q32 = A,E
 
-# Janvier 2021 Q33 - toc
+# Mai 2021 Q33 - toc
 
 33. Le trouble obsessionnel compulsif :
 
@@ -7063,9 +7063,9 @@ C] Peut débuter dès l'enfance/adolescence
 D] Parmi les obsessions idéatives on retrouve la peur de la contamination et la souillure
 E] Peut se compliquer d'une dépression
 
-Correction officielle - Janvier 2021 Q33 = B,C,E
+Correction officielle - Mai 2021 Q33 = B,C,E
 
-# Janvier 2021 Q34 - Trouble obsessionnel compulsif (TOC)
+# Mai 2021 Q34 - Trouble obsessionnel compulsif (TOC)
 
 34. Le trouble obsessionnel compulsif :
 
@@ -7075,9 +7075,9 @@ C] Des posologies importantes sont souvent nécessaires
 D] La durée du traitement est de 6 mois  
 E] Les anxiolytiques et les antipsychotiques peuvent constituer un traitement adjuvant  
 
-Correction officielle - Janvier 2021 Q34 = A, C, E
+Correction officielle - Mai 2021 Q34 = A, C, E
 
-# Janvier 2021 Q35 - Trouble phobique
+# Mai 2021 Q35 - Trouble phobique
 
 35. L'anxiété sociale :
 
@@ -7087,9 +7087,9 @@ C] Se traduit par la peur du jugement d'autrui
 D] Peut se compliquer d'une dépression
 E] Les thérapies cognitives et comportementales n'ont pas d'intérêt dans la prise en charge
 
-Correction officielle - Janvier 2021 Q35 = A,C,D
+Correction officielle - Mai 2021 Q35 = A,C,D
 
-# Janvier 2021 Q36 - Trouble phobique
+# Mai 2021 Q36 - Trouble phobique
 
 36. Les troubles phobiques :
 
@@ -7099,9 +7099,9 @@ C] Le caractère disproportionné de la peur n'est pas reconnu par la personne p
 D] Les comportements d'évitement permettent d'améliorer le trouble
 E] La technique d'exposition est l'une des thérapies utilisées
 
-Correction officielle - Janvier 2021 Q36 = A,E
+Correction officielle - Mai 2021 Q36 = A,E
 
-# Janvier 2021 Q37 - Trouble anxieux
+# Mai 2021 Q37 - Trouble anxieux
 
 37. Le trouble anxiété généralisée :
 
@@ -7111,9 +7111,9 @@ C] Une durée de trois mois est nécessaire pour retenir le diagnostic
 D] La comorbidité aux troubles anxieux et dépressifs est faible
 E] Les règles hygiéno-diététiques font partie des mesures thérapeutiques
 
-Correction officielle - Janvier 2021 Q37 = A,B,E
+Correction officielle - Mai 2021 Q37 = A,B,E
 
-# Janvier 2021 Q38 - Thérapeutique
+# Mai 2021 Q38 - Thérapeutique
 
 38. Mr H.F, 40 ans, marié, père d'un enfant, responsable d'un atelier de menuiserie, consulte pour des troubles du sommeil évoluant depuis une semaine. Vous posez l'indication d'un traitement hypnotique. Quelle est la contre indication absolue à rechercher chez Mr H.F avant la prescription?
 
@@ -7123,9 +7123,9 @@ C] Une insuffisance cardiaque sévère
 D] Une maladie hématologique
 E] Une maladie métabolique
 
-Correction officielle - Janvier 2021 Q38 = A
+Correction officielle - Mai 2021 Q38 = A
 
-# Janvier 2021 Q39 - Thérapeutique
+# Mai 2021 Q39 - Thérapeutique
 
 39. Quelle est la durée maximale de votre prescription pour Mr H.F?
 
@@ -7135,9 +7135,9 @@ C] 1-2 semaines
 D] 2-3 semaines
 E] > 4 semaines
 
-Correction officielle - Janvier 2021 Q39 = D
+Correction officielle - Mai 2021 Q39 = D
 
-# Janvier 2021 Q40 - Thérapeutique
+# Mai 2021 Q40 - Thérapeutique
 
 40. Vous prescrivez le Zolpidem (Stilnox° 10 mg/j). Quel est l'effet indésirable que vous redoutez chez Mr H.F?
 
@@ -7147,9 +7147,9 @@ C] Une anorexie
 D] Une anosmie
 E] Une asthénie
 
-Correction officielle - Janvier 2021 Q40 = B
+Correction officielle - Mai 2021 Q40 = B
 
-# Janvier 2021 Q41 - Thérapeutique
+# Mai 2021 Q41 - Thérapeutique
 
 41. Quelle est l'autre molécule qui pourrait être indiquée dans le cas de Mr H.F?
 
@@ -7159,9 +7159,9 @@ C] Olanzapine (Medizapin°)
 D] Risperidone ( Risperdal°)
 E] Sertraline (Zoloft°)
 
-Correction officielle - Janvier 2021 Q41 = B
+Correction officielle - Mai 2021 Q41 = B
 
-# Janvier 2021 Q42 - Thérapeutique
+# Mai 2021 Q42 - Thérapeutique
 
 42. Chez les patients atteints de trouble bipolaire, les traitements à visée thymorégulatrice sont de différentes classes. Parmi les 5 molécules suivantes, quelles sont celles qui ne font pas partie des anticonvulsivants?
 
@@ -7171,9 +7171,9 @@ C] Lamotrigine (Lamictal
 D] Valproate de Sodium (Dépakine°)
 E] Risperidone (Risperdal°)
 
-Correction officielle - Janvier 2021 Q42 = A,B,E
+Correction officielle - Mai 2021 Q42 = A,B,E
 
-# Janvier 2021 Q43 - Thérapeutique
+# Mai 2021 Q43 - Thérapeutique
 
 43. Dans le cadre du traitement d'un état dépressif majeur (EDM) d'intensité sévère, vous posez l'indication d'un traitement antidépresseur imipraminique. Quelle est la contre-indication absolue à rechercher chez votre patient ?
 
@@ -7183,9 +7183,9 @@ C] Hypertension artérielle
 D] Insuffisance hépatique
 E] insuffisance rénale
 
-Correction officielle - Janvier 2021 Q43 = A
+Correction officielle - Mai 2021 Q43 = A
 
-# Janvier 2021 Q44 - Thérapeutique
+# Mai 2021 Q44 - Thérapeutique
 
 44. La mise d'un patient sous traitement à base d'un antipsychotique (ATP) implique une surveillance clinique. Quels sont les effets secondaires à rechercher ?
 
@@ -7195,9 +7195,9 @@ C] Dyskinésie aiguë
 D] Goutte
 E] Surpoids
 
-Correction officielle - Janvier 2021 Q44 = A,B,C,E
+Correction officielle - Mai 2021 Q44 = A,B,C,E
 
-# Janvier 2021 Q45 - Thérapeutique
+# Mai 2021 Q45 - Thérapeutique
 
 45. Parmi les psychotropes suivants, quelles sont les molécules qui font partie des anxiolytiques?
 
@@ -7207,9 +7207,9 @@ C] Aripiprazole (Abilify°)
 D] Haloperidol (Haldol°)
 E] Hydroxyzine (Atarax°)
 
-Correction officielle - Janvier 2021 Q45 = A,E
+Correction officielle - Mai 2021 Q45 = A,E
 
-# Janvier 2021 Q46 - trouble du spectre de l'autisme
+# Mai 2021 Q46 - trouble du spectre de l'autisme
 
 46. Dans le cadre du dépistage précoce du trouble du spectre autistique, quel est le premier signe pathologique repérable dès l'âge de 18 mois ?
 
@@ -7219,9 +7219,9 @@ C] Les comportements stéréotypés
 D] Les intérêts restreints
 E] Les bizarreries sensorielles
 
-Correction officielle - Janvier 2021 Q46 = B
+Correction officielle - Mai 2021 Q46 = B
 
-# Janvier 2021 Q47 - maltraitance et sevices aux enfants
+# Mai 2021 Q47 - maltraitance et sevices aux enfants
 
 47. En ce qui concerne les situations de sévices à enfant, quelle est ou quelles sont la ou les proposition(s) juste(s) ?
 
@@ -7231,9 +7231,9 @@ C] Le signalement vise à désigner l'auteur du sévice
 D] Le signalement se fait aux parents.
 E] Le signalement se fait aux autorités judiciaires compétentes
 
-Correction officielle - Janvier 2021 Q47 = B,E
+Correction officielle - Mai 2021 Q47 = B,E
 
-# Janvier 2021 Q48 - depression de l'enfant et de l'adolescent
+# Mai 2021 Q48 - depression de l'enfant et de l'adolescent
 
 48. Leila est une fille de 8 ans que vous recevez suite à un courrier de l'école. La maîtresse note un fléchissement récent des résultats scolaires chez une élève connue brillante. Les parents rapportent que depuis un mois Leila s'ennuie en classe, révise ses cours avec beaucoup de difficultés. Il arrive souvent qu'elle s'enrage facilement << pour un rien » et devient violente. Aussi, elle refuse de partir aux séances de natation qu'elle aimait pourtant et elle ne joue plus avec ses pairs. Par ailleurs elle a perdu l'appétit et elle se plaint de douleurs abdominales.Quel est le diagnostic psychiatrique à retenir chez Leila ?
 
@@ -7243,9 +7243,9 @@ C] La phobie scolaire
 D] Le trouble anxiété sociale
 E] Le trouble déficit de l'attention sans hyperactivité
 
-Correction officielle - Janvier 2021 Q48 = A
+Correction officielle - Mai 2021 Q48 = A
 
-# Janvier 2021 Q49 - depression de l'enfant et de l'adolescent
+# Mai 2021 Q49 - depression de l'enfant et de l'adolescent
 
 49. Parmi les symptômes que présente l'enfant, lequel est le plus sensible pour porter ce diagnostic?
 
@@ -7255,9 +7255,9 @@ C] L'isolement social
 D] les difficultés scolaires récentes
 E] Les douleurs abdominales
 
-Correction officielle - Janvier 2021 Q49 = A
+Correction officielle - Mai 2021 Q49 = A
 
-# Janvier 2021 Q50 - depression de l'enfant et de l'adolescent
+# Mai 2021 Q50 - depression de l'enfant et de l'adolescent
 
 50. Quelle est ou quelles sont la ou les modalité(s) de prise en charge que vous proposez à cet enfant autant que médecin de première ligne ?
 
@@ -7267,7 +7267,7 @@ C] psychothérapie comportementale et cognitive
 D] La mise sous antidépresseurs
 E] La mise sous psychostimulants
 
-Correction officielle - Janvier 2021 Q50 = A,B
+Correction officielle - Mai 2021 Q50 = A,B
 
 ---
 
@@ -7875,9 +7875,9 @@ Correction officielle - Juin 2021 Q50 = A
 
 ---
 
-// janvier 2020 (Correction officielle) : https://www.e-qe.online/exam/cbd14561-ec68-4842-a33e-276082687d21
+// Juillet 2020 (Correction officielle) : https://www.e-qe.online/exam/cbd14561-ec68-4842-a33e-276082687d21
 
-# janvier 2020 Q1 - Bipolarité
+# Juillet 2020 Q1 - Bipolarité
 
 1. Patient âgé de 45 ans, amené aux urgences par la police pour une grande agitation psychomotrice, l'entretien trouve un patient excité, joviale, contact familier et hautain, logorrhéique, hypersyntone, halluciné (hallucinations auditives et cénesthésiques), délirant (délire de persécution, délire de mégalomanie). L'examen clinique trouve un patient déshydraté.Quels sont les diagnostics à évoquer ?
 
@@ -7887,9 +7887,9 @@ C] Tumeur frontale
 D] Dépression délirante
 E] Trouble bipolaire
 
-Correction officielle - janvier 2020 Q1 = A,B,C,E
+Correction officielle - Juillet 2020 Q1 = A,B,C,E
 
-# janvier 2020 Q2 - Bipolarité
+# Juillet 2020 Q2 - Bipolarité
 
 2. Quelle est votre conduite à tenir ?
 
@@ -7899,9 +7899,9 @@ C] Mettre sous antibiotiques
 D] Demander un bilan
 E] Mettre sous antidépresseur
 
-Correction officielle - janvier 2020 Q2 = A,B,D
+Correction officielle - Juillet 2020 Q2 = A,B,D
 
-# janvier 2020 Q3 - Bipolarité
+# Juillet 2020 Q3 - Bipolarité
 
 3. Quel est le bilan à demander?
 
@@ -7911,9 +7911,9 @@ C] TPHA VDRL
 D] Recherche de toxiques
 E] EMG
 
-Correction officielle - janvier 2020 Q3 = A,B,C,D
+Correction officielle - Juillet 2020 Q3 = A,B,C,D
 
-# janvier 2020 Q4 - Bipolarité
+# Juillet 2020 Q4 - Bipolarité
 
 4. Le bilan fait s'est révélé normal, quel est le diagnostic à retenir ?
 
@@ -7923,9 +7923,9 @@ C] Tumeur frontale,
 D] Dépression délirante
 E] Trouble bipolaire
 
-Correction officielle - janvier 2020 Q4 = E
+Correction officielle - Juillet 2020 Q4 = E
 
-# janvier 2020 Q5 - Depression
+# Juillet 2020 Q5 - Depression
 
 5. Patient âgé de 35 ans, divorcé, père de 3 enfants, sans ATCD psychiatrique, depuis 6 mois devenue triste, insomniaque, angoissé, anhédonique, se néglige sur le plan corporo vestimentaire, s'isole, avec consommation régulière d'alcool, présente des idées suicidaires.Quel est le diagnostic le plus probable:
 
@@ -7935,9 +7935,9 @@ C] Une schizophrénie
 D] Une dysthymie
 E] Un trouble d'anxiété généralisé
 
-Correction officielle - janvier 2020 Q5 = A
+Correction officielle - Juillet 2020 Q5 = A
 
-# janvier 2020 Q6 - Depression
+# Juillet 2020 Q6 - Depression
 
 6. Quel est votre conduite à tenir :
 
@@ -7947,9 +7947,9 @@ C] Mettre sous neuroleptique
 D] Mettre sous antidépresseur
 E] Mettre sous anxiolytique
 
-Correction officielle - janvier 2020 Q6 = A,D,E
+Correction officielle - Juillet 2020 Q6 = A,D,E
 
-# janvier 2020 Q7 - Depression
+# Juillet 2020 Q7 - Depression
 
 7. Quel sont les complications à surveiller chez ce patient:
 
@@ -7959,9 +7959,9 @@ C] Une schizophrénie
 D] Une non réponse au traitement
 E] Un trouble de panique
 
-Correction officielle - janvier 2020 Q7 = A,B,D
+Correction officielle - Juillet 2020 Q7 = A,B,D
 
-# janvier 2020 Q8 - Depression
+# Juillet 2020 Q8 - Depression
 
 8. L'évolution sous traitement d'une dépression peut se faire vers:
 
@@ -7971,9 +7971,9 @@ C] Une récidive
 D] Une rémission
 E] Un trouble bipolaire type III
 
-Correction officielle - janvier 2020 Q8 = A,B,C,D,E
+Correction officielle - Juillet 2020 Q8 = A,B,C,D,E
 
-# janvier 2020 Q9 - Depression
+# Juillet 2020 Q9 - Depression
 
 9. Un épisode dépressif majeur peut comprendre:
 
@@ -7983,9 +7983,9 @@ C] Une négligence vestimentaire
 D] Des idées suicidaire
 E] Des idées délirantes
 
-Correction officielle - janvier 2020 Q9 = A,B,C,D,E
+Correction officielle - Juillet 2020 Q9 = A,B,C,D,E
 
-# janvier 2020 Q10 - Depression
+# Juillet 2020 Q10 - Depression
 
 10. Les douleurs au cours d'un épisode dépressif majeur sont:
 
@@ -7995,9 +7995,9 @@ C] Améliorées par les antalgiques
 D] Non explicable par une pathologie organique
 E] De divers type
 
-Correction officielle - janvier 2020 Q10 = A,B,D,E
+Correction officielle - Juillet 2020 Q10 = A,B,D,E
 
-# janvier 2020 Q11 - Thérapeutique
+# Juillet 2020 Q11 - Thérapeutique
 
 11. Les antidépresseurs peuvent avoir :
 
@@ -8007,9 +8007,9 @@ C] Un effet antimaniaque
 D] Un effet sédatif
 E] Un effet stimulant
 
-Correction officielle - janvier 2020 Q11 = A,B,D,E
+Correction officielle - Juillet 2020 Q11 = A,B,D,E
 
-# janvier 2020 Q12 - Thérapeutique
+# Juillet 2020 Q12 - Thérapeutique
 
 12. Parmi les médicaments suivant lesquels sont des antidépresseurs:
 
@@ -8019,9 +8019,9 @@ C] Paroxetine
 D] Fluoxetine
 E] Sertraline
 
-Correction officielle - janvier 2020 Q12 = C,D,E
+Correction officielle - Juillet 2020 Q12 = C,D,E
 
-# janvier 2020 Q13 - Thérapeutique
+# Juillet 2020 Q13 - Thérapeutique
 
 13. Parmi les médicaments suivants lesquels sont efficace pour traiter une dépression :
 
@@ -8031,9 +8031,9 @@ C] Fluoxetine 5 mg par jour
 D] Paroxetine 20 mg par jour
 E] Lorazepam (temesta) à 1 mg par jour
 
-Correction officielle - janvier 2020 Q13 = B,D
+Correction officielle - Juillet 2020 Q13 = B,D
 
-# janvier 2020 Q14 - Thérapeutique
+# Juillet 2020 Q14 - Thérapeutique
 
 14. Parmi les contre indications du lithium on note:
 
@@ -8043,9 +8043,9 @@ C] Les désordres hydro électrolytiques
 D] L'association aux antidépresseurs
 E] L'association aux neuroleptiques
 
-Correction officielle - janvier 2020 Q14 = A,B,C
+Correction officielle - Juillet 2020 Q14 = A,B,C
 
-# janvier 2020 Q15 - Thérapeutique
+# Juillet 2020 Q15 - Thérapeutique
 
 15. Parmi les effets secondaires des anxiolytiques on note:
 
@@ -8055,9 +8055,9 @@ C] Le risque de dépendance
 D] L'attaque de panique
 E] Phénomène de rebond
 
-Correction officielle - janvier 2020 Q15 = A,C,E
+Correction officielle - Juillet 2020 Q15 = A,C,E
 
-# janvier 2020 Q16 - Addictions
+# Juillet 2020 Q16 - Addictions
 
 16. Parmi les facteurs de risques individuels aux addictions on note:
 
@@ -8067,9 +8067,9 @@ C] Les traits de personnalité
 D] La marginalisation
 E] Les troubles de comportement
 
-Correction officielle - janvier 2020 Q16 = A,C,E
+Correction officielle - Juillet 2020 Q16 = A,C,E
 
-# janvier 2020 Q17 - Addictions
+# Juillet 2020 Q17 - Addictions
 
 17. L'addiction au cannabis peut entraîner:
 
@@ -8079,9 +8079,9 @@ C] Un accès psychotique aiguë
 D] Des perturbations cognitives
 E] Des problèmes somatiques
 
-Correction officielle - janvier 2020 Q17 = B,C,D,E
+Correction officielle - Juillet 2020 Q17 = B,C,D,E
 
-# janvier 2020 Q18 - Addictions
+# Juillet 2020 Q18 - Addictions
 
 18. Le delirium tremens :
 
@@ -8091,9 +8091,9 @@ C] Nécessite une réhydratation de 2 litres par jour
 D] Est due à un sevrage complet d'alcool
 E] Est due à une alcoolisation massive
 
-Correction officielle - janvier 2020 Q18 = A,B,D,E
+Correction officielle - Juillet 2020 Q18 = A,B,D,E
 
-# janvier 2020 Q19 - trouble du spectre de l'autisme
+# Juillet 2020 Q19 - trouble du spectre de l'autisme
 
 19. Dans le trouble du spectre de l'autisme, la triade autistique comprend:
 
@@ -8103,9 +8103,9 @@ C] Un trouble d'interaction sociale
 D] Un trouble de communication verbale et non verbale
 E] Un comportement répétitif et stéréotypé
 
-Correction officielle - janvier 2020 Q19 = C,D,E
+Correction officielle - Juillet 2020 Q19 = C,D,E
 
-# janvier 2020 Q20 - trouble du spectre de l'autisme
+# Juillet 2020 Q20 - trouble du spectre de l'autisme
 
 20. L'enfant autiste:
 
@@ -8115,9 +8115,9 @@ C] Utilise le langage de façon écholalique
 D] Arrive à exprimer ses émotions
 E] N'apprécie pas les changements
 
-Correction officielle - janvier 2020 Q20 = A,C,E
+Correction officielle - Juillet 2020 Q20 = A,C,E
 
-# janvier 2020 Q21 - tdah
+# Juillet 2020 Q21 - tdah
 
 21. Le trouble déficit de l'attention/ hyperactivité (TDAH) est définit par l'association de 3 type de symptômes :
 
@@ -8127,9 +8127,9 @@ C] Hyperactivité motrice
 D] Impulsivité
 E] Trouble du langage
 
-Correction officielle - janvier 2020 Q21 = A,C,D
+Correction officielle - Juillet 2020 Q21 = A,C,D
 
-# janvier 2020 Q22 - difficulté scolaire
+# Juillet 2020 Q22 - difficulté scolaire
 
 22. Parmi les causes de l'échec scolaire on note:
 
@@ -8139,9 +8139,9 @@ C] Les déficits sensoriels chez l'enfant
 D] La précocité intellectuelle chez l'enfant
 E] Les troubles anxieux de l'enfant
 
-Correction officielle - janvier 2020 Q22 = A,B,C,D
+Correction officielle - Juillet 2020 Q22 = A,B,C,D
 
-# janvier 2020 Q23 - maltraitance et sevices aux enfants
+# Juillet 2020 Q23 - maltraitance et sevices aux enfants
 
 23. Parmi les facteurs de risques de maltraitance d'un enfant on note:
 
@@ -8151,9 +8151,9 @@ C] Antécédents de maltraitance chez les parents
 D] Les difficultés financières
 E] Les troubles physique ou psychique chez un parent
 
-Correction officielle - janvier 2020 Q23 = A,B,C,D
+Correction officielle - Juillet 2020 Q23 = A,B,C,D
 
-# janvier 2020 Q24 - Patient qui délire
+# Juillet 2020 Q24 - Patient qui délire
 
 24. Le traitement de l'accès psychotique aigu repose sur :
 
@@ -8163,9 +8163,9 @@ C] Les antidépresseurs en première intention
 D] Les benzodiazépines pour calmer l'agitation
 E] Une dose maximale de neuroleptiques d'emblée
 
-Correction officielle - janvier 2020 Q24 = A,D
+Correction officielle - Juillet 2020 Q24 = A,D
 
-# janvier 2020 Q25 - Patient qui délire
+# Juillet 2020 Q25 - Patient qui délire
 
 25. Quelles sont les propositions justes concernant l'Accès psychotique aigu:
 
@@ -8175,9 +8175,9 @@ C] Peut être de cause organique
 D] Est une urgence psychiatrique
 E] Est d'évolution imprévisible
 
-Correction officielle - janvier 2020 Q25 = C,D,E
+Correction officielle - Juillet 2020 Q25 = C,D,E
 
-# janvier 2020 Q26 - Thérapeutique
+# Juillet 2020 Q26 - Thérapeutique
 
 26. Les effets secondaires des neuroleptiques comprennent:
 
@@ -8187,9 +8187,9 @@ C] Les crises épileptiques surtout avec les atypiques
 D] Les dyskinésies aiguës surtout avec les classiques
 E] le syndrome métabolique surtout avec les atypiques.
 
-Correction officielle - janvier 2020 Q26 = A,B,D,E
+Correction officielle - Juillet 2020 Q26 = A,B,D,E
 
-# janvier 2020 Q27 - Thérapeutique
+# Juillet 2020 Q27 - Thérapeutique
 
 27. Les principales règles de prescription des neuroleptiques sont :
 
@@ -8199,9 +8199,9 @@ C] Privilégier la voie injectable.
 D] Prescrire d'emblée de correcteurs anticholinergiques
 E] Assurer une surveillance régulière
 
-Correction officielle - janvier 2020 Q27 = B,E
+Correction officielle - Juillet 2020 Q27 = B,E
 
-# janvier 2020 Q28 - Patient qui délire
+# Juillet 2020 Q28 - Patient qui délire
 
 28. Dans la prise en charge de la schizophrénie, le médecin généraliste :
 
@@ -8211,9 +8211,9 @@ C] Doit promouvoir une bonne hygiène de vie des patients
 D] Peut reconnaître précocement les signes d'une rechute
 E] Travaille en complémentarité avec le psychiatre
 
-Correction officielle - janvier 2020 Q28 = A,B,C,D,E
+Correction officielle - Juillet 2020 Q28 = A,B,C,D,E
 
-# janvier 2020 Q29 - Patient qui délire
+# Juillet 2020 Q29 - Patient qui délire
 
 29. Les syndromes qui caractérisent la schizophrénie sont :
 
@@ -8223,9 +8223,9 @@ C] Le syndrome délirant
 D] Le syndrome autistique
 E] Le syndrome dissociatif
 
-Correction officielle - janvier 2020 Q29 = C,D,E
+Correction officielle - Juillet 2020 Q29 = C,D,E
 
-# janvier 2020 Q30 - Trouble de la femme enceinte
+# Juillet 2020 Q30 - Trouble de la femme enceinte
 
 30. Le dépistage des troubles psychiques de la grossesse et du post partum :
 
@@ -8235,9 +8235,9 @@ C] Se fait lors des premières semaines du post-partum
 D] Impose la recherche des facteurs de risque maternels
 E] Doit être une priorité de santé publique
 
-Correction officielle - janvier 2020 Q30 = A,B,C,D,E
+Correction officielle - Juillet 2020 Q30 = A,B,C,D,E
 
-# janvier 2020 Q31 - Trouble de la femme enceinte
+# Juillet 2020 Q31 - Trouble de la femme enceinte
 
 31. La mélancolie du post partum:
 
@@ -8247,9 +8247,9 @@ C] Comprend un délire centré sur le bébé
 D] Est spontanément résolutive en 4 à 7 jours
 E] Se caractérise par une labilité de l'humeur
 
-Correction officielle - janvier 2020 Q31 = A,C
+Correction officielle - Juillet 2020 Q31 = A,C
 
-# janvier 2020 Q32 - Trouble des conduites
+# Juillet 2020 Q32 - Trouble des conduites
 
 32. Les troubles des conduites alimentaires :
 
@@ -8259,9 +8259,9 @@ C] Sont souvent diagnostiqués tardivement
 D] Touchent surtout le sexe masculin
 E] Débutent souvent à un âge tardif
 
-Correction officielle - janvier 2020 Q32 = A,B,C
+Correction officielle - Juillet 2020 Q32 = A,B,C
 
-# janvier 2020 Q33 - Trouble des conduites
+# Juillet 2020 Q33 - Trouble des conduites
 
 33. L'hyperphagie boulimique est caractérisée par:
 
@@ -8271,9 +8271,9 @@ C] Un poids normal
 D] La frénésie alimentaire (binge eating).
 E] Des complications somatiques liées aux vomissements
 
-Correction officielle - janvier 2020 Q33 = B,D
+Correction officielle - Juillet 2020 Q33 = B,D
 
-# janvier 2020 Q34 - Trouble des conduites
+# Juillet 2020 Q34 - Trouble des conduites
 
 34. L'anorexie mentale comprend cliniquement :
 
@@ -8283,9 +8283,9 @@ C] L'hyperactivité physique
 D] Le surpoids
 E] L'amaigrissement
 
-Correction officielle - janvier 2020 Q34 = B,C,E
+Correction officielle - Juillet 2020 Q34 = B,C,E
 
-# janvier 2020 Q35 - Trouble des conduites
+# Juillet 2020 Q35 - Trouble des conduites
 
 35. Les difficultés pour le médecin généraliste d'aborder le sujet de la sexualité sont :
 
@@ -8295,9 +8295,9 @@ C] La différence d'âge et de genre avec le patient.
 D] La crainte des réactions des patients
 E] La difficulté de décrypter les non-dits
 
-Correction officielle - janvier 2020 Q35 = A,B,C,D,E
+Correction officielle - Juillet 2020 Q35 = A,B,C,D,E
 
-# janvier 2020 Q36 - Trouble des conduites
+# Juillet 2020 Q36 - Trouble des conduites
 
 36. Dans les troubles paraphiliques:
 
@@ -8307,9 +8307,9 @@ C] Le coit est réalisé dans d'étranges circonstances
 D] Les actes sexuels peuvent causer du tort à une autre personne
 E] La recherche de partenaires sexuels multiples est prépondérante
 
-Correction officielle - janvier 2020 Q36 = A,C,D
+Correction officielle - Juillet 2020 Q36 = A,C,D
 
-# janvier 2020 Q37 - Patient qui délire
+# Juillet 2020 Q37 - Patient qui délire
 
 37. Les caractéristiques communes des délires chroniques non dissociatifs sont:
 
@@ -8319,9 +8319,9 @@ C] La présence de dissociation de la pensée
 D] La mauvaise réponse au traitement neuroleptique
 E] Le maintien d'un bon fonctionnement sans traitement
 
-Correction officielle - janvier 2020 Q37 = A,B,D,E
+Correction officielle - Juillet 2020 Q37 = A,B,D,E
 
-# janvier 2020 Q38 - Patient qui délire
+# Juillet 2020 Q38 - Patient qui délire
 
 38. Une personne ayant un délire érotomaniaque :
 
@@ -8331,9 +8331,9 @@ C] Est convaincue de l'infidélité du conjoint
 D] Est convaincue qu'une personne inaccessible l'aime
 E] Revendique une faute médicale.
 
-Correction officielle - janvier 2020 Q38 = B,D
+Correction officielle - Juillet 2020 Q38 = B,D
 
-# janvier 2020 Q39 - Patient qui délire
+# Juillet 2020 Q39 - Patient qui délire
 
 39. Quelles sont les propositions vraies concernant la prise en charge de l'hystérie:
 
@@ -8343,9 +8343,9 @@ C] Adopter une attitude neutre et bienveillante.
 D] Ne pas rejeter ni mépriser le patient.
 E] Ne pas médicaliser à outrances.
 
-Correction officielle - janvier 2020 Q39 = B,C,D,E
+Correction officielle - Juillet 2020 Q39 = B,C,D,E
 
-# janvier 2020 Q40 - Patient qui délire
+# Juillet 2020 Q40 - Patient qui délire
 
 40. Les douleurs conversives:
 
@@ -8355,9 +8355,9 @@ C] Perturbent le sommeil.
 D] Causent une impotence fonctionnelle importante.
 E] Sont améliorées par le traitement symptomatique.
 
-Correction officielle - janvier 2020 Q40 = A,B,D
+Correction officielle - Juillet 2020 Q40 = A,B,D
 
-# janvier 2020 Q41 - Thérapeutique
+# Juillet 2020 Q41 - Thérapeutique
 
 41. Les facteurs de risque du syndrome malin des neuroleptiques sont :
 
@@ -8367,9 +8367,9 @@ C] Les températures externes élevées
 D] Les antécédents de syndrome malin des neuroleptiques
 E] La monothérapie neuroleptique
 
-Correction officielle - janvier 2020 Q41 = A,C,D
+Correction officielle - Juillet 2020 Q41 = A,C,D
 
-# janvier 2020 Q42 - Trouble panique
+# Juillet 2020 Q42 - Trouble panique
 
 42. Vous recevez au cabinet une patiente de 36 ans sans antécédents pathologiques avec bilan paraclinique normal. Elle vous décrit une symptomatologie typique d'une attaque de panique. Elle vous annonce qu'elle a présenté une première crise similaire dans un souk, une semaine auparavant. Quel est votre diagnostic?
 
@@ -8379,9 +8379,9 @@ C] Attaques de panique avec agoraphobie
 D] Attaques de panique sans trouble panique ni agoraphobie
 E] Trouble anxieux généralisé
 
-Correction officielle - janvier 2020 Q42 = D
+Correction officielle - Juillet 2020 Q42 = D
 
-# janvier 2020 Q43 - Trouble panique
+# Juillet 2020 Q43 - Trouble panique
 
 43. Quelle attitude thérapeutique adoptez vous ?
 
@@ -8391,9 +8391,9 @@ C] Conseils psychothérapeutiques avec éventuellement un anxiolytique
 D] Un anxiolytique associé à un antidépresseur
 E] Un antidépresseur associé à une TCC
 
-Correction officielle - janvier 2020 Q43 = C
+Correction officielle - Juillet 2020 Q43 = C
 
-# janvier 2020 Q44 - Trouble panique
+# Juillet 2020 Q44 - Trouble panique
 
 44. Dans la crise d'angoisse aiguë, parmi les manifestations comportementales fréquemment décrites, on retrouve :
 
@@ -8403,9 +8403,9 @@ C] Le sentiment de mort imminente
 D] L'oppression thoracique
 E] Les bouffées de chaleur
 
-Correction officielle - janvier 2020 Q44 = B
+Correction officielle - Juillet 2020 Q44 = B
 
-# janvier 2020 Q45 - Trouble phobique
+# Juillet 2020 Q45 - Trouble phobique
 
 45. Dans le trouble anxiété sociale (phobie sociale): cocher la fausse proposition
 
@@ -8415,9 +8415,9 @@ C] Sentiment de peur et de honte peuvent être mêlés
 D] Les évitements << subtiles » permettent au sujet d'éviter de confronter la situation sociale
 E] L'anticipation négative est l'une des manifestations cognitives de la phobie sociale
 
-Correction officielle - janvier 2020 Q45 = D
+Correction officielle - Juillet 2020 Q45 = D
 
-# janvier 2020 Q46 - tspt
+# Juillet 2020 Q46 - tspt
 
 46. L'ESPT (état de stress post traumatique): cocher la proposition fausse
 
@@ -8427,9 +8427,9 @@ C] Le sujet doit toujours être confronté à sa propre mort
 D] Touche plus de femmes que d'hommes
 E] L'événement traumatique s'accompagne de réaction de peur et d'horreur
 
-Correction officielle - janvier 2020 Q46 = C
+Correction officielle - Juillet 2020 Q46 = C
 
-# janvier 2020 Q47 - tspt
+# Juillet 2020 Q47 - tspt
 
 47. Dans l'ESPT: cocher la proposition Vraie
 
@@ -8439,9 +8439,9 @@ C] Les cauchemars traumatiques sont obligatoires pour le diagnostic
 D] La phase de latence dure entre 2 jours et 4 semaines
 E] La phase de latence est libre de tout symptôme
 
-Correction officielle - janvier 2020 Q47 = A
+Correction officielle - Juillet 2020 Q47 = A
 
-# janvier 2020 Q48 - Trouble phobique
+# Juillet 2020 Q48 - Trouble phobique
 
 48. L'agoraphobie : cocher la proposition fausse
 
@@ -8451,9 +8451,9 @@ C] Peut se voir en dehors du trouble panique
 D] Une durée minimale de 1 mois est nécessaire pour retenir le diagnostic
 E] La confrontation des endroits redoutés peut déclencher une véritable attaque de panique
 
-Correction officielle - janvier 2020 Q48 = D
+Correction officielle - Juillet 2020 Q48 = D
 
-# janvier 2020 Q49 - toc
+# Juillet 2020 Q49 - toc
 
 49. TOC (trouble obsessionnel compulsif): cocher la proposition fausse
 
@@ -8463,9 +8463,9 @@ C] La demande de soin est souvent précoce après le début du trouble
 D] Peut se traduit par la présence d'obsessions avec ou sans compulsions
 E] Le facteur génétique est parmi les facteurs incriminés dans la genèse du trouble
 
-Correction officielle - janvier 2020 Q49 = C
+Correction officielle - Juillet 2020 Q49 = C
 
-# janvier 2020 Q50 - toc
+# Juillet 2020 Q50 - toc
 
 50. Dans le TOC, les obsessions: cocher la proposition fausse
 
@@ -8475,7 +8475,7 @@ C] Le sujet reconnaît leur caractère pathologique
 D] Le sujet reconnaît qu'elles sont extérieures à sa propre activité psychique
 E] Elles peuvent donner lieu à des compulsions ou des rituels
 
-Correction officielle - janvier 2020 Q50 = D
+Correction officielle - Juillet 2020 Q50 = D
 
 ---
 

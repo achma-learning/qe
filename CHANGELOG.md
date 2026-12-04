@@ -41,8 +41,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - For Gynéco, a question counts in the element of its part of the real paper. The parts come from the official annales (`el` in the classification). If the part is unknown, it counts in the sous-module of its cours.
 - ⊘ **Annulled questions** (owner's choice): corrected and scored like any other question. The faculty's key is kept next to the word (`B,D (Annulée)`), and only a dark « ⊘ Question annulée » banner above the question (training, exam, correction) marks them. Annulled questions without a key stay without a correction.
 
+### Changed
+- 🏷️ **S9 exams renamed to their real session names**, as in the official annales, so the app and the annales match:
+  - "Normal 2025" → "Février 2025" in all 4 modules.
+  - Gynéco: Septembre 2025, Rattrapage Octobre / Novembre 2024, Juillet 2021, Février 2020, Décembre 2017.
+  - Santé mentale: Rattrapage Septembre 2024, Exceptionnelle Octobre / Novembre 2024, Mai 2022, Juillet 2022, Mai 2021, Juillet 2020.
+  - ORL: Rattrapage 2024, Exceptionnelle Octobre 2024, Novembre 2024, Rattrapage 2023, Mai 2018, Mai 2017.
+  - Urgences: Rattrapage 2024, Exceptionnelle Octobre 2024, Novembre 2024, Rattrapage 2023, Février 2020, Septembre 2020, Mai 2018, Rattrapage Juin 2019.
+  - Exams not in the annales keep their name: Normal 2026, Santé mentale "2025 Rattrapage" and "Juin 2021", ORL "regroupés".
+  - Gynéco "Juillet 2024" is an exact copy of "Rattrapage Novembre 2024", same 50 questions and answers, and keeps its name.
+  - Progress is unaffected: it is stored by position, not by name. Classification keys were renamed with the exams.
+
 ### Fixed
-- **S9 corrections:** 37 corrections were checked against the official annales and their rectifications, the orange "correction of the correction". The list is in the PR.
+- **S9 corrections** (listed by the old exam names): 37 corrections were checked against the official annales and their rectifications, the orange "correction of the correction". The list is in the PR.
   - Gynéco: 12 · Santé mentale: 11 · ORL: 2 · Urgences: 12.
   - This includes annulled questions and Santé mentale Novembre 2024 Q37, which was rewritten from the paper.
 - **Parser:** a `Probable answer: [pending]` key was read as the letters D, E, because of the "d" and "e" in "pending". This affected 36 questions in S5–S10, which showed a fake "probable" answer. Only real letter lists are now accepted.

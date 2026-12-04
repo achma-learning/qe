@@ -285,33 +285,33 @@
     "Communication, soutien psychologique et éthique en soins palliatifs"
    ]
   },
-  "Normal 2025#1": {
+  "Février 2025#1": {
    "c": [
     "Les troubles acido-basiques"
    ]
   },
-  "Normal 2025#2": {
+  "Février 2025#2": {
    "c": [
     "Les troubles acido-basiques"
    ]
   },
-  "Normal 2025#3": {
+  "Février 2025#3": {
    "c": [
     "Les infections associées aux soins"
    ]
   },
-  "Normal 2025#4": {
+  "Février 2025#4": {
    "c": [
     "Les infections associées aux soins"
    ]
   },
-  "Normal 2025#5": {
+  "Février 2025#5": {
    "c": [
     "Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)"
    ],
    "case": "Normal 2025#5-8"
   },
-  "Normal 2025#6": {
+  "Février 2025#6": {
    "c": [
     "Dysnatrémies"
    ],
@@ -321,7 +321,7 @@
    ],
    "why": "Pseudo-hyponatrémie hyperosmolaire = dysnatrémie"
   },
-  "Normal 2025#7": {
+  "Février 2025#7": {
    "c": [
     "Dyskaliémies"
    ],
@@ -331,13 +331,13 @@
    ],
    "why": "ECG signs of hypokaliémie"
   },
-  "Normal 2025#8": {
+  "Février 2025#8": {
    "c": [
     "Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)"
    ],
    "case": "Normal 2025#5-8"
   },
-  "Normal 2025#9": {
+  "Février 2025#9": {
    "c": [
     "Insuffisance respiratoire aiguë (détresse respiratoire aiguë)"
    ],
@@ -347,75 +347,75 @@
    "conf": "low",
    "why": "CURB-65 community pneumonia severity, pneumology topic"
   },
-  "Normal 2025#10": {
+  "Février 2025#10": {
    "c": [
     "Insuffisance respiratoire aiguë (détresse respiratoire aiguë)"
    ]
   },
-  "Normal 2025#11": {
+  "Février 2025#11": {
    "c": [
     "Insuffisance respiratoire aiguë (détresse respiratoire aiguë)"
    ]
   },
-  "Normal 2025#12": {
+  "Février 2025#12": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Normal 2025#13": {
+  "Février 2025#13": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Normal 2025#14": {
+  "Février 2025#14": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Normal 2025#14-18"
   },
-  "Normal 2025#15": {
+  "Février 2025#15": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Normal 2025#14-18"
   },
-  "Normal 2025#16": {
+  "Février 2025#16": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Normal 2025#14-18"
   },
-  "Normal 2025#17": {
+  "Février 2025#17": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Normal 2025#14-18"
   },
-  "Normal 2025#18": {
+  "Février 2025#18": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Normal 2025#14-18"
   },
-  "Normal 2025#19": {
+  "Février 2025#19": {
    "c": [
     "Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)"
    ],
    "case": "Normal 2025#19-21"
   },
-  "Normal 2025#20": {
+  "Février 2025#20": {
    "c": [
     "Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)"
    ],
    "case": "Normal 2025#19-21"
   },
-  "Normal 2025#21": {
+  "Février 2025#21": {
    "c": [
     "Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)"
    ],
    "case": "Normal 2025#19-21"
   },
-  "Normal 2025#22": {
+  "Février 2025#22": {
    "c": [
     "Envenimation par morsure de serpent"
    ],
@@ -424,52 +424,52 @@
    ],
    "why": "Cobra bite, not intoxication"
   },
-  "Normal 2025#23": {
+  "Février 2025#23": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Normal 2025#24": {
+  "Février 2025#24": {
    "c": [
     "Brûlés graves : prise en charge"
    ]
   },
-  "Normal 2025#25": {
+  "Février 2025#25": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Normal 2025#26": {
+  "Février 2025#26": {
    "c": [
     "Choc septique"
    ]
   },
-  "Normal 2025#27": {
+  "Février 2025#27": {
    "c": [
     "Choc anaphylactique"
    ]
   },
-  "Normal 2025#28": {
+  "Février 2025#28": {
    "c": [
     "Choc cardiogénique"
    ]
   },
-  "Normal 2025#29": {
+  "Février 2025#29": {
    "c": [
     "Choc cardiogénique"
    ]
   },
-  "Normal 2025#30": {
+  "Février 2025#30": {
    "c": [
     "Choc hypovolémique"
    ]
   },
-  "Normal 2025#31": {
+  "Février 2025#31": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Normal 2025#32": {
+  "Février 2025#32": {
    "c": [
     "Chirurgie plastique"
    ],
@@ -478,47 +478,47 @@
    ],
    "why": "Skin graft; no dedicated cours"
   },
-  "Normal 2025#33": {
+  "Février 2025#33": {
    "c": [
     "Les pansements"
    ]
   },
-  "Normal 2025#34": {
+  "Février 2025#34": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Normal 2025#35": {
+  "Février 2025#35": {
    "c": [
     "Les pansements"
    ]
   },
-  "Normal 2025#36": {
+  "Février 2025#36": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Normal 2025#37": {
+  "Février 2025#37": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Normal 2025#38": {
+  "Février 2025#38": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Normal 2025#39": {
+  "Février 2025#39": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Normal 2025#40": {
+  "Février 2025#40": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Normal 2025#41": {
+  "Février 2025#41": {
    "c": [
     "Soins palliatifs"
    ],
@@ -527,7 +527,7 @@
    ],
    "why": "General SP definition; no dedicated cours"
   },
-  "Normal 2025#42": {
+  "Février 2025#42": {
    "c": [
     "Soins palliatifs"
    ],
@@ -536,7 +536,7 @@
    ],
    "why": "Moroccan SP units organisation; no dedicated cours"
   },
-  "Normal 2025#43": {
+  "Février 2025#43": {
    "c": [
     "Soins palliatifs"
    ],
@@ -545,37 +545,37 @@
    ],
    "why": "Formulating SP objectives; no dedicated cours"
   },
-  "Normal 2025#44": {
+  "Février 2025#44": {
    "c": [
     "Communication, soutien psychologique et éthique en soins palliatifs"
    ]
   },
-  "Normal 2025#45": {
+  "Février 2025#45": {
    "c": [
     "Communication, soutien psychologique et éthique en soins palliatifs"
    ]
   },
-  "Normal 2025#46": {
+  "Février 2025#46": {
    "c": [
     "Alimentation et hydratation en soins palliatifs"
    ]
   },
-  "Normal 2025#47": {
+  "Février 2025#47": {
    "c": [
     "Alimentation et hydratation en soins palliatifs"
    ]
   },
-  "Normal 2025#48": {
+  "Février 2025#48": {
    "c": [
     "Douleur : physiopathologie et évaluation"
    ]
   },
-  "Normal 2025#49": {
+  "Février 2025#49": {
    "c": [
     "Prise en charge de la douleur aiguë"
    ]
   },
-  "Normal 2025#50": {
+  "Février 2025#50": {
    "c": [
     "Douleur : physiopathologie et évaluation"
    ]
@@ -846,7 +846,7 @@
     "Alimentation et hydratation en soins palliatifs"
    ]
   },
-  "Juin 2024#1": {
+  "Rattrapage 2024#1": {
    "c": [
     "Envenimation par morsure de serpent"
    ],
@@ -855,17 +855,17 @@
    ],
    "why": "Morsure de cobra = envenimation ophidienne, not intoxication"
   },
-  "Juin 2024#2": {
+  "Rattrapage 2024#2": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Juin 2024#3": {
+  "Rattrapage 2024#3": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Juin 2024#4": {
+  "Rattrapage 2024#4": {
    "c": [
     "Envenimation par piqûre de scorpion"
    ],
@@ -874,147 +874,147 @@
    ],
    "why": "Piqûre de scorpion classe III = envenimation scorpionique"
   },
-  "Juin 2024#5": {
+  "Rattrapage 2024#5": {
    "c": [
     "Brûlés graves : prise en charge"
    ]
   },
-  "Juin 2024#6": {
+  "Rattrapage 2024#6": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Juin 2024#7": {
+  "Rattrapage 2024#7": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Juin 2024#8": {
+  "Rattrapage 2024#8": {
    "c": [
     "SDRA"
    ]
   },
-  "Juin 2024#9": {
+  "Rattrapage 2024#9": {
    "c": [
     "Insuffisance respiratoire aiguë (détresse respiratoire aiguë)"
    ]
   },
-  "Juin 2024#10": {
+  "Rattrapage 2024#10": {
    "c": [
     "Insuffisance respiratoire aiguë (détresse respiratoire aiguë)"
    ]
   },
-  "Juin 2024#11": {
+  "Rattrapage 2024#11": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Juin 2024#12": {
+  "Rattrapage 2024#12": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Juin 2024#13": {
+  "Rattrapage 2024#13": {
    "c": [
     "Choc septique"
    ]
   },
-  "Juin 2024#14": {
+  "Rattrapage 2024#14": {
    "c": [
     "Choc anaphylactique"
    ]
   },
-  "Juin 2024#15": {
+  "Rattrapage 2024#15": {
    "c": [
     "Choc cardiogénique"
    ]
   },
-  "Juin 2024#16": {
+  "Rattrapage 2024#16": {
    "c": [
     "Les troubles acido-basiques"
    ]
   },
-  "Juin 2024#17": {
+  "Rattrapage 2024#17": {
    "c": [
     "Les troubles acido-basiques"
    ]
   },
-  "Juin 2024#18": {
+  "Rattrapage 2024#18": {
    "c": [
     "PEC d'un patient en état de mort encéphalique"
    ]
   },
-  "Juin 2024#19": {
+  "Rattrapage 2024#19": {
    "c": [
     "PEC d'un patient en état de mort encéphalique"
    ]
   },
-  "Juin 2024#20": {
+  "Rattrapage 2024#20": {
    "c": [
     "Traumatismes crâniens graves (phase précoce)"
    ]
   },
-  "Juin 2024#21": {
+  "Rattrapage 2024#21": {
    "c": [
     "Traumatismes crâniens graves (phase précoce)"
    ]
   },
-  "Juin 2024#22": {
+  "Rattrapage 2024#22": {
    "c": [
     "Troubles hydroélectrolytiques"
    ]
   },
-  "Juin 2024#23": {
+  "Rattrapage 2024#23": {
    "c": [
     "Troubles hydroélectrolytiques"
    ]
   },
-  "Juin 2024#24": {
+  "Rattrapage 2024#24": {
    "c": [
     "Dysnatrémies"
    ]
   },
-  "Juin 2024#25": {
+  "Rattrapage 2024#25": {
    "c": [
     "Dyskaliémies"
    ]
   },
-  "Juin 2024#26": {
+  "Rattrapage 2024#26": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Juin 2024#26-30"
   },
-  "Juin 2024#27": {
+  "Rattrapage 2024#27": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Juin 2024#26-30"
   },
-  "Juin 2024#28": {
+  "Rattrapage 2024#28": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Juin 2024#26-30"
   },
-  "Juin 2024#29": {
+  "Rattrapage 2024#29": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Juin 2024#26-30"
   },
-  "Juin 2024#30": {
+  "Rattrapage 2024#30": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Juin 2024#26-30"
   },
-  "Juin 2024#31": {
+  "Rattrapage 2024#31": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2024#32": {
+  "Rattrapage 2024#32": {
    "c": [
     "Chirurgie plastique"
    ],
@@ -1023,47 +1023,47 @@
    ],
    "why": "Greffe de peau totale: no dedicated cours"
   },
-  "Juin 2024#33": {
+  "Rattrapage 2024#33": {
    "c": [
     "Les pansements"
    ]
   },
-  "Juin 2024#34": {
+  "Rattrapage 2024#34": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2024#35": {
+  "Rattrapage 2024#35": {
    "c": [
     "Les pansements"
    ]
   },
-  "Juin 2024#36": {
+  "Rattrapage 2024#36": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Juin 2024#37": {
+  "Rattrapage 2024#37": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2024#38": {
+  "Rattrapage 2024#38": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Juin 2024#39": {
+  "Rattrapage 2024#39": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Juin 2024#40": {
+  "Rattrapage 2024#40": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2024#41": {
+  "Rattrapage 2024#41": {
    "c": [
     "Soins palliatifs"
    ],
@@ -1072,7 +1072,7 @@
    ],
    "why": "Définition générale des soins palliatifs: no dedicated cours"
   },
-  "Juin 2024#42": {
+  "Rattrapage 2024#42": {
    "c": [
     "Soins palliatifs"
    ],
@@ -1081,7 +1081,7 @@
    ],
    "why": "Organisation des unités de SP au Maroc: no dedicated cours"
   },
-  "Juin 2024#43": {
+  "Rattrapage 2024#43": {
    "c": [
     "Soins palliatifs"
    ],
@@ -1090,49 +1090,49 @@
    ],
    "why": "Objectifs généraux des SP: no dedicated cours"
   },
-  "Juin 2024#44": {
+  "Rattrapage 2024#44": {
    "c": [
     "Communication, soutien psychologique et éthique en soins palliatifs"
    ]
   },
-  "Juin 2024#45": {
+  "Rattrapage 2024#45": {
    "c": [
     "Communication, soutien psychologique et éthique en soins palliatifs"
    ]
   },
-  "Juin 2024#46": {
+  "Rattrapage 2024#46": {
    "c": [
     "Alimentation et hydratation en soins palliatifs"
    ],
    "conf": "low",
    "why": "Évaluation nutritionnelle/hydratation vs démarche symptomatique générale"
   },
-  "Juin 2024#47": {
+  "Rattrapage 2024#47": {
    "c": [
     "Alimentation et hydratation en soins palliatifs"
    ]
   },
-  "Juin 2024#48": {
+  "Rattrapage 2024#48": {
    "c": [
     "Douleur : physiopathologie et évaluation"
    ]
   },
-  "Juin 2024#49": {
+  "Rattrapage 2024#49": {
    "c": [
     "Prise en charge de la douleur aiguë"
    ]
   },
-  "Juin 2024#50": {
+  "Rattrapage 2024#50": {
    "c": [
     "Douleur : physiopathologie et évaluation"
    ]
   },
-  "Septembre 2024#1": {
+  "Exceptionnelle Octobre 2024#1": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Septembre 2024#2": {
+  "Exceptionnelle Octobre 2024#2": {
    "c": [
     "Chirurgie plastique"
    ],
@@ -1141,47 +1141,47 @@
    ],
    "why": "Greffe de peau totale: no dedicated cours"
   },
-  "Septembre 2024#3": {
+  "Exceptionnelle Octobre 2024#3": {
    "c": [
     "Les pansements"
    ]
   },
-  "Septembre 2024#4": {
+  "Exceptionnelle Octobre 2024#4": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Septembre 2024#5": {
+  "Exceptionnelle Octobre 2024#5": {
    "c": [
     "Les pansements"
    ]
   },
-  "Septembre 2024#6": {
+  "Exceptionnelle Octobre 2024#6": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Septembre 2024#7": {
+  "Exceptionnelle Octobre 2024#7": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Septembre 2024#8": {
+  "Exceptionnelle Octobre 2024#8": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Septembre 2024#9": {
+  "Exceptionnelle Octobre 2024#9": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Septembre 2024#10": {
+  "Exceptionnelle Octobre 2024#10": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Septembre 2024#11": {
+  "Exceptionnelle Octobre 2024#11": {
    "c": [
     "Envenimation par morsure de serpent"
    ],
@@ -1190,17 +1190,17 @@
    ],
    "why": "Morsure de cobra = envenimation ophidienne, not intoxication"
   },
-  "Septembre 2024#12": {
+  "Exceptionnelle Octobre 2024#12": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Septembre 2024#13": {
+  "Exceptionnelle Octobre 2024#13": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Septembre 2024#14": {
+  "Exceptionnelle Octobre 2024#14": {
    "c": [
     "Envenimation par piqûre de scorpion"
    ],
@@ -1209,142 +1209,142 @@
    ],
    "why": "Piqûre de scorpion classe III = envenimation scorpionique"
   },
-  "Septembre 2024#15": {
+  "Exceptionnelle Octobre 2024#15": {
    "c": [
     "Brûlés graves : prise en charge"
    ]
   },
-  "Septembre 2024#16": {
+  "Exceptionnelle Octobre 2024#16": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Septembre 2024#17": {
+  "Exceptionnelle Octobre 2024#17": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Septembre 2024#18": {
+  "Exceptionnelle Octobre 2024#18": {
    "c": [
     "SDRA"
    ]
   },
-  "Septembre 2024#19": {
+  "Exceptionnelle Octobre 2024#19": {
    "c": [
     "Insuffisance respiratoire aiguë (détresse respiratoire aiguë)"
    ]
   },
-  "Septembre 2024#20": {
+  "Exceptionnelle Octobre 2024#20": {
    "c": [
     "Insuffisance respiratoire aiguë (détresse respiratoire aiguë)"
    ]
   },
-  "Septembre 2024#21": {
+  "Exceptionnelle Octobre 2024#21": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Septembre 2024#22": {
+  "Exceptionnelle Octobre 2024#22": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Septembre 2024#23": {
+  "Exceptionnelle Octobre 2024#23": {
    "c": [
     "Choc septique"
    ]
   },
-  "Septembre 2024#24": {
+  "Exceptionnelle Octobre 2024#24": {
    "c": [
     "Choc anaphylactique"
    ]
   },
-  "Septembre 2024#25": {
+  "Exceptionnelle Octobre 2024#25": {
    "c": [
     "Choc cardiogénique"
    ]
   },
-  "Septembre 2024#26": {
+  "Exceptionnelle Octobre 2024#26": {
    "c": [
     "Les troubles acido-basiques"
    ]
   },
-  "Septembre 2024#27": {
+  "Exceptionnelle Octobre 2024#27": {
    "c": [
     "Les troubles acido-basiques"
    ]
   },
-  "Septembre 2024#28": {
+  "Exceptionnelle Octobre 2024#28": {
    "c": [
     "PEC d'un patient en état de mort encéphalique"
    ]
   },
-  "Septembre 2024#29": {
+  "Exceptionnelle Octobre 2024#29": {
    "c": [
     "PEC d'un patient en état de mort encéphalique"
    ]
   },
-  "Septembre 2024#30": {
+  "Exceptionnelle Octobre 2024#30": {
    "c": [
     "Traumatismes crâniens graves (phase précoce)"
    ]
   },
-  "Septembre 2024#31": {
+  "Exceptionnelle Octobre 2024#31": {
    "c": [
     "Traumatismes crâniens graves (phase précoce)"
    ]
   },
-  "Septembre 2024#32": {
+  "Exceptionnelle Octobre 2024#32": {
    "c": [
     "Troubles hydroélectrolytiques"
    ]
   },
-  "Septembre 2024#33": {
+  "Exceptionnelle Octobre 2024#33": {
    "c": [
     "Troubles hydroélectrolytiques"
    ]
   },
-  "Septembre 2024#34": {
+  "Exceptionnelle Octobre 2024#34": {
    "c": [
     "Dysnatrémies"
    ]
   },
-  "Septembre 2024#35": {
+  "Exceptionnelle Octobre 2024#35": {
    "c": [
     "Dyskaliémies"
    ]
   },
-  "Septembre 2024#36": {
+  "Exceptionnelle Octobre 2024#36": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Septembre 2024#36-40"
   },
-  "Septembre 2024#37": {
+  "Exceptionnelle Octobre 2024#37": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Septembre 2024#36-40"
   },
-  "Septembre 2024#38": {
+  "Exceptionnelle Octobre 2024#38": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Septembre 2024#36-40"
   },
-  "Septembre 2024#39": {
+  "Exceptionnelle Octobre 2024#39": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Septembre 2024#36-40"
   },
-  "Septembre 2024#40": {
+  "Exceptionnelle Octobre 2024#40": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Septembre 2024#36-40"
   },
-  "Septembre 2024#41": {
+  "Exceptionnelle Octobre 2024#41": {
    "c": [
     "Soins palliatifs"
    ],
@@ -1353,7 +1353,7 @@
    ],
    "why": "Définition générale des soins palliatifs: no dedicated cours"
   },
-  "Septembre 2024#42": {
+  "Exceptionnelle Octobre 2024#42": {
    "c": [
     "Soins palliatifs"
    ],
@@ -1362,7 +1362,7 @@
    ],
    "why": "Organisation des unités de SP au Maroc: no dedicated cours"
   },
-  "Septembre 2024#43": {
+  "Exceptionnelle Octobre 2024#43": {
    "c": [
     "Soins palliatifs"
    ],
@@ -1371,44 +1371,44 @@
    ],
    "why": "Objectifs généraux des SP: no dedicated cours"
   },
-  "Septembre 2024#44": {
+  "Exceptionnelle Octobre 2024#44": {
    "c": [
     "Communication, soutien psychologique et éthique en soins palliatifs"
    ]
   },
-  "Septembre 2024#45": {
+  "Exceptionnelle Octobre 2024#45": {
    "c": [
     "Communication, soutien psychologique et éthique en soins palliatifs"
    ]
   },
-  "Septembre 2024#46": {
+  "Exceptionnelle Octobre 2024#46": {
    "c": [
     "Alimentation et hydratation en soins palliatifs"
    ],
    "conf": "low",
    "why": "Évaluation nutritionnelle/hydratation vs démarche symptomatique générale"
   },
-  "Septembre 2024#47": {
+  "Exceptionnelle Octobre 2024#47": {
    "c": [
     "Alimentation et hydratation en soins palliatifs"
    ]
   },
-  "Septembre 2024#48": {
+  "Exceptionnelle Octobre 2024#48": {
    "c": [
     "Douleur : physiopathologie et évaluation"
    ]
   },
-  "Septembre 2024#49": {
+  "Exceptionnelle Octobre 2024#49": {
    "c": [
     "Prise en charge de la douleur aiguë"
    ]
   },
-  "Septembre 2024#50": {
+  "Exceptionnelle Octobre 2024#50": {
    "c": [
     "Douleur : physiopathologie et évaluation"
    ]
   },
-  "Octobre 2024#1": {
+  "Novembre 2024#1": {
    "c": [
     "Envenimation par morsure de serpent"
    ],
@@ -1417,17 +1417,17 @@
    ],
    "why": "Morsure de cobra = envenimation ophidienne, not intoxication"
   },
-  "Octobre 2024#2": {
+  "Novembre 2024#2": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Octobre 2024#3": {
+  "Novembre 2024#3": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Octobre 2024#4": {
+  "Novembre 2024#4": {
    "c": [
     "Envenimation par piqûre de scorpion"
    ],
@@ -1436,147 +1436,147 @@
    ],
    "why": "Piqûre de scorpion classe III = envenimation scorpionique"
   },
-  "Octobre 2024#5": {
+  "Novembre 2024#5": {
    "c": [
     "Brûlés graves : prise en charge"
    ]
   },
-  "Octobre 2024#6": {
+  "Novembre 2024#6": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Octobre 2024#7": {
+  "Novembre 2024#7": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Octobre 2024#8": {
+  "Novembre 2024#8": {
    "c": [
     "SDRA"
    ]
   },
-  "Octobre 2024#9": {
+  "Novembre 2024#9": {
    "c": [
     "Insuffisance respiratoire aiguë (détresse respiratoire aiguë)"
    ]
   },
-  "Octobre 2024#10": {
+  "Novembre 2024#10": {
    "c": [
     "Insuffisance respiratoire aiguë (détresse respiratoire aiguë)"
    ]
   },
-  "Octobre 2024#11": {
+  "Novembre 2024#11": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Octobre 2024#12": {
+  "Novembre 2024#12": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Octobre 2024#13": {
+  "Novembre 2024#13": {
    "c": [
     "Choc septique"
    ]
   },
-  "Octobre 2024#14": {
+  "Novembre 2024#14": {
    "c": [
     "Choc anaphylactique"
    ]
   },
-  "Octobre 2024#15": {
+  "Novembre 2024#15": {
    "c": [
     "Choc cardiogénique"
    ]
   },
-  "Octobre 2024#16": {
+  "Novembre 2024#16": {
    "c": [
     "Les troubles acido-basiques"
    ]
   },
-  "Octobre 2024#17": {
+  "Novembre 2024#17": {
    "c": [
     "Les troubles acido-basiques"
    ]
   },
-  "Octobre 2024#18": {
+  "Novembre 2024#18": {
    "c": [
     "PEC d'un patient en état de mort encéphalique"
    ]
   },
-  "Octobre 2024#19": {
+  "Novembre 2024#19": {
    "c": [
     "PEC d'un patient en état de mort encéphalique"
    ]
   },
-  "Octobre 2024#20": {
+  "Novembre 2024#20": {
    "c": [
     "Traumatismes crâniens graves (phase précoce)"
    ]
   },
-  "Octobre 2024#21": {
+  "Novembre 2024#21": {
    "c": [
     "Traumatismes crâniens graves (phase précoce)"
    ]
   },
-  "Octobre 2024#22": {
+  "Novembre 2024#22": {
    "c": [
     "Troubles hydroélectrolytiques"
    ]
   },
-  "Octobre 2024#23": {
+  "Novembre 2024#23": {
    "c": [
     "Troubles hydroélectrolytiques"
    ]
   },
-  "Octobre 2024#24": {
+  "Novembre 2024#24": {
    "c": [
     "Dysnatrémies"
    ]
   },
-  "Octobre 2024#25": {
+  "Novembre 2024#25": {
    "c": [
     "Dyskaliémies"
    ]
   },
-  "Octobre 2024#26": {
+  "Novembre 2024#26": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Octobre 2024#26-30"
   },
-  "Octobre 2024#27": {
+  "Novembre 2024#27": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Octobre 2024#26-30"
   },
-  "Octobre 2024#28": {
+  "Novembre 2024#28": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Octobre 2024#26-30"
   },
-  "Octobre 2024#29": {
+  "Novembre 2024#29": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Octobre 2024#26-30"
   },
-  "Octobre 2024#30": {
+  "Novembre 2024#30": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Octobre 2024#26-30"
   },
-  "Octobre 2024#31": {
+  "Novembre 2024#31": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Octobre 2024#32": {
+  "Novembre 2024#32": {
    "c": [
     "Chirurgie plastique"
    ],
@@ -1585,47 +1585,47 @@
    ],
    "why": "Greffe de peau totale: no dedicated cours"
   },
-  "Octobre 2024#33": {
+  "Novembre 2024#33": {
    "c": [
     "Les pansements"
    ]
   },
-  "Octobre 2024#34": {
+  "Novembre 2024#34": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Octobre 2024#35": {
+  "Novembre 2024#35": {
    "c": [
     "Les pansements"
    ]
   },
-  "Octobre 2024#36": {
+  "Novembre 2024#36": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Octobre 2024#37": {
+  "Novembre 2024#37": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Octobre 2024#38": {
+  "Novembre 2024#38": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Octobre 2024#39": {
+  "Novembre 2024#39": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Octobre 2024#40": {
+  "Novembre 2024#40": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Octobre 2024#41": {
+  "Novembre 2024#41": {
    "c": [
     "Soins palliatifs"
    ],
@@ -1634,7 +1634,7 @@
    ],
    "why": "Définition générale des soins palliatifs: no dedicated cours"
   },
-  "Octobre 2024#42": {
+  "Novembre 2024#42": {
    "c": [
     "Soins palliatifs"
    ],
@@ -1643,7 +1643,7 @@
    ],
    "why": "Organisation des unités de SP au Maroc: no dedicated cours"
   },
-  "Octobre 2024#43": {
+  "Novembre 2024#43": {
    "c": [
     "Soins palliatifs"
    ],
@@ -1652,39 +1652,39 @@
    ],
    "why": "Objectifs généraux des SP: no dedicated cours"
   },
-  "Octobre 2024#44": {
+  "Novembre 2024#44": {
    "c": [
     "Communication, soutien psychologique et éthique en soins palliatifs"
    ]
   },
-  "Octobre 2024#45": {
+  "Novembre 2024#45": {
    "c": [
     "Communication, soutien psychologique et éthique en soins palliatifs"
    ]
   },
-  "Octobre 2024#46": {
+  "Novembre 2024#46": {
    "c": [
     "Alimentation et hydratation en soins palliatifs"
    ],
    "conf": "low",
    "why": "Évaluation nutritionnelle/hydratation vs démarche symptomatique générale"
   },
-  "Octobre 2024#47": {
+  "Novembre 2024#47": {
    "c": [
     "Alimentation et hydratation en soins palliatifs"
    ]
   },
-  "Octobre 2024#48": {
+  "Novembre 2024#48": {
    "c": [
     "Douleur : physiopathologie et évaluation"
    ]
   },
-  "Octobre 2024#49": {
+  "Novembre 2024#49": {
    "c": [
     "Prise en charge de la douleur aiguë"
    ]
   },
-  "Octobre 2024#50": {
+  "Novembre 2024#50": {
    "c": [
     "Douleur : physiopathologie et évaluation"
    ]
@@ -1976,55 +1976,55 @@
     "Douleur : physiopathologie et évaluation"
    ]
   },
-  "Juin 2023#1": {
+  "Rattrapage 2023#1": {
    "c": [
     "Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)"
    ],
    "case": "Juin 2023#1-4"
   },
-  "Juin 2023#2": {
+  "Rattrapage 2023#2": {
    "c": [
     "Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)"
    ],
    "case": "Juin 2023#1-4"
   },
-  "Juin 2023#3": {
+  "Rattrapage 2023#3": {
    "c": [
     "Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)"
    ],
    "case": "Juin 2023#1-4"
   },
-  "Juin 2023#4": {
+  "Rattrapage 2023#4": {
    "c": [
     "Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)"
    ],
    "case": "Juin 2023#1-4"
   },
-  "Juin 2023#5": {
+  "Rattrapage 2023#5": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Juin 2023#5-8"
   },
-  "Juin 2023#6": {
+  "Rattrapage 2023#6": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Juin 2023#5-8"
   },
-  "Juin 2023#7": {
+  "Rattrapage 2023#7": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Juin 2023#5-8"
   },
-  "Juin 2023#8": {
+  "Rattrapage 2023#8": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Juin 2023#5-8"
   },
-  "Juin 2023#9": {
+  "Rattrapage 2023#9": {
    "c": [
     "Envenimation par morsure de serpent"
    ],
@@ -2034,7 +2034,7 @@
    ],
    "why": "Snakebite envenomation, not intoxication"
   },
-  "Juin 2023#10": {
+  "Rattrapage 2023#10": {
    "c": [
     "Envenimation par morsure de serpent"
    ],
@@ -2044,22 +2044,22 @@
    ],
    "why": "Snakebite envenomation, not intoxication"
   },
-  "Juin 2023#11": {
+  "Rattrapage 2023#11": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Juin 2023#12": {
+  "Rattrapage 2023#12": {
    "c": [
     "Les troubles acido-basiques"
    ]
   },
-  "Juin 2023#13": {
+  "Rattrapage 2023#13": {
    "c": [
     "Les troubles acido-basiques"
    ]
   },
-  "Juin 2023#14": {
+  "Rattrapage 2023#14": {
    "c": [
     "Envenimation par piqûre de scorpion"
    ],
@@ -2068,166 +2068,166 @@
    ],
    "why": "Scorpion sting envenomation, not intoxication"
   },
-  "Juin 2023#15": {
+  "Rattrapage 2023#15": {
    "c": [
     "Brûlés graves : prise en charge"
    ]
   },
-  "Juin 2023#16": {
+  "Rattrapage 2023#16": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Juin 2023#17": {
+  "Rattrapage 2023#17": {
    "c": [
     "Les infections associées aux soins"
    ]
   },
-  "Juin 2023#18": {
+  "Rattrapage 2023#18": {
    "c": [
     "Dyskaliémies"
    ]
   },
-  "Juin 2023#19": {
+  "Rattrapage 2023#19": {
    "c": [
     "Les infections associées aux soins"
    ]
   },
-  "Juin 2023#20": {
+  "Rattrapage 2023#20": {
    "c": [
     "Troubles hydroélectrolytiques"
    ]
   },
-  "Juin 2023#21": {
+  "Rattrapage 2023#21": {
    "c": [
     "Traumatismes crâniens graves (phase précoce)"
    ]
   },
-  "Juin 2023#22": {
+  "Rattrapage 2023#22": {
    "c": [
     "Traumatismes crâniens graves (phase précoce)"
    ]
   },
-  "Juin 2023#23": {
+  "Rattrapage 2023#23": {
    "c": [
     "Choc septique"
    ]
   },
-  "Juin 2023#24": {
+  "Rattrapage 2023#24": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Juin 2023#25": {
+  "Rattrapage 2023#25": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Juin 2023#26": {
+  "Rattrapage 2023#26": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Juin 2023#27": {
+  "Rattrapage 2023#27": {
    "c": [
     "SDRA"
    ]
   },
-  "Juin 2023#28": {
+  "Rattrapage 2023#28": {
    "c": [
     "Choc anaphylactique"
    ]
   },
-  "Juin 2023#29": {
+  "Rattrapage 2023#29": {
    "c": [
     "Choc cardiogénique"
    ]
   },
-  "Juin 2023#30": {
+  "Rattrapage 2023#30": {
    "c": [
     "Choc cardiogénique"
    ]
   },
-  "Juin 2023#31": {
+  "Rattrapage 2023#31": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2023#32": {
+  "Rattrapage 2023#32": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2023#33": {
+  "Rattrapage 2023#33": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Juin 2023#34": {
+  "Rattrapage 2023#34": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Juin 2023#35": {
+  "Rattrapage 2023#35": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2023#36": {
+  "Rattrapage 2023#36": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2023#37": {
+  "Rattrapage 2023#37": {
    "c": [
     "Les pansements"
    ]
   },
-  "Juin 2023#38": {
+  "Rattrapage 2023#38": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Juin 2023#39": {
+  "Rattrapage 2023#39": {
    "c": [
     "Les pansements"
    ]
   },
-  "Juin 2023#40": {
+  "Rattrapage 2023#40": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2023#41": {
+  "Rattrapage 2023#41": {
    "c": [
     "Douleur : physiopathologie et évaluation"
    ]
   },
-  "Juin 2023#42": {
+  "Rattrapage 2023#42": {
    "c": [
     "Prise en charge de la douleur aiguë"
    ]
   },
-  "Juin 2023#43": {
+  "Rattrapage 2023#43": {
    "c": [
     "Communication, soutien psychologique et éthique en soins palliatifs"
    ],
    "conf": "low",
    "why": "Patient right to refuse, prior evaluation: general/ethics"
   },
-  "Juin 2023#44": {
+  "Rattrapage 2023#44": {
    "c": [
     "Alimentation et hydratation en soins palliatifs"
    ]
   },
-  "Juin 2023#45": {
+  "Rattrapage 2023#45": {
    "c": [
     "PEC des symptômes et complications en soins palliatifs"
    ],
    "conf": "low",
    "why": "Mixes pain, symptoms and nutrition assessment"
   },
-  "Juin 2023#46": {
+  "Rattrapage 2023#46": {
    "c": [
     "Soins palliatifs"
    ],
@@ -2236,7 +2236,7 @@
    ],
    "why": "OMS definition of palliative approach: no généralités cours"
   },
-  "Juin 2023#47": {
+  "Rattrapage 2023#47": {
    "c": [
     "Soins palliatifs"
    ],
@@ -2245,7 +2245,7 @@
    ],
    "why": "OMS obstacles to palliative care: no généralités cours"
   },
-  "Juin 2023#48": {
+  "Rattrapage 2023#48": {
    "c": [
     "Soins palliatifs"
    ],
@@ -2254,12 +2254,12 @@
    ],
    "why": "Objectives of palliative care: no généralités cours"
   },
-  "Juin 2023#49": {
+  "Rattrapage 2023#49": {
    "c": [
     "Communication, soutien psychologique et éthique en soins palliatifs"
    ]
   },
-  "Juin 2023#50": {
+  "Rattrapage 2023#50": {
    "c": [
     "Communication, soutien psychologique et éthique en soins palliatifs"
    ]
@@ -3118,52 +3118,52 @@
     "Alimentation et hydratation en soins palliatifs"
    ]
   },
-  "Janvier 2020#1": {
+  "Février 2020#1": {
    "c": [
     "Choc septique"
    ]
   },
-  "Janvier 2020#2": {
+  "Février 2020#2": {
    "c": [
     "États de choc : généralités"
    ]
   },
-  "Janvier 2020#3": {
+  "Février 2020#3": {
    "c": [
     "États de choc : généralités"
    ]
   },
-  "Janvier 2020#4": {
+  "Février 2020#4": {
    "c": [
     "Choc cardiogénique"
    ]
   },
-  "Janvier 2020#5": {
+  "Février 2020#5": {
    "c": [
     "Choc cardiogénique"
    ]
   },
-  "Janvier 2020#6": {
+  "Février 2020#6": {
    "c": [
     "Les infections associées aux soins"
    ]
   },
-  "Janvier 2020#7": {
+  "Février 2020#7": {
    "c": [
     "Les infections associées aux soins"
    ]
   },
-  "Janvier 2020#8": {
+  "Février 2020#8": {
    "c": [
     "Les infections associées aux soins"
    ]
   },
-  "Janvier 2020#9": {
+  "Février 2020#9": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Janvier 2020#10": {
+  "Février 2020#10": {
    "c": [
     "Envenimation par morsure de serpent"
    ],
@@ -3172,7 +3172,7 @@
    ],
    "why": "Viper bite, not intoxication"
   },
-  "Janvier 2020#11": {
+  "Février 2020#11": {
    "c": [
     "Envenimation par piqûre de scorpion"
    ],
@@ -3181,106 +3181,106 @@
    ],
    "why": "Scorpion sting, not intoxication"
   },
-  "Janvier 2020#12": {
+  "Février 2020#12": {
    "c": [
     "Brûlés graves : prise en charge"
    ]
   },
-  "Janvier 2020#13": {
+  "Février 2020#13": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Janvier 2020#14": {
+  "Février 2020#14": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Janvier 2020#15": {
+  "Février 2020#15": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Janvier 2020#16": {
+  "Février 2020#16": {
    "c": [
     "Arrêt cardiaque (ACR)"
    ],
    "case": "Janvier 2020#16-18"
   },
-  "Janvier 2020#17": {
+  "Février 2020#17": {
    "c": [
     "Arrêt cardiaque (ACR)"
    ],
    "case": "Janvier 2020#16-18"
   },
-  "Janvier 2020#18": {
+  "Février 2020#18": {
    "c": [
     "Arrêt cardiaque (ACR)"
    ],
    "case": "Janvier 2020#16-18"
   },
-  "Janvier 2020#19": {
+  "Février 2020#19": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Janvier 2020#19-21"
   },
-  "Janvier 2020#20": {
+  "Février 2020#20": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Janvier 2020#19-21"
   },
-  "Janvier 2020#21": {
+  "Février 2020#21": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Janvier 2020#19-21"
   },
-  "Janvier 2020#22": {
+  "Février 2020#22": {
    "c": [
     "Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)"
    ],
    "case": "Janvier 2020#22-23"
   },
-  "Janvier 2020#23": {
+  "Février 2020#23": {
    "c": [
     "Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)"
    ],
    "case": "Janvier 2020#22-23"
   },
-  "Janvier 2020#24": {
+  "Février 2020#24": {
    "c": [
     "PEC d'un patient en état de mort encéphalique"
    ]
   },
-  "Janvier 2020#25": {
+  "Février 2020#25": {
    "c": [
     "PEC d'un patient en état de mort encéphalique"
    ]
   },
-  "Janvier 2020#26": {
+  "Février 2020#26": {
    "c": [
     "PEC d'un patient en état de mort encéphalique"
    ]
   },
-  "Janvier 2020#27": {
+  "Février 2020#27": {
    "c": [
     "PEC d'un patient en état de mort encéphalique"
    ]
   },
-  "Janvier 2020#28": {
+  "Février 2020#28": {
    "c": [
     "Traumatismes crâniens graves (phase précoce)"
    ]
   },
-  "Janvier 2020#29": {
+  "Février 2020#29": {
    "c": [
     "Insuffisance respiratoire aiguë (détresse respiratoire aiguë)"
    ],
    "case": "Janvier 2020#29-32"
   },
-  "Janvier 2020#30": {
+  "Février 2020#30": {
    "c": [
     "Insuffisance respiratoire aiguë (détresse respiratoire aiguë)"
    ],
@@ -3290,7 +3290,7 @@
    ],
    "why": "IRA hypoxémique physiopathology in OAP case, not milieu intérieur"
   },
-  "Janvier 2020#31": {
+  "Février 2020#31": {
    "c": [
     "Insuffisance respiratoire aiguë (détresse respiratoire aiguë)"
    ],
@@ -3300,7 +3300,7 @@
    ],
    "why": "OAP treatment (O2, VNI, diurétiques), not milieu intérieur"
   },
-  "Janvier 2020#32": {
+  "Février 2020#32": {
    "c": [
     "Dysnatrémies"
    ],
@@ -3310,52 +3310,52 @@
    ],
    "why": "Hyponatrémie hypo-osmotique typing in OAP case"
   },
-  "Janvier 2020#33": {
+  "Février 2020#33": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Janvier 2020#34": {
+  "Février 2020#34": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Janvier 2020#35": {
+  "Février 2020#35": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Janvier 2020#36": {
+  "Février 2020#36": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Janvier 2020#37": {
+  "Février 2020#37": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Janvier 2020#38": {
+  "Février 2020#38": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Janvier 2020#39": {
+  "Février 2020#39": {
    "c": [
     "Les pansements"
    ]
   },
-  "Janvier 2020#40": {
+  "Février 2020#40": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Janvier 2020#41": {
+  "Février 2020#41": {
    "c": [
     "Les pansements"
    ]
   },
-  "Janvier 2020#42": {
+  "Février 2020#42": {
    "c": [
     "Chirurgie plastique"
    ],
@@ -3364,22 +3364,22 @@
    ],
    "why": "Greffe de peau mince: no matching cours"
   },
-  "Janvier 2020#43": {
+  "Février 2020#43": {
    "c": [
     "Alimentation et hydratation en soins palliatifs"
    ]
   },
-  "Janvier 2020#44": {
+  "Février 2020#44": {
    "c": [
     "Prise en charge de la douleur aiguë"
    ]
   },
-  "Janvier 2020#45": {
+  "Février 2020#45": {
    "c": [
     "Prise en charge de la douleur aiguë"
    ]
   },
-  "Janvier 2020#46": {
+  "Février 2020#46": {
    "c": [
     "Soins palliatifs"
    ],
@@ -3388,7 +3388,7 @@
    ],
    "why": "OMS characteristics of palliative care: no specific cours"
   },
-  "Janvier 2020#47": {
+  "Février 2020#47": {
    "c": [
     "Soins palliatifs"
    ],
@@ -3397,7 +3397,7 @@
    ],
    "why": "OMS obstacles to palliative care: no specific cours"
   },
-  "Janvier 2020#48": {
+  "Février 2020#48": {
    "c": [
     "Soins palliatifs",
     "Communication, soutien psychologique et éthique en soins palliatifs"
@@ -3408,62 +3408,62 @@
     "harmonized"
    ]
   },
-  "Janvier 2020#49": {
+  "Février 2020#49": {
    "c": [
     "Communication, soutien psychologique et éthique en soins palliatifs"
    ]
   },
-  "Janvier 2020#50": {
+  "Février 2020#50": {
    "c": [
     "Communication, soutien psychologique et éthique en soins palliatifs"
    ]
   },
-  "Juin 2020#1": {
+  "Septembre 2020#1": {
    "c": [
     "États de choc : généralités"
    ]
   },
-  "Juin 2020#2": {
+  "Septembre 2020#2": {
    "c": [
     "Choc cardiogénique"
    ]
   },
-  "Juin 2020#3": {
+  "Septembre 2020#3": {
    "c": [
     "Choc hypovolémique"
    ]
   },
-  "Juin 2020#4": {
+  "Septembre 2020#4": {
    "c": [
     "Choc septique"
    ]
   },
-  "Juin 2020#5": {
+  "Septembre 2020#5": {
    "c": [
     "Choc anaphylactique"
    ]
   },
-  "Juin 2020#6": {
+  "Septembre 2020#6": {
    "c": [
     "Choc septique"
    ]
   },
-  "Juin 2020#7": {
+  "Septembre 2020#7": {
    "c": [
     "Choc septique"
    ]
   },
-  "Juin 2020#8": {
+  "Septembre 2020#8": {
    "c": [
     "SDRA"
    ]
   },
-  "Juin 2020#9": {
+  "Septembre 2020#9": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Juin 2020#10": {
+  "Septembre 2020#10": {
    "c": [
     "Envenimation par morsure de serpent"
    ],
@@ -3472,12 +3472,12 @@
    ],
    "why": "Morsure de vipère = envenimation, not intoxication"
   },
-  "Juin 2020#11": {
+  "Septembre 2020#11": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Juin 2020#12": {
+  "Septembre 2020#12": {
    "c": [
     "Envenimation par piqûre de scorpion"
    ],
@@ -3486,94 +3486,94 @@
    ],
    "why": "Piqûre de scorpion = envenimation, not intoxication"
   },
-  "Juin 2020#13": {
+  "Septembre 2020#13": {
    "c": [
     "Brûlés graves : prise en charge"
    ]
   },
-  "Juin 2020#14": {
+  "Septembre 2020#14": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Juin 2020#15": {
+  "Septembre 2020#15": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Juin 2020#16": {
+  "Septembre 2020#16": {
    "c": [
     "Arrêt cardiaque (ACR)"
    ],
    "case": "Juin 2020#16-19"
   },
-  "Juin 2020#17": {
+  "Septembre 2020#17": {
    "c": [
     "Arrêt cardiaque (ACR)"
    ],
    "case": "Juin 2020#16-19"
   },
-  "Juin 2020#18": {
+  "Septembre 2020#18": {
    "c": [
     "Arrêt cardiaque (ACR)"
    ],
    "case": "Juin 2020#16-19"
   },
-  "Juin 2020#19": {
+  "Septembre 2020#19": {
    "c": [
     "Arrêt cardiaque (ACR)"
    ],
    "case": "Juin 2020#16-19"
   },
-  "Juin 2020#20": {
+  "Septembre 2020#20": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Juin 2020#20-22"
   },
-  "Juin 2020#21": {
+  "Septembre 2020#21": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Juin 2020#20-22"
   },
-  "Juin 2020#22": {
+  "Septembre 2020#22": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Juin 2020#20-22"
   },
-  "Juin 2020#23": {
+  "Septembre 2020#23": {
    "c": [
     "Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)"
    ],
    "case": "Juin 2020#23-24"
   },
-  "Juin 2020#24": {
+  "Septembre 2020#24": {
    "c": [
     "Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)"
    ],
    "case": "Juin 2020#23-24"
   },
-  "Juin 2020#25": {
+  "Septembre 2020#25": {
    "c": [
     "Insuffisance respiratoire aiguë (détresse respiratoire aiguë)"
    ],
    "case": "Juin 2020#25-28"
   },
-  "Juin 2020#26": {
+  "Septembre 2020#26": {
    "c": [
     "Insuffisance respiratoire aiguë (détresse respiratoire aiguë)"
    ],
    "case": "Juin 2020#25-28"
   },
-  "Juin 2020#27": {
+  "Septembre 2020#27": {
    "c": [
     "Insuffisance respiratoire aiguë (détresse respiratoire aiguë)"
    ],
    "case": "Juin 2020#25-28"
   },
-  "Juin 2020#28": {
+  "Septembre 2020#28": {
    "c": [
     "Dyskaliémies"
    ],
@@ -3583,62 +3583,62 @@
    ],
    "why": "Hypokaliémie par transfert sous B2-mimétiques"
   },
-  "Juin 2020#29": {
+  "Septembre 2020#29": {
    "c": [
     "PEC d'un patient en état de mort encéphalique"
    ]
   },
-  "Juin 2020#30": {
+  "Septembre 2020#30": {
    "c": [
     "PEC d'un patient en état de mort encéphalique"
    ]
   },
-  "Juin 2020#31": {
+  "Septembre 2020#31": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2020#32": {
+  "Septembre 2020#32": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2020#33": {
+  "Septembre 2020#33": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Juin 2020#34": {
+  "Septembre 2020#34": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Juin 2020#35": {
+  "Septembre 2020#35": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2020#36": {
+  "Septembre 2020#36": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2020#37": {
+  "Septembre 2020#37": {
    "c": [
     "Les pansements"
    ]
   },
-  "Juin 2020#38": {
+  "Septembre 2020#38": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2020#39": {
+  "Septembre 2020#39": {
    "c": [
     "Les pansements"
    ]
   },
-  "Juin 2020#40": {
+  "Septembre 2020#40": {
    "c": [
     "Chirurgie plastique"
    ],
@@ -3647,39 +3647,39 @@
    ],
    "why": "Greffe de peau totale: no dedicated cours"
   },
-  "Juin 2020#41": {
+  "Septembre 2020#41": {
    "c": [
     "Alimentation et hydratation en soins palliatifs"
    ]
   },
-  "Juin 2020#42": {
+  "Septembre 2020#42": {
    "c": [
     "Alimentation et hydratation en soins palliatifs"
    ]
   },
-  "Juin 2020#43": {
+  "Septembre 2020#43": {
    "c": [
     "Alimentation et hydratation en soins palliatifs"
    ]
   },
-  "Juin 2020#44": {
+  "Septembre 2020#44": {
    "c": [
     "Prise en charge de la douleur aiguë"
    ]
   },
-  "Juin 2020#45": {
+  "Septembre 2020#45": {
    "c": [
     "Prise en charge de la douleur aiguë"
    ]
   },
-  "Juin 2020#46": {
+  "Septembre 2020#46": {
    "c": [
     "Communication, soutien psychologique et éthique en soins palliatifs"
    ],
    "conf": "low",
    "why": "General principles of palliative care; ethics closest"
   },
-  "Juin 2020#47": {
+  "Septembre 2020#47": {
    "c": [
     "Soins palliatifs"
    ],
@@ -3688,7 +3688,7 @@
    ],
    "why": "OMS obstacles to palliative care development: no specific cours"
   },
-  "Juin 2020#48": {
+  "Septembre 2020#48": {
    "c": [
     "Soins palliatifs"
    ],
@@ -3697,79 +3697,79 @@
    ],
    "why": "Organisation of mobile palliative team: no specific cours"
   },
-  "Juin 2020#49": {
+  "Septembre 2020#49": {
    "c": [
     "Communication, soutien psychologique et éthique en soins palliatifs"
    ]
   },
-  "Juin 2020#50": {
+  "Septembre 2020#50": {
    "c": [
     "Communication, soutien psychologique et éthique en soins palliatifs"
    ]
   },
-  "Janvier 2019#1": {
+  "Mai 2018#1": {
    "c": [
     "États de choc : généralités"
    ]
   },
-  "Janvier 2019#2": {
+  "Mai 2018#2": {
    "c": [
     "États de choc : généralités"
    ]
   },
-  "Janvier 2019#3": {
+  "Mai 2018#3": {
    "c": [
     "États de choc : généralités"
    ]
   },
-  "Janvier 2019#4": {
+  "Mai 2018#4": {
    "c": [
     "Choc hypovolémique"
    ]
   },
-  "Janvier 2019#5": {
+  "Mai 2018#5": {
    "c": [
     "Choc cardiogénique"
    ]
   },
-  "Janvier 2019#6": {
+  "Mai 2018#6": {
    "c": [
     "Choc septique"
    ]
   },
-  "Janvier 2019#7": {
+  "Mai 2018#7": {
    "c": [
     "Traumatismes crâniens graves (phase précoce)"
    ]
   },
-  "Janvier 2019#8": {
+  "Mai 2018#8": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Janvier 2019#9": {
+  "Mai 2018#9": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Janvier 2019#10": {
+  "Mai 2018#10": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Janvier 2019#11": {
+  "Mai 2018#11": {
    "c": [
     "Prise en charge du coma"
    ],
    "case": "Janvier 2019#11-14"
   },
-  "Janvier 2019#12": {
+  "Mai 2018#12": {
    "c": [
     "Prise en charge du coma"
    ],
    "case": "Janvier 2019#11-14"
   },
-  "Janvier 2019#13": {
+  "Mai 2018#13": {
    "c": [
     "Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)"
    ],
@@ -3779,7 +3779,7 @@
    ],
    "why": "Coma case resolves as acidocétose; treatment of DKA"
   },
-  "Janvier 2019#14": {
+  "Mai 2018#14": {
    "c": [
     "Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)"
    ],
@@ -3789,25 +3789,25 @@
    ],
    "why": "Orientation of DKA patient"
   },
-  "Janvier 2019#15": {
+  "Mai 2018#15": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Janvier 2019#15-17"
   },
-  "Janvier 2019#16": {
+  "Mai 2018#16": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Janvier 2019#15-17"
   },
-  "Janvier 2019#17": {
+  "Mai 2018#17": {
    "c": [
     "Prise en charge d'un traumatisme grave"
    ],
    "case": "Janvier 2019#15-17"
   },
-  "Janvier 2019#18": {
+  "Mai 2018#18": {
    "c": [
     "Prise en charge de la douleur aiguë"
    ],
@@ -3819,7 +3819,7 @@
    "conf": "low",
    "why": "Analgésie obstétricale, not trauma"
   },
-  "Janvier 2019#19": {
+  "Mai 2018#19": {
    "c": [
     "Arrêt cardiaque (ACR)"
    ],
@@ -3828,7 +3828,7 @@
     "case_override"
    ]
   },
-  "Janvier 2019#20": {
+  "Mai 2018#20": {
    "c": [
     "Arrêt cardiaque (ACR)"
    ],
@@ -3837,7 +3837,7 @@
     "case_override"
    ]
   },
-  "Janvier 2019#21": {
+  "Mai 2018#21": {
    "c": [
     "Envenimation par piqûre de scorpion"
    ],
@@ -3847,7 +3847,7 @@
    ],
    "why": "Piqûre de scorpion = envenimation, not intoxication"
   },
-  "Janvier 2019#22": {
+  "Mai 2018#22": {
    "c": [
     "Envenimation par piqûre de scorpion"
    ],
@@ -3857,7 +3857,7 @@
    ],
    "why": "OAP cardiogénique complicating scorpion envenomation"
   },
-  "Janvier 2019#23": {
+  "Mai 2018#23": {
    "c": [
     "Envenimation par morsure de serpent"
    ],
@@ -3866,111 +3866,111 @@
    ],
    "why": "Morsure de vipère = envenimation, not intoxication"
   },
-  "Janvier 2019#24": {
+  "Mai 2018#24": {
    "c": [
     "Brûlés graves : prise en charge"
    ]
   },
-  "Janvier 2019#25": {
+  "Mai 2018#25": {
    "c": [
     "Brûlés graves : prise en charge"
    ]
   },
-  "Janvier 2019#26": {
+  "Mai 2018#26": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Janvier 2019#27": {
+  "Mai 2018#27": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Janvier 2019#28": {
+  "Mai 2018#28": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Janvier 2019#29": {
+  "Mai 2018#29": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Janvier 2019#30": {
+  "Mai 2018#30": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Janvier 2019#31": {
+  "Mai 2018#31": {
    "c": [
     "SDRA"
    ],
    "case": "Janvier 2019#31-32"
   },
-  "Janvier 2019#32": {
+  "Mai 2018#32": {
    "c": [
     "SDRA"
    ],
    "case": "Janvier 2019#31-32"
   },
-  "Janvier 2019#33": {
+  "Mai 2018#33": {
    "c": [
     "Dysnatrémies"
    ],
    "case": "Janvier 2019#33-37"
   },
-  "Janvier 2019#34": {
+  "Mai 2018#34": {
    "c": [
     "Dysnatrémies"
    ],
    "case": "Janvier 2019#33-37"
   },
-  "Janvier 2019#35": {
+  "Mai 2018#35": {
    "c": [
     "Dysnatrémies"
    ],
    "case": "Janvier 2019#33-37"
   },
-  "Janvier 2019#36": {
+  "Mai 2018#36": {
    "c": [
     "Dysnatrémies"
    ],
    "case": "Janvier 2019#33-37"
   },
-  "Janvier 2019#37": {
+  "Mai 2018#37": {
    "c": [
     "Dysnatrémies"
    ],
    "case": "Janvier 2019#33-37"
   },
-  "Janvier 2019#38": {
+  "Mai 2018#38": {
    "c": [
     "Dyskaliémies"
    ]
   },
-  "Janvier 2019#39": {
-   "c": [
-    "Dyskaliémies"
-   ],
-   "case": "Janvier 2019#39-40"
-  },
-  "Janvier 2019#40": {
+  "Mai 2018#39": {
    "c": [
     "Dyskaliémies"
    ],
    "case": "Janvier 2019#39-40"
   },
-  "Janvier 2019#41": {
+  "Mai 2018#40": {
+   "c": [
+    "Dyskaliémies"
+   ],
+   "case": "Janvier 2019#39-40"
+  },
+  "Mai 2018#41": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Janvier 2019#42": {
+  "Mai 2018#42": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Janvier 2019#43": {
+  "Mai 2018#43": {
    "c": [
     "Chirurgie plastique"
    ],
@@ -3979,7 +3979,7 @@
    ],
    "why": "Greffe de peau totale: no dedicated cours"
   },
-  "Janvier 2019#44": {
+  "Mai 2018#44": {
    "c": [
     "Chirurgie plastique"
    ],
@@ -3988,137 +3988,137 @@
    ],
    "why": "Lambeau: no dedicated cours"
   },
-  "Janvier 2019#45": {
+  "Mai 2018#45": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Janvier 2019#46": {
+  "Mai 2018#46": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Janvier 2019#47": {
+  "Mai 2018#47": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Janvier 2019#48": {
+  "Mai 2018#48": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Janvier 2019#49": {
+  "Mai 2018#49": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Janvier 2019#50": {
+  "Mai 2018#50": {
    "c": [
     "Les pansements"
    ]
   },
-  "Juin 2019#1": {
+  "Rattrapage Juin 2019#1": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Juin 2019#2": {
+  "Rattrapage Juin 2019#2": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Juin 2019#3": {
+  "Rattrapage Juin 2019#3": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Juin 2019#4": {
+  "Rattrapage Juin 2019#4": {
    "c": [
     "Asthme aigu grave"
    ]
   },
-  "Juin 2019#5": {
+  "Rattrapage Juin 2019#5": {
    "c": [
     "Traumatismes crâniens graves (phase précoce)"
    ]
   },
-  "Juin 2019#6": {
+  "Rattrapage Juin 2019#6": {
    "c": [
     "Traumatismes crâniens graves (phase précoce)"
    ]
   },
-  "Juin 2019#7": {
+  "Rattrapage Juin 2019#7": {
    "c": [
     "Traumatismes crâniens graves (phase précoce)"
    ]
   },
-  "Juin 2019#8": {
+  "Rattrapage Juin 2019#8": {
    "c": [
     "Traumatismes crâniens graves (phase précoce)"
    ]
   },
-  "Juin 2019#9": {
+  "Rattrapage Juin 2019#9": {
    "c": [
     "Choc cardiogénique"
    ]
   },
-  "Juin 2019#10": {
+  "Rattrapage Juin 2019#10": {
    "c": [
     "Choc septique"
    ]
   },
-  "Juin 2019#11": {
+  "Rattrapage Juin 2019#11": {
    "c": [
     "Choc anaphylactique"
    ]
   },
-  "Juin 2019#12": {
+  "Rattrapage Juin 2019#12": {
    "c": [
     "Choc hypovolémique"
    ]
   },
-  "Juin 2019#13": {
+  "Rattrapage Juin 2019#13": {
    "c": [
     "États de choc : généralités"
    ]
   },
-  "Juin 2019#14": {
+  "Rattrapage Juin 2019#14": {
    "c": [
     "États de choc : généralités"
    ]
   },
-  "Juin 2019#15": {
+  "Rattrapage Juin 2019#15": {
    "c": [
     "États de choc : généralités"
    ]
   },
-  "Juin 2019#16": {
+  "Rattrapage Juin 2019#16": {
    "c": [
     "Choc cardiogénique"
    ]
   },
-  "Juin 2019#17": {
+  "Rattrapage Juin 2019#17": {
    "c": [
     "États de choc : généralités"
    ]
   },
-  "Juin 2019#18": {
+  "Rattrapage Juin 2019#18": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Juin 2019#19": {
+  "Rattrapage Juin 2019#19": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Juin 2019#20": {
+  "Rattrapage Juin 2019#20": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Juin 2019#21": {
+  "Rattrapage Juin 2019#21": {
    "c": [
     "Envenimation par morsure de serpent"
    ],
@@ -4127,7 +4127,7 @@
    ],
    "why": "Morsure de cobra = envenimation, not intoxication"
   },
-  "Juin 2019#22": {
+  "Rattrapage Juin 2019#22": {
    "c": [
     "Envenimation par piqûre de scorpion"
    ],
@@ -4136,149 +4136,149 @@
    ],
    "why": "Piqûre de scorpion = envenimation, not intoxication"
   },
-  "Juin 2019#23": {
+  "Rattrapage Juin 2019#23": {
    "c": [
     "Brûlés graves : prise en charge"
    ]
   },
-  "Juin 2019#24": {
+  "Rattrapage Juin 2019#24": {
    "c": [
     "Brûlés graves : prise en charge"
    ]
   },
-  "Juin 2019#25": {
+  "Rattrapage Juin 2019#25": {
    "c": [
     "Brûlés graves : prise en charge"
    ]
   },
-  "Juin 2019#26": {
+  "Rattrapage Juin 2019#26": {
    "c": [
     "Intoxications aiguës"
    ]
   },
-  "Juin 2019#27": {
+  "Rattrapage Juin 2019#27": {
    "c": [
     "SDRA"
    ],
    "case": "Juin 2019#27-30"
   },
-  "Juin 2019#28": {
+  "Rattrapage Juin 2019#28": {
    "c": [
     "SDRA"
    ],
    "case": "Juin 2019#27-30"
   },
-  "Juin 2019#29": {
+  "Rattrapage Juin 2019#29": {
    "c": [
     "SDRA"
    ],
    "case": "Juin 2019#27-30"
   },
-  "Juin 2019#30": {
+  "Rattrapage Juin 2019#30": {
    "c": [
     "SDRA"
    ],
    "case": "Juin 2019#27-30"
   },
-  "Juin 2019#31": {
+  "Rattrapage Juin 2019#31": {
    "c": [
     "Dysnatrémies"
    ],
    "case": "Juin 2019#31-33"
   },
-  "Juin 2019#32": {
+  "Rattrapage Juin 2019#32": {
    "c": [
     "Dysnatrémies"
    ],
    "case": "Juin 2019#31-33"
   },
-  "Juin 2019#33": {
+  "Rattrapage Juin 2019#33": {
    "c": [
     "Dysnatrémies"
    ],
    "case": "Juin 2019#31-33"
   },
-  "Juin 2019#34": {
+  "Rattrapage Juin 2019#34": {
    "c": [
     "Dyskaliémies"
    ]
   },
-  "Juin 2019#35": {
+  "Rattrapage Juin 2019#35": {
    "c": [
     "Arrêt cardiaque (ACR)"
    ]
   },
-  "Juin 2019#36": {
+  "Rattrapage Juin 2019#36": {
    "c": [
     "Arrêt cardiaque (ACR)"
    ]
   },
-  "Juin 2019#37": {
+  "Rattrapage Juin 2019#37": {
    "c": [
     "Arrêt cardiaque (ACR)"
    ]
   },
-  "Juin 2019#38": {
+  "Rattrapage Juin 2019#38": {
    "c": [
     "Arrêt cardiaque (ACR)"
    ]
   },
-  "Juin 2019#39": {
+  "Rattrapage Juin 2019#39": {
    "c": [
     "Prise en charge du coma"
    ]
   },
-  "Juin 2019#40": {
+  "Rattrapage Juin 2019#40": {
    "c": [
     "Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)"
    ]
   },
-  "Juin 2019#41": {
+  "Rattrapage Juin 2019#41": {
    "c": [
     "Prise en charge du coma"
    ]
   },
-  "Juin 2019#42": {
+  "Rattrapage Juin 2019#42": {
    "c": [
     "Douleur : physiopathologie et évaluation"
    ]
   },
-  "Juin 2019#43": {
+  "Rattrapage Juin 2019#43": {
    "c": [
     "Les pansements"
    ]
   },
-  "Juin 2019#44": {
+  "Rattrapage Juin 2019#44": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Juin 2019#45": {
+  "Rattrapage Juin 2019#45": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2019#46": {
+  "Rattrapage Juin 2019#46": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2019#47": {
+  "Rattrapage Juin 2019#47": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2019#48": {
+  "Rattrapage Juin 2019#48": {
    "c": [
     "La cicatrisation cutanée"
    ]
   },
-  "Juin 2019#49": {
+  "Rattrapage Juin 2019#49": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
   },
-  "Juin 2019#50": {
+  "Rattrapage Juin 2019#50": {
    "c": [
     "PEC locale des brûlures à la phase aiguë"
    ]
