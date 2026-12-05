@@ -117,7 +117,15 @@ def analyze(doc,m,c):
         r=d['rect']
         if d.get('color') and r.width>200 and r.y0<bb and abs(r.y1-bb)<25 and r.height>60: bb=max(bb,r.y1)
     nb=[b for b in blocks(p,bb+1.2,790)]
-    if nb: notes=dict(page=lp,y0=nb[0][0],y1=nb[-1][1])
+    if nb:
+        notes=dict(page=lp,y0=nb[0][0],y1=nb[-1][1])
+        # the notes box can run past the usual bottom margin: take its drawn background
+        for d in p.get_drawings():
+            r=d['rect']
+            if r.width>300 and r.height>20 and notes['y0']-14<=r.y0<=notes['y0']+1 and r.y1>notes['y1']:
+                notes['y0']=min(notes['y0'],r.y0); notes['y1']=r.y1
+        if notes['y1']>790:
+            notes['y1']=max(notes['y1'],max([b[3] for b in p.get_text('blocks') if notes['y0']<=b[1]<notes['y1']] or [0]))
     heads[-1]['body_bot']=bb
     entries.sort(key=lambda e:e['num'])
     return dict(flow=flow,heads=heads,entries=entries,notes=notes,tstart=tstart)

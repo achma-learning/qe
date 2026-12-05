@@ -323,21 +323,30 @@ def prep_table(m,base,src,A,mp,T,donor=None):
             for r in chrome_strips(m,h['body_top'],h['body_bot']): src.strip(h['page'],r)
     hops=[table_head_ops(m,src,h['page'],h['y0'],h['y1'],T) for h in hp]
     notes=TA['notes'] if not donor else None
+    if notes and notes['y1']>800:
+        # the original notes box overlaps its page footer: drop the footer text from the slice
+        np_=base[notes['page']]
+        for b in np_.get_text('dict')['blocks']:
+            for l in b.get('lines',[]):
+                for sp in l['spans']:
+                    t=sp['text'].strip()
+                    if sp['bbox'][1]>805 and (t.startswith('Facult') or re.fullmatch(r'\d+ / \d+',t) or 'Sommaire' in t):
+                        src.redact(notes['page'],tins(sp['bbox']))
     return dict(cap=cap,cal=cal,heads=hp,hops=hops,E=E,single=single,rh=rh,notes=notes)
 def layout_table(m,TB,out,st,newpage,W,newents,stamp=None):
     cols=TBL[m]['cols']
     E=TB['E']+[dict(new=q,num=n,code=q['code'],need=(TB['single'] if m=='orl' else TB['rh'])) for n,q in newents]
     E.sort(key=lambda e:e['num'])
-    def heights(es):
+    def heights(es,sc=1.0):
         k=len(es); r=(k+1)//2; L=es[:r]; R=es[r:]
-        return [max(L[i]['need'],R[i]['need'] if i<len(R) else 0) for i in range(r)],L,R
+        return [sc*max(L[i]['need'],R[i]['need'] if i<len(R) else 0) for i in range(r)],L,R
     notes=TB['notes']; hp=TB['heads']
-    def place_page(es,head,hops,with_notes):
+    def place_page(es,head,hops,with_notes,sc=1.0):
         page=st['page']; y=st['y']
         hh=head['y1']-head['y0']
         body_top=y+(head['body_top']-head['y0'])
         bar_top=body_top-(TB['cap']['body_top']-TB['cap']['bar_top'])
-        hs,L,R=heights(es)
+        hs,L,R=heights(es,sc)
         draw_chrome(page,TB['cap'],bar_top,body_top,hs,'under',(len(L),len(R)))
         page.show_pdf_page(fitz.Rect(0,y,W,y+hh),TB_src[0],head['page'],clip=fitz.Rect(0,head['y0'],W,head['y1']))
         run_ops(page,hops,0,y-head['y0'])
@@ -357,8 +366,8 @@ def layout_table(m,TB,out,st,newpage,W,newents,stamp=None):
             yy+=h
         st['y']=yy+(hp[-1]['body_bot']-hp[-1]['rows_bot'])
         st['prev']={'kind':'table'}
-    def fits(es,y,head,notes_too):
-        hs,_,_=heights(es)
+    def fits(es,y,head,notes_too,sc=1.0):
+        hs,_,_=heights(es,sc)
         ext=hp[-1]['body_bot']-hp[-1]['rows_bot']
         tot=(head['body_top']-head['y0'])+sum(hs)+ext
         if notes_too and notes: tot+=(notes['y0']-hp[-1]['body_bot'])+(notes['y1']-notes['y0'])
@@ -377,13 +386,21 @@ def layout_table(m,TB,out,st,newpage,W,newents,stamp=None):
             k2=len(rest)
             while k2>1 and not fits(rest[:k2],st['y'],head,False): k2-=1
             k=max(k,k2) if k2<len(rest) else k2
-        place_page(rest[:k],head,hops,k==len(rest))
+        sc=1.0
+        if k<len(rest):
+            # avoid a nearly empty continuation page: squeeze rows (<=10%) to keep the rest here
+            for s_ in (0.97,0.94,0.91):
+                if fits(rest,st['y'],head,True,s_): k=len(rest); sc=s_; break
+            else:
+                for s_ in (0.97,0.94,0.91):
+                    if len(rest)-k<=8 and fits(rest,st['y'],head,False,s_): k=len(rest); sc=s_; break
+        place_page(rest[:k],head,hops,k==len(rest),sc)
         rest=rest[k:]; first=False
         if rest: newpage()
     if notes:
         nh=notes['y1']-notes['y0']; off=notes['y0']-hp[-1]['body_bot']
         y=st['y']+off
-        if y+nh>YBOT[m]+4: newpage(); y=CTOP
+        if y+nh>YBOT[m]+4: return   # generic legend: not worth a page of its own
         st['page'].show_pdf_page(fitz.Rect(0,y,W,y+nh),TB_src[0],notes['page'],clip=fitz.Rect(0,notes['y0'],W,notes['y1']))
         st['y']=y+nh
 TB_src=[None]
