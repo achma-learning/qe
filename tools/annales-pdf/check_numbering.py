@@ -8,7 +8,7 @@ for m in sys.argv[1:]:
             W=d[pn].get_text('words')
             for w in sorted(W,key=lambda w:w[1]):
                 if not(w[4].isdigit() and 40<w[0]<68 and 60<w[1]<790 and w[2]-w[0]<22): continue
-                if any(v[4].startswith('question') and abs(v[1]-w[1])<3 for v in W): continue
+                if any(v[4].startswith('question') and abs(v[1]-w[1])<3 and 0<v[0]-w[2]<8 for v in W): continue
                 seq.append(int(w[4]))
         # only numbers in sequence matter (case text may start with a digit): longest prefix walk
         k=0
