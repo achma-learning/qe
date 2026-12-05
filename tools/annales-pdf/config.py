@@ -1,0 +1,9 @@
+SLUG={"orl":"s9-orl-ophtalmo-maxillo","gyn":"s9-gyneco-obstetricale","psy":"s9-sante-mentale","urg":"s9-urgence-rea-soins-palliatifs"}
+CODES={
+"orl":{"25/N":"Février 2025","25/R":"Rattrapage 2025","24/N":"Janvier 2024","24/R":"Rattrapage 2024","24/E":"Exceptionnelle Octobre 2024","24/E2":"Novembre 2024","23/N":"Janvier 2023","23/R":"Rattrapage 2023","22/N":"Janvier 2022","21/N":"Janvier 2021","20/N":"Janvier 2020","18/N":"Mai 2018","17/R":"Juin 2017","17/N":"Mai 2017"},
+"gyn":{"25/R":"Septembre 2025","25/N":"Février 2025","24/R2":"Rattrapage Novembre 2024","24/R1":"Rattrapage Octobre 2024","24/N":"Janvier 2024","23/R":"Juin 2023","23/N":"Janvier 2023","22/N":"Janvier 2022","21/R":"Juillet 2021","21/N":"Janvier 2021","20/R":"Septembre 2020","20/N":"Février 2020","19/N":"Janvier 2019","18/N":"Décembre 2017","17/R":"Rattrapage Juin 2017","17/N":"Décembre 2016"},
+"psy":{"25/N":"Février 2025","24/N":"Janvier 2024","24/R":"Rattrapage Septembre 2024","24/E1":"Exceptionnelle Octobre 2024","24/E2":"Exceptionnelle Novembre 2024","23/N":"Janvier 2023","23/R":"Juin 2023","22/N":"Mai 2022","22/R":"Juillet 2022","21/N":"Mai 2021","21/R":"Juin 2021","20/N":"Juillet 2020","20/R":"Septembre 2020","19/N":"Janvier 2019","18/N":"Janvier 2018","17/N":"Janvier 2017","17/R":"Juin 2017"},
+"urg":{"25/N":"Février 2025","24/E2":"Novembre 2024","24/E":"Exceptionnelle Octobre 2024","24/R":"Rattrapage 2024","24/N":"Janvier 2024","23/R":"Rattrapage 2023","23/N":"Janvier 2023","22/N":"Janvier 2022","21/R":"Juin 2021","21/N":"Janvier 2021","20/R":"Septembre 2020","20/N":"Février 2020","19/R":"Rattrapage Juin 2019","18/R":"Rattrapage Juin 2018","18/N":"Mai 2018","17/N":"Juin 2017"},
+}
+# sessions to add (code -> repo exam)
+NEW={"orl":{"26/N":"Normal 2026"},"gyn":{"26/N":"Normal 2026"},"psy":{"26/N":"Normal 2026","25/R":"2025 Rattrapage"},"urg":{"26/N":"Normal 2026"}}
