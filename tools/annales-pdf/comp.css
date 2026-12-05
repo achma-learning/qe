@@ -1,0 +1,70 @@
+@page { size: A4; margin: 58pt 40pt 48pt 40pt; }
+@page gyn { margin: 58pt 36pt 48pt 36pt; }
+body.m-gyn { } 
+* { box-sizing: border-box; }
+body { margin:0; font-family: "Liberation Sans", Arial, sans-serif; color:#222b36; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.mark { font-size:1pt; color:#fff; height:1pt; line-height:1pt; }
+section.blk, section.grid { break-before: page; }
+.hero { background: var(--navy); border-radius: 9pt; padding: 14pt 18pt 12pt; color:#fff; position:relative; border-left: 7pt solid var(--acc); margin-bottom: 10pt; break-inside: avoid; }
+.ribbon { display:inline-block; background: var(--acc); color:#fff; font-weight:bold; font-size:6.8pt; letter-spacing:1.2pt; padding:3pt 9pt; border-radius:8pt; margin-bottom:6pt; }
+.ht { font-size:17pt; font-weight:bold; line-height:1.15; }
+.hs { font-size:9pt; color:#c9d8ea; margin-top:3pt; }
+.hn { font-size:8.5pt; margin-top:5pt; color:#fff; }
+.hb { position:absolute; right:14pt; top:12pt; display:flex; gap:6pt; }
+.btn { font-size:7.5pt; font-weight:bold; background:rgba(255,255,255,.14); border:0.8pt solid rgba(255,255,255,.55); color:#fff; padding:3pt 8pt; border-radius:8pt; }
+.case { background:#fff7e1; border:0.7pt solid #f0d589; border-left:5pt solid #e0a100; border-radius:7pt; padding:8pt 12pt; font-size:8.6pt; line-height:1.4; color:#4a3a10; margin:0 0 7pt; break-inside: avoid; break-after: avoid; }
+.card { display:flex; gap:9pt; background: var(--tint); border:0.8pt solid var(--bord); border-radius:8pt; padding:9pt 12pt 9pt 9pt; margin-bottom:7pt; break-inside: avoid; }
+.num { flex:0 0 22pt; height:22pt; border-radius:50%; background: var(--acc); color:#fff; font-weight:bold; font-size:10pt; display:flex; align-items:center; justify-content:center; }
+.body { flex:1; }
+.stem { display:flex; gap:10pt; font-weight:bold; font-size:10pt; color:#14304f; line-height:1.3; margin:2pt 0 5pt; }
+.st { flex:1; }
+.code { color:#19a05a; font-size:8pt; white-space:nowrap; padding-top:1pt; }
+.red { color:#c62828; }
+.opts { list-style:none; margin:0; padding:0; }
+.opts li { display:flex; gap:7pt; font-size:9.3pt; line-height:1.3; margin:2.6pt 0; }
+.L { flex:0 0 12.8pt; height:12.8pt; border-radius:50%; border:1.1pt solid var(--acc); color: var(--acc); background:#fff; font-size:7.2pt; font-weight:bold; display:flex; align-items:center; justify-content:center; margin-top:-0.5pt; }
+.dup { margin-top:5pt; font-size:7.6pt; color:#5b6b7c; background:#fff; border:0.6pt dashed var(--bord); border-radius:6pt; padding:2pt 7pt; display:inline-block; }
+.miss, .ann { margin-top:5pt; margin-left:4pt; font-size:7.6pt; display:inline-block; padding:2pt 7pt; border-radius:6pt; font-weight:bold; }
+.miss { background:#fff3d6; color:#8a5a00; } .ann { background:#fde3e3; color:#b42318; }
+.ctab { margin-top:12pt; break-inside: avoid; }
+.cth { display:flex; justify-content:space-between; align-items:center; background: var(--navy); color:#fff; border-radius:6pt 6pt 0 0; padding:6pt 12pt; font-weight:bold; font-size:10pt; }
+.ctn { font-weight:normal; font-size:8pt; color:#c9d8ea; }
+table { width:100%; border-collapse:collapse; }
+.ctab table { border:0.8pt solid var(--navy); }
+.ctab th { background: var(--acc); color:#fff; font-size:8.5pt; padding:4pt; }
+.ctab td { font-size:8.6pt; padding:3.5pt 7pt; border-bottom:0.5pt solid #dfe5ec; }
+.ctab tr:nth-child(even) td { background:#f5f7fa; }
+.ctab td.q { width:24%; } .ctab td.c { width:26%; } .ctab td:nth-child(2) { border-right:1.2pt solid var(--navy); }
+.cd { color:#19a05a; font-size:7.8pt; }
+.p { display:inline-flex; width:12.5pt; height:12.5pt; border-radius:50%; border:0.8pt solid #c6ced8; color:#aab4c0; font-size:6.8pt; font-weight:bold; align-items:center; justify-content:center; margin-right:2.5pt; background:#fff; }
+.p.on { background: var(--acc); border-color: var(--acc); color:#fff; }
+body.m-psy .c { font-weight:bold; color:#14304f; font-size:9.5pt; letter-spacing:.5pt; }
+.prob { color:#8a5a00; font-weight:bold; margin-left:4pt; }
+.nd { color:#9aa5b1; font-style:italic; font-size:8pt; } .ann2 { color:#b42318; font-weight:bold; font-size:8pt; }
+.cnote { font-size:7pt; color:#6b7686; font-style:italic; margin-top:3pt; }
+/* grids */
+.grid { --acc:#0e9f77; }
+.ghero { display:flex; justify-content:space-between; align-items:center; background: var(--navy); color:#fff; border-radius:9pt; padding:12pt 16pt; margin-bottom:10pt; }
+.ght { font-size:15pt; font-weight:bold; } .ghs { font-size:9pt; color:#c9d8ea; margin-top:3pt; }
+.gtag { background:#0e9f77; font-size:7pt; font-weight:bold; letter-spacing:1pt; padding:4pt 10pt; border-radius:9pt; }
+.gwrap { display:flex; gap:12pt; }
+.gt { border:0.6pt solid #d5dbe2; border-radius:6pt; background:#f8fafc; }
+.gt th { font-size:8pt; color:#14304f; padding:4pt 0; } .gt th.ga { color:#0e9f77; }
+.gt td { text-align:center; padding:2.6pt 0; border-top:0.5pt solid #e3e8ee; font-size:8.5pt; }
+.gt td.gq { text-align:left; padding-left:7pt; font-weight:bold; color:#14304f; border-left:3pt solid #1d6fd8; }
+.gt td.ga { color:#0e9f77; font-weight:bold; width:58pt; }
+.bx { display:inline-flex; width:11pt; height:11pt; border:0.8pt solid #9aa8b8; border-radius:2.5pt; background:#fff; align-items:center; justify-content:center; font-size:7.5pt; color:#fff; }
+.bx.x { background:#1f9a63; border-color:#1f9a63; }
+.gnote { margin-top:10pt; background:#f3f6f9; border:0.6pt solid #d5dbe2; border-radius:7pt; padding:8pt 12pt; font-size:7.8pt; color:#4a5868; line-height:1.4; }
+/* update notes */
+.upd { break-before: page; }
+.upd h1 { background: var(--navy); color:#fff; border-radius:9pt; padding:16pt 20pt; font-size:20pt; margin:0 0 12pt; }
+.upd h1 small { display:block; font-size:9.5pt; font-weight:normal; color:#c9d8ea; margin-top:4pt; }
+.upd h2 { font-size:11pt; color:#14304f; margin:14pt 0 6pt; border-bottom:1pt solid #d5dbe2; padding-bottom:3pt; }
+.upd p, .upd li { font-size:9pt; line-height:1.45; }
+.upd ul { margin:4pt 0; padding-left:16pt; }
+.upd table.t { border:0.6pt solid #d5dbe2; }
+.upd table.t th { background: var(--navy); color:#fff; font-size:8pt; padding:4pt 6pt; text-align:left; }
+.upd table.t td { font-size:8.3pt; padding:3.5pt 6pt; border-bottom:0.5pt solid #e3e8ee; }
+.upd .ok { color:#0e9f77; font-weight:bold; } .upd .pr { color:#8a5a00; font-weight:bold; } .upd .no { color:#9aa5b1; font-style:italic; }
+.box { background:#eef4fd; border:0.8pt solid #bfd6f5; border-radius:8pt; padding:8pt 12pt; }
