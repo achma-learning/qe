@@ -24,13 +24,13 @@ def notes(m,meta,newcounts):
     lis="".join(f'<li>{e(S[m][x["cours"]]["title"])} — <b>+{x["n"]}</b></li>' for x in meta)
     return f'''<section class="upd" style="--acc:#0e9f77"><div class="mark">§UPD§</div>
 <h1>Mise à jour — Édition 2026<small>Ce qui a changé par rapport à l'édition 2017 – 2025 · source : banque de questions QE (FMPM)</small></h1>
-<div class="box"><p><b>Navigation :</b> chaque ligne du <b>sommaire est cliquable</b> ; le badge vert <b>+n · 2026</b> mène directement au complément du cours. Sur chaque page, le bouton <b>⌂ Sommaire</b> (bas de page) ramène au sommaire et le titre du cours (en-tête, à droite) ramène au début du cours. Les signets du PDF reprennent la même structure.</p></div>
+<div class="box"><p><b>Navigation :</b> chaque ligne du <b>sommaire est cliquable</b> ; le badge vert <b>+n · 2026</b> indique le nombre de questions 2026 intégrées au cours. Sur chaque page, le bouton <b>⌂ Sommaire</b> (bas de page) ramène au sommaire et le titre du cours (en-tête, à droite) ramène au début du cours. Les signets du PDF reprennent la même structure.</p></div>
 <h2>1 · Nouvelles sessions intégrées</h2>
 <table class="t"><tr><th>Code</th><th>Session</th><th>Année univ.</th><th>Correction</th><th>Questions</th></tr>{newrows}</table>
-<p>Chaque question a été rangée dans son cours ; elles sont regroupées à la fin du cours dans une rubrique <b>« Complément 2026 »</b> (numérotation à la suite du cours) avec son propre tableau de correction. Le repère <b>↻ Déjà posée</b> signale une question identique ou très proche d'une question d'une session antérieure — ce sont les questions qui « tombent » le plus.{f" {miss} question(s) qui manquaient dans l'édition précédente y ont aussi été ajoutées." if miss else ""}</p>
+<p>Chaque nouvelle question a été rangée dans son cours et <b>placée en tête du cours</b>, dans l'ordre chronologique décroissant des sessions (2026 → 2025 → 2024 …), exactement comme le reste du recueil. La <b>numérotation</b> des questions, des cas cliniques et des <b>tableaux de correction</b> a été mise à jour en conséquence, ainsi que les effectifs (questions, sessions) en tête de chaque cours. La mention <i>« Déjà posée (ou très proche) »</i> sous une question signale une question identique ou très proche d'une session antérieure — ce sont les questions qui « tombent » le plus.{f" {miss} question(s) qui manquaient dans l'édition précédente ont aussi été insérées à leur place chronologique." if miss else ""}</p>
 <h2>2 · Corrections complétées</h2>
 <table class="t"><tr><th>Code</th><th>Session (grille absente du recueil d'origine)</th><th>Statut dans cette édition</th></tr>{rows}</table>
 <p>Dans les tableaux de correction, les cases auparavant « non disponible » sont remplies lorsque la réponse est connue : <b>◊</b> = correction officielle publiée en ligne (banque QE / e-qe) ; <b>≈</b> = correction probable (correction collective ou question identique déjà corrigée). En cas de doute, se référer à la version originale des annales.</p>
-<h2>3 · Compléments par cours</h2><ul style="columns:2;column-gap:18pt">{lis}</ul>
+<h2>3 · Questions intégrées par cours</h2><ul style="columns:2;column-gap:18pt">{lis}</ul>
 <p>Une <b>grille de correction de la session 2026</b> est ajoutée en fin de document (annexe), pour faire l'épreuve en conditions réelles.</p>
 </section>'''

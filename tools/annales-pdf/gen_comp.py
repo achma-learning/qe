@@ -147,7 +147,7 @@ if __name__=="__main__":
         from notes import notes
         nc={c:sum(1 for q in N[m] if q['code'].startswith(c+'/') and not q.get('missing')) for c in NEW[m]}; nc['missing']=sum(1 for q in N[m] if q.get('missing'))
         upd=notes(m,meta,nc)
-        doc=f'<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><style>{CSS}</style></head><body class="m-{m}" style="--navy:{NAVY[m]}">'+upd+"\n".join(blocks)+"\n".join(grids)+'</body></html>'
+        doc=f'<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><style>{CSS}</style></head><body class="m-{m}" style="--navy:{NAVY[m]}">'+upd+"\n".join(grids)+'</body></html>'
         open(f'comp_{m}.html','w').write(doc)
         allmeta[m]=meta
         print(m,len(blocks),"blocks",sum(x['n'] for x in meta),"q")
