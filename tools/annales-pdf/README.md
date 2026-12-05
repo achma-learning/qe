@@ -23,5 +23,7 @@ holds the originals as `orl.pdf gyn.pdf psy.pdf urg.pdf`:
     python3 gen_comp.py      # complement / update / grid pages as HTML
     node render.js           # HTML -> comp_<m>.pdf
     python3 assemble.py      # -> out_<m>.pdf
+    for m in orl gyn psy urg; do cp out_$m.pdf leg_$m.pdf; done
+    python3 legend_rows.py orl gyn psy urg   # adds 26/N (+ psy 25/R) rows to the session table -> leg_<m>.pdf (final)
 
 Session code ↔ repo exam name maps are in `config.py`; manual cours fixes in `fix_assign.py`.
