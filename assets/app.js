@@ -898,6 +898,7 @@
       { key: 'planner',    href: navBase + 'planner.html',       label: 'Planner',    title: 'Calendrier d\'activité, carte de chaleur par module et plan du jour' },
       { key: 'report',     href: navBase + 'report.html',        label: 'Report',     title: 'AI report — build a prompt from your mistakes' },
       { key: 'highyield',  href: navBase + 'high-yield.html',    label: 'High-Yield', title: 'Questions à forte rentabilité — analyse par module' },
+      { key: 'condensed',  href: navBase + 'condensed.html',     label: 'Condensé',   title: 'Examen condensé — questions reposées fusionnées, les plus fréquentes d\'abord' },
       { key: 'curriculum', href: navBase + 'curriculum.html',    label: 'Curriculum', title: 'Programme officiel FMPM (S1–S10) par semestre' },
       { key: 'playlist',   href: navBase + 'playlist-fmpm.html', label: 'Playlist',   title: 'Playlist FMPM — Cours par semestre YouTube & Teams' },
       { key: 'data',       href: navBase + 'data.html',          label: 'Data',       title: 'Liens utiles — archives, drives et linktrees' },
@@ -1592,6 +1593,7 @@
     items.push({ icon: '🎯', title: 'Toggle focus mode', sub: 'distraction-free', hint: 'Z', run: toggleFocus });
     items.push({ icon: '📊', title: 'Open analytics & weakness analysis', sub: 'strengths · weak topics · reminders', hint: 'W', run: showAnalysis });
     items.push({ icon: '🗓️', title: 'Planner', sub: 'calendrier d\'activité, heatmap par module, plan du jour', run: go(onViewer ? '../planner.html' : 'planner.html') });
+    items.push({ icon: '📚', title: 'Condensé — high-yield exam', sub: 'questions reposées fusionnées, les plus fréquentes d\'abord', run: go(onViewer ? '../condensed.html' : 'condensed.html') });
     items.push({ icon: '🧠', title: 'AI report — fix my mistakes', sub: 'build a prompt from your wrong answers', run: go(onViewer ? '../report.html' : 'report.html') });
     items.push({ icon: '📈', title: 'High-yield analysis', sub: 'ranked high-yield docs per module', run: go(onViewer ? '../high-yield.html' : 'high-yield.html') });
     items.push({ icon: '🗂️', title: 'Data — liens utiles', sub: 'archives, drives, linktrees', run: go(onViewer ? '../data.html' : 'data.html') });
@@ -4761,6 +4763,283 @@
   }
 
   // =====================================================================
+  // ==================  CONDENSÉ PAGE (condensed.html)  =================
+  // =====================================================================
+  // High-yield set built from all past sessions of a module: the same question
+  // asked in several sessions is merged into one (propositions of every version,
+  // most frequent first), clinical cases are kept whole, and items are ordered
+  // by how many sessions asked them. Data: data/<slug>.condensed.js
+  // (window.QE_CONDENSED, tools/build-condensed.js). Progress lives in
+  // LS 'condensed.<slug>' = { [itemId]: { p, c, v, ts } } and is separate from
+  // the module's normal answers.
+  //   condensed.html            → list of modules that have a condensed set
+  //   condensed.html?m=<slug>   → the trainer
+  function bootCondensed() {
+    const params = new URLSearchParams(location.search);
+    const slug = params.get('m');
+    const root = document.getElementById('qe-root') || document.body.appendChild(Object.assign(document.createElement('div'), { id: 'qe-root' }));
+    const index = window.QE_CONDENSED_INDEX || {};
+    const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+    const letter = (i) => i < 26 ? LETTERS[i] : 'Z' + (i - 25);
+    const tierOf = (n) => n >= 5 ? 0 : n >= 3 ? 1 : n === 2 ? 2 : 3;
+    const TIERS = ['🔥 ×5 et plus', '×3 – ×4', '×2', '×1 · posées une seule fois'];
+    const keyHandler = (extra) => document.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K')) { e.preventDefault(); toggleCommandPalette(); return; }
+      if (handleOverlayKeys(e)) return;
+      if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+      if (handleGlobalKeys(e)) return;
+      if (extra) extra(e);
+    }, true);
+
+    // ----- landing: list of condensed modules -----
+    if (!slug) {
+      buildTopbar({ search: false, active: 'condensed', crumbHtml: `<a href="index.html">Dashboard</a> · <b>Condensé</b>` });
+      const mods = (window.QE_MODULES || []).filter(m => index[m.slug]);
+      const card = (m) => {
+        const ix = index[m.slug];
+        const st = LS.get('condensed.' + m.slug, {}) || {};
+        const done = Object.values(st).filter(r => r && r.c).length;
+        const good = Object.values(st).filter(r => r && r.c && r.v === 'ok').length;
+        return `<a class="cd-mod" href="condensed.html?m=${encodeURIComponent(m.slug)}">
+          <div class="cd-mod-title">${escapeHtml(m.name)} <span class="tag">${escapeHtml(m.sem.toUpperCase())}</span></div>
+          <div class="cd-mod-meta">${ix.total} questions → <b>${ix.items}</b> items · ${ix.repeated} reposées · ${ix.cases} cas cliniques</div>
+          <div class="cd-mod-meta">${done ? `${done}/${ix.items} faits · ${good}✓` : 'pas encore commencé'}</div>
+        </a>`;
+      };
+      root.innerHTML = `<div class="cd-landing">
+        <h2>📚 Condensé — l'examen à haut rendement</h2>
+        <p class="cd-lead">Toutes les sessions d'un module, fusionnées : une question reposée dans plusieurs sessions n'apparaît
+        qu'une fois, avec toutes les propositions vues au fil des années (les plus fréquentes d'abord). Les questions les plus
+        reposées viennent en premier ; les cas cliniques restent entiers.</p>
+        ${mods.length ? `<div class="cd-mods">${mods.map(card).join('')}</div>` : '<p>Aucun module condensé pour l\'instant.</p>'}
+      </div>`;
+      keyHandler();
+      return;
+    }
+
+    const mod = (window.QE_MODULES || []).find(m => m.slug === slug) || { slug, name: slug, sem: '' };
+    buildTopbar({ search: false, active: 'condensed', crumbHtml: `<a href="index.html">Dashboard</a> · <a href="condensed.html">Condensé</a> · <b>${escapeHtml(mod.name)}</b>` });
+    root.innerHTML = '<div class="cd-landing"><p>Chargement…</p></div>';
+    const s = document.createElement('script');
+    s.src = 'data/' + slug + '.condensed.js';
+    s.onerror = () => { root.innerHTML = `<div class="cd-landing"><p>Pas de version condensée pour <b>${escapeHtml(mod.name)}</b>.</p><p><a href="condensed.html">← Modules condensés</a></p></div>`; };
+    s.onload = () => { if (window.QE_CONDENSED && window.QE_CONDENSED.slug === slug) runCondensed(window.QE_CONDENSED); else s.onerror(); };
+    document.head.appendChild(s);
+
+    function runCondensed(D) {
+      const items = D.items;
+      const code = (l) => (D.codes && D.codes[l]) || l;
+      const LSK = 'condensed.' + slug, LSC = 'condensed.cur.' + slug;
+      let prog = LS.get(LSK, {}) || {};
+      let idx = Math.min(Math.max(0, +LS.get(LSC, 0) || 0), items.length - 1);
+      const hash = parseInt((location.hash || '').replace('#', ''), 10);
+      if (hash >= 1 && hash <= items.length) idx = hash - 1;
+      let picked = null;                       // q: Set of prop idx ; case: array of Sets
+      let checked = false;
+      let activeSub = 0;                       // case: sub-question the 1–9 keys answer
+      let sideHidden = !!LS.get('condensed.sideHidden', document.documentElement.classList.contains('touch-ui'));
+
+      const sessChips = (labels, cls = '') => labels.map(l => `<span class="cd-sess ${cls}" title="${escapeHtml(l)}">${escapeHtml(code(l))}</span>`).join('');
+      const badge = (it) => `<span class="cd-freq t${tierOf(it.n)}" title="Posée dans ${it.n} session${it.n > 1 ? 's' : ''}">×${it.n}</span>`;
+
+      function load() {
+        const it = items[idx], rec = prog[it.id];
+        checked = !!(rec && rec.c);
+        activeSub = 0;
+        if (it.kind === 'case') picked = it.qs.map((_, i) => new Set((rec && rec.p && rec.p[i]) || []));
+        else picked = new Set((rec && rec.p) || []);
+      }
+      function gradeSub(props, sel) {
+        const known = props.map((p, i) => ({ p, i })).filter(x => x.p.ok !== null);
+        if (!known.length) return 'unknown';
+        const exact = known.every(x => x.p.ok === sel.has(x.i));
+        if (exact) return 'ok';
+        return known.some(x => x.p.ok && sel.has(x.i)) ? 'partial' : 'bad';
+      }
+      function grade(it) {
+        if (it.kind !== 'case') return gradeSub(it.props, picked);
+        const vs = it.qs.map((q, i) => gradeSub(q.props, picked[i])).filter(v => v !== 'unknown');
+        if (!vs.length) return 'unknown';
+        if (vs.every(v => v === 'ok')) return 'ok';
+        return vs.some(v => v !== 'bad') ? 'partial' : 'bad';
+      }
+      function save() {
+        const it = items[idx];
+        const p = it.kind === 'case' ? picked.map(s => [...s]) : [...picked];
+        prog[it.id] = { p, c: checked, v: checked ? grade(it) : undefined, ts: Date.now() };
+        LS.set(LSK, prog);
+      }
+
+      function optsHtml(props, sel, sub) {
+        return props.map((p, i) => {
+          const isPicked = sel.has(i);
+          let cls = 'opt';
+          if (!checked && isPicked) cls += ' selected';
+          if (checked && p.ok !== null) {
+            if (p.ok && isPicked) cls += ' correct';
+            else if (!p.ok && isPicked) cls += ' wrong';
+            else if (p.ok && !isPicked) cls += ' missed';
+          }
+          if (checked && p.ok === null) cls += ' cd-unknown';
+          // After checking: in how many sessions this proposition was asked, when,
+          // and how each session's key answered it when they disagree.
+          let meta = '';
+          if (checked && p.s) {
+            meta = `<div class="cd-opt-meta"><span class="cd-opt-n">${p.s.length}×</span> ${sessChips(p.s)}` +
+              (p.yes ? `<span class="cd-conflict" title="Les corrections officielles ne sont pas d'accord">⚠ vrai : ${p.yes.map(l => escapeHtml(code(l))).join(', ')} · faux : ${p.no.map(l => escapeHtml(code(l))).join(', ')}</span>` : '') +
+              (p.ok === null ? '<span class="cd-conflict">pas de correction officielle</span>' : '') + '</div>';
+          }
+          return `<div class="${cls}" data-sub="${sub}" data-i="${i}">
+            <div class="letter">${letter(i)}</div>
+            <div class="text">${escapeHtml(p.t)}${meta}</div>
+          </div>`;
+        }).join('');
+      }
+
+      function navHtml() {
+        let html = '', cur = -1;
+        items.forEach((it, i) => {
+          const t = tierOf(it.n);
+          if (t !== cur) { if (cur !== -1) html += '</div></div>'; cur = t; html += `<div class="exam-group"><div class="exam-name"><span class="name">${TIERS[t]}</span><span class="stats">${items.filter(x => tierOf(x.n) === t).length}</span></div><div class="q-list">`; }
+          const r = prog[it.id];
+          let cls = 'q-chip';
+          if (r && r.c) cls += r.v === 'ok' ? ' correct' : r.v === 'partial' ? ' partial' : r.v === 'bad' ? ' wrong' : ' picked';
+          if (i === idx) cls += ' current';
+          html += `<button class="${cls}" data-go="${i}" title="${escapeHtml(it.kind === 'case' ? 'Cas clinique' : (it.stem || '').slice(0, 80))} · ×${it.n}">${i + 1}${it.kind === 'case' ? '·c' : ''}</button>`;
+        });
+        return html + '</div></div>';
+      }
+
+      function render() {
+        const it = items[idx];
+        const doneN = items.filter(x => prog[x.id] && prog[x.id].c).length;
+        const okN = items.filter(x => prog[x.id] && prog[x.id].c && prog[x.id].v === 'ok').length;
+        let body;
+        if (it.kind === 'case') {
+          body = `<div class="cd-case-tag">🩺 Cas clinique — gardé tel quel</div>` + it.qs.map((q, i) => `
+            <div class="cd-sub ${i === activeSub && !checked ? 'active' : ''}" data-sub-box="${i}">
+              <div class="cd-sub-head"><span class="cd-sub-n">${i + 1}/${it.qs.length}</span>${q.s && q.s.length ? `<span class="cd-freq t${tierOf(q.s.length)}">×${q.s.length}</span>${sessChips(q.s)}` : ''}</div>
+              <div class="qtext">${escapeHtml(q.stem)}</div>
+              <div class="options">${optsHtml(q.props, picked[i], i)}</div>
+              ${checked && q.diff ? `<div class="cd-diffs">${q.diff.map(d => `⚠ ${escapeHtml(code(d.exam))} donnait : ${d.ok.map(escapeHtml).join(' · ') || '—'}`).join('<br>')}</div>` : ''}
+            </div>`).join('');
+        } else {
+          body = `<div class="qtext">${escapeHtml(it.stem)}</div><div class="options">${optsHtml(it.props, picked, -1)}</div>`;
+        }
+        let feedback = '';
+        if (checked) {
+          const v = grade(it);
+          const right = it.kind === 'case' ? '' : it.props.map((p, i) => p.ok ? letter(i) : null).filter(Boolean).join(', ');
+          const src = `<small>Posée ×${it.n} : ${it.sessions.map(l => escapeHtml(l)).join(' · ')}<br>Sources : ${it.keys.map(k => escapeHtml(k.replace('#', ' Q'))).join(', ')}</small>`;
+          feedback = v === 'unknown' ? `<div class="feedback show">Pas de correction officielle pour cet item.${src}</div>`
+            : v === 'ok' ? `<div class="feedback show ok">✓ Correct${right ? ` (${right})` : ''}${src}</div>`
+            : v === 'partial' ? `<div class="feedback show partial">~ Partiel${right ? ` — bonne(s) réponse(s) : ${right}` : ''}${src}</div>`
+            : `<div class="feedback show bad">✗ Faux${right ? ` — bonne(s) réponse(s) : ${right}` : ''}${src}</div>`;
+        }
+        root.innerHTML = `
+          <div class="viewer cd-viewer ${sideHidden ? 'no-sidebar' : ''}">
+            ${sideHidden ? '' : `<aside class="sidebar"><h3>${escapeHtml(D.name)} · condensé</h3>${navHtml()}</aside>`}
+            <div class="qpane">
+              <div class="qhead">
+                <div class="qmeta">Item <b>${idx + 1}</b> / ${items.length} · ${doneN} faits · ${okN}✓</div>
+                ${it.cours ? `<div class="qtopic">${escapeHtml(it.cours)}</div>` : ''}
+              </div>
+              <div class="cd-years">${badge(it)}${sessChips(it.sessions)}</div>
+              ${body}
+              ${feedback}
+              <div class="controls">
+                <div class="ctl-nav">
+                  <button id="cd-prev" title="Précédent (←)">‹ Préc.</button>
+                  <button id="cd-check" class="primary" title="Espace / Entrée">${checked ? 'Suivant ›' : 'Corriger'}</button>
+                  <button id="cd-next" title="Suivant (→)">Suiv. ›</button>
+                </div>
+                <div class="ctl-more">
+                  <button id="cd-reset" title="Effacer la réponse (R)">Effacer</button>
+                  <button id="cd-side" title="Navigation (H)">${sideHidden ? '☰ Afficher' : '☰ Masquer'}</button>
+                  <button id="cd-todo" title="Prochain item pas encore fait (U)">⏭ Non fait</button>
+                  ${focusBtnHtmlCd()}
+                </div>
+                <div class="progress" title="${doneN}/${items.length}"><span style="width:${items.length ? doneN / items.length * 100 : 0}%"></span></div>
+              </div>
+            </div>
+          </div>`;
+        wire();
+        const cur = root.querySelector('.q-chip.current');
+        if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: 'nearest' });
+      }
+      function focusBtnHtmlCd() {
+        const on = document.documentElement.classList.contains('focus-mode');
+        return `<button id="cd-focus" class="${on ? 'active' : ''}" title="Focus (Z)">🎯 ${on ? 'Quitter focus' : 'Focus'}</button>`;
+      }
+
+      function go(i) {
+        idx = Math.min(Math.max(0, i), items.length - 1);
+        LS.set(LSC, idx);
+        history.replaceState(null, '', '#' + (idx + 1));
+        load(); render(); window.scrollTo(0, 0);
+      }
+      function toggle(sub, i) {
+        if (checked) return;
+        if (sub >= 0) activeSub = sub;
+        const set = sub >= 0 ? picked[sub] : picked;
+        if (!set) return;
+        set.has(i) ? set.delete(i) : set.add(i);
+        save(); render();
+      }
+      function check() {
+        if (checked) { go(idx + 1); return; }
+        checked = true; save(); bumpActivity(); render();
+      }
+      function bumpActivity() {
+        try { const a = LS.get('activity', {}) || {}; const d = new Date().toISOString().slice(0, 10); a[d] = (a[d] || 0) + 1; LS.set('activity', a); } catch (_) {}
+      }
+      function reset() { delete prog[items[idx].id]; LS.set(LSK, prog); load(); render(); }
+      function nextTodo() {
+        for (let k = 1; k <= items.length; k++) { const j = (idx + k) % items.length; if (!(prog[items[j].id] && prog[items[j].id].c)) { go(j); return; } }
+        toast('Tout est fait 🎉', 'ok');
+      }
+
+      function wire() {
+        root.querySelectorAll('.opt').forEach(el => el.addEventListener('click', () => toggle(+el.dataset.sub, +el.dataset.i)));
+        root.querySelectorAll('[data-go]').forEach(el => el.addEventListener('click', () => go(+el.dataset.go)));
+        root.querySelector('#cd-prev').onclick = () => go(idx - 1);
+        root.querySelector('#cd-next').onclick = () => go(idx + 1);
+        root.querySelector('#cd-check').onclick = check;
+        root.querySelector('#cd-reset').onclick = reset;
+        root.querySelector('#cd-todo').onclick = nextTodo;
+        root.querySelector('#cd-side').onclick = () => { sideHidden = !sideHidden; LS.set('condensed.sideHidden', sideHidden); render(); };
+        root.querySelector('#cd-focus').onclick = () => { toggleFocus(); render(); };
+      }
+
+      // Keys: 1–9 toggle the first propositions (in a case: of the active
+      // sub-question, moved with ↑ ↓ or by clicking), Space/Enter check / next, ← → move, R reset,
+      // H navigation, U next undone. Single letters m s l z f p stay global.
+      keyHandler((e) => {
+        const k = e.key;
+        if (e.ctrlKey || e.metaKey || e.altKey) return;
+        if (/^[1-9]$/.test(k)) {
+          e.preventDefault();
+          const it = items[idx];
+          if (it.kind === 'case') { if (+k - 1 < it.qs[activeSub].props.length) toggle(activeSub, +k - 1); }
+          else if (+k - 1 < it.props.length) toggle(-1, +k - 1);
+        } else if (k === ' ' || k === 'Enter') { e.preventDefault(); check(); }
+        else if (k === 'ArrowRight' || k === 'j' || k === 'J') { e.preventDefault(); go(idx + 1); }
+        else if (k === 'ArrowLeft' || k === 'k' || k === 'K') { e.preventDefault(); go(idx - 1); }
+        else if ((k === 'ArrowDown' || k === 'ArrowUp') && items[idx].kind === 'case' && !checked) {
+          e.preventDefault();
+          activeSub = Math.min(Math.max(0, activeSub + (k === 'ArrowDown' ? 1 : -1)), items[idx].qs.length - 1);
+          render(); const box = root.querySelector(`[data-sub-box="${activeSub}"]`); if (box) box.scrollIntoView({ block: 'nearest' });
+        }
+        else if (k === 'r' || k === 'R') { e.preventDefault(); reset(); }
+        else if (k === 'h' || k === 'H') { e.preventDefault(); sideHidden = !sideHidden; LS.set('condensed.sideHidden', sideHidden); render(); }
+        else if (k === 'u' || k === 'U') { e.preventDefault(); nextTodo(); }
+      });
+
+      load(); render();
+    }
+  }
+
+  // =====================================================================
   // ===================  CURRICULUM PAGE (curriculum.html)  =============
   // =====================================================================
   // Renders the FMPM program (data/liste cours/<sem> liste cours.txt) as two
@@ -5725,6 +6004,7 @@
     bootViewer,
     bootReport,
     bootHighYield,
+    bootCondensed,
     bootCurriculum,
     bootPlaylistFMPM,
     bootData,

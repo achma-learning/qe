@@ -12,7 +12,7 @@
  * Bump CACHE to force a clean slate on a breaking change.
  * Note: service workers only run over http(s); the file:// copy is already offline.
  */
-const CACHE = 'qe-v11';
+const CACHE = 'qe-v12';
 const NETWORK_TIMEOUT_MS = 3000;
 
 // Small app shell so the dashboard opens offline on a cold start. Paths are
@@ -22,6 +22,8 @@ const SHELL = [
   './index.html',
   './report.html',
   './high-yield.html',
+  './condensed.html',
+  './data/_condensed.js',
   './curriculum.html',
   './playlist-fmpm.html',
   './data.html',

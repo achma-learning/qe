@@ -1,0 +1,1150 @@
+{
+ "module": "s9-gyneco-obstetricale",
+ "status": "reviewed",
+ "note": "Edit by re-running tools/condense-apply.js, or by hand: groups = merged questions, cases = clinical cases (show = displayed as-is, rep = same case in other sessions).",
+ "groups": [
+  [
+   "Septembre 2020#50",
+   "Janvier 2019#14",
+   "Décembre 2017#50",
+   "Décembre 2016#12"
+  ],
+  [
+   "Janvier 2024#29",
+   "Janvier 2021#39"
+  ],
+  [
+   "Février 2025#4",
+   "Rattrapage Novembre 2024#49",
+   "Rattrapage Octobre 2024#4",
+   "Juillet 2024#49",
+   "Janvier 2024#32",
+   "Juin 2023#38",
+   "Janvier 2023#31",
+   "Janvier 2022#9",
+   "Juillet 2021#4",
+   "Janvier 2021#9",
+   "Février 2020#42",
+   "Rattrapage Juin 2017#20"
+  ],
+  [
+   "Février 2025#5",
+   "Rattrapage Novembre 2024#50",
+   "Juillet 2024#50",
+   "Janvier 2024#33",
+   "Juin 2023#39",
+   "Janvier 2023#32",
+   "Janvier 2022#10",
+   "Janvier 2021#10",
+   "Février 2020#43",
+   "Décembre 2017#31",
+   "Rattrapage Juin 2017#21"
+  ],
+  [
+   "Février 2025#3",
+   "Rattrapage Novembre 2024#48",
+   "Juillet 2024#48",
+   "Janvier 2024#31",
+   "Juin 2023#37",
+   "Janvier 2023#30",
+   "Janvier 2022#8",
+   "Janvier 2021#8",
+   "Février 2020#41",
+   "Décembre 2017#30",
+   "Rattrapage Juin 2017#19"
+  ],
+  [
+   "Rattrapage Octobre 2024#3",
+   "Juillet 2021#3"
+  ],
+  [
+   "Rattrapage Novembre 2024#9",
+   "Juillet 2024#9"
+  ],
+  [
+   "Septembre 2020#9",
+   "Décembre 2017#44"
+  ],
+  [
+   "Février 2025#6",
+   "Rattrapage Octobre 2024#6",
+   "Janvier 2024#34",
+   "Juin 2023#40",
+   "Janvier 2023#33",
+   "Janvier 2022#11",
+   "Juillet 2021#6",
+   "Janvier 2021#11",
+   "Février 2020#44",
+   "Rattrapage Juin 2017#22"
+  ],
+  [
+   "Février 2025#7",
+   "Janvier 2024#35",
+   "Juin 2023#41",
+   "Janvier 2023#34",
+   "Janvier 2022#12",
+   "Janvier 2021#12",
+   "Février 2020#45",
+   "Rattrapage Juin 2017#23",
+   "Rattrapage Octobre 2024#7",
+   "Juillet 2021#7"
+  ],
+  [
+   "Septembre 2025#46",
+   "Février 2025#8",
+   "Janvier 2023#35"
+  ],
+  [
+   "Rattrapage Octobre 2024#5",
+   "Juillet 2021#5",
+   "Décembre 2017#34"
+  ],
+  [
+   "Normal 2026#19",
+   "Rattrapage Novembre 2024#14",
+   "Juillet 2024#14"
+  ],
+  [
+   "Septembre 2025#5",
+   "Décembre 2017#5",
+   "Normal 2026#18"
+  ],
+  [
+   "Septembre 2025#6",
+   "Décembre 2017#6",
+   "Juin 2023#16",
+   "Janvier 2021#29"
+  ],
+  [
+   "Juin 2023#15",
+   "Janvier 2019#24"
+  ],
+  [
+   "Rattrapage Octobre 2024#50",
+   "Janvier 2023#11",
+   "Janvier 2022#37",
+   "Juillet 2021#50",
+   "Septembre 2020#31",
+   "Février 2020#16",
+   "Janvier 2019#11"
+  ],
+  [
+   "Juin 2023#24",
+   "Janvier 2023#10"
+  ],
+  [
+   "Février 2025#44",
+   "Rattrapage Novembre 2024#10",
+   "Juillet 2024#10",
+   "Janvier 2024#25",
+   "Juin 2023#13",
+   "Janvier 2022#48",
+   "Septembre 2020#34",
+   "Janvier 2019#32",
+   "Janvier 2023#1"
+  ],
+  [
+   "Février 2025#45",
+   "Rattrapage Novembre 2024#11",
+   "Juillet 2024#11",
+   "Septembre 2020#35",
+   "Janvier 2019#31"
+  ],
+  [
+   "Janvier 2024#26",
+   "Janvier 2023#2",
+   "Janvier 2021#22"
+  ],
+  [
+   "Décembre 2017#21",
+   "Décembre 2016#17"
+  ],
+  [
+   "Rattrapage Juin 2017#48",
+   "Décembre 2016#16",
+   "Décembre 2017#20",
+   "Rattrapage Juin 2017#47"
+  ],
+  [
+   "Normal 2026#36",
+   "Février 2025#12",
+   "Septembre 2020#32",
+   "Décembre 2017#19",
+   "Rattrapage Juin 2017#46",
+   "Décembre 2016#15"
+  ],
+  [
+   "Rattrapage Novembre 2024#34",
+   "Juillet 2024#34",
+   "Janvier 2024#47",
+   "Janvier 2022#21"
+  ],
+  [
+   "Juin 2023#44",
+   "Janvier 2023#42",
+   "Février 2020#34",
+   "Janvier 2019#12"
+  ],
+  [
+   "Normal 2026#37",
+   "Février 2025#13"
+  ],
+  [
+   "Septembre 2020#33",
+   "Janvier 2019#13"
+  ],
+  [
+   "Normal 2026#30",
+   "Février 2025#36",
+   "Janvier 2023#7"
+  ],
+  [
+   "Normal 2026#29",
+   "Février 2025#41"
+  ],
+  [
+   "Septembre 2025#17",
+   "Janvier 2021#16"
+  ],
+  [
+   "Septembre 2025#19",
+   "Juin 2023#11"
+  ],
+  [
+   "Septembre 2025#20",
+   "Juin 2023#12"
+  ],
+  [
+   "Janvier 2022#46",
+   "Février 2020#21"
+  ],
+  [
+   "Janvier 2022#47",
+   "Février 2020#22"
+  ],
+  [
+   "Janvier 2019#49",
+   "Décembre 2016#45"
+  ],
+  [
+   "Rattrapage Novembre 2024#1",
+   "Juillet 2024#1",
+   "Janvier 2024#3"
+  ],
+  [
+   "Rattrapage Novembre 2024#2",
+   "Juillet 2024#2"
+  ],
+  [
+   "Rattrapage Novembre 2024#3",
+   "Juillet 2024#3"
+  ],
+  [
+   "Rattrapage Novembre 2024#4",
+   "Juillet 2024#4"
+  ],
+  [
+   "Janvier 2024#11",
+   "Janvier 2021#14"
+  ],
+  [
+   "Rattrapage Novembre 2024#16",
+   "Juillet 2024#16"
+  ],
+  [
+   "Rattrapage Novembre 2024#17",
+   "Juillet 2024#17",
+   "Février 2025#1"
+  ],
+  [
+   "Juin 2023#26",
+   "Janvier 2021#15"
+  ],
+  [
+   "Rattrapage Octobre 2024#14",
+   "Janvier 2022#7",
+   "Juillet 2021#14",
+   "Janvier 2019#37",
+   "Décembre 2016#6"
+  ],
+  [
+   "Janvier 2023#44",
+   "Septembre 2020#4",
+   "Rattrapage Juin 2017#35",
+   "Janvier 2021#37"
+  ],
+  [
+   "Rattrapage Octobre 2024#16",
+   "Juillet 2021#16",
+   "Janvier 2021#38",
+   "Janvier 2019#40",
+   "Rattrapage Juin 2017#38"
+  ],
+  [
+   "Rattrapage Octobre 2024#10",
+   "Juillet 2021#10",
+   "Septembre 2020#7",
+   "Décembre 2017#28"
+  ],
+  [
+   "Janvier 2023#49",
+   "Septembre 2020#5"
+  ],
+  [
+   "Septembre 2020#6",
+   "Février 2020#48"
+  ],
+  [
+   "Normal 2026#20",
+   "Septembre 2025#8",
+   "Décembre 2017#8",
+   "Février 2025#50",
+   "Juin 2023#18",
+   "Juin 2023#19"
+  ],
+  [
+   "Février 2025#49",
+   "Rattrapage Novembre 2024#13",
+   "Juillet 2024#13"
+  ],
+  [
+   "Septembre 2025#7",
+   "Décembre 2017#7"
+  ],
+  [
+   "Rattrapage Octobre 2024#39",
+   "Juillet 2021#39",
+   "Janvier 2022#35",
+   "Février 2020#4",
+   "Décembre 2016#22"
+  ],
+  [
+   "Normal 2026#14",
+   "Septembre 2025#2",
+   "Janvier 2024#16",
+   "Janvier 2023#21",
+   "Janvier 2021#26",
+   "Septembre 2020#15",
+   "Décembre 2017#2"
+  ],
+  [
+   "Normal 2026#15",
+   "Septembre 2025#4",
+   "Janvier 2021#28",
+   "Décembre 2017#4"
+  ],
+  [
+   "Septembre 2025#3",
+   "Janvier 2021#27",
+   "Décembre 2017#3"
+  ],
+  [
+   "Janvier 2024#15",
+   "Janvier 2023#20"
+  ],
+  [
+   "Janvier 2024#17",
+   "Janvier 2023#22"
+  ],
+  [
+   "Rattrapage Octobre 2024#40",
+   "Juillet 2021#40"
+  ],
+  [
+   "Normal 2026#13",
+   "Janvier 2021#25",
+   "Rattrapage Juin 2017#12"
+  ],
+  [
+   "Juin 2023#35",
+   "Janvier 2022#34",
+   "Février 2020#2"
+  ],
+  [
+   "Janvier 2023#43",
+   "Janvier 2022#6",
+   "Janvier 2021#35",
+   "Septembre 2020#2",
+   "Janvier 2019#36",
+   "Décembre 2016#5",
+   "Rattrapage Octobre 2024#9",
+   "Juillet 2021#9",
+   "Décembre 2017#27",
+   "Normal 2026#35",
+   "Février 2025#11",
+   "Septembre 2025#39"
+  ],
+  [
+   "Normal 2026#38",
+   "Février 2025#14",
+   "Rattrapage Novembre 2024#35",
+   "Rattrapage Octobre 2024#26",
+   "Juillet 2024#35",
+   "Janvier 2024#48",
+   "Janvier 2022#23",
+   "Juillet 2021#26",
+   "Janvier 2023#40",
+   "Février 2020#33"
+  ],
+  [
+   "Rattrapage Octobre 2024#25",
+   "Juillet 2021#25"
+  ],
+  [
+   "Janvier 2023#39",
+   "Février 2020#32",
+   "Janvier 2021#5"
+  ],
+  [
+   "Normal 2026#34",
+   "Février 2025#10",
+   "Rattrapage Novembre 2024#36",
+   "Rattrapage Octobre 2024#24",
+   "Juillet 2024#36",
+   "Janvier 2024#49",
+   "Juillet 2021#24",
+   "Janvier 2021#4",
+   "Septembre 2020#30",
+   "Décembre 2017#18",
+   "Décembre 2016#14"
+  ],
+  [
+   "Normal 2026#33",
+   "Février 2025#9",
+   "Janvier 2022#22",
+   "Janvier 2019#10",
+   "Septembre 2025#41"
+  ],
+  [
+   "Juin 2023#43",
+   "Janvier 2023#41"
+  ],
+  [
+   "Février 2025#43",
+   "Janvier 2023#3"
+  ],
+  [
+   "Février 2025#25",
+   "Rattrapage Novembre 2024#21",
+   "Rattrapage Octobre 2024#21",
+   "Juillet 2024#21",
+   "Janvier 2024#18",
+   "Janvier 2023#23",
+   "Janvier 2022#18",
+   "Juillet 2021#21"
+  ],
+  [
+   "Février 2025#27",
+   "Rattrapage Novembre 2024#22",
+   "Juillet 2024#22",
+   "Rattrapage Juin 2017#17"
+  ],
+  [
+   "Septembre 2025#28",
+   "Décembre 2017#11",
+   "Janvier 2024#20",
+   "Janvier 2023#25",
+   "Normal 2026#22",
+   "Janvier 2021#33",
+   "Septembre 2020#17"
+  ],
+  [
+   "Janvier 2024#19",
+   "Janvier 2023#24",
+   "Février 2025#26"
+  ],
+  [
+   "Septembre 2025#30",
+   "Décembre 2017#13",
+   "Février 2020#39",
+   "Janvier 2019#25",
+   "Décembre 2016#33"
+  ],
+  [
+   "Février 2025#24",
+   "Rattrapage Novembre 2024#20",
+   "Juillet 2024#20",
+   "Septembre 2025#27",
+   "Décembre 2017#10",
+   "Normal 2026#21",
+   "Février 2020#40"
+  ],
+  [
+   "Septembre 2025#29",
+   "Janvier 2021#34",
+   "Décembre 2017#12",
+   "Janvier 2024#21",
+   "Janvier 2023#26"
+  ],
+  [
+   "Rattrapage Octobre 2024#20",
+   "Juillet 2021#20",
+   "Juin 2023#32"
+  ],
+  [
+   "Juin 2023#33",
+   "Janvier 2022#17",
+   "Janvier 2021#31"
+  ],
+  [
+   "Septembre 2025#36",
+   "Février 2025#19",
+   "Septembre 2020#48",
+   "Décembre 2017#45",
+   "Décembre 2016#7"
+  ],
+  [
+   "Septembre 2025#35",
+   "Février 2025#20",
+   "Décembre 2017#46",
+   "Rattrapage Juin 2017#29"
+  ],
+  [
+   "Rattrapage Octobre 2024#22",
+   "Janvier 2022#19",
+   "Juillet 2021#22",
+   "Janvier 2021#1"
+  ],
+  [
+   "Rattrapage Novembre 2024#27",
+   "Juillet 2024#27",
+   "Janvier 2024#40",
+   "Septembre 2025#42",
+   "Juin 2023#45",
+   "Juin 2023#46"
+  ],
+  [
+   "Rattrapage Novembre 2024#28",
+   "Juillet 2024#28",
+   "Janvier 2024#41",
+   "Rattrapage Octobre 2024#23",
+   "Juillet 2021#23",
+   "Janvier 2021#2",
+   "Septembre 2020#49",
+   "Décembre 2016#8"
+  ],
+  [
+   "Rattrapage Novembre 2024#29",
+   "Juillet 2024#29",
+   "Janvier 2024#42"
+  ],
+  [
+   "Février 2025#34",
+   "Rattrapage Novembre 2024#40",
+   "Rattrapage Octobre 2024#30",
+   "Juillet 2024#40",
+   "Juillet 2021#30",
+   "Janvier 2021#46",
+   "Février 2020#29",
+   "Septembre 2020#29",
+   "Janvier 2019#9",
+   "Décembre 2016#42"
+  ],
+  [
+   "Janvier 2021#47",
+   "Février 2025#33"
+  ],
+  [
+   "Rattrapage Novembre 2024#39",
+   "Juillet 2024#39",
+   "Septembre 2020#27",
+   "Janvier 2019#7",
+   "Décembre 2016#40"
+  ],
+  [
+   "Rattrapage Octobre 2024#29",
+   "Juillet 2021#29",
+   "Février 2020#28"
+  ],
+  [
+   "Septembre 2025#49",
+   "Janvier 2022#27"
+  ],
+  [
+   "Rattrapage Novembre 2024#15",
+   "Juillet 2024#15"
+  ],
+  [
+   "Rattrapage Novembre 2024#41",
+   "Juillet 2024#41",
+   "Septembre 2020#28",
+   "Janvier 2019#8",
+   "Décembre 2016#41"
+  ],
+  [
+   "Rattrapage Octobre 2024#15",
+   "Janvier 2023#47",
+   "Juillet 2021#15",
+   "Septembre 2020#3",
+   "Janvier 2019#39",
+   "Rattrapage Juin 2017#37"
+  ],
+  [
+   "Rattrapage Octobre 2024#8",
+   "Juillet 2021#8",
+   "Décembre 2017#25"
+  ],
+  [
+   "Janvier 2023#45",
+   "Janvier 2019#38",
+   "Rattrapage Juin 2017#36",
+   "Janvier 2023#46"
+  ],
+  [
+   "Normal 2026#17",
+   "Septembre 2025#1",
+   "Décembre 2017#1",
+   "Février 2025#48",
+   "Rattrapage Novembre 2024#12",
+   "Juillet 2024#12"
+  ],
+  [
+   "Rattrapage Octobre 2024#38",
+   "Juillet 2021#38",
+   "Décembre 2016#27"
+  ],
+  [
+   "Rattrapage Octobre 2024#37",
+   "Juillet 2021#37"
+  ],
+  [
+   "Normal 2026#16",
+   "Septembre 2020#18"
+  ],
+  [
+   "Janvier 2019#26",
+   "Rattrapage Juin 2017#15"
+  ],
+  [
+   "Septembre 2025#50",
+   "Février 2025#35",
+   "Rattrapage Novembre 2024#42",
+   "Rattrapage Octobre 2024#31",
+   "Juillet 2024#42",
+   "Janvier 2022#30",
+   "Juillet 2021#31",
+   "Janvier 2021#48",
+   "Février 2020#30"
+  ],
+  [
+   "Septembre 2020#25",
+   "Janvier 2019#3",
+   "Décembre 2016#36"
+  ],
+  [
+   "Septembre 2025#9",
+   "Décembre 2017#9"
+  ],
+  [
+   "Janvier 2024#22",
+   "Janvier 2023#27",
+   "Février 2020#1"
+  ],
+  [
+   "Janvier 2024#23",
+   "Janvier 2023#28",
+   "Septembre 2020#22",
+   "Décembre 2016#23"
+  ],
+  [
+   "Normal 2026#27",
+   "Février 2025#38",
+   "Janvier 2023#6"
+  ],
+  [
+   "Rattrapage Novembre 2024#7",
+   "Juillet 2024#7"
+  ],
+  [
+   "Rattrapage Novembre 2024#8",
+   "Juillet 2024#8"
+  ],
+  [
+   "Février 2025#32",
+   "Rattrapage Novembre 2024#38",
+   "Juillet 2024#38"
+  ],
+  [
+   "Rattrapage Octobre 2024#28",
+   "Juillet 2021#28",
+   "Février 2020#27"
+  ],
+  [
+   "Rattrapage Octobre 2024#32",
+   "Juillet 2021#32",
+   "Février 2020#31"
+  ],
+  [
+   "Janvier 2021#50",
+   "Janvier 2019#5",
+   "Décembre 2016#38"
+  ],
+  [
+   "Septembre 2020#26",
+   "Janvier 2019#4",
+   "Décembre 2016#37"
+  ],
+  [
+   "Septembre 2025#48",
+   "Janvier 2022#29",
+   "Normal 2026#10"
+  ],
+  [
+   "Février 2025#17",
+   "Rattrapage Novembre 2024#18",
+   "Juillet 2024#18",
+   "Janvier 2024#27",
+   "Juin 2023#31",
+   "Janvier 2023#13",
+   "Janvier 2022#24",
+   "Janvier 2021#23",
+   "Septembre 2020#36"
+  ],
+  [
+   "Janvier 2019#21",
+   "Décembre 2017#49"
+  ],
+  [
+   "Rattrapage Novembre 2024#6",
+   "Juillet 2024#6",
+   "Janvier 2024#5"
+  ],
+  [
+   "Rattrapage Novembre 2024#5",
+   "Juillet 2024#5"
+  ],
+  [
+   "Septembre 2025#38",
+   "Février 2025#21",
+   "Rattrapage Juin 2017#30"
+  ],
+  [
+   "Février 2025#23",
+   "Janvier 2019#16",
+   "Décembre 2017#47"
+  ],
+  [
+   "Février 2025#22",
+   "Rattrapage Juin 2017#31"
+  ],
+  [
+   "Septembre 2020#8",
+   "Décembre 2017#29"
+  ],
+  [
+   "Février 2025#47",
+   "Décembre 2017#48",
+   "Rattrapage Juin 2017#32"
+  ],
+  [
+   "Normal 2026#1",
+   "Janvier 2023#12"
+  ],
+  [
+   "Janvier 2019#18",
+   "Décembre 2016#11"
+  ],
+  [
+   "Janvier 2019#19",
+   "Décembre 2016#10"
+  ],
+  [
+   "Septembre 2025#32",
+   "Février 2025#29",
+   "Rattrapage Novembre 2024#24",
+   "Juillet 2024#24",
+   "Décembre 2017#15",
+   "Rattrapage Octobre 2024#19",
+   "Juillet 2021#19"
+  ],
+  [
+   "Février 2025#28",
+   "Rattrapage Novembre 2024#23",
+   "Juillet 2024#23",
+   "Septembre 2025#31",
+   "Décembre 2017#14"
+  ],
+  [
+   "Janvier 2024#24",
+   "Janvier 2023#29",
+   "Février 2020#37",
+   "Rattrapage Octobre 2024#18",
+   "Juillet 2021#18",
+   "Janvier 2022#15",
+   "Septembre 2020#21"
+  ],
+  [
+   "Rattrapage Novembre 2024#25",
+   "Juillet 2024#25"
+  ],
+  [
+   "Janvier 2022#16",
+   "Décembre 2016#30",
+   "Janvier 2019#28"
+  ],
+  [
+   "Rattrapage Octobre 2024#1",
+   "Janvier 2024#36",
+   "Janvier 2022#13",
+   "Juillet 2021#1",
+   "Janvier 2021#13",
+   "Décembre 2017#32",
+   "Rattrapage Juin 2017#25",
+   "Normal 2026#46"
+  ],
+  [
+   "Rattrapage Octobre 2024#2",
+   "Juillet 2021#2",
+   "Février 2020#46",
+   "Décembre 2017#33",
+   "Rattrapage Juin 2017#26",
+   "Janvier 2024#37"
+  ],
+  [
+   "Septembre 2025#47",
+   "Juin 2023#42",
+   "Janvier 2023#36"
+  ],
+  [
+   "Février 2025#30",
+   "Rattrapage Novembre 2024#26",
+   "Juillet 2024#26",
+   "Rattrapage Octobre 2024#17",
+   "Juillet 2021#17",
+   "Janvier 2022#14",
+   "Décembre 2016#32",
+   "Février 2020#38",
+   "Septembre 2020#20"
+  ],
+  [
+   "Septembre 2025#33",
+   "Décembre 2017#16"
+  ],
+  [
+   "Septembre 2025#34",
+   "Décembre 2017#17"
+  ],
+  [
+   "Février 2025#31",
+   "Rattrapage Novembre 2024#37",
+   "Juillet 2024#37",
+   "Septembre 2020#23"
+  ],
+  [
+   "Rattrapage Octobre 2024#27",
+   "Juillet 2021#27",
+   "Février 2020#26"
+  ],
+  [
+   "Janvier 2019#6",
+   "Rattrapage Juin 2017#5",
+   "Décembre 2016#39"
+  ],
+  [
+   "Février 2025#18",
+   "Rattrapage Novembre 2024#19",
+   "Juillet 2024#19",
+   "Janvier 2024#28",
+   "Juin 2023#30",
+   "Janvier 2023#14",
+   "Janvier 2022#25",
+   "Janvier 2021#24",
+   "Septembre 2020#37",
+   "Janvier 2019#30"
+  ],
+  [
+   "Décembre 2017#35",
+   "Rattrapage Juin 2017#24"
+  ],
+  [
+   "Rattrapage Octobre 2024#12",
+   "Janvier 2022#5",
+   "Juillet 2021#12",
+   "Janvier 2019#34"
+  ],
+  [
+   "Rattrapage Octobre 2024#13",
+   "Juillet 2021#13",
+   "Janvier 2019#35",
+   "Décembre 2016#3"
+  ],
+  [
+   "Rattrapage Novembre 2024#33",
+   "Juillet 2024#33",
+   "Janvier 2024#46"
+  ],
+  [
+   "Septembre 2025#45",
+   "Février 2025#16",
+   "Janvier 2021#36",
+   "Rattrapage Juin 2017#34"
+  ],
+  [
+   "Septembre 2020#10",
+   "Décembre 2017#26"
+  ],
+  [
+   "Normal 2026#40",
+   "Rattrapage Novembre 2024#32",
+   "Juillet 2024#32",
+   "Janvier 2024#45"
+  ],
+  [
+   "Rattrapage Octobre 2024#11",
+   "Janvier 2022#4",
+   "Juillet 2021#11",
+   "Janvier 2019#33"
+  ],
+  [
+   "Rattrapage Novembre 2024#30",
+   "Juillet 2024#30",
+   "Janvier 2024#43"
+  ],
+  [
+   "Rattrapage Novembre 2024#31",
+   "Juillet 2024#31",
+   "Janvier 2024#44"
+  ],
+  [
+   "Normal 2026#39",
+   "Février 2025#15"
+  ],
+  [
+   "Septembre 2020#1",
+   "Décembre 2017#24"
+  ],
+  [
+   "Rattrapage Novembre 2024#43",
+   "Juillet 2024#43",
+   "Janvier 2021#49",
+   "Janvier 2019#2",
+   "Décembre 2016#35"
+  ],
+  [
+   "Septembre 2020#24",
+   "Janvier 2019#1",
+   "Décembre 2016#34",
+   "Rattrapage Juin 2017#1"
+  ],
+  [
+   "Septembre 2025#12",
+   "Janvier 2024#38",
+   "Juin 2023#21",
+   "Janvier 2023#37",
+   "Janvier 2022#32",
+   "Février 2020#14",
+   "Décembre 2017#37",
+   "Rattrapage Juin 2017#27",
+   "Normal 2026#48"
+  ],
+  [
+   "Septembre 2025#13",
+   "Janvier 2024#39",
+   "Juin 2023#22",
+   "Janvier 2023#38",
+   "Janvier 2022#33",
+   "Février 2020#15"
+  ],
+  [
+   "Septembre 2025#15",
+   "Juin 2023#23"
+  ],
+  [
+   "Janvier 2022#45",
+   "Février 2020#23"
+  ],
+  [
+   "Normal 2026#23",
+   "Janvier 2022#43"
+  ]
+ ],
+ "cases": [
+  {
+   "show": [
+    "Février 2020#18",
+    "Février 2020#19",
+    "Février 2020#20"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Janvier 2023#15",
+    "Janvier 2023#16",
+    "Janvier 2023#17",
+    "Janvier 2023#18",
+    "Janvier 2023#19"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Février 2020#24",
+    "Février 2020#25"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Janvier 2021#17",
+    "Janvier 2021#18",
+    "Janvier 2021#19",
+    "Janvier 2021#20",
+    "Janvier 2021#21"
+   ],
+   "rep": [
+    "Juin 2023#27",
+    "Juin 2023#28"
+   ]
+  },
+  {
+   "show": [
+    "Janvier 2021#44",
+    "Janvier 2021#45"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Janvier 2022#1",
+    "Janvier 2022#2"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Février 2020#6",
+    "Février 2020#7",
+    "Février 2020#8",
+    "Février 2020#9",
+    "Février 2020#10"
+   ],
+   "rep": [
+    "Juin 2023#7",
+    "Juin 2023#8",
+    "Juin 2023#9",
+    "Juin 2023#10",
+    "Septembre 2025#21",
+    "Septembre 2025#22"
+   ]
+  },
+  {
+   "show": [
+    "Rattrapage Octobre 2024#41",
+    "Rattrapage Octobre 2024#42",
+    "Rattrapage Octobre 2024#43",
+    "Rattrapage Octobre 2024#44"
+   ],
+   "rep": [
+    "Juillet 2021#41",
+    "Juillet 2021#42",
+    "Juillet 2021#43",
+    "Juillet 2021#44",
+    "Janvier 2019#42"
+   ]
+  },
+  {
+   "show": [
+    "Rattrapage Octobre 2024#33",
+    "Rattrapage Octobre 2024#34",
+    "Rattrapage Octobre 2024#35",
+    "Rattrapage Octobre 2024#36"
+   ],
+   "rep": [
+    "Juillet 2021#33",
+    "Juillet 2021#34",
+    "Juillet 2021#35",
+    "Juillet 2021#36",
+    "Juin 2023#47",
+    "Juin 2023#48",
+    "Juin 2023#49",
+    "Juin 2023#50"
+   ]
+  },
+  {
+   "show": [
+    "Rattrapage Novembre 2024#46",
+    "Rattrapage Novembre 2024#47"
+   ],
+   "rep": [
+    "Juillet 2024#46",
+    "Juillet 2024#47"
+   ]
+  },
+  {
+   "show": [
+    "Rattrapage Novembre 2024#44",
+    "Rattrapage Novembre 2024#45"
+   ],
+   "rep": [
+    "Juillet 2024#44",
+    "Juillet 2024#45"
+   ]
+  },
+  {
+   "show": [
+    "Septembre 2025#23",
+    "Septembre 2025#24",
+    "Septembre 2025#25",
+    "Septembre 2025#26"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Rattrapage Octobre 2024#45",
+    "Rattrapage Octobre 2024#46",
+    "Rattrapage Octobre 2024#47",
+    "Rattrapage Octobre 2024#48",
+    "Rattrapage Octobre 2024#49"
+   ],
+   "rep": [
+    "Juillet 2021#45",
+    "Juillet 2021#46",
+    "Juillet 2021#47",
+    "Juillet 2021#48",
+    "Juillet 2021#49",
+    "Janvier 2019#46",
+    "Janvier 2019#47"
+   ]
+  },
+  {
+   "show": [
+    "Janvier 2022#38",
+    "Janvier 2022#39",
+    "Janvier 2022#40"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Juin 2023#1",
+    "Juin 2023#2",
+    "Juin 2023#3",
+    "Juin 2023#4",
+    "Juin 2023#5"
+   ],
+   "rep": [
+    "Septembre 2020#38",
+    "Septembre 2020#39",
+    "Septembre 2020#40",
+    "Septembre 2020#41"
+   ]
+  },
+  {
+   "show": [
+    "Septembre 2020#42",
+    "Septembre 2020#43"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Février 2020#11",
+    "Février 2020#12",
+    "Février 2020#13"
+   ],
+   "rep": []
+  }
+ ]
+}
