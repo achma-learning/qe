@@ -1,0 +1,69 @@
+# s10-sante-publique — hand review. Papers are chains of case studies: each scenario block is a case.
+# Mai 2019 ≡ Juin 2019 (45/50 identical).
+case: Normal 2025#4, Normal 2025#5, Normal 2025#6, Normal 2025#7, Normal 2025#8
+case: juin 2024#4, juin 2024#5, juin 2024#6, juin 2024#7, juin 2024#8
+case: Normal 2025#19, Normal 2025#20, Normal 2025#21, Normal 2025#22, Normal 2025#23
+case: juin 2024#19, juin 2024#20, juin 2024#21, juin 2024#22, juin 2024#23
+case: juin 2024#24, juin 2024#25, juin 2024#26, juin 2024#27, juin 2024#28, juin 2024#29 | Normal 2025#24, Normal 2025#25, Normal 2025#26, Normal 2025#27, Normal 2025#28, Mai 2022#12, Mai 2022#13, Mai 2022#14, Mai 2022#15, Mai 2022#16
+case: Normal 2025#35, Normal 2025#36, Normal 2025#37, Normal 2025#38, Normal 2025#39, Normal 2025#40 | juin 2024#33, juin 2024#34, juin 2024#35, juin 2024#36, juin 2024#37, juin 2024#38
+case: Normal 2025#41, Normal 2025#42, Normal 2025#43, Normal 2025#44, Normal 2025#45, Normal 2025#46, Normal 2025#47
+case: juin 2024#44, juin 2024#45, juin 2024#46, juin 2024#47, juin 2024#48, juin 2024#49, juin 2024#50 | Mai 2021#33, Mai 2021#34, Mai 2021#35, Mai 2021#36, Mai 2021#37, Mai 2021#38, Mai 2021#39
+case: juin 2024#39, juin 2024#40, juin 2024#41, juin 2024#42, juin 2024#43 | Normal 2025#48, Normal 2025#49, Normal 2025#50
+case: Mai 2020#13, Mai 2020#14, Mai 2020#15, Mai 2020#16 | Novembre 2024#5, Novembre 2024#6
+case: Novembre 2024#20, Novembre 2024#21, Novembre 2024#22, Novembre 2024#23, Novembre 2024#24
+case: Novembre 2024#25, Novembre 2024#26, Novembre 2024#27, Novembre 2024#28, Novembre 2024#29, Novembre 2024#30 | Mai 2021#21, Mai 2021#22, Mai 2021#23, Mai 2021#24, Mai 2021#25, Mai 2021#26
+case: Novembre 2024#39, Novembre 2024#40, Novembre 2024#41, Novembre 2024#42, Novembre 2024#43
+case: Novembre 2024#44, Novembre 2024#45, Novembre 2024#46, Novembre 2024#47, Novembre 2024#48, Novembre 2024#49, Novembre 2024#50
+case: Mai 2023#1, Mai 2023#2, Mai 2023#3, Mai 2023#4
+case: Mai 2023#5, Mai 2023#6, Mai 2023#7, Mai 2023#8
+case: Mai 2023#9, Mai 2023#10
+case: Mai 2023#25, Mai 2023#26, Mai 2023#27, Mai 2023#28, Mai 2023#29
+case: Mai 2023#30, Mai 2023#31, Mai 2023#32, Mai 2023#33, Mai 2023#34
+case: Mai 2023#41, Mai 2023#42
+case: Mai 2023#43, Mai 2023#44, Mai 2023#45, Mai 2023#46
+case: Mai 2019#32, Mai 2019#33, Mai 2019#34 | Juin 2019#32, Juin 2019#33, Juin 2019#34, Mai 2023#47, Mai 2023#48, Mai 2018#34, Mai 2018#35
+case: Mai 2022#7, Mai 2022#8, Mai 2022#9, Mai 2022#10, Mai 2022#11
+case: Mai 2022#21, Mai 2022#22, Mai 2022#23, Mai 2022#24, Mai 2022#25, Mai 2022#26
+case: Mai 2022#27, Mai 2022#28, Mai 2022#29, Mai 2022#30, Mai 2022#31, Mai 2022#32, Mai 2022#33, Mai 2022#34
+case: Mai 2022#35, Mai 2022#36, Mai 2022#37, Mai 2022#38, Mai 2022#39, Mai 2022#40, Mai 2022#41, Mai 2022#42, Mai 2022#43, Mai 2022#44
+case: Mai 2022#45, Mai 2022#46, Mai 2022#47, Mai 2022#48, Mai 2022#49, Mai 2022#50
+case: Mai 2021#5, Mai 2021#6, Mai 2021#7
+case: Mai 2021#8, Mai 2021#9, Mai 2021#10, Mai 2021#11, Mai 2021#12, Mai 2021#13, Mai 2021#14, Mai 2021#15
+case: Mai 2021#28, Mai 2021#29, Mai 2021#30, Mai 2021#31, Mai 2021#32
+case: Mai 2021#40, Mai 2021#41, Mai 2021#42, Mai 2021#43, Mai 2021#44, Mai 2021#45, Mai 2021#46, Mai 2021#47, Mai 2021#48, Mai 2021#49, Mai 2021#50
+case: Mai 2020#6, Mai 2020#7, Mai 2020#8, Mai 2020#9, Mai 2020#10, Mai 2020#11, Mai 2020#12
+case: Mai 2020#23, Mai 2020#24, Mai 2020#25
+case: Mai 2020#28, Mai 2020#29, Mai 2020#30, Mai 2020#31, Mai 2020#32, Mai 2020#33, Mai 2020#34
+case: Mai 2020#35, Mai 2020#36, Mai 2020#37, Mai 2020#38, Mai 2020#39, Mai 2020#40, Mai 2020#41, Mai 2020#42, Mai 2020#43, Mai 2020#44, Mai 2020#45, Mai 2020#46, Mai 2020#47
+case: Mai 2019#8, Mai 2019#9, Mai 2019#10, Mai 2019#11, Mai 2019#12 | Juin 2019#8, Juin 2019#9, Juin 2019#10, Juin 2019#11, Juin 2019#12
+case: Mai 2019#13, Mai 2019#14, Mai 2019#15, Mai 2019#16, Mai 2019#17, Mai 2019#18, Mai 2019#19 | Juin 2019#13, Juin 2019#14, Juin 2019#15, Juin 2019#16, Juin 2019#17, Juin 2019#18, Juin 2019#19
+case: Mai 2019#35, Mai 2019#36, Mai 2019#37, Mai 2019#38, Mai 2019#39, Mai 2019#40, Mai 2019#41 | Juin 2019#35, Juin 2019#36, Juin 2019#37, Juin 2019#38, Juin 2019#39, Juin 2019#40, Juin 2019#41
+case: Mai 2018#1, Mai 2018#2, Mai 2018#3, Mai 2018#4, Mai 2018#5, Mai 2018#6, Mai 2018#7, Mai 2018#8, Mai 2018#9, Mai 2018#10, Mai 2018#11, Mai 2018#12, Mai 2018#13
+case: Mai 2018#18, Mai 2018#19
+case: Mai 2018#32, Mai 2018#33
+case: Mai 2018#36, Mai 2018#37, Mai 2018#38, Mai 2018#39, Mai 2018#40, Mai 2018#41
+case: Mai 2017#13, Mai 2017#14, Mai 2017#15, Mai 2017#16, Mai 2017#17, Mai 2017#18
+case: Mai 2017#27, Mai 2017#28, Mai 2017#29, Mai 2017#30, Mai 2017#31, Mai 2017#32
+case: Mai 2017#33, Mai 2017#34, Mai 2017#35, Mai 2017#36, Mai 2017#37, Mai 2017#38
+# --- question groups ---
+invert: Mai 2018#16
+# bismarckien ≠ beveridgien
+split G29: Mai 2018#17
+split G60: Mai 2020#26
+invert: Mai 2023#14
+# prévalence (faux) vs incidence cumulée (vrai)
+split G139: Mai 2018#30, Mai 2017#26
+# études étiologiques vs interventionnelles/expérimentales
+split G158: Novembre 2024#33, Mai 2023#36, Mai 2017#19
+# limites cas-témoins vs cohorte
+split G160: Normal 2025#30, Novembre 2024#32, Mai 2023#35, Mai 2018#24, juin 2024#30
+join G160 Mai 2023#38
+# cas-témoins → OR ; transversale → prévalence
+split G163: Juin 2019#28, Mai 2019#28, Mai 2017#20
+join G163 Normal 2025#32
+split G190: Mai 2022#19
+# déficience / handicap / incapacité are three distinct concepts
+split G196: Normal 2025#16, juin 2024#15, Mai 2022#3
+split G196: Novembre 2024#18, Juin 2019#1, Mai 2019#1
+join G196 G200
+invert: Novembre 2024#11, juin 2024#11, Novembre 2024#12, juin 2024#12
