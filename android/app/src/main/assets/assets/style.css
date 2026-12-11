@@ -1146,9 +1146,52 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   outline-offset: 2px;
 }
 body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
-/* Cap line length on long-form text so it stays readable on wide screens. */
-.qtext { max-width: 72ch; }
-.options { max-width: 880px; }
+/* ============== QUESTION PAGE LAYOUT (Training · Exam · Condensé) ============== */
+/* One reading column: header, question, propositions, buttons and feedback
+   share the same width and edges, centred in the pane on wide screens. */
+.qpane { --col: 920px; }
+.viewer .qpane > * { max-width: var(--col); margin-left: auto; margin-right: auto; }
+.viewer .qpane > .qtext { margin-top: 10px; margin-bottom: 18px; }
+/* Once checked, the second Next is the same as the primary button: keep its
+   place (nothing moves under the cursor or the thumb) but don't show it. */
+.controls .is-dup { visibility: hidden; }
+.controls + .feedback { margin-top: 12px; }
+
+/* Laptop / desktop (mouse): the button bar stays on screen at the bottom of
+   the pane when a long question or clinical case would push it out of view,
+   and the reading sizes go up a little. */
+@media (min-width: 901px) {
+  html:not(.touch-ui) .qpane > .controls {
+    position: sticky; bottom: 0; z-index: 5;
+    margin-top: 14px; padding: 10px 0 12px;
+    background: var(--panel);
+    border-top: 1px solid var(--border);
+  }
+  html:not(.touch-ui) .qpane { padding-bottom: 8px; }
+}
+@media (min-width: 1200px) {
+  .qtext { font-size: 18px; }
+  .opt .text { font-size: 15.5px; }
+  .opt { padding: 13px 16px; }
+}
+@media (min-width: 1600px) {
+  .viewer { max-width: 1560px; grid-template-columns: 260px 1fr; }
+  .qpane { --col: 1000px; }
+}
+
+/* Phone / narrow (≤ 900px): the question comes first, the question grid
+   after it (it was above and filled the first screen). */
+@media (max-width: 900px) {
+  .viewer > .sidebar { order: 2; }
+}
+/* Phone (≤ 700px), question pages only: the page links (Planner, Report…)
+   leave the top bar — dashboard and ⌘K still reach them — and so does the
+   keyboard-shortcuts button. */
+@media (max-width: 700px) {
+  body:has(.viewer, .exam-picker, .cd-missing) .topbar .topbar-link,
+  body:has(.viewer, .exam-picker, .cd-missing) .topbar .brand span:not(.logo) { display: none; }
+  html.touch-ui #qe-help { display: none; }
+}
 /* Respect reduced-motion: speed > effects. */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
