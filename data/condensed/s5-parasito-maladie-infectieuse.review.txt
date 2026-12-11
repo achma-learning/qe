@@ -1,0 +1,148 @@
+# s5-parasito-maladie-infectieuse — hand review. Papers are full of vignette chains: each chain is a case.
+# 2019 R is mostly the negative ("fausse", "ne… pas") form of 2019 N questions → inverted.
+case: janvier 2026#1, janvier 2026#2, janvier 2026#3
+case: janvier 2026#4, janvier 2026#5, janvier 2026#6
+case: Janvier 2025#1, Janvier 2025#2, Janvier 2025#3, Janvier 2025#4
+case: Janvier 2025#29, Janvier 2025#30, Janvier 2025#31
+case: Janvier 2025#32, Janvier 2025#33
+case: Janvier 2025#35, Janvier 2025#36
+case: Janvier 2025#37, Janvier 2025#38, Janvier 2025#39, Janvier 2025#40
+case: Janvier 2025#41, Janvier 2025#42, Janvier 2025#43
+case: 2024 N#1, 2024 N#2
+case: 2024 N#4, 2024 N#5 | 2024 Exceptionnel#1, 2024 Exceptionnel#2
+case: 2024 N#7, 2024 N#8, 2024 N#9
+case: 2024 R#12, 2024 R#13, 2024 R#14, 2024 R#15 | 2024 N#14, 2024 N#15, 2024 N#16, 2024 Exceptionnel#4, 2024 Exceptionnel#5, 2024 Exceptionnel#6
+case: 2024 N#18, 2024 N#19 | 2024 Exceptionnel#14, 2024 Exceptionnel#15
+case: 2024 R#3, 2024 R#4
+case: 2024 R#21, 2024 R#22 | 2024 Exceptionnel#9, 2024 Exceptionnel#10
+case: 2024 R#24, 2024 R#25
+case: 2024 Exceptionnel#20, 2024 Exceptionnel#21, 2024 Exceptionnel#22, 2024 Exceptionnel#23
+case: 2023 N#1, 2023 N#2, 2023 N#3, 2023 N#4
+case: 2023 N#7, 2023 N#8, 2023 N#9
+case: 2023 N#12, 2023 N#13, 2023 N#14, 2023 N#15, 2023 N#16, 2023 N#17 | 2021 N#1, 2021 N#2, 2021 N#3, 2021 N#4, 2021 N#5
+case: 2023 N#26, 2023 N#27, 2023 N#28, 2023 N#29
+case: 2022 N#40, 2022 N#41
+case: 2022 N#42, 2022 N#43, 2022 N#44
+case: 2022 N#46, 2022 N#47, 2022 N#48
+case: 2021 N#6, 2021 N#7
+case: 2021 N#10, 2021 N#11, 2021 N#12, 2021 N#13, 2021 N#14 | 2020 R#37, 2020 R#38, 2020 R#39
+case: 2020 N#1, 2020 N#2, 2020 N#3
+case: 2020 N#4, 2020 N#5, 2020 N#6
+case: 2020 N#7, 2020 N#8, 2020 N#9
+case: 2020 N#11, 2020 N#12
+case: 2020 N#13, 2020 N#14
+case: 2020 R#26, 2020 R#27, 2020 R#28
+case: 2020 R#29, 2020 R#30, 2020 R#31, 2020 R#32, 2020 R#33
+# --- question groups ---
+invert: 2020 R#50
+join G5 G13
+join G4 G14
+split G19: 2023 N#37
+# Entamoeba minuta / hématophage / Giardia: different organisms or forms
+split G21: 2021 N#28
+split G21: 2020 R#5
+# 2024 R and 2024 Exceptionnel ask about Giardia where 2024 N asks about Entamoeba
+join G94 2024 R#26 2024 Exceptionnel#28
+split G23: 2024 R#27, 2024 Exceptionnel#29
+join G46 G47 G48 G50
+invert: 2021 R#24
+join G61 G62 G64
+join G63 G66
+join G68 G70 G71 G72
+invert: 2019 R#16
+join G77 G79
+# pouvoir pathogène: Giardia (2024 N) vs Entamoeba (2024 R / Exc)
+split G85: 2024 N#28
+join G85 G33
+join G86 G89
+join G87 G90
+join G92 G93 G95
+# transmission oro-fécale vs vectorielle; parasites vs mycoses; sang vs selles
+split G97: 2020 N#26
+split G98: 2019 R#50
+split G99: 2020 R#2
+split G100: 2019 R#28
+join G107 G111
+invert: 2019 R#9, 2019 R#10
+join G126 G127 G131
+# confirmation: Wright → brucellose, Martin et Petit → leptospirose
+split G144: 2021 R#2, 2020 N#22
+invert: 2019 R#6, 2019 R#7
+join G157 G159 G162
+invert: 2019 R#5, 2019 R#4
+invert: 2021 R#22, 2021 N#20
+join G180 G184
+invert: 2019 R#23
+join G182 G185
+invert: 2019 R#24
+join G192 G197 G201
+join G202 G208 G210 G213
+# prophylaxie leishmaniose vs paludisme
+split G204: 2023 N#34
+# L. tropica vs L. major
+split G206: 2020 N#33
+join G206 G214
+join G216 G226
+invert: 2019 R#20
+join G217 G225 G227
+join G232 G234 G238
+join G235 G241
+join G236 G239 G242
+join G244 G249
+invert: Janvier 2025#47
+invert: 2024 R#19
+join G253 G254
+invert: 2019 R#3
+join G255 G256
+# teigne / Aspergillus / Microsporum scenario: the agent depends on the question
+split G258: 2022 N#20
+split G258: 2020 N#47
+split G259: 2019 N#50
+join G261 G264 G266 G270 G273
+split G263: 2020 R#21
+join G263 G274
+join G271 G275
+split G276: 2020 N#10
+join G296 G298
+join G297 G299
+join G300 G322
+join G301 G312 G317 G319
+join G304 G309 G315
+invert: 2022 N#24
+join G302 G316 G320
+join G306 G307 G314 G321
+join G303 G308
+split G324: 2019 N#29
+join G326 G329 G337 G340
+join G327 G335
+join G332 G336 G341 G342 G344 G345 G346
+join G331 G338
+join G347 G349
+join G347 G352 G353
+join G355 G357 G364 G370
+join G354 G361 G363
+join G358 G369
+join G382 G385
+# prophylaxie cryptosporidiose vs toxoplasmose
+split G384: 2020 R#13
+join G386 G387 G389 G390
+# "which antibiotic" for five different diseases
+join G49 2022 N#33
+join G147 2020 R#41
+split G391: 2019 N#3, 2019 R#21
+invert: 2019 R#21
+join G391 2019 N#6
+# tique-borne list vs Lyme lesion
+split G392: 2024 R#9
+join G45 G392
+invert: 2019 R#18
+join G395 G401 G408 G409
+join G402 G407 G410
+# larva migrans cutanée vs viscérale
+split G411: 2020 N#40
+join G411 G412 G413 G414 G415
+join G416 G423 G425
+join G428 G431
+join G429 G436
+join G434 G437
+join G433 G435
