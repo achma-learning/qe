@@ -1245,7 +1245,8 @@
           <div class="keys">${k('1')}–${k('9')} (picker)</div><div>Start that exam</div>
           <div class="keys">${k('Shift+Enter')}</div><div>Submit exam (press twice to confirm)</div>
           <div class="keys">Après soumission</div><div>Note /20 (barème FMPM) · « <i>{examen} validée</i> » si ≥ 10/20 (≥ 30/50) · feuille de correction A–E façon FMPM</div>
-          <div class="keys">${k('Esc')} (exam-run)</div><div>Pause and back to picker (progress kept)</div>
+          <div class="keys">${k('Esc')} (exam-run)</div><div>Pause and back to picker (progress kept, 60-min clock paused)</div>
+          <div class="keys">⏱ 60:00</div><div>Countdown like the printed paper · amber at 10 min, red at 1 min · at 0 the paper is submitted</div>
           <div class="keys">${k('↑↓←→')} (picker)</div><div>Move focus across exam tiles · <kbd>Enter</kbd> starts the focused one</div>
           <div class="keys">${k('1')}–${k('5')} (review)</div><div>Filter: all / correct / partial / wrong / skipped</div>
           <div class="keys">${k('↑↓')} ${k('J')} ${k('K')} (review)</div><div>Move focus across correction cards · <kbd>Enter</kbd> copies the focused one</div>
@@ -2727,10 +2728,29 @@
     let resetConfirm = false, resetConfirmT = null;
     let tLong = false, tLongT = null;
     let submitConfirm = false, submitConfirmT = null;
-    // Reopened straight into an exam (?exam=N: reload, Back): resume the clock
-    // from the session's start — left at 0, the banner showed minutes since 1970.
-    let examStartT = viewMode === 'exam-run' ? (examSession(activeExamIdx).startedAt || Date.now()) : 0;
-    let examTimerH = null;
+    // ----- Exam clock: 60 minutes, like the printed FMPM paper -----
+    // Counts down from EXAM_MS. Time is banked in sess.usedMs (every few
+    // seconds, on pause and when the page is hidden), so ⏸ Exit really pauses
+    // and a reload resumes where it was. At 0 the paper is collected (submitted).
+    const EXAM_MS = 60 * 60 * 1000;
+    let runFrom = viewMode === 'exam-run' ? Date.now() : 0;   // start of the running segment
+    let examTimerH = null, examTick = 0;
+    const examUsedMs = (sess) => (sess.usedMs || 0) + (runFrom ? Date.now() - runFrom : 0);
+    function bankExamTime() {
+      if (activeExamIdx == null || !runFrom) return;
+      const sess = examSession(activeExamIdx);
+      if (sess.submitted) return;
+      sess.usedMs = examUsedMs(sess);
+      runFrom = Date.now();
+      saveExamSession(activeExamIdx, sess);
+    }
+    const clockText = (ms) => {
+      const sec = Math.max(0, Math.ceil(ms / 1000));
+      return `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`;
+    };
+    const clockCls = (ms) => ms <= 60000 ? 'low' : ms <= 10 * 60000 ? 'warn' : '';
+    window.addEventListener('pagehide', bankExamTime);
+    document.addEventListener('visibilitychange', () => { if (document.hidden) bankExamTime(); });
     let examPickFocus = -1;     // keyboard focus cursor on the exam-picker tiles
     let reviewFocus = -1;       // keyboard focus cursor on the exam-review correction cards
     let reviewHover = -1;       // data-local of the review card under the mouse (Alt+C copies it)
@@ -2939,6 +2959,8 @@
     }
 
     function render() {
+      // Exam mode looks like the printed paper: white page, black text.
+      document.documentElement.classList.toggle('exam-paper', viewMode.startsWith('exam'));
       if (viewMode === 'exam-pick')   return renderExamPicker();
       if (viewMode === 'exam-run')    return renderExamRun();
       if (viewMode === 'exam-review') return renderExamReview();
@@ -3078,7 +3100,7 @@
         sess.startedAt = Date.now();
         saveExamSession(ei, sess);
       }
-      examStartT = (sess.startedAt || Date.now());
+      runFrom = sess.submitted ? 0 : Date.now();
       try {
         const u = new URL(location.href);
         u.searchParams.set('exam', String(ei));
@@ -3087,6 +3109,7 @@
       render();
     }
     function exitExam() {
+      bankExamTime(); runFrom = 0;       // ⏸ pause: the clock stops until the exam is reopened
       viewMode = 'exam-pick';
       activeExamIdx = null;
       stopExamTimer();
@@ -3097,13 +3120,14 @@
       } catch {}
       render();
     }
-    function submitExam() {
+    function submitExam(prefix) {
       if (activeExamIdx == null) return;
       const ei = activeExamIdx;
+      bankExamTime(); runFrom = 0;
       const sess = examSession(ei);
       sess.submitted = true;
       sess.submittedAt = Date.now();
-      sess.durationSec = Math.max(1, Math.floor((Date.now() - (sess.startedAt || Date.now())) / 1000));
+      sess.durationSec = Math.max(1, Math.round(Math.min(sess.usedMs || 0, EXAM_MS) / 1000));
       saveExamSession(ei, sess);
       // Feed the streak/trend: count each answered (non-skipped) question once.
       const grp = exams[ei];
@@ -3119,7 +3143,7 @@
       const rv = examRuleVerdict(ei);
       const detail = rv.split ? ' · ' + rv.parts.map(p => `${p.name} ${p.correct}/${p.n}`).join(' · ') : ` (${sc.correct}/${sc.total})`;
       const icon = { val: '✅', elem: '🟠', comp: '🟠', fail: '❌' }[rv.overall];
-      toast(`${icon} ${grp.name} — ${RULE_LABEL[rv.overall]} — ${rv.note.toFixed(2)}/20${detail}`, rv.overall === 'val' ? 'ok' : 'warn');
+      toast(`${prefix || ''}${icon} ${grp.name} — ${RULE_LABEL[rv.overall]} — ${rv.note.toFixed(2)}/20${detail}`, rv.overall === 'val' && !prefix ? 'ok' : 'warn');
       viewMode = 'exam-review';
       stopExamTimer();
       reviewFilter = 'all';
@@ -3293,6 +3317,7 @@
           <div class="head">
             <h2>📝 Exam Mode — ${escapeHtml(module.name)}</h2>
             <p>Pick an exam to take. You'll answer every question in one sitting, with no feedback. Submit at the end to see the full correction.</p>
+            <p>⏱ <b>60 minutes</b>, comme l'épreuve papier : le chrono démarre à l'ouverture, ⏸ Exit le met en pause, et à 0 la copie est ramassée (soumise) automatiquement.</p>
             ${examRuleInfoHtml()}
             <div class="hint">
               <kbd>1</kbd>–<kbd>9</kbd> open · <kbd>↑↓←→</kbd> focus · <kbd>Enter</kbd> start ·
@@ -3347,11 +3372,19 @@
     function startExamTimer() {
       stopExamTimer();
       examTimerH = setInterval(() => {
+        if (viewMode !== 'exam-run' || activeExamIdx == null) return;
+        const sess = examSession(activeExamIdx);
+        const left = EXAM_MS - examUsedMs(sess);
+        if (left <= 0) {
+          stopExamTimer();
+          submitExam('⏰ 60 min écoulées — copie ramassée · ');
+          return;
+        }
+        if (++examTick % 5 === 0) bankExamTime();
         const banner = document.getElementById('exam-banner-timer');
         if (banner) {
-          const sec = Math.floor((Date.now() - examStartT) / 1000);
-          const m = Math.floor(sec / 60), s = String(sec % 60).padStart(2, '0');
-          banner.textContent = `${m}:${s}`;
+          banner.textContent = clockText(left);
+          banner.className = 'timer ' + clockCls(left);
         }
       }, 1000);
     }
@@ -3399,8 +3432,7 @@
 
       const answered = Object.keys(sess.picked || {}).filter(k => (sess.picked[k] || []).length > 0).length;
       const pct = total ? (answered / total) * 100 : 0;
-      const elapsedSec = Math.floor((Date.now() - examStartT) / 1000);
-      const elapsedM = Math.floor(elapsedSec / 60), elapsedS = String(elapsedSec % 60).padStart(2, '0');
+      const leftMs = EXAM_MS - examUsedMs(sess);
 
       root.innerHTML = `
         <div class="viewer ${cfg.sidebarHidden ? 'no-sidebar' : ''}">
@@ -3415,7 +3447,7 @@
               <span class="dot"></span>
               <span class="label">EXAM</span>
               <span>${escapeHtml(grp.name)} · Q ${localIdx + 1}/${total} · ${answered} answered</span>
-              <span class="timer" id="exam-banner-timer">${elapsedM}:${elapsedS}</span>
+              <span class="timer ${clockCls(leftMs)}" id="exam-banner-timer" title="Temps restant — 60 min comme l'épreuve papier ; ⏸ Exit met le chrono en pause">${clockText(leftMs)}</span>
             </div>
             <div class="qhead">
               <div class="qmeta">Q <b>${q.qn}</b> / ${total}</div>

@@ -42,6 +42,36 @@ html.light {
 }
 
 * { box-sizing: border-box; }
+/* Exam mode = the printed FMPM paper: white page, black text, ticks in ink
+   blue. Overrides the dark and light themes while an exam is open. */
+html.exam-paper, html.light.exam-paper {
+  --bg: #ffffff;
+  --bg-elev: #ffffff;
+  --bg-soft: #ffffff;
+  --panel: #ffffff;
+  --border: #bdbdbd;
+  --text: #000000;
+  --text-dim: #333333;
+  --text-faint: #666666;
+  --accent: #1d3fbf;
+  --accent-2: #1d3fbf;
+  --ok: #047857;
+  --warn: #b45309;
+  --bad: #b91c1c;
+  --kbd-bg: #f2f2f2;
+  --kbd-border: #bdbdbd;
+  --link: #1d3fbf;
+  --shadow: none;
+}
+html.exam-paper .topbar { background: rgba(255,255,255,.95); }
+html.exam-paper .opt { border-width: 1px; }
+html.exam-paper .opt .letter { border-color: #000; }
+html.exam-paper .opt.selected { background: rgba(29,63,191,.06); }
+html.exam-paper .exam-banner { background: #fff; border: 1px solid #000; }
+html.exam-paper .exam-banner .dot { background: #000; animation: none; }
+html.exam-paper .exam-banner .timer { font-size: 15px; }
+html.exam-paper .qtext { font-weight: 500; }
+
 html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--sans); }
 body { min-height: 100vh; }
 
@@ -709,6 +739,7 @@ html.light .hero-stats .stat { background: rgba(0,0,0,.025); }
 .exam-banner .label { font-weight: 700; }
 .exam-banner .timer { margin-left: auto; font-weight: 700; font-variant-numeric: tabular-nums; }
 .exam-banner .timer.low { color: var(--bad); }
+.exam-banner .timer.warn { color: var(--warn); }
 @keyframes qe-blink { 50% { opacity: .35; } }
 
 /* ============== REVIEW SCREEN ============== */
