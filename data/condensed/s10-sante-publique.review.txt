@@ -67,3 +67,6 @@ split G196: Normal 2025#16, juin 2024#15, Mai 2022#3
 split G196: Novembre 2024#18, Juin 2019#1, Mai 2019#1
 join G196 G200
 invert: Novembre 2024#11, juin 2024#11, Novembre 2024#12, juin 2024#12
+# second pass over single questions
+join G40 Mai 2018#17
+join G232 G236
