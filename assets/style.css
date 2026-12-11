@@ -1868,3 +1868,24 @@ html.light .pl-row:nth-child(even) { background: rgba(0,0,0,.018); }
 .upd-notes { margin-top: 8px; }
 .upd-notes summary { cursor: pointer; color: var(--accent); font-size: 13px; }
 .upd-notes pre { white-space: pre-wrap; font-family: inherit; font-size: 12.5px; max-height: 40vh; overflow: auto; margin: 6px 0 0; color: var(--text-dim); }
+
+/* ============== COURS (Google Drive) ============== */
+.overlay .panel.cours-panel { max-width: 640px; }
+.cours-panel .cp-cours { margin: 12px 0 4px; }
+.cours-panel .cp-name { font-weight: 700; font-size: 14.5px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+.cours-panel .cp-group { font-family: var(--mono); font-size: 11px; font-weight: 400; color: var(--text-dim); background: var(--bg-soft); border-radius: 5px; padding: 1px 7px; }
+.cours-panel .cp-file, .cours-panel .cp-folder {
+  display: flex; align-items: center; gap: 10px; padding: 9px 12px; margin: 5px 0;
+  border: 1px solid var(--border); border-radius: 9px; color: var(--text); background: var(--bg-soft);
+}
+.cours-panel .cp-file:hover, .cours-panel .cp-folder:hover { border-color: var(--accent); text-decoration: none; }
+.cours-panel .cp-ico { font-size: 17px; flex-shrink: 0; }
+.cours-panel .cp-t { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.cours-panel .cp-meta { font-family: var(--mono); font-size: 11px; color: var(--text-dim); white-space: nowrap; }
+.cours-panel .cp-none { color: var(--text-dim); font-size: 13px; padding: 4px 2px; }
+.cours-panel .cp-folders { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0 8px; }
+.cp-revise { margin-top: 10px; font-size: 13px; }
+.viewer .qpane > .cp-revise { margin-left: max(0px, calc((100% - var(--col)) / 2)); display: block; }
+.lf-row .lf-doc { text-decoration: none; margin-left: 4px; opacity: .75; }
+.lf-row .lf-doc:hover { opacity: 1; }
+@media (max-width: 600px) { .cours-panel .cp-meta { white-space: normal; } }

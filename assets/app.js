@@ -1833,6 +1833,7 @@
     if (onViewer) {
       items.push({ icon: '#️⃣', title: 'Go to question…', hint: 'G', run: () => { if (state.viewer && state.viewer.gotoPrompt) state.viewer.gotoPrompt(); } });
       items.push({ icon: '🏷', title: 'Filtrer par cours (curriculum)', sub: 'questions d\'un ou plusieurs cours du module', hint: 'C', run: () => { if (state.viewer && state.viewer.lessonFilter) state.viewer.lessonFilter(); } });
+      if (state.viewer && state.viewer.openCours) items.push({ icon: '📄', title: 'Ouvrir le cours (Google Drive)', sub: 'fichiers du cours de la question en cours + dossiers du module', run: () => state.viewer.openCours() });
       items.push({ icon: '📚', title: 'Switch module', hint: 'M', run: showModuleSwitcher });
       items.push({ icon: '🏠', title: 'Back to dashboard', hint: '0', run: go('../index.html') });
     }
@@ -2817,6 +2818,11 @@
         ?? filterList.find(i => !(answers[i] && answers[i].checked));
       idx = firstOpen != null ? firstOpen : filterList[0];
     }
+    // First cours of a question, for the "Revoir le cours" button.
+    function coursLabel(ks) {
+      const l = (ks || []).find(k => /^l\d+$/.test(k));
+      return l ? lessonInfo.lessons[+l.slice(1)] : '';
+    }
     function lessonKeyLabel(k) {
       if (k.startsWith('t:')) return k.slice(2);
       const i = parseInt(k.slice(1), 10);
@@ -3047,10 +3053,12 @@
                 <button id="btn-loadout" title="Loadout (T)">${preset.emoji} ${preset.q}/${preset.a}</button>
                 <button id="btn-mod" title="Module switcher (M)">📚</button>
                 <button id="btn-lessons" class="${filterList ? 'active' : ''}" title="Filtrer par cours (C)">🏷${filterList ? ' ' + filterList.length : ''}</button>
+                ${hasCoursLinks(lessonInfo) ? '<button id="btn-cours" title="Ouvrir le cours de cette question (Google Drive)">📄 Cours</button>' : ''}
               </div>
               <div class="progress" title="${answeredCount}/${total}"><span style="width:${pct}%"></span></div>
             </div>
             ${feedback}
+            ${checked && hasCoursLinks(lessonInfo) ? `<button type="button" class="cp-revise" id="btn-cours-fb">📄 Revoir le cours${coursLabel(qKeys[idx]) ? ' : ' + escapeHtml(coursLabel(qKeys[idx])) : ''}</button>` : ''}
           </div>
         </div>
       `;
@@ -3069,6 +3077,9 @@
       root.querySelector('#btn-loadout').addEventListener('click', cyclePreset);
       root.querySelector('#btn-mod').addEventListener('click', showModuleSwitcher);
       root.querySelector('#btn-lessons').addEventListener('click', showLessonFilter);
+      const openCours = () => openCoursPanel(lessonInfo, qKeys[idx], module.name);
+      root.querySelector('#btn-cours')?.addEventListener('click', openCours);
+      root.querySelector('#btn-cours-fb')?.addEventListener('click', openCours);
       const fbar = root.querySelector('.lf-bar');
       if (fbar) {
         fbar.querySelector('.lf-bar-edit').addEventListener('click', showLessonFilter);
@@ -3608,6 +3619,7 @@
               <span class="ri-spacer"></span>
               ${q.topic ? `<span class="topic">${escapeHtml(q.topic)}</span>` : ''}
               <button class="ri-copy" type="button" title="Copier le prompt de correction (énoncé + ma réponse + correction officielle)">📋 Copier</button>
+              ${hasCoursLinks(lessonInfo) ? '<button class="ri-cours" type="button" title="Ouvrir le cours de cette question (Google Drive)">📄 Cours</button>' : ''}
             </div>
             ${annulBannerHtml(q, true)}
             <div class="ri-q">${escapeHtml(q.text)}</div>
@@ -3713,6 +3725,11 @@
           e.preventDefault();
           e.stopPropagation();
           copyReviewItemEl(item);
+        });
+        const cb = item.querySelector('.ri-cours');
+        if (cb) cb.addEventListener('click', (e) => {
+          e.preventDefault(); e.stopPropagation();
+          openCoursPanel(lessonInfo, qKeys[examStarts[activeExamIdx] + j], module.name);
         });
       });
       root.querySelectorAll('.q-chip[data-idx]').forEach(el => {
@@ -4362,6 +4379,7 @@
       stopTimer,
       gotoPrompt: gotoQuestionPrompt,
       lessonFilter: showLessonFilter,
+      openCours: hasCoursLinks(lessonInfo) ? () => { if (viewMode !== 'exam-run') openCoursPanel(lessonInfo, qKeys[idx], module.name); } : null,
       hwNav,
     };
   }
@@ -5001,9 +5019,12 @@
     };
     const rowHtml = (r) => {
       const empty = !keyCounts.has(r.key);
+      // 📄 the cours' first Drive file (opens Drive; doesn't toggle the row)
+      const li = /^l\d+$/.test(r.key) ? +r.key.slice(1) : -1;
+      const doc = li >= 0 && lessonInfo && lessonInfo.links && lessonInfo.links.l && lessonInfo.links.l[li];
       return `<div class="lf-row${r.group ? ' lf-group' : ''}${r.parent ? ' lf-child' : ''}${empty ? ' empty' : ''}" data-key="${escapeHtml(r.key)}"${r.parent ? ` data-parent="${r.parent}"` : ''} data-search="${escapeHtml([r.label, ...(r.group ? [] : rawTopics.get(r.key) || [])].join(' | '))}">
         <span class="lf-check" aria-hidden="true"></span>
-        <span class="label">${escapeHtml(r.label)}</span>
+        <span class="label">${escapeHtml(r.label)}${doc ? ` <a class="lf-doc" href="${escapeHtml(doc[0][1])}" target="_blank" rel="noopener" title="Cours sur Google Drive : ${escapeHtml(doc.map(d => d[0]).join(' · '))}">📄</a>` : ''}</span>
         <span class="right${accCls(r.key)}">${statTxt(r.key)}</span>
       </div>`;
     };
@@ -5064,6 +5085,7 @@
       r.setAttribute('role', 'checkbox');
       r.addEventListener('click', () => toggleRow(r));
     });
+    panel.querySelectorAll('.lf-doc').forEach(a => a.addEventListener('click', (e) => e.stopPropagation()));
     search.addEventListener('input', () => {
       const q = norm(search.value);
       const shown = new Set();
@@ -5124,6 +5146,41 @@
     if (!window.matchMedia || !window.matchMedia('(pointer: coarse)').matches) setTimeout(() => search.focus(), 0);
     // Accent/case-insensitive search ("hepatite" finds "Hépatites").
     function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  }
+
+  // ===== Google Drive course files (data/liste cours/lesson-links.json → QE_LESSONS[slug].links) =====
+  // links = { f: [[label, href, isRecording]], l: { "<lesson idx>": [[title, href, prof, year]] } }
+  const hasCoursLinks = (info) => !!(info && info.links);
+  function coursFileIcon(t) {
+    const ext = (String(t).match(/\.([a-z0-9]+)\s*$/i) || [])[1] || '';
+    return /pdf/i.test(ext) ? '📕' : /pptx?|key/i.test(ext) ? '📊' : /docx?/i.test(ext) ? '📝' : /mp4|wmv|m4a|mp3|aac|webm/i.test(ext) ? '🎧' : '📄';
+  }
+  // Panel listing the course files of the given filter keys ('l<i>' lessons; other keys
+  // only name the topic), then the module's Drive folders. Links open in Drive.
+  function openCoursPanel(info, keys, title) {
+    if (document.querySelector('.overlay')) { closeOverlays(); return; }
+    const lk = info && info.links;
+    const lessons = [...new Set((keys || []).filter(k => /^l\d+$/.test(k)).map(k => +k.slice(1)))];
+    const groupsOnly = lessons.length ? [] : [...new Set((keys || []).filter(k => /^g\d+$/.test(k)).map(k => +k.slice(1)))];
+    const fileRow = (f) => `<a class="cp-file" href="${escapeHtml(f[1])}" target="_blank" rel="noopener">
+        <span class="cp-ico">${coursFileIcon(f[0])}</span>
+        <span class="cp-t">${escapeHtml(String(f[0]).replace(/\.[a-z0-9]+\s*$/i, '').replace(/[_]+/g, ' ').trim())}</span>
+        <span class="cp-meta">${escapeHtml([f[2], f[3]].filter(Boolean).join(' · '))}</span></a>`;
+    const coursHtml = lessons.map(i => {
+      const files = (lk && lk.l && lk.l[i]) || [];
+      return `<div class="cp-cours"><div class="cp-name">${escapeHtml(info.lessons[i])}<span class="cp-group">${escapeHtml(info.groups[info.lessonGroup[i]] || '')}</span></div>
+        ${files.length ? files.map(fileRow).join('') : '<div class="cp-none">Pas de fichier pour ce cours dans le Drive — voir les dossiers du module ci-dessous.</div>'}</div>`;
+    }).join('');
+    const other = !lessons.length
+      ? `<div class="cp-none">${groupsOnly.length ? `Rattachée au sous-module <b>${escapeHtml(groupsOnly.map(g => info.groups[g]).join(', '))}</b>, sans cours précis` : 'Cette question n\'est rattachée à aucun cours du curriculum'} : voir les dossiers du module.</div>` : '';
+    const folders = lk && lk.f && lk.f.length
+      ? `<div class="group-title">Dossiers du module</div><div class="cp-folders">${lk.f.map(f => `<a class="cp-folder" href="${escapeHtml(f[1])}" target="_blank" rel="noopener">${f[2] ? '🎧' : '📁'} ${escapeHtml(f[0])}</a>`).join('')}</div>` : '';
+    makeOverlay((panel) => {
+      panel.classList.add('cours-panel');
+      panel.innerHTML = `<h3>📄 Cours${title ? ` — <span class="lf-cur">${escapeHtml(title)}</span>` : ''}</h3>
+        ${coursHtml}${other}${folders}
+        <div class="esc-hint">S'ouvre dans Google Drive (internet nécessaire) · <kbd>Esc</kbd> fermer</div>`;
+    });
   }
 
   // Filter keys of one question: its per-question classification, else its topic.
@@ -5392,11 +5449,13 @@
                 <button id="cd-side" title="Navigation (H)">${sideHidden ? '☰ Afficher' : '☰ Masquer'}</button>
                 <button id="cd-todo" title="Prochain item pas encore fait (U)">⏭ Non fait</button>
                 ${info || known.size > 1 ? `<button id="cd-filter" class="${view ? 'active' : ''}" title="Filtrer par sous-module ou cours (C)">🏷 ${view ? 'Filtre' : 'Cours'}</button>` : ''}
+                ${hasCoursLinks(info) ? '<button id="cd-cours" title="Ouvrir le cours de cet item (Google Drive)">📄 Drive</button>' : ''}
                 ${focusBtnHtmlCd()}
               </div>
               <div class="progress" title="${doneN}/${scope.length}"><span style="width:${scope.length ? doneN / scope.length * 100 : 0}%"></span></div>
             </div>
             ${feedback}
+            ${checked && hasCoursLinks(info) ? `<button type="button" class="cp-revise" id="cd-cours-fb">📄 Revoir le cours${cours.length ? ' : ' + escapeHtml(cours[0]) + (cours.length > 1 ? ' +' + (cours.length - 1) : '') : ''}</button>` : ''}
           </div>
         </div>`;
       wire();
@@ -5458,6 +5517,9 @@
       root.querySelector('#cd-prev').onclick = () => go(step(-1));
       root.querySelector('#cd-next').onclick = () => go(step(1));
       const fb = root.querySelector('#cd-filter'); if (fb) fb.onclick = openFilter;
+      const openCd = () => openCoursPanel(info, itemKeys[idx], D.name);
+      const cb = root.querySelector('#cd-cours'); if (cb) cb.onclick = openCd;
+      const cf = root.querySelector('#cd-cours-fb'); if (cf) cf.onclick = openCd;
       const fe = root.querySelector('.lf-bar-edit'); if (fe) fe.onclick = openFilter;
       const fc = root.querySelector('.lf-bar-clear'); if (fc) fc.onclick = () => setFilter([]);
       root.querySelector('#cd-check').onclick = check;
@@ -5494,7 +5556,7 @@
     });
 
     load(); render();
-    return { hwNav: (dir) => { if (dir > 0) check(); else go(step(-1)); }, render, lessonFilter: openFilter, startTimer() {}, stopTimer() {} };
+    return { hwNav: (dir) => { if (dir > 0) check(); else go(step(-1)); }, render, lessonFilter: openFilter, openCours: hasCoursLinks(info) ? () => openCoursPanel(info, itemKeys[idx], D.name) : null, startTimer() {}, stopTimer() {} };
   }
 
   // =====================================================================
