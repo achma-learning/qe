@@ -61,13 +61,18 @@
       key === `answers.${slug}` ||
       key === `current.${slug}` ||
       key === `progress.${slug}` ||
+      key === `stats.${slug}` ||
+      key === `condensed.${slug}` ||
+      key === `condensed.cur.${slug}` ||
       key.startsWith(`exam.${slug}.`)
     );
     return n;
   }
-  // Wipe just one exam's session (used in the exam picker / review screen).
-  function resetExamProgress(slug, ei) {
+  // Wipe just one exam's session (used in the exam picker / review screen),
+  // and the exam results it fed into the statistics (questions start..start+count).
+  function resetExamProgress(slug, ei, start, count) {
     LS.del(`exam.${slug}.${ei}`);
+    if (start != null) forgetResults(slug, (q, v) => v[2] === 'e' && q >= start && q < start + count);
   }
   // Wipe training-mode answers for a specific exam range only. The training
   // 'current' cursor is left alone; the user can keep where they were.
@@ -86,9 +91,63 @@
     return removed;
   }
 
+  // ===== Results of every mode (Training, Exam, Condensé) =====
+  // qe:stats.<slug> = { "<qIdx>": [score, ts, mode] }: the latest Exam ('e') or
+  // Condensé ('c') result of each question; score 1 = correct, 0.5 = partial,
+  // 0 = wrong (questions without an official key are never recorded). Training
+  // keeps its own qe:answers.<slug>; moduleResults() merges both and the most
+  // recent attempt wins. qIdx = index in data/<slug>.data.js (parse order; the
+  // viewer's flat questions[] and the Condensé items' `qi` use the same one).
+  function recordResults(slug, entries, mode) {        // entries: [[qIdx, score, ts?], …]
+    if (!entries || !entries.length) return;
+    const st = LS.get(`stats.${slug}`, {}) || {};
+    const now = Date.now();
+    for (const [q, sc, ts] of entries) {
+      const t = ts || now, cur = st[q];
+      if (!cur || cur[1] <= t) st[q] = [sc, t, mode];
+    }
+    LS.set(`stats.${slug}`, st);
+  }
+  // Drop recorded results matching pred(qIdx, [score, ts, mode]).
+  function forgetResults(slug, pred) {
+    const st = LS.get(`stats.${slug}`, null);
+    if (!st) return;
+    let n = 0;
+    for (const k of Object.keys(st)) if (pred(+k, st[k])) { delete st[k]; n++; }
+    if (n) LS.set(`stats.${slug}`, st);
+  }
+  // qIdx → { s: score, ts, m: 't' | 'e' | 'c' } — latest graded attempt per question, any mode.
+  function moduleResults(slug) {
+    const map = new Map();
+    const ans = LS.get(`answers.${slug}`, {}) || {};
+    for (const [k, rec] of Object.entries(ans)) {
+      if (!rec || !rec.checked || rec.unknown) continue;
+      map.set(+k, { s: rec.correct ? 1 : rec.partial ? 0.5 : 0, ts: rec.ts || 0, m: 't' });
+    }
+    const st = LS.get(`stats.${slug}`, {}) || {};
+    for (const [k, v] of Object.entries(st)) {
+      if (!Array.isArray(v)) continue;
+      const cur = map.get(+k);
+      if (!cur || v[1] >= cur.ts) map.set(+k, { s: v[0], ts: v[1], m: v[2] });
+    }
+    return map;
+  }
+  // Counts for one module: answered (any mode), correct / partial / wrong, and
+  // which mode the latest answer came from.
+  function moduleResultSummary(slug) {
+    const r = { answered: 0, correct: 0, partial: 0, wrong: 0, byMode: { t: 0, e: 0, c: 0 } };
+    for (const v of moduleResults(slug).values()) {
+      r.answered++;
+      if (v.s >= 1) r.correct++; else if (v.s > 0) r.partial++; else r.wrong++;
+      r.byMode[v.m] = (r.byMode[v.m] || 0) + 1;
+    }
+    return r;
+  }
+
   // ===== Global stats =====
-  // Aggregates every qe:progress.* + qe:answers.* + qe:exam.*.* into a single
-  // summary used by the dashboard. Cheap enough to recompute on every render
+  // Aggregates every module's results — Training (qe:answers.*), submitted exams
+  // and Condensé (qe:stats.*) — plus the exam sessions into a single summary used
+  // by the dashboard and the planner. Cheap enough to recompute on every render
   // (≤22 modules, all keys in localStorage).
   function computeGlobalStats() {
     const mods = window.QE_MODULES || [];
@@ -96,31 +155,25 @@
     let totalQuestions = 0, totalAnswered = 0, totalCorrect = 0;
     let totalPartial = 0, totalWrong = 0;
     let modulesTouched = 0, examSessions = 0, examsSubmitted = 0;
+    const byMode = { t: 0, e: 0, c: 0 };
     const perModule = [];
     for (const m of mods) {
       const prog = LS.get(`progress.${m.slug}`, null);
       const cnt = counts[m.slug];
       const total = (prog && prog.total) || (cnt && cnt.questions) || 0;
       totalQuestions += total;
-      const ans = LS.get(`answers.${m.slug}`, {});
-      let answered = 0, correct = 0, partial = 0, wrong = 0;
-      for (const rec of Object.values(ans)) {
-        if (!rec || !rec.checked) continue;
-        // Questions without an official correction can't be graded — leave
-        // them out of every metric so accuracy stays honest.
-        if (rec.unknown) continue;
-        answered++;
-        if (rec.correct) correct++;
-        else if (rec.partial) partial++;
-        else wrong++;
-      }
+      // Questions without an official correction can't be graded — they are
+      // left out of every metric so accuracy stays honest.
+      const r = moduleResultSummary(m.slug);
+      const { answered, correct, partial, wrong } = r;
+      for (const k in byMode) byMode[k] += r.byMode[k] || 0;
       if (answered > 0) modulesTouched++;
       totalAnswered += answered;
       totalCorrect += correct;
       totalPartial += partial;
       totalWrong += wrong;
       perModule.push({
-        slug: m.slug, name: m.name, sem: m.sem, total, answered, correct, partial, wrong,
+        slug: m.slug, name: m.name, sem: m.sem, total, answered, correct, partial, wrong, byMode: r.byMode,
         accuracy: answered > 0 ? (correct + partial * 0.5) / answered : 0,
       });
     }
@@ -142,7 +195,7 @@
     return {
       totalQuestions, totalAnswered, totalCorrect, totalPartial, totalWrong,
       modulesTouched, totalModules: mods.length,
-      examSessions, examsSubmitted, accuracy, perModule,
+      examSessions, examsSubmitted, accuracy, perModule, byMode,
     };
   }
 
@@ -773,7 +826,7 @@
   function logActivity(correct, ms) {
     const a = LS.get('activity', {});
     const key = localDayStr();
-    const d = a[key] || { answered: 0, correct: 0, ms: 0 };
+    const d = actRec(a[key]) || { answered: 0, correct: 0, ms: 0 };
     d.answered++;
     if (correct) d.correct++;
     d.ms += Math.max(0, ms || 0);
@@ -783,8 +836,11 @@
     if (keys.length > 400) keys.slice(0, keys.length - 400).forEach(k => delete a[k]);
     LS.set('activity', a);
   }
+  // Before 1.6 the Condensé trainer wrote a bare count (UTC day) instead of a record.
+  function actRec(v) { return typeof v === 'number' ? { answered: v, correct: 0, ms: 0 } : v; }
   function computeActivity() {
     const a = LS.get('activity', {});
+    for (const k of Object.keys(a)) a[k] = actRec(a[k]);
     const today = a[localDayStr()] || { answered: 0, correct: 0, ms: 0 };
     // Current streak: consecutive days with activity, ending today or yesterday
     // (so the streak survives until midnight even before you study today).
@@ -998,7 +1054,7 @@
   // first) opens instead of the question bank; see runCondensed().
   const MODES = ['training', 'exam', 'condensed'];
   function getMode() { const m = LS.get('mode', 'training'); return MODES.includes(m) ? m : 'training'; }
-  function setMode(m) { LS.set('mode', m); renderModePill(); }
+  function setMode(m) { LS.set('mode', m); LS.set('modePillUsed', true); renderModePill(); }
 
   // ===== Visible-modules preference (dashboard) =====
   // Which modules show on the dashboard (and therefore which the 1–9 jump keys
@@ -1022,6 +1078,8 @@
     const m = getMode();
     pill.classList.toggle('exam', m === 'exam');
     pill.classList.toggle('condensed', m === 'condensed');
+    // A soft ring on the dot until the user has switched mode once (any way).
+    pill.classList.toggle('nudge', !LS.get('modePillUsed', false));
     pill.querySelector('.label').textContent = m === 'exam' ? 'Exam' : m === 'condensed' ? 'Condensé' : 'Training';
     pill.title = m === 'exam'
       ? 'Mode: Exam (full exam, correction at end). Click to switch to Condensé.'
@@ -1414,6 +1472,7 @@
         const oldMode = getMode();
         const newMode = panel.querySelector('input[name="set-mode"]:checked').value;
         LS.set('mode', newMode);
+        if (newMode !== oldMode) LS.set('modePillUsed', true);
         LS.set('autoAdvance', cfg.autoAdvance);
         LS.set('multiSelect', cfg.multiSelect);
         LS.set('showCorrectionOnCopy', cfg.showCorrectionOnCopy);
@@ -1470,20 +1529,18 @@
       const m = modBySlug[slug];
       if (!m) continue;
       const ti = topics[slug];
-      const ans = LS.get(`answers.${slug}`, {});
       const acc = ti.t.map(() => ({ answered: 0, correct: 0, partial: 0, wrong: 0, firstWrongQ: -1, lastTs: 0 }));
       const modAcc = { answered: 0, correct: 0, partial: 0, wrong: 0, firstWrongQ: -1, lastTs: 0 };
-      for (const [qIdxStr, rec] of Object.entries(ans)) {
-        if (!rec || !rec.checked || rec.unknown) continue;
-        const qIdx = parseInt(qIdxStr, 10);
+      // Latest graded attempt of each question, whatever the mode.
+      for (const [qIdx, rec] of moduleResults(slug)) {
         const tIdx = ti.q[qIdx];
         if (tIdx == null) continue;
         const a = acc[tIdx];
         a.answered++;
         modAcc.answered++;
         if (rec.ts) { if (rec.ts > a.lastTs) a.lastTs = rec.ts; if (rec.ts > modAcc.lastTs) modAcc.lastTs = rec.ts; }
-        if (rec.correct) { a.correct++; modAcc.correct++; }
-        else if (rec.partial) { a.partial++; modAcc.partial++; }
+        if (rec.s >= 1) { a.correct++; modAcc.correct++; }
+        else if (rec.s > 0) { a.partial++; modAcc.partial++; }
         else {
           a.wrong++; modAcc.wrong++;
           if (a.firstWrongQ < 0 || qIdx < a.firstWrongQ) a.firstWrongQ = qIdx;
@@ -2145,7 +2202,7 @@
       const fmt = (n) => n.toLocaleString('fr-FR');
       const accClass = s.totalAnswered === 0 ? '' : (s.accuracy >= 70 ? 'good' : s.accuracy >= 50 ? 'mid' : 'bad');
       statsRoot.innerHTML = `
-        <div class="stat"><div class="num">${fmt(s.totalAnswered)}<small>/${fmt(s.totalQuestions)}</small></div><div class="lbl">answered</div></div>
+        <div class="stat" title="Tous les modes — dernière réponse : Training ${fmt(s.byMode.t)} · Exam ${fmt(s.byMode.e)} · Condensé ${fmt(s.byMode.c)}"><div class="num">${fmt(s.totalAnswered)}<small>/${fmt(s.totalQuestions)}</small></div><div class="lbl">answered · T ${fmt(s.byMode.t)} · E ${fmt(s.byMode.e)} · C ${fmt(s.byMode.c)}</div></div>
         <div class="stat"><div class="num ${accClass}">${s.totalAnswered ? s.accuracy + '%' : '—'}</div><div class="lbl">accuracy</div></div>
         <div class="stat"><div class="num">${s.totalCorrect}<small> · ${s.totalPartial}◔ · ${s.totalWrong}✗</small></div><div class="lbl">✓ correct / partial / wrong</div></div>
         <div class="stat"><div class="num">${act.streak}<small> 🔥</small></div><div class="lbl">day streak${act.longest > act.streak ? ' · best ' + act.longest : ''}</div></div>
@@ -2289,8 +2346,10 @@
           const prog = LS.get(`progress.${m.slug}`, null);
           const cnt = (window.QE_COUNTS || {})[m.slug];
           const total = (prog && prog.total) || (cnt && cnt.questions) || null;
-          const pct = prog && prog.total ? Math.round((prog.answered / prog.total) * 100) : 0;
-          const hasProgress = !!(prog && (prog.answered > 0));
+          // Answered in any mode (Training, submitted exams, Condensé).
+          const res = moduleResultSummary(m.slug);
+          const pct = total ? Math.min(100, Math.round((res.answered / total) * 100)) : 0;
+          const hasProgress = res.answered > 0 || !!(prog && prog.answered > 0);
           // Also count any submitted-or-draft exam sessions for the badge
           let examSessions = 0;
           for (let i = 0; i < localStorage.length; i++) {
@@ -2304,7 +2363,7 @@
             ${showReset ? `<button class="card-reset" type="button" title="Reset all progress for this module (click twice to confirm)" aria-label="Reset progress">↻</button>` : ''}
             <div class="title">${escapeHtml(m.name)}${(window.QE_CONDENSED_INDEX || {})[m.slug] ? `<span class="cd-avail" title="Version condensée : ${(window.QE_CONDENSED_INDEX || {})[m.slug].items} items (mode Condensé)">📚 ${(window.QE_CONDENSED_INDEX || {})[m.slug].items}</span>` : ''}</div>
             <div class="meta">${m.sem}${total ? ' · ' + total + ' Q' : ''}${cnt ? ' · ' + cnt.exams + ' exams' : ''}${examSessions ? ' · ' + examSessions + ' exam' + (examSessions>1?'s':'') + ' taken' : ''}</div>
-            ${prog ? `<div class="meta">${prog.answered}/${prog.total} answered · ${prog.correct || 0}✓</div><div class="progress"><span style="width:${pct}%"></span></div>` : ''}
+            ${hasProgress ? `<div class="meta" title="Dernière réponse — Training ${res.byMode.t} · Exam ${res.byMode.e} · Condensé ${res.byMode.c}">${res.answered}/${total || '?'} answered · ${res.correct}✓</div><div class="progress"><span style="width:${pct}%"></span></div>` : ''}
           `;
           // Wire the reset button so it doesn't navigate.
           const resetBtn = a.querySelector('.card-reset');
@@ -3031,6 +3090,7 @@
         if (ev.kind === 'skipped') continue;
         logActivity(ev.kind === 'correct', perQMs);
       }
+      recordExamResults(ei, sess);
       // FMPM barème: note /20, validation at ≥ 10/20 (e.g. ≥ 30/50 correct).
       const sc = examScore(ei);
       const rv = examRuleVerdict(ei);
@@ -3054,7 +3114,7 @@
       if (tileResetPendingEi === ei) {
         clearTimeout(tileResetT);
         tileResetPendingEi = null;
-        resetExamProgress(module.slug, ei);
+        resetExamProgress(module.slug, ei, examStarts[ei], exams[ei].questions.length);
         toast(`🔄 ${exams[ei].name} — exam progress wiped`, 'ok');
         if (viewMode === 'exam-pick') render();
       } else {
@@ -3242,7 +3302,7 @@
         });
       });
       root.querySelector('#btn-mode-switch').addEventListener('click', () => {
-        LS.set('mode', 'training');
+        setMode('training');
         location.href = location.pathname;
       });
       // Reapply the keyboard focus cursor after a re-render (e.g. a tile reset).
@@ -4220,6 +4280,24 @@
       }
     }
 
+
+    // Submitted exams feed the statistics (qe:stats.<slug>, mode 'e'): each
+    // graded question once, at its submission time. Sessions submitted before
+    // this existed are added the first time the module opens (sess.st marks it).
+    function recordExamResults(ei, sess) {
+      const SC = { correct: 1, partial: 0.5, wrong: 0 };
+      const out = [];
+      for (let j = 0; j < exams[ei].questions.length; j++) {
+        const sc = SC[evaluateExamLocal(ei, j).kind];
+        if (sc != null) out.push([examStarts[ei] + j, sc, sess.submittedAt || Date.now()]);
+      }
+      recordResults(module.slug, out, 'e');
+      sess.st = 1; saveExamSession(ei, sess);
+    }
+    exams.forEach((_, ei) => {
+      const sess = LS.get(examSessionKey(ei), null);
+      if (sess && sess.submitted && !sess.st) { try { recordExamResults(ei, sess); } catch (_) {} }
+    });
     return {
       module,
       render,
@@ -5118,7 +5196,9 @@
       </div>`;
     }
 
+    let shownAt = Date.now();
     function load() {
+      shownAt = Date.now();
       const it = items[idx], rec = prog[it.id];
       checked = !!(rec && rec.c);
       activeSub = 0;
@@ -5142,9 +5222,28 @@
     function save() {
       const it = items[idx];
       const p = it.kind === 'case' ? picked.map(s => [...s]) : [...picked];
-      prog[it.id] = { p, c: checked, v: checked ? grade(it) : undefined, ts: Date.now() };
+      const sub = checked && it.kind === 'case' ? it.qs.map((q, i) => gradeSub(q.props, picked[i])) : undefined;
+      prog[it.id] = { p, c: checked, v: checked ? grade(it) : undefined, ...(sub ? { sv: sub } : {}), ts: Date.now() };
       LS.set(LSK, prog);
     }
+    // Statistics (qe:stats.<slug>, mode 'c'): a checked item counts for every
+    // question merged into it — in a case, each shown sub-question gets its own
+    // grade and the other sessions' copies the case's overall grade.
+    const SCORE = { ok: 1, partial: 0.5, bad: 0 };
+    function itemResults(it, r) {
+      if (!it.qi || !r || !r.c || !r.v) return [];
+      const subOf = new Map();
+      if (it.kind === 'case' && r.sv) it.qs.forEach((q, i) => subOf.set(q.key, r.sv[i]));
+      const out = [];
+      it.keys.forEach((k, j) => {
+        const sc = SCORE[subOf.has(k) ? subOf.get(k) : r.v];
+        if (sc != null && it.qi[j] != null) out.push([it.qi[j], sc, r.ts]);
+      });
+      return out;
+    }
+    // Progress saved before the statistics existed is added once per page load
+    // (recordResults keeps the most recent attempt, so this is idempotent).
+    recordResults(slug, items.flatMap(it => itemResults(it, prog[it.id])), 'c');
 
     function optsHtml(props, sel, sub) {
       return props.map((p, i) => {
@@ -5277,12 +5376,21 @@
     }
     function check() {
       if (checked) { go(step(1)); return; }
-      checked = true; save(); bumpActivity(); render();
+      checked = true; save();
+      const it = items[idx], r = prog[it.id];
+      recordResults(slug, itemResults(it, r), 'c');
+      // Streak / activity: one answered item, like one question in Training.
+      if (r.v !== 'unknown') logActivity(r.v === 'ok', Date.now() - shownAt);
+      render();
     }
-    function bumpActivity() {
-      try { const a = LS.get('activity', {}) || {}; const d = new Date().toISOString().slice(0, 10); a[d] = (a[d] || 0) + 1; LS.set('activity', a); } catch (_) {}
+    function reset() {
+      const it = items[idx];
+      delete prog[it.id]; LS.set(LSK, prog);
+      // Its Condensé results leave the statistics (a later Training/Exam answer stays).
+      const mine = new Set(it.qi || []);
+      forgetResults(slug, (q, v) => v[2] === 'c' && mine.has(q));
+      load(); render();
     }
-    function reset() { delete prog[items[idx].id]; LS.set(LSK, prog); load(); render(); }
     function nextTodo() {
       const o = order(), p = Math.max(0, o.indexOf(idx));
       for (let k = 1; k <= o.length; k++) { const j = o[(p + k) % o.length]; if (!isDone(items[j])) { go(j); return; } }

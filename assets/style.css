@@ -652,6 +652,17 @@ html.light .hero-stats .stat { background: rgba(0,0,0,.025); }
 .mode-pill.condensed { border-color: var(--bad); }
 .mode-pill.condensed .dot { background: var(--bad); }
 .mode-pill .label { letter-spacing: .3px; }
+/* Nudge until the mode has been switched once: a soft ring leaves the dot,
+   then a long rest. Small, slow, in the dot's own colour. */
+.mode-pill { --dotc: var(--accent); }
+.mode-pill.exam { --dotc: var(--warn); }
+.mode-pill.condensed { --dotc: var(--bad); }
+.mode-pill.nudge .dot { animation: mode-nudge 5s ease-out 1.5s infinite; }
+@keyframes mode-nudge {
+  0%        { box-shadow: 0 0 0 0 color-mix(in srgb, var(--dotc) 60%, transparent); }
+  30%, 100% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--dotc) 0%, transparent); }
+}
+@media (prefers-reduced-motion: reduce) { .mode-pill.nudge .dot { animation: none; } }
 
 /* ============== EXAM PICKER ============== */
 .exam-picker {

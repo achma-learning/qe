@@ -48,6 +48,10 @@ function buildModule(mod) {
   const dec = JSON.parse(fs.readFileSync(decFile, 'utf8'));
   const parsed = loadParser()(fs.readFileSync(path.join(ROOT, mod.file), 'utf8'));
   const byKey = new Map(parsed.questions.map(q => [qKey(q), q]));
+  // Index of each question in data/<slug>.data.js (same parser, same order): the
+  // app records Condensé answers per question under it, for the statistics.
+  const posOf = new Map(parsed.questions.map((q, i) => [qKey(q), i]));
+  const qiOf = (keys) => ({ qi: keys.map(k => posOf.get(k)) });
   const cls = loadClassification(mod.slug) || { q: {} };
   const coursOf = (k) => ((cls.q[k] || {}).c || [''])[0];
   // Topic of each question the per-question classification doesn't cover: the
@@ -109,7 +113,7 @@ function buildModule(mod) {
     const k0 = qKey(stemQ);
     return {
       id: k0, kind: 'q', n: countN(sessions), sessions, cours: coursOf(k0),
-      keys: qs.map(qKey), ...topicsOf(qs.map(qKey)), stem: clean(stemQ.text), props: out,
+      keys: qs.map(qKey), ...qiOf(qs.map(qKey)), ...topicsOf(qs.map(qKey)), stem: clean(stemQ.text), props: out,
       ...(stemPool !== qs && qs.some(q => inv.has(qKey(q))) ? { inv: qs.filter(q => inv.has(qKey(q))).map(qKey) } : {}),
       keyed: out.some(p => p.ok !== null),
     };
@@ -135,7 +139,7 @@ function buildModule(mod) {
     const sessions = [...new Set([...show, ...rep].map(q => q.exam))].sort(byRecent);
     items.push({
       id: qKey(show[0]), kind: 'case', n: countN(sessions), sessions, cours: coursOf(qKey(show[0])),
-      keys: [...show, ...rep].map(qKey), ...topicsOf([...show, ...rep].map(qKey)),
+      keys: [...show, ...rep].map(qKey), ...qiOf([...show, ...rep].map(qKey)), ...topicsOf([...show, ...rep].map(qKey)),
       qs: subs.map(({ q, also }) => {
         const opts = q.options.map(o => ({ t: clean(o.text), ok: keyed(q) ? q.correct.includes(o.letter) : null }));
         // Where another session's key for the same sub-question differs, say so.
