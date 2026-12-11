@@ -23,50 +23,15 @@ const fs = require('fs');
 const path = require('path');
 const { ROOT, loadParser, loadModules } = require('./parser-bridge');
 const { qKey, loadClassification } = require('./curriculum');
-const { norm, tokens, jaccard, sessionTime, sessionCodes } = require('./condense-lib');
+const { norm, tokens, jaccard, isDated, sessionTime, sessionCodes, optSig, sameOpt } = require('./condense-lib');
+// ×N counts real sessions only (undated compilations are shown, not counted).
+const countN = (sessions) => Math.max(1, sessions.filter(isDated).length);
 
 const args = process.argv.slice(2);
 const only = args.find(a => !a.startsWith('--'));
 const PRINT = args.includes('--print');
 const DEC_DIR = path.join(ROOT, 'data', 'condensed');
 
-// Two propositions are the same when they differ only by typos / OCR noise:
-// equal once spaces are removed ("Ig A" = "IgA"), or every word that differs has
-// a near-spelling partner in the other one ("unidirectionnel" ~ "unidirectionnelle",
-// "fotale" ~ "foetale"). A differing word with no partner ("résorption" vs
-// "production") keeps them apart. Numbers and negations must match exactly
-// ("10 SA" ≠ "20 SA", "participent" ≠ "ne participent pas").
-const NEG = new Set(['ne', 'n', 'pas', 'jamais', 'aucun', 'aucune', 'sans', 'non', 'ni']);
-const SOFT = new Set(['le', 'la', 'les', 'l', 'de', 'des', 'du', 'd', 'un', 'une', 'et', 'a', 'au', 'aux', 'en', 'ou',
-  'est', 'sont', 'il', 'elle', 'ils', 'elles', 'se', 's', 'qu', 'que', 'y']);
-function optSig(text) {
-  const n = norm(text), words = n.split(' ').filter(Boolean);
-  return {
-    n, flat: n.replace(/ /g, ''), t: tokens(text),
-    num: (n.match(/\d+(?:[.,]\d+)?/g) || []).join(' '),
-    neg: words.filter(w => NEG.has(w)).sort().join(' '),
-    w: words.filter(w => !SOFT.has(w) && !NEG.has(w) && !/^\d/.test(w)),
-  };
-}
-function lev(a, b) {
-  if (Math.abs(a.length - b.length) > 3) return 99;
-  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
-  for (let i = 1; i <= a.length; i++) {
-    const cur = [i];
-    for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
-    prev = cur;
-  }
-  return prev[b.length];
-}
-const near = (x, y) => lev(x, y) <= Math.max(1, Math.floor(Math.min(x.length, y.length) * 0.2));
-function sameOpt(a, b) {
-  if (a.flat === b.flat) return true;
-  if (a.num !== b.num || a.neg !== b.neg) return false;
-  const ua = a.w.filter(x => !b.w.includes(x)), ub = b.w.filter(x => !a.w.includes(x));
-  if (a.w.length - ua.length < 1) return false;                    // nothing in common
-  if (ua.length > 3 || ub.length > 3) return false;
-  return ua.every(x => ub.some(y => near(x, y))) && ub.every(y => ua.some(x => near(x, y)));
-}
 // Wording shown for a merged proposition: the one most sessions used (OCR noise
 // is rarely repeated); tie → the most recent.
 function bestText(texts) {
@@ -90,6 +55,9 @@ function buildModule(mod) {
   const used = new Set();
   const mark = (k) => { if (used.has(k)) throw new Error(`${mod.slug}: ${k} is in two items`); used.add(k); };
   const items = [];
+  // Negative stems ("cochez la réponse fausse"): their key is flipped so that it
+  // votes on the statement itself, like every other version.
+  const inv = new Set(dec.invert || []);
 
   // ----- merged / single questions -----
   function questionItem(keys) {
@@ -97,19 +65,22 @@ function buildModule(mod) {
     const sessions = [...new Set(qs.map(q => q.exam))].sort(byRecent);
     // Stem: the wording most versions use; tie → the most recent one.
     const stems = new Map();
-    for (const q of qs) { const k = norm(q.text); if (!stems.has(k)) stems.set(k, { q, n: 0 }); stems.get(k).n++; }
+    const stemPool = qs.some(q => !inv.has(qKey(q))) ? qs.filter(q => !inv.has(qKey(q))) : qs;
+    for (const q of stemPool) { const k = norm(q.text); if (!stems.has(k)) stems.set(k, { q, n: 0 }); stems.get(k).n++; }
     const stemQ = [...stems.values()].sort((a, b) => b.n - a.n || byRecent(a.q.exam, b.q.exam))[0].q;
     // Propositions: cluster equal ones across versions.
     const props = [];
     for (const q of qs) {
       const isKeyed = keyed(q);
+      // A flipped key only makes sense when the item is shown with a positive stem.
+      const flip = inv.has(qKey(q)) && stemPool !== qs;
       for (const o of q.options) {
         const sig = optSig(o.text);
         let p = props.find(p => sameOpt(p.sig, sig));
         if (!p) { p = { sig, texts: [], seen: new Set(), yes: [], no: [] }; props.push(p); }
         p.texts.push({ t: clean(o.text), exam: q.exam });
         p.seen.add(q.exam);
-        if (isKeyed) (q.correct.includes(o.letter) ? p.yes : p.no).push(q.exam);
+        if (isKeyed) ((q.correct.includes(o.letter) !== flip) ? p.yes : p.no).push(q.exam);
       }
     }
     const out = props.map(p => {
@@ -120,17 +91,18 @@ function buildModule(mod) {
         else ok = sessionTime(yes[0]) >= sessionTime(no[0]);   // tie → most recent key
       }
       const seen = [...p.seen].sort(byRecent);
-      return { t: bestText(p.texts), ok, s: seen,
+      return { t: bestText(p.texts), ok, s: seen, n: countN(seen),
         ...(yes.length && no.length ? { yes, no } : {}) };
     });
     // Most frequent first; ties keep the most recent first; then original order.
     out.forEach((p, i) => { p._i = i; });
-    out.sort((a, b) => b.s.length - a.s.length || byRecent(a.s[0], b.s[0]) || a._i - b._i);
+    out.sort((a, b) => b.n - a.n || byRecent(a.s[0], b.s[0]) || a._i - b._i);
     out.forEach(p => { delete p._i; });
     const k0 = qKey(stemQ);
     return {
-      id: k0, kind: 'q', n: sessions.length, sessions, cours: coursOf(k0),
+      id: k0, kind: 'q', n: countN(sessions), sessions, cours: coursOf(k0),
       keys: qs.map(qKey), stem: clean(stemQ.text), props: out,
+      ...(stemPool !== qs && qs.some(q => inv.has(qKey(q))) ? { inv: qs.filter(q => inv.has(qKey(q))).map(qKey) } : {}),
       keyed: out.some(p => p.ok !== null),
     };
   }
@@ -154,7 +126,7 @@ function buildModule(mod) {
     }
     const sessions = [...new Set([...show, ...rep].map(q => q.exam))].sort(byRecent);
     items.push({
-      id: qKey(show[0]), kind: 'case', n: sessions.length, sessions, cours: coursOf(qKey(show[0])),
+      id: qKey(show[0]), kind: 'case', n: countN(sessions), sessions, cours: coursOf(qKey(show[0])),
       keys: [...show, ...rep].map(qKey),
       qs: subs.map(({ q, also }) => {
         const opts = q.options.map(o => ({ t: clean(o.text), ok: keyed(q) ? q.correct.includes(o.letter) : null }));
@@ -167,7 +139,8 @@ function buildModule(mod) {
           const same = rTrue.length === qTrue.length && rTrue.every(a => qTrue.some(b => sameOpt(a, b)));
           if (!same) diff.push({ exam: r.exam, ok: r.options.filter(o => r.correct.includes(o.letter)).map(o => clean(o.text)) });
         }
-        return { key: qKey(q), stem: clean(q.text), props: opts, s: [...new Set([q.exam, ...also.map(r => r.exam)])].sort(byRecent), ...(diff.length ? { diff } : {}) };
+        const ss = [...new Set([q.exam, ...also.map(r => r.exam)])].sort(byRecent);
+        return { key: qKey(q), stem: clean(q.text), props: opts, s: ss, n: countN(ss), ...(diff.length ? { diff } : {}) };
       }),
     });
   }
@@ -197,7 +170,7 @@ function printItems(d) {
       it.qs.forEach(s => { console.log(`  ▸ ${s.stem.slice(0, 140)}`); s.props.forEach(p => console.log(`     ${p.ok === null ? '?' : p.ok ? '✓' : '·'} ${p.t}`)); if (s.diff) console.log('     ⚠ ' + JSON.stringify(s.diff)); });
     } else {
       console.log('  ' + it.stem);
-      it.props.forEach(p => console.log(`   ${p.ok === null ? '?' : p.ok ? '✓' : '·'} ${String(p.s.length).padStart(2)}× ${p.t}${p.yes ? `   ⚠ ✓${p.yes.map(code)} ✗${p.no.map(code)}` : ''}`));
+      it.props.forEach(p => console.log(`   ${p.ok === null ? '?' : p.ok ? '✓' : '·'} ${String(p.n).padStart(2)}× ${p.t}${p.yes ? `   ⚠ ✓${p.yes.map(code)} ✗${p.no.map(code)}` : ''}`));
     }
   });
 }

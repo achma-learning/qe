@@ -22,7 +22,7 @@ const fs = require('fs');
 const path = require('path');
 const { ROOT, loadParser, loadModules } = require('./parser-bridge');
 const { qKey, loadClassification } = require('./curriculum');
-const { norm, tokens, jaccard, sameOption, sessionTime } = require('./condense-lib');
+const { norm, tokens, jaccard, sameOption, sessionTime, optSig, sameOpt } = require('./condense-lib');
 
 const args = process.argv.slice(2);
 const slug = args.find(a => !a.startsWith('--'));
@@ -71,11 +71,57 @@ const groups = members.filter(g => g.length)
   .map(g => g.sort((x, y) => sessionTime(Q[y].q.exam) - sessionTime(Q[x].q.exam)));
 
 // ----- worksheet ------------------------------------------------------------
+// Compact on purpose (every group gets read): one line per version, versions
+// that differ only by typos folded together, long propositions shortened.
+const keyedQ = (q) => q.hasCorrection !== false && q.correct && q.correct.length > 0;
+const short = (t, n = 90) => { t = t.replace(/\s+/g, ' ').trim(); return t.length > n ? t.slice(0, n - 1) + '…' : t; };
+function sameVersion(a, b) {
+  if (!sameOpt(optSig(a.text), optSig(b.text))) return false;
+  if (a.options.length !== b.options.length) return false;
+  const ka = keyedQ(a), kb = keyedQ(b);
+  return a.options.every(o => {
+    const so = optSig(o.text);
+    const m = b.options.find(x => sameOpt(so, optSig(x.text)));
+    if (!m) return false;
+    return !(ka && kb) || a.correct.includes(o.letter) === b.correct.includes(m.letter);
+  });
+}
+
+// Whole papers repeated under two session names (inflates ×N; reported only).
+const byExam = {};
+for (const x of Q) (byExam[x.q.exam] ||= {})[x.q.qn] = x.q;
+const examNames = Object.keys(byExam);
+const dupPapers = [];
+for (let a = 0; a < examNames.length; a++) for (let b = a + 1; b < examNames.length; b++) {
+  const A = byExam[examNames[a]], B = byExam[examNames[b]];
+  let same = 0, n = 0;
+  for (const k in A) { n++; if (B[k] && norm(A[k].text) === norm(B[k].text)) same++; }
+  if (same >= 10 && same >= n * 0.6) dupPapers.push(`${examNames[a]} ≡ ${examNames[b]} (${same}/${n})`);
+}
+
+// Likely clinical-case blocks: a vignette (age / "cas clinique" / long stem)
+// followed by questions that lean on it.
+const VIGNETTE = /cas clinique|\b\d{1,2}\s*ans\b|\bmme\b|\bmadame\b|\bmonsieur\b|\bmr\b|\bpatient(e)?\b.*\b(consulte|admis|pr[ée]sente)|\benfant\b.*\bans\b/i;
+const FOLLOW = /^(quel|quelle|quels|quelles|votre|devant ce|le traitement|la conduite|que faire|que proposez|le bilan|l'examen|la biopsie|le taux|il s'agit|cette|chez (ce|cette)|ce patient|cet enfant)|cette patiente|ce patient|chez lui|chez elle|ce tableau|ce cas|le diagnostic (le plus probable|retenu)/i;
+const caseBlocks = [];
+for (const ex of examNames) {
+  const qs = Object.keys(byExam[ex]).map(Number).sort((a, b) => a - b).map(n => byExam[ex][n]);
+  for (let k = 0; k < qs.length; k++) {
+    if (!(VIGNETTE.test(qs[k].text) && qs[k].text.length > 90)) continue;
+    let e = k + 1;
+    while (e < qs.length && FOLLOW.test(qs[e].text.trim()) && !(VIGNETTE.test(qs[e].text) && qs[e].text.length > 140)) e++;
+    caseBlocks.push(qs.slice(k, e).map(q => qKey(q)));
+  }
+}
+
 const byCours = {};
 for (const g of groups) (byCours[coursOf(Q[g[0]].key)] ||= []).push(g);
 let md = `# Condensé worksheet — ${slug}\n\n${Q.length} questions → ${groups.length} candidate items ` +
   `(${groups.filter(g => g.length > 1).length} multi-session).\n` +
-  `Group id = Gn. Each line: key | stem | propositions (✓ = official answer).\n`;
+  `Group id = Gn. Per version: keys, stem, then propositions (✓ official answer, · not, ? no key). Typo-only versions folded.\n`;
+md += `\n## Duplicate papers\n${dupPapers.length ? dupPapers.map(d => '- ' + d).join('\n') : '- none'}\n`;
+md += `\n## Likely clinical cases (vignette + follow-ups)\n` + caseBlocks.map(b => `- ${b.join(', ')} :: ${short(byKeyText(b[0]), 110)}`).join('\n') + '\n';
+function byKeyText(k) { return Q.find(x => x.key === k).q.text; }
 let gn = 0;
 const draft = [];
 const gmap = {};
@@ -86,19 +132,17 @@ for (const c of Object.keys(byCours).sort()) {
     gn++;
     gmap['G' + gn] = g.map(k => Q[k].key);
     if (g.length > 1) draft.push(g.map(k => Q[k].key));
-    md += `\n### G${gn} ×${g.length}\n`;
-    // Fold exact repeats (same stem, same propositions, same answers) into one entry.
     const variants = [];
     for (const k of g) {
       const q = Q[k].q;
-      const sig = norm(q.text) + '|' + q.options.map(o => (q.correct.includes(o.letter) ? '+' : '-') + norm(o.text)).sort().join('|');
-      const v = variants.find(v => v.sig === sig);
-      if (v) v.keys.push(Q[k].key); else variants.push({ sig, keys: [Q[k].key], q });
+      const v = variants.find(v => sameVersion(v.q, q));
+      if (v) { v.keys.push(Q[k].key); if (!keyedQ(v.q) && keyedQ(q)) v.q = q; } else variants.push({ keys: [Q[k].key], q });
     }
+    md += `\n### G${gn} ×${g.length}${variants.length > 1 ? ` (${variants.length} versions)` : ''}\n`;
     for (const v of variants) {
-      const q = v.q;
-      md += `- **${v.keys.join(', ')}** ${q.text.replace(/\s+/g, ' ')}\n` +
-        q.options.map(o => `  ${q.correct.includes(o.letter) ? '✓' : '·'}${o.letter} ${o.text.replace(/\s+/g, ' ')}`).join('\n') + '\n';
+      const q = v.q, kq = keyedQ(q);
+      md += `- **${v.keys.join(', ')}** ${short(q.text, 400)}\n    ` +
+        q.options.map(o => `${!kq ? '?' : q.correct.includes(o.letter) ? '✓' : '·'}${short(o.text)}`).join(' | ') + '\n';
     }
   }
 }

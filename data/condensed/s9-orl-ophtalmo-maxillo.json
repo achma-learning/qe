@@ -1,0 +1,1245 @@
+{
+ "module": "s9-orl-ophtalmo-maxillo",
+ "status": "reviewed",
+ "note": "Edit by re-running tools/condense-apply.js, or by hand: groups = merged questions, cases = clinical cases (show = displayed as-is, rep = same case in other sessions), invert = negative-stem questions whose key is flipped before voting.",
+ "groups": [
+  [
+   "Février 2025#13",
+   "Rattrapage 2025#30",
+   "Novembre 2024#30",
+   "Exceptionnelle Octobre 2024#12",
+   "Janvier 2024#48",
+   "Rattrapage 2024#44",
+   "Janvier 2022#31",
+   "Janvier 2021#30",
+   "Janvier 2020#31",
+   "Mai 2018#43",
+   "Juin 2017#46",
+   "Mai 2017#48"
+  ],
+  [
+   "Novembre 2024#13",
+   "Exceptionnelle Octobre 2024#26",
+   "Janvier 2020#50",
+   "Qe ophtalmologie regrouper 2#63",
+   "Normal 2026#37"
+  ],
+  [
+   "Novembre 2024#14",
+   "Exceptionnelle Octobre 2024#27"
+  ],
+  [
+   "Janvier 2021#50",
+   "Qe ophtalmologie regrouper 2#62",
+   "Rattrapage 2025#50",
+   "Exceptionnelle Octobre 2024#25",
+   "Qe ophtalmologie regrouper 2#72"
+  ],
+  [
+   "Novembre 2024#12",
+   "Janvier 2022#50"
+  ],
+  [
+   "Novembre 2024#49",
+   "Exceptionnelle Octobre 2024#49",
+   "Rattrapage 2024#31"
+  ],
+  [
+   "Février 2025#48",
+   "Rattrapage 2025#16",
+   "Janvier 2024#16"
+  ],
+  [
+   "Février 2025#47",
+   "Rattrapage 2025#15"
+  ],
+  [
+   "Novembre 2024#48",
+   "Exceptionnelle Octobre 2024#48",
+   "Rattrapage 2024#30",
+   "Rattrapage 2023#33",
+   "Janvier 2021#16",
+   "Janvier 2020#12",
+   "Mai 2017#6"
+  ],
+  [
+   "Janvier 2024#18",
+   "Rattrapage 2024#29",
+   "Janvier 2021#15"
+  ],
+  [
+   "Février 2025#50",
+   "Rattrapage 2025#18",
+   "Novembre 2024#47",
+   "Exceptionnelle Octobre 2024#47",
+   "Janvier 2024#17",
+   "Rattrapage 2024#28",
+   "Rattrapage 2023#36"
+  ],
+  [
+   "Novembre 2024#50",
+   "Exceptionnelle Octobre 2024#50",
+   "Rattrapage 2023#35",
+   "Janvier 2021#18"
+  ],
+  [
+   "Exceptionnelle Octobre 2024#42",
+   "Janvier 2024#9",
+   "Rattrapage 2024#47"
+  ],
+  [
+   "Normal 2026#19",
+   "Janvier 2024#15"
+  ],
+  [
+   "Normal 2026#18",
+   "Janvier 2023#16"
+  ],
+  [
+   "Février 2025#46",
+   "Janvier 2024#12",
+   "Janvier 2022#15",
+   "Mai 2018#16"
+  ],
+  [
+   "Mai 2018#17",
+   "Juin 2017#20"
+  ],
+  [
+   "Rattrapage 2025#12",
+   "Novembre 2024#45",
+   "Exceptionnelle Octobre 2024#43",
+   "Janvier 2024#11",
+   "Rattrapage 2024#48",
+   "Rattrapage 2023#29",
+   "Janvier 2023#12",
+   "Janvier 2021#11",
+   "Janvier 2020#15",
+   "Mai 2018#15",
+   "Mai 2017#20"
+  ],
+  [
+   "Normal 2026#6",
+   "Janvier 2024#2",
+   "Janvier 2021#2"
+  ],
+  [
+   "Normal 2026#12",
+   "Janvier 2022#16"
+  ],
+  [
+   "Février 2025#44",
+   "Rattrapage 2025#13",
+   "Rattrapage 2023#30",
+   "Janvier 2021#12",
+   "Janvier 2020#13"
+  ],
+  [
+   "Février 2025#45",
+   "Exceptionnelle Octobre 2024#44",
+   "Rattrapage 2023#32",
+   "Janvier 2021#14",
+   "Janvier 2020#14"
+  ],
+  [
+   "Rattrapage 2025#14",
+   "Rattrapage 2023#31",
+   "Janvier 2022#14",
+   "Janvier 2021#13",
+   "Juin 2017#18"
+  ],
+  [
+   "Février 2025#41",
+   "Rattrapage 2025#10",
+   "Rattrapage 2023#27",
+   "Janvier 2021#9"
+  ],
+  [
+   "Janvier 2022#13",
+   "Juin 2017#17"
+  ],
+  [
+   "Normal 2026#32",
+   "Février 2025#31"
+  ],
+  [
+   "Janvier 2021#49",
+   "Qe ophtalmologie regrouper 2#38"
+  ],
+  [
+   "Février 2025#8",
+   "Janvier 2022#20"
+  ],
+  [
+   "Rattrapage 2025#23",
+   "Novembre 2024#22",
+   "Exceptionnelle Octobre 2024#4",
+   "Janvier 2024#40",
+   "Rattrapage 2024#39",
+   "Janvier 2023#41",
+   "Janvier 2020#23"
+  ],
+  [
+   "Rattrapage 2023#41",
+   "Juin 2017#36",
+   "Mai 2017#38"
+  ],
+  [
+   "Février 2025#10",
+   "Rattrapage 2025#25",
+   "Novembre 2024#24",
+   "Exceptionnelle Octobre 2024#6",
+   "Janvier 2024#42",
+   "Rattrapage 2024#41",
+   "Janvier 2023#43",
+   "Rattrapage 2023#43",
+   "Janvier 2022#22",
+   "Janvier 2020#25",
+   "Juin 2017#38",
+   "Mai 2017#40"
+  ],
+  [
+   "Novembre 2024#25",
+   "Exceptionnelle Octobre 2024#7",
+   "Janvier 2024#43",
+   "Rattrapage 2024#42",
+   "Janvier 2023#44",
+   "Rattrapage 2023#44",
+   "Janvier 2020#26",
+   "Mai 2018#38",
+   "Juin 2017#39",
+   "Mai 2017#41"
+  ],
+  [
+   "Février 2025#6",
+   "Janvier 2022#18"
+  ],
+  [
+   "Normal 2026#39",
+   "Février 2025#9",
+   "Rattrapage 2025#24",
+   "Novembre 2024#23",
+   "Exceptionnelle Octobre 2024#5",
+   "Rattrapage 2024#40",
+   "Janvier 2024#41",
+   "Janvier 2023#42",
+   "Rattrapage 2023#42",
+   "Janvier 2022#21",
+   "Janvier 2020#24"
+  ],
+  [
+   "Rattrapage 2025#22",
+   "Novembre 2024#21",
+   "Exceptionnelle Octobre 2024#3",
+   "Janvier 2024#39",
+   "Rattrapage 2024#38",
+   "Janvier 2023#40",
+   "Janvier 2021#19",
+   "Janvier 2020#22",
+   "Normal 2026#38"
+  ],
+  [
+   "Février 2025#7",
+   "Janvier 2022#19",
+   "Janvier 2021#20",
+   "Rattrapage 2023#40"
+  ],
+  [
+   "Normal 2026#40",
+   "Mai 2018#37"
+  ],
+  [
+   "Janvier 2021#21",
+   "Juin 2017#37",
+   "Mai 2017#39"
+  ],
+  [
+   "Janvier 2021#22",
+   "Janvier 2020#27",
+   "Mai 2018#39",
+   "Juin 2017#40",
+   "Mai 2017#42"
+  ],
+  [
+   "Juin 2017#41",
+   "Mai 2017#43",
+   "Normal 2026#43"
+  ],
+  [
+   "Janvier 2020#44",
+   "Qe ophtalmologie regrouper 2#25"
+  ],
+  [
+   "Mai 2018#28",
+   "Qe ophthalmologie regrouper 1#8",
+   "Janvier 2023#27"
+  ],
+  [
+   "Mai 2017#30",
+   "Qe ophtalmologie regrouper 2#26",
+   "Qe ophtalmologie regrouper 2#28"
+  ],
+  [
+   "Novembre 2024#5",
+   "Juin 2017#27",
+   "Qe ophtalmologie regrouper 2#27",
+   "Qe ophthalmologie regrouper 1#10"
+  ],
+  [
+   "Normal 2026#48",
+   "Février 2025#15"
+  ],
+  [
+   "Rattrapage 2025#32",
+   "Novembre 2024#31",
+   "Exceptionnelle Octobre 2024#13",
+   "Janvier 2023#47",
+   "Janvier 2022#33",
+   "Mai 2018#45"
+  ],
+  [
+   "Janvier 2024#50",
+   "Rattrapage 2024#46",
+   "Rattrapage 2023#50",
+   "Janvier 2021#32",
+   "Janvier 2020#32",
+   "Juin 2017#48",
+   "Mai 2017#50"
+  ],
+  [
+   "Normal 2026#47",
+   "Février 2025#14",
+   "Rattrapage 2025#31",
+   "Janvier 2024#49",
+   "Rattrapage 2024#45",
+   "Rattrapage 2023#49",
+   "Janvier 2023#46",
+   "Janvier 2022#32",
+   "Janvier 2021#31",
+   "Mai 2018#44",
+   "Juin 2017#47",
+   "Mai 2017#49"
+  ],
+  [
+   "Normal 2026#8",
+   "Février 2025#40",
+   "Rattrapage 2025#8",
+   "Novembre 2024#39",
+   "Exceptionnelle Octobre 2024#39",
+   "Janvier 2024#8",
+   "Rattrapage 2024#25",
+   "Rattrapage 2023#24",
+   "Janvier 2023#4",
+   "Janvier 2022#7",
+   "Janvier 2020#11",
+   "Mai 2018#8"
+  ],
+  [
+   "Janvier 2023#19",
+   "Janvier 2020#33",
+   "Qe ophthalmologie regrouper 1#9"
+  ],
+  [
+   "Janvier 2021#37",
+   "Janvier 2020#37",
+   "Qe ophthalmologie regrouper 1#2",
+   "Qe ophthalmologie regrouper 1#4"
+  ],
+  [
+   "Mai 2018#26",
+   "Juin 2017#25",
+   "Qe ophthalmologie regrouper 1#16",
+   "Mai 2018#23",
+   "Qe ophthalmologie regrouper 1#15",
+   "Mai 2017#22",
+   "Qe ophthalmologie regrouper 1#17",
+   "Janvier 2023#28",
+   "Qe ophthalmologie regrouper 1#19",
+   "Qe ophthalmologie regrouper 1#20",
+   "Qe ophthalmologie regrouper 1#22"
+  ],
+  [
+   "Novembre 2024#11",
+   "Rattrapage 2024#10"
+  ],
+  [
+   "Janvier 2021#38",
+   "Qe ophthalmologie regrouper 1#3",
+   "Janvier 2020#38",
+   "Qe ophthalmologie regrouper 1#5"
+  ],
+  [
+   "Janvier 2021#39",
+   "Qe ophthalmologie regrouper 1#12"
+  ],
+  [
+   "Janvier 2020#34",
+   "Qe ophtalmologie regrouper 2#21"
+  ],
+  [
+   "Janvier 2020#36",
+   "Qe ophthalmologie regrouper 1#13"
+  ],
+  [
+   "Janvier 2020#39",
+   "Qe ophthalmologie regrouper 1#6"
+  ],
+  [
+   "Janvier 2020#40",
+   "Qe ophthalmologie regrouper 1#14"
+  ],
+  [
+   "Janvier 2020#42",
+   "Qe ophthalmologie regrouper 1#28",
+   "Janvier 2022#36"
+  ],
+  [
+   "Mai 2018#27",
+   "Qe ophtalmologie regrouper 2#22"
+  ],
+  [
+   "Juin 2017#24",
+   "Qe ophthalmologie regrouper 1#18",
+   "Qe ophthalmologie regrouper 1#24"
+  ],
+  [
+   "Janvier 2022#43",
+   "Qe ophthalmologie regrouper 1#21",
+   "Qe ophthalmologie regrouper 1#23"
+  ],
+  [
+   "Normal 2026#45",
+   "Rattrapage 2025#27",
+   "Novembre 2024#27",
+   "Exceptionnelle Octobre 2024#9",
+   "Janvier 2024#45",
+   "Rattrapage 2024#33",
+   "Rattrapage 2023#46",
+   "Janvier 2021#25",
+   "Janvier 2020#29",
+   "Juin 2017#49"
+  ],
+  [
+   "Normal 2026#44",
+   "Février 2025#1",
+   "Rattrapage 2025#26",
+   "Novembre 2024#26",
+   "Exceptionnelle Octobre 2024#8",
+   "Janvier 2024#44",
+   "Rattrapage 2024#32",
+   "Rattrapage 2023#45",
+   "Mai 2018#48",
+   "Janvier 2022#29"
+  ],
+  [
+   "Janvier 2023#48",
+   "Janvier 2020#30",
+   "Mai 2017#36"
+  ],
+  [
+   "Juin 2017#30",
+   "Qe ophthalmologie regrouper 1#37",
+   "Janvier 2024#26"
+  ],
+  [
+   "Janvier 2024#27",
+   "Janvier 2022#44",
+   "Juin 2017#31",
+   "Qe ophthalmologie regrouper 1#38",
+   "Mai 2018#31",
+   "Qe ophthalmologie regrouper 1#31"
+  ],
+  [
+   "Janvier 2021#41",
+   "Qe ophthalmologie regrouper 1#25"
+  ],
+  [
+   "Janvier 2021#42",
+   "Qe ophthalmologie regrouper 1#27"
+  ],
+  [
+   "Janvier 2020#41",
+   "Qe ophthalmologie regrouper 1#26"
+  ],
+  [
+   "Mai 2018#29",
+   "Qe ophthalmologie regrouper 1#29",
+   "Juin 2017#28",
+   "Qe ophthalmologie regrouper 1#35"
+  ],
+  [
+   "Mai 2018#30",
+   "Qe ophthalmologie regrouper 1#30",
+   "Juin 2017#29",
+   "Qe ophthalmologie regrouper 1#36"
+  ],
+  [
+   "Mai 2017#23",
+   "Qe ophthalmologie regrouper 1#32",
+   "Janvier 2023#30",
+   "Janvier 2022#39",
+   "Qe ophthalmologie regrouper 1#39",
+   "Qe ophthalmologie regrouper 1#41",
+   "Qe ophthalmologie regrouper 1#45"
+  ],
+  [
+   "Mai 2017#25",
+   "Qe ophthalmologie regrouper 1#33",
+   "Janvier 2022#41",
+   "Qe ophthalmologie regrouper 1#42",
+   "Qe ophthalmologie regrouper 1#43"
+  ],
+  [
+   "Mai 2017#26",
+   "Qe ophthalmologie regrouper 1#34",
+   "Janvier 2022#40",
+   "Qe ophthalmologie regrouper 1#40",
+   "Qe ophthalmologie regrouper 1#44"
+  ],
+  [
+   "Normal 2026#13",
+   "Février 2025#42",
+   "Rattrapage 2025#11",
+   "Novembre 2024#44",
+   "Janvier 2023#11",
+   "Rattrapage 2023#28",
+   "Janvier 2021#10"
+  ],
+  [
+   "Exceptionnelle Octobre 2024#46",
+   "Janvier 2024#14",
+   "Rattrapage 2024#50"
+  ],
+  [
+   "Novembre 2024#46",
+   "Janvier 2023#13"
+  ],
+  [
+   "Mai 2018#18",
+   "Juin 2017#14"
+  ],
+  [
+   "Novembre 2024#17",
+   "Exceptionnelle Octobre 2024#30"
+  ],
+  [
+   "Janvier 2021#35",
+   "Janvier 2020#35",
+   "Qe ophthalmologie regrouper 1#1"
+  ],
+  [
+   "Novembre 2024#15",
+   "Exceptionnelle Octobre 2024#28",
+   "Normal 2026#34"
+  ],
+  [
+   "Novembre 2024#16",
+   "Exceptionnelle Octobre 2024#29"
+  ],
+  [
+   "Novembre 2024#18",
+   "Exceptionnelle Octobre 2024#31"
+  ],
+  [
+   "Février 2025#33",
+   "Janvier 2024#35"
+  ],
+  [
+   "Rattrapage 2024#17",
+   "Qe ophtalmologie regrouper 2#61"
+  ],
+  [
+   "Janvier 2021#34",
+   "Qe ophtalmologie regrouper 2#19"
+  ],
+  [
+   "Janvier 2021#36",
+   "Qe ophtalmologie regrouper 2#20"
+  ],
+  [
+   "Juin 2017#26",
+   "Qe ophtalmologie regrouper 2#24"
+  ],
+  [
+   "Janvier 2023#50",
+   "Mai 2018#49",
+   "Mai 2017#37",
+   "Février 2025#4"
+  ],
+  [
+   "Janvier 2021#26",
+   "Janvier 2020#28",
+   "Juin 2017#50"
+  ],
+  [
+   "Janvier 2022#28",
+   "Janvier 2021#27",
+   "Février 2025#2",
+   "Novembre 2024#28",
+   "Exceptionnelle Octobre 2024#10",
+   "Rattrapage 2024#34"
+  ],
+  [
+   "Normal 2026#46",
+   "Rattrapage 2025#28",
+   "Janvier 2024#46",
+   "Rattrapage 2023#47",
+   "Mai 2018#50",
+   "Janvier 2022#26",
+   "Janvier 2021#28",
+   "Février 2025#3"
+  ],
+  [
+   "Février 2025#12",
+   "Rattrapage 2025#29",
+   "Novembre 2024#29",
+   "Exceptionnelle Octobre 2024#11",
+   "Janvier 2023#45",
+   "Janvier 2022#30",
+   "Mai 2018#42"
+  ],
+  [
+   "Janvier 2024#47",
+   "Rattrapage 2024#43",
+   "Rattrapage 2023#48",
+   "Janvier 2021#29",
+   "Juin 2017#45",
+   "Mai 2017#47"
+  ],
+  [
+   "Normal 2026#5",
+   "Rattrapage 2025#5",
+   "Novembre 2024#41",
+   "Exceptionnelle Octobre 2024#41",
+   "Rattrapage 2024#27",
+   "Janvier 2023#2",
+   "Rattrapage 2023#22",
+   "Janvier 2022#5",
+   "Mai 2018#5"
+  ],
+  [
+   "Janvier 2023#7",
+   "Janvier 2020#7",
+   "Mai 2018#13"
+  ],
+  [
+   "Janvier 2022#12",
+   "Juin 2017#11"
+  ],
+  [
+   "Normal 2026#7",
+   "Février 2025#36",
+   "Rattrapage 2025#7",
+   "Novembre 2024#37",
+   "Exceptionnelle Octobre 2024#37",
+   "Janvier 2024#4",
+   "Rattrapage 2024#23",
+   "Rattrapage 2023#23",
+   "Janvier 2023#3",
+   "Janvier 2022#6",
+   "Janvier 2021#4",
+   "Janvier 2020#4",
+   "Mai 2017#1"
+  ],
+  [
+   "Normal 2026#1",
+   "Rattrapage 2025#1",
+   "Novembre 2024#38",
+   "Exceptionnelle Octobre 2024#38",
+   "Rattrapage 2024#24",
+   "Rattrapage 2023#19"
+  ],
+  [
+   "Février 2025#35",
+   "Janvier 2024#3",
+   "Janvier 2021#1",
+   "Janvier 2023#8",
+   "Mai 2017#4"
+  ],
+  [
+   "Janvier 2022#9",
+   "Juin 2017#10",
+   "Mai 2017#10"
+  ],
+  [
+   "Rattrapage 2025#4",
+   "Rattrapage 2023#21",
+   "Janvier 2020#1"
+  ],
+  [
+   "Novembre 2024#35",
+   "Exceptionnelle Octobre 2024#35",
+   "Rattrapage 2024#21"
+  ],
+  [
+   "Janvier 2022#4",
+   "Mai 2018#4"
+  ],
+  [
+   "Rattrapage 2025#6",
+   "Novembre 2024#36",
+   "Exceptionnelle Octobre 2024#36",
+   "Rattrapage 2024#22",
+   "Janvier 2020#3",
+   "Mai 2018#6"
+  ],
+  [
+   "Normal 2026#4",
+   "Février 2025#34",
+   "Janvier 2024#1",
+   "Janvier 2021#3",
+   "Juin 2017#5",
+   "Mai 2017#5"
+  ],
+  [
+   "Normal 2026#9",
+   "Novembre 2024#40",
+   "Exceptionnelle Octobre 2024#40",
+   "Rattrapage 2024#26",
+   "Rattrapage 2023#25",
+   "Janvier 2023#5",
+   "Mai 2018#10",
+   "Mai 2017#9"
+  ],
+  [
+   "Mai 2018#12",
+   "Février 2025#39",
+   "Janvier 2024#7",
+   "Janvier 2021#7",
+   "Janvier 2022#8",
+   "Juin 2017#9",
+   "Janvier 2020#5"
+  ],
+  [
+   "Janvier 2022#11",
+   "Janvier 2023#6",
+   "Normal 2026#10",
+   "Mai 2018#11"
+  ],
+  [
+   "Février 2025#38",
+   "Rattrapage 2025#9",
+   "Novembre 2024#34",
+   "Exceptionnelle Octobre 2024#34",
+   "Janvier 2024#6",
+   "Rattrapage 2024#20",
+   "Rattrapage 2023#26",
+   "Janvier 2021#5",
+   "Janvier 2020#6"
+  ],
+  [
+   "Normal 2026#2",
+   "Rattrapage 2025#2",
+   "Novembre 2024#32",
+   "Exceptionnelle Octobre 2024#32",
+   "Rattrapage 2024#18",
+   "Mai 2018#2"
+  ],
+  [
+   "Janvier 2023#1",
+   "Janvier 2022#2"
+  ],
+  [
+   "Normal 2026#3",
+   "Janvier 2020#10",
+   "Mai 2018#3",
+   "Janvier 2022#10",
+   "Mai 2017#8",
+   "Juin 2017#8"
+  ],
+  [
+   "Février 2025#37",
+   "Janvier 2024#5",
+   "Janvier 2021#6",
+   "Rattrapage 2025#3",
+   "Novembre 2024#33",
+   "Rattrapage 2023#20",
+   "Janvier 2022#3",
+   "Exceptionnelle Octobre 2024#33",
+   "Rattrapage 2024#19"
+  ],
+  [
+   "Normal 2026#41",
+   "Rattrapage 2025#21",
+   "Novembre 2024#20",
+   "Exceptionnelle Octobre 2024#2",
+   "Janvier 2024#38",
+   "Rattrapage 2024#37",
+   "Janvier 2023#39",
+   "Rattrapage 2023#39",
+   "Janvier 2022#25",
+   "Janvier 2020#21"
+  ],
+  [
+   "Janvier 2024#37",
+   "Janvier 2023#38",
+   "Rattrapage 2023#38",
+   "Janvier 2022#24",
+   "Janvier 2021#23",
+   "Janvier 2020#20"
+  ],
+  [
+   "Janvier 2021#8",
+   "Juin 2017#13"
+  ],
+  [
+   "Janvier 2020#17",
+   "Mai 2018#19",
+   "Mai 2017#14",
+   "Juin 2017#12"
+  ],
+  [
+   "Exceptionnelle Octobre 2024#45",
+   "Janvier 2024#13",
+   "Rattrapage 2024#49",
+   "Janvier 2023#14",
+   "Normal 2026#15",
+   "Janvier 2022#17",
+   "Mai 2018#20",
+   "Mai 2017#13",
+   "Juin 2017#15"
+  ],
+  [
+   "Mai 2018#24",
+   "Qe ophtalmologie regrouper 2#29",
+   "Mai 2017#21",
+   "Qe ophtalmologie regrouper 2#30",
+   "Janvier 2023#29",
+   "Qe ophtalmologie regrouper 2#31",
+   "Qe ophtalmologie regrouper 2#32",
+   "Qe ophtalmologie regrouper 2#33"
+  ],
+  [
+   "Mai 2017#24",
+   "Qe ophtalmologie regrouper 2#23"
+  ],
+  [
+   "Janvier 2021#43",
+   "Juin 2017#21",
+   "Qe ophthalmologie regrouper 1#46",
+   "Mai 2018#22",
+   "Qe ophthalmologie regrouper 1#47",
+   "Qe ophthalmologie regrouper 1#50"
+  ],
+  [
+   "Normal 2026#28",
+   "Janvier 2023#25",
+   "Novembre 2024#8",
+   "Rattrapage 2024#7"
+  ],
+  [
+   "Novembre 2024#6",
+   "Rattrapage 2024#5"
+  ],
+  [
+   "Novembre 2024#7",
+   "Rattrapage 2024#6"
+  ],
+  [
+   "Novembre 2024#9",
+   "Rattrapage 2024#8"
+  ],
+  [
+   "Novembre 2024#10",
+   "Rattrapage 2024#9"
+  ],
+  [
+   "Janvier 2022#37",
+   "Qe ophtalmologie regrouper 2#1",
+   "Janvier 2020#43",
+   "Qe ophthalmologie regrouper 1#48",
+   "Mai 2017#27",
+   "Qe ophthalmologie regrouper 1#49",
+   "Janvier 2024#24",
+   "Qe ophtalmologie regrouper 2#2"
+  ],
+  [
+   "Normal 2026#29",
+   "Janvier 2022#38"
+  ],
+  [
+   "Novembre 2024#1",
+   "Rattrapage 2024#1",
+   "Qe ophtalmologie regrouper 2#16",
+   "Qe ophtalmologie regrouper 2#10"
+  ],
+  [
+   "Exceptionnelle Octobre 2024#14",
+   "Janvier 2024#19"
+  ],
+  [
+   "Janvier 2021#44",
+   "Juin 2017#22",
+   "Qe ophtalmologie regrouper 2#5",
+   "Qe ophtalmologie regrouper 2#6"
+  ],
+  [
+   "Janvier 2021#33",
+   "Qe ophtalmologie regrouper 2#3",
+   "Janvier 2023#22",
+   "Qe ophtalmologie regrouper 2#17"
+  ],
+  [
+   "Janvier 2021#40",
+   "Qe ophtalmologie regrouper 2#4"
+  ],
+  [
+   "Mai 2018#25",
+   "Qe ophthalmologie regrouper 1#7"
+  ],
+  [
+   "Mai 2017#28",
+   "Qe ophtalmologie regrouper 2#7"
+  ],
+  [
+   "Mai 2017#29",
+   "Qe ophtalmologie regrouper 2#8",
+   "Qe ophtalmologie regrouper 2#13",
+   "Qe ophtalmologie regrouper 2#15"
+  ],
+  [
+   "Juin 2017#23",
+   "Qe ophtalmologie regrouper 2#9"
+  ],
+  [
+   "Janvier 2024#29",
+   "Janvier 2022#45"
+  ],
+  [
+   "Janvier 2024#30",
+   "Qe ophtalmologie regrouper 2#12",
+   "Qe ophtalmologie regrouper 2#14"
+  ],
+  [
+   "Janvier 2022#42",
+   "Qe ophtalmologie regrouper 2#11"
+  ]
+ ],
+ "cases": [
+  {
+   "show": [
+    "Mai 2018#32",
+    "Mai 2018#33",
+    "Mai 2018#34",
+    "Mai 2018#35"
+   ],
+   "rep": [
+    "Qe ophtalmologie regrouper 2#64",
+    "Qe ophtalmologie regrouper 2#65",
+    "Qe ophtalmologie regrouper 2#66",
+    "Qe ophtalmologie regrouper 2#67"
+   ]
+  },
+  {
+   "show": [
+    "Qe ophtalmologie regrouper 2#68",
+    "Qe ophtalmologie regrouper 2#69",
+    "Qe ophtalmologie regrouper 2#70",
+    "Qe ophtalmologie regrouper 2#71"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Janvier 2024#31",
+    "Janvier 2024#32",
+    "Janvier 2024#33",
+    "Janvier 2024#34"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Novembre 2024#42",
+    "Novembre 2024#43"
+   ],
+   "rep": [
+    "Janvier 2023#9",
+    "Janvier 2023#10",
+    "Normal 2026#11"
+   ]
+  },
+  {
+   "show": [
+    "Mai 2017#17",
+    "Mai 2017#18"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Rattrapage 2024#12",
+    "Rattrapage 2024#13",
+    "Rattrapage 2024#14",
+    "Rattrapage 2024#15"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Janvier 2023#31",
+    "Janvier 2023#32",
+    "Janvier 2023#33",
+    "Janvier 2023#34",
+    "Janvier 2023#35",
+    "Janvier 2023#36"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Janvier 2020#45",
+    "Janvier 2020#46",
+    "Janvier 2020#47",
+    "Janvier 2020#48",
+    "Janvier 2020#49"
+   ],
+   "rep": [
+    "Qe ophtalmologie regrouper 2#39",
+    "Qe ophtalmologie regrouper 2#40",
+    "Qe ophtalmologie regrouper 2#41",
+    "Qe ophtalmologie regrouper 2#42",
+    "Qe ophtalmologie regrouper 2#43"
+   ]
+  },
+  {
+   "show": [
+    "Février 2025#27",
+    "Février 2025#28",
+    "Février 2025#29",
+    "Février 2025#30"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Qe ophtalmologie regrouper 2#53",
+    "Qe ophtalmologie regrouper 2#54",
+    "Qe ophtalmologie regrouper 2#55",
+    "Qe ophtalmologie regrouper 2#56",
+    "Qe ophtalmologie regrouper 2#57"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Février 2025#21",
+    "Février 2025#22",
+    "Février 2025#23",
+    "Février 2025#24",
+    "Février 2025#25",
+    "Février 2025#26"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Rattrapage 2025#38",
+    "Rattrapage 2025#39",
+    "Rattrapage 2025#40",
+    "Rattrapage 2025#41",
+    "Rattrapage 2025#42",
+    "Rattrapage 2025#43"
+   ],
+   "rep": [
+    "Exceptionnelle Octobre 2024#19",
+    "Exceptionnelle Octobre 2024#20",
+    "Exceptionnelle Octobre 2024#21",
+    "Exceptionnelle Octobre 2024#22",
+    "Exceptionnelle Octobre 2024#23",
+    "Exceptionnelle Octobre 2024#24"
+   ]
+  },
+  {
+   "show": [
+    "Rattrapage 2023#4",
+    "Rattrapage 2023#5",
+    "Rattrapage 2023#6",
+    "Rattrapage 2023#7"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Rattrapage 2023#8",
+    "Rattrapage 2023#9",
+    "Rattrapage 2023#10",
+    "Rattrapage 2023#11",
+    "Rattrapage 2023#12"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Janvier 2021#45",
+    "Janvier 2021#46",
+    "Janvier 2021#47",
+    "Janvier 2021#48"
+   ],
+   "rep": [
+    "Qe ophtalmologie regrouper 2#34",
+    "Qe ophtalmologie regrouper 2#35",
+    "Qe ophtalmologie regrouper 2#36",
+    "Qe ophtalmologie regrouper 2#37"
+   ]
+  },
+  {
+   "show": [
+    "Mai 2017#31",
+    "Mai 2017#32",
+    "Mai 2017#33",
+    "Mai 2017#34",
+    "Mai 2017#35"
+   ],
+   "rep": [
+    "Qe ophtalmologie regrouper 2#44",
+    "Qe ophtalmologie regrouper 2#45",
+    "Qe ophtalmologie regrouper 2#46",
+    "Qe ophtalmologie regrouper 2#47",
+    "Qe ophtalmologie regrouper 2#48"
+   ]
+  },
+  {
+   "show": [
+    "Qe ophtalmologie regrouper 2#49",
+    "Qe ophtalmologie regrouper 2#50",
+    "Qe ophtalmologie regrouper 2#51",
+    "Qe ophtalmologie regrouper 2#52"
+   ],
+   "rep": [
+    "Juin 2017#32",
+    "Juin 2017#33",
+    "Juin 2017#34",
+    "Juin 2017#35"
+   ]
+  },
+  {
+   "show": [
+    "Rattrapage 2025#44",
+    "Rattrapage 2025#45",
+    "Rattrapage 2025#46",
+    "Rattrapage 2025#47",
+    "Rattrapage 2025#48",
+    "Rattrapage 2025#49"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Rattrapage 2023#13",
+    "Rattrapage 2023#14",
+    "Rattrapage 2023#15",
+    "Rattrapage 2023#16",
+    "Rattrapage 2023#17",
+    "Rattrapage 2023#18"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Janvier 2022#46",
+    "Janvier 2022#47",
+    "Janvier 2022#48",
+    "Janvier 2022#49"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Février 2025#17",
+    "Février 2025#18",
+    "Février 2025#19",
+    "Février 2025#20"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Rattrapage 2025#34",
+    "Rattrapage 2025#35",
+    "Rattrapage 2025#36",
+    "Rattrapage 2025#37"
+   ],
+   "rep": [
+    "Exceptionnelle Octobre 2024#15",
+    "Exceptionnelle Octobre 2024#16",
+    "Exceptionnelle Octobre 2024#17",
+    "Exceptionnelle Octobre 2024#18"
+   ]
+  },
+  {
+   "show": [
+    "Novembre 2024#2",
+    "Novembre 2024#3",
+    "Novembre 2024#4"
+   ],
+   "rep": [
+    "Rattrapage 2024#2",
+    "Rattrapage 2024#3",
+    "Rattrapage 2024#4"
+   ]
+  },
+  {
+   "show": [
+    "Normal 2026#22",
+    "Normal 2026#23",
+    "Normal 2026#24",
+    "Normal 2026#25",
+    "Normal 2026#26",
+    "Normal 2026#27"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Rattrapage 2023#1",
+    "Rattrapage 2023#2",
+    "Rattrapage 2023#3"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Rattrapage 2025#19",
+    "Rattrapage 2025#20"
+   ],
+   "rep": [
+    "Rattrapage 2024#35",
+    "Rattrapage 2024#36",
+    "Novembre 2024#19",
+    "Exceptionnelle Octobre 2024#1",
+    "Janvier 2023#37",
+    "Janvier 2022#23",
+    "Janvier 2020#19"
+   ]
+  },
+  {
+   "show": [
+    "Mai 2017#44",
+    "Mai 2017#45",
+    "Mai 2017#46"
+   ],
+   "rep": [
+    "Juin 2017#42",
+    "Juin 2017#43",
+    "Juin 2017#44",
+    "Mai 2018#40",
+    "Mai 2018#41"
+   ]
+  }
+ ],
+ "invert": [
+  "Novembre 2024#27",
+  "Exceptionnelle Octobre 2024#9",
+  "Rattrapage 2024#33",
+  "Février 2025#1",
+  "Novembre 2024#26",
+  "Exceptionnelle Octobre 2024#8",
+  "Rattrapage 2024#32",
+  "Février 2025#4",
+  "Février 2025#2",
+  "Février 2025#3",
+  "Mai 2017#4",
+  "Mai 2017#5"
+ ]
+}

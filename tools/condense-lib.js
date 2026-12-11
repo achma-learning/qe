@@ -33,38 +33,91 @@ const MONTHS = { janvier: 1, fevrier: 2, mars: 3, avril: 4, mai: 5, juin: 6, jui
 const MONTH_ABBR = { 1: 'jan', 2: 'fev', 3: 'mar', 4: 'avr', 5: 'mai', 6: 'jun', 7: 'jul', 8: 'aou',
   9: 'sep', 10: 'oct', 11: 'nov', 12: 'dec' };
 
-// "Rattrapage Octobre 2024" → { y: 2024, m: 10, kind: 'R' }
+// "Rattrapage Octobre 2024" → { y: 2024, m: 10, kind: 'R' }. kind is only set
+// when the label says it (Normal / Rattrapage / ratt / Exceptionnelle); the
+// others are decided per module by sessionCodes().
 function parseSession(label) {
   const n = norm(label);
   const y = +(n.match(/\b(20\d\d)\b/) || [])[1] || 0;
   let m = 0; for (const k in MONTHS) if (new RegExp('\\b' + k + '\\b').test(n)) m = MONTHS[k];
-  let kind;
-  if (/rattrapage/.test(n)) kind = 'R';
+  let kind = null;
+  if (/\b(rattrapage|ratt)\b/.test(n)) kind = 'R';
   else if (/exceptionnel/.test(n)) kind = 'E';
-  else if (/normal/.test(n)) kind = 'N';
-  else kind = (m === 12 || (m >= 1 && m <= 3)) ? 'N' : (m ? 'R' : 'N');
+  else if (/\bnormale?\b/.test(n)) kind = 'N';
   return { y, m, kind };
 }
-// Sort key: newer sessions first. A label without a month sorts as January.
+// A label with no year ("Qe ophtalmologie regrouper 1") is a compilation, not a
+// real session: shown, but not counted in ×N.
+const isDated = (label) => parseSession(label).y > 0;
+// Sort key: newer sessions first. A label without a month sorts as January;
+// undated compilations sort last.
 const sessionTime = (label) => { const p = parseSession(label); return p.y * 100 + (p.m || 1); };
 
-// Short codes for every session label of a module. Collisions in the same year
-// and kind get the month appended: 24R-jul, 24R-oct, 24R-nov.
+// Short codes for every session label of a module: YY + N (normal) / R
+// (rattrapage) / E (exceptionnelle). Unlabelled sessions: the first of its
+// calendar year is N (unless the year already has an explicit Normal), the
+// later ones R. Same code twice → month appended (24R-oct, 24R-nov); undated
+// compilations become Rec1, Rec2…
 function sessionCodes(labels, overrides) {
-  const out = {}, byCode = {};
+  const out = {}, byYear = {}, byCode = {};
+  let rec = 0;
   for (const l of labels) {
     const p = parseSession(l);
-    const c = String(p.y).slice(2) + p.kind;
-    (byCode[c] ||= []).push(l);
+    if (!p.y) { out[l] = 'Rec' + (++rec); continue; }
+    (byYear[p.y] ||= []).push({ l, p });
+  }
+  for (const y in byYear) {
+    const ss = byYear[y].sort((a, b) => (a.p.m || 1) - (b.p.m || 1));
+    let hasN = ss.some(s => s.p.kind === 'N');
+    for (const s of ss) {
+      let k = s.p.kind;
+      if (!k) { k = hasN ? 'R' : 'N'; if (k === 'N') hasN = true; }
+      (byCode[String(y).slice(2) + k] ||= []).push(s);
+    }
   }
   for (const c in byCode) {
-    const ls = byCode[c];
-    for (const l of ls) {
-      const p = parseSession(l);
-      out[l] = ls.length > 1 ? c + '-' + (MONTH_ABBR[p.m] || l.replace(/\s+/g, '')) : c;
-    }
+    const ss = byCode[c];
+    for (const s of ss) out[s.l] = ss.length > 1 && s.p.m ? c + '-' + MONTH_ABBR[s.p.m] : c;
   }
   return Object.assign(out, overrides || {});
 }
 
-module.exports = { deaccent, norm, tokens, jaccard, sameOption, parseSession, sessionTime, sessionCodes };
+// Two propositions are the same when they differ only by typos / OCR noise:
+// equal once spaces are removed ("Ig A" = "IgA"), or every word that differs has
+// a near-spelling partner in the other one ("unidirectionnel" ~ "unidirectionnelle",
+// "fotale" ~ "foetale"). A differing word with no partner ("résorption" vs
+// "production") keeps them apart. Numbers and negations must match exactly
+// ("10 SA" ≠ "20 SA", "participent" ≠ "ne participent pas").
+const NEG = new Set(['ne', 'n', 'pas', 'jamais', 'aucun', 'aucune', 'sans', 'non', 'ni']);
+const SOFT = new Set(['le', 'la', 'les', 'l', 'de', 'des', 'du', 'd', 'un', 'une', 'et', 'a', 'au', 'aux', 'en', 'ou',
+  'est', 'sont', 'il', 'elle', 'ils', 'elles', 'se', 's', 'qu', 'que', 'y']);
+function optSig(text) {
+  const n = norm(text), words = n.split(' ').filter(Boolean);
+  return {
+    n, flat: n.replace(/ /g, ''), t: tokens(text),
+    num: (n.match(/\d+(?:[.,]\d+)?/g) || []).join(' '),
+    neg: words.filter(w => NEG.has(w)).sort().join(' '),
+    w: words.filter(w => !SOFT.has(w) && !NEG.has(w) && !/^\d/.test(w)),
+  };
+}
+function lev(a, b) {
+  if (Math.abs(a.length - b.length) > 3) return 99;
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    prev = cur;
+  }
+  return prev[b.length];
+}
+const near = (x, y) => lev(x, y) <= Math.max(1, Math.floor(Math.min(x.length, y.length) * 0.2));
+function sameOpt(a, b) {
+  if (a.flat === b.flat) return true;
+  if (a.num !== b.num || a.neg !== b.neg) return false;
+  const ua = a.w.filter(x => !b.w.includes(x)), ub = b.w.filter(x => !a.w.includes(x));
+  if (a.w.length - ua.length < 1) return false;                    // nothing in common
+  if (ua.length > 3 || ub.length > 3) return false;
+  return ua.every(x => ub.some(y => near(x, y))) && ub.every(y => ua.some(x => near(x, y)));
+}
+
+module.exports = { deaccent, norm, tokens, jaccard, sameOption, parseSession, isDated, sessionTime, sessionCodes, optSig, sameOpt };

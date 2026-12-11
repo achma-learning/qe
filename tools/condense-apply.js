@@ -12,6 +12,8 @@
  *   split G12: Juin 2023#5, …    take those keys out of G12 as a group of their own
  *   case: k1, k2, k3 | r1, r2    clinical case: k1… shown as they are, in order;
  *                                r1… are the same case in other sessions (counted, not shown)
+ *   invert: k1, k2               negative stem ("cochez la réponse fausse", "sauf"): the key is
+ *                                inverted before it votes in a merged question
  *
  * Every question ends up in exactly one item: a merged group, a case, or alone.
  */
@@ -31,6 +33,7 @@ const sets = {}; const home = new Map();          // key → Set holding it
 for (const id in G) { const s = new Set(G[id]); sets[id] = s; for (const k of s) home.set(k, s); }
 const allKeys = new Set(home.keys());
 const cases = [];
+const invert = [];
 const fail = (ln, msg) => { console.error(`${logFile}:${ln}: ${msg}`); process.exit(1); };
 const keyOk = (ln, k) => { if (!allKeys.has(k)) fail(ln, `unknown question key "${k}"`); return k; };
 const splitKeys = (s) => s.split(',').map(x => x.trim()).filter(Boolean);
@@ -77,11 +80,13 @@ fs.readFileSync(logFile, 'utf8').split('\n').forEach((raw, i) => {
     const c = { show: splitKeys(show).map(k => keyOk(ln, k)), rep: splitKeys(rep).map(k => keyOk(ln, k)) };
     for (const k of [...c.show, ...c.rep]) { const from = home.get(k); if (from === null) fail(ln, `${k} already in a case`); if (from) from.delete(k); home.set(k, null); }
     cases.push(c);
+  } else if ((m = line.match(/^invert:\s*(.*)$/))) {
+    for (const k of splitKeys(m[1])) invert.push(keyOk(ln, k));
   } else fail(ln, `cannot read: ${line}`);
 });
 
 const groups = [...new Set([...home.values()].filter(Boolean))].map(s => [...s]).filter(g => g.length > 1);
-const out = { module: slug, status: 'reviewed', note: 'Edit by re-running tools/condense-apply.js, or by hand: groups = merged questions, cases = clinical cases (show = displayed as-is, rep = same case in other sessions).', groups, cases };
+const out = { module: slug, status: 'reviewed', note: 'Edit by re-running tools/condense-apply.js, or by hand: groups = merged questions, cases = clinical cases (show = displayed as-is, rep = same case in other sessions), invert = negative-stem questions whose key is flipped before voting.', groups, cases, invert };
 const df = path.join(ROOT, 'data', 'condensed', `${slug}.json`);
 fs.mkdirSync(path.dirname(df), { recursive: true });
 fs.writeFileSync(df, JSON.stringify(out, null, 1) + '\n');

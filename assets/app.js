@@ -4890,7 +4890,7 @@
     let activeSub = 0;                       // case: sub-question the 1–9 keys answer
     let sideHidden = !!LS.get('condensed.sideHidden', document.documentElement.classList.contains('touch-ui'));
 
-    const sessChips = (labels, cls = '') => labels.map(l => `<span class="cd-sess ${cls}" title="${escapeHtml(l)}">${escapeHtml(code(l))}</span>`).join('');
+    const sessChips = (labels, cls = '') => labels.map(l => `<span class="cd-sess ${cls}${/\b20\d\d\b/.test(l) ? '' : ' rec'}" title="${escapeHtml(l)}${/\b20\d\d\b/.test(l) ? '' : ' — recueil, non compté dans ×N'}">${escapeHtml(code(l))}</span>`).join('');
     const badge = (it) => `<span class="cd-freq t${cdTier(it.n)}" title="Posée dans ${it.n} session${it.n > 1 ? 's' : ''}">×${it.n}</span>`;
 
     function load() {
@@ -4936,7 +4936,7 @@
         // and how each session's key answered it when they disagree.
         let meta = '';
         if (checked && p.s) {
-          meta = `<div class="cd-opt-meta"><span class="cd-opt-n">${p.s.length}×</span> ${sessChips(p.s)}` +
+          meta = `<div class="cd-opt-meta"><span class="cd-opt-n">${p.n || p.s.length}×</span> ${sessChips(p.s)}` +
             (p.yes ? `<span class="cd-conflict" title="Les corrections officielles ne sont pas d'accord">⚠ vrai : ${p.yes.map(l => escapeHtml(code(l))).join(', ')} · faux : ${p.no.map(l => escapeHtml(code(l))).join(', ')}</span>` : '') +
             (p.ok === null ? '<span class="cd-conflict">pas de correction officielle</span>' : '') + '</div>';
         }
@@ -4969,7 +4969,7 @@
       if (it.kind === 'case') {
         body = `<div class="cd-case-tag">🩺 Cas clinique — gardé tel quel</div>` + it.qs.map((q, i) => `
           <div class="cd-sub ${i === activeSub && !checked ? 'active' : ''}" data-sub-box="${i}">
-            <div class="cd-sub-head"><span class="cd-sub-n">${i + 1}/${it.qs.length}</span>${q.s && q.s.length ? `<span class="cd-freq t${cdTier(q.s.length)}">×${q.s.length}</span>${sessChips(q.s)}` : ''}</div>
+            <div class="cd-sub-head"><span class="cd-sub-n">${i + 1}/${it.qs.length}</span>${q.s && q.s.length ? `<span class="cd-freq t${cdTier(q.n || q.s.length)}">×${q.n || q.s.length}</span>${sessChips(q.s)}` : ''}</div>
             <div class="qtext">${escapeHtml(q.stem)}</div>
             <div class="options">${optsHtml(q.props, picked[i], i)}</div>
             ${checked && q.diff ? `<div class="cd-diffs">${q.diff.map(d => `⚠ ${escapeHtml(code(d.exam))} donnait : ${d.ok.map(escapeHtml).join(' · ') || '—'}`).join('<br>')}</div>` : ''}
@@ -4981,7 +4981,7 @@
       if (checked) {
         const v = grade(it);
         const right = it.kind === 'case' ? '' : it.props.map((p, i) => p.ok ? cdLetter(i) : null).filter(Boolean).join(', ');
-        const src = `<small>Posée ×${it.n} : ${it.sessions.map(l => escapeHtml(l)).join(' · ')}<br>Sources : ${it.keys.map(k => escapeHtml(k.replace('#', ' Q'))).join(', ')}</small>`;
+        const src = `<small>Posée ×${it.n} : ${it.sessions.map(l => escapeHtml(l)).join(' · ')}<br>Sources : ${it.keys.map(k => escapeHtml(k.replace('#', ' Q')) + (it.inv && it.inv.includes(k) ? ' ↺' : '')).join(', ')}${it.inv ? '<br>↺ posée en « cochez la réponse fausse » : sa clé est inversée ici' : ''}</small>`;
         feedback = v === 'unknown' ? `<div class="feedback show">Pas de correction officielle pour cet item.${src}</div>`
           : v === 'ok' ? `<div class="feedback show ok">✓ Correct${right ? ` (${right})` : ''}${src}</div>`
           : v === 'partial' ? `<div class="feedback show partial">~ Partiel${right ? ` — bonne(s) réponse(s) : ${right}` : ''}${src}</div>`
