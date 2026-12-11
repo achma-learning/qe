@@ -1,0 +1,112 @@
+# s7-glandes-endocrines-revetement — hand review
+# acné rétentionnelle (microkystes) → rétinoïde topique ; acné mixte/inflammatoire → cyclines + rétinoïde
+split G1: Novembre 2024#6, Normal 2024#18, normal 2021#18
+join G1 G2
+# acromégalie → chirurgie ± analogues de la somatostatine
+join G35 normal 2021#43 Novembre 2024#48 Ratt 2024#48
+# adénomes hypophysaires: vignettes chaînées
+case: normal 2026#32, normal 2026#33, normal 2026#34, normal 2026#35, normal 2026#36 | normal 2025#32, normal 2025#33, normal 2025#34, normal 2025#35, normal 2025#36, normal 2025#37
+case: Normal 2024#44, Normal 2024#45, Normal 2024#46, Normal 2024#47, Normal 2024#48
+case: Novembre 2024#44, Novembre 2024#45, Novembre 2024#46, Novembre 2024#47 | Ratt 2024#44, Ratt 2024#45, Ratt 2024#46, Ratt 2024#47
+case: normal 2022#12, normal 2022#13, normal 2022#14, normal 2022#15
+case: normal 2021#34, normal 2021#35, normal 2021#36, normal 2021#37, normal 2021#38, normal 2021#39
+case: ratt 2021#1, ratt 2021#2, ratt 2021#3, ratt 2021#4
+case: ratt 2021#9, ratt 2021#10, ratt 2021#11
+case: normal 2020#15, normal 2020#16
+case: normal 2026#26, normal 2026#27, normal 2026#28, normal 2026#29
+join G24 G43
+join G15 G33
+# dermatoses bulleuses: the diagnosis depends on each vignette
+case: Novembre 2024#1, Novembre 2024#2, Novembre 2024#3 | Ratt 2024#1, Ratt 2024#2, Ratt 2024#3
+case: normal 2025#2, normal 2025#3
+case: normal 2026#8, normal 2026#9
+case: Normal 2024#14, Normal 2024#15 | normal 2021#14
+case: normal 2022#40, normal 2022#41
+case: normal 2019#37, normal 2019#38, normal 2019#39
+case: ratt 2019#27, ratt 2019#28, ratt 2019#29
+case: normal 2020#30, normal 2020#31
+split G67: normal 2020#27
+split G67: normal 2022#39
+join G75 normal 2021#15
+# bulles tendues vs flasques
+split G71: ratt 2019#26
+# diabète: vignettes chaînées (le type de dysglycémie dépend des chiffres)
+case: normal 2026#49, normal 2026#50
+case: Normal 2024#34, Normal 2024#35, Normal 2024#36, Normal 2024#37
+case: Ratt 2024#32, Ratt 2024#33, Ratt 2024#34, Ratt 2024#35, Ratt 2024#36, Ratt 2024#37, Ratt 2024#38, Ratt 2024#39
+case: normal 2022#19, normal 2022#20, normal 2022#21 | normal 2019#8, normal 2019#9, normal 2019#10
+case: normal 2021#26, normal 2021#27, normal 2021#28, normal 2021#29, normal 2021#30, normal 2021#31, normal 2021#32
+case: ratt 2019#5, ratt 2019#6, ratt 2019#7
+join G92 G93 G96
+invert: normal 2025#47, ratt 2021#20
+join G98 G102
+join G100 G101
+invert: ratt 2021#19
+join G106 G111
+# pied diabétique artéritique vs neuropathique
+split G107: normal 2020#6
+invert: ratt 2021#21
+case: normal 2025#22, normal 2025#23 | Novembre 2024#22, Novembre 2024#23, Ratt 2024#22, Ratt 2024#23
+join G128 G132
+case: normal 2022#33, normal 2022#34
+case: normal 2022#7, normal 2022#8, normal 2022#9
+case: normal 2022#37, normal 2022#38
+case: normal 2021#10, normal 2021#11
+join G155 G157
+# varicelle vs molluscum contagiosum
+split G156: ratt 2019#43
+case: normal 2020#33, normal 2020#34
+case: ratt 2021#28, ratt 2021#29
+case: normal 2019#22, normal 2019#23, normal 2019#24, normal 2019#25 | ratt 2019#19, ratt 2019#20, ratt 2019#21, ratt 2019#22
+case: Novembre 2024#40, Novembre 2024#41, Novembre 2024#42, Novembre 2024#43 | Ratt 2024#40, Ratt 2024#41, Ratt 2024#42, Ratt 2024#43
+case: Normal 2024#40, Normal 2024#41, Normal 2024#42, Normal 2024#43
+# cancers cutanés: nodule translucide → CBC ; ulcéro-végétant → CE ; lésion pigmentée → mélanome / CBC pigmenté
+join G185 normal 2025#5 normal 2021#16 ratt 2021#44
+join G189 normal 2022#42 ratt 2021#40
+case: Normal 2024#16, Normal 2024#17
+case: normal 2021#16, normal 2021#17
+case: normal 2019#47, normal 2019#48
+# SIDA: ulcération périanale / papules perlées / papules angiomateuses
+split G199: Novembre 2024#7
+split G199: Ratt 2024#7
+case: normal 2020#46, normal 2020#47
+# molluscum ≠ verrues ; questions vésiculeuses/bulleuses apart
+split G206: Normal 2024#13
+split G206: normal 2021#6
+split G206: normal 2019#26
+invert: normal 2019#26
+join G227 G229
+join G234 G235
+join G236 G241
+# macronutriments ≠ micronutriments
+join G240 normal 2026#41
+# hypothyroïdies (toutes causes, incl. centrales) ≠ hypothyroïdies périphériques
+split G249: Ratt 2024#29
+# hyperthyroïdie patente vs fruste
+split G250: normal 2020#9
+join G248 G253
+join G255 G258 G260
+join G256 G261
+split G266: normal 2020#40
+case: Novembre 2024#10, Novembre 2024#11
+case: Normal 2024#22, Normal 2024#23
+case: normal 2020#49, normal 2020#50
+split G278: normal 2025#39
+# Cushing ACTH-dépendant vs indépendant
+join G282 Normal 2024#50
+case: normal 2019#18, normal 2019#19, normal 2019#20, normal 2019#21
+case: ratt 2019#15, ratt 2019#16, ratt 2019#17, ratt 2019#18
+join G286 G288 G291
+case: Novembre 2024#8, Novembre 2024#9
+case: normal 2022#46, normal 2022#47
+join G301 G303
+join G306 G309
+# ulcération génitale: chancre mou / chancre syphilitique / ulcérations récidivantes
+split G313: Ratt 2024#12, normal 2019#43
+split G313: Novembre 2024#12, ratt 2021#43, normal 2020#48
+case: normal 2025#8, normal 2025#9
+case: normal 2019#43, normal 2019#44
+# urétrite à mycoplasme (écoulement clair) vs gonococcique (purulent)
+split G320: normal 2025#10
+case: Ratt 2024#8, Ratt 2024#9
+case: normal 2019#49, normal 2019#50
