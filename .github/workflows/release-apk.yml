@@ -52,7 +52,8 @@ jobs:
 
             - Package: `online.qe.mcqbank`
             - minSdk 23 (Android 6.0) · targetSdk 34
-            - No network permission — fully offline
+            - Works offline (all pages and data bundled); the only network use is
+              the "Rechercher une mise à jour" check against GitHub Releases
             - Signed with the repo's fixed debug key (android/qe-debug.keystore),
               so later versions install over this one; fine to sideload for
               personal use, not suitable for Play Store distribution as-is
