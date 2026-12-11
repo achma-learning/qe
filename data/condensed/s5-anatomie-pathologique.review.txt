@@ -1,0 +1,68 @@
+# s5-anatomie-pathologique — hand review
+case: janvier 2026#30, janvier 2026#31, janvier 2026#32 | Janvier 2025#22, Janvier 2025#23, Janvier 2025#24, 2022 N#46, 2022 N#47, 2022 N#48, 2019 N#30, 2019 N#31
+# Mme L.K.: vignette + sarcoïdose question repeat; the 3rd question differs by biopsy finding (kept outside the case)
+case: janvier 2026#33, janvier 2026#34 | 2022 N#6, 2022 N#7, 2021 N#43, 2021 N#44, 2019 N#33, 2019 N#34
+case: Ratt 2024#46, Ratt 2024#47, Ratt 2024#48, Ratt 2024#49 | janvier 2026#49, janvier 2026#50, 2023 N#33, 2023 N#34, 2019 N#49, 2019 N#50
+case: janvier 2026#36, janvier 2026#37, janvier 2026#38 | 2021 N#48, 2021 N#49, 2021 N#50, 2019 N#36, 2019 N#37, 2019 N#38
+case: 2021 N#46, 2021 N#47
+case: 2022 N#9, 2022 N#10 | Janvier 2025#6, Janvier 2025#7, Normal 2024#35, Normal 2024#36, Exceptionnelle 2024#35, Exceptionnelle 2024#36, 2020 N#35, 2020 N#36, Ratt 2024#34, Ratt 2024#35
+case: janvier 2026#39, janvier 2026#40 | 2019 N#39, 2019 N#40
+case: janvier 2026#46, janvier 2026#47 | Janvier 2025#8, Janvier 2025#9, 2022 N#11, 2022 N#12, 2019 N#46, 2019 N#47
+# --- question groups ---
+# bénignes vs malignes
+split G12: 2020 N#8, 2019 R#7
+join G11 G12 G17
+split G15: Ratt 2024#24
+join G15 G38
+split G31: Exceptionnelle 2024#17, 2021 N#20
+# sac vitellin / léiomyosarcome / mélanome are different tumours
+split G33: 2021 N#16, 2017 N#12
+split G33: 2020 N#13, 2019 R#12
+split G35: Exceptionnelle 2024#18
+# hyperplasie vs hétérotopie
+split G37: 2019 N#10
+join G21 G29 G37
+join G30 G34
+join G32 G36
+join G40 G47
+join G19 G28
+join G22 G23
+# inflammation granulomateuse (macrophage) vs aiguë (PNN)
+join G65 janvier 2026#42 2019 N#42
+# tuberculose: the answer depends on the starting lesion
+split G60: 2021 N#38, 2018 N#50
+split G60: 2019 R#41
+join G60 janvier 2026#35
+split G62: 2021 N#45
+join G67 G73
+join G72 G74
+join G78 G80 G84
+join G57 G82
+# maladies de surcharge: three templates (hémochromatose / cholestase / stéatose) with the same follow-up stems
+case: 2022 N#19, 2022 N#20, 2022 N#21, 2022 N#22, 2022 N#23, 2022 N#24, 2022 N#25 | Janvier 2025#16, Janvier 2025#17, Janvier 2025#18, Janvier 2025#19, Ratt 2024#42, Ratt 2024#43, Ratt 2024#44, Ratt 2024#45, 2021 N#39, 2021 N#40, 2021 N#41, 2021 N#42, 2019 N#26, 2019 N#27, 2019 N#28, 2019 N#29
+case: janvier 2026#26, janvier 2026#27, janvier 2026#28, janvier 2026#29 | Normal 2024#47, Normal 2024#48, Normal 2024#49, Ratt 2024#39, Ratt 2024#40, Ratt 2024#41, Exceptionnelle 2024#47, Exceptionnelle 2024#48, Exceptionnelle 2024#49, 2023 N#35, 2023 N#36, 2023 N#37, 2020 N#47, 2020 N#48, 2020 N#49
+case: 2021 N#31, 2021 N#32, 2021 N#33 | 2018 N#36, 2018 N#37, 2018 N#38
+join G106 G111
+join G108 G110
+join G107 G112
+join G114 G117
+join G115 G119
+join G131 G132
+join G143 G144
+join G151 G156
+join G142 G162
+# dernière phase vs phase initiale
+split G167: janvier 2026#41, 2019 N#41
+# médiateurs plasmatiques vs cellulaires (same options, complementary key)
+invert: 2021 N#35
+split G185: 2018 N#47
+join G178 G187
+join G177 G190
+join G194 G203 G211 G220
+join G195 G200 G221
+join G197 G198
+join G196 G207
+join G201 G217
+join G204 G212
+join G206 G218 G223
+join G219 G224

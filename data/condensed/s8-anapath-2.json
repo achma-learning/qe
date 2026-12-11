@@ -1,0 +1,1012 @@
+{
+ "module": "s8-anapath-2",
+ "status": "reviewed",
+ "note": "Edit by re-running tools/condense-apply.js, or by hand: groups = merged questions, cases = clinical cases (show = displayed as-is, rep = same case in other sessions), invert = negative-stem questions whose key is flipped before voting.",
+ "groups": [
+  [
+   "Ratt 2019#12",
+   "Normal 2018#29"
+  ],
+  [
+   "ratt 2024#48",
+   "Exceptionnelle 2024#48",
+   "Normal 2022#44"
+  ],
+  [
+   "ratt 2024#49",
+   "Exceptionnelle 2024#49",
+   "Ratt 2019#19",
+   "Normal 2018#37"
+  ],
+  [
+   "Normal 2022#42",
+   "Normal 2021#35",
+   "Normal 2020#49",
+   "Ratt 2019#15",
+   "Normal 2018#33"
+  ],
+  [
+   "ratt 2024#47",
+   "Exceptionnelle 2024#47",
+   "Ratt 2019#31",
+   "Ratt 2019#10",
+   "Normal 2018#27",
+   "Normal 2017#3"
+  ],
+  [
+   "ratt 2024#50",
+   "Exceptionnelle 2024#50",
+   "Extraordinaire 2024#49",
+   "Normal 2023#39"
+  ],
+  [
+   "Ratt 2019#16",
+   "Normal 2018#34"
+  ],
+  [
+   "ratt 2024#46",
+   "Exceptionnelle 2024#46",
+   "Normal 2023#32",
+   "Normal 2017#1"
+  ],
+  [
+   "Extraordinaire 2024#50",
+   "Normal 2017#2"
+  ],
+  [
+   "Normal 2023#30",
+   "Ratt 2023#26"
+  ],
+  [
+   "Normal 2023#34",
+   "Ratt 2023#27",
+   "Normal 2023#28"
+  ],
+  [
+   "Ratt 2019#11",
+   "Normal 2018#28"
+  ],
+  [
+   "ratt 2024#35",
+   "Normal 2024#33",
+   "Extraordinaire 2024#33",
+   "Exceptionnelle 2024#40"
+  ],
+  [
+   "Normal 2024#34",
+   "Extraordinaire 2024#34",
+   "Normal 2023#48"
+  ],
+  [
+   "ratt 2024#34",
+   "Exceptionnelle 2024#39"
+  ],
+  [
+   "Normal 2021#31",
+   "Normal 2020#37"
+  ],
+  [
+   "Normal 2021#32",
+   "Normal 2020#38"
+  ],
+  [
+   "Normal 2023#47",
+   "Ratt 2023#34"
+  ],
+  [
+   "Ratt 2023#38",
+   "Normal 2021#50"
+  ],
+  [
+   "Normal 2025#5",
+   "ratt 2024#6",
+   "Exceptionnelle 2024#9",
+   "Extraordinaire 2024#6",
+   "Ratt 2023#25",
+   "Normal 2023#19"
+  ],
+  [
+   "Normal 2024#9",
+   "Normal 2022#16",
+   "Normal 2021#10",
+   "Normal 2020#11"
+  ],
+  [
+   "Normal 2025#4",
+   "Normal 2024#8",
+   "ratt 2024#7",
+   "Exceptionnelle 2024#11",
+   "Normal 2023#18",
+   "Ratt 2023#24",
+   "Normal 2020#10"
+  ],
+  [
+   "Normal 2025#3",
+   "ratt 2024#5",
+   "Normal 2024#7",
+   "Normal 2023#16",
+   "Ratt 2023#23",
+   "Normal 2021#8",
+   "Normal 2020#8",
+   "Exceptionnelle 2024#8",
+   "Normal 2019#5"
+  ],
+  [
+   "ratt 2024#3",
+   "Exceptionnelle 2024#10",
+   "Normal 2024#6",
+   "Normal 2021#6",
+   "Normal 2020#5",
+   "Extraordinaire 2024#4",
+   "Ratt 2019#49"
+  ],
+  [
+   "ratt 2024#4",
+   "Normal 2023#15",
+   "Normal 2021#7",
+   "Normal 2020#7",
+   "Normal 2024#4",
+   "Normal 2020#14",
+   "Ratt 2019#26",
+   "Exceptionnelle 2024#4"
+  ],
+  [
+   "Exceptionnelle 2024#3",
+   "Extraordinaire 2024#8",
+   "Normal 2024#5",
+   "Normal 2022#15",
+   "Normal 2020#9",
+   "ratt 2024#9"
+  ],
+  [
+   "Normal 2024#10",
+   "Normal 2021#9",
+   "Normal 2021#24"
+  ],
+  [
+   "ratt 2024#8",
+   "Exceptionnelle 2024#5"
+  ],
+  [
+   "Extraordinaire 2024#7",
+   "Normal 2020#6",
+   "Normal 2022#13"
+  ],
+  [
+   "Normal 2019#1",
+   "Ratt 2019#50",
+   "Exceptionnelle 2024#7"
+  ],
+  [
+   "Exceptionnelle 2024#6",
+   "Extraordinaire 2024#3",
+   "Normal 2019#9"
+  ],
+  [
+   "Normal 2024#43",
+   "Extraordinaire 2024#43"
+  ],
+  [
+   "ratt 2024#44",
+   "Exceptionnelle 2024#45"
+  ],
+  [
+   "Normal 2024#42",
+   "ratt 2024#42",
+   "Extraordinaire 2024#42",
+   "Normal 2025#48",
+   "Normal 2023#43",
+   "Ratt 2023#48"
+  ],
+  [
+   "Normal 2024#44",
+   "ratt 2024#45",
+   "Extraordinaire 2024#45"
+  ],
+  [
+   "Normal 2022#26",
+   "Normal 2019#45"
+  ],
+  [
+   "Normal 2024#45",
+   "Extraordinaire 2024#44",
+   "Normal 2023#46"
+  ],
+  [
+   "Normal 2025#14",
+   "Normal 2018#22",
+   "Normal 2024#18",
+   "Normal 2019#11"
+  ],
+  [
+   "Exceptionnelle 2024#23",
+   "Extraordinaire 2024#24",
+   "Ratt 2023#12",
+   "Normal 2020#21",
+   "Ratt 2019#39",
+   "Normal 2017#42"
+  ],
+  [
+   "Normal 2025#15",
+   "Exceptionnelle 2024#21",
+   "Extraordinaire 2024#20",
+   "Ratt 2023#13",
+   "Normal 2022#25",
+   "Normal 2020#22",
+   "Ratt 2019#40"
+  ],
+  [
+   "Normal 2021#21",
+   "Normal 2018#24",
+   "Normal 2017#44",
+   "Normal 2019#15"
+  ],
+  [
+   "Normal 2024#16",
+   "ratt 2024#18",
+   "Normal 2017#39"
+  ],
+  [
+   "Normal 2021#20",
+   "Normal 2017#40"
+  ],
+  [
+   "Normal 2018#23",
+   "Normal 2017#43"
+  ],
+  [
+   "Normal 2025#19",
+   "Normal 2024#23",
+   "Exceptionnelle 2024#2",
+   "ratt 2024#25",
+   "Extraordinaire 2024#1",
+   "Ratt 2023#17",
+   "Normal 2020#24",
+   "Ratt 2019#43",
+   "Normal 2023#11",
+   "Normal 2022#18",
+   "Normal 2019#16",
+   "Normal 2018#26",
+   "Normal 2017#49"
+  ],
+  [
+   "Normal 2025#25",
+   "ratt 2024#12",
+   "Exceptionnelle 2024#19",
+   "Extraordinaire 2024#17",
+   "Normal 2023#25",
+   "Ratt 2023#6",
+   "Normal 2021#13",
+   "Normal 2020#18",
+   "Ratt 2019#32",
+   "Normal 2019#24",
+   "Normal 2018#9",
+   "Normal 2017#7"
+  ],
+  [
+   "Normal 2025#22",
+   "Normal 2024#13",
+   "Ratt 2023#4",
+   "Normal 2022#23",
+   "Normal 2020#15",
+   "Normal 2019#25",
+   "Ratt 2019#27",
+   "Normal 2018#15",
+   "Normal 2017#9"
+  ],
+  [
+   "ratt 2024#13",
+   "Extraordinaire 2024#16",
+   "Exceptionnelle 2024#20",
+   "Normal 2023#24",
+   "Normal 2021#14",
+   "Normal 2020#19",
+   "Ratt 2019#33",
+   "Normal 2018#7",
+   "Normal 2017#8",
+   "Normal 2024#15"
+  ],
+  [
+   "Normal 2025#23",
+   "Normal 2024#14",
+   "Exceptionnelle 2024#18",
+   "Normal 2022#24",
+   "Normal 2020#16",
+   "Ratt 2019#28",
+   "Normal 2018#14",
+   "Normal 2017#10"
+  ],
+  [
+   "Normal 2025#24",
+   "ratt 2024#11",
+   "Extraordinaire 2024#15",
+   "Ratt 2023#5",
+   "Normal 2020#17",
+   "Ratt 2019#30",
+   "Normal 2021#12",
+   "Normal 2018#8",
+   "Normal 2017#6",
+   "Normal 2023#23",
+   "Normal 2018#10"
+  ],
+  [
+   "Normal 2018#11",
+   "Normal 2018#12"
+  ],
+  [
+   "Normal 2024#12",
+   "Extraordinaire 2024#9",
+   "Normal 2023#20",
+   "Ratt 2023#20",
+   "Normal 2021#11",
+   "Normal 2020#13"
+  ],
+  [
+   "Normal 2025#1",
+   "Normal 2023#1",
+   "Ratt 2023#2",
+   "Normal 2019#7"
+  ],
+  [
+   "Normal 2023#2",
+   "Normal 2022#10",
+   "Exceptionnelle 2024#12"
+  ],
+  [
+   "Normal 2023#4",
+   "Normal 2022#11"
+  ],
+  [
+   "Extraordinaire 2024#10",
+   "Normal 2022#12"
+  ],
+  [
+   "Normal 2025#26",
+   "ratt 2024#26",
+   "Normal 2024#28",
+   "Extraordinaire 2024#26",
+   "Exceptionnelle 2024#27",
+   "Normal 2017#19",
+   "Ratt 2023#29"
+  ],
+  [
+   "Normal 2024#29",
+   "Extraordinaire 2024#27",
+   "Normal 2025#27"
+  ],
+  [
+   "Normal 2025#28",
+   "Normal 2017#21"
+  ],
+  [
+   "Ratt 2023#30",
+   "Normal 2017#20"
+  ],
+  [
+   "Normal 2025#9",
+   "ratt 2024#20",
+   "Extraordinaire 2024#19",
+   "Ratt 2023#7",
+   "Normal 2022#21",
+   "Normal 2018#20",
+   "Normal 2017#34",
+   "Normal 2023#22"
+  ],
+  [
+   "Normal 2025#10",
+   "Extraordinaire 2024#18",
+   "Ratt 2023#8",
+   "Normal 2020#20",
+   "Ratt 2019#34",
+   "Normal 2018#16",
+   "Normal 2024#20",
+   "Normal 2019#12"
+  ],
+  [
+   "Normal 2025#11",
+   "Exceptionnelle 2024#22",
+   "Ratt 2023#9",
+   "Ratt 2019#35",
+   "Normal 2018#17",
+   "Normal 2017#32"
+  ],
+  [
+   "Normal 2025#12",
+   "Ratt 2023#10",
+   "Ratt 2019#36",
+   "Normal 2018#18"
+  ],
+  [
+   "Normal 2024#17",
+   "Normal 2021#19",
+   "Normal 2017#37",
+   "Ratt 2023#11",
+   "Ratt 2019#38",
+   "Normal 2018#19"
+  ],
+  [
+   "Normal 2021#18",
+   "Normal 2018#21",
+   "Normal 2017#35",
+   "Normal 2023#21",
+   "Normal 2022#22"
+  ],
+  [
+   "Normal 2025#13",
+   "Ratt 2019#37"
+  ],
+  [
+   "Normal 2024#19",
+   "ratt 2024#19",
+   "Normal 2019#13",
+   "Normal 2017#30",
+   "Normal 2017#31"
+  ],
+  [
+   "ratt 2024#21",
+   "Normal 2017#33"
+  ],
+  [
+   "ratt 2024#2",
+   "Extraordinaire 2024#11",
+   "Normal 2024#3",
+   "Normal 2023#8",
+   "Normal 2021#3",
+   "Normal 2020#3",
+   "Extraordinaire 2024#13"
+  ],
+  [
+   "Exceptionnelle 2024#17",
+   "Normal 2023#9",
+   "Normal 2022#8",
+   "Normal 2021#4",
+   "Normal 2020#4"
+  ],
+  [
+   "ratt 2024#1",
+   "Extraordinaire 2024#12",
+   "Normal 2023#6",
+   "Normal 2021#1",
+   "Normal 2020#1",
+   "Exceptionnelle 2024#16",
+   "Ratt 2019#1"
+  ],
+  [
+   "Normal 2025#6",
+   "Ratt 2023#1",
+   "Ratt 2019#2",
+   "Normal 2022#9"
+  ],
+  [
+   "Normal 2025#8",
+   "Ratt 2023#3",
+   "Ratt 2019#7"
+  ],
+  [
+   "Exceptionnelle 2024#14",
+   "Normal 2023#7",
+   "Normal 2021#2"
+  ],
+  [
+   "Normal 2025#7",
+   "Normal 2023#10"
+  ],
+  [
+   "Normal 2024#2",
+   "Normal 2020#2"
+  ],
+  [
+   "Exceptionnelle 2024#13",
+   "Normal 2023#5"
+  ],
+  [
+   "Normal 2022#6",
+   "Normal 2021#5"
+  ],
+  [
+   "ratt 2024#17",
+   "Extraordinaire 2024#21",
+   "Normal 2022#3",
+   "Normal 2019#23",
+   "Ratt 2019#47",
+   "Normal 2018#4",
+   "Normal 2017#14"
+  ],
+  [
+   "Exceptionnelle 2024#24",
+   "Extraordinaire 2024#25",
+   "Normal 2021#16",
+   "Normal 2020#25",
+   "Ratt 2019#46",
+   "Normal 2018#3",
+   "Normal 2017#13"
+  ],
+  [
+   "Exceptionnelle 2024#26",
+   "Extraordinaire 2024#22",
+   "Normal 2021#17",
+   "Ratt 2019#48",
+   "Normal 2018#5",
+   "Normal 2017#15"
+  ],
+  [
+   "Normal 2025#21",
+   "Ratt 2023#22",
+   "Normal 2022#2",
+   "Normal 2019#21",
+   "Normal 2018#2"
+  ],
+  [
+   "Normal 2025#20",
+   "Normal 2024#25",
+   "Ratt 2023#21",
+   "Normal 2022#1",
+   "Normal 2019#20"
+  ],
+  [
+   "ratt 2024#14",
+   "Normal 2021#15",
+   "Ratt 2019#44",
+   "Normal 2019#19",
+   "Normal 2017#11"
+  ],
+  [
+   "ratt 2024#16",
+   "Normal 2022#4"
+  ],
+  [
+   "Ratt 2019#45",
+   "Normal 2017#12"
+  ],
+  [
+   "Normal 2018#6",
+   "Normal 2017#16"
+  ],
+  [
+   "Normal 2024#24",
+   "Exceptionnelle 2024#25"
+  ],
+  [
+   "Extraordinaire 2024#23",
+   "Normal 2019#22"
+  ],
+  [
+   "Normal 2024#26",
+   "Extraordinaire 2024#29",
+   "ratt 2024#28",
+   "Normal 2020#50",
+   "Normal 2019#50",
+   "Normal 2018#48"
+  ],
+  [
+   "Normal 2024#27",
+   "ratt 2024#30",
+   "Extraordinaire 2024#28",
+   "Normal 2017#23",
+   "Normal 2025#33",
+   "Normal 2023#42"
+  ],
+  [
+   "Normal 2025#34",
+   "ratt 2024#29",
+   "Exceptionnelle 2024#30"
+  ],
+  [
+   "Normal 2025#30",
+   "Normal 2017#29"
+  ],
+  [
+   "Normal 2025#31",
+   "Normal 2017#26"
+  ],
+  [
+   "Normal 2023#40",
+   "Normal 2017#22"
+  ],
+  [
+   "Normal 2023#41",
+   "Normal 2017#27"
+  ],
+  [
+   "Normal 2025#37",
+   "ratt 2024#33",
+   "Exceptionnelle 2024#32",
+   "Normal 2024#32",
+   "Extraordinaire 2024#32"
+  ],
+  [
+   "Normal 2025#36",
+   "Normal 2024#31",
+   "Extraordinaire 2024#31",
+   "Ratt 2023#43"
+  ],
+  [
+   "Normal 2024#30",
+   "ratt 2024#32",
+   "Extraordinaire 2024#30",
+   "Normal 2023#49"
+  ],
+  [
+   "ratt 2024#31",
+   "Exceptionnelle 2024#31"
+  ],
+  [
+   "Normal 2025#17",
+   "ratt 2024#24",
+   "Exceptionnelle 2024#1",
+   "Normal 2024#21",
+   "Ratt 2023#15",
+   "Normal 2020#23",
+   "Ratt 2019#42",
+   "Normal 2017#45"
+  ],
+  [
+   "Normal 2025#16",
+   "Extraordinaire 2024#2",
+   "Ratt 2023#14",
+   "Ratt 2019#41",
+   "Normal 2024#22"
+  ],
+  [
+   "Normal 2025#18",
+   "Normal 2023#12",
+   "Ratt 2023#16",
+   "ratt 2024#23",
+   "Normal 2017#50"
+  ],
+  [
+   "Normal 2023#13",
+   "Normal 2022#19",
+   "Normal 2019#17",
+   "Normal 2018#25"
+  ],
+  [
+   "Normal 2023#14",
+   "Normal 2022#20"
+  ],
+  [
+   "Normal 2022#17",
+   "Normal 2019#18"
+  ],
+  [
+   "Normal 2024#39",
+   "ratt 2024#39",
+   "Extraordinaire 2024#39"
+  ],
+  [
+   "Normal 2024#40",
+   "ratt 2024#41",
+   "Extraordinaire 2024#40",
+   "Normal 2020#33",
+   "Ratt 2019#8"
+  ],
+  [
+   "Normal 2025#38",
+   "Exceptionnelle 2024#33",
+   "Normal 2024#38",
+   "Extraordinaire 2024#38",
+   "ratt 2024#38",
+   "Ratt 2023#46"
+  ],
+  [
+   "Normal 2024#37",
+   "Extraordinaire 2024#37"
+  ],
+  [
+   "Normal 2024#41",
+   "Extraordinaire 2024#41",
+   "Exceptionnelle 2024#37",
+   "Ratt 2023#47"
+  ]
+ ],
+ "cases": [
+  {
+   "show": [
+    "Normal 2022#33",
+    "Normal 2022#34",
+    "Normal 2022#35",
+    "Normal 2022#36",
+    "Normal 2022#37",
+    "Normal 2022#38",
+    "Normal 2022#39",
+    "Normal 2022#40",
+    "Normal 2022#41"
+   ],
+   "rep": [
+    "Normal 2019#36",
+    "Normal 2019#37",
+    "Normal 2019#38",
+    "Normal 2019#39",
+    "Normal 2019#40",
+    "Normal 2019#41",
+    "Normal 2019#42",
+    "Normal 2019#43",
+    "Normal 2019#44"
+   ]
+  },
+  {
+   "show": [
+    "Normal 2021#36",
+    "Normal 2021#37",
+    "Normal 2021#39",
+    "Normal 2021#40",
+    "Normal 2021#41",
+    "Normal 2021#42",
+    "Normal 2021#43",
+    "Normal 2021#44"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2020#39",
+    "Normal 2020#40",
+    "Normal 2020#41",
+    "Normal 2020#42",
+    "Normal 2020#43",
+    "Normal 2020#44",
+    "Normal 2020#45",
+    "Normal 2020#46"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2024#46",
+    "Normal 2024#47",
+    "Normal 2024#48",
+    "Normal 2024#49",
+    "Normal 2024#50"
+   ],
+   "rep": [
+    "Extraordinaire 2024#46",
+    "Extraordinaire 2024#47",
+    "Extraordinaire 2024#48"
+   ]
+  },
+  {
+   "show": [
+    "Ratt 2019#13",
+    "Ratt 2019#14"
+   ],
+   "rep": [
+    "Normal 2018#30",
+    "Normal 2018#31"
+   ]
+  },
+  {
+   "show": [
+    "Ratt 2019#17",
+    "Ratt 2019#18"
+   ],
+   "rep": [
+    "Normal 2018#35",
+    "Normal 2018#36"
+   ]
+  },
+  {
+   "show": [
+    "Ratt 2019#20",
+    "Ratt 2019#21",
+    "Ratt 2019#22"
+   ],
+   "rep": [
+    "Normal 2018#38",
+    "Normal 2018#39",
+    "Normal 2018#40"
+   ]
+  },
+  {
+   "show": [
+    "Normal 2018#41",
+    "Normal 2018#42"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2020#29",
+    "Normal 2020#30",
+    "Normal 2020#31",
+    "Normal 2020#32"
+   ],
+   "rep": [
+    "Normal 2019#26",
+    "Normal 2019#27",
+    "Normal 2019#28",
+    "Normal 2019#29"
+   ]
+  },
+  {
+   "show": [
+    "Exceptionnelle 2024#34",
+    "Exceptionnelle 2024#35",
+    "Exceptionnelle 2024#36"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2025#44",
+    "Normal 2025#45",
+    "Normal 2025#46",
+    "Normal 2025#47"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2024#35",
+    "Normal 2024#36"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "ratt 2024#36",
+    "ratt 2024#37"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Exceptionnelle 2024#41",
+    "Exceptionnelle 2024#42",
+    "Exceptionnelle 2024#43"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Extraordinaire 2024#35",
+    "Extraordinaire 2024#36"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2021#28",
+    "Normal 2021#29",
+    "Normal 2021#30"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2020#34",
+    "Normal 2020#35",
+    "Normal 2020#36"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2019#32",
+    "Normal 2019#33",
+    "Normal 2019#34",
+    "Normal 2019#35"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2019#5",
+    "Ratt 2019#6"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2025#41",
+    "Normal 2025#42",
+    "Normal 2025#43"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2025#49",
+    "Normal 2025#50"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2022#27",
+    "Normal 2022#28",
+    "Normal 2022#29",
+    "Normal 2022#30"
+   ],
+   "rep": [
+    "Normal 2019#46",
+    "Normal 2019#47",
+    "Normal 2019#48",
+    "Normal 2019#49",
+    "Normal 2021#45",
+    "Normal 2021#46",
+    "Normal 2021#47"
+   ]
+  },
+  {
+   "show": [
+    "Normal 2018#43",
+    "Normal 2018#44",
+    "Normal 2018#45",
+    "Normal 2018#46",
+    "Normal 2018#47"
+   ],
+   "rep": [
+    "Ratt 2019#23",
+    "Ratt 2019#24",
+    "Ratt 2019#25"
+   ]
+  },
+  {
+   "show": [
+    "Exceptionnelle 2024#28",
+    "Exceptionnelle 2024#29"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2019#3",
+    "Ratt 2019#4"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2022#47",
+    "Normal 2022#48"
+   ],
+   "rep": [
+    "Normal 2018#49",
+    "Normal 2018#50"
+   ]
+  },
+  {
+   "show": [
+    "Normal 2021#33",
+    "Normal 2021#34"
+   ],
+   "rep": [
+    "Normal 2020#47",
+    "Normal 2020#48"
+   ]
+  },
+  {
+   "show": [
+    "Normal 2022#49",
+    "Normal 2022#50"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2022#31",
+    "Normal 2022#32"
+   ],
+   "rep": [
+    "Normal 2019#30",
+    "Normal 2019#31"
+   ]
+  },
+  {
+   "show": [
+    "Normal 2021#26",
+    "Normal 2021#27"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2020#26",
+    "Normal 2020#27",
+    "Normal 2020#28"
+   ],
+   "rep": []
+  }
+ ],
+ "invert": []
+}

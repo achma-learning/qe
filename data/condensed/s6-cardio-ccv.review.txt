@@ -1,0 +1,186 @@
+# s6-cardio-ccv — hand review
+invert: Décembre 2024#44, Mai 2024#50
+split G17: Ratt 2025#15
+invert: Juin 2024#43, Mai 2024#47, Mai 2023#41, Ratt 2025#44
+join G28 G29 G34 G35
+join G31 G36 G37
+join G30 G32
+join G38 G42
+split G43: Juin 19#4
+join G39 G47 G43
+join G41 G45 G46
+# coarctation: nouveau-né vs grand enfant
+split G57: Mai 2020#45
+join G57 G62
+join G59 G60 G61 G64 G68
+join G63 G65 G66 G67
+# dissection type A (ascendante) vs type B (descendante)
+join G83 Juin 2023#48 Juin 2021#45
+join G71 G72 G76 G82
+case: Décembre 2024#45, Décembre 2024#46, Décembre 2024#47 | Novembre 2024#45, Novembre 2024#46, Novembre 2024#47
+case: Mai 2024#41, Mai 2024#42, Mai 2024#43
+# tachycardies: étage atrial / ventriculaire / réciproques
+split G85: Mai 2022#28
+split G85: Mai 2020#22
+# restauration du rythme: FEVG altérée → cordarone ; cœur sain → flécaine
+split G87: Juin 2021#11
+join G87 G98
+case: Mai 2023#23, Mai 2023#24
+case: Mai 2020#23, Mai 2020#24
+case: Mai 2022#25, Mai 2022#26
+case: Mai 2021#7, Mai 2021#8
+case: Ratt 2025#23, Ratt 2025#24, Ratt 2025#25
+split G99: Ratt 2025#29
+split G100: Mai 2020#5
+# HTA grades 1 / 2 / 3
+split G102: Décembre 2024#27
+join G116 Mai 2024#27
+join G102 G119
+join G103 G132
+join G104 G118 Ratt 2025#29
+# IEC à éviter (sténose bilatérale) vs thiazidiques (hyperuricémie)
+split G106: Juin 19#14
+join G121 Mai 2020#5
+join G100 G130
+# HTP groupes I / II / 3
+split G138: Juin 2021#39
+join G139 G142 G145
+split G140: Juin 2020#9
+# retentissement: IA aiguë / IM chronique / RM — different valves
+split G146: Ratt 2025#8
+split G146: Mai 2023#5
+join G148 G150 G152 G155
+# IC: FE altérée vs stade A ; congestion vs pronostic ; FE préservée vs altérée
+join G163 Mai 2024#35 Mai 2022#37
+join G159 Mai 2024#36
+split G158: Mai 2022#36, Mai 2021#37
+invert: Juin 2025#35, Ratt 2025#39
+case: Mai 2022#22, Mai 2022#23, Mai 2022#24 | Mai 2021#1, Mai 2021#2, Mai 2021#3, Mai 19#1, Mai 19#2
+case: Juin 2021#1, Juin 2021#2 | Juin 19#15, Juin 19#16
+case: Mai 2020#17, Mai 2020#18
+case: Juin 2020#20, Juin 2020#21
+invert: Juin 19#10
+join G159 G175 G168
+invert: Ratt 2025#38
+join G164 G174 G167
+join G177 G182 G179
+join G161 G181
+# "il s'agit de": the valve depends on the vignette
+split G185: Mai 2023#7
+split G185: Juin 2021#21, Juin 2020#33
+split G185: Mai 2021#22, Mai 19#35
+# retentissement amont/aval of IM vs RA
+split G186: Juin 2025#5
+split G186: Ratt 2025#5
+split G186: Juin 2024#5
+split G187: Mai 2021#24
+join G187 Mai 2023#5
+join G189 G193 G196
+join G190 G194
+join G191 G197
+case: Juin 19#41, Juin 19#42, Juin 19#43, Juin 19#44 | Juin 2020#41, Juin 2020#42
+join G202 G205
+join G201 G204
+invert: Juin 2021#48
+# EP: haut risque → écho-cœur ; faible/intermédiaire → D-dimères ; élevée → angioscanner
+split G213: Juin 2021#19, Mai 2020#34
+split G213: Juin 19#38
+join G213 G225
+# TVP durée: idiopathique 6 mois / provoquée 3 mois / récidivante à vie
+split G214: Mai 2020#35
+split G214: Juin 19#39
+join G217 G218
+join G224 G229
+join G221 G226
+join G232 Mai 2020#35
+join G224 G234
+join G217 G236
+join G215 G237
+join G221 G231
+# TGV isolée → Rashkind ; TGV + CIA/CIV large → cure totale
+join G271 Novembre 2024#14 Juin 2024#14 Mai 2024#14 Mai 2022#15 Mai 19#37
+split G248: Mai 2020#37
+join G248 G261
+# CIA vs CIV vs PCA: auscultation and consequences differ
+join G274 Mai 2022#13 Juin 2025#12
+join G250 G253
+join G267 Ratt 2025#12 Juin 2024#12
+join G252 Novembre 2024#12 Juin 2023#12
+join G249 G259 G260 G266 G269
+join G257 G262
+join G263 G265
+# risque cardiovasculaire: élevé vs très élevé depends on the profile; EI risk class is another question
+split G276: Juin 2025#4
+split G276: Juin 2023#28, Mai 2020#2, Mai 19#16
+split G277: Juin 19#30
+join G283 G284 Mai 2021#17
+join G291 G295
+join G293 G296
+join G283 G297
+join G299 G310
+# autologue ≠ homogreffe ; mécanique
+split G300: Mai 2021#50
+join G303 G309 Mai 2021#50
+join G300 G307
+join G308 G311
+join G304 G314
+case: Juin 2023#49, Juin 2023#50
+case: Mai 2023#49, Mai 2023#50
+case: Mai 19#41, Mai 19#42
+case: Ratt 2025#48, Ratt 2025#49
+# BAV complet / Mobitz I / 1er degré
+split G317: Mai 2023#26
+split G317: Mai 2021#6
+# syncope + BAV: IR terminale → stimulation provisoire ; sinon pacemaker définitif
+case: Mai 2024#24, Mai 2024#25 | Novembre 2024#24, Novembre 2024#25
+case: Juin 2025#24, Juin 2025#25
+case: Juin 2024#24, Juin 2024#25 | Décembre 2024#24, Décembre 2024#25
+join G320 G322
+join G324 G325
+invert: Juin 2023#25
+# péricardite idiopathique (AINS + colchicine) ≠ tamponnade (drainage)
+split G328: Ratt 2025#21
+join G328 G333
+# RAA: prophylaxie sans cardite (0,6 MUI → 21 ans) vs cardite sévère (1,2 MUI → 40 ans)
+split G339: Juin 2021#16
+join G340 G342
+join G343 G345
+join G350 G352
+join G351 G353 G357
+join G364 G369
+# FRCV properties: HTA/dyslipidémie pooled; tabac kept apart
+split G365: Mai 2020#3, Juin 19#3
+join G365 G366
+join G276 G385
+join G373 G378
+join G371 G380
+case: Juin 2020#1, Juin 2020#2, Juin 2020#3, Juin 2020#4
+join G186 G387
+join G394 G397 G399 G404
+join G396 G402
+join G398 G403
+# SCA ST+ topographie: antérieur / inférieur / latéral
+split G405: Décembre 2024#19, Juin 2024#20
+split G405: Novembre 2024#19
+# clopidogrel: 300 mg (fibrinolyse) vs 600 mg (angioplastie primaire)
+split G406: Ratt 2025#20, Décembre 2024#20
+invert: Juin 2023#21
+case: Juin 2021#3, Juin 2021#4, Juin 2021#5 | Mai 2020#15, Mai 2020#16
+case: Mai 2022#17, Mai 2022#18, Mai 2022#19
+case: Mai 2021#13, Mai 2021#14
+case: Mai 2023#20, Mai 2023#21, Mai 2023#22
+join G415 Novembre 2024#19
+# SCA ST-: très haut risque <2 h vs haut risque 24 h
+split G423: Décembre 2024#18
+# syncope bas risque vs haut risque
+split G430: Novembre 2024#23, Mai 2024#23
+join G432 G437
+invert: Mai 2024#49, Mai 2022#44, Juin 2024#41
+join G433 G434
+join G439 G440
+# angor stable vignette + confirmation / treatment
+case: Mai 2021#11, Mai 2021#12 | Juin 2021#13, Juin 2021#14, Juin 19#23, Juin 19#24, Mai 19#10, Mai 19#11
+case: Mai 2022#20, Mai 2022#21 | Juin 2023#17, Juin 2023#18
+case: Mai 2020#6, Mai 2020#7
+case: Juin 2023#27, Juin 2023#28
+case: Décembre 2024#34, Décembre 2024#35, Décembre 2024#36

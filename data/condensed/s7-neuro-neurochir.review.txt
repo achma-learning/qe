@@ -1,0 +1,155 @@
+# s7-neuro-neurochir — hand review
+# duplicate papers: Octobre 2024 ≡ Novembre 2024 (31/50) — each still counts as a session
+# atteintes cérébelleuses: chroniques / de bon pronostic / de mauvais pronostic ; aiguës vs chroniques
+split G1: Normal 2019#37, Normal 2018#18, Ratt 2017#36
+split G1: Ratt 2018#50
+split G2: Normal 2022#9
+# craniosténoses: oxycéphalie / brachycéphalie / plagiocéphalie
+split G4: Normal 2023#29, Normal 2020#5, Ratt 2019#5, Ratt 2018#12
+split G4: Ratt 2017#6
+# Apert ≠ Crouzon
+join G8 Octobre 2024#8
+# céphalées: migraine avec aura visuelle / aura hémiplégique / céphalée de tension
+join G11 Normal 2019#33 Ratt 2018#44 Normal 2017#22
+split G9: Normal 2022#10, Normal 2021#24, Normal 2020#37
+# névralgie du V idiopathique vs symptomatique
+split G10: Normal 2023#12, Ratt 2019#49, Normal 2018#15, Ratt 2018#45, Normal 2017#23
+join G12 G14
+# démences curables vs incurables/dégénératives
+split G15: Octobre 2024#46, Ratt 2024#5, Normal 2019#34, Normal 2017#24
+join G16 G17
+case: Normal 2026#30, Normal 2026#31, Normal 2026#32
+case: Normal 2025#41, Normal 2025#42
+# tumeurs: sus-tentorielles / sous-tentorielles / intraventriculaires
+split G26: Octobre 2024#10, Normal 2024#36, Normal 2020#7, Ratt 2019#8
+split G26: Normal 2018#36, Ratt 2018#21, Normal 2017#50
+split G26: Normal 2026#20
+split G26: Normal 2025#18
+join G27 G28 G29 G30
+join G34 G38 G39
+join G35 G40 G41
+join G42 G47
+join G43 G44 G48 G50
+# DVP vs ventriculocisternostomie endoscopique
+split G45: Ratt 2017#7
+join G46 G49
+# hémorragie méningée: suspicion → TDM (± PL) ; étiologie supposée → artériographie
+join G55 Normal 2023#41 Normal 2021#41
+join G53 G57
+case: Normal 2025#5, Normal 2025#6, Normal 2025#7 | Ratt 2018#2, Ratt 2018#3, Ratt 2018#4
+case: Normal 2021#41, Normal 2021#42, Normal 2021#43
+case: Normal 2024#40, Normal 2024#41 | Normal 2017#27, Normal 2017#28
+case: Normal 2024#42, Normal 2024#43
+# traitement de l'AVC ischémique: depends on the cause in each vignette
+split G58: Novembre 2024#44, Normal 2023#3
+split G58: Normal 2024#4
+split G58: Normal 2022#2
+split G58: Normal 2021#15
+case: Normal 2026#36, Normal 2026#37, Normal 2026#38
+# tumeurs de l'enfant vs de l'adulte ; autres localisations
+split G75: Normal 2024#35, Normal 2020#6, Ratt 2019#7, Ratt 2018#20
+split G75: Normal 2025#19
+split G75: Ratt 2017#13
+split G75: Normal 2017#43
+join G76 G77
+# Parkinson: same three-question template across sessions
+case: Novembre 2024#39, Novembre 2024#40, Novembre 2024#41 | Ratt 2024#15, Ratt 2024#16, Ratt 2024#17, Octobre 2024#39, Octobre 2024#40, Octobre 2024#41, Normal 2024#24, Normal 2024#25, Normal 2023#24, Normal 2023#25, Normal 2022#24, Normal 2022#25
+join G81 G82 G85
+join G83 G88
+join G84 G87
+# charnière cranio-cervicale: malformations osseuses vs nerveuses
+join G91 Normal 2024#50 Normal 2021#47 Normal 2020#22
+join G89 Normal 2024#49 Normal 2022#33
+# myopathies: vignettes chaînées
+case: Novembre 2024#26, Novembre 2024#27, Novembre 2024#28, Novembre 2024#29 | Octobre 2024#26, Octobre 2024#27, Octobre 2024#28, Octobre 2024#29
+case: Normal 2023#14, Normal 2023#15 | Normal 2022#14, Normal 2022#15, Normal 2021#1, Normal 2021#2, Normal 2025#35, Normal 2025#36
+# syndrome myasthénique vs myopathie
+split G94: Normal 2017#7
+join G95 G99
+join G93 G102
+join G104 G105 G106 G107 G109
+# métastases cérébrales: sujet jeune (exérèse) vs âgé/mauvais état ou lésions multiples (confort)
+split G110: Normal 2019#10, Normal 2018#42, Ratt 2017#20, Normal 2017#47
+# neuro-Behçet: vignettes chaînées
+case: Novembre 2024#36, Novembre 2024#37, Novembre 2024#38 | Octobre 2024#36, Octobre 2024#37, Octobre 2024#38, Ratt 2024#12, Ratt 2024#13, Ratt 2024#14
+case: Normal 2024#21, Normal 2024#22, Normal 2024#23
+case: Normal 2023#22, Normal 2023#23 | Normal 2022#22, Normal 2022#23
+join G115 G119
+join G116 G117 G118
+# neuropathies: polyneuropathie diabétique / mononeuropathie multiple / petites fibres
+case: Novembre 2024#34, Novembre 2024#35 | Octobre 2024#34, Octobre 2024#35
+split G123: Normal 2020#49
+# Guillain-Barré: même vignette (diagnostic, bilan, traitement)
+case: Normal 2026#45, Normal 2026#46, Normal 2026#47 | Normal 2025#30, Normal 2025#31, Normal 2025#32, Normal 2021#9, Normal 2021#10
+case: Normal 2019#38, Normal 2019#39
+join G125 G129
+join G128 G134
+# neurosyphilis: vignettes chaînées
+case: Normal 2026#39, Normal 2026#40 | Ratt 2024#20, Ratt 2024#21, Normal 2023#18, Normal 2023#19
+case: Normal 2022#12, Normal 2022#13
+case: Normal 2025#26, Normal 2025#27
+join G138 G147
+join G140 G145 G148
+# SEP: vignettes chaînées
+case: Normal 2026#26, Normal 2026#27, Normal 2026#28, Normal 2026#29 | Normal 2025#37, Normal 2025#38, Normal 2025#39, Normal 2025#40
+# IRM: évocateur de SEP vs de neuro-Behçet
+split G154: Normal 2021#14, Normal 2018#3
+join G156 G159 G163
+split G157: Normal 2022#3
+split G157: Ratt 2019#46
+# atteinte pyramidale vs vestibulaire
+split G158: Ratt 2018#27
+join G162 G164
+join G165 G168 G169
+join G170 G171 G174 G175 G176
+# méningocèle vs myéloméningocèle
+join G177 G178 G179 Normal 2024#46
+join G172 G173 G180
+# empyème vs abcès cérébral
+join G185 G187 Normal 2022#28
+join G182 G186
+join G184 G190
+join G191 G192
+join G193 G194
+# compression médullaire cervicale (55 ans) vs dorsale (35 ans)
+split G197: Ratt 2018#1
+join G200 G201
+# myasthénie: vignettes chaînées
+case: Normal 2026#43, Normal 2026#44
+case: Normal 2025#28, Normal 2025#29
+case: Normal 2024#14, Normal 2024#15, Normal 2024#16, Normal 2024#17 | Ratt 2024#22, Ratt 2024#23, Ratt 2024#24
+case: Normal 2021#3, Normal 2021#4 | Normal 2020#40, Normal 2020#41
+# traumatismes: "nécessite" vs "ne nécessite pas" un traitement chirurgical
+invert: Normal 2024#32, Normal 2019#2
+# score de Glasgow: the answer depends on each description
+split G213: Normal 2026#16
+split G213: Normal 2020#1, Ratt 2019#1, Normal 2018#27, Ratt 2018#8
+split G213: Ratt 2017#2
+split G213: Normal 2017#31
+invert: Normal 2024#33
+invert: Normal 2019#3, Normal 2017#33, Ratt 2017#4
+join G216 G217
+invert: Normal 2021#29, Normal 2020#4, Ratt 2019#4, Normal 2018#30
+join G218 G219 G220
+# somnambulisme / bruxisme / somniloquie
+join G222 Ratt 2018#46
+join G225 Normal 2024#11
+join G223 G226
+join G228 G236 G237 G238 G239
+join G230 G232
+join G233 G241
+join G234 G240 G242
+# schwannome vestibulaire vs kyste épidermoïde de l'angle
+split G243: Normal 2020#10
+join G244 G251
+join G246 G247
+case: Normal 2018#48, Normal 2018#49, Normal 2018#50
+join G252 G254
+join G257 G274
+split G258: Ratt 2017#44
+# épilepsie: vignettes chaînées
+case: Normal 2026#33, Normal 2026#34, Normal 2026#35
+case: Normal 2025#43, Normal 2025#44
+case: Ratt 2019#45, Ratt 2019#46, Ratt 2019#47
+join G262 G269
+join G263 G268

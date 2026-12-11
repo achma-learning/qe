@@ -12,9 +12,10 @@ so the High-Yield page works with no connection at all.
 
 - **Package:** `online.qe.mcqbank`
 - **Min SDK:** 23 (Android 6.0) · **Target SDK:** 34
-- **Permissions:** none. The app never touches the network; external links
-  (Data page archives/playlists, high-yield source docs, the update
-  download) hand off to the device's browser instead.
+- **Permissions:** `INTERNET` only (from 1.6), used for one thing: the
+  update check below. The pages are bundled and never load from the web;
+  external links (Data page archives/playlists, high-yield source docs, the
+  update download) hand off to the device's browser.
 - **Storage:** progress, exam sessions, planner settings and theme persist
   via the WebView's local storage, scoped to this app — same behavior as the
   browser version, just backed by the app's private data instead of a
@@ -35,13 +36,22 @@ so the High-Yield page works with no connection at all.
   `QE.hwNav(±1)` in the page; everywhere else they still change the volume.
   Settings → "📱 Volume buttons" turns it off; the flag lives in
   `SharedPreferences` because the key handler must decide synchronously.
-- **In-app update (1.4):** "⬇ Mettre à jour l'app" (dashboard, Settings,
-  command palette) opens
-  `releases/latest/download/qe-bank-debug.apk` in the browser — the app has
-  no INTERNET permission, so it can't download or check versions itself.
-  Opening the file updates in place because every release uses the same key
-  and a higher `versionCode`. The page reads the installed version through
-  the `window.QEAndroid` bridge (`appVersion()`).
+- **In-app update (1.4, check from 1.6):** "🔄 Rechercher une mise à jour"
+  (dashboard, Settings, command palette) opens a panel that asks GitHub for
+  the newest release: `UpdateCheck.java` calls
+  `api.github.com/repos/achma-learning/qe/releases/latest` on a background
+  thread (fallback: the `github.com/…/releases/latest` redirect, which gives
+  the tag when the API rate-limits) and passes the JSON to the page through
+  `window.QEUpdate.done(json)`. `app.js` compares the tag
+  (`android-vX.Y.0`) with the installed `versionName` and shows "à jour",
+  or the new version with its notes and a download button, or "impossible
+  de vérifier". It also checks by itself once a day from the dashboard
+  (switch in the panel, LS `qe:appUpdateAuto`); a newer version turns the
+  dashboard button into "⬆ Mise à jour : vX disponible". The download opens
+  `qe-bank-debug.apk` in the browser; opening the file updates in place
+  because every release uses the same key and a higher `versionCode`.
+  **Tags must stay `android-vX.Y.0`** with X.Y = `versionName`, or the
+  comparison is wrong.
 - **Touch layout (1.4, 1.5):** Prev / Check / Next on their own big row,
   other buttons — 🎯 Focus, Reset, ▶ Auto, 🏷 — in a smaller row ~65 px
   below (1.4 hid 🎯 Focus after it was mis-tapped under Next; 1.5 brought it
@@ -75,13 +85,13 @@ Whenever `data/*.data.js`, `assets/app.js`, or any of the bundled pages
 change, refresh the assets before building:
 
 ```sh
-cp index.html report.html high-yield.html curriculum.html playlist-fmpm.html \
+cp index.html report.html high-yield.html condensed.html curriculum.html playlist-fmpm.html \
    data.html planner.html validation.html manifest.webmanifest icon.svg \
    android/app/src/main/assets/
 mkdir -p android/app/src/main/assets/docs/validation
 cp docs/validation/*.pdf android/app/src/main/assets/docs/validation/
 cp -r assets/app.js assets/modules.js assets/style.css android/app/src/main/assets/assets/
-cp data/_counts.js data/_topics.js data/_lessons.js data/*.data.js android/app/src/main/assets/data/
+cp data/_counts.js data/_topics.js data/_lessons.js data/_condensed.js data/*.data.js data/*.condensed.js android/app/src/main/assets/data/
 cp "data/liste cours/_curriculum.js" "android/app/src/main/assets/data/liste cours/"
 cp modules/*.html android/app/src/main/assets/modules/
 cp qe-analysis/_analysis.js android/app/src/main/assets/qe-analysis/

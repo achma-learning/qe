@@ -1,0 +1,167 @@
+# s5-pharmacologie — hand review. Includes one S6 toxicology paper ("toxico pharma s6 2025 N").
+case: toxico pharma s6 2025 N#17, toxico pharma s6 2025 N#18
+case: toxico pharma s6 2025 N#35, toxico pharma s6 2025 N#36
+case: toxico pharma s6 2025 N#39, toxico pharma s6 2025 N#40
+join G41 G42
+# antibacillaires: porphyrie / hépatite / goutte / intracellulaire / anémie hémolytique / majeurs are different questions
+split G48: 2024 N#35
+split G48: 2021 N#34
+join G49 2023 N#33
+split G49: 2024 N#34
+split G49: 2018 N#36
+split G50: 2022 N#34
+join G50 G53
+join G55 G57
+# G58: seven different antibiotic questions; only "absorbé / non absorbé par voie digestive" belong together
+split G58: 2026 N#31
+split G58: 2025 N#48
+split G58: 2023 R#29
+split G58: 2019 N#28
+split G58: 2019 R#29
+invert: 2022 N#28
+join G59 2020 N#28
+join G65 G67
+join G65 G68 G69 2022 N#50 2019 N#50
+join G71 G72 G73
+# cardiovascular vignettes: the prescription depends on the patient (AOMI / IDM / AVC / HTA / dyslipidémie)
+case: 2023 R#37, 2023 R#38
+case: 2019 R#37, 2019 R#38
+case: 2024 N#37, 2024 N#38 | 2024 R#37, 2024 R#38
+case: 2024 Exceptionnel#37, 2024 Exceptionnel#38
+case: 2022 N#37, 2022 N#38
+case: 2019 N#37, 2019 N#38
+split G75: 2025 N#29, 2020 N#40
+split G75: 2022 N#40
+split G75: 2021 R#40
+split G76: 2023 R#39, 2019 R#39
+split G76: 2022 N#39
+split G76: 2019 N#39
+split G76: 2018 N#42
+split G77: 2021 R#38
+join G78 2021 R#38
+# INR: what to do depends on the value
+split G83: 2024 N#39, 2023 N#37
+split G83: 2024 Exceptionnel#39
+split G83: 2021 N#37
+split G84: 2019 N#42
+split G84: 2019 R#42
+split G85: 2018 N#39
+join G87 G90 G91
+# antitussifs: analgésique / toxicomanogène / fibrose / narcotiques / périphérique
+split G94: 2025 N#41, 2023 R#35
+split G94: 2021 N#35
+split G94: 2020 N#34
+split G94: 2019 N#34
+join G94 G97
+invert: 2024 Exceptionnel#36
+invert: 2024 R#28
+join G98 G101 G102 G103
+split G99: 2024 R#29
+split G99: 2020 N#29
+invert: 2019 R#33
+split G105: 2019 N#48
+join G106 G108
+join G109 G113 G114
+split G115: 2024 R#36
+split G115: 2023 R#36
+# bêtabloquants: contre-indications vs indications
+split G122: 2020 N#41, 2018 N#38
+split G126: 2021 N#28
+split G126: 2019 R#28
+join G128 G130 G131
+join G129 G133
+join G132 G134 G135
+join G137 G138
+# effet indésirable (général) vs réaction immuno-allergique
+join G142 G144 G149 G154 2026 N#17 2021 R#15 2021 N#15
+join G145 G153
+join G146 G152
+join G147 G148
+join G150 G151
+join G156 G157 G158
+join G159 G160 G161
+join G163 G165
+# période néonatale vs fœtale
+split G167: 2021 R#24
+join G168 G173 G174
+join G170 G172
+join G169 G171 G175 G176
+join G178 G186 G187
+join G182 G183 G185 G188
+# études de toxicité vs fonctions de reproduction vs précliniques vs pharmacodynamie vs pharmacocinétique
+join G206 2024 N#3 2024 Exceptionnel#3
+join G189 G201 G215
+join G210 2024 N#1 2024 Exceptionnel#1
+join G190 G202 G219 2020 N#4
+join G199 G211
+join G198 G207 G216 G217
+join G194 G213
+join G196 G208
+join G200 G209 G214
+join G221 G224
+# antalgiques niveau 1 vs niveau 2
+split G225: 2019 N#36
+join G229 G231
+join G236 G240
+join G233 G244 G247
+join G236 G248
+split G251: 2025 N#36
+join G252 G254
+# diurétiques: natriurétiques / proximaux / hypokaliémiants / hyperkaliémiants / plus utilisés
+split G256: 2024 N#26
+split G256: 2024 R#26
+split G256: 2021 N#27
+join G261 2023 N#27
+split G257: 2019 R#27
+join G262 G272 G273
+# essais: aveugle / groupes parallèles / randomisé ; phases I, II, III, V
+split G263: 2024 R#5
+split G263: 2021 N#7
+join G265 2024 Exceptionnel#5
+join G264 G270 G275
+split G265: 2021 N#6
+join G271 G276 2021 R#6
+split G281: 2021 N#42
+join G281 G283
+# TA sous ARA2: suffisant (130–135) vs association nécessaire (145–160)
+split G286: 2024 R#42, 2022 N#41
+join G292 G295 G297 G298 G301 G302 2019 N#8 2019 R#8
+join G291 G294
+join G293 G299
+# liste 1 vs non listés
+join G312 2024 N#17 2024 Exceptionnel#17
+join G306 G314 G320
+join G308 G323
+join G309 G316
+join G317 G318
+join G325 G327
+join G328 G330 G331 G332 G335 G338
+join G329 G337
+# transport passif vs actif
+join G342 2022 N#10 2021 N#10
+# pharmacocinétique vs phase galénique; diffusion active vs passive
+split G341: 2026 N#10
+join G363 2026 N#10
+join G341 G359
+split G342: 2021 N#12, 2018 N#9
+join G339 2021 N#12 2018 N#9
+join G343 G369
+split G355: 2019 R#13
+join G344 G354 G370 2019 R#13
+join G340 G347
+# inducteurs vs inhibiteurs enzymatiques
+split G350: 2023 R#10
+split G351: 2023 R#11
+join G351 G357 G360 G362
+join G352 G366
+join G349 G367
+invert: 2018 N#45
+join G372 G378
+join G373 G374 G375 G376
+join G379 G381
+invert: 2019 R#31
+join G383 G385 G386
+join G390 G391 G392 G393
+invert: 2018 N#44
+join G394 G398 G399
+join G395 G397

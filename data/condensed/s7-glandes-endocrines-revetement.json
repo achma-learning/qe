@@ -1,0 +1,798 @@
+{
+ "module": "s7-glandes-endocrines-revetement",
+ "status": "reviewed",
+ "note": "Edit by re-running tools/condense-apply.js, or by hand: groups = merged questions, cases = clinical cases (show = displayed as-is, rep = same case in other sessions), invert = negative-stem questions whose key is flipped before voting.",
+ "groups": [
+  [
+   "normal 2025#6",
+   "Ratt 2024#6",
+   "normal 2022#44",
+   "ratt 2021#41",
+   "normal 2026#6"
+  ],
+  [
+   "Novembre 2024#6",
+   "Normal 2024#18",
+   "normal 2021#18"
+  ],
+  [
+   "Novembre 2024#50",
+   "Ratt 2024#50"
+  ],
+  [
+   "ratt 2021#8",
+   "normal 2021#43",
+   "Novembre 2024#48",
+   "Ratt 2024#48"
+  ],
+  [
+   "Novembre 2024#49",
+   "Ratt 2024#49"
+  ],
+  [
+   "normal 2021#40",
+   "ratt 2021#5",
+   "normal 2021#44"
+  ],
+  [
+   "normal 2021#41",
+   "ratt 2021#7"
+  ],
+  [
+   "normal 2021#42",
+   "ratt 2021#6"
+  ],
+  [
+   "Normal 2024#49",
+   "normal 2020#18"
+  ],
+  [
+   "normal 2019#41",
+   "ratt 2019#37"
+  ],
+  [
+   "normal 2025#1",
+   "normal 2021#15"
+  ],
+  [
+   "normal 2020#39",
+   "ratt 2019#50"
+  ],
+  [
+   "normal 2025#44",
+   "Novembre 2024#26",
+   "normal 2022#18",
+   "ratt 2021#18",
+   "normal 2020#2",
+   "normal 2019#1"
+  ],
+  [
+   "normal 2026#45",
+   "normal 2019#2"
+  ],
+  [
+   "Normal 2024#32",
+   "normal 2020#1"
+  ],
+  [
+   "normal 2019#6",
+   "ratt 2019#4"
+  ],
+  [
+   "normal 2026#48",
+   "normal 2025#47",
+   "ratt 2021#20"
+  ],
+  [
+   "normal 2019#3",
+   "ratt 2019#3"
+  ],
+  [
+   "normal 2026#47",
+   "ratt 2021#23",
+   "normal 2019#7",
+   "Novembre 2024#30"
+  ],
+  [
+   "Novembre 2024#29",
+   "ratt 2021#24"
+  ],
+  [
+   "normal 2026#46",
+   "Novembre 2024#28"
+  ],
+  [
+   "normal 2026#43",
+   "Normal 2024#33",
+   "ratt 2021#19",
+   "normal 2019#5",
+   "ratt 2019#2"
+  ],
+  [
+   "normal 2025#46",
+   "Novembre 2024#27",
+   "normal 2019#4",
+   "ratt 2019#8",
+   "normal 2026#44"
+  ],
+  [
+   "Novembre 2024#33",
+   "Normal 2024#39"
+  ],
+  [
+   "Novembre 2024#32",
+   "Normal 2024#38",
+   "normal 2020#5"
+  ],
+  [
+   "ratt 2021#22",
+   "normal 2019#11"
+  ],
+  [
+   "Normal 2024#9",
+   "normal 2019#42"
+  ],
+  [
+   "normal 2025#16",
+   "Novembre 2024#16",
+   "Normal 2024#3",
+   "Ratt 2024#16",
+   "normal 2019#29"
+  ],
+  [
+   "normal 2025#19",
+   "Novembre 2024#19",
+   "Normal 2024#2",
+   "Ratt 2024#19",
+   "normal 2019#28"
+  ],
+  [
+   "normal 2025#14",
+   "Novembre 2024#14",
+   "Ratt 2024#14"
+  ],
+  [
+   "normal 2026#25",
+   "normal 2025#15",
+   "Novembre 2024#15",
+   "Normal 2024#4",
+   "Ratt 2024#15"
+  ],
+  [
+   "Novembre 2024#20",
+   "Normal 2024#12",
+   "Ratt 2024#20",
+   "normal 2025#20"
+  ],
+  [
+   "normal 2026#2",
+   "Ratt 2024#5",
+   "normal 2022#43",
+   "normal 2020#44"
+  ],
+  [
+   "Novembre 2024#5",
+   "Ratt 2024#4",
+   "normal 2025#5",
+   "ratt 2021#44"
+  ],
+  [
+   "normal 2025#4",
+   "normal 2022#42",
+   "ratt 2021#40"
+  ],
+  [
+   "normal 2025#7",
+   "Normal 2024#19",
+   "normal 2022#45",
+   "normal 2021#19"
+  ],
+  [
+   "normal 2025#21",
+   "Novembre 2024#21",
+   "Ratt 2024#21"
+  ],
+  [
+   "normal 2026#23",
+   "normal 2025#25",
+   "Novembre 2024#25",
+   "Ratt 2024#25"
+  ],
+  [
+   "Normal 2024#5",
+   "normal 2020#26"
+  ],
+  [
+   "Normal 2024#6",
+   "ratt 2021#34"
+  ],
+  [
+   "Novembre 2024#24",
+   "Ratt 2024#24"
+  ],
+  [
+   "normal 2026#3",
+   "Novembre 2024#4"
+  ],
+  [
+   "normal 2026#37",
+   "normal 2025#26",
+   "Novembre 2024#34",
+   "Normal 2024#26",
+   "Ratt 2024#26",
+   "normal 2022#2"
+  ],
+  [
+   "normal 2021#45",
+   "normal 2020#7",
+   "normal 2019#12"
+  ],
+  [
+   "ratt 2021#15",
+   "ratt 2019#12",
+   "normal 2022#1"
+  ],
+  [
+   "normal 2026#42",
+   "normal 2025#31",
+   "Novembre 2024#39",
+   "Normal 2024#31",
+   "Ratt 2024#31",
+   "normal 2022#6"
+  ],
+  [
+   "normal 2022#5",
+   "normal 2026#41"
+  ],
+  [
+   "normal 2025#30",
+   "Novembre 2024#38",
+   "Ratt 2024#30",
+   "Normal 2024#30"
+  ],
+  [
+   "ratt 2021#17",
+   "normal 2019#17",
+   "ratt 2019#14"
+  ],
+  [
+   "normal 2019#16",
+   "ratt 2019#13"
+  ],
+  [
+   "normal 2026#39",
+   "normal 2025#28",
+   "Novembre 2024#36",
+   "Normal 2024#28",
+   "Ratt 2024#28",
+   "normal 2022#4"
+  ],
+  [
+   "normal 2026#38",
+   "normal 2025#27",
+   "Novembre 2024#35",
+   "Normal 2024#27",
+   "Ratt 2024#27",
+   "normal 2022#3"
+  ],
+  [
+   "normal 2026#40",
+   "normal 2025#29",
+   "Novembre 2024#37",
+   "Normal 2024#29"
+  ],
+  [
+   "normal 2021#48",
+   "normal 2019#15"
+  ],
+  [
+   "ratt 2021#12",
+   "ratt 2019#9"
+  ],
+  [
+   "ratt 2021#14",
+   "ratt 2019#11"
+  ],
+  [
+   "normal 2021#47",
+   "normal 2020#10",
+   "normal 2019#14"
+  ],
+  [
+   "ratt 2021#13",
+   "ratt 2019#10"
+  ],
+  [
+   "normal 2025#17",
+   "Novembre 2024#17",
+   "Normal 2024#7",
+   "Ratt 2024#17",
+   "normal 2019#33"
+  ],
+  [
+   "normal 2020#38",
+   "ratt 2019#49"
+  ],
+  [
+   "Ratt 2024#10",
+   "normal 2022#48"
+  ],
+  [
+   "Normal 2024#24",
+   "normal 2021#24"
+  ],
+  [
+   "ratt 2021#49",
+   "ratt 2019#34"
+  ],
+  [
+   "normal 2026#30",
+   "normal 2025#41",
+   "normal 2022#17"
+  ],
+  [
+   "Normal 2024#21",
+   "normal 2020#43"
+  ],
+  [
+   "normal 2025#18",
+   "Novembre 2024#18",
+   "Normal 2024#8",
+   "Ratt 2024#18",
+   "normal 2019#34"
+  ],
+  [
+   "normal 2025#13",
+   "Novembre 2024#13",
+   "Ratt 2024#13"
+  ],
+  [
+   "Normal 2024#1",
+   "normal 2019#27",
+   "normal 2021#8"
+  ],
+  [
+   "Novembre 2024#12",
+   "ratt 2021#43",
+   "normal 2020#48"
+  ],
+  [
+   "Normal 2024#25",
+   "ratt 2021#47"
+  ],
+  [
+   "normal 2025#11",
+   "Ratt 2024#11"
+  ]
+ ],
+ "cases": [
+  {
+   "show": [
+    "normal 2026#32",
+    "normal 2026#33",
+    "normal 2026#34",
+    "normal 2026#35",
+    "normal 2026#36"
+   ],
+   "rep": [
+    "normal 2025#32",
+    "normal 2025#33",
+    "normal 2025#34",
+    "normal 2025#35",
+    "normal 2025#36",
+    "normal 2025#37"
+   ]
+  },
+  {
+   "show": [
+    "Normal 2024#44",
+    "Normal 2024#45",
+    "Normal 2024#46",
+    "Normal 2024#47",
+    "Normal 2024#48"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Novembre 2024#44",
+    "Novembre 2024#45",
+    "Novembre 2024#46",
+    "Novembre 2024#47"
+   ],
+   "rep": [
+    "Ratt 2024#44",
+    "Ratt 2024#45",
+    "Ratt 2024#46",
+    "Ratt 2024#47"
+   ]
+  },
+  {
+   "show": [
+    "normal 2022#12",
+    "normal 2022#13",
+    "normal 2022#14",
+    "normal 2022#15"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2021#34",
+    "normal 2021#35",
+    "normal 2021#36",
+    "normal 2021#37",
+    "normal 2021#38",
+    "normal 2021#39"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "ratt 2021#1",
+    "ratt 2021#2",
+    "ratt 2021#3",
+    "ratt 2021#4"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "ratt 2021#9",
+    "ratt 2021#10",
+    "ratt 2021#11"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2020#15",
+    "normal 2020#16"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2026#26",
+    "normal 2026#27",
+    "normal 2026#28",
+    "normal 2026#29"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Novembre 2024#1",
+    "Novembre 2024#2",
+    "Novembre 2024#3"
+   ],
+   "rep": [
+    "Ratt 2024#1",
+    "Ratt 2024#2",
+    "Ratt 2024#3"
+   ]
+  },
+  {
+   "show": [
+    "normal 2025#2",
+    "normal 2025#3"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2026#8",
+    "normal 2026#9"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2024#14",
+    "Normal 2024#15"
+   ],
+   "rep": [
+    "normal 2021#14"
+   ]
+  },
+  {
+   "show": [
+    "normal 2022#40",
+    "normal 2022#41"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2019#37",
+    "normal 2019#38",
+    "normal 2019#39"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "ratt 2019#27",
+    "ratt 2019#28",
+    "ratt 2019#29"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2020#30",
+    "normal 2020#31"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2026#49",
+    "normal 2026#50"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2024#34",
+    "Normal 2024#35",
+    "Normal 2024#36",
+    "Normal 2024#37"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2024#32",
+    "Ratt 2024#33",
+    "Ratt 2024#34",
+    "Ratt 2024#35",
+    "Ratt 2024#36",
+    "Ratt 2024#37",
+    "Ratt 2024#38",
+    "Ratt 2024#39"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2022#19",
+    "normal 2022#20",
+    "normal 2022#21"
+   ],
+   "rep": [
+    "normal 2019#8",
+    "normal 2019#9",
+    "normal 2019#10"
+   ]
+  },
+  {
+   "show": [
+    "normal 2021#26",
+    "normal 2021#27",
+    "normal 2021#28",
+    "normal 2021#29",
+    "normal 2021#30",
+    "normal 2021#31",
+    "normal 2021#32"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "ratt 2019#5",
+    "ratt 2019#6",
+    "ratt 2019#7"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2025#22",
+    "normal 2025#23"
+   ],
+   "rep": [
+    "Novembre 2024#22",
+    "Novembre 2024#23",
+    "Ratt 2024#22",
+    "Ratt 2024#23"
+   ]
+  },
+  {
+   "show": [
+    "normal 2022#33",
+    "normal 2022#34"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2022#7",
+    "normal 2022#8",
+    "normal 2022#9"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2022#37",
+    "normal 2022#38"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2021#10",
+    "normal 2021#11"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2020#33",
+    "normal 2020#34"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "ratt 2021#28",
+    "ratt 2021#29"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2019#22",
+    "normal 2019#23",
+    "normal 2019#24",
+    "normal 2019#25"
+   ],
+   "rep": [
+    "ratt 2019#19",
+    "ratt 2019#20",
+    "ratt 2019#21",
+    "ratt 2019#22"
+   ]
+  },
+  {
+   "show": [
+    "Novembre 2024#40",
+    "Novembre 2024#41",
+    "Novembre 2024#42",
+    "Novembre 2024#43"
+   ],
+   "rep": [
+    "Ratt 2024#40",
+    "Ratt 2024#41",
+    "Ratt 2024#42",
+    "Ratt 2024#43"
+   ]
+  },
+  {
+   "show": [
+    "Normal 2024#40",
+    "Normal 2024#41",
+    "Normal 2024#42",
+    "Normal 2024#43"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2024#16",
+    "Normal 2024#17"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2021#16",
+    "normal 2021#17"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2019#47",
+    "normal 2019#48"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2020#46",
+    "normal 2020#47"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Novembre 2024#10",
+    "Novembre 2024#11"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2024#22",
+    "Normal 2024#23"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2020#49",
+    "normal 2020#50"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2019#18",
+    "normal 2019#19",
+    "normal 2019#20",
+    "normal 2019#21"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "ratt 2019#15",
+    "ratt 2019#16",
+    "ratt 2019#17",
+    "ratt 2019#18"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Novembre 2024#8",
+    "Novembre 2024#9"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2022#46",
+    "normal 2022#47"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2025#8",
+    "normal 2025#9"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2019#43",
+    "normal 2019#44"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2024#8",
+    "Ratt 2024#9"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2019#49",
+    "normal 2019#50"
+   ],
+   "rep": []
+  }
+ ],
+ "invert": [
+  "normal 2025#47",
+  "ratt 2021#20",
+  "ratt 2021#19",
+  "ratt 2021#21",
+  "normal 2019#26"
+ ]
+}

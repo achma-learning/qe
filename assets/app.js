@@ -625,6 +625,139 @@
     try { return IN_APP ? String(window.QEAndroid.appVersion() || '') : ''; } catch { return ''; }
   }
 
+  // ===== "Rechercher une mise à jour" (Android app, from 1.6) =====
+  // QEAndroid.checkUpdate() asks GitHub for the newest release on a background
+  // thread (UpdateCheck.java) and answers through window.QEUpdate.done(json):
+  //   { ok, tag:'android-v1.7.0', name, published, notes, apk, page } | { ok:false, error }
+  // The last answer is kept in LS 'appUpdate' ({ ts, ...answer }) so the
+  // dashboard can show "⬆ v1.7 disponible" without asking again. An automatic
+  // check runs at most once a day (LS 'appUpdateAuto', default on, Settings).
+  const UPDATE_DAY_MS = 24 * 3600 * 1000;
+  const CAN_CHECK_UPDATE = IN_APP && typeof window.QEAndroid.checkUpdate === 'function';
+  // 'android-v1.7.0' / '1.7' → [1, 7, 0]
+  function verParts(s) { return (String(s || '').match(/\d+(?:\.\d+)*/) || [''])[0].split('.').filter(Boolean).map(Number); }
+  function verCmp(a, b) {
+    const x = verParts(a), y = verParts(b);
+    for (let i = 0; i < Math.max(x.length, y.length); i++) {
+      const d = (x[i] || 0) - (y[i] || 0);
+      if (d) return d > 0 ? 1 : -1;
+    }
+    return 0;
+  }
+  const verLabel = (tag) => verParts(tag).join('.').replace(/\.0$/, '');
+  let updatePending = null;
+  window.QEUpdate = {
+    done(json) {
+      let r;
+      try { r = JSON.parse(json); } catch { r = { ok: false, error: 'réponse illisible' }; }
+      // Releases are tagged android-vX.Y.0; an old date-style tag (android-v20260909-…)
+      // would read as version 20260909, so anything else counts as "couldn't check".
+      if (r && r.ok && !/^android-v\d{1,3}\.\d{1,3}(\.\d{1,3})?$/.test(String(r.tag || ''))) r = { ok: false, error: 'version inattendue : ' + r.tag };
+      if (r && r.ok) LS.set('appUpdate', Object.assign({ ts: Date.now() }, r));
+      const p = updatePending; updatePending = null;
+      if (p) p.resolve(r);
+      refreshUpdateBadge();
+    },
+  };
+  function checkAppUpdate() {
+    if (!CAN_CHECK_UPDATE) return Promise.resolve({ ok: false, error: 'indisponible' });
+    if (updatePending) return updatePending.promise;
+    let resolve;
+    const promise = new Promise((res) => { resolve = res; });
+    updatePending = { promise, resolve };
+    setTimeout(() => { if (updatePending && updatePending.promise === promise) { updatePending = null; resolve({ ok: false, error: 'délai dépassé' }); } }, 25000);
+    try { window.QEAndroid.checkUpdate(); } catch (e) { updatePending = null; resolve({ ok: false, error: String(e && e.message || e) }); }
+    return promise;
+  }
+  // The last known newest release, if it is newer than what is installed.
+  function knownUpdate() {
+    const last = LS.get('appUpdate', null);
+    return last && last.ok && verCmp(last.tag, appVersion()) > 0 ? last : null;
+  }
+  function refreshUpdateBadge() {
+    const up = knownUpdate();
+    document.querySelectorAll('.app-update[data-update-link]').forEach((a) => {
+      a.classList.toggle('has-update', !!up);
+      a.innerHTML = up
+        ? `⬆ Mise à jour : v${escapeHtml(verLabel(up.tag))} disponible <span class="app-ver">installée v${escapeHtml(appVersion())}</span>`
+        : `🔄 Mises à jour <span class="app-ver">v${escapeHtml(appVersion())}</span>`;
+    });
+  }
+  function maybeAutoCheckUpdate() {
+    if (!CAN_CHECK_UPDATE || !LS.get('appUpdateAuto', true)) return;
+    const last = LS.get('appUpdate', null);
+    if (last && Date.now() - (last.ts || 0) < UPDATE_DAY_MS) return;
+    // Offline or refused: don't ask again on every dashboard visit, wait an hour.
+    if (Date.now() - (LS.get('appUpdateTried', 0) || 0) < 3600 * 1000) return;
+    LS.set('appUpdateTried', Date.now());
+    checkAppUpdate();
+  }
+  function fmtDate(iso) {
+    const d = new Date(iso);
+    return isNaN(d) ? '' : d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+  }
+  function showUpdatePanel() {
+    makeOverlay((panel) => {
+      const installed = appVersion() || '?';
+      panel.innerHTML = `
+        <h3>🔄 Mises à jour de l'app</h3>
+        <div style="font-size:14px;margin-bottom:10px;">Version installée : <b>v${escapeHtml(installed)}</b></div>
+        <div id="upd-status" class="upd-status">Recherche de la dernière version…</div>
+        <label style="display:flex;gap:8px;align-items:center;font-size:13px;margin-top:12px;">
+          <input type="checkbox" id="upd-auto" ${LS.get('appUpdateAuto', true) ? 'checked' : ''}>
+          Vérifier automatiquement (une fois par jour, au démarrage)
+        </label>
+        <div style="font-size:12px;color:var(--text-dim);margin-top:6px;">La vérification demande seulement à GitHub le numéro de la dernière version ; rien d'autre n'est envoyé.</div>
+        <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:14px;">
+          <button id="upd-again">Vérifier à nouveau</button>
+          <button id="upd-close">Fermer</button>
+        </div>`;
+      const box = panel.querySelector('#upd-status');
+      const run = () => {
+        box.className = 'upd-status';
+        box.textContent = 'Recherche de la dernière version…';
+        checkAppUpdate().then((r) => {
+          if (!panel.isConnected) return;
+          if (!r || !r.ok) {
+            box.className = 'upd-status err';
+            box.innerHTML = `⚠ Impossible de vérifier${r && r.error ? ` (${escapeHtml(r.error)})` : ''}.${r && /inattendue/.test(r.error || '') ? '' : ' Êtes-vous connecté à internet ?'}
+              <div class="upd-actions"><a class="report-link alt" href="${APP_RELEASES_URL}">Voir les versions sur GitHub</a>
+              <a class="report-link app-update" href="${APP_APK_URL}">⬇ Télécharger la dernière quand même</a></div>`;
+            return;
+          }
+          const latest = verLabel(r.tag);
+          const cmp = verCmp(r.tag, installed);
+          const when = fmtDate(r.published);
+          if (cmp > 0) {
+            const notes = String(r.notes || '').trim();
+            box.className = 'upd-status new';
+            box.innerHTML = `⬆ <b>Nouvelle version v${escapeHtml(latest)}</b>${when ? ` · publiée le ${escapeHtml(when)}` : ''}
+              ${notes ? `<details class="upd-notes"><summary>Nouveautés</summary><pre>${escapeHtml(notes.slice(0, 3000))}</pre></details>` : ''}
+              <div class="upd-actions"><a class="report-link app-update" href="${escapeHtml(r.apk || APP_APK_URL)}">⬇ Télécharger v${escapeHtml(latest)}</a>
+              <a class="report-link alt" href="${escapeHtml(r.page || APP_RELEASES_URL)}">Page de la version</a></div>
+              <div style="font-size:12px;color:var(--text-dim);margin-top:8px;">Le fichier s'ouvre dans votre navigateur. Ouvrez-le ensuite : la mise à jour remplace l'app et garde vos progrès.</div>`;
+          } else {
+            box.className = 'upd-status ok';
+            box.innerHTML = cmp === 0
+              ? `✅ L'app est à jour (v${escapeHtml(installed)}${when ? `, publiée le ${escapeHtml(when)}` : ''}).`
+              : `✅ Votre version (v${escapeHtml(installed)}) est plus récente que la dernière publiée (v${escapeHtml(latest)}).`;
+          }
+        });
+      };
+      panel.querySelector('#upd-auto').addEventListener('change', (e) => LS.set('appUpdateAuto', e.target.checked));
+      panel.querySelector('#upd-again').addEventListener('click', run);
+      panel.querySelector('#upd-close').addEventListener('click', closeOverlays);
+      run();
+    });
+  }
+  // Any [data-update-link] (dashboard button, Settings) opens the panel above.
+  document.addEventListener('click', (e) => {
+    const a = e.target && e.target.closest && e.target.closest('[data-update-link]');
+    if (!a) return;
+    e.preventDefault();
+    showUpdatePanel();
+  });
+
   // ===== Activity log / streaks =====
   // One compact record per calendar day in qe:activity:
   //   { 'YYYY-MM-DD': { answered, correct, ms } }
@@ -1192,7 +1325,8 @@
           ${IN_APP ? `<div style="border:1px solid var(--border);border-radius:10px;padding:10px 12px;background:var(--bg-soft);">
             <div style="font-weight:700;margin-bottom:8px;">📱 App Android — version installée : ${escapeHtml(appVersion() || '?')}</div>
             <div style="display:flex;gap:8px;flex-wrap:wrap;">
-              <a class="report-link app-update" href="${APP_APK_URL}">⬇ Télécharger la dernière version</a>
+              ${CAN_CHECK_UPDATE ? `<a class="report-link app-update" href="#" data-update-link>🔄 Rechercher une mise à jour</a>` : ''}
+              <a class="report-link ${CAN_CHECK_UPDATE ? 'alt' : 'app-update'}" href="${APP_APK_URL}">⬇ Télécharger la dernière version</a>
               <a class="report-link alt" href="${APP_RELEASES_URL}">Nouveautés</a>
             </div>
             <div style="font-size:12px;color:var(--text-dim);margin-top:8px;">Le téléchargement s'ouvre dans votre navigateur. Ouvrez ensuite le fichier : la mise à jour remplace l'app et garde vos progrès.</div>
@@ -1615,7 +1749,8 @@
     items.push({ icon: '🍅', title: (pomo.running ? 'Pause' : 'Start') + ' pomodoro', hint: 'P', run: pomoToggle });
     items.push({ icon: '🔁', title: 'Switch mode — Training → Exam → Condensé', sub: 'currently ' + getMode(), run: () => { toggleMode(); if (onViewer) location.href = location.pathname; } });
     items.push({ icon: '⛶', title: 'Toggle fullscreen', hint: 'F', run: toggleFS });
-    if (IN_APP) items.push({ icon: '⬇', title: "Mettre à jour l'app", sub: 'installée : v' + appVersion() + ' · télécharge la dernière version', run: go(APP_APK_URL) });
+    if (CAN_CHECK_UPDATE) items.push({ icon: '🔄', title: 'Rechercher une mise à jour', sub: 'installée : v' + appVersion() + (knownUpdate() ? ' · v' + verLabel(knownUpdate().tag) + ' disponible' : ''), run: showUpdatePanel });
+    else if (IN_APP) items.push({ icon: '⬇', title: "Mettre à jour l'app", sub: 'installée : v' + appVersion() + ' · télécharge la dernière version', run: go(APP_APK_URL) });
     if (onViewer) {
       items.push({ icon: '#️⃣', title: 'Go to question…', hint: 'G', run: () => { if (state.viewer && state.viewer.gotoPrompt) state.viewer.gotoPrompt(); } });
       items.push({ icon: '🏷', title: 'Filtrer par cours (curriculum)', sub: 'questions d\'un ou plusieurs cours du module', hint: 'C', run: () => { if (state.viewer && state.viewer.lessonFilter) state.viewer.lessonFilter(); } });
@@ -1961,7 +2096,9 @@
           <div class="hero-cta">
             <a class="report-link" href="report.html">🧠 Rapport IA — corrige tes erreurs</a>
             <a class="report-link alt" href="high-yield.html">📈 Questions à forte rentabilité</a>
-            ${IN_APP ? `<a class="report-link app-update" href="${APP_APK_URL}" title="Télécharge la dernière version dans le navigateur — ouvrez le fichier pour installer, vos progrès sont gardés">⬇ Mettre à jour l'app <span class="app-ver">v${escapeHtml(appVersion())}</span></a>` : ''}
+            ${IN_APP ? (CAN_CHECK_UPDATE
+              ? `<a class="report-link app-update" href="#" data-update-link title="Rechercher une nouvelle version de l'app">🔄 Mises à jour <span class="app-ver">v${escapeHtml(appVersion())}</span></a>`
+              : `<a class="report-link app-update" href="${APP_APK_URL}" title="Télécharge la dernière version dans le navigateur — ouvrez le fichier pour installer, vos progrès sont gardés">⬇ Mettre à jour l'app <span class="app-ver">v${escapeHtml(appVersion())}</span></a>`) : ''}
           </div>
           <div class="hint">
             <kbd>⌘</kbd><kbd>K</kbd> palette · <kbd>1</kbd>–<kbd>9</kbd> jump · <kbd>↑↓←→</kbd> focus · <kbd>Enter</kbd> open ·
@@ -1985,6 +2122,9 @@
     refreshModeInline();
     document.getElementById('qe-mode-pill')?.addEventListener('click', refreshModeInline);
     const semRoot = document.getElementById('qe-semesters');
+    // App update: show what the last check found, then (at most once a day) ask again.
+    refreshUpdateBadge();
+    maybeAutoCheckUpdate();
     const statsRoot = document.getElementById('qe-stats');
     const continueRoot = document.getElementById('qe-continue');
     const weakRoot = document.getElementById('qe-weak');

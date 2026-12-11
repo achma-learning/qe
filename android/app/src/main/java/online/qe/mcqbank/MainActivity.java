@@ -18,6 +18,8 @@ import androidx.activity.OnBackPressedCallback;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.FileProvider;
 
+import org.json.JSONObject;
+
 import java.io.ByteArrayInputStream;
 import java.io.File;
 import java.io.FileOutputStream;
@@ -74,9 +76,10 @@ public class MainActivity extends AppCompatActivity {
 
     /**
      * The only native API the pages can call, as window.QEAndroid: the
-     * installed version (shown next to the in-app "⬇ Mettre à jour" button)
-     * and the volume-button setting. JS calls arrive on a background thread,
-     * hence the volatile flag; there is no network, so only our own pages run.
+     * installed version, the update check, the volume-button setting and
+     * sharing a bundled file. JS calls arrive on a background thread, hence
+     * the volatile flag. Only our own bundled pages run in the WebView: http(s)
+     * links are handed to the browser, never loaded here.
      */
     private final class AppBridge {
         @JavascriptInterface
@@ -93,6 +96,30 @@ public class MainActivity extends AppCompatActivity {
         public void setVolumeNav(boolean on) {
             volumeNav = on;
             prefs.edit().putBoolean(PREF_VOLUME_NAV, on).apply();
+        }
+
+        /**
+         * "Rechercher une mise à jour": asks GitHub for the newest release on a
+         * background thread (UpdateCheck), then hands the JSON answer to the
+         * page through window.QEUpdate.done(json) — app.js compares versions
+         * and shows the result.
+         */
+        @JavascriptInterface
+        public void checkUpdate() {
+            new Thread(new Runnable() {
+                @Override
+                public void run() {
+                    final String result = UpdateCheck.fetchLatest();
+                    runOnUiThread(new Runnable() {
+                        @Override
+                        public void run() {
+                            if (webView == null) return;
+                            webView.evaluateJavascript(
+                                    "window.QEUpdate&&QEUpdate.done(" + JSONObject.quote(result) + ")", null);
+                        }
+                    });
+                }
+            }).start();
         }
 
         /**

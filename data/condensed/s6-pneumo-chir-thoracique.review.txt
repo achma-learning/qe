@@ -1,0 +1,74 @@
+# s6-pneumo-chir-thoracique — hand review
+# asthme: radiographie questions vs "en faveur de l'asthme"
+join G12 MAI 2024#36 JUIN 2023#40 MAI 2022#12 MAI 2019#14
+join G3 G7
+join G5 G15
+join G8 G14
+join G21 G29 G32
+join G27 G30 G35
+join G26 G33
+# BPCO complications aiguës vs chroniques
+split G28: MAI 2021#30, JUIN 2019#31
+split G37: JUIN 2019#40
+join G39 G42
+# DDB: étiologies congénitales vs acquises ; complications aiguës vs chroniques
+split G44: JUILLET 2024#7, JUIN 2023#7, MAI 2022#33, JUIN 2021#19, MAI 2020#21, JUIN 2020#8, JUIN 2019#8, MAI 2018#31
+split G45: SEPTEMBRE 2024#8, MAI 2024#9, JUIN 2023#8, MAI 2020#23, JUIN 2019#9
+split G45: JUIN 2020#9
+invert: MAI 2023#36, MAI 2022#32, MAI 2021#7, JUIN 2020#7
+join G48 G49 G51
+join G55 G56 G58
+# IRA: radiographie normale vs anormale
+split G63: SEPTEMBRE 2024#20, MAI 2024#20, JUIN 2023#20, JUIN 2019#11
+join G68 G72
+join G69 G70 G71
+join G76 G77
+# pneumonie typique (franche lobaire) vs atypique
+join G79 JUIN 2019#44
+join G82 G81 MAI 2022#23
+join G87 G91
+join G80 G86
+join G85 G88 G89
+# pneumonie interstitielle vs opacité alvéolaire systématisée
+split G84: MAI 2018#21
+# pleurésie transsudative vs exsudative
+split G92: SEPTEMBRE 2024#1, MAI 2024#2, JUIN 2023#2, MAI 2022#27, MAI 2021#2, MAI 2020#1, JUIN 2019#1, MAI 2018#40
+split G95: JUILLET 2024#2, MAI 2023#32, JUIN 2021#2, JUIN 2020#3, MAI 2019#29, MAI 2018#41
+join G101 G112
+# pneumomédiastin vs hémothorax
+split G103: SEPTEMBRE 2024#46, MAI 2019#49
+join G104 G106
+join G109 G110 G113
+join G116 G117 G119
+join G118 G120
+# tabac: substance de dépendance (nicotine) vs composants de la fumée
+split G122: MAI 2021#43, JUIN 2020#45
+join G123 G124
+join G130 G141 G144 G152
+# LBA lymphocytaire vs neutrophile
+join G131 MAI 2020#27
+join G132 G143 G151
+join G133 G145
+join G137 G148 G149
+join G134 G136
+join G139 G146 G150
+join G142 G147
+case: MAI 2020#33, MAI 2020#34, MAI 2020#35, MAI 2020#36, MAI 2020#37
+# pneumothorax spontané primitif vs secondaire
+join G157 G168 SEPTEMBRE 2024#48 MAI 2020#49
+join G154 G165 G169
+join G162 G164
+invert: JUIN 2019#19
+# SAOS: symptômes généraux / diurnes / nocturnes
+split G176: JUIN 2020#50
+join G176 MAI 2022#18 JUIN 2021#34
+join G177 MAI 2018#23
+join G178 G179
+join G180 G183 G184
+join G181 G182
+join G187 G188
+# tumeurs médiastinales: regroupées par signe associé (gynécomastie → choriocarcinome ; café au lait → neurofibrome ; myasthénie → thymome)
+join G193 G197 Juin 2025#21 JUILLET 2024#17 JUIN 2023#18 JUIN 2021#15
+join G191 MAI 2022#24 MAI 2021#18 JUIN 2020#18 MAI 2020#16
+join G190 MAI 2022#25 MAI 2021#17 MAI 2020#15 JUIN 2019#14 MAI 2018#26
+join G194 G196

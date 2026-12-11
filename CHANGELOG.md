@@ -17,6 +17,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added
+- 🔄 **Android app: "Rechercher une mise à jour"** (Settings, dashboard, command palette). The app asks GitHub which Android release is the newest and says:
+  - ✅ up to date, or that the installed build is newer than the last published one;
+  - ⬆ a new version, with its date, its notes and a download button;
+  - ⚠ that it couldn't check (offline, GitHub refused), with a link to download anyway.
+  - It also checks by itself once a day when the dashboard opens; the dashboard button then reads "⬆ Mise à jour : vX disponible". The automatic check can be turned off in the update panel. After a failed check it waits an hour before trying again.
+  - How: `UpdateCheck.java` calls the releases API (fallback: the `releases/latest` redirect, if the API refuses — it allows 60 calls/hour per IP) on a background thread and hands the JSON to the page through `window.QEUpdate.done()`. `app.js` compares versions and keeps the last answer in `qe:appUpdate`.
+  - This needs the `INTERNET` permission, the app's first. It is a normal permission: granted at install, no prompt. It is used for this check only; links still open in the browser.
+- 📚 **Condensé mode** (third mode next to Training and Exam, and `condensed.html`): a high-yield set per module built from all past sessions. The same question asked in several sessions is shown once, with every proposition seen across versions, its count ×N and the sessions that asked it; clinical cases are kept whole. Hand-reviewed sets for the 4 S9 and 4 S10 modules (6,169 questions → 2,210 items). Built by `tools/build-condensed.js` from the review decisions in `data/condensed/`. `(#62)`
 - ⚖️ **validation.html** — new page, also in the top bar and the command palette (Ctrl+K). It has:
   - the 4 official documents in `docs/validation/`: modalités de validation, barème de correction, feuille de réponses QCM, éléments de réponse. Each can be opened, downloaded or shared. The 15.6 MB modalités scan was re-rendered to 0.5 MB.
   - the FMPM rules in short: how a module is acquired or compensated, TD/TP, capitalisation, and what happens after the délibération.
@@ -69,7 +77,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - **Parser:** a `Probable answer: [pending]` key was read as the letters D, E, because of the "d" and "e" in "pending". This affected 36 questions in S5–S10, which showed a fake "probable" answer. Only real letter lists are now accepted.
 
 ### Android
-- versionName 1.6 / versionCode 7: the share bridge, and an asset sync with all of the above.
+- versionName 1.6 / versionCode 7: the share bridge, the update check, the Condensé page and data, and an asset sync with all of the above.
 
 ---
 

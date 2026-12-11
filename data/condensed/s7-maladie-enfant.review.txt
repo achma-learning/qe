@@ -1,0 +1,156 @@
+# s7-maladie-enfant — hand review
+join G1 G3 G4 G7
+join G2 G6
+# en faveur d'une leucémie / thalassémie / anémie: different answers
+split G16: Normal 2022#34, Ratt 2021#32
+split G16: Normal 2018#29
+case: Normal 2023#26, Normal 2023#27
+case: Normal 2021#43, Normal 2021#44
+case: normal 2025#38, normal 2025#39
+case: Ratt 2021#34, Ratt 2021#35, Ratt 2021#36, Ratt 2021#37
+case: Ratt 2021#12, Ratt 2021#13
+join G35 G36 G41
+join G43 G46
+join G52 G59
+case: normal 2026#39, normal 2026#40
+# cardiopathies néonatales: cœur en coquille d'œuf → TGV ; pouls fémoraux abolis → coarctation ; souffle + cyanose → Fallot
+split G71: Novembre 2024#9, normal 2024#24, Octobre 2024#11, Normal 2018#21, Ratt 2018#16
+split G71: Normal 2017#11
+split G71: Ratt 2021#20
+case: Novembre 2024#7, Novembre 2024#8, Novembre 2024#9 | normal 2024#22, normal 2024#23, normal 2024#24, Octobre 2024#9, Octobre 2024#10, Octobre 2024#11, Ratt 2024#6, Ratt 2024#7
+case: normal 2025#17, normal 2025#18, normal 2025#19
+case: Normal 2023#31, Normal 2023#32
+case: Normal 2018#20, Normal 2018#21
+case: Ratt 2018#14, Ratt 2018#15, Ratt 2018#16, Ratt 2018#17
+join G72 G75
+join G77 G79 G81 G83
+join G78 G80
+join G84 G86
+join G91 G92
+join G101 G103
+invert: Ratt 2018#6
+join G106 G110 G115 G116 G119
+join G107 G118
+invert: Normal 2018#23
+case: Novembre 2024#27, Novembre 2024#28
+case: Normal 2023#22, Normal 2023#23
+case: normal 2025#27, normal 2025#28
+join G111 G117
+case: Octobre 2024#28, Octobre 2024#29
+# dyspnée inspiratoire (laryngite) vs obstructive vs non obstructive
+split G125: Ratt 2021#8
+split G125: Normal 2021#13
+split G125: Normal 2018#31
+invert: normal 2025#3
+join G126 G128
+join G130 G131 G132 G133
+join G140 G141 G144
+join G142 G143
+join G154 G155
+join G158 G163
+join G159 G160
+join G161 G162
+# rougeole vs varicelle
+split G176: Normal 2021#15
+join G174 G176
+invert: normal 2025#32
+join G177 G178 G179 G181 G188
+join G182 G184
+case: Normal 2018#39, Normal 2018#40
+join G195 G197
+join G198 G205
+case: Normal 2021#1, Normal 2021#2
+# méningite tuberculeuse / à Haemophilus / à pneumocoque
+split G207: normal 2025#8, Ratt 2024#16, Normal 2023#5
+split G207: Normal 2022#21, Ratt 2021#9
+join G207 G215
+join G208 G217
+join G218 G220
+# INN: prématuré vs à terme
+split G223: Normal 2018#14
+# spondylodiscite dorsale (pas de psoïtis) vs lombaire
+split G230: normal 2025#45, Novembre 2024#49, normal 2024#50
+# arthrite septique du nouveau-né vs ostéomyélite de l'enfant
+join G234 Normal 2022#50
+join G231 G232
+join G246 G247 G249 G251
+invert: normal 2025#1
+join G253 G256
+join G255 G260
+join G252 G254
+# PNA: nourrisson de 2 mois (C3G + aminoside IV) vs 5–6 mois sans gravité
+join G264 G271
+join G269 G273 G274
+join G275 G276
+case: Ratt 2024#35, Ratt 2024#36
+join G279 G280
+case: Octobre 2024#46, Octobre 2024#47
+join G287 G294
+join G289 G292
+# boiterie: 12–13 ans (épiphysiolyse) vs 5–7 ans
+split G296: Normal 2023#47, Ratt 2018#50
+# Salter-Harris: the type depends on each radiograph
+split G300: normal 2026#48
+split G300: normal 2025#49
+split G300: Octobre 2024#41
+split G300: Normal 2022#49
+split G300: Normal 2018#47
+split G301: Ratt 2021#46
+# bois vert vs motte de beurre
+split G302: Ratt 2018#46
+# Hirschsprung / occlusion du nourrisson: vignettes chaînées
+case: Octobre 2024#44, Octobre 2024#45
+case: Ratt 2024#40, Ratt 2024#41
+case: Normal 2022#39, Normal 2022#40
+case: Ratt 2018#40, Ratt 2018#41
+case: Normal 2017#37, Normal 2017#38
+join G309 G311 G313
+case: normal 2024#37, normal 2024#38
+case: Normal 2022#36, Normal 2022#37
+case: Normal 2023#37, Normal 2023#38
+# vomissements bilieux du nouveau-né: volvulus (3 semaines, normal jusque-là) / atrésie du grêle / atrésie duodénale / sténose du pylore
+split G327: normal 2025#36
+split G327: Normal 2022#38
+split G327: Normal 2018#42, Ratt 2018#36, Normal 2017#39
+join G328 G330
+case: Normal 2022#41, Normal 2022#42 | Ratt 2018#43, Ratt 2018#44
+case: Normal 2021#40, Normal 2021#41 | Juin 2019#40, Juin 2019#41
+case: normal 2026#42, normal 2026#43
+case: Normal 2018#35, Normal 2018#36
+join G344 G346 G347
+invert: normal 2026#9, normal 2025#21
+join G355 G358
+invert: normal 2025#20
+join G356 G357
+case: Normal 2021#6, Normal 2021#7
+invert: normal 2025#34
+join G368 G371
+join G377 G378
+join G379 G381 G384 G386
+invert: Normal 2018#24
+join G382 G383 G385
+join G387 G393
+join G389 G390 G391
+# sténose hypertrophique du pylore (vomissements lactés après intervalle libre)
+join G396 G399 G400 G401 Normal 2018#42 Ratt 2018#36 Normal 2017#39
+case: Ratt 2018#36, Ratt 2018#37, Ratt 2018#38
+case: Normal 2017#39, Normal 2017#40
+case: Normal 2021#36, Normal 2021#37
+case: Normal 2022#43, Normal 2022#44
+case: Ratt 2024#42, Ratt 2024#43
+case: Normal 2021#38, Normal 2021#39
+join G397 G402
+invert: normal 2025#31
+join G412 G413 G416 G418 G420 G421 G423 G425 G426
+join G422 G424
+join G427 G429
+join G430 G431 G434 G436
+join G438 G441
+case: Ratt 2021#39, Ratt 2021#40
+join G446 G451
+join G447 G453
+join G448 G449
+join G450 G452
+invert: Normal 2018#26
+join G454 G456
+join G457 G458

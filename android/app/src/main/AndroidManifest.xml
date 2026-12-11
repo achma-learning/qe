@@ -2,11 +2,15 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <!--
-      No INTERNET permission: the whole question bank is bundled as an
-      offline asset and rendered in a local WebView. Tapping an external
-      link (Data page resources, playlist links, etc.) hands off to the
-      user's browser via ACTION_VIEW, which needs no permission here.
+      The whole question bank is bundled as an offline asset and rendered in
+      a local WebView; external links (Data page, playlists, the APK download)
+      go to the user's browser via ACTION_VIEW. INTERNET (from 1.6) is used for
+      one thing only: "Rechercher une mise à jour" asks GitHub which release is
+      the newest (UpdateCheck.java) — on the user's tap, or once a day if the
+      automatic check is left on in Settings. Normal-level permission: granted
+      at install, no runtime prompt.
     -->
+    <uses-permission android:name="android.permission.INTERNET" />
 
     <application
         android:allowBackup="true"

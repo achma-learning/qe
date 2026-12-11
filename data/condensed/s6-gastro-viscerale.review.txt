@@ -1,0 +1,128 @@
+# s6-gastro-viscerale — hand review
+# duplicate papers: Mai 2024 ≡ Décembre 2024 ; Juin 2024 ≡ Septembre 2024 (each still counts as a session)
+invert: Juin 2021#36
+join G1 G6
+join G4 G5
+join G9 G14
+join G17 G18 G20 G21 G22 G24
+invert: Mai 2021#32
+# cancer du pancréas: tête (ictère, prurit) vs corps/queue (douleur, ascite)
+split G28: Décembre 2024#40, Mai 2024#40, Mai 2019#31, Mai 2021#31
+invert: Mai 2020#31
+join G29 G33
+case: Juin 2019#33, Juin 2019#34, Juin 2019#35, Juin 2019#36 | Mai 2018#32, Mai 2018#33
+case: Mai 2019#42, Mai 2019#43, Mai 2019#44
+# cholangiocarcinome ≠ hernie
+split G35: Septembre 2024#3, Juin 2024#3
+case: Juin 2023#23, Juin 2023#24, Juin 2023#25
+case: Ratt 2025#25, Ratt 2025#26, Ratt 2025#27
+case: Mai 2018#17, Mai 2018#18
+case: Mai 2018#19, Mai 2018#20
+join G61 G66
+# atrophiantes vs non atrophiantes
+split G63: Mai 2022#12, Juin 2021#13
+# HP: contrôle d'éradication vs dépistage
+join G81 Mai 2022#23
+join G68 G76 G79
+join G67 G73
+join G75 G77
+join G78 G83
+join G72 G82
+# VHB: HBe négatif vs infection chronique HBe positif vs hépatite chronique HBe positif
+join G90 Mai 2023#46
+split G86: Mai 2022#20
+split G92: Juin 2019#23
+case: Juin 2023#45, Juin 2023#46
+join G102 Ratt 2025#28
+invert: Ratt 2025#28
+split G93: Mai 2021#5
+join G107 G108
+# ischémie intestinale: stade débutant (abdomen souple, douleur) vs infarctus (défense, choc)
+join G116 G115 Juin 2025#16 Septembre 2024#10 Juin 2024#10 Mai 2023#6
+invert: Juin 2021#26
+split G114: Mai 2021#30
+join G114 G117
+case: Décembre 2024#44, Décembre 2024#45 | Mai 2024#44, Mai 2024#45, Septembre 2024#13, Septembre 2024#14, Juin 2024#13, Juin 2024#14, Juin 2025#24, Juin 2025#25, Ratt 2025#5, Ratt 2025#6, Juin 2021#47, Juin 2021#48, Mai 2021#45, Mai 2021#46, Juin 2019#41, Juin 2019#42, Mai 2019#35, Mai 2019#36, Mai 2018#26, Mai 2018#27
+# occlusion du côlon vs du grêle
+split G121: Juin 2023#10
+join G121 G124
+case: Mai 2022#41, Mai 2022#42
+join G127 G133
+case: Mai 2022#38, Mai 2022#39
+case: Mai 2020#32, Mai 2020#33, Mai 2020#34
+join G135 G139
+join G142 G150 G151
+join G144 G146
+join G145 G147
+join G153 G156 G158
+# cancer du rectum: T2 → chirurgie d'emblée ; T3 → radiothérapie première
+split G160: Juin 2023#11
+join G161 G163
+# périkystectomie (radicale) ≠ résection du dôme saillant (conservatrice)
+split G165: Juin 2021#45
+join G166 G167 G168 G170
+case: Juin 2023#39, Juin 2023#40, Juin 2023#41 | Mai 2020#4, Mai 2020#5, Mai 2020#6, Juin 2019#9, Juin 2019#10, Juin 2019#11, Juin 2025#26, Juin 2025#27
+# appendicite rétro-cæcale / pelvienne / méso-cœliaque
+split G178: Septembre 2024#12, Juin 2024#12, Juin 2021#30, Mai 2018#39
+join G184 Mai 2023#4 Mai 2021#26 Mai 2020#27
+join G180 G182
+join G185 G193
+join G186 G188 G192
+case: Mai 2023#44, Mai 2023#45
+# douleurs abdominales aiguës (péritonite) vignettes
+case: Juin 2025#12, Juin 2025#13
+case: Juin 2023#1, Juin 2023#2
+case: Mai 2022#26, Mai 2022#27
+case: Juin 2021#28, Juin 2021#29
+case: Mai 2021#28, Mai 2021#29
+case: Mai 2020#29, Mai 2020#30
+case: Mai 2019#26, Mai 2019#27
+case: Mai 2018#36, Mai 2018#37, Mai 2018#38
+# FID depuis 2–3 semaines: plastron / abcès
+case: Mai 2024#41, Mai 2024#42, Mai 2024#43 | Décembre 2024#41, Décembre 2024#42, Décembre 2024#43, Juin 2023#3, Juin 2023#4, Juin 2023#5
+case: Ratt 2025#8, Ratt 2025#9, Ratt 2025#10
+case: Mai 2022#28, Mai 2022#29
+# appendicite aiguë
+case: Septembre 2024#7, Septembre 2024#8, Septembre 2024#9 | Juin 2024#7, Juin 2024#8, Juin 2024#9
+case: Mai 2023#1, Mai 2023#2
+case: Juin 2019#26, Juin 2019#27, Juin 2019#28
+join G207 G208 G209
+join G204 G205
+join G210 G214 G219 G220
+join G211 G215 G217
+join G213 G216
+case: Mai 2020#35, Mai 2020#36, Mai 2020#37
+join G224 G225 G235
+join G226 G233
+join G228 G230
+join G229 G231 G234
+case: Juin 2025#43, Juin 2025#44, Juin 2025#45
+case: Mai 2024#1, Mai 2024#2, Mai 2024#3, Mai 2024#4 | Décembre 2024#1, Décembre 2024#2, Décembre 2024#3, Décembre 2024#4
+case: Septembre 2024#29, Septembre 2024#30, Septembre 2024#31 | Juin 2024#29, Juin 2024#30, Juin 2024#31
+case: Mai 2021#1, Mai 2021#2, Mai 2021#3
+case: Mai 2022#17, Mai 2022#18, Mai 2022#19
+case: Juin 2021#1, Juin 2021#2, Juin 2021#3
+join G245 G249 G255
+case: Mai 2022#24, Mai 2022#25
+join G129 Mai 2018#50
+# épigastralgies de l'éthylique: crampe calmée par l'alimentation → ulcère
+case: Juin 2019#18, Juin 2019#19, Juin 2019#20 | Mai 2018#23, Mai 2018#24, Mai 2018#25
+# épigastralgie aiguë → pancréatite
+case: Juin 2021#39, Juin 2021#40, Juin 2021#41 | Mai 2021#38, Mai 2021#39, Mai 2021#40
+case: Juin 2023#20, Juin 2023#21, Juin 2023#22
+case: Juin 2025#1, Juin 2025#2
+join G262 G266
+join G267 G269
+join G263 G264
+join G277 G278
+join G279 G282
+# Balthazar stade E vs D
+split G290: Juin 2019#49
+join G293 G296
+join G298 G299
+case: Mai 2023#23, Mai 2023#24, Mai 2023#25
+join G306 Septembre 2024#3 Juin 2024#3
+# hernie crurale vs inguinale étranglée
+split G309: Mai 2021#41
+join G312 G318 G320
+join G314 G319
