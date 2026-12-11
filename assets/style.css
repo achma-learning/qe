@@ -649,6 +649,8 @@ html.light .hero-stats .stat { background: rgba(0,0,0,.025); }
 .mode-pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
 .mode-pill.exam { border-color: var(--warn); }
 .mode-pill.exam .dot { background: var(--warn); }
+.mode-pill.condensed { border-color: var(--bad); }
+.mode-pill.condensed .dot { background: var(--bad); }
 .mode-pill .label { letter-spacing: .3px; }
 
 /* ============== EXAM PICKER ============== */
@@ -1758,3 +1760,9 @@ html.light .pl-row:nth-child(even) { background: rgba(0,0,0,.018); }
 .cd-viewer .sidebar .q-list { grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); }
 .cd-viewer .sidebar .q-chip { min-width: 0; padding-left: 0; padding-right: 0; font-size: 11px; }
 .cd-viewer .sidebar .exam-name { cursor: default; }
+
+/* Module page in Condensé mode, module without a condensed set */
+.cd-missing-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 14px; }
+.cd-missing-link { font-size: 14px; margin-left: 6px; }
+/* Dashboard: modules that have a Condensé set */
+.cd-avail { font-size: 10.5px; font-weight: 700; padding: 1px 6px; border-radius: 5px; color: var(--bad); border: 1px solid var(--bad); background: rgba(239,68,68,.08); margin-left: 6px; white-space: nowrap; }

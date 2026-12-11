@@ -860,8 +860,11 @@
     btn.title = `Pomodoro — ${m}:${s} ${pomo.running ? '(running, P to pause)' : '(paused, P to start)'}`;
   }
 
-  // ===== Mode (training vs exam) =====
-  function getMode() { return LS.get('mode', 'training'); }
+  // ===== Mode (training / exam / condensed) =====
+  // condensed = the module's Condensé set (merged repeated questions, most asked
+  // first) opens instead of the question bank; see runCondensed().
+  const MODES = ['training', 'exam', 'condensed'];
+  function getMode() { const m = LS.get('mode', 'training'); return MODES.includes(m) ? m : 'training'; }
   function setMode(m) { LS.set('mode', m); renderModePill(); }
 
   // ===== Visible-modules preference (dashboard) =====
@@ -874,19 +877,24 @@
     return Array.isArray(arr) ? new Set(arr) : null;   // null => show all
   }
   function toggleMode() {
-    const m = getMode() === 'exam' ? 'training' : 'exam';
+    const m = MODES[(MODES.indexOf(getMode()) + 1) % MODES.length];
     setMode(m);
-    toast(m === 'exam' ? '📝 Exam mode — full set, correction at the end' : '🎯 Training mode — instant correction per Q', m === 'exam' ? 'warn' : 'ok');
+    toast(m === 'exam' ? '📝 Exam mode — full set, correction at the end'
+      : m === 'condensed' ? '📚 Mode Condensé — questions reposées fusionnées, les plus fréquentes d\'abord'
+      : '🎯 Training mode — instant correction per Q', m === 'exam' ? 'warn' : 'ok');
   }
   function renderModePill() {
     const pill = document.getElementById('qe-mode-pill');
     if (!pill) return;
     const m = getMode();
     pill.classList.toggle('exam', m === 'exam');
-    pill.querySelector('.label').textContent = m === 'exam' ? 'Exam' : 'Training';
+    pill.classList.toggle('condensed', m === 'condensed');
+    pill.querySelector('.label').textContent = m === 'exam' ? 'Exam' : m === 'condensed' ? 'Condensé' : 'Training';
     pill.title = m === 'exam'
-      ? 'Mode: Exam (full exam, correction at end). Click to switch to Training.'
-      : 'Mode: Training (question-by-question, instant correction). Click to switch to Exam.';
+      ? 'Mode: Exam (full exam, correction at end). Click to switch to Condensé.'
+      : m === 'condensed'
+        ? 'Mode: Condensé (questions reposées fusionnées, les plus fréquentes d\'abord). Click to switch to Training.'
+        : 'Mode: Training (question-by-question, instant correction). Click to switch to Exam.';
   }
 
   // ===== Top bar (shared) =====
@@ -961,7 +969,7 @@
         toggleMode();
         // On dashboard the pill is a global toggle, nothing else to do.
         // On viewer pages, reload so the viewer reboots in the new mode.
-        if (document.querySelector('.viewer, .exam-picker, .review-head')) {
+        if (document.querySelector('.viewer, .exam-picker, .review-head, .cd-missing')) {
           location.href = location.pathname;
         }
       });
@@ -1195,9 +1203,13 @@
               <input type="radio" name="set-mode" value="training" ${getMode() === 'training' ? 'checked' : ''}>
               <span><b>🎯 Training</b> — question by question, instant correction</span>
             </label>
-            <label style="display:flex;align-items:center;gap:10px;cursor:pointer;">
+            <label style="display:flex;align-items:center;gap:10px;cursor:pointer;margin-bottom:4px;">
               <input type="radio" name="set-mode" value="exam" ${getMode() === 'exam' ? 'checked' : ''}>
               <span><b>📝 Exam</b> — full exam, correction at the end</span>
+            </label>
+            <label style="display:flex;align-items:center;gap:10px;cursor:pointer;">
+              <input type="radio" name="set-mode" value="condensed" ${getMode() === 'condensed' ? 'checked' : ''}>
+              <span><b>📚 Condensé</b> — all sessions merged, most-asked questions first</span>
             </label>
           </div>
           <label style="display:flex;align-items:center;gap:10px;cursor:pointer;">
@@ -1274,7 +1286,7 @@
         renderModePill();
         toast('✓ Settings saved', 'ok');
         closeOverlays();
-        if (oldMode !== newMode && document.querySelector('.viewer, .exam-picker, .review-head')) {
+        if (oldMode !== newMode && document.querySelector('.viewer, .exam-picker, .review-head, .cd-missing')) {
           // Viewer needs a reboot to apply the new mode
           location.href = location.pathname;
           return;
@@ -1601,7 +1613,7 @@
     items.push({ icon: '⚙️', title: 'Settings', hint: 'S', run: showSettings });
     items.push({ icon: '⌨️', title: 'Keyboard shortcuts', hint: '?', run: showHelp });
     items.push({ icon: '🍅', title: (pomo.running ? 'Pause' : 'Start') + ' pomodoro', hint: 'P', run: pomoToggle });
-    items.push({ icon: '🔁', title: 'Toggle Training / Exam mode', sub: 'currently ' + getMode(), run: () => { toggleMode(); if (onViewer) location.href = location.pathname; } });
+    items.push({ icon: '🔁', title: 'Switch mode — Training → Exam → Condensé', sub: 'currently ' + getMode(), run: () => { toggleMode(); if (onViewer) location.href = location.pathname; } });
     items.push({ icon: '⛶', title: 'Toggle fullscreen', hint: 'F', run: toggleFS });
     if (IN_APP) items.push({ icon: '⬇', title: "Mettre à jour l'app", sub: 'installée : v' + appVersion() + ' · télécharge la dernière version', run: go(APP_APK_URL) });
     if (onViewer) {
@@ -1966,8 +1978,9 @@
     const modeInline = document.getElementById('qe-mode-inline');
     const refreshModeInline = () => {
       const m = getMode();
-      modeInline.textContent = m === 'exam' ? '📝 Exam (full set, correction at end)' : '🎯 Training (instant correction)';
-      modeInline.style.color = m === 'exam' ? 'var(--warn)' : 'var(--accent)';
+      modeInline.textContent = m === 'exam' ? '📝 Exam (full set, correction at end)'
+        : m === 'condensed' ? '📚 Condensé (questions reposées fusionnées)' : '🎯 Training (instant correction)';
+      modeInline.style.color = m === 'exam' ? 'var(--warn)' : m === 'condensed' ? 'var(--bad)' : 'var(--accent)';
     };
     refreshModeInline();
     document.getElementById('qe-mode-pill')?.addEventListener('click', refreshModeInline);
@@ -2140,7 +2153,7 @@
             <span class="num">${globalIdx <= 9 ? globalIdx : ''}</span>
             ${showReset ? `<button class="card-report" type="button" title="Rapport d'erreurs — télécharger un .txt des questions fausses" aria-label="Rapport d'erreurs">📄</button>` : ''}
             ${showReset ? `<button class="card-reset" type="button" title="Reset all progress for this module (click twice to confirm)" aria-label="Reset progress">↻</button>` : ''}
-            <div class="title">${escapeHtml(m.name)}</div>
+            <div class="title">${escapeHtml(m.name)}${(window.QE_CONDENSED_INDEX || {})[m.slug] ? `<span class="cd-avail" title="Version condensée : ${(window.QE_CONDENSED_INDEX || {})[m.slug].items} items (mode Condensé)">📚 ${(window.QE_CONDENSED_INDEX || {})[m.slug].items}</span>` : ''}</div>
             <div class="meta">${m.sem}${total ? ' · ' + total + ' Q' : ''}${cnt ? ' · ' + cnt.exams + ' exams' : ''}${examSessions ? ' · ' + examSessions + ' exam' + (examSessions>1?'s':'') + ' taken' : ''}</div>
             ${prog ? `<div class="meta">${prog.answered}/${prog.total} answered · ${prog.correct || 0}✓</div><div class="progress"><span style="width:${pct}%"></span></div>` : ''}
           `;
@@ -2340,6 +2353,29 @@
 
     // Remember this module so the dashboard's "Continue" tile can jump back.
     LS.set('lastModule', { slug: module.slug, name: module.name, sem: module.sem, ts: Date.now() });
+
+    // Condensé mode: this module's condensed set replaces the question bank.
+    if (getMode() === 'condensed') {
+      root.innerHTML = '<div class="cd-landing"><p>Chargement du condensé…</p></div>';
+      try {
+        const D = await loadCondensed(module.slug, '../');
+        state.viewer = runCondensed(D, root);
+      } catch (_) {
+        root.innerHTML = `<div class="cd-landing cd-missing">
+          <h2>📚 Pas encore de version condensée</h2>
+          <p class="cd-lead"><b>${escapeHtml(module.name)}</b> n'a pas encore de version condensée (questions reposées fusionnées).
+          Passez en mode Training ou Exam pour ce module, ou ouvrez un module condensé.</p>
+          <div class="cd-missing-actions">
+            <button class="primary" data-mode="training">🎯 Training</button>
+            <button data-mode="exam">📝 Exam</button>
+            <a class="cd-missing-link" href="../condensed.html">📚 Modules condensés</a>
+          </div>
+        </div>`;
+        root.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => { setMode(b.dataset.mode); location.href = location.pathname; }));
+        condensedKeys();
+      }
+      return;
+    }
 
     // Island timer host
     const island = document.createElement('div');
@@ -4774,22 +4810,36 @@
   // the module's normal answers.
   //   condensed.html            → list of modules that have a condensed set
   //   condensed.html?m=<slug>   → the trainer
-  function bootCondensed() {
-    const params = new URLSearchParams(location.search);
-    const slug = params.get('m');
-    const root = document.getElementById('qe-root') || document.body.appendChild(Object.assign(document.createElement('div'), { id: 'qe-root' }));
-    const index = window.QE_CONDENSED_INDEX || {};
-    const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
-    const letter = (i) => i < 26 ? LETTERS[i] : 'Z' + (i - 25);
-    const tierOf = (n) => n >= 5 ? 0 : n >= 3 ? 1 : n === 2 ? 2 : 3;
-    const TIERS = ['🔥 ×5 et plus', '×3 – ×4', '×2', '×1 · posées une seule fois'];
-    const keyHandler = (extra) => document.addEventListener('keydown', (e) => {
+  const CD_LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+  const cdLetter = (i) => i < 26 ? CD_LETTERS[i] : 'Z' + (i - 25);
+  const cdTier = (n) => n >= 5 ? 0 : n >= 3 ? 1 : n === 2 ? 2 : 3;
+  const CD_TIERS = ['🔥 ×5 et plus', '×3 – ×4', '×2', '×1 · posées une seule fois'];
+  function condensedKeys(extra) {
+    document.addEventListener('keydown', (e) => {
       if ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K')) { e.preventDefault(); toggleCommandPalette(); return; }
       if (handleOverlayKeys(e)) return;
       if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
       if (handleGlobalKeys(e)) return;
       if (extra) extra(e);
     }, true);
+  }
+  // Load data/<slug>.condensed.js (base = '' from the site root, '../' from modules/).
+  function loadCondensed(slug, base) {
+    return new Promise((resolve, reject) => {
+      if (window.QE_CONDENSED && window.QE_CONDENSED.slug === slug) { resolve(window.QE_CONDENSED); return; }
+      const s = document.createElement('script');
+      s.src = (base || '') + 'data/' + slug + '.condensed.js';
+      s.onload = () => (window.QE_CONDENSED && window.QE_CONDENSED.slug === slug) ? resolve(window.QE_CONDENSED) : reject(new Error('unexpected data'));
+      s.onerror = () => reject(new Error('missing ' + s.src));
+      document.head.appendChild(s);
+    });
+  }
+
+  function bootCondensed() {
+    const params = new URLSearchParams(location.search);
+    const slug = params.get('m');
+    const root = document.getElementById('qe-root') || document.body.appendChild(Object.assign(document.createElement('div'), { id: 'qe-root' }));
+    const index = window.QE_CONDENSED_INDEX || {};
 
     // ----- landing: list of condensed modules -----
     if (!slug) {
@@ -4813,230 +4863,231 @@
         reposées viennent en premier ; les cas cliniques restent entiers.</p>
         ${mods.length ? `<div class="cd-mods">${mods.map(card).join('')}</div>` : '<p>Aucun module condensé pour l\'instant.</p>'}
       </div>`;
-      keyHandler();
+      condensedKeys();
       return;
     }
 
     const mod = (window.QE_MODULES || []).find(m => m.slug === slug) || { slug, name: slug, sem: '' };
     buildTopbar({ search: false, active: 'condensed', crumbHtml: `<a href="index.html">Dashboard</a> · <a href="condensed.html">Condensé</a> · <b>${escapeHtml(mod.name)}</b>` });
     root.innerHTML = '<div class="cd-landing"><p>Chargement…</p></div>';
-    const s = document.createElement('script');
-    s.src = 'data/' + slug + '.condensed.js';
-    s.onerror = () => { root.innerHTML = `<div class="cd-landing"><p>Pas de version condensée pour <b>${escapeHtml(mod.name)}</b>.</p><p><a href="condensed.html">← Modules condensés</a></p></div>`; };
-    s.onload = () => { if (window.QE_CONDENSED && window.QE_CONDENSED.slug === slug) runCondensed(window.QE_CONDENSED); else s.onerror(); };
-    document.head.appendChild(s);
+    loadCondensed(slug, '').then(D => { state.viewer = runCondensed(D, root); })
+      .catch(() => { root.innerHTML = `<div class="cd-landing"><p>Pas de version condensée pour <b>${escapeHtml(mod.name)}</b>.</p><p><a href="condensed.html">← Modules condensés</a></p></div>`; });
+  }
 
-    function runCondensed(D) {
-      const items = D.items;
-      const code = (l) => (D.codes && D.codes[l]) || l;
-      const LSK = 'condensed.' + slug, LSC = 'condensed.cur.' + slug;
-      let prog = LS.get(LSK, {}) || {};
-      let idx = Math.min(Math.max(0, +LS.get(LSC, 0) || 0), items.length - 1);
-      const hash = parseInt((location.hash || '').replace('#', ''), 10);
-      if (hash >= 1 && hash <= items.length) idx = hash - 1;
-      let picked = null;                       // q: Set of prop idx ; case: array of Sets
-      let checked = false;
-      let activeSub = 0;                       // case: sub-question the 1–9 keys answer
-      let sideHidden = !!LS.get('condensed.sideHidden', document.documentElement.classList.contains('touch-ui'));
+  // The trainer itself, used by condensed.html?m=<slug> and by a module page in
+  // Condensé mode. Returns { hwNav } for the Android volume buttons.
+  function runCondensed(D, root) {
+    const slug = D.slug;
+    const items = D.items;
+    const code = (l) => (D.codes && D.codes[l]) || l;
+    const LSK = 'condensed.' + slug, LSC = 'condensed.cur.' + slug;
+    let prog = LS.get(LSK, {}) || {};
+    let idx = Math.min(Math.max(0, +LS.get(LSC, 0) || 0), items.length - 1);
+    const hash = parseInt((location.hash || '').replace('#', ''), 10);
+    if (hash >= 1 && hash <= items.length) idx = hash - 1;
+    let picked = null;                       // q: Set of prop idx ; case: array of Sets
+    let checked = false;
+    let activeSub = 0;                       // case: sub-question the 1–9 keys answer
+    let sideHidden = !!LS.get('condensed.sideHidden', document.documentElement.classList.contains('touch-ui'));
 
-      const sessChips = (labels, cls = '') => labels.map(l => `<span class="cd-sess ${cls}" title="${escapeHtml(l)}">${escapeHtml(code(l))}</span>`).join('');
-      const badge = (it) => `<span class="cd-freq t${tierOf(it.n)}" title="Posée dans ${it.n} session${it.n > 1 ? 's' : ''}">×${it.n}</span>`;
+    const sessChips = (labels, cls = '') => labels.map(l => `<span class="cd-sess ${cls}" title="${escapeHtml(l)}">${escapeHtml(code(l))}</span>`).join('');
+    const badge = (it) => `<span class="cd-freq t${cdTier(it.n)}" title="Posée dans ${it.n} session${it.n > 1 ? 's' : ''}">×${it.n}</span>`;
 
-      function load() {
-        const it = items[idx], rec = prog[it.id];
-        checked = !!(rec && rec.c);
-        activeSub = 0;
-        if (it.kind === 'case') picked = it.qs.map((_, i) => new Set((rec && rec.p && rec.p[i]) || []));
-        else picked = new Set((rec && rec.p) || []);
-      }
-      function gradeSub(props, sel) {
-        const known = props.map((p, i) => ({ p, i })).filter(x => x.p.ok !== null);
-        if (!known.length) return 'unknown';
-        const exact = known.every(x => x.p.ok === sel.has(x.i));
-        if (exact) return 'ok';
-        return known.some(x => x.p.ok && sel.has(x.i)) ? 'partial' : 'bad';
-      }
-      function grade(it) {
-        if (it.kind !== 'case') return gradeSub(it.props, picked);
-        const vs = it.qs.map((q, i) => gradeSub(q.props, picked[i])).filter(v => v !== 'unknown');
-        if (!vs.length) return 'unknown';
-        if (vs.every(v => v === 'ok')) return 'ok';
-        return vs.some(v => v !== 'bad') ? 'partial' : 'bad';
-      }
-      function save() {
-        const it = items[idx];
-        const p = it.kind === 'case' ? picked.map(s => [...s]) : [...picked];
-        prog[it.id] = { p, c: checked, v: checked ? grade(it) : undefined, ts: Date.now() };
-        LS.set(LSK, prog);
-      }
-
-      function optsHtml(props, sel, sub) {
-        return props.map((p, i) => {
-          const isPicked = sel.has(i);
-          let cls = 'opt';
-          if (!checked && isPicked) cls += ' selected';
-          if (checked && p.ok !== null) {
-            if (p.ok && isPicked) cls += ' correct';
-            else if (!p.ok && isPicked) cls += ' wrong';
-            else if (p.ok && !isPicked) cls += ' missed';
-          }
-          if (checked && p.ok === null) cls += ' cd-unknown';
-          // After checking: in how many sessions this proposition was asked, when,
-          // and how each session's key answered it when they disagree.
-          let meta = '';
-          if (checked && p.s) {
-            meta = `<div class="cd-opt-meta"><span class="cd-opt-n">${p.s.length}×</span> ${sessChips(p.s)}` +
-              (p.yes ? `<span class="cd-conflict" title="Les corrections officielles ne sont pas d'accord">⚠ vrai : ${p.yes.map(l => escapeHtml(code(l))).join(', ')} · faux : ${p.no.map(l => escapeHtml(code(l))).join(', ')}</span>` : '') +
-              (p.ok === null ? '<span class="cd-conflict">pas de correction officielle</span>' : '') + '</div>';
-          }
-          return `<div class="${cls}" data-sub="${sub}" data-i="${i}">
-            <div class="letter">${letter(i)}</div>
-            <div class="text">${escapeHtml(p.t)}${meta}</div>
-          </div>`;
-        }).join('');
-      }
-
-      function navHtml() {
-        let html = '', cur = -1;
-        items.forEach((it, i) => {
-          const t = tierOf(it.n);
-          if (t !== cur) { if (cur !== -1) html += '</div></div>'; cur = t; html += `<div class="exam-group"><div class="exam-name"><span class="name">${TIERS[t]}</span><span class="stats">${items.filter(x => tierOf(x.n) === t).length}</span></div><div class="q-list">`; }
-          const r = prog[it.id];
-          let cls = 'q-chip';
-          if (r && r.c) cls += r.v === 'ok' ? ' correct' : r.v === 'partial' ? ' partial' : r.v === 'bad' ? ' wrong' : ' picked';
-          if (i === idx) cls += ' current';
-          html += `<button class="${cls}" data-go="${i}" title="${escapeHtml(it.kind === 'case' ? 'Cas clinique' : (it.stem || '').slice(0, 80))} · ×${it.n}">${i + 1}${it.kind === 'case' ? '·c' : ''}</button>`;
-        });
-        return html + '</div></div>';
-      }
-
-      function render() {
-        const it = items[idx];
-        const doneN = items.filter(x => prog[x.id] && prog[x.id].c).length;
-        const okN = items.filter(x => prog[x.id] && prog[x.id].c && prog[x.id].v === 'ok').length;
-        let body;
-        if (it.kind === 'case') {
-          body = `<div class="cd-case-tag">🩺 Cas clinique — gardé tel quel</div>` + it.qs.map((q, i) => `
-            <div class="cd-sub ${i === activeSub && !checked ? 'active' : ''}" data-sub-box="${i}">
-              <div class="cd-sub-head"><span class="cd-sub-n">${i + 1}/${it.qs.length}</span>${q.s && q.s.length ? `<span class="cd-freq t${tierOf(q.s.length)}">×${q.s.length}</span>${sessChips(q.s)}` : ''}</div>
-              <div class="qtext">${escapeHtml(q.stem)}</div>
-              <div class="options">${optsHtml(q.props, picked[i], i)}</div>
-              ${checked && q.diff ? `<div class="cd-diffs">${q.diff.map(d => `⚠ ${escapeHtml(code(d.exam))} donnait : ${d.ok.map(escapeHtml).join(' · ') || '—'}`).join('<br>')}</div>` : ''}
-            </div>`).join('');
-        } else {
-          body = `<div class="qtext">${escapeHtml(it.stem)}</div><div class="options">${optsHtml(it.props, picked, -1)}</div>`;
-        }
-        let feedback = '';
-        if (checked) {
-          const v = grade(it);
-          const right = it.kind === 'case' ? '' : it.props.map((p, i) => p.ok ? letter(i) : null).filter(Boolean).join(', ');
-          const src = `<small>Posée ×${it.n} : ${it.sessions.map(l => escapeHtml(l)).join(' · ')}<br>Sources : ${it.keys.map(k => escapeHtml(k.replace('#', ' Q'))).join(', ')}</small>`;
-          feedback = v === 'unknown' ? `<div class="feedback show">Pas de correction officielle pour cet item.${src}</div>`
-            : v === 'ok' ? `<div class="feedback show ok">✓ Correct${right ? ` (${right})` : ''}${src}</div>`
-            : v === 'partial' ? `<div class="feedback show partial">~ Partiel${right ? ` — bonne(s) réponse(s) : ${right}` : ''}${src}</div>`
-            : `<div class="feedback show bad">✗ Faux${right ? ` — bonne(s) réponse(s) : ${right}` : ''}${src}</div>`;
-        }
-        root.innerHTML = `
-          <div class="viewer cd-viewer ${sideHidden ? 'no-sidebar' : ''}">
-            ${sideHidden ? '' : `<aside class="sidebar"><h3>${escapeHtml(D.name)} · condensé</h3>${navHtml()}</aside>`}
-            <div class="qpane">
-              <div class="qhead">
-                <div class="qmeta">Item <b>${idx + 1}</b> / ${items.length} · ${doneN} faits · ${okN}✓</div>
-                ${it.cours ? `<div class="qtopic">${escapeHtml(it.cours)}</div>` : ''}
-              </div>
-              <div class="cd-years">${badge(it)}${sessChips(it.sessions)}</div>
-              ${body}
-              ${feedback}
-              <div class="controls">
-                <div class="ctl-nav">
-                  <button id="cd-prev" title="Précédent (←)">‹ Préc.</button>
-                  <button id="cd-check" class="primary" title="Espace / Entrée">${checked ? 'Suivant ›' : 'Corriger'}</button>
-                  <button id="cd-next" title="Suivant (→)">Suiv. ›</button>
-                </div>
-                <div class="ctl-more">
-                  <button id="cd-reset" title="Effacer la réponse (R)">Effacer</button>
-                  <button id="cd-side" title="Navigation (H)">${sideHidden ? '☰ Afficher' : '☰ Masquer'}</button>
-                  <button id="cd-todo" title="Prochain item pas encore fait (U)">⏭ Non fait</button>
-                  ${focusBtnHtmlCd()}
-                </div>
-                <div class="progress" title="${doneN}/${items.length}"><span style="width:${items.length ? doneN / items.length * 100 : 0}%"></span></div>
-              </div>
-            </div>
-          </div>`;
-        wire();
-        const cur = root.querySelector('.q-chip.current');
-        if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: 'nearest' });
-      }
-      function focusBtnHtmlCd() {
-        const on = document.documentElement.classList.contains('focus-mode');
-        return `<button id="cd-focus" class="${on ? 'active' : ''}" title="Focus (Z)">🎯 ${on ? 'Quitter focus' : 'Focus'}</button>`;
-      }
-
-      function go(i) {
-        idx = Math.min(Math.max(0, i), items.length - 1);
-        LS.set(LSC, idx);
-        history.replaceState(null, '', '#' + (idx + 1));
-        load(); render(); window.scrollTo(0, 0);
-      }
-      function toggle(sub, i) {
-        if (checked) return;
-        if (sub >= 0) activeSub = sub;
-        const set = sub >= 0 ? picked[sub] : picked;
-        if (!set) return;
-        set.has(i) ? set.delete(i) : set.add(i);
-        save(); render();
-      }
-      function check() {
-        if (checked) { go(idx + 1); return; }
-        checked = true; save(); bumpActivity(); render();
-      }
-      function bumpActivity() {
-        try { const a = LS.get('activity', {}) || {}; const d = new Date().toISOString().slice(0, 10); a[d] = (a[d] || 0) + 1; LS.set('activity', a); } catch (_) {}
-      }
-      function reset() { delete prog[items[idx].id]; LS.set(LSK, prog); load(); render(); }
-      function nextTodo() {
-        for (let k = 1; k <= items.length; k++) { const j = (idx + k) % items.length; if (!(prog[items[j].id] && prog[items[j].id].c)) { go(j); return; } }
-        toast('Tout est fait 🎉', 'ok');
-      }
-
-      function wire() {
-        root.querySelectorAll('.opt').forEach(el => el.addEventListener('click', () => toggle(+el.dataset.sub, +el.dataset.i)));
-        root.querySelectorAll('[data-go]').forEach(el => el.addEventListener('click', () => go(+el.dataset.go)));
-        root.querySelector('#cd-prev').onclick = () => go(idx - 1);
-        root.querySelector('#cd-next').onclick = () => go(idx + 1);
-        root.querySelector('#cd-check').onclick = check;
-        root.querySelector('#cd-reset').onclick = reset;
-        root.querySelector('#cd-todo').onclick = nextTodo;
-        root.querySelector('#cd-side').onclick = () => { sideHidden = !sideHidden; LS.set('condensed.sideHidden', sideHidden); render(); };
-        root.querySelector('#cd-focus').onclick = () => { toggleFocus(); render(); };
-      }
-
-      // Keys: 1–9 toggle the first propositions (in a case: of the active
-      // sub-question, moved with ↑ ↓ or by clicking), Space/Enter check / next, ← → move, R reset,
-      // H navigation, U next undone. Single letters m s l z f p stay global.
-      keyHandler((e) => {
-        const k = e.key;
-        if (e.ctrlKey || e.metaKey || e.altKey) return;
-        if (/^[1-9]$/.test(k)) {
-          e.preventDefault();
-          const it = items[idx];
-          if (it.kind === 'case') { if (+k - 1 < it.qs[activeSub].props.length) toggle(activeSub, +k - 1); }
-          else if (+k - 1 < it.props.length) toggle(-1, +k - 1);
-        } else if (k === ' ' || k === 'Enter') { e.preventDefault(); check(); }
-        else if (k === 'ArrowRight' || k === 'j' || k === 'J') { e.preventDefault(); go(idx + 1); }
-        else if (k === 'ArrowLeft' || k === 'k' || k === 'K') { e.preventDefault(); go(idx - 1); }
-        else if ((k === 'ArrowDown' || k === 'ArrowUp') && items[idx].kind === 'case' && !checked) {
-          e.preventDefault();
-          activeSub = Math.min(Math.max(0, activeSub + (k === 'ArrowDown' ? 1 : -1)), items[idx].qs.length - 1);
-          render(); const box = root.querySelector(`[data-sub-box="${activeSub}"]`); if (box) box.scrollIntoView({ block: 'nearest' });
-        }
-        else if (k === 'r' || k === 'R') { e.preventDefault(); reset(); }
-        else if (k === 'h' || k === 'H') { e.preventDefault(); sideHidden = !sideHidden; LS.set('condensed.sideHidden', sideHidden); render(); }
-        else if (k === 'u' || k === 'U') { e.preventDefault(); nextTodo(); }
-      });
-
-      load(); render();
+    function load() {
+      const it = items[idx], rec = prog[it.id];
+      checked = !!(rec && rec.c);
+      activeSub = 0;
+      if (it.kind === 'case') picked = it.qs.map((_, i) => new Set((rec && rec.p && rec.p[i]) || []));
+      else picked = new Set((rec && rec.p) || []);
     }
+    function gradeSub(props, sel) {
+      const known = props.map((p, i) => ({ p, i })).filter(x => x.p.ok !== null);
+      if (!known.length) return 'unknown';
+      const exact = known.every(x => x.p.ok === sel.has(x.i));
+      if (exact) return 'ok';
+      return known.some(x => x.p.ok && sel.has(x.i)) ? 'partial' : 'bad';
+    }
+    function grade(it) {
+      if (it.kind !== 'case') return gradeSub(it.props, picked);
+      const vs = it.qs.map((q, i) => gradeSub(q.props, picked[i])).filter(v => v !== 'unknown');
+      if (!vs.length) return 'unknown';
+      if (vs.every(v => v === 'ok')) return 'ok';
+      return vs.some(v => v !== 'bad') ? 'partial' : 'bad';
+    }
+    function save() {
+      const it = items[idx];
+      const p = it.kind === 'case' ? picked.map(s => [...s]) : [...picked];
+      prog[it.id] = { p, c: checked, v: checked ? grade(it) : undefined, ts: Date.now() };
+      LS.set(LSK, prog);
+    }
+
+    function optsHtml(props, sel, sub) {
+      return props.map((p, i) => {
+        const isPicked = sel.has(i);
+        let cls = 'opt';
+        if (!checked && isPicked) cls += ' selected';
+        if (checked && p.ok !== null) {
+          if (p.ok && isPicked) cls += ' correct';
+          else if (!p.ok && isPicked) cls += ' wrong';
+          else if (p.ok && !isPicked) cls += ' missed';
+        }
+        if (checked && p.ok === null) cls += ' cd-unknown';
+        // After checking: in how many sessions this proposition was asked, when,
+        // and how each session's key answered it when they disagree.
+        let meta = '';
+        if (checked && p.s) {
+          meta = `<div class="cd-opt-meta"><span class="cd-opt-n">${p.s.length}×</span> ${sessChips(p.s)}` +
+            (p.yes ? `<span class="cd-conflict" title="Les corrections officielles ne sont pas d'accord">⚠ vrai : ${p.yes.map(l => escapeHtml(code(l))).join(', ')} · faux : ${p.no.map(l => escapeHtml(code(l))).join(', ')}</span>` : '') +
+            (p.ok === null ? '<span class="cd-conflict">pas de correction officielle</span>' : '') + '</div>';
+        }
+        return `<div class="${cls}" data-sub="${sub}" data-i="${i}">
+          <div class="letter">${cdLetter(i)}</div>
+          <div class="text">${escapeHtml(p.t)}${meta}</div>
+        </div>`;
+      }).join('');
+    }
+
+    function navHtml() {
+      let html = '', cur = -1;
+      items.forEach((it, i) => {
+        const t = cdTier(it.n);
+        if (t !== cur) { if (cur !== -1) html += '</div></div>'; cur = t; html += `<div class="exam-group"><div class="exam-name"><span class="name">${CD_TIERS[t]}</span><span class="stats">${items.filter(x => cdTier(x.n) === t).length}</span></div><div class="q-list">`; }
+        const r = prog[it.id];
+        let cls = 'q-chip';
+        if (r && r.c) cls += r.v === 'ok' ? ' correct' : r.v === 'partial' ? ' partial' : r.v === 'bad' ? ' wrong' : ' picked';
+        if (i === idx) cls += ' current';
+        html += `<button class="${cls}" data-go="${i}" title="${escapeHtml(it.kind === 'case' ? 'Cas clinique' : (it.stem || '').slice(0, 80))} · ×${it.n}">${i + 1}${it.kind === 'case' ? '·c' : ''}</button>`;
+      });
+      return html + '</div></div>';
+    }
+
+    function render() {
+      const it = items[idx];
+      const doneN = items.filter(x => prog[x.id] && prog[x.id].c).length;
+      const okN = items.filter(x => prog[x.id] && prog[x.id].c && prog[x.id].v === 'ok').length;
+      let body;
+      if (it.kind === 'case') {
+        body = `<div class="cd-case-tag">🩺 Cas clinique — gardé tel quel</div>` + it.qs.map((q, i) => `
+          <div class="cd-sub ${i === activeSub && !checked ? 'active' : ''}" data-sub-box="${i}">
+            <div class="cd-sub-head"><span class="cd-sub-n">${i + 1}/${it.qs.length}</span>${q.s && q.s.length ? `<span class="cd-freq t${cdTier(q.s.length)}">×${q.s.length}</span>${sessChips(q.s)}` : ''}</div>
+            <div class="qtext">${escapeHtml(q.stem)}</div>
+            <div class="options">${optsHtml(q.props, picked[i], i)}</div>
+            ${checked && q.diff ? `<div class="cd-diffs">${q.diff.map(d => `⚠ ${escapeHtml(code(d.exam))} donnait : ${d.ok.map(escapeHtml).join(' · ') || '—'}`).join('<br>')}</div>` : ''}
+          </div>`).join('');
+      } else {
+        body = `<div class="qtext">${escapeHtml(it.stem)}</div><div class="options">${optsHtml(it.props, picked, -1)}</div>`;
+      }
+      let feedback = '';
+      if (checked) {
+        const v = grade(it);
+        const right = it.kind === 'case' ? '' : it.props.map((p, i) => p.ok ? cdLetter(i) : null).filter(Boolean).join(', ');
+        const src = `<small>Posée ×${it.n} : ${it.sessions.map(l => escapeHtml(l)).join(' · ')}<br>Sources : ${it.keys.map(k => escapeHtml(k.replace('#', ' Q'))).join(', ')}</small>`;
+        feedback = v === 'unknown' ? `<div class="feedback show">Pas de correction officielle pour cet item.${src}</div>`
+          : v === 'ok' ? `<div class="feedback show ok">✓ Correct${right ? ` (${right})` : ''}${src}</div>`
+          : v === 'partial' ? `<div class="feedback show partial">~ Partiel${right ? ` — bonne(s) réponse(s) : ${right}` : ''}${src}</div>`
+          : `<div class="feedback show bad">✗ Faux${right ? ` — bonne(s) réponse(s) : ${right}` : ''}${src}</div>`;
+      }
+      root.innerHTML = `
+        <div class="viewer cd-viewer ${sideHidden ? 'no-sidebar' : ''}">
+          ${sideHidden ? '' : `<aside class="sidebar"><h3>${escapeHtml(D.name)} · condensé</h3>${navHtml()}</aside>`}
+          <div class="qpane">
+            <div class="qhead">
+              <div class="qmeta">Item <b>${idx + 1}</b> / ${items.length} · ${doneN} faits · ${okN}✓</div>
+              ${it.cours ? `<div class="qtopic">${escapeHtml(it.cours)}</div>` : ''}
+            </div>
+            <div class="cd-years">${badge(it)}${sessChips(it.sessions)}</div>
+            ${body}
+            ${feedback}
+            <div class="controls">
+              <div class="ctl-nav">
+                <button id="cd-prev" title="Précédent (←)">‹ Préc.</button>
+                <button id="cd-check" class="primary" title="Espace / Entrée">${checked ? 'Suivant ›' : 'Corriger'}</button>
+                <button id="cd-next" title="Suivant (→)">Suiv. ›</button>
+              </div>
+              <div class="ctl-more">
+                <button id="cd-reset" title="Effacer la réponse (R)">Effacer</button>
+                <button id="cd-side" title="Navigation (H)">${sideHidden ? '☰ Afficher' : '☰ Masquer'}</button>
+                <button id="cd-todo" title="Prochain item pas encore fait (U)">⏭ Non fait</button>
+                ${focusBtnHtmlCd()}
+              </div>
+              <div class="progress" title="${doneN}/${items.length}"><span style="width:${items.length ? doneN / items.length * 100 : 0}%"></span></div>
+            </div>
+          </div>
+        </div>`;
+      wire();
+      const cur = root.querySelector('.q-chip.current');
+      if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: 'nearest' });
+    }
+    function focusBtnHtmlCd() {
+      const on = document.documentElement.classList.contains('focus-mode');
+      return `<button id="cd-focus" class="${on ? 'active' : ''}" title="Focus (Z)">🎯 ${on ? 'Quitter focus' : 'Focus'}</button>`;
+    }
+
+    function go(i) {
+      idx = Math.min(Math.max(0, i), items.length - 1);
+      LS.set(LSC, idx);
+      history.replaceState(null, '', '#' + (idx + 1));
+      load(); render(); window.scrollTo(0, 0);
+    }
+    function toggle(sub, i) {
+      if (checked) return;
+      if (sub >= 0) activeSub = sub;
+      const set = sub >= 0 ? picked[sub] : picked;
+      if (!set) return;
+      set.has(i) ? set.delete(i) : set.add(i);
+      save(); render();
+    }
+    function check() {
+      if (checked) { go(idx + 1); return; }
+      checked = true; save(); bumpActivity(); render();
+    }
+    function bumpActivity() {
+      try { const a = LS.get('activity', {}) || {}; const d = new Date().toISOString().slice(0, 10); a[d] = (a[d] || 0) + 1; LS.set('activity', a); } catch (_) {}
+    }
+    function reset() { delete prog[items[idx].id]; LS.set(LSK, prog); load(); render(); }
+    function nextTodo() {
+      for (let k = 1; k <= items.length; k++) { const j = (idx + k) % items.length; if (!(prog[items[j].id] && prog[items[j].id].c)) { go(j); return; } }
+      toast('Tout est fait 🎉', 'ok');
+    }
+
+    function wire() {
+      root.querySelectorAll('.opt').forEach(el => el.addEventListener('click', () => toggle(+el.dataset.sub, +el.dataset.i)));
+      root.querySelectorAll('[data-go]').forEach(el => el.addEventListener('click', () => go(+el.dataset.go)));
+      root.querySelector('#cd-prev').onclick = () => go(idx - 1);
+      root.querySelector('#cd-next').onclick = () => go(idx + 1);
+      root.querySelector('#cd-check').onclick = check;
+      root.querySelector('#cd-reset').onclick = reset;
+      root.querySelector('#cd-todo').onclick = nextTodo;
+      root.querySelector('#cd-side').onclick = () => { sideHidden = !sideHidden; LS.set('condensed.sideHidden', sideHidden); render(); };
+      root.querySelector('#cd-focus').onclick = () => { toggleFocus(); render(); };
+    }
+
+    // Keys: 1–9 toggle the first propositions (in a case: of the active
+    // sub-question, moved with ↑ ↓ or by clicking), Space/Enter check / next, ← → move, R reset,
+    // H navigation, U next undone. Single letters m s l z f p stay global.
+    condensedKeys((e) => {
+      const k = e.key;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (/^[1-9]$/.test(k)) {
+        e.preventDefault();
+        const it = items[idx];
+        if (it.kind === 'case') { if (+k - 1 < it.qs[activeSub].props.length) toggle(activeSub, +k - 1); }
+        else if (+k - 1 < it.props.length) toggle(-1, +k - 1);
+      } else if (k === ' ' || k === 'Enter') { e.preventDefault(); check(); }
+      else if (k === 'ArrowRight' || k === 'j' || k === 'J') { e.preventDefault(); go(idx + 1); }
+      else if (k === 'ArrowLeft' || k === 'k' || k === 'K') { e.preventDefault(); go(idx - 1); }
+      else if ((k === 'ArrowDown' || k === 'ArrowUp') && items[idx].kind === 'case' && !checked) {
+        e.preventDefault();
+        activeSub = Math.min(Math.max(0, activeSub + (k === 'ArrowDown' ? 1 : -1)), items[idx].qs.length - 1);
+        render(); const box = root.querySelector(`[data-sub-box="${activeSub}"]`); if (box) box.scrollIntoView({ block: 'nearest' });
+      }
+      else if (k === 'r' || k === 'R') { e.preventDefault(); reset(); }
+      else if (k === 'h' || k === 'H') { e.preventDefault(); sideHidden = !sideHidden; LS.set('condensed.sideHidden', sideHidden); render(); }
+      else if (k === 'u' || k === 'U') { e.preventDefault(); nextTodo(); }
+    });
+
+    load(); render();
+    return { hwNav: (dir) => { if (dir > 0) check(); else go(idx - 1); }, render, startTimer() {}, stopTimer() {} };
   }
 
   // =====================================================================
