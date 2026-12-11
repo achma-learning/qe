@@ -1184,6 +1184,15 @@
           <div class="keys">📋 on a review card</div><div>Copy a correction prompt — énoncé + your answer + official correction — ready to paste into an AI</div>
           <div class="keys">${k('0')} / ${k('D')} ×2</div><div>Back to dashboard (anywhere)</div>
         </div>
+        <div class="group-title">Condensé mode</div>
+        <div class="help-grid">
+          <div class="keys">${k('1')}–${k('9')}</div><div>Toggle a proposition (in a clinical case: of the active sub-question, moved with ${k('↑')} ${k('↓')})</div>
+          <div class="keys">${k('Space')} / ${k('Enter')}</div><div>Check · next item</div>
+          <div class="keys">${k('←')} ${k('→')}</div><div>Previous / next item (inside the filter when one is on)</div>
+          <div class="keys">${k('C')} / ${k('Shift+C')}</div><div>🏷 Filter by sous-module or cours (multi-select) · clear the filter</div>
+          <div class="keys">${k('U')}</div><div>Next item not done yet</div>
+          <div class="keys">${k('R')} / ${k('H')}</div><div>Clear the answer · show/hide the item list</div>
+        </div>
         <div class="group-title">Reports & reset</div>
         <div class="help-grid">
           <div class="keys">📄 on module card</div><div>Download an error report (.txt): every wrong question + official correction + your selection. Has a reset button too.</div>
@@ -2682,20 +2691,9 @@
     // the curriculum doesn't cover ("Autres thèmes"). Persisted per module.
     const lessonInfo = (window.QE_LESSONS || {})[module.slug] || null;
     const lessonFilterKey = `lessonFilter.${module.slug}`;
-    const NO_TOPIC = '(sans thème)';
     // A question classified one by one (lessonInfo.qs, keyed "<exam>#<qn>")
     // wins over the guess made from its topic.
-    const qKeys = questions.map(q => {
-      const t = (q.topic || '').trim();
-      const targets = lessonInfo && ((lessonInfo.qs && lessonInfo.qs[q.exam + '#' + q.qn]) || (t && lessonInfo.topics[t]));
-      if (!targets || !targets.length) return ['t:' + (t || NO_TOPIC)];
-      const ks = new Set();
-      targets.forEach(x => {
-        if (x >= 0) { ks.add('l' + x); ks.add('g' + lessonInfo.lessonGroup[x]); }
-        else ks.add('g' + (-x - 1));
-      });
-      return [...ks];
-    });
+    const qKeys = questions.map(q => lessonKeysFor(lessonInfo, q.exam + '#' + q.qn, q.topic));
     const keyCounts = new Map();
     qKeys.forEach(ks => ks.forEach(k => keyCounts.set(k, (keyCounts.get(k) || 0) + 1)));
     // Drop stale keys (curriculum/aliases changed since the filter was saved).
@@ -2756,169 +2754,15 @@
     function showLessonFilter() {
       if (document.querySelector('.overlay')) { closeOverlays(); return; }
       if (viewMode !== 'training') { toast('🏷 Le filtre par cours est disponible en mode Training', 'warn'); return; }
-      const draft = new Set(lessonSel);
-      // Per-key stats: questions, answered (with a known correction), correct.
-      const stats = new Map();
-      const rawTopics = new Map();   // key → the question topics behind it (searchable: "rao", "mvte"…)
-      qKeys.forEach((ks, i) => {
-        const rec = answers[i];
-        const done = !!(rec && rec.checked && !rec.unknown);
-        const t = (questions[i].topic || '').trim();
-        ks.forEach(k => {
-          if (t) (rawTopics.get(k) || rawTopics.set(k, new Set()).get(k)).add(t);
-          const s = stats.get(k) || { n: 0, done: 0, ok: 0 };
-          s.n++; if (done) { s.done++; if (rec.correct) s.ok++; }
-          stats.set(k, s);
-        });
+      openLessonPicker({
+        info: lessonInfo, selected: [...lessonSel], onApply: setLessonFilter,
+        entries: qKeys.map((ks, i) => {
+          const rec = answers[i];
+          const done = !!(rec && rec.checked && !rec.unknown);
+          return { keys: ks, done, ok: done && !!rec.correct, topics: [(questions[i].topic || '').trim()] };
+        }),
       });
-      const rows = [];   // { key, label, group?, depth }
-      if (lessonInfo) {
-        lessonInfo.groups.forEach((g, gi) => {
-          if (g) rows.push({ key: 'g' + gi, label: g, group: true });
-          lessonInfo.lessons.forEach((l, li) => {
-            if (lessonInfo.lessonGroup[li] === gi) rows.push({ key: 'l' + li, label: l, parent: g ? 'g' + gi : null });
-          });
-        });
-      }
-      const others = [...keyCounts.keys()].filter(k => k.startsWith('t:')).sort((a, b) => a.localeCompare(b, 'fr'));
-      const statTxt = (k) => {
-        const s = stats.get(k);
-        if (!s) return '0';
-        const acc = s.done ? ` · ${Math.round((s.ok / s.done) * 100)}%` : '';
-        return `${s.n} q · ${s.done} faite${s.done > 1 ? 's' : ''}${acc}`;
-      };
-      const accCls = (k) => {
-        const s = stats.get(k);
-        if (!s || s.done < 3) return '';
-        const a = s.ok / s.done;
-        return a >= 0.75 ? ' good' : a < 0.5 ? ' weak' : ' mid';
-      };
-      const rowHtml = (r) => {
-        const empty = !keyCounts.has(r.key);
-        return `<div class="lf-row${r.group ? ' lf-group' : ''}${r.parent ? ' lf-child' : ''}${empty ? ' empty' : ''}" data-key="${escapeHtml(r.key)}"${r.parent ? ` data-parent="${r.parent}"` : ''} data-search="${escapeHtml([r.label, ...(r.group ? [] : rawTopics.get(r.key) || [])].join(' | '))}">
-          <span class="lf-check" aria-hidden="true"></span>
-          <span class="label">${escapeHtml(r.label)}</span>
-          <span class="right${accCls(r.key)}">${statTxt(r.key)}</span>
-        </div>`;
-      };
-      const overlay = makeOverlay((panel) => {
-        panel.classList.add('lf-panel');
-        panel.innerHTML = `
-          <h3>🏷 Filtrer par cours${lessonInfo ? ` — <span class="lf-cur">${escapeHtml(lessonInfo.cur)}</span>` : ''}</h3>
-          <input class="lf-search" type="search" placeholder="Rechercher un cours…" autocomplete="off" spellcheck="false">
-          <div class="lf-list">
-            ${rows.map(rowHtml).join('')}
-            ${others.length ? `<div class="group-title lf-others">${lessonInfo ? 'Autres thèmes (hors curriculum)' : 'Thèmes'}</div>
-              ${others.map(k => rowHtml({ key: k, label: k.slice(2) })).join('')}` : ''}
-          </div>
-          <div class="lf-actions">
-            <span class="lf-summary"></span>
-            <button type="button" class="mini" id="lf-hide-empty" title="Cacher les cours sans question">Masquer vides</button>
-            <button type="button" class="mini" id="lf-clear">Tout effacer</button>
-            <button type="button" class="primary" id="lf-apply">Appliquer</button>
-          </div>
-          <div class="esc-hint lf-keys">Tapez pour chercher · <kbd>↑</kbd><kbd>↓</kbd> naviguer · <kbd>Espace</kbd> cocher · <kbd>Entrée</kbd> appliquer · <kbd>Esc</kbd> fermer</div>
-        `;
-      });
-      const panel = overlay.querySelector('.panel');
-      const search = panel.querySelector('.lf-search');
-      const allRows = [...panel.querySelectorAll('.lf-row')];
-      let cursor = -1;
-      const visibleRows = () => allRows.filter(r => !r.hidden && !r.classList.contains('empty'));
-      const refresh = () => {
-        allRows.forEach(r => {
-          const on = draft.has(r.dataset.key);
-          const viaParent = !on && r.dataset.parent && draft.has(r.dataset.parent);
-          r.classList.toggle('on', on);
-          r.classList.toggle('via', !!viaParent);
-          r.setAttribute('aria-checked', String(on || !!viaParent));
-        });
-        let n = 0;
-        if (draft.size) qKeys.forEach(ks => { if (ks.some(k => draft.has(k))) n++; });
-        panel.querySelector('.lf-summary').textContent = draft.size
-          ? `${n} question(s) · ${draft.size} sélection(s)`
-          : `Aucun filtre · ${questions.length} questions`;
-      };
-      const setCursor = (i) => {
-        const vis = visibleRows();
-        allRows.forEach(r => r.classList.remove('focused'));
-        if (!vis.length) { cursor = -1; return; }
-        cursor = Math.max(0, Math.min(vis.length - 1, i));
-        vis[cursor].classList.add('focused');
-        vis[cursor].scrollIntoView({ block: 'nearest' });
-      };
-      const toggleRow = (r) => {
-        if (!r || r.classList.contains('empty')) return;
-        const k = r.dataset.key;
-        if (draft.has(k)) draft.delete(k); else draft.add(k);
-        refresh();
-      };
-      const apply = () => { closeOverlays(); setLessonFilter([...draft]); };
-      allRows.forEach(r => {
-        r.setAttribute('role', 'checkbox');
-        r.addEventListener('click', () => toggleRow(r));
-      });
-      search.addEventListener('input', () => {
-        const q = norm(search.value);
-        const shown = new Set();
-        allRows.forEach(r => {
-          const hit = !q || norm(r.dataset.search).includes(q);
-          r.hidden = !hit;
-          r.classList.remove('ctx');
-          if (hit && r.dataset.parent) shown.add(r.dataset.parent);
-        });
-        // Keep a sub-module header visible when one of its lessons matches.
-        allRows.forEach(r => {
-          if (r.hidden && r.classList.contains('lf-group') && shown.has(r.dataset.key)) { r.hidden = false; r.classList.add('ctx'); }
-        });
-        const othersHead = panel.querySelector('.lf-others');
-        if (othersHead) othersHead.hidden = !allRows.some(r => !r.hidden && r.dataset.key.startsWith('t:'));
-        // Cursor on the first real match, not a header shown only for context.
-        setCursor(Math.max(0, visibleRows().findIndex(r => !r.classList.contains('ctx'))));
-      });
-      let hideEmpty = !!LS.get('lessonFilter.hideEmpty', false);
-      const applyHideEmpty = () => {
-        panel.classList.toggle('hide-empty', hideEmpty);
-        panel.querySelector('#lf-hide-empty').textContent = hideEmpty ? 'Afficher vides' : 'Masquer vides';
-      };
-      panel.querySelector('#lf-hide-empty').addEventListener('click', () => {
-        hideEmpty = !hideEmpty; LS.set('lessonFilter.hideEmpty', hideEmpty); applyHideEmpty();
-      });
-      applyHideEmpty();
-      panel.querySelector('#lf-clear').addEventListener('click', () => { draft.clear(); refresh(); });
-      panel.querySelector('#lf-apply').addEventListener('click', apply);
-      overlay._qeOwnsTyping = true;
-      overlay._qeKeyHandler = (e) => {
-        const k = e.key;
-        const inSearch = e.target === search;
-        if (k === 'ArrowDown') { setCursor(cursor + 1); return true; }
-        if (k === 'ArrowUp')   { setCursor(cursor - 1); return true; }
-        if (k === 'Enter') {
-          // Ctrl/⌘+Enter or Enter on an untouched search applies; Enter on a
-          // focused row while searching toggles it first (quick pick).
-          if (inSearch && search.value && cursor >= 0 && !e.ctrlKey && !e.metaKey) {
-            const r = visibleRows()[cursor];
-            if (r && !draft.has(r.dataset.key)) toggleRow(r);
-          }
-          apply(); return true;
-        }
-        if (k === ' ' && (!inSearch || cursor >= 0 && !search.value)) { toggleRow(visibleRows()[cursor]); return true; }
-        // Typing anywhere goes to the search box.
-        if (!inSearch && k.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey) {
-          search.focus(); search.value += k; search.dispatchEvent(new Event('input')); return true;
-        }
-        return false;
-      };
-      refresh();
-      // Start the cursor on the first selected row (or the first row).
-      const vis = visibleRows();
-      const firstOn = vis.findIndex(r => draft.has(r.dataset.key));
-      setCursor(firstOn >= 0 ? firstOn : 0);
-      // Don't pop the on-screen keyboard on touch devices.
-      if (!window.matchMedia || !window.matchMedia('(pointer: coarse)').matches) setTimeout(() => search.focus(), 0);
     }
-    // Accent/case-insensitive search ("hepatite" finds "Hépatites").
-    function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
 
     // Persistent map of which non-current exam groups the user has manually
     // expanded. The current exam is always open regardless of this map.
@@ -4975,6 +4819,193 @@
     });
   }
 
+  // ===== Lesson picker (curriculum filter dialog) =====
+  // Shared by the Training viewer and the Condensé trainer. opts:
+  //   info     window.QE_LESSONS[slug] (or null: raw topics only)
+  //   entries  [{ keys: ['l3', 'g0', 't:<topic>'…], done, ok, topics: [...] }], one per question / item
+  //   selected keys applied now · onApply(keys) · unit ['item', 'items'] · abbr 'it' · doneOne/doneMany
+  // Keys: 'l<i>' = lesson i, 'g<i>' = sub-module i, 't:<topic>' = outside the curriculum.
+  function openLessonPicker(opts) {
+    if (document.querySelector('.overlay')) { closeOverlays(); return; }
+    const lessonInfo = opts.info, entries = opts.entries;
+    const [one, many] = opts.unit || ['question', 'questions'];
+    const abbr = opts.abbr || 'q';
+    const draft = new Set(opts.selected || []);
+    // Per-key stats: entries, answered (with a known correction), correct.
+    const stats = new Map();
+    const keyCounts = new Map();
+    const rawTopics = new Map();   // key → the question topics behind it (searchable: "rao", "mvte"…)
+    entries.forEach(e => {
+      e.keys.forEach(k => {
+        keyCounts.set(k, (keyCounts.get(k) || 0) + 1);
+        (e.topics || []).forEach(t => { if (t) (rawTopics.get(k) || rawTopics.set(k, new Set()).get(k)).add(t); });
+        const s = stats.get(k) || { n: 0, done: 0, ok: 0 };
+        s.n++; if (e.done) { s.done++; if (e.ok) s.ok++; }
+        stats.set(k, s);
+      });
+    });
+    const rows = [];   // { key, label, group?, depth }
+    if (lessonInfo) {
+      lessonInfo.groups.forEach((g, gi) => {
+        if (g) rows.push({ key: 'g' + gi, label: g, group: true });
+        lessonInfo.lessons.forEach((l, li) => {
+          if (lessonInfo.lessonGroup[li] === gi) rows.push({ key: 'l' + li, label: l, parent: g ? 'g' + gi : null });
+        });
+      });
+    }
+    const others = [...keyCounts.keys()].filter(k => k.startsWith('t:')).sort((a, b) => a.localeCompare(b, 'fr'));
+    const statTxt = (k) => {
+      const s = stats.get(k);
+      if (!s) return '0';
+      const acc = s.done ? ` · ${Math.round((s.ok / s.done) * 100)}%` : '';
+      return `${s.n} ${abbr} · ${s.done} ${s.done > 1 ? (opts.doneMany || 'faites') : (opts.doneOne || 'faite')}${acc}`;
+    };
+    const accCls = (k) => {
+      const s = stats.get(k);
+      if (!s || s.done < 3) return '';
+      const a = s.ok / s.done;
+      return a >= 0.75 ? ' good' : a < 0.5 ? ' weak' : ' mid';
+    };
+    const rowHtml = (r) => {
+      const empty = !keyCounts.has(r.key);
+      return `<div class="lf-row${r.group ? ' lf-group' : ''}${r.parent ? ' lf-child' : ''}${empty ? ' empty' : ''}" data-key="${escapeHtml(r.key)}"${r.parent ? ` data-parent="${r.parent}"` : ''} data-search="${escapeHtml([r.label, ...(r.group ? [] : rawTopics.get(r.key) || [])].join(' | '))}">
+        <span class="lf-check" aria-hidden="true"></span>
+        <span class="label">${escapeHtml(r.label)}</span>
+        <span class="right${accCls(r.key)}">${statTxt(r.key)}</span>
+      </div>`;
+    };
+    const overlay = makeOverlay((panel) => {
+      panel.classList.add('lf-panel');
+      panel.innerHTML = `
+        <h3>🏷 Filtrer par cours${lessonInfo ? ` — <span class="lf-cur">${escapeHtml(lessonInfo.cur)}</span>` : ''}</h3>
+        <input class="lf-search" type="search" placeholder="Rechercher un cours…" autocomplete="off" spellcheck="false">
+        <div class="lf-list">
+          ${rows.map(rowHtml).join('')}
+          ${others.length ? `<div class="group-title lf-others">${lessonInfo ? 'Autres thèmes (hors curriculum)' : 'Thèmes'}</div>
+            ${others.map(k => rowHtml({ key: k, label: k.slice(2) })).join('')}` : ''}
+        </div>
+        <div class="lf-actions">
+          <span class="lf-summary"></span>
+          <button type="button" class="mini" id="lf-hide-empty" title="Cacher les cours sans question">Masquer vides</button>
+          <button type="button" class="mini" id="lf-clear">Tout effacer</button>
+          <button type="button" class="primary" id="lf-apply">Appliquer</button>
+        </div>
+        <div class="esc-hint lf-keys">Tapez pour chercher · <kbd>↑</kbd><kbd>↓</kbd> naviguer · <kbd>Espace</kbd> cocher · <kbd>Entrée</kbd> appliquer · <kbd>Esc</kbd> fermer</div>
+      `;
+    });
+    const panel = overlay.querySelector('.panel');
+    const search = panel.querySelector('.lf-search');
+    const allRows = [...panel.querySelectorAll('.lf-row')];
+    let cursor = -1;
+    const visibleRows = () => allRows.filter(r => !r.hidden && !r.classList.contains('empty'));
+    const refresh = () => {
+      allRows.forEach(r => {
+        const on = draft.has(r.dataset.key);
+        const viaParent = !on && r.dataset.parent && draft.has(r.dataset.parent);
+        r.classList.toggle('on', on);
+        r.classList.toggle('via', !!viaParent);
+        r.setAttribute('aria-checked', String(on || !!viaParent));
+      });
+      let n = 0;
+      if (draft.size) entries.forEach(e => { if (e.keys.some(k => draft.has(k))) n++; });
+      panel.querySelector('.lf-summary').textContent = draft.size
+        ? `${n} ${one}(s) · ${draft.size} sélection(s)`
+        : `Aucun filtre · ${entries.length} ${many}`;
+    };
+    const setCursor = (i) => {
+      const vis = visibleRows();
+      allRows.forEach(r => r.classList.remove('focused'));
+      if (!vis.length) { cursor = -1; return; }
+      cursor = Math.max(0, Math.min(vis.length - 1, i));
+      vis[cursor].classList.add('focused');
+      vis[cursor].scrollIntoView({ block: 'nearest' });
+    };
+    const toggleRow = (r) => {
+      if (!r || r.classList.contains('empty')) return;
+      const k = r.dataset.key;
+      if (draft.has(k)) draft.delete(k); else draft.add(k);
+      refresh();
+    };
+    const apply = () => { closeOverlays(); opts.onApply([...draft]); };
+    allRows.forEach(r => {
+      r.setAttribute('role', 'checkbox');
+      r.addEventListener('click', () => toggleRow(r));
+    });
+    search.addEventListener('input', () => {
+      const q = norm(search.value);
+      const shown = new Set();
+      allRows.forEach(r => {
+        const hit = !q || norm(r.dataset.search).includes(q);
+        r.hidden = !hit;
+        r.classList.remove('ctx');
+        if (hit && r.dataset.parent) shown.add(r.dataset.parent);
+      });
+      // Keep a sub-module header visible when one of its lessons matches.
+      allRows.forEach(r => {
+        if (r.hidden && r.classList.contains('lf-group') && shown.has(r.dataset.key)) { r.hidden = false; r.classList.add('ctx'); }
+      });
+      const othersHead = panel.querySelector('.lf-others');
+      if (othersHead) othersHead.hidden = !allRows.some(r => !r.hidden && r.dataset.key.startsWith('t:'));
+      // Cursor on the first real match, not a header shown only for context.
+      setCursor(Math.max(0, visibleRows().findIndex(r => !r.classList.contains('ctx'))));
+    });
+    let hideEmpty = !!LS.get('lessonFilter.hideEmpty', false);
+    const applyHideEmpty = () => {
+      panel.classList.toggle('hide-empty', hideEmpty);
+      panel.querySelector('#lf-hide-empty').textContent = hideEmpty ? 'Afficher vides' : 'Masquer vides';
+    };
+    panel.querySelector('#lf-hide-empty').addEventListener('click', () => {
+      hideEmpty = !hideEmpty; LS.set('lessonFilter.hideEmpty', hideEmpty); applyHideEmpty();
+    });
+    applyHideEmpty();
+    panel.querySelector('#lf-clear').addEventListener('click', () => { draft.clear(); refresh(); });
+    panel.querySelector('#lf-apply').addEventListener('click', apply);
+    overlay._qeOwnsTyping = true;
+    overlay._qeKeyHandler = (e) => {
+      const k = e.key;
+      const inSearch = e.target === search;
+      if (k === 'ArrowDown') { setCursor(cursor + 1); return true; }
+      if (k === 'ArrowUp')   { setCursor(cursor - 1); return true; }
+      if (k === 'Enter') {
+        // Ctrl/⌘+Enter or Enter on an untouched search applies; Enter on a
+        // focused row while searching toggles it first (quick pick).
+        if (inSearch && search.value && cursor >= 0 && !e.ctrlKey && !e.metaKey) {
+          const r = visibleRows()[cursor];
+          if (r && !draft.has(r.dataset.key)) toggleRow(r);
+        }
+        apply(); return true;
+      }
+      if (k === ' ' && (!inSearch || cursor >= 0 && !search.value)) { toggleRow(visibleRows()[cursor]); return true; }
+      // Typing anywhere goes to the search box.
+      if (!inSearch && k.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        search.focus(); search.value += k; search.dispatchEvent(new Event('input')); return true;
+      }
+      return false;
+    };
+    refresh();
+    // Start the cursor on the first selected row (or the first row).
+    const vis = visibleRows();
+    const firstOn = vis.findIndex(r => draft.has(r.dataset.key));
+    setCursor(firstOn >= 0 ? firstOn : 0);
+    // Don't pop the on-screen keyboard on touch devices.
+    if (!window.matchMedia || !window.matchMedia('(pointer: coarse)').matches) setTimeout(() => search.focus(), 0);
+    // Accent/case-insensitive search ("hepatite" finds "Hépatites").
+    function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  }
+
+  // Filter keys of one question: its per-question classification, else its topic.
+  function lessonKeysFor(info, key, topic) {
+    const t = (topic || '').trim();
+    const targets = info && ((info.qs && info.qs[key]) || (t && info.topics[t]));
+    if (!targets || !targets.length) return ['t:' + (t || '(sans thème)')];
+    const ks = new Set();
+    targets.forEach(x => {
+      if (x >= 0) { ks.add('l' + x); ks.add('g' + info.lessonGroup[x]); }
+      else ks.add('g' + (-x - 1));
+    });
+    return [...ks];
+  }
+
   function bootCondensed() {
     const params = new URLSearchParams(location.search);
     const slug = params.get('m');
@@ -5033,6 +5064,60 @@
     const sessChips = (labels, cls = '') => labels.map(l => `<span class="cd-sess ${cls}${/\b20\d\d\b/.test(l) ? '' : ' rec'}" title="${escapeHtml(l)}${/\b20\d\d\b/.test(l) ? '' : ' — recueil, non compté dans ×N'}">${escapeHtml(code(l))}</span>`).join('');
     const badge = (it) => `<span class="cd-freq t${cdTier(it.n)}" title="Posée dans ${it.n} session${it.n > 1 ? 's' : ''}">×${it.n}</span>`;
 
+    // ----- cours / sous-module filter (C) -----
+    // An item belongs to every cours of the questions merged into it (all
+    // sessions, every sub-question of a case): per-question classification
+    // first, else the question's topic (it.tp), as in the Training filter.
+    const info = (window.QE_LESSONS || {})[slug] || null;
+    const itemKeys = items.map(it => [...new Set(it.keys.flatMap(k => lessonKeysFor(info, k, (it.tp || {})[k])))]);
+    const known = new Set(itemKeys.flat());
+    const LSF = 'condensed.filter.' + slug;
+    let sel = new Set((LS.get(LSF, []) || []).filter(k => known.has(k)));
+    let view = null;                         // item indexes inside the filter, or null = all
+    const rebuildView = () => {
+      view = sel.size ? items.map((_, i) => i).filter(i => itemKeys[i].some(k => sel.has(k))) : null;
+      if (view && !view.length) view = null;
+    };
+    rebuildView();
+    const order = () => view || items.map((_, i) => i);
+    const isDone = (it) => !!(prog[it.id] && prog[it.id].c);
+    const firstOpen = () => { const o = order(); const j = o.find(i => !isDone(items[i])); return j != null ? j : o[0]; };
+    if (view && !view.includes(idx)) idx = firstOpen();
+    const keyLabel = (k) => k.startsWith('t:') ? k.slice(2) : (k[0] === 'g' ? info.groups : info.lessons)[+k.slice(1)];
+    // Cours of the current item, for the header (all of them, not only the first).
+    const itemCours = (i) => itemKeys[i].filter(k => k[0] === 'l').map(keyLabel);
+    function setFilter(keys) {
+      sel = new Set(keys); LS.set(LSF, [...sel]); rebuildView();
+      if (view && !view.includes(idx)) idx = firstOpen();
+      LS.set(LSC, idx); history.replaceState(null, '', '#' + (idx + 1));
+      load(); render();
+      toast(view ? `🏷 Filtre : ${view.length} item(s)` : '🏷 Filtre retiré', 'ok');
+    }
+    function openFilter() {
+      openLessonPicker({
+        info, selected: [...sel], onApply: setFilter, unit: ['item', 'items'], abbr: 'it', doneOne: 'fait', doneMany: 'faits',
+        entries: items.map((it, i) => {
+          const r = prog[it.id];
+          const done = !!(r && r.c && r.v && r.v !== 'unknown');
+          return { keys: itemKeys[i], done, ok: done && r.v === 'ok', topics: Object.values(it.tp || {}) };
+        }),
+      });
+    }
+    function filterBarHtml() {
+      if (!view) return '';
+      const pos = view.indexOf(idx);
+      const done = view.filter(i => isDone(items[i])).length;
+      const names = [...sel].map(keyLabel);
+      const shown = names.slice(0, 3).map(n => `<span class="lf-tag">${escapeHtml(n)}</span>`).join('');
+      const more = names.length > 3 ? `<span class="lf-tag more">+${names.length - 3}</span>` : '';
+      return `<div class="lf-bar" title="${escapeHtml(names.join(' · '))}">
+        <span class="lf-bar-pos">🏷 ${pos >= 0 ? pos + 1 : '–'} / ${view.length} · ${done} fait${done > 1 ? 's' : ''}</span>
+        <span class="lf-bar-tags">${shown}${more}</span>
+        <button type="button" class="mini lf-bar-edit" title="Modifier le filtre (C)">Modifier</button>
+        <button type="button" class="mini lf-bar-clear" title="Retirer le filtre (Shift+C)">✕</button>
+      </div>`;
+    }
+
     function load() {
       const it = items[idx], rec = prog[it.id];
       checked = !!(rec && rec.c);
@@ -5089,22 +5174,26 @@
 
     function navHtml() {
       let html = '', cur = -1;
-      items.forEach((it, i) => {
+      const o = order();
+      o.forEach(i => {
+        const it = items[i];
         const t = cdTier(it.n);
-        if (t !== cur) { if (cur !== -1) html += '</div></div>'; cur = t; html += `<div class="exam-group"><div class="exam-name"><span class="name">${CD_TIERS[t]}</span><span class="stats">${items.filter(x => cdTier(x.n) === t).length}</span></div><div class="q-list">`; }
+        if (t !== cur) { if (cur !== -1) html += '</div></div>'; cur = t; html += `<div class="exam-group"><div class="exam-name"><span class="name">${CD_TIERS[t]}</span><span class="stats">${o.filter(j => cdTier(items[j].n) === t).length}</span></div><div class="q-list">`; }
         const r = prog[it.id];
         let cls = 'q-chip';
         if (r && r.c) cls += r.v === 'ok' ? ' correct' : r.v === 'partial' ? ' partial' : r.v === 'bad' ? ' wrong' : ' picked';
         if (i === idx) cls += ' current';
         html += `<button class="${cls}" data-go="${i}" title="${escapeHtml(it.kind === 'case' ? 'Cas clinique' : (it.stem || '').slice(0, 80))} · ×${it.n}">${i + 1}${it.kind === 'case' ? '·c' : ''}</button>`;
       });
-      return html + '</div></div>';
+      return html + (cur !== -1 ? '</div></div>' : '');
     }
 
     function render() {
       const it = items[idx];
-      const doneN = items.filter(x => prog[x.id] && prog[x.id].c).length;
-      const okN = items.filter(x => prog[x.id] && prog[x.id].c && prog[x.id].v === 'ok').length;
+      const scope = order().map(i => items[i]);
+      const doneN = scope.filter(isDone).length;
+      const okN = scope.filter(x => isDone(x) && prog[x.id].v === 'ok').length;
+      const cours = itemCours(idx);
       let body;
       if (it.kind === 'case') {
         body = `<div class="cd-case-tag">🩺 Cas clinique — gardé tel quel</div>` + it.qs.map((q, i) => `
@@ -5132,9 +5221,10 @@
           ${sideHidden ? '' : `<aside class="sidebar"><h3>${escapeHtml(D.name)} · condensé</h3>${navHtml()}</aside>`}
           <div class="qpane">
             <div class="qhead">
-              <div class="qmeta">Item <b>${idx + 1}</b> / ${items.length} · ${doneN} faits · ${okN}✓</div>
-              ${it.cours ? `<div class="qtopic">${escapeHtml(it.cours)}</div>` : ''}
+              <div class="qmeta">Item <b>${idx + 1}</b> / ${items.length} · ${doneN}${view ? ` / ${view.length}` : ''} faits · ${okN}✓</div>
+              ${cours.length ? `<div class="qtopic" title="${escapeHtml(cours.join(' · '))}">${escapeHtml(cours[0])}${cours.length > 1 ? ` <span class="lf-tag more">+${cours.length - 1}</span>` : ''}</div>` : it.cours ? `<div class="qtopic">${escapeHtml(it.cours)}</div>` : ''}
             </div>
+            ${filterBarHtml()}
             <div class="cd-years">${badge(it)}${sessChips(it.sessions)}</div>
             ${body}
             ${feedback}
@@ -5148,9 +5238,10 @@
                 <button id="cd-reset" title="Effacer la réponse (R)">Effacer</button>
                 <button id="cd-side" title="Navigation (H)">${sideHidden ? '☰ Afficher' : '☰ Masquer'}</button>
                 <button id="cd-todo" title="Prochain item pas encore fait (U)">⏭ Non fait</button>
+                ${info || known.size > 1 ? `<button id="cd-filter" class="${view ? 'active' : ''}" title="Filtrer par sous-module ou cours (C)">🏷 ${view ? 'Filtre' : 'Cours'}</button>` : ''}
                 ${focusBtnHtmlCd()}
               </div>
-              <div class="progress" title="${doneN}/${items.length}"><span style="width:${items.length ? doneN / items.length * 100 : 0}%"></span></div>
+              <div class="progress" title="${doneN}/${scope.length}"><span style="width:${scope.length ? doneN / scope.length * 100 : 0}%"></span></div>
             </div>
           </div>
         </div>`;
@@ -5163,6 +5254,13 @@
       return `<button id="cd-focus" class="${on ? 'active' : ''}" title="Focus (Z)">🎯 ${on ? 'Quitter focus' : 'Focus'}</button>`;
     }
 
+    // Previous / next item inside the filter (or the whole set).
+    function step(dir) {
+      const o = order(), p = o.indexOf(idx);
+      if (p >= 0) return o[Math.min(Math.max(0, p + dir), o.length - 1)];
+      const j = dir > 0 ? o.find(i => i > idx) : [...o].reverse().find(i => i < idx);
+      return j != null ? j : idx;
+    }
     function go(i) {
       idx = Math.min(Math.max(0, i), items.length - 1);
       LS.set(LSC, idx);
@@ -5178,7 +5276,7 @@
       save(); render();
     }
     function check() {
-      if (checked) { go(idx + 1); return; }
+      if (checked) { go(step(1)); return; }
       checked = true; save(); bumpActivity(); render();
     }
     function bumpActivity() {
@@ -5186,15 +5284,19 @@
     }
     function reset() { delete prog[items[idx].id]; LS.set(LSK, prog); load(); render(); }
     function nextTodo() {
-      for (let k = 1; k <= items.length; k++) { const j = (idx + k) % items.length; if (!(prog[items[j].id] && prog[items[j].id].c)) { go(j); return; } }
-      toast('Tout est fait 🎉', 'ok');
+      const o = order(), p = Math.max(0, o.indexOf(idx));
+      for (let k = 1; k <= o.length; k++) { const j = o[(p + k) % o.length]; if (!isDone(items[j])) { go(j); return; } }
+      toast(view ? 'Tout est fait dans ce filtre 🎉' : 'Tout est fait 🎉', 'ok');
     }
 
     function wire() {
       root.querySelectorAll('.opt').forEach(el => el.addEventListener('click', () => toggle(+el.dataset.sub, +el.dataset.i)));
       root.querySelectorAll('[data-go]').forEach(el => el.addEventListener('click', () => go(+el.dataset.go)));
-      root.querySelector('#cd-prev').onclick = () => go(idx - 1);
-      root.querySelector('#cd-next').onclick = () => go(idx + 1);
+      root.querySelector('#cd-prev').onclick = () => go(step(-1));
+      root.querySelector('#cd-next').onclick = () => go(step(1));
+      const fb = root.querySelector('#cd-filter'); if (fb) fb.onclick = openFilter;
+      const fe = root.querySelector('.lf-bar-edit'); if (fe) fe.onclick = openFilter;
+      const fc = root.querySelector('.lf-bar-clear'); if (fc) fc.onclick = () => setFilter([]);
       root.querySelector('#cd-check').onclick = check;
       root.querySelector('#cd-reset').onclick = reset;
       root.querySelector('#cd-todo').onclick = nextTodo;
@@ -5214,8 +5316,10 @@
         if (it.kind === 'case') { if (+k - 1 < it.qs[activeSub].props.length) toggle(activeSub, +k - 1); }
         else if (+k - 1 < it.props.length) toggle(-1, +k - 1);
       } else if (k === ' ' || k === 'Enter') { e.preventDefault(); check(); }
-      else if (k === 'ArrowRight' || k === 'j' || k === 'J') { e.preventDefault(); go(idx + 1); }
-      else if (k === 'ArrowLeft' || k === 'k' || k === 'K') { e.preventDefault(); go(idx - 1); }
+      else if (k === 'ArrowRight' || k === 'j' || k === 'J') { e.preventDefault(); go(step(1)); }
+      else if (k === 'ArrowLeft' || k === 'k' || k === 'K') { e.preventDefault(); go(step(-1)); }
+      else if (k === 'c') { e.preventDefault(); openFilter(); }
+      else if (k === 'C') { e.preventDefault(); if (view) setFilter([]); }
       else if ((k === 'ArrowDown' || k === 'ArrowUp') && items[idx].kind === 'case' && !checked) {
         e.preventDefault();
         activeSub = Math.min(Math.max(0, activeSub + (k === 'ArrowDown' ? 1 : -1)), items[idx].qs.length - 1);
@@ -5227,7 +5331,7 @@
     });
 
     load(); render();
-    return { hwNav: (dir) => { if (dir > 0) check(); else go(idx - 1); }, render, startTimer() {}, stopTimer() {} };
+    return { hwNav: (dir) => { if (dir > 0) check(); else go(step(-1)); }, render, lessonFilter: openFilter, startTimer() {}, stopTimer() {} };
   }
 
   // =====================================================================

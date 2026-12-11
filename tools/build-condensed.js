@@ -50,6 +50,14 @@ function buildModule(mod) {
   const byKey = new Map(parsed.questions.map(q => [qKey(q), q]));
   const cls = loadClassification(mod.slug) || { q: {} };
   const coursOf = (k) => ((cls.q[k] || {}).c || [''])[0];
+  // Topic of each question the per-question classification doesn't cover: the
+  // Condensé cours filter falls back to it (window.QE_LESSONS[slug].topics),
+  // like the Training filter does.
+  const topicsOf = (keys) => {
+    const tp = {};
+    for (const k of keys) if (!((cls.q[k] || {}).c || []).length) tp[k] = clean((byKey.get(k) || {}).topic);
+    return Object.keys(tp).length ? { tp } : {};
+  };
   const need = (k) => { const q = byKey.get(k); if (!q) throw new Error(`${mod.slug}: unknown key in decision file: ${k}`); return q; };
 
   const used = new Set();
@@ -101,7 +109,7 @@ function buildModule(mod) {
     const k0 = qKey(stemQ);
     return {
       id: k0, kind: 'q', n: countN(sessions), sessions, cours: coursOf(k0),
-      keys: qs.map(qKey), stem: clean(stemQ.text), props: out,
+      keys: qs.map(qKey), ...topicsOf(qs.map(qKey)), stem: clean(stemQ.text), props: out,
       ...(stemPool !== qs && qs.some(q => inv.has(qKey(q))) ? { inv: qs.filter(q => inv.has(qKey(q))).map(qKey) } : {}),
       keyed: out.some(p => p.ok !== null),
     };
@@ -127,7 +135,7 @@ function buildModule(mod) {
     const sessions = [...new Set([...show, ...rep].map(q => q.exam))].sort(byRecent);
     items.push({
       id: qKey(show[0]), kind: 'case', n: countN(sessions), sessions, cours: coursOf(qKey(show[0])),
-      keys: [...show, ...rep].map(qKey),
+      keys: [...show, ...rep].map(qKey), ...topicsOf([...show, ...rep].map(qKey)),
       qs: subs.map(({ q, also }) => {
         const opts = q.options.map(o => ({ t: clean(o.text), ok: keyed(q) ? q.correct.includes(o.letter) : null }));
         // Where another session's key for the same sub-question differs, say so.
