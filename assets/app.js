@@ -2988,12 +2988,11 @@
             ${annulBannerHtml(q)}
             <div class="qtext">${escapeHtml(q.text)}</div>
             <div class="options">${optionsHtml}</div>
-            ${feedback}
             <div class="controls">
               <div class="ctl-nav">
                 <button id="btn-prev" title="Prev (← / P / K)">‹ Prev</button>
                 <button id="btn-check" class="primary" title="${checked ? 'Next (Space / Enter)' : 'Check (Space / Enter)'}">${checked ? 'Next ›' : 'Check'}</button>
-                <button id="btn-next" title="Next (→ / N / J)">Next ›</button>
+                <button id="btn-next" class="${checked ? 'is-dup' : ''}" title="Next (→ / N / J)"${checked ? ' aria-hidden="true" tabindex="-1"' : ''}>Next ›</button>
               </div>
               <div class="ctl-more">
                 <button id="btn-reset" title="Reset (R)">Reset</button>
@@ -3006,6 +3005,7 @@
               </div>
               <div class="progress" title="${answeredCount}/${total}"><span style="width:${pct}%"></span></div>
             </div>
+            ${feedback}
           </div>
         </div>
       `;
@@ -5326,12 +5326,11 @@
             ${filterBarHtml()}
             <div class="cd-years">${badge(it)}${sessChips(it.sessions)}</div>
             ${body}
-            ${feedback}
             <div class="controls">
               <div class="ctl-nav">
                 <button id="cd-prev" title="Précédent (←)">‹ Préc.</button>
                 <button id="cd-check" class="primary" title="Espace / Entrée">${checked ? 'Suivant ›' : 'Corriger'}</button>
-                <button id="cd-next" title="Suivant (→)">Suiv. ›</button>
+                <button id="cd-next" class="${checked ? 'is-dup' : ''}" title="Suivant (→)"${checked ? ' aria-hidden="true" tabindex="-1"' : ''}>Suiv. ›</button>
               </div>
               <div class="ctl-more">
                 <button id="cd-reset" title="Effacer la réponse (R)">Effacer</button>
@@ -5342,6 +5341,7 @@
               </div>
               <div class="progress" title="${doneN}/${scope.length}"><span style="width:${scope.length ? doneN / scope.length * 100 : 0}%"></span></div>
             </div>
+            ${feedback}
           </div>
         </div>`;
       wire();
