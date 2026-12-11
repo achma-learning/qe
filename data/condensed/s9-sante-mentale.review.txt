@@ -1,0 +1,120 @@
+# Review log — s9-sante-mentale (G ids from the condense-prep worksheet)
+# --- recurring case templates (one shown, the other sessions counted as repeats) ---
+# agitation aux urgences -> bilan -> trouble bipolaire -> CAT
+case: Normal 2026#7, Normal 2026#8, Normal 2026#9, Normal 2026#10 | Février 2025#1, Février 2025#2, Février 2025#3, Février 2025#4, Mai 2022#1, Mai 2022#2, Mai 2022#3, Mai 2022#4, Mai 2021#1, Mai 2021#2, Mai 2021#3, Mai 2021#4, Juillet 2020#1, Juillet 2020#2, Juillet 2020#3, Juillet 2020#4, Janvier 2019#10, Janvier 2019#11, Janvier 2019#12, Janvier 2019#13
+case: Janvier 2018#9, Janvier 2018#10, Janvier 2018#11 | Juin 2017#15, Juin 2017#16, Juin 2017#17
+# dépression délirante -> CAT -> surveillance -> virage maniaque
+case: 2025 Rattrapage#1, 2025 Rattrapage#2, 2025 Rattrapage#3, 2025 Rattrapage#4, 2025 Rattrapage#5 | Exceptionnelle Octobre 2024#1, Exceptionnelle Octobre 2024#2, Exceptionnelle Octobre 2024#3, Exceptionnelle Octobre 2024#4, Exceptionnelle Octobre 2024#5, Juin 2023#1, Juin 2023#2, Juin 2023#3, Juin 2023#4, Juin 2023#5, Janvier 2024#1, Janvier 2024#2, Janvier 2024#3, Exceptionnelle Novembre 2024#1, Exceptionnelle Novembre 2024#2, Exceptionnelle Novembre 2024#3, Rattrapage Septembre 2024#1, Rattrapage Septembre 2024#2, Rattrapage Septembre 2024#3, Septembre 2020#1, Septembre 2020#2, Septembre 2020#3, Janvier 2023#1, Janvier 2023#2, Juin 2021#1, Juin 2021#2, Juin 2021#3
+case: Janvier 2023#3, Janvier 2023#4
+# épisode dépressif majeur -> ATCD à rechercher -> traitement
+case: Janvier 2019#1, Janvier 2019#2, Janvier 2019#3, Janvier 2019#4 | Janvier 2018#1, Janvier 2018#2, Janvier 2018#3, Janvier 2018#4, Janvier 2017#1, Janvier 2017#2, Janvier 2017#3, Janvier 2017#4
+case: Mai 2021#5, Mai 2021#6, Mai 2021#7
+case: Juillet 2022#1, Juillet 2022#2, Juillet 2022#3, Juillet 2022#4
+case: Juillet 2020#5, Juillet 2020#6, Juillet 2020#7
+# post-partum
+case: Exceptionnelle Octobre 2024#20, Exceptionnelle Octobre 2024#21, Exceptionnelle Octobre 2024#22 | Juillet 2022#20, Juillet 2022#21, Juillet 2022#22, Janvier 2024#20, Janvier 2024#21, Janvier 2024#22
+# ATD prescription (Mr B.D.)
+case: Exceptionnelle Octobre 2024#43, Exceptionnelle Octobre 2024#44, Exceptionnelle Octobre 2024#45, Exceptionnelle Octobre 2024#46, Exceptionnelle Octobre 2024#47, Exceptionnelle Octobre 2024#48, Exceptionnelle Octobre 2024#49, Exceptionnelle Octobre 2024#50 | Janvier 2023#43, Janvier 2023#44, Janvier 2023#45, Janvier 2023#46, Janvier 2023#47, Janvier 2023#48, Janvier 2023#49, Janvier 2023#50, Normal 2026#43, Normal 2026#44, Normal 2026#45, Normal 2026#46, Janvier 2024#45, Janvier 2024#46, Janvier 2024#47
+case: Juin 2023#47, Juin 2023#48, Juin 2023#49, Juin 2023#50 | Juin 2021#38, Juin 2021#39, Juin 2021#40, Juin 2021#41
+# insomnie -> Zolpidem
+case: Juin 2023#43, Juin 2023#44, Juin 2023#45, Juin 2023#46 | Rattrapage Septembre 2024#43, Rattrapage Septembre 2024#44, Rattrapage Septembre 2024#45, Rattrapage Septembre 2024#46, Mai 2021#38, Mai 2021#39, Mai 2021#40, Mai 2021#41, 2025 Rattrapage#48, 2025 Rattrapage#49, Janvier 2024#43, Janvier 2024#44, Normal 2026#47, Normal 2026#48, Normal 2026#49, Normal 2026#50
+# attaque de panique aux urgences
+case: Janvier 2019#45, Janvier 2019#46, Janvier 2019#47, Janvier 2019#48 | Janvier 2018#24, Janvier 2018#25, Janvier 2018#26, Janvier 2018#27
+case: Février 2025#40, Février 2025#41 | Juillet 2020#42, Juillet 2020#43
+# --- single-paper cases ---
+case: Janvier 2018#13, Janvier 2018#14, Janvier 2018#15
+case: Janvier 2018#33, Janvier 2018#34, Janvier 2018#35, Janvier 2018#36
+case: Février 2025#22, Février 2025#23, Février 2025#24
+case: Septembre 2020#34, Septembre 2020#35, Septembre 2020#36
+case: Janvier 2024#34, Janvier 2024#35, Janvier 2024#36, Janvier 2024#37, Janvier 2024#38, Janvier 2024#39, Janvier 2024#40, Janvier 2024#41, Janvier 2024#42
+case: Exceptionnelle Novembre 2024#38, Exceptionnelle Novembre 2024#39
+case: Exceptionnelle Novembre 2024#40, Exceptionnelle Novembre 2024#41
+case: Juillet 2022#33, Juillet 2022#34, Juillet 2022#35
+case: Juillet 2022#36, Juillet 2022#37, Juillet 2022#38, Juillet 2022#39
+case: Mai 2021#30, Mai 2021#31, Mai 2021#32
+case: Mai 2021#48, Mai 2021#49, Mai 2021#50
+case: Janvier 2023#20, Janvier 2023#21, Janvier 2023#22
+case: Janvier 2023#33, Janvier 2023#34, Janvier 2023#35
+case: Janvier 2023#37, Janvier 2023#38, Janvier 2023#39
+case: Mai 2022#20, Mai 2022#21, Mai 2022#22, Mai 2022#23
+case: Mai 2022#33, Mai 2022#34, Mai 2022#35
+case: Juin 2021#32, Juin 2021#33, Juin 2021#34
+case: Janvier 2017#41, Janvier 2017#42, Janvier 2017#43
+# --- question groups ---
+join G1 G4
+join G2 G3
+join G6 G8
+join G18 G25
+join G19 G21
+join G30 G32 G34
+join G42 G43
+join G33 G38
+join G47 G54
+join G51 G52
+join G49 G55
+join G57 G58
+join G56 Janvier 2017#50
+join G63 G70
+split G66: 2025 Rattrapage#11
+split G99: Juillet 2022#46
+split G99: Mai 2021#44
+split G75: Janvier 2018#5
+split G76: Juin 2017#8, Janvier 2017#9
+join G95 Juin 2017#8 Janvier 2017#9
+join G79 G97
+invert: Janvier 2018#8
+split G100: Février 2025#47
+join G111 G113
+invert: Janvier 2019#18, Janvier 2018#16
+split G117: Janvier 2017#10
+split G118: Janvier 2018#17
+join G134 G141 G142
+join G137 G138
+invert: Mai 2021#42
+join G158 G167
+join G180 G188
+case: Normal 2026#19, Normal 2026#20
+join G192 G194 G197
+join G199 G202 G204
+join G196 G200
+join G210 G238
+join G211 G215 G240
+join G218 G222
+join G223 G237 G241
+join G242 G246
+join G243 G250
+join G253 G254
+join G256 G262
+join G258 G259
+invert: Janvier 2018#19
+join G269 Juin 2017#46
+join G271 G272
+join G278 G279 G281 G286 G287 G290 G291
+join G277 G280 G282 G288 G292
+join G293 G315 G318 G319
+invert: Juillet 2020#46
+join G294 G297 G317
+join G322 G326
+join G323 G325
+join G324 G327
+join G335 G339
+join G332 G336
+join G340 G341 G345 G350 G352 G355 G356 G359 G360 G362
+invert: Juillet 2020#49
+join G344 G357
+split G343: Juin 2023#38
+join G358 Juin 2023#38
+case: Normal 2026#29, Normal 2026#30, Normal 2026#31, Normal 2026#32
+join G363 G364 G376 G377 G379 G380 G381 G398
+join G382 G394
+join G365 G370
+join G366 G369 G372 G378 G383 G384
+split G401: Février 2025#27
+join G414 Février 2025#27
+join G401 G409 G413
+join G415 G418 G430
+join G416 G434
+invert: Juillet 2020#48
+join G420 G421
+join G429 G435
+invert: Juillet 2020#45

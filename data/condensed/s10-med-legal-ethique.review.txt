@@ -1,0 +1,88 @@
+# Review log — s10-med-legal-ethique (G ids from the condense-prep worksheet)
+# Juin 2024 ≡ Juillet 2024 (50/50 identical): both still counted as sessions
+case: Juin 2024#12, Juin 2024#13, Juin 2024#14, Juin 2024#15 | Juillet 2024#12, Juillet 2024#13, Juillet 2024#14, Juillet 2024#15
+case: Mai 2020#28, Mai 2020#29, Mai 2020#30
+case: Mai 2019#7, Mai 2019#8, Mai 2019#9
+case: Mai 2016#4, Mai 2016#5, Mai 2016#6
+case: Mai 2021#5, Mai 2021#6, Mai 2021#7 | Mai 2017#7, Mai 2017#8, Mai 2017#9, Mai 2017#10
+case: Novembre 2024#43, Novembre 2024#44, Novembre 2024#45, Novembre 2024#46 | Juin 2024#4, Juin 2024#5, Juin 2024#6, Juin 2024#7, Juillet 2024#4, Juillet 2024#5, Juillet 2024#6, Juillet 2024#7
+case: Normal 2025#37, Normal 2025#38, Normal 2025#39
+case: Normal 2025#43, Normal 2025#44
+case: Novembre 2024#47, Novembre 2024#48 | Mai 2022#6, Mai 2022#7
+case: Novembre 2024#49, Novembre 2024#50 | Mai 2022#9, Mai 2022#10
+case: Mai 2023#8, Mai 2023#9
+case: Mai 2022#11, Mai 2022#12
+case: Mai 2021#13, Mai 2021#14
+case: Mai 2020#22, Mai 2020#23
+case: Mai 2019#10, Mai 2019#11
+case: Mai 2018#17, Mai 2018#18
+case: Mai 2016#13, Mai 2016#14, Mai 2016#15
+case: Mai 2022#2, Mai 2022#3, Mai 2022#4, Mai 2022#5
+case: Mai 2017#5, Mai 2017#6
+# --- question groups ---
+join G3 G8 G9
+join G12 G14 G17 G21
+join G13 G15 G18 G19 G20 G22
+split G23: Mai 2021#49
+join G29 G30
+invert: Mai 2020#21
+invert: Rattrapage 2025#37, Mai 2020#20
+split G49: Mai 2018#8
+case: Rattrapage 2025#39, Rattrapage 2025#40, Rattrapage 2025#41
+case: Mai 2023#4, Mai 2023#5, Mai 2023#6
+# éthique: déontologique = kantienne; conséquentialiste is the opposite school
+split G70: Mai 2023#41
+join G70 G73
+join G72 G75
+join G71 G78
+join G79 G80
+join G81 G85
+join G91 G92
+join G121 G129
+join G137 G141
+# responsabilités
+split G148: Mai 2018#25
+split G150: Mai 2018#22
+# risques professionnels: regroup by category (organisation / environnement / sécurité)
+join G163 Normal 2025#35 Mai 2020#5
+join G171 Mai 2021#16 Mai 2020#4 Juillet 2024#29 Juin 2024#29 Rattrapage 2025#34
+join G166 Mai 2023#17 Mai 2022#21
+split G167: Novembre 2024#31
+join G173 G174 G176 G179
+join G172 G175 G177 G178
+join G180 G182
+join G183 G184
+join G186 G187
+invert: Mai 2020#13
+join G197 G203
+join G217 G221
+join G208 G219
+invert: Mai 2019#6
+join G222 G225
+join G227 G228
+# recherche: same options, different principle asked
+split G229: Normal 2025#11
+split G229: Novembre 2024#13, Mai 2021#46
+split G230: Normal 2025#15, Novembre 2024#11, Mai 2021#45
+case: Juin 2024#44, Juin 2024#45 | Juillet 2024#44, Juillet 2024#45, Mai 2023#36, Mai 2023#37, Rattrapage 2025#16
+join G247 G249
+join G234 G240 G241
+join G245 G258
+split G253: Mai 2020#39
+join G263 G264
+join G272 G275 G278 G281
+join G270 G276 G279
+join G284 G287
+split G290: Mai 2020#50
+# maladie à caractère professionnel ≠ maladie professionnelle indemnisable
+join G302 Mai 2021#18
+join G297 G301 G305
+join G299 G303
+join G307 G309
+join G330 G331
+# santé publique: déontologique → justice distributive; conséquentialiste → utilité
+split G333: Normal 2025#17, Mai 2021#43, Juillet 2024#48, Juin 2024#48
+join G335 G336 G337
+join G341 G343
+join G344 G346 G347
+join G345 G350

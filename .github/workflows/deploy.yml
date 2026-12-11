@@ -63,6 +63,9 @@ jobs:
           node tools/build-analysis.js
           node tools/build-curriculum.js
           node tools/build-lessons.js
+          # Condensé sets (data/condensed/<slug>.json → data/<slug>.condensed.js). A question
+          # renamed in a .txt makes its decision file stale: warn, keep the committed bake.
+          node tools/build-condensed.js || echo "::warning::build-condensed failed — a data/condensed/*.json points to a question that no longer exists. Re-run tools/condense-prep.js / condense-apply.js."
 
       # Keep the committed generated files in sync too (for the offline ZIP / git).
       # Best-effort: if it can't push, the live deploy below still happens.
@@ -85,7 +88,7 @@ jobs:
         if: github.event_name != 'pull_request'
         run: |
           mkdir -p _site
-          cp index.html report.html high-yield.html curriculum.html playlist-fmpm.html data.html planner.html validation.html manifest.webmanifest sw.js icon.svg .nojekyll _site/
+          cp index.html report.html high-yield.html condensed.html curriculum.html playlist-fmpm.html data.html planner.html validation.html manifest.webmanifest sw.js icon.svg .nojekyll _site/
           cp -r assets data modules qe-analysis _site/
           # Only the validation PDFs from docs/ (the rest is repo documentation).
           mkdir -p _site/docs && cp -r docs/validation _site/docs/

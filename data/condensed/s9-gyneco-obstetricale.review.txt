@@ -1,0 +1,89 @@
+# Review log — s9-gyneco-obstetricale (G ids from condense-prep worksheet)
+# split Gn: keys…   → take those keys out of Gn as their own group
+# join Gn Gm …      → merge groups
+# case: keys…       → clinical-case block, kept as-is (in order)
+join G2 G5
+split G13: Janvier 2024#13
+join G26 G28
+join G32
+join G34 G39 G42
+split G33: Février 2020#25
+join G33 G36
+split G35: Décembre 2016#48
+join G38 G45
+case: Février 2020#18, Février 2020#19, Février 2020#20
+join G53 G58
+split G54: Janvier 2024#26, Janvier 2023#2, Janvier 2021#22
+join G54 G60
+split G55: Janvier 2022#49
+join G57 G61 G62
+join G63 G68
+join G103 G106
+case: Janvier 2023#15, Janvier 2023#16, Janvier 2023#17, Janvier 2023#18, Janvier 2023#19
+split G119: Janvier 2023#44, Septembre 2020#4, Rattrapage Juin 2017#35, Janvier 2021#37
+split G120: Janvier 2023#48
+join G125 G130 G131 G132
+join G128 G133 G134 G139
+split G129: Janvier 2019#22
+join G146 G150 G153
+join G148 G149 G151
+case: Février 2020#24, Février 2020#25
+join G157 G158 G159 G160
+# join may also list keys: those questions are moved into the joined group
+join G161 G164
+split G162: Janvier 2021#6
+join G163 G165
+split G166: Rattrapage Juin 2017#50
+join G167 G169 G170
+split G174: Janvier 2019#27
+join G180 G182 G186 Janvier 2021#33 Septembre 2020#17
+join G181 G194 Janvier 2019#25 Décembre 2016#33
+join G176 G187
+join G177 G179 G185 G195
+join G184 G188
+join G189 G190 G191
+join G178 G183
+join G199 G205 G206 G207
+join G200 G202 G203
+join G210 G213
+join G229 Février 2025#33
+join G211 G219
+join G216 G220 G233
+# case: shown keys | repeat occurrences (counted for ×N, not shown)
+case: Janvier 2021#17, Janvier 2021#18, Janvier 2021#19, Janvier 2021#20, Janvier 2021#21 | Juin 2023#27, Juin 2023#28
+case: Janvier 2021#44, Janvier 2021#45
+join G236 G237
+case: Janvier 2022#1, Janvier 2022#2
+join G241 G242
+join G248 G250
+join G245 G249
+join G260 G263
+join G261 G265 G266
+case: Février 2020#6, Février 2020#7, Février 2020#8, Février 2020#9, Février 2020#10 | Juin 2023#7, Juin 2023#8, Juin 2023#9, Juin 2023#10, Septembre 2025#21, Septembre 2025#22
+case: Rattrapage Octobre 2024#41, Rattrapage Octobre 2024#42, Rattrapage Octobre 2024#43, Rattrapage Octobre 2024#44 | Juillet 2021#41, Juillet 2021#42, Juillet 2021#43, Juillet 2021#44, Janvier 2019#42
+join G295 G297
+case: Rattrapage Octobre 2024#33, Rattrapage Octobre 2024#34, Rattrapage Octobre 2024#35, Rattrapage Octobre 2024#36 | Juillet 2021#33, Juillet 2021#34, Juillet 2021#35, Juillet 2021#36, Juin 2023#47, Juin 2023#48, Juin 2023#49, Juin 2023#50
+case: Rattrapage Novembre 2024#46, Rattrapage Novembre 2024#47 | Juillet 2024#46, Juillet 2024#47
+case: Rattrapage Novembre 2024#44, Rattrapage Novembre 2024#45 | Juillet 2024#44, Juillet 2024#45
+join G341 G347
+join G342 G344
+join G343 G346 G349 G351
+join G348 G350
+join G352 G354
+join G353 G356
+join G359 G362 G363 G365 G366
+split G368: Décembre 2016#18
+join G376 G378
+join G379 G380
+join G384 G385
+join G386
+join G403 G407
+join G409 G410
+join G411 G417
+join G429 G442
+case: Septembre 2025#23, Septembre 2025#24, Septembre 2025#25, Septembre 2025#26
+case: Rattrapage Octobre 2024#45, Rattrapage Octobre 2024#46, Rattrapage Octobre 2024#47, Rattrapage Octobre 2024#48, Rattrapage Octobre 2024#49 | Juillet 2021#45, Juillet 2021#46, Juillet 2021#47, Juillet 2021#48, Juillet 2021#49, Janvier 2019#46, Janvier 2019#47
+case: Janvier 2022#38, Janvier 2022#39, Janvier 2022#40
+case: Juin 2023#1, Juin 2023#2, Juin 2023#3, Juin 2023#4, Juin 2023#5 | Septembre 2020#38, Septembre 2020#39, Septembre 2020#40, Septembre 2020#41
+case: Septembre 2020#42, Septembre 2020#43
+case: Février 2020#11, Février 2020#12, Février 2020#13

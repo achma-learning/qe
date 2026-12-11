@@ -1,0 +1,133 @@
+# Review log — s9-orl-ophtalmo-maxillo (G ids from the condense-prep worksheet)
+case: Mai 2018#32, Mai 2018#33, Mai 2018#34, Mai 2018#35 | Qe ophtalmologie regrouper 2#64, Qe ophtalmologie regrouper 2#65, Qe ophtalmologie regrouper 2#66, Qe ophtalmologie regrouper 2#67
+case: Qe ophtalmologie regrouper 2#68, Qe ophtalmologie regrouper 2#69, Qe ophtalmologie regrouper 2#70, Qe ophtalmologie regrouper 2#71
+case: Janvier 2024#31, Janvier 2024#32, Janvier 2024#33, Janvier 2024#34
+join G4 G12 G18 G25
+join G19 G20
+join G2 G5 G11
+# nodule thyroïdien: same options, answer depends on the scenario -> one group per scenario
+split G26: Novembre 2024#49, Exceptionnelle Octobre 2024#49, Rattrapage 2024#31
+split G26: Février 2025#49
+split G26: Rattrapage 2025#17
+split G26: Rattrapage 2023#34
+split G26: Janvier 2023#17
+join G29 Janvier 2024#16
+join G33 Rattrapage 2025#15
+join G27 G35 Mai 2017#6
+join G41 G43
+case: Novembre 2024#42, Novembre 2024#43 | Janvier 2023#9, Janvier 2023#10, Normal 2026#11
+case: Mai 2017#17, Mai 2017#18
+split G73: Février 2025#31
+case: Rattrapage 2024#12, Rattrapage 2024#13, Rattrapage 2024#14, Rattrapage 2024#15
+case: Janvier 2023#31, Janvier 2023#32, Janvier 2023#33, Janvier 2023#34, Janvier 2023#35, Janvier 2023#36
+case: Janvier 2020#45, Janvier 2020#46, Janvier 2020#47, Janvier 2020#48, Janvier 2020#49 | Qe ophtalmologie regrouper 2#39, Qe ophtalmologie regrouper 2#40, Qe ophtalmologie regrouper 2#41, Qe ophtalmologie regrouper 2#42, Qe ophtalmologie regrouper 2#43
+case: Février 2025#27, Février 2025#28, Février 2025#29, Février 2025#30
+case: Qe ophtalmologie regrouper 2#53, Qe ophtalmologie regrouper 2#54, Qe ophtalmologie regrouper 2#55, Qe ophtalmologie regrouper 2#56, Qe ophtalmologie regrouper 2#57
+join G80 Février 2025#31
+# fracture site decides the answer
+split G98: Février 2025#8, Janvier 2022#20
+split G98: Rattrapage 2023#41, Juin 2017#36, Mai 2017#38
+split G98: Mai 2018#36
+split G106: Normal 2026#40, Mai 2018#37
+join G105 Normal 2026#38
+join G108 Rattrapage 2023#40
+join G109 G110
+join G113 G117
+join G112 G114
+# same options, three different questions (infectieux / mécaniques / révélation)
+split G118: Normal 2026#48, Février 2025#15
+split G118: Rattrapage 2025#32, Novembre 2024#31, Exceptionnelle Octobre 2024#13, Janvier 2023#47, Janvier 2022#33, Mai 2018#45
+join G124 G146
+join G125 G135 G137 G140 G148 G149 G151
+join G134 G144
+join G127 G131
+join G138 G153
+join G145 G150 G152
+# "cochez la réponse fausse": key inverted before voting
+invert: Novembre 2024#27, Exceptionnelle Octobre 2024#9, Rattrapage 2024#33
+invert: Février 2025#1, Novembre 2024#26, Exceptionnelle Octobre 2024#8, Rattrapage 2024#32
+join G155 G158
+# glaucome: question series without vignette, disease only in the stems -> keep each series whole
+case: Février 2025#21, Février 2025#22, Février 2025#23, Février 2025#24, Février 2025#25, Février 2025#26
+case: Rattrapage 2025#38, Rattrapage 2025#39, Rattrapage 2025#40, Rattrapage 2025#41, Rattrapage 2025#42, Rattrapage 2025#43 | Exceptionnelle Octobre 2024#19, Exceptionnelle Octobre 2024#20, Exceptionnelle Octobre 2024#21, Exceptionnelle Octobre 2024#22, Exceptionnelle Octobre 2024#23, Exceptionnelle Octobre 2024#24
+case: Rattrapage 2023#4, Rattrapage 2023#5, Rattrapage 2023#6, Rattrapage 2023#7
+case: Rattrapage 2023#8, Rattrapage 2023#9, Rattrapage 2023#10, Rattrapage 2023#11, Rattrapage 2023#12
+join G177 Janvier 2024#26
+join G169 G175
+join G170 G176
+join G160 G171
+join G172 G179 G185 G188 G190 G194
+join G173 G187 G191 G192
+join G174 G186 G189 G193
+join G199 G202
+case: Janvier 2021#45, Janvier 2021#46, Janvier 2021#47, Janvier 2021#48 | Qe ophtalmologie regrouper 2#34, Qe ophtalmologie regrouper 2#35, Qe ophtalmologie regrouper 2#36, Qe ophtalmologie regrouper 2#37
+case: Mai 2017#31, Mai 2017#32, Mai 2017#33, Mai 2017#34, Mai 2017#35 | Qe ophtalmologie regrouper 2#44, Qe ophtalmologie regrouper 2#45, Qe ophtalmologie regrouper 2#46, Qe ophtalmologie regrouper 2#47, Qe ophtalmologie regrouper 2#48
+case: Qe ophtalmologie regrouper 2#49, Qe ophtalmologie regrouper 2#50, Qe ophtalmologie regrouper 2#51, Qe ophtalmologie regrouper 2#52 | Juin 2017#32, Juin 2017#33, Juin 2017#34, Juin 2017#35
+case: Rattrapage 2025#44, Rattrapage 2025#45, Rattrapage 2025#46, Rattrapage 2025#47, Rattrapage 2025#48, Rattrapage 2025#49
+case: Rattrapage 2023#13, Rattrapage 2023#14, Rattrapage 2023#15, Rattrapage 2023#16, Rattrapage 2023#17, Rattrapage 2023#18
+case: Janvier 2022#46, Janvier 2022#47, Janvier 2022#48, Janvier 2022#49
+join G205 G221
+join G224 G231
+join G207 G229
+join G233 G246
+# tumeurs des maxillaires: bénignité vs malignité are opposite questions
+split G253: Janvier 2021#26, Janvier 2020#28, Juin 2017#50
+join G253 G256
+invert: Février 2025#4
+join G254 G255 Novembre 2024#28 Exceptionnelle Octobre 2024#10 Rattrapage 2024#34
+invert: Février 2025#2
+join G257 G258 G259
+invert: Février 2025#3
+split G261: Janvier 2024#47, Rattrapage 2024#43, Rattrapage 2023#48, Janvier 2021#29, Juin 2017#45, Mai 2017#47
+split G262: Janvier 2020#2
+split G265: Mai 2018#7
+# tympanogram scenario decides the answer
+split G266: Janvier 2022#1
+split G266: Janvier 2020#8
+split G266: Mai 2018#1
+split G267: Juin 2017#1
+join G265 Mai 2017#1
+split G269: Juin 2017#2
+split G273: Novembre 2024#35, Exceptionnelle Octobre 2024#35, Rattrapage 2024#21
+split G273: Janvier 2022#4, Mai 2018#4
+join G267 Janvier 2023#8 Mai 2017#4
+invert: Mai 2017#4
+join G275 G276
+invert: Mai 2017#5
+# facial nerve: labyrinthine vs tympanic segment; idiopathic vs neurinoma; gravité vs topographique
+join G284 Février 2025#39 Janvier 2024#7 Janvier 2021#7 Janvier 2022#8 Juin 2017#9 Janvier 2020#5
+join G283 G282 Normal 2026#10 Mai 2018#11
+split G279: Janvier 2023#1, Janvier 2022#2
+split G279: Janvier 2020#9
+join G281 Rattrapage 2025#3 Novembre 2024#33 Rattrapage 2023#20 Janvier 2022#3 Exceptionnelle Octobre 2024#33 Rattrapage 2024#19
+join G280 Janvier 2022#10 Mai 2017#8 Juin 2017#8
+join G292 G294 G295 G297
+join G291 G298
+join G299 G300 G301 G302 G303
+split G304: Janvier 2023#20
+join G305 G306 G308 G310 G311 G312
+join G313 G322 G330
+join G320 G321 G323 G326 G331
+join G314 G317
+join G324 G329
+# œil rouge: per-paper series (pseudo-dendritique / dendritique / crise de GFA) -> cases
+case: Février 2025#17, Février 2025#18, Février 2025#19, Février 2025#20
+case: Rattrapage 2025#34, Rattrapage 2025#35, Rattrapage 2025#36, Rattrapage 2025#37 | Exceptionnelle Octobre 2024#15, Exceptionnelle Octobre 2024#16, Exceptionnelle Octobre 2024#17, Exceptionnelle Octobre 2024#18
+case: Novembre 2024#2, Novembre 2024#3, Novembre 2024#4 | Rattrapage 2024#2, Rattrapage 2024#3, Rattrapage 2024#4
+case: Normal 2026#22, Normal 2026#23, Normal 2026#24, Normal 2026#25, Normal 2026#26, Normal 2026#27
+case: Rattrapage 2023#1, Rattrapage 2023#2, Rattrapage 2023#3
+split G333: Janvier 2024#21
+split G333: Janvier 2023#21
+join G333 G116
+split G335: Exceptionnelle Octobre 2024#14, Janvier 2024#19
+join G335 G361
+join G338 G360
+split G339: Rattrapage 2025#33
+join G340 G355 G367
+join G344 G364 G366
+join G358 G362
+join G353 G359
+join G354 G363 G365
+# cavité buccale: same 50-year-old ulcer case in four papers; plancher buccal case in three
+case: Rattrapage 2025#19, Rattrapage 2025#20 | Rattrapage 2024#35, Rattrapage 2024#36, Novembre 2024#19, Exceptionnelle Octobre 2024#1, Janvier 2023#37, Janvier 2022#23, Janvier 2020#19
+case: Mai 2017#44, Mai 2017#45, Mai 2017#46 | Juin 2017#42, Juin 2017#43, Juin 2017#44, Mai 2018#40, Mai 2018#41
