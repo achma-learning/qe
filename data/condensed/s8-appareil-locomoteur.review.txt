@@ -1,0 +1,106 @@
+# s8-appareil-locomoteur — hand review
+# mono-arthrite aiguë du genou: poussée d'arthrose vs chondrocalcinose
+split G12: Juin 2022#23
+case: Juin 2022#23, Juin 2022#24
+case: Mai 2017#11, Mai 2017#12
+join G13 G22 G38
+join G15 G34
+join G16 G29
+join G19 G32
+join G21 G31
+join G42 G55
+# chute du sujet âgé: même vignette Juin 2020 ≡ Mai 2018
+case: Juin 2020#7, Juin 2020#8, Juin 2020#9, Juin 2020#10, Juin 2020#11, Juin 2020#12 | Mai 2018#29, Mai 2018#30, Mai 2018#31, Mai 2018#32, Mai 2018#33, Mai 2018#34
+# olécrane vs palette humérale
+split G59: Juin 2024#11, Juin 2023#11
+join G60 G68
+join G62 G67
+join G69 G70 G71
+# Cauchoix-Duparc type 2 vs type 3
+split G72: Juin 2020#20
+# fracture de la diaphyse fémorale du sujet jeune: même vignette Mai 2017 ≡ Mai 2018 ≡ Juin 2020
+case: Mai 2017#37, Mai 2017#38, Mai 2017#39, Mai 2017#40 | Mai 2018#39, Mai 2018#40, Mai 2018#41, Mai 2018#42, Juin 2020#17, Juin 2020#18, Juin 2020#19, Juin 2020#20
+join G73 G74 G75 G76 G79 G80
+join G77 G78
+join G89 G91 G92 G93 G94 G96 G97
+join G111 G117
+join G118 G125 G132
+join G120 G121 G126
+# luxation péri-lunaire vs rétro-lunaire
+join G124 G134
+join G123 G133
+case: Juin 2022#8, Juin 2022#9, Juin 2022#10, Juin 2022#11, Juin 2022#12
+invert: Juin 2022#38
+join G138 G150
+join G141 G145 G149 G151
+join G142 G152
+join G136 G148
+# coxites aiguës vs chroniques ; douleurs mécaniques de hanche
+split G153: Juin 2024#27
+join G153 Juin 2020#34
+join G154 G155 G156
+# handicap (CIF): one vignette per pathology, chained déficiences → limitations → restrictions → orientation
+case: Décembre 2024#43, Décembre 2024#44, Décembre 2024#45, Décembre 2024#46 | Juin 2024#43, Juin 2024#44, Juin 2024#45, Juin 2024#46
+case: Novembre 2024#43, Novembre 2024#44, Novembre 2024#45, Novembre 2024#46 | Juin 2022#43, Juin 2022#44, Juin 2022#45, Juin 2022#46, Juin 2022#47
+case: Mai 2024#43, Mai 2024#44, Mai 2024#45, Mai 2024#46 | Juin 2023#43, Juin 2023#44, Juin 2023#45, Juin 2023#46, Juin 2023#47
+case: Mai 2023#43, Mai 2023#44, Mai 2023#45, Mai 2023#46
+case: Mai 2022#43, Mai 2022#44, Mai 2022#45, Mai 2022#46, Mai 2022#47 | Juin 2021#41, Juin 2021#42, Juin 2021#43, Juin 2021#44, Juin 2021#45
+case: Mai 2021#45, Mai 2021#46, Mai 2021#47, Mai 2021#48, Mai 2021#49
+join G160 G172 G173
+join G161 G165
+join G175 G179
+join G183 G185
+case: Juin 2021#9, Juin 2021#10, Juin 2021#11, Juin 2021#12, Juin 2021#13
+invert: Novembre 2024#42, Juin 2020#30
+case: Novembre 2024#5, Novembre 2024#6, Novembre 2024#7, Novembre 2024#8 | Mai 2022#3, Mai 2022#4, Mai 2022#5
+# LCA vs LCP
+split G205: Mai 2023#6
+join G205 G213 G216 G217
+join G207 G211 G214
+join G184 G221
+join G222 G225
+join G226 G228
+# articulation déformée indolente → tabès
+split G234: Mai 2023#25
+join G244 G245
+join G248 G250
+join G253 G255
+# mallet finger vs doigt en boutonnière
+split G260: Novembre 2024#19
+case: Décembre 2024#35, Décembre 2024#36 | Mai 2022#35, Mai 2022#36
+join G274 G278 G279 G280 G283
+join G275 G284
+join G269 G281
+# NCB: réflexe tricipital (C7) vs bicipital (C5–C6)
+split G293: Mai 2024#28, Juin 2022#32
+# cruralgie L3 vs L4 ; sciatique L5 vs S1
+split G294: Mai 2018#5
+join G294 G300
+split G296: Mai 2017#1
+case: Mai 2023#33, Mai 2023#34, Mai 2023#35, Mai 2023#36, Mai 2023#37
+case: Mai 2021#35, Mai 2021#36, Mai 2021#37, Mai 2021#38
+join G303 G306 G313
+join G324 G327 G330 G331
+join G328 G329
+join G332 G335 G339
+# fractures du pilon tibial vs malléolaires
+split G334: Juin 2022#21
+join G334 G336 G338
+join G333 G337 G340
+join G344 G349
+join G345 G348
+join G346 G353
+join G350 G351
+join G354 G355 G363
+join G356 G361
+join G357 G362
+case: normal 2025#48, normal 2025#49
+case: Mai 2017#48, Mai 2017#49
+join G373 G376
+join G374 G375
+join G377 G378 G379
+join G385 G386 G387
+case: Décembre 2024#21, Décembre 2024#22 | Mai 2023#21, Mai 2023#22
+# capsulite rétractile (épaule raide) vs rupture de la coiffe (pseudo-paralytique)
+split G403: Juin 2024#26, Mai 2024#26, Juin 2023#32, Juin 2022#26, Mai 2018#1
+join G404 G405
