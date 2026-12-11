@@ -1,0 +1,116 @@
+# s10-synthese-therapeutique — hand review. Mostly one-question vignettes; multi-question vignettes kept as cases.
+# Duplicate papers: Mai 2024 ≡ Novembre 2024, Juin 2024 ≡ Décembre 2024 (50/50).
+case: Normal 2025#9, Normal 2025#10
+case: Normal 2025#17, Normal 2025#18
+case: Normal 2025#42, Normal 2025#43
+case: Juin 2024#8, Juin 2024#9 | Décembre 2024#8, Décembre 2024#9
+case: Mai 2023#35, Mai 2023#36
+case: Mai 2023#47, Mai 2023#48, Mai 2023#49
+case: Juin 2023#30, Juin 2023#31
+case: Mai 2022#12, Mai 2022#13
+case: Mai 2022#15, Mai 2022#16
+case: Mai 2022#36, Mai 2022#37, Mai 2022#38, Mai 2022#39, Mai 2022#40
+case: Juin 2022#38, Juin 2022#39, Juin 2022#40
+case: Mai 2021#9, Mai 2021#10
+case: Mai 2021#24, Mai 2021#25, Mai 2021#26, Mai 2021#27
+case: Mai 2021#31, Mai 2021#32, Mai 2021#33, Mai 2021#34
+case: Mai 2021#39, Mai 2021#40
+case: Mai 2021#48, Mai 2021#49
+case: Mai 2020#12, Mai 2020#13
+case: Mai 2020#31, Mai 2020#32, Mai 2020#33, Mai 2020#34
+case: Mai 2020#39, Mai 2020#40
+case: Mai 2020#41, Mai 2020#42, Mai 2020#43
+# --- question groups ---
+# AVC: thrombolysis scenario vs not
+split G10: Mai 2018#15
+# épilepsie focale symptomatique → carbamazépine, the others → valproate
+split G28: Novembre 2024#17, Mai 2024#17
+# antiépileptiques classiques ≠ grossesse; "contre-indiqués" is the negative of "prescrits"
+split G29: Décembre 2024#25, Juin 2024#25
+invert: Juin 2022#16
+split G69: Mai 2018#30
+# Métalyse dose depends on weight (65 kg → 35 mg; 85 kg → 45 mg)
+split G124: Normal 2025#29
+split G125: Mai 2023#6
+split G137: Juin 2023#29
+split G150: Mai 2023#24
+# BPCO exacerbation légère vs sévère
+split G153: Juin 2023#25, Juin 2019#27
+# OMA: "peuvent être prescrits" vs "première intention"
+split G197: Juin 2023#35, Mai 2023#13, Mai 2022#46, Juin 2020#36, Mai 2020#19, Juin 2019#24, Juin 2022#50
+invert: Mai 2023#15, Mai 2022#48, Juin 2022#49, Juin 2019#25
+split G205: Mai 2023#33
+split G206: Juin 2020#2
+# migraine vignettes: the answer depends on the patient (grossesse, 8 crises/mois, dépression…)
+split G221: Normal 2025#12
+split G221: Juin 2023#14, Mai 2023#38
+split G221: Juin 2022#15, Mai 2022#30
+# traitement spécifique vs non spécifique vs fond chez la déprimée
+split G222: Juin 2023#13, Mai 2023#37
+split G222: Novembre 2024#15, Mai 2024#15, Juin 2022#14
+join G222 G224
+# ATS: effet "le plus fréquent" (rash) vs "le plus redouté" (agranulocytose)
+split G234: Mai 2022#20, Mai 2018#5
+split G238: Mai 2022#21
+split G249: Mai 2018#43
+split G250: Mai 2018#44
+# angine: première intention vs allergie aux bêtalactamines
+split G252: Mai 2023#12, Juin 2022#47, Juin 2020#35
+split G266: Mai 2018#2
+join G269 G270 Mai 2020#26
+join G273 G275
+join G271 G276
+case: Mai 2024#28, Mai 2024#29 | Novembre 2024#28, Novembre 2024#29
+case: Mai 2021#43, Mai 2021#44
+# vaccins vivants atténués vs inactivés; rotavirus vs rougeole
+split G314: Décembre 2024#29, Juin 2024#29
+split G315: Décembre 2024#26, Juin 2024#26
+join G313 G318
+# échec d'antibiothérapie: the cause depends on each vignette
+split G322: Décembre 2024#46, Juin 2024#46
+split G322: Mai 2022#49
+split G322: Mai 2020#30
+split G322: Mai 2018#31
+# --- second pass over single questions: missed vignette chains ---
+case: Juin 2019#1, Juin 2019#2, Juin 2019#3, Juin 2019#4
+case: Juin 2019#26, Juin 2019#27
+case: Juin 2019#28, Juin 2019#29
+case: Juin 2019#37, Juin 2019#38
+case: Juin 2019#43, Juin 2019#44, Juin 2019#45
+case: Juin 2020#9, Juin 2020#10
+case: Juin 2020#41, Juin 2020#42, Juin 2020#43, Juin 2020#44
+case: Juin 2020#47, Juin 2020#48, Juin 2020#49, Juin 2020#50
+case: Juin 2022#4, Juin 2022#5
+case: Mai 2018#18, Mai 2018#19, Mai 2018#20, Mai 2018#21
+case: Mai 2018#32, Mai 2018#33, Mai 2018#34, Mai 2018#35
+case: Mai 2021#11, Mai 2021#12
+case: Mai 2023#26, Mai 2023#27
+# Juin 2022 repeats four questions inside the same paper (#6/#26, #7/#27, #8/#28, #9/#29)
+join G35 G131 G37
+join G41 G42
+join G106 G107
+join G130 G132
+# IRABC
+join G153 G163
+join G149 G157 G164
+join G155 G159 G165
+join G158 G166
+join G160 G167
+join G156 G161
+join G77 G97
+# antiseptiques / dermato
+join G292 G298 G299 G307
+join G294 G300
+join G293 G301 G310
+join G289 G309
+join G290 G296
+# Helicobacter / RGO / thyroïde / diabète
+join G210 G217
+join G211 G213
+join G203 G215
+join G204 G218
+join G202 G214
+join G259 G265
+join G246 G247
+join G245 Mai 2022#21
+join G281 G285
