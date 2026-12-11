@@ -1,0 +1,114 @@
+# s7-hematologie-oncologie — hand review
+# anémie macrocytaire vs microcytaire ; B12 vs fer
+split G2: session Novembre 2024#27
+split G5: ratt 2022#2
+join G6 G8
+case: Normal 2025#14, Normal 2025#15, Normal 2025#16
+join G25 G28 G29
+split G31: normal 2022#19
+case: normal 2020#11, normal 2020#12
+case: Ratt 2019#28, Ratt 2019#29
+join G33 G40
+# pancytopénie: moelle pauvre / moelle riche / régénérative
+join G39 normal 2024#2
+split G34: session Novembre 2024#3
+join G36 G43
+# chimiothérapie adjuvante vs palliative
+join G54 normal 2023#43
+case: normal 2020#35, normal 2020#36
+# familles de molécules: cyclophosphamide / irinotécan / méthotrexate
+split G51: ratt 2024#45
+split G51: normal 2023#40
+join G49 G60
+join G66 G73
+join G74 G75
+case: Normal 2026#34, Normal 2026#35, Normal 2026#36, Normal 2026#37
+# douleur nociceptive vs neuropathique
+split G88: session Novembre 2024#43, ratt 2024#40
+join G88 G100
+join G96 G103
+join G101 G107
+join G95 G102
+# hormonothérapie suppressive vs additive ; tamoxifène vs anti-aromatases
+split G120: ratt 2024#42
+split G122: ratt 2024#43
+join G121 G122 G127
+join G121 G131 G133 G142
+join G124 G136 G139
+join G130 G138 G140
+join G144 G153
+# hémophilie A vs B
+split G145: normal 2019#7
+join G145 G149 G152
+case: Normal 2026#9, Normal 2026#10
+case: normal 2024#27, normal 2024#28
+case: normal 2023#20, normal 2023#21
+split G158: ratt 2022#19
+# douleurs osseuses de l'enfant: leucémie aiguë (myélogramme) vs drépanocytose (électrophorèse)
+case: Normal 2025#23, Normal 2025#24
+case: normal 2023#16, normal 2023#17
+case: normal 2024#19, normal 2024#20, normal 2024#21
+case: Normal 2025#17, Normal 2025#18, Normal 2025#19, Normal 2025#20
+case: ratt 2024#18, ratt 2024#19, ratt 2024#20 | normal 2023#26, normal 2023#27
+# lymphomes de l'enfant: invagination → Burkitt ; syndrome cave supérieur → lymphoblastique T
+split G194: Normal 2026#3, ratt 2024#7
+split G194: normal 2024#3, normal 2023#3
+split G194: Normal 2025#4
+join G194 G201
+join G197 G202
+# cellules de Sternberg vs blastes
+split G206: Ratt 2019#12
+case: normal 2024#22, normal 2024#23, normal 2024#24, normal 2024#25
+case: ratt 2024#29, ratt 2024#30
+case: normal 2023#22, normal 2023#23
+# plasmocytes (Kahler) vs blastes vacuolisés (Burkitt)
+split G221: session Novembre 2024#23
+join G224 G235
+case: ratt 2024#16, ratt 2024#17 | normal 2023#28, normal 2023#29
+join G229 G230
+# PTI: 1re intention vs 2e intention
+split G236: Ratt 2019#8
+join G244 Ratt 2019#8
+join G243 G252 G253
+case: normal 2022#5, normal 2022#6, normal 2022#7, normal 2022#8, normal 2022#9, normal 2022#10
+# radiothérapie: complications aiguës vs séquelles ; curiethérapie col vs prostate ; simulateur vs projecteur
+split G254: session Novembre 2024#34, ratt 2024#34, Octobre 2024#33
+split G255: Normal 2025#35, ratt 2022#33, normal 2020#50
+split G256: ratt 2022#34
+split G257: normal 2019#50
+join G258 G260
+join G261 G270
+join G254 G266 G269
+join G272 G273
+join G275 G276 G277
+case: Normal 2026#12, Normal 2026#13
+case: normal 2024#16, normal 2024#17, normal 2024#18
+join G280 G289
+# thalassémie hétérozygote vs homozygote ; alpha-thal 3 vs 4 gènes
+join G297 ratt 2024#11
+join G294 G295 G298
+split G296: ratt 2024#12
+# anticorps monoclonaux: each molecule has its own answers
+split G303: Octobre 2024#42
+split G303: normal 2024#45
+split G303: ratt 2024#50
+split G305: session Novembre 2024#50
+join G309 Normal 2025#44
+join G304 G310
+join G314 G315 G316 G318
+# nombre de culots: dépend de l'Hb et du poids
+split G321: ratt 2024#4
+case: normal 2024#6, normal 2024#7
+join G326 G333
+join G319 G332
+join G337 G340
+invert: normal 2019#3
+join G344 G349 G352
+join G348 G355
+case: Normal 2026#38, Normal 2026#39, Normal 2026#40
+# épidémiologie descriptive vs analytique ; cohortes vs cas-témoins
+join G368 Octobre 2024#44 normal 2024#31 Normal 2026#28
+join G356 G358 G370
+join G362 Octobre 2024#45 normal 2024#32
+join G359 G378
+join G376 G379

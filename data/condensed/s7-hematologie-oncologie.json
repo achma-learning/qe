@@ -1,0 +1,834 @@
+{
+ "module": "s7-hematologie-oncologie",
+ "status": "reviewed",
+ "note": "Edit by re-running tools/condense-apply.js, or by hand: groups = merged questions, cases = clinical cases (show = displayed as-is, rep = same case in other sessions), invert = negative-stem questions whose key is flipped before voting.",
+ "groups": [
+  [
+   "session Novembre 2024#22",
+   "Octobre 2024#29",
+   "normal 2021#7",
+   "normal 2020#2"
+  ],
+  [
+   "Octobre 2024#16",
+   "normal 2023#7",
+   "Ratt 2019#9"
+  ],
+  [
+   "Octobre 2024#20",
+   "normal 2021#18",
+   "Ratt 2019#14"
+  ],
+  [
+   "normal 2022#12",
+   "normal 2021#17",
+   "normal 2020#3"
+  ],
+  [
+   "normal 2021#15",
+   "normal 2019#14"
+  ],
+  [
+   "normal 2024#30",
+   "ratt 2024#21",
+   "Normal 2025#30"
+  ],
+  [
+   "ratt 2022#1",
+   "normal 2021#16",
+   "normal 2019#13",
+   "Ratt 2019#21"
+  ],
+  [
+   "normal 2024#14",
+   "ratt 2024#3"
+  ],
+  [
+   "normal 2024#15",
+   "ratt 2024#2"
+  ],
+  [
+   "Normal 2025#25",
+   "normal 2023#19",
+   "Normal 2026#18",
+   "Normal 2026#19"
+  ],
+  [
+   "normal 2021#19",
+   "normal 2020#7"
+  ],
+  [
+   "normal 2021#30",
+   "normal 2020#8"
+  ],
+  [
+   "Octobre 2024#4",
+   "ratt 2022#16",
+   "normal 2021#2",
+   "normal 2019#27"
+  ],
+  [
+   "Octobre 2024#2",
+   "ratt 2022#4",
+   "normal 2021#1",
+   "normal 2020#30",
+   "normal 2019#21",
+   "Ratt 2019#1"
+  ],
+  [
+   "Normal 2026#1",
+   "normal 2024#1",
+   "ratt 2024#1",
+   "normal 2023#1",
+   "Octobre 2024#3"
+  ],
+  [
+   "ratt 2024#8",
+   "normal 2024#2"
+  ],
+  [
+   "Normal 2025#1",
+   "session Novembre 2024#4"
+  ],
+  [
+   "session Novembre 2024#45",
+   "Octobre 2024#38",
+   "normal 2024#40",
+   "ratt 2024#48",
+   "normal 2022#46",
+   "Ratt 2019#35"
+  ],
+  [
+   "session Novembre 2024#46",
+   "Octobre 2024#40",
+   "normal 2024#42",
+   "normal 2021#46",
+   "normal 2019#41"
+  ],
+  [
+   "normal 2021#44",
+   "normal 2023#43"
+  ],
+  [
+   "normal 2022#45",
+   "normal 2021#45",
+   "normal 2020#37",
+   "Normal 2026#44"
+  ],
+  [
+   "Octobre 2024#37",
+   "normal 2023#39",
+   "ratt 2022#48"
+  ],
+  [
+   "session Novembre 2024#44",
+   "normal 2024#39"
+  ],
+  [
+   "ratt 2024#47",
+   "normal 2022#44"
+  ],
+  [
+   "normal 2021#47",
+   "normal 2020#31"
+  ],
+  [
+   "normal 2019#40",
+   "Ratt 2019#34"
+  ],
+  [
+   "Normal 2025#41",
+   "normal 2023#42"
+  ],
+  [
+   "ratt 2022#47",
+   "normal 2019#37"
+  ],
+  [
+   "Octobre 2024#34",
+   "ratt 2024#36",
+   "normal 2022#37",
+   "normal 2020#45",
+   "normal 2019#45"
+  ],
+  [
+   "Normal 2025#31",
+   "ratt 2022#35",
+   "Ratt 2019#50"
+  ],
+  [
+   "session Novembre 2024#42",
+   "Octobre 2024#46",
+   "normal 2024#33",
+   "ratt 2024#39"
+  ],
+  [
+   "session Novembre 2024#43",
+   "ratt 2024#40"
+  ],
+  [
+   "Octobre 2024#47",
+   "normal 2024#34",
+   "normal 2021#37"
+  ],
+  [
+   "Octobre 2024#48",
+   "normal 2024#35"
+  ],
+  [
+   "normal 2023#37",
+   "ratt 2022#39"
+  ],
+  [
+   "normal 2023#38",
+   "normal 2021#39"
+  ],
+  [
+   "normal 2022#38",
+   "normal 2020#40"
+  ],
+  [
+   "normal 2021#38",
+   "normal 2019#31"
+  ],
+  [
+   "Octobre 2024#24",
+   "normal 2021#6",
+   "normal 2020#4",
+   "normal 2019#16",
+   "Ratt 2019#19"
+  ],
+  [
+   "session Novembre 2024#21",
+   "ratt 2022#25"
+  ],
+  [
+   "Octobre 2024#49",
+   "normal 2024#36",
+   "ratt 2024#41"
+  ],
+  [
+   "Octobre 2024#50",
+   "normal 2024#37"
+  ],
+  [
+   "Normal 2026#30",
+   "Normal 2025#48",
+   "normal 2024#38",
+   "session Novembre 2024#38",
+   "normal 2023#36",
+   "normal 2022#40",
+   "Ratt 2019#41"
+  ],
+  [
+   "Normal 2025#47",
+   "normal 2021#40",
+   "normal 2020#39"
+  ],
+  [
+   "normal 2023#35",
+   "normal 2020#38",
+   "normal 2019#34"
+  ],
+  [
+   "session Novembre 2024#28",
+   "ratt 2024#9",
+   "normal 2023#8"
+  ],
+  [
+   "Normal 2026#4",
+   "normal 2022#30",
+   "normal 2020#26",
+   "session Novembre 2024#5"
+  ],
+  [
+   "normal 2024#8",
+   "ratt 2024#10"
+  ],
+  [
+   "normal 2024#9",
+   "ratt 2024#14"
+  ],
+  [
+   "Octobre 2024#5",
+   "Ratt 2019#24"
+  ],
+  [
+   "session Novembre 2024#29",
+   "Octobre 2024#8",
+   "normal 2021#3"
+  ],
+  [
+   "ratt 2022#18",
+   "Ratt 2019#3"
+  ],
+  [
+   "normal 2021#24",
+   "normal 2020#29"
+  ],
+  [
+   "Octobre 2024#18",
+   "ratt 2024#24",
+   "Ratt 2019#13"
+  ],
+  [
+   "Octobre 2024#21",
+   "ratt 2022#29",
+   "normal 2021#5",
+   "normal 2019#10",
+   "Ratt 2019#16"
+  ],
+  [
+   "session Novembre 2024#30",
+   "Octobre 2024#9",
+   "ratt 2022#12",
+   "normal 2019#19",
+   "Ratt 2019#4"
+  ],
+  [
+   "Normal 2026#3",
+   "ratt 2024#7"
+  ],
+  [
+   "Octobre 2024#10",
+   "ratt 2022#14",
+   "Ratt 2019#5",
+   "ratt 2022#26"
+  ],
+  [
+   "normal 2024#3",
+   "normal 2023#3"
+  ],
+  [
+   "session Novembre 2024#24",
+   "normal 2023#4",
+   "Ratt 2019#6"
+  ],
+  [
+   "session Novembre 2024#6",
+   "normal 2020#18"
+  ],
+  [
+   "Octobre 2024#1",
+   "normal 2021#25",
+   "normal 2020#15",
+   "normal 2019#26"
+  ],
+  [
+   "Octobre 2024#11",
+   "normal 2021#10",
+   "normal 2020#19",
+   "normal 2019#22"
+  ],
+  [
+   "ratt 2022#5",
+   "normal 2019#18"
+  ],
+  [
+   "Octobre 2024#22",
+   "Ratt 2019#17"
+  ],
+  [
+   "Octobre 2024#6",
+   "normal 2020#27",
+   "normal 2019#1",
+   "Ratt 2019#2"
+  ],
+  [
+   "Octobre 2024#12",
+   "normal 2021#11",
+   "normal 2020#13",
+   "normal 2019#28"
+  ],
+  [
+   "Octobre 2024#13",
+   "normal 2021#4",
+   "normal 2020#14",
+   "normal 2019#20"
+  ],
+  [
+   "Octobre 2024#25",
+   "normal 2021#20",
+   "Ratt 2019#20",
+   "normal 2019#17",
+   "ratt 2022#24"
+  ],
+  [
+   "ratt 2022#9",
+   "normal 2019#4"
+  ],
+  [
+   "session Novembre 2024#10",
+   "Octobre 2024#15",
+   "normal 2021#13",
+   "normal 2020#23",
+   "normal 2019#23"
+  ],
+  [
+   "session Novembre 2024#11",
+   "Ratt 2019#8"
+  ],
+  [
+   "Octobre 2024#14",
+   "normal 2021#12",
+   "normal 2020#21",
+   "normal 2019#29"
+  ],
+  [
+   "Normal 2026#5",
+   "normal 2023#9"
+  ],
+  [
+   "normal 2024#12",
+   "ratt 2024#13"
+  ],
+  [
+   "normal 2024#13",
+   "ratt 2024#15"
+  ],
+  [
+   "normal 2020#22",
+   "Ratt 2019#7"
+  ],
+  [
+   "session Novembre 2024#9",
+   "ratt 2022#10",
+   "normal 2019#5"
+  ],
+  [
+   "Normal 2025#34",
+   "normal 2022#35",
+   "ratt 2022#32",
+   "normal 2020#48",
+   "Ratt 2019#45",
+   "normal 2019#49",
+   "normal 2023#49",
+   "normal 2021#33"
+  ],
+  [
+   "session Novembre 2024#34",
+   "ratt 2024#34",
+   "Octobre 2024#33"
+  ],
+  [
+   "Normal 2025#35",
+   "ratt 2022#33",
+   "normal 2020#50"
+  ],
+  [
+   "normal 2024#48",
+   "normal 2022#32",
+   "normal 2021#34",
+   "normal 2019#48",
+   "Ratt 2019#46"
+  ],
+  [
+   "session Novembre 2024#32",
+   "Octobre 2024#36",
+   "ratt 2024#32",
+   "normal 2022#33",
+   "normal 2021#35"
+  ],
+  [
+   "session Novembre 2024#33",
+   "Octobre 2024#31",
+   "ratt 2024#33",
+   "normal 2022#34",
+   "Ratt 2019#48"
+  ],
+  [
+   "session Novembre 2024#35",
+   "Octobre 2024#32",
+   "normal 2024#47",
+   "ratt 2024#35",
+   "normal 2022#36",
+   "Normal 2025#33",
+   "normal 2020#47",
+   "normal 2019#47",
+   "Ratt 2019#49"
+  ],
+  [
+   "session Novembre 2024#31",
+   "Octobre 2024#35",
+   "ratt 2024#31",
+   "normal 2022#31",
+   "Ratt 2019#47"
+  ],
+  [
+   "Normal 2025#32",
+   "normal 2023#47",
+   "ratt 2022#31",
+   "normal 2019#46",
+   "normal 2020#46"
+  ],
+  [
+   "Octobre 2024#28",
+   "normal 2020#9",
+   "session Novembre 2024#26",
+   "normal 2023#13"
+  ],
+  [
+   "normal 2021#29",
+   "normal 2020#10"
+  ],
+  [
+   "normal 2023#12",
+   "ratt 2022#30",
+   "Ratt 2019#22"
+  ],
+  [
+   "Octobre 2024#23",
+   "ratt 2022#3",
+   "normal 2021#21",
+   "normal 2020#20",
+   "Ratt 2019#18",
+   "normal 2019#15"
+  ],
+  [
+   "normal 2022#23",
+   "normal 2021#28",
+   "normal 2019#8"
+  ],
+  [
+   "ratt 2024#22",
+   "normal 2023#10",
+   "session Novembre 2024#19"
+  ],
+  [
+   "ratt 2024#23",
+   "normal 2023#14"
+  ],
+  [
+   "normal 2021#22",
+   "normal 2019#11"
+  ],
+  [
+   "Normal 2026#6",
+   "Octobre 2024#17",
+   "normal 2021#14",
+   "normal 2020#5",
+   "Ratt 2019#10",
+   "normal 2019#25"
+  ],
+  [
+   "Normal 2025#10",
+   "session Novembre 2024#25",
+   "normal 2023#6"
+  ],
+  [
+   "Normal 2026#7",
+   "ratt 2022#17",
+   "normal 2024#10",
+   "normal 2023#15"
+  ],
+  [
+   "normal 2019#24",
+   "Ratt 2019#30",
+   "ratt 2024#11"
+  ],
+  [
+   "session Novembre 2024#48",
+   "Octobre 2024#41",
+   "ratt 2024#49",
+   "normal 2024#44",
+   "normal 2023#44",
+   "normal 2022#49"
+  ],
+  [
+   "session Novembre 2024#47",
+   "normal 2024#43",
+   "normal 2022#48",
+   "normal 2022#47"
+  ],
+  [
+   "Octobre 2024#43",
+   "normal 2024#46"
+  ],
+  [
+   "Normal 2026#48",
+   "Normal 2025#44"
+  ],
+  [
+   "normal 2023#45",
+   "ratt 2022#45"
+  ],
+  [
+   "normal 2021#43",
+   "normal 2020#44",
+   "normal 2019#36",
+   "Ratt 2019#44"
+  ],
+  [
+   "session Novembre 2024#16",
+   "Octobre 2024#26",
+   "normal 2022#26",
+   "ratt 2022#15",
+   "Ratt 2019#25",
+   "ratt 2022#28"
+  ],
+  [
+   "normal 2022#29",
+   "ratt 2022#27",
+   "Ratt 2019#15",
+   "normal 2019#9"
+  ],
+  [
+   "normal 2022#27",
+   "normal 2019#30"
+  ],
+  [
+   "normal 2022#28",
+   "normal 2021#26"
+  ],
+  [
+   "session Novembre 2024#12",
+   "normal 2021#27"
+  ],
+  [
+   "Octobre 2024#27",
+   "normal 2022#13",
+   "normal 2021#23",
+   "normal 2020#24",
+   "Ratt 2019#23"
+  ],
+  [
+   "session Novembre 2024#18",
+   "normal 2024#5",
+   "ratt 2024#6",
+   "normal 2020#25"
+  ],
+  [
+   "normal 2024#4",
+   "ratt 2024#5",
+   "normal 2023#5"
+  ],
+  [
+   "ratt 2022#7",
+   "normal 2019#3"
+  ],
+  [
+   "Normal 2026#41",
+   "ratt 2024#26",
+   "Normal 2025#13",
+   "Ratt 2019#27"
+  ],
+  [
+   "Normal 2025#11",
+   "normal 2023#50"
+  ],
+  [
+   "Normal 2025#37",
+   "normal 2024#49"
+  ],
+  [
+   "session Novembre 2024#40",
+   "ratt 2024#37",
+   "ratt 2022#43",
+   "normal 2022#43"
+  ],
+  [
+   "normal 2022#41",
+   "Octobre 2024#44",
+   "normal 2024#31",
+   "Normal 2026#28"
+  ],
+  [
+   "session Novembre 2024#41",
+   "ratt 2024#38"
+  ],
+  [
+   "Normal 2026#29",
+   "Octobre 2024#45",
+   "normal 2024#32"
+  ],
+  [
+   "normal 2022#50",
+   "normal 2021#49",
+   "normal 2019#42"
+  ],
+  [
+   "normal 2020#33",
+   "normal 2019#43"
+  ]
+ ],
+ "cases": [
+  {
+   "show": [
+    "Normal 2025#14",
+    "Normal 2025#15",
+    "Normal 2025#16"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2020#11",
+    "normal 2020#12"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2019#28",
+    "Ratt 2019#29"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2020#35",
+    "normal 2020#36"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2026#34",
+    "Normal 2026#35",
+    "Normal 2026#36",
+    "Normal 2026#37"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2026#9",
+    "Normal 2026#10"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2024#27",
+    "normal 2024#28"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2023#20",
+    "normal 2023#21"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2025#23",
+    "Normal 2025#24"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2023#16",
+    "normal 2023#17"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2024#19",
+    "normal 2024#20",
+    "normal 2024#21"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2025#17",
+    "Normal 2025#18",
+    "Normal 2025#19",
+    "Normal 2025#20"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "ratt 2024#18",
+    "ratt 2024#19",
+    "ratt 2024#20"
+   ],
+   "rep": [
+    "normal 2023#26",
+    "normal 2023#27"
+   ]
+  },
+  {
+   "show": [
+    "normal 2024#22",
+    "normal 2024#23",
+    "normal 2024#24",
+    "normal 2024#25"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "ratt 2024#29",
+    "ratt 2024#30"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2023#22",
+    "normal 2023#23"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "ratt 2024#16",
+    "ratt 2024#17"
+   ],
+   "rep": [
+    "normal 2023#28",
+    "normal 2023#29"
+   ]
+  },
+  {
+   "show": [
+    "normal 2022#5",
+    "normal 2022#6",
+    "normal 2022#7",
+    "normal 2022#8",
+    "normal 2022#9",
+    "normal 2022#10"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2026#12",
+    "Normal 2026#13"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2024#16",
+    "normal 2024#17",
+    "normal 2024#18"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2024#6",
+    "normal 2024#7"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2026#38",
+    "Normal 2026#39",
+    "Normal 2026#40"
+   ],
+   "rep": []
+  }
+ ],
+ "invert": [
+  "normal 2019#3"
+ ]
+}
