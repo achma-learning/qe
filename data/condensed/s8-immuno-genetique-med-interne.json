@@ -1,0 +1,1099 @@
+{
+ "module": "s8-immuno-genetique-med-interne",
+ "status": "reviewed",
+ "note": "Edit by re-running tools/condense-apply.js, or by hand: groups = merged questions, cases = clinical cases (show = displayed as-is, rep = same case in other sessions), invert = negative-stem questions whose key is flipped before voting.",
+ "groups": [
+  [
+   "Décembre 2024#34",
+   "Novembre 2024#34",
+   "Septembre 2024#34"
+  ],
+  [
+   "Ratt 2021#34",
+   "Normal 2020#34",
+   "Ratt 2020#33"
+  ],
+  [
+   "Novembre 2024#24",
+   "Septembre 2024#24",
+   "Normal 2021#26"
+  ],
+  [
+   "Mai 2024#25",
+   "Ratt 2021#26"
+  ],
+  [
+   "Décembre 2024#26",
+   "Novembre 2024#26",
+   "Septembre 2024#26",
+   "Mai 2024#26"
+  ],
+  [
+   "Novembre 2024#28",
+   "Septembre 2024#28"
+  ],
+  [
+   "Novembre 2024#27",
+   "Septembre 2024#27"
+  ],
+  [
+   "Mai 2023#27",
+   "Normal 2022#27"
+  ],
+  [
+   "Normal 2019#18",
+   "Ratt 2019#19"
+  ],
+  [
+   "normal 2025#49",
+   "Novembre 2024#47",
+   "Septembre 2024#47",
+   "Normal 2022#40",
+   "Normal 2019#49",
+   "Normal génétique 2017#39"
+  ],
+  [
+   "Mai 2023#46",
+   "Ratt 2020#45",
+   "Normal génétique 2018#48"
+  ],
+  [
+   "Ratt 2022#40",
+   "Normal 2021#50"
+  ],
+  [
+   "Décembre 2024#42",
+   "Ratt 2019#47",
+   "Normal génétique 2018#29",
+   "Normal génétique 2017#36"
+  ],
+  [
+   "Décembre 2024#47",
+   "Mai 2024#48",
+   "Ratt 2022#48",
+   "Normal 2022#47",
+   "Ratt 2021#37",
+   "Normal 2021#46",
+   "Normal 2020#36"
+  ],
+  [
+   "Mai 2023#50",
+   "Normal 2019#48",
+   "Normal génétique 2017#42"
+  ],
+  [
+   "normal 2025#50",
+   "Normal génétique 2018#42"
+  ],
+  [
+   "Normal 2021#49",
+   "Ratt 2020#46"
+  ],
+  [
+   "Novembre 2024#49",
+   "Septembre 2024#49",
+   "Normal 2021#47",
+   "Normal génétique 2018#44"
+  ],
+  [
+   "Mai 2024#49",
+   "Normal 2021#45"
+  ],
+  [
+   "Normal 2022#48",
+   "Normal génétique 2017#45"
+  ],
+  [
+   "Novembre 2024#18",
+   "Septembre 2024#18",
+   "Mai 2023#19"
+  ],
+  [
+   "Décembre 2024#19",
+   "Novembre 2024#19",
+   "Septembre 2024#19"
+  ],
+  [
+   "Normal 2020#21",
+   "Normal 2019#22"
+  ],
+  [
+   "Normal 2022#19",
+   "Normal 2021#20",
+   "Ratt 2021#20"
+  ],
+  [
+   "Mai 2023#18",
+   "Ratt 2019#24"
+  ],
+  [
+   "Normal 2021#19",
+   "Ratt 2021#19"
+  ],
+  [
+   "Normal 2019#21",
+   "Ratt 2019#22"
+  ],
+  [
+   "Décembre 2024#37",
+   "Normal génétique 2018#41"
+  ],
+  [
+   "Normal 2019#43",
+   "Normal génétique 2017#40"
+  ],
+  [
+   "Ratt 2019#45",
+   "Normal génétique 2018#33",
+   "Normal génétique 2017#44"
+  ],
+  [
+   "normal 2025#45",
+   "Mai 2023#40",
+   "Ratt 2021#48",
+   "Ratt 2019#43",
+   "Normal génétique 2018#17"
+  ],
+  [
+   "normal 2025#25",
+   "Décembre 2024#22",
+   "Novembre 2024#22",
+   "Septembre 2024#22",
+   "Ratt 2022#22",
+   "Normal 2020#25",
+   "Ratt 2019#28"
+  ],
+  [
+   "Mai 2024#22",
+   "Normal 2019#27"
+  ],
+  [
+   "Ratt 2019#30",
+   "Mai 2023#22",
+   "Normal 2021#23",
+   "Ratt 2021#23",
+   "Ratt 2020#25"
+  ],
+  [
+   "Normal 2022#24",
+   "Normal 2021#24"
+  ],
+  [
+   "Décembre 2024#23",
+   "Novembre 2024#23",
+   "Septembre 2024#23"
+  ],
+  [
+   "Normal 2022#25",
+   "Ratt 2021#24"
+  ],
+  [
+   "Normal 2020#27",
+   "Ratt 2020#27"
+  ],
+  [
+   "Décembre 2024#21",
+   "Novembre 2024#21",
+   "Septembre 2024#21",
+   "Normal 2020#23"
+  ],
+  [
+   "Mai 2024#21",
+   "Ratt 2019#27"
+  ],
+  [
+   "Mai 2023#21",
+   "Normal 2022#20",
+   "Ratt 2021#22",
+   "Normal 2019#26"
+  ],
+  [
+   "Novembre 2024#20",
+   "Septembre 2024#20"
+  ],
+  [
+   "Mai 2024#20",
+   "Mai 2023#20"
+  ],
+  [
+   "Ratt 2022#20",
+   "Normal 2021#21"
+  ],
+  [
+   "Normal 2019#25",
+   "Ratt 2019#26"
+  ],
+  [
+   "Décembre 2024#29",
+   "Novembre 2024#29",
+   "Septembre 2024#29",
+   "Mai 2024#29"
+  ],
+  [
+   "Ratt 2020#28",
+   "Ratt 2019#33"
+  ],
+  [
+   "Mai 2023#29",
+   "Normal 2019#31"
+  ],
+  [
+   "normal 2025#32",
+   "Novembre 2024#30",
+   "Septembre 2024#30"
+  ],
+  [
+   "Décembre 2024#30",
+   "Mai 2024#30",
+   "Mai 2023#32"
+  ],
+  [
+   "Mai 2023#31",
+   "Normal 2020#30",
+   "Ratt 2020#31"
+  ],
+  [
+   "Ratt 2022#31",
+   "Ratt 2021#31"
+  ],
+  [
+   "Normal 2020#31",
+   "Ratt 2020#32"
+  ],
+  [
+   "Novembre 2024#33",
+   "Septembre 2024#33"
+  ],
+  [
+   "Mai 2024#33",
+   "Normal 2021#32"
+  ],
+  [
+   "normal 2025#34",
+   "Décembre 2024#35",
+   "Mai 2024#35",
+   "Ratt 2022#34",
+   "Ratt 2021#35",
+   "Ratt 2020#34",
+   "Normal génétique 2018#1"
+  ],
+  [
+   "Ratt 2019#34",
+   "Mai 2023#37",
+   "Normal génétique 2017#2"
+  ],
+  [
+   "Mai 2024#36",
+   "Normal 2022#34",
+   "Normal 2021#34",
+   "Normal 2019#34",
+   "Normal génétique 2017#1"
+  ],
+  [
+   "Novembre 2024#35",
+   "Septembre 2024#35"
+  ],
+  [
+   "Normal 2022#35",
+   "Ratt 2019#49",
+   "Normal génétique 2017#5"
+  ],
+  [
+   "Mai 2023#34",
+   "Normal génétique 2018#11"
+  ],
+  [
+   "Normal 2019#40",
+   "Normal génétique 2018#19"
+  ],
+  [
+   "Décembre 2024#41",
+   "Novembre 2024#41",
+   "Septembre 2024#41",
+   "Mai 2023#41",
+   "Normal génétique 2018#27"
+  ],
+  [
+   "Mai 2024#42",
+   "Normal 2022#43",
+   "Ratt 2021#41",
+   "Ratt 2020#40",
+   "Normal génétique 2017#27"
+  ],
+  [
+   "normal 2025#47",
+   "Mai 2023#35",
+   "Normal 2021#39",
+   "Ratt 2021#39",
+   "Ratt 2020#48",
+   "Normal génétique 2018#20"
+  ],
+  [
+   "Ratt 2022#45",
+   "Ratt 2019#39"
+  ],
+  [
+   "Novembre 2024#43",
+   "Septembre 2024#43",
+   "Normal génétique 2018#34",
+   "normal 2025#44"
+  ],
+  [
+   "Décembre 2024#43",
+   "Mai 2024#44"
+  ],
+  [
+   "Mai 2023#48",
+   "Normal génétique 2017#20",
+   "Ratt 2021#43"
+  ],
+  [
+   "Novembre 2024#42",
+   "Septembre 2024#42",
+   "Mai 2023#43",
+   "Ratt 2021#44",
+   "Normal génétique 2018#32",
+   "Décembre 2024#45"
+  ],
+  [
+   "Mai 2024#46",
+   "Mai 2023#45",
+   "Ratt 2022#46",
+   "Normal 2021#41",
+   "Normal génétique 2018#39"
+  ],
+  [
+   "Novembre 2024#48",
+   "Septembre 2024#48",
+   "Ratt 2022#43",
+   "Normal génétique 2018#21",
+   "Normal génétique 2017#17"
+  ],
+  [
+   "normal 2025#43",
+   "Décembre 2024#46",
+   "Mai 2024#47",
+   "Normal génétique 2018#6"
+  ],
+  [
+   "Novembre 2024#46",
+   "Septembre 2024#46",
+   "Normal génétique 2018#8"
+  ],
+  [
+   "Ratt 2022#35",
+   "Ratt 2019#35",
+   "Normal génétique 2018#2"
+  ],
+  [
+   "Décembre 2024#50",
+   "Ratt 2022#39",
+   "Normal 2019#38"
+  ],
+  [
+   "Normal 2020#16",
+   "Ratt 2020#15"
+  ],
+  [
+   "Normal 2019#20",
+   "Ratt 2019#21"
+  ],
+  [
+   "normal 2025#35",
+   "Normal 2022#36",
+   "Normal génétique 2018#3"
+  ],
+  [
+   "Décembre 2024#48",
+   "Mai 2024#50",
+   "Normal 2021#35",
+   "Normal 2020#37"
+  ],
+  [
+   "Décembre 2024#49",
+   "Novembre 2024#38",
+   "Septembre 2024#38",
+   "Ratt 2022#36",
+   "Normal génétique 2017#3",
+   "Ratt 2020#36"
+  ],
+  [
+   "Novembre 2024#36",
+   "Septembre 2024#36",
+   "Mai 2024#37"
+  ],
+  [
+   "Décembre 2024#39",
+   "Mai 2024#40",
+   "Ratt 2022#41",
+   "Ratt 2020#37",
+   "Ratt 2019#36",
+   "Normal génétique 2017#47"
+  ],
+  [
+   "Ratt 2021#40",
+   "Normal génétique 2018#7"
+  ],
+  [
+   "Novembre 2024#37",
+   "Septembre 2024#37",
+   "Mai 2024#38",
+   "Ratt 2021#36"
+  ],
+  [
+   "Normal 2022#42",
+   "Normal génétique 2017#13"
+  ],
+  [
+   "normal 2025#36",
+   "Novembre 2024#40",
+   "Septembre 2024#40",
+   "Ratt 2020#47",
+   "Normal génétique 2018#12",
+   "Normal génétique 2017#12"
+  ],
+  [
+   "Normal 2022#37",
+   "Ratt 2021#38"
+  ],
+  [
+   "Mai 2024#39",
+   "Normal 2022#38",
+   "Normal génétique 2018#5"
+  ],
+  [
+   "Ratt 2019#46",
+   "Normal génétique 2017#8"
+  ],
+  [
+   "normal 2025#38",
+   "Normal 2022#41",
+   "Normal 2019#36",
+   "Normal génétique 2018#10",
+   "Normal génétique 2017#6"
+  ],
+  [
+   "Décembre 2024#40",
+   "Mai 2024#41"
+  ],
+  [
+   "Mai 2023#36",
+   "Normal génétique 2018#4"
+  ],
+  [
+   "normal 2025#37",
+   "Ratt 2021#47",
+   "Ratt 2020#41",
+   "Normal génétique 2018#9",
+   "Normal génétique 2017#9"
+  ],
+  [
+   "Novembre 2024#39",
+   "Septembre 2024#39",
+   "Ratt 2022#42",
+   "Normal génétique 2017#10"
+  ],
+  [
+   "Novembre 2024#50",
+   "Septembre 2024#50",
+   "Normal 2021#42",
+   "Ratt 2020#38"
+  ],
+  [
+   "Normal 2019#41",
+   "Ratt 2019#37",
+   "Normal génétique 2018#13"
+  ],
+  [
+   "Mai 2023#44",
+   "Normal génétique 2018#35"
+  ],
+  [
+   "Ratt 2019#48",
+   "Normal génétique 2017#41"
+  ],
+  [
+   "Ratt 2021#42",
+   "Normal génétique 2017#43"
+  ],
+  [
+   "Décembre 2024#17",
+   "Novembre 2024#9",
+   "Septembre 2024#9"
+  ],
+  [
+   "Novembre 2024#8",
+   "Septembre 2024#8"
+  ],
+  [
+   "Normal 2022#10",
+   "Ratt 2021#10"
+  ],
+  [
+   "Ratt 2022#38",
+   "Ratt 2020#42"
+  ],
+  [
+   "Normal 2022#44",
+   "Normal 2019#45"
+  ],
+  [
+   "Décembre 2024#44",
+   "Mai 2024#45"
+  ],
+  [
+   "Novembre 2024#44",
+   "Septembre 2024#44",
+   "Ratt 2022#50",
+   "Ratt 2020#39",
+   "Normal génétique 2018#50"
+  ],
+  [
+   "Décembre 2024#36",
+   "Novembre 2024#45",
+   "Septembre 2024#45",
+   "Normal génétique 2018#38"
+  ],
+  [
+   "Normal 2022#45",
+   "Normal génétique 2017#34"
+  ],
+  [
+   "Ratt 2019#44",
+   "Normal génétique 2018#31"
+  ],
+  [
+   "normal 2025#48",
+   "Mai 2023#49",
+   "Normal 2022#46",
+   "Normal génétique 2017#38"
+  ],
+  [
+   "Ratt 2020#49",
+   "Normal génétique 2017#35"
+  ],
+  [
+   "Ratt 2019#38",
+   "Normal génétique 2017#32"
+  ],
+  [
+   "Ratt 2022#49",
+   "Normal 2021#40",
+   "Ratt 2020#43",
+   "Normal génétique 2017#31"
+  ],
+  [
+   "normal 2025#41",
+   "Ratt 2021#50",
+   "Normal 2019#50"
+  ],
+  [
+   "normal 2025#42",
+   "Normal génétique 2017#37"
+  ],
+  [
+   "Normal 2022#49",
+   "Normal génétique 2018#46"
+  ],
+  [
+   "Normal 2022#50",
+   "Normal génétique 2018#47"
+  ],
+  [
+   "Normal 2020#17",
+   "Ratt 2020#16"
+  ],
+  [
+   "Décembre 2024#31",
+   "Mai 2024#31"
+  ],
+  [
+   "Novembre 2024#31",
+   "Septembre 2024#31"
+  ],
+  [
+   "Novembre 2024#32",
+   "Septembre 2024#32",
+   "Mai 2024#32"
+  ]
+ ],
+ "cases": [
+  {
+   "show": [
+    "normal 2025#1",
+    "normal 2025#2"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2025#3",
+    "normal 2025#4",
+    "normal 2025#5",
+    "normal 2025#6"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2025#10",
+    "normal 2025#11",
+    "normal 2025#12"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "normal 2025#13",
+    "normal 2025#14"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Décembre 2024#11",
+    "Décembre 2024#12",
+    "Décembre 2024#13",
+    "Décembre 2024#14",
+    "Décembre 2024#15",
+    "Décembre 2024#16"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Novembre 2024#1",
+    "Novembre 2024#2",
+    "Novembre 2024#3",
+    "Novembre 2024#4"
+   ],
+   "rep": [
+    "Septembre 2024#1",
+    "Septembre 2024#2",
+    "Septembre 2024#3",
+    "Septembre 2024#4"
+   ]
+  },
+  {
+   "show": [
+    "Novembre 2024#5",
+    "Novembre 2024#6",
+    "Novembre 2024#7"
+   ],
+   "rep": [
+    "Septembre 2024#5",
+    "Septembre 2024#6",
+    "Septembre 2024#7"
+   ]
+  },
+  {
+   "show": [
+    "Novembre 2024#10",
+    "Novembre 2024#11"
+   ],
+   "rep": [
+    "Septembre 2024#10",
+    "Septembre 2024#11",
+    "Normal 2019#9",
+    "Normal 2019#10"
+   ]
+  },
+  {
+   "show": [
+    "Novembre 2024#12",
+    "Novembre 2024#13"
+   ],
+   "rep": [
+    "Septembre 2024#12",
+    "Septembre 2024#13",
+    "Normal 2019#11",
+    "Normal 2019#12"
+   ]
+  },
+  {
+   "show": [
+    "Novembre 2024#14",
+    "Novembre 2024#15"
+   ],
+   "rep": [
+    "Septembre 2024#14",
+    "Septembre 2024#15",
+    "Normal 2019#13",
+    "Normal 2019#14"
+   ]
+  },
+  {
+   "show": [
+    "Novembre 2024#16",
+    "Novembre 2024#17"
+   ],
+   "rep": [
+    "Septembre 2024#16",
+    "Septembre 2024#17",
+    "Normal 2019#15",
+    "Normal 2019#16"
+   ]
+  },
+  {
+   "show": [
+    "Mai 2024#1",
+    "Mai 2024#2"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Mai 2024#3",
+    "Mai 2024#4"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Mai 2024#5",
+    "Mai 2024#6"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Mai 2024#7",
+    "Mai 2024#8"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Mai 2024#9",
+    "Mai 2024#10"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Mai 2024#12",
+    "Mai 2024#13"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Mai 2024#14",
+    "Mai 2024#15",
+    "Mai 2024#16",
+    "Mai 2024#17"
+   ],
+   "rep": [
+    "Normal 2022#13",
+    "Normal 2022#14",
+    "Normal 2022#15",
+    "Normal 2022#16"
+   ]
+  },
+  {
+   "show": [
+    "Mai 2023#9",
+    "Mai 2023#10",
+    "Mai 2023#11",
+    "Mai 2023#12",
+    "Mai 2023#13"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Mai 2023#14",
+    "Mai 2023#15",
+    "Mai 2023#16",
+    "Mai 2023#17"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2022#1",
+    "Normal 2022#2",
+    "Normal 2022#3",
+    "Normal 2022#4",
+    "Normal 2022#5"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2022#6",
+    "Normal 2022#7"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2022#8",
+    "Normal 2022#9"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2022#11",
+    "Normal 2022#12"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2022#1",
+    "Ratt 2022#2",
+    "Ratt 2022#3",
+    "Ratt 2022#4"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2022#5",
+    "Ratt 2022#6",
+    "Ratt 2022#7",
+    "Ratt 2022#8"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2022#15",
+    "Ratt 2022#16",
+    "Ratt 2022#17"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2021#1",
+    "Normal 2021#2",
+    "Normal 2021#3",
+    "Normal 2021#4",
+    "Normal 2021#5",
+    "Normal 2021#6"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2021#7",
+    "Normal 2021#8",
+    "Normal 2021#9",
+    "Normal 2021#10"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2021#15",
+    "Normal 2021#16"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2021#1",
+    "Ratt 2021#2",
+    "Ratt 2021#3",
+    "Ratt 2021#4",
+    "Ratt 2021#5",
+    "Ratt 2021#6"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2021#7",
+    "Ratt 2021#8",
+    "Ratt 2021#9"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2021#11",
+    "Ratt 2021#12"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2021#13",
+    "Ratt 2021#14"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2020#1",
+    "Normal 2020#2",
+    "Normal 2020#3",
+    "Normal 2020#4",
+    "Normal 2020#5"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2020#7",
+    "Normal 2020#8",
+    "Normal 2020#9",
+    "Normal 2020#10"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2020#11",
+    "Normal 2020#12",
+    "Normal 2020#13",
+    "Normal 2020#14"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2020#1",
+    "Ratt 2020#2",
+    "Ratt 2020#3",
+    "Ratt 2020#4"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2020#5",
+    "Ratt 2020#6",
+    "Ratt 2020#7",
+    "Ratt 2020#8",
+    "Ratt 2020#9"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2020#10",
+    "Ratt 2020#11",
+    "Ratt 2020#12",
+    "Ratt 2020#13",
+    "Ratt 2020#14"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal 2019#1",
+    "Normal 2019#2",
+    "Normal 2019#3",
+    "Normal 2019#4",
+    "Normal 2019#5"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2019#1",
+    "Ratt 2019#2",
+    "Ratt 2019#3",
+    "Ratt 2019#4",
+    "Ratt 2019#5",
+    "Ratt 2019#6"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2019#7",
+    "Ratt 2019#8",
+    "Ratt 2019#9"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2019#10",
+    "Ratt 2019#11"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2019#12",
+    "Ratt 2019#13"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2019#14",
+    "Ratt 2019#15"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Ratt 2019#16",
+    "Ratt 2019#17"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal génétique 2018#22",
+    "Normal génétique 2018#23",
+    "Normal génétique 2018#24",
+    "Normal génétique 2018#25",
+    "Normal génétique 2018#26"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal génétique 2017#21",
+    "Normal génétique 2017#22",
+    "Normal génétique 2017#23",
+    "Normal génétique 2017#24",
+    "Normal génétique 2017#25",
+    "Normal génétique 2017#26"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Normal génétique 2017#28",
+    "Normal génétique 2017#29",
+    "Normal génétique 2017#30"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Mai 2023#38",
+    "Mai 2023#39"
+   ],
+   "rep": [
+    "Normal génétique 2018#14",
+    "Normal génétique 2018#15"
+   ]
+  },
+  {
+   "show": [
+    "Normal génétique 2017#48",
+    "Normal génétique 2017#49",
+    "Normal génétique 2017#50"
+   ],
+   "rep": []
+  }
+ ],
+ "invert": [
+  "Ratt 2021#22",
+  "Ratt 2022#48",
+  "Normal 2021#46",
+  "Ratt 2022#46",
+  "Normal génétique 2018#38",
+  "Ratt 2022#49"
+ ]
+}

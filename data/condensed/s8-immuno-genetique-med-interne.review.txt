@@ -1,0 +1,176 @@
+# s8-immuno-genetique-med-interne — hand review
+# NB: Novembre 2024 ≡ Septembre 2024 (même épreuve) → cas en repeat
+# --- Immunologie ---
+# anticorps monoclonaux: antitumoraux vs immunomodulateurs
+split G2: Mai 2024#34
+# anticorps pathogènes: question différente selon l'anticorps
+split G24: Décembre 2024#25
+split G24: Novembre 2024#24, Septembre 2024#24, Normal 2021#26
+split G24: Mai 2024#25, Ratt 2021#26
+split G24: Ratt 2020#19
+# tolérance: centrale/périphérique, T/B, sauf → chaque question distincte
+split G25: Ratt 2022#24
+split G25: Normal 2020#18
+split G25: Ratt 2020#18
+split G25: Normal 2019#17
+# vascularite vs SAPL
+split G27: Décembre 2024#28
+# néphrite lupique vs bilan lupus
+split G30: Mai 2023#28
+# DIP: dépistage humoral / diagnostic / cellulaire
+split G65: Décembre 2024#18
+split G65: Mai 2024#19
+split G66: Mai 2024#18
+# nourrisson: SCID vs humoral
+split G67: Ratt 2020#21
+split G67: Ratt 2019#23
+split G72: Ratt 2019#25
+# hypersensibilité: type II / III / IV
+split G89: Mai 2024#22, Normal 2019#27
+join G111 Mai 2023#22 Normal 2021#23 Ratt 2021#23 Ratt 2020#25
+split G91: Ratt 2020#26
+# anaphylactique vs anaphylactoïde
+join G116 Normal 2019#26
+invert: Ratt 2021#22
+# cytokines pro- vs anti-allergiques
+split G115: Novembre 2024#20, Septembre 2024#20
+# échappement: virus vs parasites ; antiviral vs mycobactéries ; COVID
+split G130: Normal 2019#32
+split G131: Ratt 2019#32
+split G132: Ratt 2020#29
+# CAR-T vs anti-checkpoints ; anti-tumoral vs antibactérien
+split G145: Décembre 2024#30, Mai 2024#30, Mai 2023#32
+join G135 Normal 2019#31
+split G146: Ratt 2022#29
+# anti-calcineurine vs anti-métabolites
+split G154: Décembre 2024#33
+# BCG vs ROR
+split G359: Novembre 2024#31, Septembre 2024#31
+# --- Génétique ---
+# phénotype / locus / génotype / allèle
+split G163: Ratt 2019#34
+join Ratt 2019#34 Mai 2023#37 Normal génétique 2017#2
+split G162: Normal 2020#35
+# hémizygote composite vs hémizygote
+split G164: Novembre 2024#35, Septembre 2024#35
+# risque facile vs difficile
+invert: Ratt 2022#48, Normal 2021#46
+# caryotype: nouveau-né / adolescent / enfant-adolescent
+split G46: Mai 2024#43
+split G46: Ratt 2022#40, Normal 2021#50
+# transmission dominante vs récessive liée à l'X
+split G84: Normal 2019#43, Normal génétique 2017#40
+# génétique des populations: problèmes différents
+split G86: Ratt 2022#37
+split G86: Normal 2021#37
+split G86: Normal 2019#35
+split G86: Normal génétique 2017#7
+split G88: Normal génétique 2018#49
+split G88: Normal génétique 2017#15
+# Edwards vs Patau vs vignette mixte
+split G168: Mai 2024#42, Normal 2022#43, Ratt 2021#41, Ratt 2020#40, Normal génétique 2017#27
+split G168: Ratt 2022#47
+# un seul chromosome vs deux chromosomes
+split G169: Ratt 2022#45, Ratt 2019#39
+# Wolf-Hirschhorn / cri du chat / caryotype des parents
+split G170: Novembre 2024#43, Septembre 2024#43, Normal génétique 2018#34
+split G170: Mai 2023#48, Normal génétique 2017#20
+# normal 2025#44: énoncé « cri de chat » (clé officielle del(4)) → avec les cri du chat
+join Novembre 2024#43 normal 2025#44
+join Mai 2023#48 Ratt 2021#43
+# Turner vs trisomie 21
+join G172 Décembre 2024#45
+invert: Ratt 2022#46
+# aneuploïdie vs aneuploïdie des autosomes ; triploïdie vs tétraploïdie
+split G175: Normal 2022#39
+split G176: Ratt 2020#35
+# facteurs de risque: âge maternel / consanguinité / âge paternel
+split G258: normal 2025#35, Normal 2022#36, Normal génétique 2018#3
+split G258: Décembre 2024#48, Mai 2024#50, Normal 2021#35, Normal 2020#37
+join G273 Novembre 2024#38 Septembre 2024#38 Ratt 2022#36 Normal génétique 2017#3 Ratt 2020#36
+# arbres généalogiques: figures différentes → regrouper par réponse seulement
+split G259: Ratt 2021#49
+split G259: Ratt 2020#50, Normal génétique 2017#48
+split G261: Normal 2022#42, Normal génétique 2017#13
+split G261: Ratt 2019#50
+split G270: Normal génétique 2017#14
+# calculs de risque: scénarios différents
+split G260: Ratt 2021#40, Normal génétique 2018#7
+split G260: Normal génétique 2017#49
+join G260 Normal génétique 2017#47
+split G262: Normal 2019#37
+split G263: Normal 2022#37, Ratt 2021#38
+split G263: Normal 2021#36
+split G264: Décembre 2024#38
+split G264: Ratt 2019#46, Normal génétique 2017#8
+split G266: Mai 2023#36, Normal génétique 2018#4
+split G266: Normal génétique 2017#50
+# Klinefelter vs Turner ; syndromes divers
+split G327: Décembre 2024#44, Mai 2024#45
+split G326: normal 2025#40
+split G326: Ratt 2022#38, Ratt 2020#42
+split G326: Normal 2022#44, Normal 2019#45
+split G326: Ratt 2019#41
+split G326: Normal génétique 2017#28
+invert: Normal génétique 2018#38
+invert: Ratt 2022#49
+# --- Médecine interne ---
+split G221: Mai 2023#7
+split G281: Mai 2023#11
+split G281: Normal 2022#1
+split G375: Normal 2021#3, Normal 2019#2
+# --- Cas cliniques ---
+case: normal 2025#1, normal 2025#2
+case: normal 2025#3, normal 2025#4, normal 2025#5, normal 2025#6
+case: normal 2025#10, normal 2025#11, normal 2025#12
+case: normal 2025#13, normal 2025#14
+case: Décembre 2024#11, Décembre 2024#12, Décembre 2024#13, Décembre 2024#14, Décembre 2024#15, Décembre 2024#16
+case: Novembre 2024#1, Novembre 2024#2, Novembre 2024#3, Novembre 2024#4 | Septembre 2024#1, Septembre 2024#2, Septembre 2024#3, Septembre 2024#4
+case: Novembre 2024#5, Novembre 2024#6, Novembre 2024#7 | Septembre 2024#5, Septembre 2024#6, Septembre 2024#7
+case: Novembre 2024#10, Novembre 2024#11 | Septembre 2024#10, Septembre 2024#11, Normal 2019#9, Normal 2019#10
+case: Novembre 2024#12, Novembre 2024#13 | Septembre 2024#12, Septembre 2024#13, Normal 2019#11, Normal 2019#12
+case: Novembre 2024#14, Novembre 2024#15 | Septembre 2024#14, Septembre 2024#15, Normal 2019#13, Normal 2019#14
+case: Novembre 2024#16, Novembre 2024#17 | Septembre 2024#16, Septembre 2024#17, Normal 2019#15, Normal 2019#16
+case: Mai 2024#1, Mai 2024#2
+case: Mai 2024#3, Mai 2024#4
+case: Mai 2024#5, Mai 2024#6
+case: Mai 2024#7, Mai 2024#8
+case: Mai 2024#9, Mai 2024#10
+case: Mai 2024#12, Mai 2024#13
+# GPA: même vignette Mai 2024 ≡ Normal 2022
+case: Mai 2024#14, Mai 2024#15, Mai 2024#16, Mai 2024#17 | Normal 2022#13, Normal 2022#14, Normal 2022#15, Normal 2022#16
+case: Mai 2023#9, Mai 2023#10, Mai 2023#11, Mai 2023#12, Mai 2023#13
+case: Mai 2023#14, Mai 2023#15, Mai 2023#16, Mai 2023#17
+case: Normal 2022#1, Normal 2022#2, Normal 2022#3, Normal 2022#4, Normal 2022#5
+case: Normal 2022#6, Normal 2022#7
+case: Normal 2022#8, Normal 2022#9
+case: Normal 2022#11, Normal 2022#12
+case: Ratt 2022#1, Ratt 2022#2, Ratt 2022#3, Ratt 2022#4
+case: Ratt 2022#5, Ratt 2022#6, Ratt 2022#7, Ratt 2022#8
+case: Ratt 2022#15, Ratt 2022#16, Ratt 2022#17
+case: Normal 2021#1, Normal 2021#2, Normal 2021#3, Normal 2021#4, Normal 2021#5, Normal 2021#6
+case: Normal 2021#7, Normal 2021#8, Normal 2021#9, Normal 2021#10
+case: Normal 2021#15, Normal 2021#16
+case: Ratt 2021#1, Ratt 2021#2, Ratt 2021#3, Ratt 2021#4, Ratt 2021#5, Ratt 2021#6
+case: Ratt 2021#7, Ratt 2021#8, Ratt 2021#9
+case: Ratt 2021#11, Ratt 2021#12
+case: Ratt 2021#13, Ratt 2021#14
+case: Normal 2020#1, Normal 2020#2, Normal 2020#3, Normal 2020#4, Normal 2020#5
+case: Normal 2020#7, Normal 2020#8, Normal 2020#9, Normal 2020#10
+case: Normal 2020#11, Normal 2020#12, Normal 2020#13, Normal 2020#14
+case: Ratt 2020#1, Ratt 2020#2, Ratt 2020#3, Ratt 2020#4
+case: Ratt 2020#5, Ratt 2020#6, Ratt 2020#7, Ratt 2020#8, Ratt 2020#9
+case: Ratt 2020#10, Ratt 2020#11, Ratt 2020#12, Ratt 2020#13, Ratt 2020#14
+case: Normal 2019#1, Normal 2019#2, Normal 2019#3, Normal 2019#4, Normal 2019#5
+case: Ratt 2019#1, Ratt 2019#2, Ratt 2019#3, Ratt 2019#4, Ratt 2019#5, Ratt 2019#6
+case: Ratt 2019#7, Ratt 2019#8, Ratt 2019#9
+case: Ratt 2019#10, Ratt 2019#11
+case: Ratt 2019#12, Ratt 2019#13
+case: Ratt 2019#14, Ratt 2019#15
+case: Ratt 2019#16, Ratt 2019#17
+# génétique: translocation robertsonienne (14;21), arbre + risque, syndrome de Wolf
+case: Normal génétique 2018#22, Normal génétique 2018#23, Normal génétique 2018#24, Normal génétique 2018#25, Normal génétique 2018#26
+case: Normal génétique 2017#21, Normal génétique 2017#22, Normal génétique 2017#23, Normal génétique 2017#24, Normal génétique 2017#25, Normal génétique 2017#26
+case: Normal génétique 2017#28, Normal génétique 2017#29, Normal génétique 2017#30
+case: Mai 2023#38, Mai 2023#39 | Normal génétique 2018#14, Normal génétique 2018#15
+case: Normal génétique 2017#48, Normal génétique 2017#49, Normal génétique 2017#50
