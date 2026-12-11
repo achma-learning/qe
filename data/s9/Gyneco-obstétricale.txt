@@ -639,7 +639,7 @@ C] La prééclampsie est favorisée par le DG
 D] La menace d'accouchement prématurée est plus fréquente en cas de DG
 E] Le traitement réduit les complications
 
-Correction officielle - Février 2025 Q1 = A,B,C,E
+Correction officielle - Février 2025 Q1 = A,B,C,E (Rectifiée — grille : D)
 
 # Février 2025 Q2 - diabete et grossesse
 
@@ -651,7 +651,7 @@ C] Le DG augmente le risque d'hypoglycémies néonatales
 D] Le DG augmente le risque de détresse respiratoire
 E] Le DG augmente le risque de septicémies néonatales
 
-Correction officielle - Février 2025 Q2 = A,C
+Correction officielle - Février 2025 Q2 = A,C (Rectifiée — grille : B,D,E)
 
 # Février 2025 Q3 - allo immunisation foeto maternelle
 
@@ -783,7 +783,7 @@ C] D'un accouchement prématuré provoqué ou spontané
 D] D'une insuffisance cardiaque
 E] D'une infection urinaire à répétition
 
-Correction officielle - Février 2025 Q13 = A,B,C,D,E
+Correction officielle - Février 2025 Q13 = A,B,C,D,E (Rectifiée — grille : A,B,C)
 
 # Février 2025 Q14 - grossesse multiples
 
@@ -795,7 +795,7 @@ C] Le syndrome de transfuseur- transfusé est suspecté si discordance du liquid
 D] Les modalités et le lieu de l'accouchement doivent être déterminés précocement
 E] Il n'y a pas de risque supplémentaire d'accouchement prématuré
 
-Correction officielle - Février 2025 Q14 = A,C,D
+Correction officielle - Février 2025 Q14 = A,C,D (Rectifiée — grille : A,C,E)
 
 # Février 2025 Q15 - ryhtme de suivi de la grossesse
 
@@ -843,7 +843,7 @@ C] un rythme réactif
 D] des décélérations précoces au cours de l'expulsion
 E] des ralentissements répétés persistants
 
-Correction officielle - Février 2025 Q18 = E
+Correction officielle - Février 2025 Q18 = E (Rectifiée)
 
 # Février 2025 Q19 - hematome retro placentaire
 
@@ -1023,7 +1023,7 @@ C] L'interruption médicale de grossesse est obligatoire.
 D] Peut être évitée par la vaccination de la mère avant la conception.
 E] Expose au risque de fœtopathie
 
-Correction officielle - Février 2025 Q33 = A,B,D,E
+Correction officielle - Février 2025 Q33 = A,B,D,E (Rectifiée — grille : A,B,C,D)
 
 # Février 2025 Q34 - hepatite virales et grossesse
 
@@ -1059,7 +1059,7 @@ C] Les microprogestatifs doivent s'administrer pendant 3 semaines suivies d'une 
 D] La contraception d'urgence n'est pas autorisée chez les mineures
 E] La contraception œstroprogestative peut s'administrer sous forme de patch.
 
-Correction officielle - Février 2025 Q36 = E
+Correction officielle - Février 2025 Q36 = E (Rectifiée — grille : A,B,C,D)
 
 # Février 2025 Q37 - cancers de l'endometre
 
@@ -1071,7 +1071,7 @@ C] Vous demandez une IRM pelvienne
 D] Vous prescrivez une échographie pelvienne par voie sus-pubienne et endovaginale
 E] Vous prescrivez le dosage du marqueur tumoral CA19-9
 
-Correction officielle - Février 2025 Q37 = C,E
+Correction officielle - Février 2025 Q37 = C,E (Rectifiée)
 
 # Février 2025 Q38 - maladie inflammatoire du pelvis
 
@@ -1095,7 +1095,7 @@ C] Elle peut s'accompagner d'un impubérisme
 D] La radiographie de la main est un des examens du bilan
 E] Un des diagnostics est le simple retard pubertaire
 
-Correction officielle - Février 2025 Q39 = C,D,E
+Correction officielle - Février 2025 Q39 = C,D,E (Rectifiée — grille : A,B)
 
 # Février 2025 Q40 - cycle menstruelle + puberte
 
@@ -1107,7 +1107,7 @@ C] Les mastodynies
 D] Les dyspareunies
 E] L'hirsutisme
 
-Correction officielle - Février 2025 Q40 = A,E
+Correction officielle - Février 2025 Q40 = A,E (Rectifiée — grille : B,C,D)
 
 # Février 2025 Q41 - Contraception
 
@@ -1119,7 +1119,7 @@ C] Il est valable 5 ans
 D] Il peut être responsable de spanioménorrhée
 E] Sa durée maximale est de 2 ans
 
-Correction officielle - Février 2025 Q41 = A,B
+Correction officielle - Février 2025 Q41 = A,B (Rectifiée — grille : C,D,E)
 
 # Février 2025 Q42 - menopause
 
@@ -1131,7 +1131,7 @@ C] Les dyspareunies ne font pas partie des symptômes de la ménopause
 D] Les urgences mictionnelles ne font pas partie des symptômes de la ménopause
 E] Les bouffées vasomotrices ne font pas partie des symptômes de la ménopause
 
-Correction officielle - Février 2025 Q42 = A
+Correction officielle - Février 2025 Q42 = A (Rectifiée — grille : B,C,D,E)
 
 # Février 2025 Q43 - infection urinaire et grossesse
 
@@ -1143,7 +1143,7 @@ C] Hépatites B et C
 D] Herpès virus
 E] VIH-1 et et 2
 
-Correction officielle - Février 2025 Q43 = B,C,E
+Correction officielle - Février 2025 Q43 = B,C,E (Rectifiée — grille : D)
 
 # Février 2025 Q44 - cancers du col uterin
 
