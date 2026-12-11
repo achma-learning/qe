@@ -1,0 +1,110 @@
+# s10-nephro-uro — hand review
+# --- clinical cases ---
+case: ratt 2025#35, ratt 2025#36, ratt 2025#37 | Décembre 2024#7, Mai 2023#43, Mai 2023#44
+case: Mai 2024#1, Mai 2024#2, Mai 2024#3, Mai 2024#4
+case: Décembre 2024#4, Décembre 2024#5, Décembre 2024#6 | Mai 2022#28, Mai 2022#29, Mai 2022#30
+case: Juin 2023#45, Juin 2023#46, Juin 2023#47, Juin 2023#48
+case: Mai 2023#40, Mai 2023#41, Mai 2023#42
+case: Juin 2020#25, Juin 2020#26, Juin 2020#27, Juin 2020#28
+case: Normal 2025#25, Normal 2025#26, Normal 2025#27, Normal 2025#28, Normal 2025#29
+case: Septembre 2020#25, Septembre 2020#26, Septembre 2020#27, Septembre 2020#28 | Mai 2024#5, Mai 2024#6, Mai 2024#7
+case: Mai 2021#25, Mai 2021#26, Mai 2021#27, Mai 2021#28, Mai 2021#29, Mai 2021#30
+case: ratt 2025#25, ratt 2025#26, ratt 2025#27, ratt 2025#28
+case: Juin 2022#45, Juin 2022#46, Juin 2022#47 | Mai 2019#5, Mai 2019#6, Mai 2019#7, Mai 2018#5, Mai 2018#6, Mai 2018#7
+case: Juin 2022#42, Juin 2022#43, Juin 2022#44
+case: Mai 2022#33, Mai 2022#34
+case: Juin 2023#40, Juin 2023#41, Juin 2023#42
+case: Mai 2018#21, Mai 2018#22, Mai 2018#23
+case: Juin 2022#25, Juin 2022#26 | Septembre 2020#31, Septembre 2020#32
+case: Juin 2021#27, Juin 2021#28 | Juin 2020#33, Juin 2020#34
+case: Juin 2021#25, Juin 2021#26 | Juin 2020#31, Juin 2020#32
+case: Mai 2021#11, Mai 2021#12, Mai 2021#13, Mai 2021#14, Mai 2021#15, Mai 2021#16, Mai 2021#17
+case: Mai 2021#18, Mai 2021#19, Mai 2021#20
+case: Mai 2019#41, Mai 2019#42, Mai 2019#43, Mai 2019#44, Mai 2019#45
+case: Mai 2019#46, Mai 2019#47, Mai 2019#48, Mai 2019#49, Mai 2019#50
+case: ratt 2025#32, ratt 2025#33, ratt 2025#34
+case: Normal 2025#36, Normal 2025#37
+case: Normal 2025#41, Normal 2025#42, Normal 2025#43
+case: Décembre 2024#27, Décembre 2024#28, Décembre 2024#29, Décembre 2024#30, Décembre 2024#31
+case: Décembre 2024#32, Décembre 2024#33, Décembre 2024#34, Décembre 2024#35, Décembre 2024#36
+case: Septembre 2020#40, Septembre 2020#41, Septembre 2020#42 | Juin 2023#38, Juin 2023#39
+case: Juin 2022#39, Juin 2022#40, Juin 2022#41
+case: Mai 2022#31, Mai 2022#32
+case: Mai 2022#35, Mai 2022#36
+case: Juin 2022#27, Juin 2022#28, Juin 2022#29, Juin 2022#30 | Septembre 2020#33, Septembre 2020#34, Septembre 2020#35, Septembre 2020#36
+case: Juin 2021#31, Juin 2021#32
+case: Juin 2020#37, Juin 2020#38, Juin 2020#39, Juin 2020#40, Juin 2020#41, Juin 2020#42
+case: Juin 2020#35, Juin 2020#36
+case: Juin 2020#47, Juin 2020#48 | Juin 2022#36
+case: Septembre 2020#37, Septembre 2020#38
+case: Mai 2018#19, Mai 2018#20
+case: Mai 2018#16, Mai 2018#17, Mai 2018#18
+case: Mai 2018#28, Mai 2018#29, Mai 2018#30
+# --- question groups ---
+join G10 G11
+join G109 G110
+join G111 G116 G123
+join G118 G119
+join G117 G122
+# obstructifs vs irritatifs
+split G126: Mai 2023#37, Juin 2021#45, Mai 2019#1
+join G125 G129
+invert: ratt 2025#42
+join G146 G155
+join G144 G156
+join G142 G145
+join G157 G160
+invert: ratt 2025#40, ratt 2025#39
+split G168: Juin 2021#40
+join G168 G181 G187
+split G171: ratt 2025#41
+join G173 G176 G180
+join G167 G184
+join G179 G182
+join G188 G196
+split G189: Juin 2020#12
+join G19 Mai 2018#39
+join G192 G195
+join G193 G197
+join G190 G199
+join G205 G206 G207 G210 G211
+join G208 G209
+join G213 G227
+join G219 G220
+join G214 G215 G216 G217 G226 G228
+join G218 G221
+invert: ratt 2025#43
+join G243 G255
+join G258 G260
+join G256 G268
+split G269: Mai 2018#35
+join G90 Juin 2022#17
+join G269 G272
+join G273 G275
+join G274 G280
+# IRC avec / sans diminution de taille / sans anémie — opposite questions
+split G281: Décembre 2024#50, Mai 2024#50, Juin 2020#24, Mai 2022#24
+split G281: Juin 2021#22, Septembre 2020#22
+split G282: Décembre 2024#48, Mai 2024#48, Juin 2023#22, Mai 2022#22, Juin 2020#22
+join G284 G289
+join G288 G292
+join G296 G317
+join G299 G316 G321
+join G325 G337 G339
+join G326 G338
+join G324 G341
+split G342: Mai 2024#46
+join G342 G344
+# NTIC distale vs proximale
+join G360 Juin 2022#23
+join G370 G376
+join G411 G412
+join G394 G395
+join G393 G396 G400
+join G402 G404 G405
+invert: ratt 2025#38
+join G417 G418
+join G421 G429
+join G422 G426
+join G423 G425 G427
+join G416 G430
