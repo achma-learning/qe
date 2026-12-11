@@ -1155,6 +1155,8 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 /* Once checked, the second Next is the same as the primary button: keep its
    place (nothing moves under the cursor or the thumb) but don't show it. */
 .controls .is-dup { visibility: hidden; }
+/* Inline banners (⊘ annulée, ↻ rectifiée) start at the column's left edge. */
+.viewer .qpane > .annul-banner { margin-left: max(0px, calc((100% - var(--col)) / 2)); }
 .controls + .feedback { margin-top: 12px; }
 
 /* Laptop / desktop (mouse): the button bar stays on screen at the bottom of
@@ -1784,6 +1786,9 @@ html.light .pl-row:nth-child(even) { background: rgba(0,0,0,.018); }
 }
 .review-item .annul-banner { margin: 6px 0 4px; }
 .answer-sheet tr.as-annul .as-qn::after { content: " ⊘"; color: var(--text-dim); }
+/* Correction rectifiée par la faculté: same banner, amber edge. */
+.annul-banner.rect-banner { background: rgba(245,158,11,.12); color: var(--warn); border-color: var(--warn); margin-right: 6px; }
+.answer-sheet tr.as-rect .as-qn::after { content: " ↻"; color: var(--warn); }
 
 /* ===== Condensé (condensed.html) ===== */
 .cd-landing { max-width: 980px; margin: 24px auto; padding: 0 16px; }

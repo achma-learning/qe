@@ -227,10 +227,20 @@
 
   // Dark banner above a question the faculty annulled (still corrected and
   // scored as a normal question).
-  function annulBannerHtml(q) {
-    return q && q.annulled
+  // Banners above a question: annulled by the faculty, or corrected with a
+  // rectified key (q.rectified = the original grid's letters, maybe empty).
+  // The original grid key is only shown once the answer is revealed, so it
+  // never hints at the answer beforehand.
+  function annulBannerHtml(q, revealed) {
+    if (!q) return '';
+    let html = q.annulled
       ? `<div class="annul-banner" title="Question annulée par la faculté — corrigée ici comme une question normale">⊘ Question annulée</div>`
       : '';
+    if (q.rectified) {
+      const was = revealed && q.rectified.length ? ` — grille initiale : ${q.rectified.join('')}` : '';
+      html += `<div class="annul-banner rect-banner" title="La faculté a rectifié la correction de cette question : la clé utilisée ici est la clé rectifiée.">↻ Correction rectifiée${was}</div>`;
+    }
+    return html;
   }
 
   // Fewest good answers whose barème note reaches `note20` on a `total`-question paper.
@@ -296,7 +306,9 @@
     };
     const rowFor = (j) => {
       const q = grp.questions[j];
-      return `<tr${q.annulled ? ' class="as-annul" title="Question annulée (corrigée normalement)"' : ''}><td class="as-qn">Q${q.qn}</td>${LETTERS.map(L => cellFor(q, j, L)).join('')}</tr>`;
+      const rowCls = [q.annulled ? 'as-annul' : '', q.rectified ? 'as-rect' : ''].filter(Boolean).join(' ');
+      const rowTip = [q.annulled ? 'Question annulée (corrigée normalement)' : '', q.rectified ? `Correction rectifiée${q.rectified.length ? ' (grille initiale : ' + q.rectified.join('') + ')' : ''}` : ''].filter(Boolean).join(' · ');
+      return `<tr${rowCls ? ` class="${rowCls}" title="${escapeHtml(rowTip)}"` : ''}><td class="as-qn">Q${q.qn}</td>${LETTERS.map(L => cellFor(q, j, L)).join('')}</tr>`;
     };
     const head = `<tr><th class="as-qn"></th>${LETTERS.map(L => `<th>${L}</th>`).join('')}</tr>`;
     const colTable = (from, to) => `
@@ -1985,6 +1997,7 @@
     // Several accepted answers are separated by "|" ("B,C,D,E | B,C,D").
     const keyRe     = /^[A-E](?:[\s,;\/+-]*[A-E])*$/i;
     const annulRe   = /annul/i;
+    const rectRe    = /\(([^)]*rectifi[^)]*)\)/i;
 
     let cur = null;
     let prevType = 'none'; // none | option | correction | url | separator | text | header
@@ -2043,9 +2056,19 @@
           if (questions[j].exam === examName && questions[j].qn === qn) { target = questions[j]; break; }
         }
         let key = val;
-        if (target && annulRe.test(val)) {
+        // "E (Rectifiée — grille : A,B,C,D)": the faculty published a rectified
+        // key; it is the one used, the original grid's key is kept for display.
+        const rm = key.match(rectRe);
+        if (rm) {
+          if (target) {
+            const g = rm[1].match(/grille\s*:?\s*([A-E](?:[\s,;\/+-]*[A-E])*)/i);
+            target.rectified = g ? Array.from(new Set(g[1].toUpperCase().match(/[A-E]/g))) : [];
+          }
+          key = key.replace(rm[0], '').trim();
+        }
+        if (target && annulRe.test(key)) {
           target.annulled = true;
-          key = val.replace(/\(?\s*annul\S*\s*\)?/ig, '').trim();
+          key = key.replace(/\(?\s*annul\S*\s*\)?/ig, '').trim();
         }
         // "B,C,D,E | B,C,D": several accepted answers, the first is the main key.
         const keys = key.split('|').map(k => k.trim()).filter(k => keyRe.test(k))
@@ -2985,7 +3008,7 @@
               ${q.topic ? `<div class="qtopic">${escapeHtml(q.topic)}</div>` : ''}
             </div>
             ${filterBarHtml()}
-            ${annulBannerHtml(q)}
+            ${annulBannerHtml(q, checked)}
             <div class="qtext">${escapeHtml(q.text)}</div>
             <div class="options">${optionsHtml}</div>
             <div class="controls">
@@ -3554,7 +3577,7 @@
               ${q.topic ? `<span class="topic">${escapeHtml(q.topic)}</span>` : ''}
               <button class="ri-copy" type="button" title="Copier le prompt de correction (énoncé + ma réponse + correction officielle)">📋 Copier</button>
             </div>
-            ${annulBannerHtml(q)}
+            ${annulBannerHtml(q, true)}
             <div class="ri-q">${escapeHtml(q.text)}</div>
             <div class="ri-opts">${optsHtml}</div>
           </div>
