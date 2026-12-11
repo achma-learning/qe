@@ -100,7 +100,7 @@ _Last synced: 2026-12-11 @ a651f98_
 - **Last shipped:** website — Condensé mode with hand-reviewed sets for all S9 and S10 modules (PR #62, merged 2026-12-11); S5–S8 sets and a stricter proposition matcher ride on PR #63; before that the S9 annales work (real session names, 9 added papers, several accepted answers, annulled-question banner, 2026 annales PDFs), FMPM validation rules in exam mode + `validation.html`, per-question cours classification for S5–S10. Android: 1.5 is the latest release (`android-v1.5.0`).
 - **Working on now:**
   1. **Android 1.6** (PR #63, open): in-app update check, Condensé bundled, share bridge, validation page and the S9 data changes. APK built and verified (same key); needs merge, then the owner runs the release workflow with tag `android-v1.6.0`. Not yet tried on a phone.
-  2. **Condensé for S5–S8** — done (14 modules, 397 clinical cases), on PR #63's branch. Duplicate papers found: S6 Gastro Mai ≡ Déc 2024 and Juin ≡ Sept 2024, S7 Neuro Oct ≡ Nov 2024, S8 Immuno Sept ≡ Nov 2024. Android assets not yet re-synced with these sets.
+  2. **Condensé for S5–S8** — done (14 modules, 397 clinical cases), on PR #63's branch. Duplicate papers found: S6 Gastro Mai ≡ Déc 2024 and Juin ≡ Sept 2024, S7 Neuro Oct ≡ Nov 2024, S8 Immuno Sept ≡ Nov 2024. Android assets synced (all 22 sets bundled for 1.6).
 - **Next up** (roadmap in `docs/UX-AUDIT.md`):
   1. **R4 — export / import progress** as one JSON of all `qe:*` keys (backup, move devices, survive an app reinstall).
   2. **R1 — bookmark / mark-difficult + review queue** (wire the dormant `.flagged` chip).
