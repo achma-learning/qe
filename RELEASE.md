@@ -5,10 +5,10 @@ What users can download, now and before. History of every change: [`CHANGELOG.md
 ## Tracks
 | Track | Release file(s) | Comes from | Version source | Tag prefix | Users get it from |
 |---|---|---|---|---|---|
-| Android app | `qe-bank-debug.apk` | in the repo: `android/dist/qe-bank-debug.apk`, built with `./gradlew assembleDebug` (see `android/README.md`) | `android/app/build.gradle` (`versionName` + `versionCode`) | `android-v` | GitHub Releases (sideload) · from 1.4: in-app **⬇ Mettre à jour l'app** |
+| Android app | `qe-bank-debug.apk` | in the repo: `android/dist/qe-bank-debug.apk`, built with `./gradlew assembleDebug` (see `android/README.md`) | `android/app/build.gradle` (`versionName` + `versionCode`) | `android-v` | GitHub Releases (sideload) · from 1.4: in-app **⬇ Mettre à jour l'app** · from 1.6: in-app **🔄 Rechercher une mise à jour** |
 | Website | — (no file) | deployed from `main` by `.github/workflows/deploy.yml` | none — every push to `main` ships | — (no tags) | <https://achma-learning.github.io/qe/> · or the repo ZIP |
 
-The APK keeps the fixed name `qe-bank-debug.apk` on purpose: the README's download link **and the app's own update button** (`releases/latest/download/qe-bank-debug.apk`) rely on it. The update button also relies on the same signing key and a higher `versionCode` in every release — otherwise Android refuses to install the update.
+The APK keeps the fixed name `qe-bank-debug.apk` on purpose: the README's download link **and the app's own update button** (`releases/latest/download/qe-bank-debug.apk`) rely on it. From 1.6 the app also **checks for updates** by reading the latest release's tag: keep tags as `android-vX.Y.0` with X.Y equal to `versionName`, or the app compares the wrong numbers. The update button also relies on the same signing key and a higher `versionCode` in every release — otherwise Android refuses to install the update.
 
 ## Current versions
 | Track | Version | Tag | Date | Download latest | Download exactly this version |

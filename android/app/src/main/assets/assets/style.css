@@ -649,6 +649,8 @@ html.light .hero-stats .stat { background: rgba(0,0,0,.025); }
 .mode-pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
 .mode-pill.exam { border-color: var(--warn); }
 .mode-pill.exam .dot { background: var(--warn); }
+.mode-pill.condensed { border-color: var(--bad); }
+.mode-pill.condensed .dot { background: var(--bad); }
 .mode-pill .label { letter-spacing: .3px; }
 
 /* ============== EXAM PICKER ============== */
@@ -1728,3 +1730,51 @@ html.light .pl-row:nth-child(even) { background: rgba(0,0,0,.018); }
 }
 .review-item .annul-banner { margin: 6px 0 4px; }
 .answer-sheet tr.as-annul .as-qn::after { content: " ⊘"; color: var(--text-dim); }
+
+/* ===== Condensé (condensed.html) ===== */
+.cd-landing { max-width: 980px; margin: 24px auto; padding: 0 16px; }
+.cd-landing h2 { margin: 0 0 8px; }
+.cd-lead { color: var(--text-dim); max-width: 72ch; line-height: 1.5; }
+.cd-mods { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; margin-top: 16px; }
+.cd-mod { display: block; padding: 14px 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg-elev); color: var(--text); text-decoration: none; transition: border-color .15s, transform .15s; }
+.cd-mod:hover { border-color: var(--accent); transform: translateY(-1px); }
+.cd-mod-title { font-weight: 700; margin-bottom: 6px; display: flex; gap: 8px; align-items: center; }
+.cd-mod-meta { font-size: 13px; color: var(--text-dim); margin-top: 2px; }
+.cd-years { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin: -4px 0 12px; }
+.cd-freq { font-family: var(--mono); font-weight: 800; font-size: 12px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--text-dim); }
+.cd-freq.t0 { color: #fff; background: var(--bad); border-color: var(--bad); }
+.cd-freq.t1 { color: var(--warn); border-color: var(--warn); background: rgba(245,158,11,.12); }
+.cd-freq.t2 { color: var(--accent); border-color: var(--accent); background: rgba(108,141,255,.10); }
+.cd-sess { font-family: var(--mono); font-size: 11px; padding: 1px 6px; border-radius: 5px; background: var(--bg-soft); color: var(--text-dim); white-space: nowrap; }
+.cd-sess.rec { border: 1px dashed var(--border); background: transparent; font-style: italic; }
+.cd-opt-meta { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin-top: 6px; font-size: 12px; }
+.cd-opt-n { font-family: var(--mono); font-weight: 700; color: var(--text); margin-right: 2px; }
+.cd-conflict { font-size: 11.5px; color: var(--warn); font-weight: 600; margin-left: 4px; }
+.opt.cd-unknown { opacity: .75; border-style: dotted; }
+.cd-case-tag { font-size: 12px; font-weight: 700; color: var(--text-dim); text-transform: uppercase; letter-spacing: .6px; margin-bottom: 8px; }
+.cd-sub { border-left: 3px solid var(--border); padding: 4px 0 4px 12px; margin-bottom: 16px; }
+.cd-sub.active { border-left-color: var(--accent); }
+.cd-sub-head { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin-bottom: 4px; }
+.cd-sub-n { font-family: var(--mono); font-size: 11px; color: var(--text-faint); margin-right: 4px; }
+.cd-diffs { font-size: 12.5px; color: var(--warn); margin-top: 6px; line-height: 1.5; }
+.cd-viewer .sidebar { overflow-x: hidden; }
+.cd-viewer .sidebar .q-list { grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); }
+.cd-viewer .sidebar .q-chip { min-width: 0; padding-left: 0; padding-right: 0; font-size: 11px; }
+.cd-viewer .sidebar .exam-name { cursor: default; }
+
+/* Module page in Condensé mode, module without a condensed set */
+.cd-missing-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 14px; }
+.cd-missing-link { font-size: 14px; margin-left: 6px; }
+/* Dashboard: modules that have a Condensé set */
+.cd-avail { font-size: 10.5px; font-weight: 700; padding: 1px 6px; border-radius: 5px; color: var(--bad); border: 1px solid var(--bad); background: rgba(239,68,68,.08); margin-left: 6px; white-space: nowrap; }
+
+/* ===== App update panel (Android, "Rechercher une mise à jour") ===== */
+.report-link.app-update.has-update { border-color: var(--ok); background: linear-gradient(135deg, rgba(34,197,94,.22), rgba(108,141,255,.10)); font-weight: 700; }
+.upd-status { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; background: var(--bg-soft); font-size: 14px; line-height: 1.5; }
+.upd-status.ok { border-color: var(--ok); }
+.upd-status.new { border-color: var(--warn); }
+.upd-status.err { border-color: var(--bad); }
+.upd-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.upd-notes { margin-top: 8px; }
+.upd-notes summary { cursor: pointer; color: var(--accent); font-size: 13px; }
+.upd-notes pre { white-space: pre-wrap; font-family: inherit; font-size: 12.5px; max-height: 40vh; overflow: auto; margin: 6px 0 0; color: var(--text-dim); }

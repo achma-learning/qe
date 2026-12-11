@@ -1767,3 +1767,14 @@ html.light .pl-row:nth-child(even) { background: rgba(0,0,0,.018); }
 .cd-missing-link { font-size: 14px; margin-left: 6px; }
 /* Dashboard: modules that have a Condensé set */
 .cd-avail { font-size: 10.5px; font-weight: 700; padding: 1px 6px; border-radius: 5px; color: var(--bad); border: 1px solid var(--bad); background: rgba(239,68,68,.08); margin-left: 6px; white-space: nowrap; }
+
+/* ===== App update panel (Android, "Rechercher une mise à jour") ===== */
+.report-link.app-update.has-update { border-color: var(--ok); background: linear-gradient(135deg, rgba(34,197,94,.22), rgba(108,141,255,.10)); font-weight: 700; }
+.upd-status { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; background: var(--bg-soft); font-size: 14px; line-height: 1.5; }
+.upd-status.ok { border-color: var(--ok); }
+.upd-status.new { border-color: var(--warn); }
+.upd-status.err { border-color: var(--bad); }
+.upd-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.upd-notes { margin-top: 8px; }
+.upd-notes summary { cursor: pointer; color: var(--accent); font-size: 13px; }
+.upd-notes pre { white-space: pre-wrap; font-family: inherit; font-size: 12.5px; max-height: 40vh; overflow: auto; margin: 6px 0 0; color: var(--text-dim); }
