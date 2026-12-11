@@ -1,0 +1,107 @@
+# s5-radiologie — hand review
+case: janvier 2026#4, janvier 2026#5 | 2022 N#3, 2022 N#4
+case: janvier 2026#16, janvier 2026#17, janvier 2026#18
+case: janvier 2026#44, janvier 2026#45 | 2024 N#45, 2024 N#46, 2024 R#41, 2024 R#42, 2024 Exceptionnelle#42, 2024 Exceptionnelle#43, 2023 N#40, 2023 N#41
+case: Janvier 2025#43, Janvier 2025#44
+case: Janvier 2025#33, Janvier 2025#34
+case: Janvier 2025#39, Janvier 2025#40
+case: 2024 R#3, 2024 R#4, 2024 R#5 | 2021 R#4, 2021 R#5, 2021 N#4, 2021 N#5, 2021 N#6, 2018 N#22, 2018 N#23, 2018 N#24, 2024 Exceptionnelle#4, 2024 Exceptionnelle#5
+case: 2024 N#4, 2024 N#5
+case: 2023 N#4, 2023 N#5
+case: 2022 N#5, 2022 N#6
+case: 2024 N#11, 2024 N#12
+case: 2023 N#48, 2023 N#49
+case: 2022 N#11, 2022 N#12
+case: 2021 N#36, 2021 N#37
+case: 2020 N#36, 2020 N#37, 2020 N#38
+case: 2020 R#36, 2020 R#37
+case: 2019 R#16, 2019 R#17
+case: 2018 N#20, 2018 N#21
+case: 2018 N#25, 2018 N#26, 2018 N#27
+case: 2022 N#13, 2022 N#14, 2022 N#15, 2022 N#16 | 2021 R#48, 2021 R#49, 2021 R#50, 2020 R#16, 2020 R#17
+case: 2020 R#18, 2020 R#19, 2020 R#20
+case: janvier 2026#49, janvier 2026#50 | 2024 R#47, 2024 R#48
+case: 2022 N#45, 2022 N#46 | 2021 R#39, 2021 R#40, 2019 R#8, 2019 R#9
+# --- question groups ---
+# première intention: occlusion avec ASP non concluant (scanner) vs douleur de l'hypochondre droit (échographie)
+split G1: 2021 R#47
+# Lodwick IA / II / IC
+split G14: 2023 N#8
+join G17 2020 R#23
+join G14 G20
+split G16: 2020 R#24
+join G16 G18 G24
+join G26 2019 N#16
+split G29: 2020 N#44, 2018 N#34
+case: 2023 N#45, 2023 N#46
+case: 2024 R#43, 2024 R#44 | 2024 Exceptionnelle#46, 2024 Exceptionnelle#47, 2022 N#47, 2022 N#48, 2021 N#41, 2021 N#42, 2020 R#41, 2020 R#42
+# nodule du sein: 25 ans → échographie ; 45 ans, nodule suspect → mammographie
+split G41: 2023 N#47
+# endométriose → IRM ; infertilité → HSG
+join G46 2019 R#4
+join G47 G52 2020 N#44 2018 N#34
+# HSG: contre-indications vs indications
+join G53 2021 R#38
+join G54 G57
+# AVC: stade séquellaire vs intermédiaire ; hématome intraparenchymateux vs HED
+split G63: Janvier 2025#37
+split G64: 2023 N#6
+case: 2019 N#27, 2019 N#28
+case: 2018 N#4, 2018 N#5
+case: 2023 N#18, 2023 N#19
+case: 2018 N#17, 2018 N#18
+# datation d'un AVC: depends on the scan findings
+split G68: 2022 N#7
+split G69: 2019 R#18
+join G69 G71 G72 G79
+join G73 G75
+join G76 G81
+join G88 G94
+# cancer bronchique périphérique vs proximal
+split G99: 2020 R#11
+# complications aiguës vs chroniques
+split G110: 2020 R#15
+join G111 G118
+join G115 G117 G119
+# foie: kyste biliaire / angiome / KH type IV vignettes have different answers
+split G121: 2023 N#24, 2019 R#42, 2022 N#9, 2020 N#39
+split G121: 2018 N#16
+case: 2024 N#43, 2024 N#44
+case: 2024 R#25, 2024 R#26
+case: 2022 N#9, 2022 N#10
+case: 2021 N#33, 2021 N#34 | 2019 N#34, 2019 N#35
+case: 2020 R#32, 2020 R#33, 2020 R#34 | 2020 N#3, 2020 N#4
+case: 2021 N#49, 2021 N#50 | 2020 R#48, 2020 R#49
+# KHF: type V / IV answers differ
+split G123: 2023 N#20
+invert: 2021 R#46
+# ostéome ostéoïde / ostéoblastome / chondrome / chondroblastome / exostose were mixed
+join G203 G204 2024 R#34 2024 Exceptionnelle#10 2024 N#37 2023 N#11
+join G200 G205 2021 R#15 2019 N#20
+split G200: 2022 N#21, 2021 N#27
+join G206 G207 2024 N#36
+# Ewing / chondrosarcome / ostéosarcome
+split G209: janvier 2026#22, 2024 N#38, 2022 N#22
+split G209: 2024 R#36, 2024 Exceptionnelle#12
+join G209 G214
+join G215 G216
+# convergence hilaire ≠ recouvrement hilaire
+split G180: 2021 R#24, 2020 N#19, 2019 R#29
+invert: 2020 N#15
+join G193 G196
+# angioscanner CI (iodé) ≠ IRM CI
+join G222 2023 N#1
+invert: 2024 R#2, 2021 R#2
+join G219 G233
+invert: 2019 N#25
+join G235 G242
+join G236 G243
+# micronodule / nodule / masse
+split G245: 2024 Exceptionnelle#36, 2020 R#5
+split G245: 2021 N#11
+join G246 G247 G251 G252
+join G244 G248 G253
+join G255 G256 G258 G259
+join G257 G260
+join G264 G265
+join G286 G291
