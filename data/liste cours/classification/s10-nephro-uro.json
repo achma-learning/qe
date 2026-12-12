@@ -1,6 +1,519 @@
 {
  "module": "Néphrologie - Urologie",
  "q": {
+  "Rattrapage 2026#1": {
+   "c": [
+    "Néphropathies tubulo-interstitielles"
+   ]
+  },
+  "Rattrapage 2026#2": {
+   "c": [
+    "Introduction à la pathologie néphrologique"
+   ]
+  },
+  "Rattrapage 2026#3": {
+   "c": [
+    "Transplantation rénale"
+   ]
+  },
+  "Rattrapage 2026#4": {
+   "c": [
+    "Transplantation rénale"
+   ]
+  },
+  "Rattrapage 2026#5": {
+   "c": [
+    "Insuffisance rénale aiguë"
+   ]
+  },
+  "Rattrapage 2026#6": {
+   "c": [
+    "Insuffisance rénale aiguë"
+   ]
+  },
+  "Rattrapage 2026#7": {
+   "c": [
+    "Insuffisance rénale aiguë"
+   ]
+  },
+  "Rattrapage 2026#8": {
+   "c": [
+    "Insuffisance rénale aiguë"
+   ]
+  },
+  "Rattrapage 2026#9": {
+   "c": [
+    "Atteinte rénale au cours du myélome multiple"
+   ]
+  },
+  "Rattrapage 2026#10": {
+   "c": [
+    "Glomérulonéphrite extra-membraneuse (GEM)"
+   ]
+  },
+  "Rattrapage 2026#11": {
+   "c": [
+    "Glomérulonéphrite extra-membraneuse (GEM)"
+   ]
+  },
+  "Rattrapage 2026#12": {
+   "c": [
+    "Glomérulonéphrite aiguë post-infectieuse"
+   ]
+  },
+  "Rattrapage 2026#13": {
+   "c": [
+    "Glomérulonéphrite aiguë post-infectieuse"
+   ]
+  },
+  "Rattrapage 2026#14": {
+   "c": [
+    "Hyalinose segmentaire et focale"
+   ]
+  },
+  "Rattrapage 2026#15": {
+   "c": [
+    "Néphropathie diabétique"
+   ]
+  },
+  "Rattrapage 2026#16": {
+   "c": [
+    "Néphropathie diabétique"
+   ]
+  },
+  "Rattrapage 2026#17": {
+   "c": [
+    "Néphropathie lupique"
+   ],
+   "case": "Rattrapage 2026#17-18"
+  },
+  "Rattrapage 2026#18": {
+   "c": [
+    "Néphropathie lupique"
+   ],
+   "case": "Rattrapage 2026#17-18"
+  },
+  "Rattrapage 2026#19": {
+   "c": [
+    "Insuffisance rénale aiguë"
+   ]
+  },
+  "Rattrapage 2026#20": {
+   "c": [
+    "Néphropathies tubulo-interstitielles"
+   ]
+  },
+  "Rattrapage 2026#21": {
+   "c": [
+    "Néphropathies tubulo-interstitielles"
+   ]
+  },
+  "Rattrapage 2026#22": {
+   "c": [
+    "Maladie rénale chronique (MRC)"
+   ]
+  },
+  "Rattrapage 2026#23": {
+   "c": [
+    "Les amyloses rénales"
+   ]
+  },
+  "Rattrapage 2026#24": {
+   "c": [
+    "Les amyloses rénales"
+   ]
+  },
+  "Rattrapage 2026#25": {
+   "c": [
+    "Glomérulonéphrites extra-capillaires"
+   ]
+  },
+  "Rattrapage 2026#26": {
+   "c": [
+    "Glomérulonéphrites extra-capillaires"
+   ]
+  },
+  "Rattrapage 2026#27": {
+   "c": [
+    "Cancer de la prostate"
+   ],
+   "case": "Rattrapage 2026#27-30"
+  },
+  "Rattrapage 2026#28": {
+   "c": [
+    "Cancer de la prostate"
+   ],
+   "case": "Rattrapage 2026#27-30"
+  },
+  "Rattrapage 2026#29": {
+   "c": [
+    "Cancer de la prostate"
+   ],
+   "case": "Rattrapage 2026#27-30"
+  },
+  "Rattrapage 2026#30": {
+   "c": [
+    "Cancer de la prostate"
+   ],
+   "case": "Rattrapage 2026#27-30"
+  },
+  "Rattrapage 2026#31": {
+   "c": [
+    "Tumeurs des voies excrétrices"
+   ]
+  },
+  "Rattrapage 2026#32": {
+   "c": [
+    "Cancer du rein"
+   ]
+  },
+  "Rattrapage 2026#33": {
+   "c": [
+    "Syndrome de la jonction pyélo-urétérale"
+   ]
+  },
+  "Rattrapage 2026#34": {
+   "c": [
+    "Syndrome de la jonction pyélo-urétérale"
+   ]
+  },
+  "Rattrapage 2026#35": {
+   "c": [
+    "Reflux vésico-urétéral"
+   ]
+  },
+  "Rattrapage 2026#36": {
+   "c": [
+    "Anurie obstructive"
+   ]
+  },
+  "Rattrapage 2026#37": {
+   "c": [
+    "Lithiase urinaire"
+   ]
+  },
+  "Rattrapage 2026#38": {
+   "c": [
+    "Torsion du cordon spermatique"
+   ]
+  },
+  "Rattrapage 2026#39": {
+   "c": [
+    "Infertilité masculine"
+   ]
+  },
+  "Rattrapage 2026#40": {
+   "c": [
+    "Incontinence urinaire"
+   ]
+  },
+  "Rattrapage 2026#41": {
+   "c": [
+    "Lithiase urinaire"
+   ]
+  },
+  "Rattrapage 2026#42": {
+   "c": [
+    "Infection urinaire"
+   ]
+  },
+  "Rattrapage 2026#43": {
+   "c": [
+    "Infection urinaire"
+   ]
+  },
+  "Rattrapage 2026#44": {
+   "c": [
+    "Fistules uro-génitales"
+   ]
+  },
+  "Rattrapage 2026#45": {
+   "c": [
+    "Tumeurs rétropéritonéales primitives"
+   ]
+  },
+  "Rattrapage 2026#46": {
+   "c": [
+    "Cancer de la verge"
+   ]
+  },
+  "Rattrapage 2026#47": {
+   "c": [
+    "Tuberculose uro-génitale"
+   ]
+  },
+  "Rattrapage 2026#48": {
+   "c": [
+    "Cancer du testicule"
+   ]
+  },
+  "Rattrapage 2026#49": {
+   "c": [
+    "Tuberculose uro-génitale"
+   ]
+  },
+  "Rattrapage 2026#50": {
+   "c": [
+    "Cancer du testicule"
+   ]
+  },
+  "Normal 2026#1": {
+   "c": [
+    "Introduction à la pathologie néphrologique"
+   ]
+  },
+  "Normal 2026#2": {
+   "c": [
+    "Introduction à la pathologie néphrologique"
+   ]
+  },
+  "Normal 2026#3": {
+   "c": [
+    "Transplantation rénale"
+   ]
+  },
+  "Normal 2026#4": {
+   "c": [
+    "Transplantation rénale"
+   ]
+  },
+  "Normal 2026#5": {
+   "c": [
+    "Lésions glomérulaires minimes"
+   ]
+  },
+  "Normal 2026#6": {
+   "c": [
+    "Lésions glomérulaires minimes"
+   ]
+  },
+  "Normal 2026#7": {
+   "c": [
+    "Lésions glomérulaires minimes"
+   ]
+  },
+  "Normal 2026#8": {
+   "c": [
+    "Glomérulonéphrite membrano-proliférative (GNMP)"
+   ]
+  },
+  "Normal 2026#9": {
+   "c": [
+    "Glomérulonéphrite membrano-proliférative (GNMP)"
+   ]
+  },
+  "Normal 2026#10": {
+   "c": [
+    "Glomérulonéphrite aiguë post-infectieuse"
+   ]
+  },
+  "Normal 2026#11": {
+   "c": [
+    "Glomérulonéphrite aiguë post-infectieuse"
+   ]
+  },
+  "Normal 2026#12": {
+   "c": [
+    "Glomérulonéphrite aiguë post-infectieuse"
+   ]
+  },
+  "Normal 2026#13": {
+   "c": [
+    "Glomérulonéphrite extra-membraneuse (GEM)"
+   ]
+  },
+  "Normal 2026#14": {
+   "c": [
+    "Néphropathies tubulo-interstitielles"
+   ]
+  },
+  "Normal 2026#15": {
+   "c": [
+    "Néphropathies tubulo-interstitielles"
+   ]
+  },
+  "Normal 2026#16": {
+   "c": [
+    "Néphropathies tubulo-interstitielles"
+   ]
+  },
+  "Normal 2026#17": {
+   "c": [
+    "Néphropathies tubulo-interstitielles"
+   ]
+  },
+  "Normal 2026#18": {
+   "c": [
+    "Les amyloses rénales"
+   ]
+  },
+  "Normal 2026#19": {
+   "c": [
+    "Glomérulonéphrites extra-capillaires"
+   ]
+  },
+  "Normal 2026#20": {
+   "c": [
+    "Les maladies rénales héréditaires"
+   ]
+  },
+  "Normal 2026#21": {
+   "c": [
+    "Les maladies rénales héréditaires"
+   ]
+  },
+  "Normal 2026#22": {
+   "c": [
+    "Néphropathie lupique"
+   ]
+  },
+  "Normal 2026#23": {
+   "c": [
+    "Néphropathie lupique"
+   ]
+  },
+  "Normal 2026#24": {
+   "c": [
+    "Néphropathie diabétique"
+   ]
+  },
+  "Normal 2026#25": {
+   "c": [
+    "Néphropathie diabétique"
+   ]
+  },
+  "Normal 2026#26": {
+   "c": [
+    "Hypertrophie bénigne de la prostate (HBP)"
+   ]
+  },
+  "Normal 2026#27": {
+   "c": [
+    "Hypertrophie bénigne de la prostate (HBP)"
+   ]
+  },
+  "Normal 2026#28": {
+   "c": [
+    "Tumeurs des voies excrétrices"
+   ]
+  },
+  "Normal 2026#29": {
+   "c": [
+    "Cancer de la vessie"
+   ],
+   "case": "Normal 2026#29-31"
+  },
+  "Normal 2026#30": {
+   "c": [
+    "Cancer de la vessie"
+   ],
+   "case": "Normal 2026#29-31"
+  },
+  "Normal 2026#31": {
+   "c": [
+    "Cancer de la vessie"
+   ],
+   "case": "Normal 2026#29-31"
+  },
+  "Normal 2026#32": {
+   "c": [
+    "Les traumatismes uro-génitaux"
+   ],
+   "case": "Normal 2026#32-33"
+  },
+  "Normal 2026#33": {
+   "c": [
+    "Les traumatismes uro-génitaux"
+   ],
+   "case": "Normal 2026#32-33"
+  },
+  "Normal 2026#34": {
+   "c": [
+    "Lithiase urinaire"
+   ],
+   "case": "Normal 2026#34-35"
+  },
+  "Normal 2026#35": {
+   "c": [
+    "Lithiase urinaire"
+   ],
+   "case": "Normal 2026#34-35"
+  },
+  "Normal 2026#36": {
+   "c": [
+    "Reflux vésico-urétéral"
+   ]
+  },
+  "Normal 2026#37": {
+   "c": [
+    "Syndrome de la jonction pyélo-urétérale"
+   ]
+  },
+  "Normal 2026#38": {
+   "c": [
+    "Incontinence urinaire"
+   ]
+  },
+  "Normal 2026#39": {
+   "c": [
+    "Infertilité masculine"
+   ]
+  },
+  "Normal 2026#40": {
+   "c": [
+    "Vessie neurologique"
+   ]
+  },
+  "Normal 2026#41": {
+   "c": [
+    "Lithiase urinaire"
+   ]
+  },
+  "Normal 2026#42": {
+   "c": [
+    "Infection urinaire"
+   ]
+  },
+  "Normal 2026#43": {
+   "c": [
+    "Infection urinaire"
+   ]
+  },
+  "Normal 2026#44": {
+   "c": [
+    "Fistules uro-génitales"
+   ]
+  },
+  "Normal 2026#45": {
+   "c": [
+    "Tumeurs rétropéritonéales primitives"
+   ]
+  },
+  "Normal 2026#46": {
+   "c": [
+    "Cancer de la verge"
+   ]
+  },
+  "Normal 2026#47": {
+   "c": [
+    "Cancer du testicule"
+   ]
+  },
+  "Normal 2026#48": {
+   "c": [
+    "Cancer du testicule"
+   ]
+  },
+  "Normal 2026#49": {
+   "c": [
+    "Tuberculose uro-génitale"
+   ]
+  },
+  "Normal 2026#50": {
+   "c": [
+    "Tuberculose uro-génitale"
+   ]
+  },
   "ratt 2025#1": {
    "c": [
     "Hyalinose segmentaire et focale"

@@ -1,6 +1,519 @@
 {
  "module": "Synthèse thérapeutique",
  "q": {
+  "Rattrapage 2026#1": {
+   "c": [
+    "Traitement du RGO"
+   ]
+  },
+  "Rattrapage 2026#2": {
+   "c": [
+    "Traitement de la maladie ulcéreuse gastro-duodénale"
+   ]
+  },
+  "Rattrapage 2026#3": {
+   "c": [
+    "Traitement de la pathologie thyroïdienne"
+   ]
+  },
+  "Rattrapage 2026#4": {
+   "c": [
+    "Traitement de la pathologie thyroïdienne"
+   ]
+  },
+  "Rattrapage 2026#5": {
+   "c": [
+    "Traitement de la pathologie thyroïdienne"
+   ]
+  },
+  "Rattrapage 2026#6": {
+   "c": [
+    "Traitement du diabète (type 1 et 2)"
+   ]
+  },
+  "Rattrapage 2026#7": {
+   "c": [
+    "Traitement du diabète (type 1 et 2)"
+   ]
+  },
+  "Rattrapage 2026#8": {
+   "c": [
+    "Traitement du diabète (type 1 et 2)"
+   ]
+  },
+  "Rattrapage 2026#9": {
+   "c": [
+    "Traitement de l'otite moyenne aiguë (OMA)"
+   ]
+  },
+  "Rattrapage 2026#10": {
+   "c": [
+    "Traitement des angines aiguës"
+   ]
+  },
+  "Rattrapage 2026#11": {
+   "c": [
+    "CAT devant une douleur thoracique aiguë"
+   ]
+  },
+  "Rattrapage 2026#12": {
+   "c": [
+    "CAT devant une douleur thoracique aiguë"
+   ]
+  },
+  "Rattrapage 2026#13": {
+   "c": [
+    "SCA : prise en charge thérapeutique"
+   ]
+  },
+  "Rattrapage 2026#14": {
+   "c": [
+    "Prise en charge de l'HTA"
+   ]
+  },
+  "Rattrapage 2026#15": {
+   "c": [
+    "Les antidépresseurs"
+   ]
+  },
+  "Rattrapage 2026#16": {
+   "c": [
+    "Les antidépresseurs"
+   ]
+  },
+  "Rattrapage 2026#17": {
+   "c": [
+    "Les antidépresseurs"
+   ]
+  },
+  "Rattrapage 2026#18": {
+   "c": [
+    "Traitements locaux en dermatologie"
+   ]
+  },
+  "Rattrapage 2026#19": {
+   "c": [
+    "Traitements locaux en dermatologie"
+   ]
+  },
+  "Rattrapage 2026#20": {
+   "c": [
+    "Vaccination au Maroc"
+   ]
+  },
+  "Rattrapage 2026#21": {
+   "c": [
+    "Vaccination au Maroc"
+   ]
+  },
+  "Rattrapage 2026#22": {
+   "c": [
+    "Vaccination au Maroc"
+   ]
+  },
+  "Rattrapage 2026#23": {
+   "c": [
+    "Vaccination au Maroc"
+   ]
+  },
+  "Rattrapage 2026#24": {
+   "c": [
+    "Vaccination au Maroc"
+   ]
+  },
+  "Rattrapage 2026#25": {
+   "c": [
+    "Traitement de l'asthme"
+   ]
+  },
+  "Rattrapage 2026#26": {
+   "c": [
+    "Traitement antibacillaire (tuberculose)"
+   ],
+   "case": "Rattrapage 2026#26-27"
+  },
+  "Rattrapage 2026#27": {
+   "c": [
+    "Traitement antibacillaire (tuberculose)"
+   ],
+   "case": "Rattrapage 2026#26-27"
+  },
+  "Rattrapage 2026#28": {
+   "c": [
+    "Traitement de l'IRABC"
+   ]
+  },
+  "Rattrapage 2026#29": {
+   "c": [
+    "Traitement de l'IRABC"
+   ]
+  },
+  "Rattrapage 2026#30": {
+   "c": [
+    "Traitement de l'IRABC"
+   ]
+  },
+  "Rattrapage 2026#31": {
+   "c": [
+    "Traitement de l'IRABC"
+   ]
+  },
+  "Rattrapage 2026#32": {
+   "c": [
+    "Les AINS"
+   ]
+  },
+  "Rattrapage 2026#33": {
+   "c": [
+    "Les AINS"
+   ]
+  },
+  "Rattrapage 2026#34": {
+   "c": [
+    "Corticothérapie : CAT devant un patient sous corticoïdes au long cours"
+   ],
+   "case": "Rattrapage 2026#34-38"
+  },
+  "Rattrapage 2026#35": {
+   "c": [
+    "Corticothérapie : CAT devant un patient sous corticoïdes au long cours"
+   ],
+   "case": "Rattrapage 2026#34-38"
+  },
+  "Rattrapage 2026#36": {
+   "c": [
+    "Corticothérapie : CAT devant un patient sous corticoïdes au long cours"
+   ],
+   "case": "Rattrapage 2026#34-38"
+  },
+  "Rattrapage 2026#37": {
+   "c": [
+    "Corticothérapie : CAT devant un patient sous corticoïdes au long cours"
+   ],
+   "case": "Rattrapage 2026#34-38"
+  },
+  "Rattrapage 2026#38": {
+   "c": [
+    "Corticothérapie : CAT devant un patient sous corticoïdes au long cours"
+   ],
+   "case": "Rattrapage 2026#34-38"
+  },
+  "Rattrapage 2026#39": {
+   "c": [
+    "Synthèse thérapeutique en ophtalmologie"
+   ]
+  },
+  "Rattrapage 2026#40": {
+   "c": [
+    "Synthèse thérapeutique en ophtalmologie"
+   ]
+  },
+  "Rattrapage 2026#41": {
+   "c": [
+    "Échec de l'antibiothérapie"
+   ]
+  },
+  "Rattrapage 2026#42": {
+   "c": [
+    "La prescription d'antibiotiques"
+   ]
+  },
+  "Rattrapage 2026#43": {
+   "c": [
+    "Traitement de l'asthme"
+   ],
+   "case": "Rattrapage 2026#43-44"
+  },
+  "Rattrapage 2026#44": {
+   "c": [
+    "Traitement de l'asthme"
+   ],
+   "case": "Rattrapage 2026#43-44"
+  },
+  "Rattrapage 2026#45": {
+   "c": [
+    "Traitement de la migraine"
+   ]
+  },
+  "Rattrapage 2026#46": {
+   "c": [
+    "Traitement de la migraine"
+   ]
+  },
+  "Rattrapage 2026#47": {
+   "c": [
+    "Traitement de la migraine"
+   ]
+  },
+  "Rattrapage 2026#48": {
+   "c": [
+    "Traitement de la migraine"
+   ]
+  },
+  "Rattrapage 2026#49": {
+   "c": [
+    "Antiépileptiques"
+   ]
+  },
+  "Rattrapage 2026#50": {
+   "c": [
+    "Antiépileptiques"
+   ]
+  },
+  "Normal 2026#1": {
+   "c": [
+    "Synthèse thérapeutique en ophtalmologie"
+   ]
+  },
+  "Normal 2026#2": {
+   "c": [
+    "Synthèse thérapeutique en ophtalmologie"
+   ]
+  },
+  "Normal 2026#3": {
+   "c": [
+    "Traitements locaux en dermatologie"
+   ]
+  },
+  "Normal 2026#4": {
+   "c": [
+    "Traitements locaux en dermatologie"
+   ]
+  },
+  "Normal 2026#5": {
+   "c": [
+    "La prescription d'antibiotiques"
+   ]
+  },
+  "Normal 2026#6": {
+   "c": [
+    "Échec de l'antibiothérapie"
+   ]
+  },
+  "Normal 2026#7": {
+   "c": [
+    "Les AINS"
+   ],
+   "case": "Normal 2026#7-8"
+  },
+  "Normal 2026#8": {
+   "c": [
+    "Les AINS"
+   ],
+   "case": "Normal 2026#7-8"
+  },
+  "Normal 2026#9": {
+   "c": [
+    "Corticothérapie : CAT devant un patient sous corticoïdes au long cours"
+   ]
+  },
+  "Normal 2026#10": {
+   "c": [
+    "Corticothérapie : CAT devant un patient sous corticoïdes au long cours"
+   ]
+  },
+  "Normal 2026#11": {
+   "c": [
+    "Corticothérapie : CAT devant un patient sous corticoïdes au long cours"
+   ]
+  },
+  "Normal 2026#12": {
+   "c": [
+    "Corticothérapie : CAT devant un patient sous corticoïdes au long cours"
+   ]
+  },
+  "Normal 2026#13": {
+   "c": [
+    "Corticothérapie : CAT devant un patient sous corticoïdes au long cours"
+   ]
+  },
+  "Normal 2026#14": {
+   "c": [
+    "Traitement de la pathologie thyroïdienne"
+   ]
+  },
+  "Normal 2026#15": {
+   "c": [
+    "Traitement de la pathologie thyroïdienne"
+   ]
+  },
+  "Normal 2026#16": {
+   "c": [
+    "Traitement de la pathologie thyroïdienne"
+   ]
+  },
+  "Normal 2026#17": {
+   "c": [
+    "CAT devant une douleur thoracique aiguë"
+   ]
+  },
+  "Normal 2026#18": {
+   "c": [
+    "CAT devant une douleur thoracique aiguë"
+   ]
+  },
+  "Normal 2026#19": {
+   "c": [
+    "CAT devant une douleur thoracique aiguë"
+   ]
+  },
+  "Normal 2026#20": {
+   "c": [
+    "Prise en charge de l'HTA"
+   ]
+  },
+  "Normal 2026#21": {
+   "c": [
+    "Traitement du diabète (type 1 et 2)"
+   ]
+  },
+  "Normal 2026#22": {
+   "c": [
+    "Traitement du diabète (type 1 et 2)"
+   ]
+  },
+  "Normal 2026#23": {
+   "c": [
+    "Traitement du diabète (type 1 et 2)"
+   ]
+  },
+  "Normal 2026#24": {
+   "c": [
+    "Les antidépresseurs"
+   ]
+  },
+  "Normal 2026#25": {
+   "c": [
+    "Les antidépresseurs"
+   ]
+  },
+  "Normal 2026#26": {
+   "c": [
+    "Les antidépresseurs"
+   ]
+  },
+  "Normal 2026#27": {
+   "c": [
+    "Traitement de la migraine"
+   ]
+  },
+  "Normal 2026#28": {
+   "c": [
+    "Traitement de la migraine"
+   ]
+  },
+  "Normal 2026#29": {
+   "c": [
+    "Antiépileptiques"
+   ]
+  },
+  "Normal 2026#30": {
+   "c": [
+    "Antiépileptiques"
+   ]
+  },
+  "Normal 2026#31": {
+   "c": [
+    "Traitement de la migraine"
+   ]
+  },
+  "Normal 2026#32": {
+   "c": [
+    "Traitement de la migraine"
+   ]
+  },
+  "Normal 2026#33": {
+   "c": [
+    "Traitement de la maladie ulcéreuse gastro-duodénale"
+   ]
+  },
+  "Normal 2026#34": {
+   "c": [
+    "Traitement de la maladie ulcéreuse gastro-duodénale"
+   ]
+  },
+  "Normal 2026#35": {
+   "c": [
+    "Traitement de l'otite moyenne aiguë (OMA)"
+   ]
+  },
+  "Normal 2026#36": {
+   "c": [
+    "Traitement des angines aiguës"
+   ]
+  },
+  "Normal 2026#37": {
+   "c": [
+    "Vaccination au Maroc"
+   ]
+  },
+  "Normal 2026#38": {
+   "c": [
+    "Vaccination au Maroc"
+   ]
+  },
+  "Normal 2026#39": {
+   "c": [
+    "Vaccination au Maroc"
+   ]
+  },
+  "Normal 2026#40": {
+   "c": [
+    "Vaccination au Maroc"
+   ]
+  },
+  "Normal 2026#41": {
+   "c": [
+    "Vaccination au Maroc"
+   ]
+  },
+  "Normal 2026#42": {
+   "c": [
+    "Traitement de l'asthme"
+   ]
+  },
+  "Normal 2026#43": {
+   "c": [
+    "Traitement de l'asthme"
+   ]
+  },
+  "Normal 2026#44": {
+   "c": [
+    "Traitement de l'asthme"
+   ]
+  },
+  "Normal 2026#45": {
+   "c": [
+    "Traitement antibacillaire (tuberculose)"
+   ],
+   "case": "Normal 2026#45-46"
+  },
+  "Normal 2026#46": {
+   "c": [
+    "Traitement antibacillaire (tuberculose)"
+   ],
+   "case": "Normal 2026#45-46"
+  },
+  "Normal 2026#47": {
+   "c": [
+    "Traitement antibacillaire (tuberculose)"
+   ]
+  },
+  "Normal 2026#48": {
+   "c": [
+    "Traitement de l'IRABC"
+   ]
+  },
+  "Normal 2026#49": {
+   "c": [
+    "Traitement de l'IRABC"
+   ]
+  },
+  "Normal 2026#50": {
+   "c": [
+    "Traitement de l'IRABC"
+   ]
+  },
   "Normal 2025#1": {
    "c": [
     "Traitement du diabète (type 1 et 2)"

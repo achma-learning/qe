@@ -1,6 +1,298 @@
 {
  "module": "Santé publique",
  "q": {
+  "Normal 2026#1": {
+   "c": [
+    "Intervention en santé publique"
+   ]
+  },
+  "Normal 2026#2": {
+   "c": [
+    "La prévention"
+   ]
+  },
+  "Normal 2026#3": {
+   "c": [
+    "Planification d'une intervention"
+   ]
+  },
+  "Normal 2026#4": {
+   "c": [
+    "Planification d'une intervention"
+   ]
+  },
+  "Normal 2026#5": {
+   "c": [
+    "Planification d'une intervention"
+   ]
+  },
+  "Normal 2026#6": {
+   "c": [
+    "La prévention"
+   ]
+  },
+  "Normal 2026#7": {
+   "c": [
+    "La prévention"
+   ]
+  },
+  "Normal 2026#8": {
+   "c": [
+    "La promotion de la santé"
+   ],
+   "case": "Normal 2026#8-11"
+  },
+  "Normal 2026#9": {
+   "c": [
+    "La promotion de la santé"
+   ],
+   "case": "Normal 2026#8-11"
+  },
+  "Normal 2026#10": {
+   "c": [
+    "La promotion de la santé"
+   ],
+   "case": "Normal 2026#8-11"
+  },
+  "Normal 2026#11": {
+   "c": [
+    "La promotion de la santé"
+   ],
+   "case": "Normal 2026#8-11"
+  },
+  "Normal 2026#12": {
+   "c": [
+    "Sécurité des soins"
+   ],
+   "case": "Normal 2026#12-14"
+  },
+  "Normal 2026#13": {
+   "c": [
+    "Sécurité des soins"
+   ],
+   "case": "Normal 2026#12-14"
+  },
+  "Normal 2026#14": {
+   "c": [
+    "Sécurité des soins"
+   ],
+   "case": "Normal 2026#12-14"
+  },
+  "Normal 2026#15": {
+   "c": [
+    "Sécurité des soins"
+   ]
+  },
+  "Normal 2026#16": {
+   "c": [
+    "Maladie et santé"
+   ]
+  },
+  "Normal 2026#17": {
+   "c": [
+    "Maladie et santé"
+   ]
+  },
+  "Normal 2026#18": {
+   "c": [
+    "Concepts de base en santé publique (partie 1)",
+    "Concepts de base en santé publique (partie 2)"
+   ],
+   "flags": [
+    "multi_topic"
+   ]
+  },
+  "Normal 2026#19": {
+   "c": [
+    "Concepts de base en santé publique (partie 1)",
+    "Concepts de base en santé publique (partie 2)"
+   ],
+   "flags": [
+    "multi_topic"
+   ]
+  },
+  "Normal 2026#20": {
+   "c": [
+    "Concepts de base en santé publique (partie 1)",
+    "Concepts de base en santé publique (partie 2)"
+   ],
+   "flags": [
+    "multi_topic"
+   ]
+  },
+  "Normal 2026#21": {
+   "c": [
+    "Déterminants de la santé"
+   ]
+  },
+  "Normal 2026#22": {
+   "c": [
+    "Concepts de base en santé publique (partie 1)",
+    "Concepts de base en santé publique (partie 2)"
+   ],
+   "flags": [
+    "multi_topic"
+   ]
+  },
+  "Normal 2026#23": {
+   "c": [
+    "Caractériser l'exposition environnementale"
+   ],
+   "case": "Normal 2026#23-26"
+  },
+  "Normal 2026#24": {
+   "c": [
+    "Caractériser l'exposition environnementale"
+   ],
+   "case": "Normal 2026#23-26"
+  },
+  "Normal 2026#25": {
+   "c": [
+    "Caractériser l'exposition environnementale"
+   ],
+   "case": "Normal 2026#23-26"
+  },
+  "Normal 2026#26": {
+   "c": [
+    "Caractériser l'exposition environnementale"
+   ],
+   "case": "Normal 2026#23-26"
+  },
+  "Normal 2026#27": {
+   "c": [
+    "Caractériser l'exposition environnementale"
+   ]
+  },
+  "Normal 2026#28": {
+   "c": [
+    "Intervenir en santé environnementale"
+   ]
+  },
+  "Normal 2026#29": {
+   "c": [
+    "Intervenir en santé environnementale"
+   ]
+  },
+  "Normal 2026#30": {
+   "c": [
+    "Les études descriptives"
+   ]
+  },
+  "Normal 2026#31": {
+   "c": [
+    "Les mesures de fréquence en épidémiologie"
+   ]
+  },
+  "Normal 2026#32": {
+   "c": [
+    "Initiation à la méthodologie de la recherche clinique (3 parties)"
+   ]
+  },
+  "Normal 2026#33": {
+   "c": [
+    "Les études étiologiques : cas-témoins",
+    "Les études étiologiques : cohorte"
+   ],
+   "flags": [
+    "multi_topic"
+   ]
+  },
+  "Normal 2026#34": {
+   "c": [
+    "Les études étiologiques : cas-témoins"
+   ]
+  },
+  "Normal 2026#35": {
+   "c": [
+    "Les études étiologiques : cohorte"
+   ]
+  },
+  "Normal 2026#36": {
+   "c": [
+    "Les études étiologiques : cohorte"
+   ]
+  },
+  "Normal 2026#37": {
+   "c": [
+    "Les études étiologiques : cohorte"
+   ]
+  },
+  "Normal 2026#38": {
+   "c": [
+    "Les études étiologiques : cohorte"
+   ]
+  },
+  "Normal 2026#39": {
+   "c": [
+    "Les études étiologiques : cohorte"
+   ]
+  },
+  "Normal 2026#40": {
+   "c": [
+    "Les études descriptives"
+   ],
+   "case": "Normal 2026#40-43"
+  },
+  "Normal 2026#41": {
+   "c": [
+    "Les études descriptives"
+   ],
+   "case": "Normal 2026#40-43"
+  },
+  "Normal 2026#42": {
+   "c": [
+    "Les études descriptives"
+   ],
+   "case": "Normal 2026#40-43"
+  },
+  "Normal 2026#43": {
+   "c": [
+    "Les études descriptives"
+   ],
+   "case": "Normal 2026#40-43"
+  },
+  "Normal 2026#44": {
+   "c": [
+    "Les études étiologiques : cohorte"
+   ],
+   "case": "Normal 2026#44-50"
+  },
+  "Normal 2026#45": {
+   "c": [
+    "Les études étiologiques : cohorte"
+   ],
+   "case": "Normal 2026#44-50"
+  },
+  "Normal 2026#46": {
+   "c": [
+    "Les études étiologiques : cohorte"
+   ],
+   "case": "Normal 2026#44-50"
+  },
+  "Normal 2026#47": {
+   "c": [
+    "Les études étiologiques : cohorte"
+   ],
+   "case": "Normal 2026#44-50"
+  },
+  "Normal 2026#48": {
+   "c": [
+    "Les études étiologiques : cohorte"
+   ],
+   "case": "Normal 2026#44-50"
+  },
+  "Normal 2026#49": {
+   "c": [
+    "Les études étiologiques : cohorte"
+   ],
+   "case": "Normal 2026#44-50"
+  },
+  "Normal 2026#50": {
+   "c": [
+    "Les études étiologiques : cohorte"
+   ],
+   "case": "Normal 2026#44-50"
+  },
   "Normal 2025#1": {
    "c": [
     "La prévention"

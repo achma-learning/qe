@@ -1,7 +1,8 @@
 Med Legal-éthique-travail-deontology
 
-total number of question = 550, between Rattrapage 2025 to Mai 2016
+total number of question = 600, between Normal 2026 to Mai 2016
 
+Normal 2026 = 50/50 Questions
 Rattrapage 2025 = 50/50 Questions
 Normal 2025 = 50/50 Questions
 Juin 2024 = 50/50 Questions
@@ -15,6 +16,610 @@ Mai 2019 = 25/25 Questions
 Mai 2018 = 25/25 Questions
 Mai 2017 = 25/25 Questions
 Mai 2016 = 25/25 Questions
+
+---
+
+// Normal 2026 (Correction officielle) : https://drive.google.com/file/d/1d_-oOn3QA66GbdIx370pdjJxxNIZ-dwT/view
+
+# Normal 2026 Q1 - Éthique et recherche
+
+1. Le principe éthique de « respect des personnes participant à la recherche » implique de considérer :
+
+A] Les bénéfices
+B] Les risques
+C] L’autonomie
+D] La justice
+E] L'exploitation
+
+Correction officielle - Normal 2026 Q1 = C
+
+# Normal 2026 Q2 - Éthique et recherche
+
+2. Pour mettre en application le principe de justice dans le cadre de l’éthique de la recherche médicale, on doit :
+
+A] Assurer un rapport bénéfices/risques favorable
+B] Utiliser une méthodologie rigoureuse
+C] Viser l’amélioration de l’état de santé
+D] Assurer une sélection équitable des sujets
+E] Obtenir un consentement valide
+
+Correction officielle - Normal 2026 Q2 = D
+
+# Normal 2026 Q3 - Éthique et recherche
+
+3. Parmi les exigences de validité du consentement d’un participant à la recherche, on trouve :
+
+A] La confidentialité
+B] L’indemnisation
+C] Le volontariat
+D] La prise de décision
+E] La compréhension de l’information
+
+Correction officielle - Normal 2026 Q3 = C,D,E
+
+# Normal 2026 Q4 - Éthique et recherche
+
+4. Au cours de l'interaction avec les participants à la recherche, la coercition correspond à :
+
+A] Une sélection équitable
+B] Un risque excessif
+C] Une incitation excessive
+D] Une limitation des choix
+E] Un bénéfice juste
+
+Correction officielle - Normal 2026 Q4 = D
+
+# Normal 2026 Q5 - Éthique et recherche
+
+5. Selon le rapport de Belmont, le principe de non-malfaisance implique de:
+
+A] Maximiser les bénéfices
+B] Minimiser les risques
+C] Éviter l’exploitation
+D] Respecter l’autonomie
+E] Respecter la confidentialité
+
+Correction officielle - Normal 2026 Q5 = B
+
+# Normal 2026 Q6 - Éthique et santé publique
+
+6. La déclaration obligatoire des maladies :
+
+A] Correspond à une approche utilitariste
+B] Cherche à protéger les intérêts de la communauté
+C] Cherche à respecter les choix individuels
+D] Correspond à une approche déontologique
+E] Priorise l’intérêt de l’individu
+
+Correction officielle - Normal 2026 Q6 = A,B
+
+# Normal 2026 Q7 - Éthique et santé publique
+
+7. Le principe conséquentialiste qui s’applique à l'éthique de santé publique est :
+
+A] Justice distributive
+B] Utilité
+C] Bienfaisance
+D] Non-malfaisance
+E] Autonomie
+
+Correction officielle - Normal 2026 Q7 = B
+
+# Normal 2026 Q8 - Justice et équité
+
+8. Le concept d’équité :
+
+A] Cherche à obtenir une égalité effective
+B] Nécessite l’égalité de traitement
+C] Prend en considération les différences entre les personnes
+D] Peut impliquer une différence de traitement des individus
+E] Suppose une distribution égale des ressources
+
+Correction officielle - Normal 2026 Q8 = A,C,D
+
+# Normal 2026 Q9 - Éthique et santé publique
+
+9. L’éthique de santé publique s’intéresse à :
+
+A] Les soins médicaux
+B] L’approche médicale
+C] La distribution des ressources
+D] L’individu qui bénéficie des soins
+E] La déontologie du professionnel
+
+Correction officielle - Normal 2026 Q9 = C
+
+# Normal 2026 Q10 - Éthique et recherche
+
+10. Dans le contexte recherche internationale, le défi spécifique est de (1 seule réponse):
+
+A] Maximiser le bénéfice
+B] Prévenir l’exploitation
+C] Éviter le risque
+D] Assurer le respect
+E] Garantir l’intégrité
+
+Correction officielle - Normal 2026 Q10 = B
+
+# Normal 2026 Q11 - Consentement du patient
+
+11. Le consentement éclairé valide :
+
+A] Est forcé
+B] Est implicite
+C] Est libre
+D] Exprime l’autonomie
+E] Exprime la bienfaisance
+
+Correction officielle - Normal 2026 Q11 = C,D
+
+# Normal 2026 Q12 - Secret médical
+
+12. Les exceptions au secret professionnel sont :
+
+A] Confort de l’équipe soignante
+B] Enseignement des étudiants de médecine
+C] Intervention d’interprète
+D] Partage de cas sur les réseaux sociaux
+E] Risque publique
+
+Correction officielle - Normal 2026 Q12 = B,C,E
+
+# Normal 2026 Q13 - Éthique et fin de vie
+
+13. Quel principe s’oppose à l’acharnement thérapeutique ?
+
+A] Autonomie
+B] Confidentialité
+C] Justice
+D] Non malfaisance
+E] Paternalisme
+
+Correction officielle - Normal 2026 Q13 = D
+
+# Normal 2026 Q14 - Éthique et fin de vie
+
+14. La futilité des soins médicaux signifie :
+
+A] Absence de bénéfice
+B] Absence de risque
+C] Coût trop élevé
+D] Traitement efficace
+E] Succès très probable
+
+Correction officielle - Normal 2026 Q14 = A
+
+# Normal 2026 Q15 - Code de déontologie
+
+15. Les devoirs généraux du médecin sont :
+
+A] Certifier ce qu’il a vérifié
+B] Présenter des soins de qualité
+C] Prioriser le gain financier
+D] Respecter la dignité des patients
+E] Se faire de la publicité
+
+Correction officielle - Normal 2026 Q15 = A,B,D
+
+# Normal 2026 Q16 - Code de déontologie
+
+16. Est contraire à la déontologie médicale
+
+A] Attirer les patients d’un confrère
+B] Agir en situation d’urgence en dehors de son établissement de travail
+C] Participer à des campagnes sanitaires au profit de la population
+D] Recevoir une commission pour adresser un patient à un confrère
+E] Utiliser les réseaux sociaux pour attirer les patients
+
+Correction officielle - Normal 2026 Q16 = A,D,E
+
+# Normal 2026 Q17 - Éthique et procréation
+
+17. Le fœtus est considéré comme :
+
+A] Être humain
+B] Être non vivant
+C] Être sans patrimoine génétique
+D] Personne
+E] Potentiel être humain
+
+Correction officielle - Normal 2026 Q17 = E
+
+# Normal 2026 Q18 - Éthique et procréation
+
+18. Les dilemmes éthiques entourant la procréation médicalement assistée sont :
+
+A] Augmentation des grossesses non désirées
+B] Augmentation des interruptions médicales de grossesses
+C] Coût élevé de la procréation médicalement assistée
+D] Dissociation des éléments de la reproduction
+E] Droit des enfants à connaitre leurs origines
+
+Correction officielle - Normal 2026 Q18 = D,E
+
+# Normal 2026 Q19 - Éthique et fin de vie
+
+19. L’attitude éthiquement acceptable dans les situations de fin de vie et de maladies incurable est :
+
+A] Acharnement thérapeutique
+B] Euthanasie active
+C] Euthanasie passive
+D] Interruption des soins palliatifs
+E] Suicide médicalement assisté
+
+Correction officielle - Normal 2026 Q19 = C
+
+# Normal 2026 Q20 - Éthique et dons d’organe
+
+20. Le donneur d’organe vivant pose un problème éthique en raison de:
+
+A] Absence de compensation financière
+B] Absence de consentement du donneur
+C] Exposition d’une personne saine aux risque chirurgicaux
+D] Risque financier si le donneur est celui qui subvient aux besoins de la famille
+E] Sentiment d'obligation familiale
+
+Correction officielle - Normal 2026 Q20 = C,D,E
+
+# Normal 2026 Q21 - Introduction à la médecine légale
+
+21. Concernant les activités thanatologiques :
+
+A] Elles concernent uniquement les sujets vivants
+B] La levée de corps se fait à l'hôpital uniquement
+C] L’autopsie médico-légale est une pièce à conviction
+D] Elles n’ont aucun cadre juridique
+E] Elles sont uniquement à visée scientifique
+
+Correction officielle - Normal 2026 Q21 = C
+
+# Normal 2026 Q22 - Introduction à la médecine légale
+
+22. Quel (s) est (sont) la (les) mission (s) civiles de la médecine légale
+
+A] Évaluation des IPP des accidents de la voie publique
+B] La levée de corps
+C] L’autopsie médico-légale
+D] Examen d'une agression sexuelle
+E] Détermination de la filiation
+
+Correction officielle - Normal 2026 Q22 = A,E
+
+# Normal 2026 Q23 - Introduction à la médecine légale
+
+23. Concernant l’âge de la responsabilité pénale au Maroc :
+
+A] L'âge de la responsabilité pénale est fixée à 18 ans
+B] Un mineur de moins de 12 ans ne peut faire l’objet d’aucune poursuite pénale
+C] Entre 12 et 18 ans le mineur bénéficie d’un régime de responsabilité atténuée
+D] A partir de 16 ans le mineur est jugé comme un majeur
+E] Le juge peut appliquer des mesures de protection ou d'éducation aux mineurs délinquants
+
+Correction officielle - Normal 2026 Q23 = C,E
+
+# Normal 2026 Q24 - Phénomène cadavérique et datation
+
+24. Parmi les propositions suivantes, quel est un phénomène cadavérique précoce ?
+
+A] Putréfaction
+B] Squelettisation
+C] Autolyse avancée
+D] Rigidité cadavérique
+E] Adipocire
+
+Correction officielle - Normal 2026 Q24 = D
+
+# Normal 2026 Q25 - Forme médico-légale de la mort : Certificat de décès
+
+25. Parmi les propositions suivantes, laquelle correspond à une mort endogène ?
+
+A] Décès par arme à feu
+B] Décès suite à un accident de la voie publique
+C] Décès par infarctus du myocarde spontané
+D] Décès par intoxication volontaire
+E] Décès par chute d'un lieu élevé
+
+Correction officielle - Normal 2026 Q25 = C
+
+# Normal 2026 Q26 - Forme médico-légale de la mort : Certificat de décès
+
+26. La mort subite du nourrisson (MSN)
+
+A] Elle correspond à la mort brutale et inattendue d’un nourrisson de moins de deux ans
+B] Est un diagnostic d'exclusion
+C] L'autopsie est inutile si l'examen externe est rassurant
+D] Elle est toujours liée à une cause criminelle
+E] L'enquête médico-légales inclut l’analyse des circonstances de décès
+
+Correction officielle - Normal 2026 Q26 = B,E
+
+# Normal 2026 Q27 - Asphyxie
+
+27. Concernant la Strangulation manuelle, quelle affirmation est fausse ?
+
+A] Elle est presque exclusivement de nature criminelle.
+B] Des érosions arciformes (coups d'ongles) sont souvent visibles sur le cou de la victime.
+C] Le décès peut survenir par réflexe sinocarotidien.
+D] Des ecchymoses discoïdes peuvent être observées sous l'angle mandibulaire.
+E] Les fractures de l'os hyoïde et du cartilage thyroïde sont rares (moins de 10%).
+
+Correction officielle - Normal 2026 Q27 = E
+
+# Normal 2026 Q28 - Responsabilité medical
+
+28. La responsabilité civile du médecin au Maroc repose principalement sur :
+
+A] Le Code pénal
+B] Le Dahir des obligations et contrats (DOC)
+C] Le Code de la famille
+D] Le Code de commerce
+E] Le Code de procédure civile uniquement
+
+Correction officielle - Normal 2026 Q28 = B
+
+# Normal 2026 Q29 - Consentement du patient
+
+29. Le consentement du patient doit être :
+
+A] Implicite dans tous les cas
+B] Toujours écrit
+C] Libre et éclairé
+D] Donné uniquement par la famille
+E] Facultatif en médecine
+
+Correction officielle - Normal 2026 Q29 = C
+
+# Normal 2026 Q30 - Blessure
+
+30. La couleur d’une ecchymose permet :
+
+A] D’identifier l’arme
+B] De dater approximativement la lésion
+C] De connaître la taille de l’objet
+D] D’identifier l’agresseur
+E] D'évaluer la douleur
+
+Correction officielle - Normal 2026 Q30 = B
+
+# Normal 2026 Q31 - Sévices à enfant + infanticide
+
+31. Cas Clinique : Un nourrisson de 5 mois est ramené aux urgences par son père pour une somnolence brutale et des vomissements en jet sans fièvre. À l'examen, l'enfant est hypotonique, présente un cri plaintif et une fontanelle antérieure bombée. L'examen cutané est strictement normal. Le scanner cérébral révèle un hématome sous-dural (HSD) plurifocal d'âges différents. Q31. Concernant ce tableau clinique, quelle est la proposition exacte ? L
+
+A] L'absence de traces de coups sur le cuir chevelu élimine un traumatisme crânien.
+B] Le diagnostic le plus probable est un syndrome du bébé secoué (Shaken Baby Syndrome).
+C] Un fond d'œil doit être demandé
+D] Le médecin doit attendre l'aveu des parents avant de poser un obstacle médico-légal.
+E] Ce tableau est typique d'une méningite bactérienne foudroyante
+
+Correction officielle - Normal 2026 Q31 = B,C
+
+# Normal 2026 Q32 - Sévices à enfant + infanticide
+
+32. Cas clinique : Une fillette de 4 ans est conduite au centre de santé pour des brûlures au niveau des deux fesses et de la face postérieure des cuisses. Les lésions sont bien délimitées, symétriques, avec une épargne des plis inguinaux (aspect en "'cocarde"). La mère explique que l'enfant s'est renversé une casserole d'eau chaude par accident. Q32. A propos de cette situation, quelles sont les propositions correctes ?
+
+A] Le siège et la forme des lésions suggèrent une immersion forcée dans un liquide brûlant.
+B] L'épargne des plis inguinaux est un signe classique d'accident domestique par projection.
+C] Le médecin doit rédiger un certificat médical descriptif et fixer une ITT.
+D] Au Maroc, le médecin est protégé par la Loi s'il dénonce ces sévices au Procureur du Roi.
+E] L'hospitalisation est impérative pour la protection de l'enfant et les soins.
+
+Correction officielle - Normal 2026 Q32 = A,D,E
+
+# Normal 2026 Q33 - Blessure
+
+33. Cas clinique : Un homme de 25 ans est admis aux urgences pour une plaie profonde du poignet droit par arme blanche lors d'une rixe. L'examen montre une section complète du nerf médian. Après chirurgie, il persiste une perte définitive de la sensibilité de la main et une paralysie de l'opposition du pouce, empêchant toute activité manuelle. Q 33: Lors de la rédaction du certificat médical final de consolidation, quelle(s) notion (s) est (sont) exacte(s) ?
+
+A] L'ITT (Incapacité Totale de Travail) doit être prolongée indéfiniment puisque le patient ne peut plus travailler.
+B] Le médecin doit mentionner la notion de l’infirmité Permanente
+C] L'infirmité permanente est la perte d’une fonction.
+D] Le médecin doit qualifier l'acte pénalement en écrivant "agression criminelle" dans le certificat.
+E] L’infirmité permanente est la perte d’un organe
+
+Correction officielle - Normal 2026 Q33 = B,C,E
+
+# Normal 2026 Q34 - Responsabilité medical
+
+34. Cas clinique : Mme X consulte un chirurgien pour une intervention réduction mammaire programmée. Lors de l'anesthésie, une complication rare survient, entraînant une séquelle neurologique. La patiente porte plainte, affirmant qu'elle n'avait pas été informée de ce risque spécifique, bien que l'intervention ait été réalisée selon les règles de l'art. Concernant le contrat médical et la responsabilité au Maroc,
+
+A] Le contrat médical est un contrat de "résultat" : le médecin garantit la guérison.
+B] Le contrat médical impose au médecin une obligation de "moyens"
+C] Le défaut d'information (perte de chance d'éviter l'accident) constitue une faute même si l'acte technique est parfait.
+D] La responsabilité civile du médecin nécessite la preuve d'une faute, d'un dommage et d'un lien de causalité.
+E] Le consentement éclairé doit être recueilli, sauf en cas d'urgence ou d'impossibilité.
+
+Correction officielle - Normal 2026 Q34 = B,C,D,E
+
+# Normal 2026 Q35 - Blessure
+
+35. L’orifice d’entrée est généralement :
+
+A] Plus large que l’orifice de sortie
+B] Irrégulier
+C] Régulier avec collerette d’essuyage
+D] Absence de bord
+E] Toujours multiples
+
+Correction officielle - Normal 2026 Q35 = C
+
+# Normal 2026 Q36 - Risque professionnelle en milieu de soins
+
+36. À propos des notions de danger, risque et dommage en milieu professionnel, quelle(s) affirmation(s) est/sont correcte(s) ?
+
+A] Le danger correspond à un événement incertain qui peut survenir dans le futur.
+B] Le risque correspond à la rencontre possible entre un travailleur et un danger.
+C] Le dommage est une propriété intrinsèque d’un équipement ou d’une situation.
+D] Le risque dépend uniquement de la gravité du dommage.
+E] Le dommage correspond à un événement non souhaité affectant la santé du travailleur.
+
+Correction officielle - Normal 2026 Q36 = B,E
+
+# Normal 2026 Q37 - Risque professionnelle en milieu de soins
+
+37. Concernant la chaîne de transmission des agents biologiques, quelle(s) affirmation(s) est/sont correcte(s) ?
+
+A] Le réservoir est le milieu où l’agent infectieux vit et se multiplie.
+B] La porte d’entrée et la porte de sortie sont toujours identiques pour un même agent.
+C] La prévention consiste à rompre un ou plusieurs maillons de la chaîne de transmission.
+D] Rompre simultanément tous les maillons est indispensable pour prévenir une infection
+E] La durée et la fréquence d’exposition influencent le risque de transmission.
+
+Correction officielle - Normal 2026 Q37 = A,C,E
+
+# Normal 2026 Q38 - Risque professionnelle en milieu de soins
+
+38. Les agents biologiques peuvent entraîner divers effets sur la santé des travailleurs. Quelle(s) proposition(s) est/sont correcte(s) ?
+
+A] Ils peuvent provoquer des effets immuno-allergiques
+B] Ils peuvent être à l’origine d’effets toxiniques
+C] Ils peuvent entraîner des effets infectieux
+D] Certains agents biologiques peuvent avoir un effet cancérogène
+E] Les risques biologiques se limitent exclusivement aux infections
+
+Correction officielle - Normal 2026 Q38 = A,B,C,D
+
+# Normal 2026 Q39 - Risque professionnelle en milieu de soins
+
+39. Parmi les situations suivantes, lesquelles correspondent à des risques physiques liés à l'exposition professionnelle ?
+
+A] Exposition à des agents biologiques en laboratoire de microbiologie
+B] Exposition chronique aux gaz anesthésiques dans un bloc opératoire
+C] Exposition professionnelle aux rayons X en service de radiologie
+D] Exposition prolongée à un bruit supérieur au-delà des seuils
+E] Utilisation prolongée d’un marteau-piqueur entraînant des vibrations main-bras
+
+Correction officielle - Normal 2026 Q39 = C,D,E
+
+# Normal 2026 Q40 - Risque professionnelle en milieu de soins
+
+40. Parmi les situations suivantes, lesquelles correspondent à des chutes de plain-pied ?
+
+A] Glissade sur un sol défectueux
+B] Faux pas lors de la marche
+C] Chute depuis un toit
+D] Chute dans un escalier
+E] Trébuchement contre un obstacle
+
+Correction officielle - Normal 2026 Q40 = A,B,E
+
+# Normal 2026 Q41 - Risque professionnelle en milieu de soins
+
+41. Parmi les propositions suivantes, lesquelles font partie des principes généraux de la prévention ?
+
+A] Eviter les risques lorsque cela est possible
+B] Évaluer les risques qui ne peuvent pas être évités
+C] Adapter l’homme au travail
+D] Donner la priorité aux mesures de protection individuelles
+E] Donner des instructions appropriées aux travailleurs
+
+Correction officielle - Normal 2026 Q41 = A,B,E
+
+# Normal 2026 Q42 - Risque psychosociaux
+
+42. Cochez la bonne réponse concernant « les facteurs de risque des risques psychosociaux (RPS) » :
+
+A] Augmentation de l’absentéisme
+B] Démotivation du travailleur
+C] Épuisement professionnel
+D] Dégradation du climat social
+E] Exigences émotionnelles élevées
+
+Correction officielle - Normal 2026 Q42 = E
+
+# Normal 2026 Q43 - Risque psychosociaux
+
+43. Cochez la bonne réponse concernant « les troubles psychosociaux liés au travail » :
+
+A] Augmentation de la créativité
+B] Augmentation de la motivation
+C] Conflits de valeurs
+D] Épuisement professionnel
+E] Manque d’autonomie
+
+Correction officielle - Normal 2026 Q43 = D
+
+# Normal 2026 Q44 - Aes
+
+44. Quelle est la conduite à tenir immédiate après un accident d’exposition au sang (AES) ?
+
+A] Déclarer l’accident de travail
+B] Nettoyer la plaie avec un antiseptique alcoolisé
+C] Laisser saigner puis appliquer un pansement sec
+D] Rincer immédiatement la zone exposée à l’eau et au savon
+E] Désinfecter immédiatement avec de l’eau de javel pure
+
+Correction officielle - Normal 2026 Q44 = D
+
+# Normal 2026 Q45 - Aes
+
+45. Parmi les propositions suivantes, lesquelles correspondent à des précautions universelles de prévention des AES ?
+
+A] Ne pas recapuchonner les aiguilles après usage
+B] Désadapter les aiguilles à la main pour éviter les accidents
+C] Utiliser des conteneurs à objets piquants immédiatement après usage
+D] Laisser les objets piquants sur le plateau de soin jusqu’à la fin du soin
+E] Manipuler les aiguilles sans gants pour une meilleure précision
+
+Correction officielle - Normal 2026 Q45 = A,C
+
+# Normal 2026 Q46 - Réparation maladies prof + accid de travail
+
+46. Le délai à ne pas dépasser pour déclarer un accident du travail est de :
+
+A] 4h
+B] 24h
+C] 48h
+D] 96h
+E] 5 jours
+
+Correction officielle - Normal 2026 Q46 = C
+
+# Normal 2026 Q47 - Réparation maladies prof + accid de travail
+
+47. Le délai de prise en charge pour une maladie professionnelle est :
+
+A] Le délai de demande de réparation après le diagnostic de la maladie professionnelle
+B] Défini par le médecin du travail
+C] Défini par le médecin légiste
+D] Le délai de demande de réparation par le salarie après l’arrêt de l'exposition à un risque professionnel
+E] Délai de demande de réparation après la retraite
+
+Correction officielle - Normal 2026 Q47 = D
+
+# Normal 2026 Q48 - Surdité professionnelle
+
+48. La surdité professionnelle est définie par la perte sur la meilleure oreille de :
+
+A] 15 décibels
+B] 25 décibels
+C] 35 décibels
+D] 45 décibels
+E] 55 décibels
+
+Correction officielle - Normal 2026 Q48 = C
+
+# Normal 2026 Q49 - Les cancers professionnels
+
+49. Les trois cancers professionnels les plus fréquents sont :
+
+A] Le cancer broncho-pulmonaire
+B] Le cancer de la vessie
+C] Le cancer cutané
+D] Le cancer hématologique
+E] Le cancer de la thyroïde
+
+Correction officielle - Normal 2026 Q49 = A,B,D
+
+# Normal 2026 Q50 - Surdité professionnelle
+
+50. La surdité professionnelle liée à l’exposition au bruit est une :
+
+A] Surdité de perception
+B] Surdité de transmission
+C] Perte de 45 décibels sur la meilleure oreille
+D] Atteinte des deux oreilles
+E] Atteinte symétrique des deux oreilles
+
+Correction officielle - Normal 2026 Q50 = A,D
 
 ---
 

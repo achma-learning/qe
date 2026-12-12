@@ -1,7 +1,9 @@
 Synthèse Thérapeutique
 
-total number of question = 700, between Normal 2025 to Mai 2018
+total number of question = 800, between Rattrapage 2026 to Mai 2018
 
+Rattrapage 2026 = 50/50 Questions
+Normal 2026 = 50/50 Questions
 Normal 2025 = 50/50 Questions
 Mai 2024 = 50/50 Questions
 Juin 2024 = 50/50 Questions
@@ -16,6 +18,1214 @@ Mai 2020 = 50/50 Questions
 Juin 2020 = 50/50 Questions
 Juin 2019 = 50/50 Questions
 Mai 2018 = 50/50 Questions
+
+---
+
+// Rattrapage 2026 (Correction officielle) : https://drive.google.com/file/d/1FuqCFbj1QcewQeQG7ZT1EMIJD1J26QLB/view
+
+# Rattrapage 2026 Q1 - RGO
+
+1. Le reflux gastro-oesophagien chez un sujet âgé de 60 ans sans signe d'alarme
+
+A] Peut être traité initialement par une alginate
+B] Doit être traité initialement par un inhibiteur de la pompe à protons
+C] Nécessite une exploration endoscopique d'abord
+D] La pH-mètrie est systématique
+E] Peut se compliquer d'une sténose œsophagienne
+
+Correction officielle - Rattrapage 2026 Q1 = C
+
+# Rattrapage 2026 Q2 - UGD
+
+2. Concernant l'éradication de l'Helicobacter pylori. Les propositions vraies sont :
+
+A] L'échec est lié le plus souvent à une résistance à l’amoxicilline
+B] La durée de la quadrithérapie bismuthée est 10 jours
+C] La posologie du Flagyl dans la quadrithérapie bismuthée est 500 mg deux par jour
+D] Le contrôle de l'éradication peut se faire par la sérologie de l'H pylori
+E] Le contrôle de l’éradication se fait juste après l'arrêt de la quadrithérapie
+
+Correction officielle - Rattrapage 2026 Q2 = B
+
+# Rattrapage 2026 Q3 - Pathologique thyroïdienne
+
+3. La dose usuelle de L-thyroxine en cas d’hypothyroïdie post opératoire chez un sujet jeune sans cardiopathie sous-jacente est de :
+
+A] 150 à 200 ug/Kg/j
+B] 1.5 à 2 mg)
+C] 1.5 à 2 ug/kg/j
+D] 1.5 à 2 ug/j
+E] 15 à 20 mg/kg/j
+
+Correction officielle - Rattrapage 2026 Q3 = C
+
+# Rattrapage 2026 Q4 - Pathologique thyroïdienne
+
+4. Le traitement des hyperthyroïdies périphériques, quelle que soit l’étiologie, peut faire appel :
+
+A] Aux anti-thyroïdiens de synthèse
+B] A la thyroïdectomie totale
+C] À l’irathérapie par l’iode 123
+D] À l’irathérapie par l’iode 131
+E] À la radiothérapie externe
+
+Correction officielle - Rattrapage 2026 Q4 = A,B,D
+
+# Rattrapage 2026 Q5 - Pathologique thyroïdienne
+
+5. Le carbimazole (Dimazol) et le méthimazole (Thyrozol) sont :
+
+A] Des antithyroïdiens de synthèse de la famille des dérivés du mercapto-imidazole
+B] Des antithyroïdiens de synthèse de la famille des dérivés du thio-uracile
+C] Des traitement de l’hypothyroïdie.
+D] Des traitement de la phase d’hyperthyroïdie secondaire à des thyroïdites auto immunes
+E] utilisés en cas d’hyperthyroïdie avant tout traitement radical.
+
+Correction officielle - Rattrapage 2026 Q5 = A,E
+
+# Rattrapage 2026 Q6 - Diabète
+
+6. Les objectifs glycémiques thérapeutiques chez le diabétique de type 2 selon les recommandations sont :
+
+A] Une HbA1C inférieure à 5.7 %
+B] Une HbA1C inférieure à 7%
+C] Une glycémie postprandiale inférieure à 80 et 1,20g/l
+D] Une HbA1C chez le sujet âgé de plus de 75 ans inférieure à 8%
+E] Une glycémie à jeun supérieure à 1,30g/l
+
+Correction officielle - Rattrapage 2026 Q6 = B,D
+
+# Rattrapage 2026 Q7 - Diabète
+
+7. Parmi ses traitements antidiabétiques ; lesquels corrigent le manque d’insuline ?
+
+A] Sulfamides hypoglycémiants
+B] glinides
+C] inhibiteurs de DPP4
+D] incrétino-mimétiques et analogues du GLP-1
+E] Insuline
+
+Correction officielle - Rattrapage 2026 Q7 = A,B,C,D,E
+
+# Rattrapage 2026 Q8 - Diabète
+
+8. Dans le traitement médical du diabète de type 2, les glinides :
+
+A] Sont des insulinosécréteurs à demi-vie courte
+B] Sont contre-indiqués dans l’insuffisance rénale modérée
+C] Sont des insulinosécréteurs à demi-vie longue de 12 heures
+D] Leur prise est conditionnée par la prise du repas
+E] Sont contre-indiqués dans l’insuffisance hépatique sévère
+
+Correction officielle - Rattrapage 2026 Q8 = A,D,E
+
+# Rattrapage 2026 Q9 - OMA
+
+9. Chez un enfant âgé de 20 mois présentant une otite moyenne aiguë purulente non compliquée, apyrétique, avec une otalgie modérée et un bon état général, évoluant depuis 24 heures, quelle(s) attitude(s) est/sont appropriée(s) ?
+
+A] Instituer immédiatement une antibiothérapie probabiliste
+B] Proposer une surveillance associée à un traitement symptomatique
+C] Réaliser une paracentèse en première intention
+D] Prescrire un anti-inflammatoire non stéroïdien en première intention
+E] Prescrire une antibiothérapie intraveineuse
+
+Correction officielle - Rattrapage 2026 Q9 = A
+
+# Rattrapage 2026 Q10 - Angine
+
+10. Un patient âgé de 30 ans consulte pour une odynophagie évoluant depuis 72 heures, associée à une fièvre à 37,9 °C, avec toux. L'examen clinique retrouve des amygdales érythémateuses non augmentées de volume, sans exsudat, sans adénopathies cervicales douloureuses. Dans notre contexte, quelle(s) attitude(s) est/sont appropriée(s) ?
+
+A] Instituer immédiatement une antibiothérapie probabiliste
+B] Proposer uniquement un traitement symptomatique avec réévaluation
+C] Prescrire un anti-inflammatoire non stéroïdien en première intention
+D] Réaliser un test de diagnostic rapide du streptocoque
+E] Hospitaliser le patient pour surveillance
+
+Correction officielle - Rattrapage 2026 Q10 = B
+
+# Rattrapage 2026 Q11 - Douleur thoracique aigu
+
+11. La thrombolyse intraveineuse est indiquée en cas :
+
+A] Tamponnade péricardique sans état de choc cardiogénique
+B] Tamponnade péricardique avec état de choc cardiogénique
+C] Syndrome coronaire aigu avec sus décalage persistant du segment ST
+D] Embolie pulmonaire avec état de choc
+E] Dissection aortique de type A
+
+Correction officielle - Rattrapage 2026 Q11 = C,D
+
+# Rattrapage 2026 Q12 - Douleur thoracique aigu
+
+12. Parmi les propositions suivantes concernant le Rivaroxaban dans le traitement de l’embolie pulmonaire lesquelles sont vraies :
+
+A] Il inhibe le facteur Xa de la coagulation
+B] Il inhibe le facteur II de la coagulation
+C] Il inhibe le facteur Xa et II de la coagulation
+D] Il est contre indiqué si le DFG < 15 ml/min/m2
+E] La dose recommandée est de 15 mg 2 fois/j pendant 21 jours, puis 20 mg 1 fois/j
+
+Correction officielle - Rattrapage 2026 Q12 = A,D,E
+
+# Rattrapage 2026 Q13 - SCA
+
+13. Mr SAID est admis aux urgences pour un infarctus du myocarde de topographie inférieure on décide une revascularisation pharmacologique par ténectéplase (Métalyse) chez lui. Il pèse 65kgs ; quelle dose faut-il administrer à ce patient :
+
+A] 20 mg
+B] 30 mg
+C] 35mg
+D] 40 mg
+E] 50mg
+
+Correction officielle - Rattrapage 2026 Q13 = C
+
+# Rattrapage 2026 Q14 - HTA
+
+14. M Rachid âgée de 45 ans, diabétique type 2, obèse IMC à 39 Kg/m²; lors de son suivi on découvre une TA à 165/95 mmHg ; quelle est votre attitude thérapeutique :
+
+A] Commencer par une Bithérapie à base IEC+ ARA II à forte dose
+B] Commencer par une trithérapie à base IEC+ IC+ HCTZ à faible dose
+C] Commencer par une trithérapie à base IEC+ IC+ HCTZ à forte dose
+D] Commencer par une bithérapie à base ARA II + B.Bloquant
+E] Commencer par une bithérapie à base IEC+ IC à faible dose et des mesures hygiéno-diététiques
+
+Correction officielle - Rattrapage 2026 Q14 = E
+
+# Rattrapage 2026 Q15 - Antidépresseurs
+
+15. Parmi les indications des antidépresseurs on note :
+
+A] Le trouble d’anxiété généralisé
+B] Le trouble bipolaire type 1
+C] La dysthymie
+D] La mélancolie
+E] Le trouble obsessionnel compulsif
+
+Correction officielle - Rattrapage 2026 Q15 = A,C,D,E
+
+# Rattrapage 2026 Q16 - Antidépresseurs
+
+16. Parmi les antidépresseurs suivants lesquels sont des ISRS :
+
+A] L'olanzapine (médizapine)
+B] Amitriptyline (laroxyl)
+C] Fluoxétine (Fluoxet, tuneluz)
+D] Paroxétine (paroxétine GT)
+E] Escitaloprame (Scitap, seroplex)
+
+Correction officielle - Rattrapage 2026 Q16 = C,D,E
+
+# Rattrapage 2026 Q17 - Antidépresseurs
+
+17. Devant un épisode dépressif modéré à sévère la dose efficace d'un antidépresseur tricyclique est de :
+
+A] 50 mg
+B] 30 mg
+C] 10 mg
+D] 150 mg
+E] 20 mg
+
+Correction officielle - Rattrapage 2026 Q17 = D
+
+# Rattrapage 2026 Q18 - Dermato
+
+18. Un patient de 30 ans présente une keratodermie plantaire psoriasiforme. Vous pouvez prescrire
+
+A] Bétaméthasone dipropionate ; Diprolène pommade
+B] Hydrocortisone crème Hydracort crème
+C] Kétoconazole crème
+D] Désonide , Locapred crème
+E] Ascabiol lotion
+
+Correction officielle - Rattrapage 2026 Q18 = A
+
+# Rattrapage 2026 Q19 - Dermato
+
+19. La Chlorhexidine
+
+A] Est un antiseptique incolore
+B] Contient de la povidone iodée
+C] Est utilisé pour les soins de l’ombilic
+D] Est contre indiquée chez la femme enceinte
+E] Doit être rincée avec de l'eau et du savon
+
+Correction officielle - Rattrapage 2026 Q19 = A,C
+
+# Rattrapage 2026 Q20 - Vaccination
+
+20. Le vaccin contre le rotavirus :
+
+A] Prévient la déshydratation sévère
+B] Evite les formes graves de la maladie
+C] Peut être donné à un enfant âgé de moins de 3 mois
+D] Est inclus dans le programme national d'immunisation
+E] Est donné par voie orale.
+
+Correction officielle - Rattrapage 2026 Q20 = A,B,C,D,E
+
+# Rattrapage 2026 Q21 - Vaccination
+
+21. Un enfant vacciné par le BCG :
+
+A] Est 100 % protégé contre la tuberculose
+B] Est surtout protégé contre les formes graves
+C] Doit contrôler son BCG par l’intradermoréaction à la tuberculine
+D] Doit avoir une intradermoréaction à la tuberculine négative
+E] Risque des effets secondaires graves s’il est immunodéprimé.
+
+Correction officielle - Rattrapage 2026 Q21 = B,E
+
+# Rattrapage 2026 Q22 - Vaccination
+
+22. Les vaccins disponibles au programme national d’immunisation sont :
+
+A] Le vaccin acellulaire contre la coqueluche
+B] Le vaccin contre l'hépatite A
+C] Le vaccin contre hépatite B
+D] Le vaccin contre Haemophilus
+E] Le vaccin contre la varicelle
+
+Correction officielle - Rattrapage 2026 Q22 = C,D
+
+# Rattrapage 2026 Q23 - Vaccination
+
+23. Les vaccins vivants atténués sont :
+
+A] Le BCG
+B] Le vaccin contre la rougeole
+C] Le vaccin contre la polio orale
+D] Le vaccin contre la polio injectable
+E] Le vaccin contre l'hépatite B
+
+Correction officielle - Rattrapage 2026 Q23 = A,B,C
+
+# Rattrapage 2026 Q24 - Vaccination
+
+24. La dernière épidémie de rougeole au Maroc est expliquée par :
+
+A] La pandémie COVID 19
+B] Le séisme
+C] L'inefficacité du vaccin
+D] La non disponibilité du vaccin
+E] La diminution de la couverture vaccinale
+
+Correction officielle - Rattrapage 2026 Q24 = A,B,E
+
+# Rattrapage 2026 Q25 - Asthme
+
+25. Quelle stratégie thérapeutique pour un patient asthmatique avec symptômes diurnes moins de 2 fois par semaines et nocturnes moins d’une fois par mois.
+
+A] Association béta 2 mimétique et corticoïde inhalé en cas de gène
+B] Association béta 2 mimétique et corticoïde inhalé en maintenance
+C] Béta2 mimétique de longue durée d’action seul en maintenance
+D] Béta2 mimétique de courte durée d’action seul en cas de gène
+E] Corticothérapie orale à faible dose en maintenance
+
+Correction officielle - Rattrapage 2026 Q25 = A
+
+# Rattrapage 2026 Q26 - Anti bacillaire
+
+26. Une tuberculose neuro-méningée est diagnostiquée chez un patient de 36 ans, le schéma thérapeutique de tuberculose à adopter est :
+
+A] 2RHZ/4RHE
+B] 2RHZE/4RH
+C] 2RH/4RHZE
+D] 4RHZE/2RH
+E] 2RHZE/7RH
+
+Correction officielle - Rattrapage 2026 Q26 = E
+
+# Rattrapage 2026 Q27 - Anti bacillaire
+
+27. Le patient pèse 40Kg, le traitement comporte :
+
+A] Corticothérapie systémique
+B] ERPK 4 2 comprimés par jour en une prise le matin
+C] ERPK 4 1 comprimé deux fois par jour : matin et soir
+D] ERPK 4 3 comprimés par jour en une prise le matin
+E] EIPK3 4 comprimés par jour en une prise le matin
+
+Correction officielle - Rattrapage 2026 Q27 = [pending]
+
+# Rattrapage 2026 Q28 - IRABC
+
+28. Quels traitements sont indiqués dans une bronchite aigue non compliquée ?
+
+A] Amoxicilline
+B] Corticoïdes inhalés
+C] Fluidifiants bronchiques
+D] Paracétamol
+E] Vitamine C
+
+Correction officielle - Rattrapage 2026 Q28 = D,E
+
+# Rattrapage 2026 Q29 - IRABC
+
+29. Le traitement de l’exacerbation légère de BPCO est :
+
+A] Antitussif
+B] Bronchodilatateurs
+C] Corticothérapie par voie veineuse
+D] Fluidifiants bronchiques
+E] Oxygénothérapie ciblant une SaO2 à 98%
+
+Correction officielle - Rattrapage 2026 Q29 = B
+
+# Rattrapage 2026 Q30 - IRABC
+
+30. Une pneumonie lobaire moyenne droite est diagnostiquée chez un patient de 45 ans, Tabagique, sans autres antécédents pathologiques particuliers dont l'examen physique retrouve : TA : 12/77 mmHg, FR : 20 cpm et SaO2 : 95%. Le traitement de première intention est :
+
+A] Amoxicilline 1g 3 fois par jour
+B] Amoxicilline Acide-Clavulanique 1g 2 fois par jour
+C] Corticothérapie par voie veineuse
+D] Hospitalisation
+E] Sevrage tabagique
+
+Correction officielle - Rattrapage 2026 Q30 = A,E
+
+# Rattrapage 2026 Q31 - IRABC
+
+31. Les mesures préventives contre la pneumonie sont :
+
+A] Antibioprophylaxie par macrolides
+B] Lavage des mains
+C] Sevrage tabagique
+D] Vaccination antigrippale
+E] Vaccination anti pneumocoque
+
+Correction officielle - Rattrapage 2026 Q31 = B,C,D,E
+
+# Rattrapage 2026 Q32 - Ains
+
+32. Un patient âgé de 55 ans, tabagique à raison de 40 P/A, diabétique type 2, et ayant une artériopathie des membres inférieurs, se présente aux urgences pour un lombago depuis 2 jours avec insomnie et absence de position antalgique. Chez ce patient, la prise en charge consiste en :
+
+A] La prescription de l'Etoricoxib à la dose de 120 mg par voie orale
+B] La prescription de l'Etoricoxib à la dose de 90 mg par voie orale
+C] La prescription du Diclofénac par voie intra-musculaire pendant une semaine puis par voie orale
+D] La prescription du Diclofénac par voie intra-musculaire pendant 3 jours puis par voie orale
+E] La prescription d'un autre moyen thérapeutique que les AINS, qui doivent être évités.
+
+Correction officielle - Rattrapage 2026 Q32 = E
+
+# Rattrapage 2026 Q33 - Ains
+
+33. Lors de la prescription d'un AINS, les complications :
+
+A] Rénales sont les plus fréquentes
+B] Digestives sont les plus fréquentes
+C] Sont identiques chez tous les patients
+D] Graves sont rares
+E] Dépendent de la nature et la posologie de l'AINS
+
+Correction officielle - Rattrapage 2026 Q33 = A,D,E
+
+# Rattrapage 2026 Q34 - Corticothérapie
+
+34. Vignette : patiente de 28 ans chez qui un diagnostic de lupus systémique a été retenu et candidate à une corticothérapie au long cours. Le bilan pré-thérapeutique comprend :
+
+A] La recherche de foyer infectieux
+B] Vérification du calendrier de vaccination
+C] Recherche de séjour prolongé en zone d'endémie d'anguillulose
+D] Hémogramme (NFS)
+E] Glycémie
+
+Correction officielle - Rattrapage 2026 Q34 = A,B,C,D,E
+
+# Rattrapage 2026 Q35 - Corticothérapie
+
+35. Pour un poids de 60 Kg, une corticothérapie à forte dose est de l'ordre de :
+
+A] 5 mg par jour
+B] 7.5 mg par jour
+C] 10 mg par jour
+D] 12.5 mg par jour
+E] 60 mg par jour
+
+Correction officielle - Rattrapage 2026 Q35 = E
+
+# Rattrapage 2026 Q36 - Corticothérapie
+
+36. La surveillance clinique chez cette patiente comprend
+
+A] Surveillance du poids
+B] Examen cutané
+C] Examen cardiovasculaire
+D] Examen musculaire
+E] Examen ophtalmologique
+
+Correction officielle - Rattrapage 2026 Q36 = A,B,C,D,E
+
+# Rattrapage 2026 Q37 - Corticothérapie
+
+37. La surveillance paraclinique chez cette patiente comprend
+
+A] Hémogramme
+B] Ionogramme sanguin
+C] Bilan hépatique
+D] Bilan lipidique complet a 6 mois
+E] Ostéodensitométrie tous les deux ans
+
+Correction officielle - Rattrapage 2026 Q37 = A,B,D,E
+
+# Rattrapage 2026 Q38 - Corticothérapie
+
+38. Pour prévenir les complications de la corticothérapie on conseille
+
+A] Un régime enrichi en calcium
+B] Un régime enrichi en protides
+C] Un régime riche en apport sodés
+D] Une diminution des apports en sucres d’absorption rapide
+E] Une activité physique régulière et adaptée
+
+Correction officielle - Rattrapage 2026 Q38 = A,B,D,E
+
+# Rattrapage 2026 Q39 - Ophtalmologie
+
+39. Parmi les affirmations suivantes sur les risques des collyres en automédication, lesquelles sont exactes ?
+
+A] Un collyre corticoïde seul, prolongé, sur un œil rouge non exploré peut masquer une infection et aggraver une ulcération cornéenne
+B] Les collyres vasoconstricteurs décongestionnants utilisés plusieurs semaines peuvent entraîner un effet rebond et une rougeur chronique
+C] Les larmes artificielles sans conservateur, en automédication prolongée, sont responsables fréquemment d’ulcérations cornéennes graves
+D] Un collyre antiseptique simple, utilisé quelques jours, sur un œil rouge banal, comporte généralement un risque faible mais doit rester limité
+E] L’automédication prolongée par collyres décongestionnants vasoconstricteurs est particulièrement dangereuse en cas de glaucome à angle fermé non diagnostiqué
+
+Correction officielle - Rattrapage 2026 Q39 = A,B,D,E
+
+# Rattrapage 2026 Q40 - Ophtalmologie
+
+40. Parmi les affirmations suivantes sur les collyres, quelles affirmations sont exactes ?
+
+A] Il faut se laver les mains avant d’instiller un collyre
+B] La pointe du flacon doit toucher légèrement la cornée pour bien placer la goutte
+C] On doit éviter de toucher l'œil ou les paupières avec la pointe du flacon
+D] En cas de plusieurs collyres, il est recommandé de laisser un petit intervalle de quelques minutes entre chaque goutte
+E] Après instillation, on peut fermer doucement l'œil sans le frotter
+
+Correction officielle - Rattrapage 2026 Q40 = A,C,D,E
+
+# Rattrapage 2026 Q41 - Antibiotiques
+
+41. Une patiente de 45 ans, suivie pour asthme, a été traitée pour une pneumonie à Covid 19 surinfectée, par l’association Amoxicilline-Ac clavulanique à raison de 3g/j. Après 72H, l'évaluation clinique retrouve une aggravation de la dyspnée. Un angioscanner a objectivé une embolie pulmonaire, La non amélioration de la pneumopathie :
+
+A] Est due à la bactérie
+B] Est due au foyer infectieux
+C] Est due au terrain
+D] Est due à une posologie insuffisante de l’amoxicilline-Ac clavulanique
+E] Est un faux échec
+
+Correction officielle - Rattrapage 2026 Q41 = E
+
+# Rattrapage 2026 Q42 - Antibiotiques
+
+42. Parmi ces situations, lesquelles nécessitent une administration de l'antibiothérapie en intraveineux ?
+
+A] Une méningite à pneumocoque
+B] Des angines streptococciques
+C] Un sepsis à bacilles Gram négatif
+D] Une cystite bactérienne
+E] Une endocardite
+
+Correction officielle - Rattrapage 2026 Q42 = A,C,E
+
+# Rattrapage 2026 Q43 - Asthme
+
+43. Patiente de 35 ans se présente aux urgences pour une crise d'asthme, elle est consciente mais sa parole est saccadée et sa SaO2 est à 90%. La conduite à tenir thérapeutique immédiate comporte :
+
+A] Bronchodilatateur de courte durée d'action en nébulisation
+B] Corticoïde par voie intraveineuse
+C] Intubation avec ventilation mécanique
+D] Oxygénothérapie visant une SaO2 à 98%
+E] Oxygénothérapie visant une SaO2 à 92%
+
+Correction officielle - Rattrapage 2026 Q43 = A,B,D
+
+# Rattrapage 2026 Q44 - Asthme
+
+44. La patiente rapporte que ses symptômes sont presque quotidiens et qu'elle utilise du salbutamol seul tous les jours. Quel traitement de fond proposer à cette patiente ?
+
+A] Association bronchodilatateur de longue durée d'action avec corticoïde inhalé en maintenance
+B] Association bronchodilatateur de longue durée d'action avec corticoïde inhalé en cas de gène
+C] Bronchodilatateur de longue durée d'action seul en maintenance
+D] Corticoïde inhalé à faible dose seul en maintenance
+E] Corticoïde orale en maintenance
+
+Correction officielle - Rattrapage 2026 Q44 = A
+
+# Rattrapage 2026 Q45 - Migraine
+
+45. Les triptans :
+
+A] Sont des médicaments spécifiques de la crise de migraine
+B] Sont des vasodilatateurs
+C] Sont indiqués en cas d’échec du traitement classique
+D] Contre indiqués en cas d’accident vasculaire cérébral ischémique
+E] On commence par une dose minimale efficace
+
+Correction officielle - Rattrapage 2026 Q45 = A,C,D,E
+
+# Rattrapage 2026 Q46 - Migraine
+
+46. Parmi les médicaments suivants, lequel ou lesquels est ou sont le traitement de première ligne de la crise de Migraine ?
+
+A] Naproxene
+B] Aspirine
+C] Paracétamol
+D] Risatriptan
+E] Ibuprofen
+
+Correction officielle - Rattrapage 2026 Q46 = A,B,C,E
+
+# Rattrapage 2026 Q47 - Migraine
+
+47. Le traitement préventif ou de fond de la migraine :
+
+A] Est de durée de 6 à 12 mois
+B] Sevrage progressive avec une pause de 3 à 6 mois
+C] Réintroduction du traitement en cas de récidive
+D] Est indiqué dans les migraines handicapantes
+E] Aucune proposition n’est juste
+
+Correction officielle - Rattrapage 2026 Q47 = A,B,C,D
+
+# Rattrapage 2026 Q48 - Migraine
+
+48. Une patiente de 40 ans ; humeur dépressive; elle présente une migraine épisodique handicapante ; quel traitement préventif à prescrire ? (une seule réponse)
+
+A] Carbamazépine 400 mg /j
+B] Bétabloquant
+C] Topiramate
+D] Valproate de sodium
+E] Amitriptyline (Laroxyl)
+
+Correction officielle - Rattrapage 2026 Q48 = E
+
+# Rattrapage 2026 Q49 - Épilepsie
+
+49. Enfant de 9 ans, présente une épilepsie absence, quel traitement prescrivez-vous en premier?
+
+A] Phénytoine
+B] Carbamazépine
+C] Gabapentine
+D] Valproate de sodium
+E] Phénobarbital
+
+Correction officielle - Rattrapage 2026 Q49 = D
+
+# Rattrapage 2026 Q50 - Épilepsie
+
+50. Parmi ces médicaments antiépileptiques suivants , lequel est prescrit pendant la grossesse?
+
+A] Lévétiracetam
+B] Lamotrigine
+C] Valproate de sodium à forte dose
+D] Phénytoine
+E] Carbamazepine
+
+Correction officielle - Rattrapage 2026 Q50 = A,B
+
+---
+
+// Normal 2026 (Correction officielle) : https://drive.google.com/file/d/18zgYJlFyZBvlII7aG55gnyMDYG_xNnuR/view
+
+# Normal 2026 Q1 - Ophtalmologie
+
+1. À propos de la pénétration des collyres dans l’œil, quelle affirmation est la plus exacte ?
+
+A] La quasi-totalité de la goutte instillée atteint la chambre antérieure
+B] La biodisponibilité intraoculaire des collyres est très faible (+ 1 à 7% de la dose)
+C] Plus la goutte est volumineuse, meilleure est la pénétration cornéenne
+D] Le collyre reste en contact avec la cornée pendant plusieurs dizaines de minutes
+E] La totalité de la goutte traverse directement la cornée sans passer par le film lacrymal
+
+Correction officielle - Normal 2026 Q1 = B
+
+# Normal 2026 Q2 - Ophtalmologie
+
+2. Lequel des collyres suivants est le plus problématique en automédication prolongée devant un œil rouge non exploré ?
+
+A] Larmes artificielles sans conservateur
+B] Collyre antiseptique simple quelques jours
+C] Collyre vasoconstricteur décongestionnant plusieurs semaines
+D] Collyre corticoïde seul pendant plusieurs semaines
+E] Collyre de sérum physiologique en usage ponctuel
+
+Correction officielle - Normal 2026 Q2 = D
+
+# Normal 2026 Q3 - Dermato
+
+3. Un nourrisson de 8 mois présente une dermatite atopique avec des lésions sur les deux joues. Vous pouvez prescrire
+
+A] Bétaméthasone dipropionate ; Diprolène pommade
+B] Clobétasol propionate ; Dermoval crème
+C] Kétocanazole crème
+D] Désonide , Locapred crème
+E] Ascabiol lotion
+
+Correction officielle - Normal 2026 Q3 = D
+
+# Normal 2026 Q4 - Dermato
+
+4. La Bétadine
+
+A] Est un antiseptique incolore
+B] Contient de la povidone iodée
+C] Est utilisé pour les soins de l’ombilic
+D] Est contre indiquée chez la femme enceinte
+E] Peut être utilisée sur les muqueuses
+
+Correction officielle - Normal 2026 Q4 = B,D,E
+
+# Normal 2026 Q5 - Antibiotiques
+
+5. Concernant la prescription d’antibiotiques, laquelle est fausse ?
+
+A] Nécessite une association d’antibiotique en cas de sepsis
+B] Nécessite d’abord une confirmation bactériologique devant tout érysipèle
+C] N'est pas suffisante seule en cas de volumineux abcès
+D] Nécessite une réévaluation fréquente
+E] Peut se faire dans un but prophylactique
+
+Correction officielle - Normal 2026 Q5 = B
+
+# Normal 2026 Q6 - Antibiotiques
+
+6. Une patiente de 35 ans a été traitée pour une pyélonéphrite à E.coli par l'association Amoxicilline-Acide clavulanique à laquelle le germe était sensible. L'évolution a été marquée par la réapparition de la fièvre et des douleurs lombaires à la fin du traitement malgré le bon respect de la posologie, la durée du traitement et aussi l’observance de la patiente. L'ECBU de contrôle retrouve le même germe qui est toujours sensible à l’Amoxicilline-Acide clavulanique. Par contre, l'exploration radiologique retrouve une lithiase des voies urinaires. Donc la réapparition de la pyélonéphrite dans ce cas est :
+
+A] Un faux échec
+B] Une simple bactériurie asymptomatique
+C] Liée à la bactérie
+D] Liée à l’antibiotique
+E] Liée au foyer infectieux
+
+Correction officielle - Normal 2026 Q6 = E
+
+# Normal 2026 Q7 - Ains
+
+7. Vous recevez une patiente âgée de 34 ans pour des rachialgies inflammatoires hyperalgiques avec fessalgies et talalgies inflammatoires, une spondylarthrite axiale est fortement suspectée. Les précautions à prendre avant de prescrire un anti inflammatoire non stéroïdien visent à chercher :
+
+A] La date des dernières règles
+B] L'ATCD d'ulcère gastro-duodénal
+C] Le port de stérilet comme moyen de contraception
+D] Un traitement par anti coagulant
+E] L'ATCD de diarrhées glairo-sanglantes
+
+Correction officielle - Normal 2026 Q7 = A,B,C,D,E
+
+# Normal 2026 Q8 - Ains
+
+8. Le bilan objective une grossesse à 12 semaines d'aménorrhée, la prise en charge consiste à prescrire :
+
+A] Un Coxib par voie intraveineuse pendant 3 jours puis relais par voie orale
+B] Un Coxib par voie intraveineuse pendant 7 jours puis relais par voie orale
+C] Un coxib par voie orale
+D] Un AINS classique par voie intraveineuse pendant 3 jours puis relais par voie orale
+E] Une autre alternative à l’AINS qui est contre indiqué pendant la grossesse.
+
+Correction officielle - Normal 2026 Q8 = D
+
+# Normal 2026 Q9 - Corticothérapie
+
+9. Parmi les mesures préventives d’une corticothérapie au long cours
+
+A] Supplémentation en Calcium + vitamine D
+B] Bisphosphonates
+C] Régime hyposodé
+D] Surveillance glycémique
+E] Vaccins antipneumococciques
+
+Correction officielle - Normal 2026 Q9 = A,B,C,D,E
+
+# Normal 2026 Q10 - Corticothérapie
+
+10. Parmi les signes du syndrome de cushing iatrogène
+
+A] Obésité faciotronculaire
+B] Amyotrophie
+C] Amaigrissement
+D] Fragilité cutanée
+E] HTA
+
+Correction officielle - Normal 2026 Q10 = A,B,D,E
+
+# Normal 2026 Q11 - Corticothérapie
+
+11. Les signes évoquant une insuffisance surrénalienne après arrêt brutal d’une corticothérapie au long cours
+
+A] Asthénie
+B] Hypotension
+C] Hypoglycémie
+D] Hypernatrémie
+E] Nausées
+
+Correction officielle - Normal 2026 Q11 = A,B,C,E
+
+# Normal 2026 Q12 - Corticothérapie
+
+12. Concernant l’ostéoporose cortisonique
+
+A] Survient dès les premiers mois
+B] Elle est rare
+C] Risque de fractures vertébrales est important
+D] Prévention par calcium + vitamine D
+E] Activité physique est inutile
+
+Correction officielle - Normal 2026 Q12 = A,C,D
+
+# Normal 2026 Q13 - Corticothérapie
+
+13. Concernant le risque infectieux lié à la corticothérapie prolongée
+
+A] Est liée aux propriétés immunosuppressives des corticoïdes
+B] Augmentation du risque bactérien
+C] Augmentation du risque de réactivation d'une réactivation du virus de l'hépatite b
+D] Augmentation du risque parasitaire
+E] Les vaccins vivants sont autorisés
+
+Correction officielle - Normal 2026 Q13 = A,B,C,D
+
+# Normal 2026 Q14 - Pathologique thyroïdienne
+
+14. Le carbimazole (Dimazol ) et le méthimazole ( Thyrozol ) sont :
+
+A] Des antithyroïdiens de synthèse de la famille des dérivés du mercapto-imidazole
+B] Des antithyroïdiens de synthèse de la famille des dérivés du thio-uracile
+C] Des traitement de l’hypothyroïdie
+D] Des traitement de la phase d’hyperthyroïdie secondaire à des thyroïdites auto immunes
+E] Utilisés en cas d’hyperthyroïdie avant tout traitement radical .
+
+Correction officielle - Normal 2026 Q14 = A,E
+
+# Normal 2026 Q15 - Pathologique thyroïdienne
+
+15. Concernant la L-Thyroxine ( Lévothyrox )
+
+A] La dose usuelle est de 1.5 à 2 ug / kg / jr en cas d’hypothyroïdie post opératoire chez un sujet jeune sans cardiopathie .
+B] La dose thérapeutique est obtenue par paliers chez les coronariens et les sujets âgés .
+C] La prise est recommandée le soir.
+D] La prise est recommandée le matin.
+E] L'horaire de la prise est indépendant des repas
+
+Correction officielle - Normal 2026 Q15 = A,B,D (Rectifiée)
+
+# Normal 2026 Q16 - Pathologique thyroïdienne
+
+16. Concernant le traitement de la maladie de Basedow :
+
+A] Il fait appel aux antithyroïdiens de synthèse (ATS)
+B] La posologie initiale des ATS est adaptée à l'intensité de l’hyperthyroïdie
+C] Nécessite souvent un traitement par bêtabloquant (propranolol) en attendant l'effet des ATS
+D] La durée du traitement des cas conventionnels ne doit pas dépasser 6 mois
+E] Le traitement radical est souvent une thyroïdectomie totale ou une radiothérapie externe .
+
+Correction officielle - Normal 2026 Q16 = A,B,C
+
+# Normal 2026 Q17 - Douleur thoracique aigu
+
+17. Homme de 65ans, hypertendu connu, rapporte une douleur thoracique transfixiante irradiant dans le dos. À l'examen TA à 185/ 100 mmhg, FC à 110 bpm. L’angioscanner confirme une dissection aortique type A selon la classification Stanford. Quelle est votre conduite à tenir ?
+
+A] Mise sous Nitroprussiante de sodium en première intention isolée
+B] Administration d’une anticoagulation par HBPM curative
+C] Administration d’un bétabloquant en IV puis relai peros
+D] Morphinique selon l’état respiratoire et Tensionnel du patient
+E] Avisé le service de chirurgie cardiaque en urgence
+
+Correction officielle - Normal 2026 Q17 = C,D,E
+
+# Normal 2026 Q18 - Douleur thoracique aigu
+
+18. Concernant le traitement de la péricardite par la colchicine :
+
+A] Réduit les récidives
+B] Traitement court de 10 jours
+C] Toujours associée à un AINS
+D] Associé à la corticothérapie en première intention
+E] Dose adaptée au poids du patient
+
+Correction officielle - Normal 2026 Q18 = A,C,E
+
+# Normal 2026 Q19 - Douleur thoracique aigu
+
+19. Concernant l’apixaban dans le traitement de l’embolie pulmonaire, quelles affirmations sont vraies ?
+
+A] Il nécessite toujours un relai par héparine
+B] La dose de charge est de 10 mg x 2/J pendant 07 jours
+C] La dose de charge est de 5mgx2 / j pendant 21 jours
+D] Il est utilisable sans INR de contrôle
+E] Il inhibe de manière sélective le facteur Xa
+
+Correction officielle - Normal 2026 Q19 = B,D
+
+# Normal 2026 Q20 - HTA
+
+20. Concernant les diurétiques thiazidiques :
+
+A] Ont un effet synergique avec les IEC
+B] Contre indiqués si insuffisance rénale sévère
+C] Peuvent provoquer une hyponatrémie
+D] Utiles en cas d’infarctus du myocarde non compliqué
+E] Utiles chez le sujet âgé
+
+Correction officielle - Normal 2026 Q20 = A,B,C,E
+
+# Normal 2026 Q21 - Diabète
+
+21. Les objectifs glycémiques thérapeutiques chez le diabétique de type 2 selon les recommandations sont :
+
+A] Une HbA1C inférieure à 5.7 %
+B] Une HbA1C inférieure à 7%
+C] Une glycémie postprandiale inférieure à 80 et 1,20 g/l
+D] Une HbA1C chez le sujet âgé de plus de 75 ans inférieure à 8%
+E] Une glycémie à jeun supérieure à 1,30 g/l
+
+Correction officielle - Normal 2026 Q21 = B,D
+
+# Normal 2026 Q22 - Diabète
+
+22. Parmi ses traitements antidiabétiques ; lesquels corrigent le manque d'insuline ?
+
+A] Sulfamides hypoglycémiants
+B] glinides
+C] inhibiteurs de DPP4
+D] incrétino-mimétiques et analogues du GLP-1
+E] Insuline
+
+Correction officielle - Normal 2026 Q22 = A,B,C,D,E
+
+# Normal 2026 Q23 - Diabète
+
+23. Dans le traitement médical du diabète de type 2, les glinides :
+
+A] Sont des insulinisecréteurs à demi-vie courte
+B] Sont des contre-indiqués dans l'insuffisance rénale modérée
+C] Sont des insulinisecréteurs à demi-vie longue de 12 heures
+D] Leur prise est conditionnée par la prise du repas
+E] Sont contre-indiqués dans l'insuffisance hépatique sévère
+
+Correction officielle - Normal 2026 Q23 = A,D,E
+
+# Normal 2026 Q24 - Antidépresseurs
+
+24. Parmi les indications des antidépresseurs on note :
+
+A] Le trouble bipolaire type I
+B] Le trouble panique
+C] Les troubles des conduites alimentaires
+D] La dépression unipolaire
+E] L'état de stress post traumatique
+
+Correction officielle - Normal 2026 Q24 = B,C,D,E
+
+# Normal 2026 Q25 - Antidépresseurs
+
+25. Parmi les antidépresseurs suivants lesquels sont des ISRS :
+
+A] Clomipramine (Anafranil)
+B] Amitriptyline (laroxyl)
+C] Fluoxétine (Fluoxet, tuneluz)
+D] Paroxétine (paroxétine win)
+E] Escitaloprame (Scitap)
+
+Correction officielle - Normal 2026 Q25 = C,D,E
+
+# Normal 2026 Q26 - Antidépresseurs
+
+26. Devant un épisode dépressif modéré à sévère le premier choix parmi les antidépresseurs est :
+
+A] Un ISRS
+B] Un IMAO
+C] Un tricyclique
+D] Un neuroleptique
+E] Un thymorégulateur
+
+Correction officielle - Normal 2026 Q26 = A
+
+# Normal 2026 Q27 - Migraine
+
+27. Concernant les objectifs du traitement préventif de la migraine, quelles propositions sont justes ?
+
+A] Améliorer la réponse au traitement de crise
+B] Diminuer la fréquence des crises
+C] Diminuer l'intensité des crises
+D] Prévenir le risque de migraine chronique par abus médicamenteux
+E] Supprimer totalement toute crise migraineuse.
+
+Correction officielle - Normal 2026 Q27 = A,B,C,D
+
+# Normal 2026 Q28 - Migraine
+
+28. Femme de 35 ans, migraine sans aura, 5 crises/mois invalidantes, inefficacité des AINS. Quelle prise en charge est appropriée ?
+
+A] Introduire un triptan pour les crises
+B] Débuter un traitement préventif
+C] Prescrire de la morphine
+D] Démarrer le Propranolol (Avlocardyl)
+E] Aucune proposition
+
+Correction officielle - Normal 2026 Q28 = A,B,D
+
+# Normal 2026 Q29 - Épilepsie
+
+29. Enfant de 5 ans, présente une épilepsie absence, quel traitement prescrivez-vous?
+
+A] Phénytoine
+B] Carbamazépine
+C] Gabapentine
+D] Valproate de sodium
+E] Phénobarbital
+
+Correction officielle - Normal 2026 Q29 = D
+
+# Normal 2026 Q30 - Épilepsie
+
+30. Parmi ces médicaments antiépileptiques, lequel est prescrit pendant la grossesse?
+
+A] Phénobarbital
+B] Carbamazépine
+C] Valproate de sodium
+D] Lamotrigine
+E] Phénytoine
+
+Correction officielle - Normal 2026 Q30 = D
+
+# Normal 2026 Q31 - Migraine
+
+31. Lasmiditan et Remigepant sont des nouveaux médicaments de la crise de migraine, ils présentent les caractéristiques suivantes:
+
+A] Action contre CGRP (calcitonine gene related peptide)
+B] Contre indiqué en cas de pathologie cardiovasculaire
+C] Traitement bien toléré
+D] Administration par voie orale
+E] Efficacité comparable aux triptants
+
+Correction officielle - Normal 2026 Q31 = A,C,D,E
+
+# Normal 2026 Q32 - Migraine
+
+32. Les triptants sont indiqué dans le traitement spécifique de la crise de migraine, il est contre indiqué en cas de:
+
+A] Cardiopathie ischémique
+B] Hypertension artérielle mal contrôlé
+C] Coronaropathie
+D] Migraine hémiplégique
+E] Migraine du tronc cérébral
+
+Correction officielle - Normal 2026 Q32 = A,B,C,D,E
+
+# Normal 2026 Q33 - UGD
+
+33. La dose de l’esoméprazole dans le protocole de l'éradication de l’helicobater Pylori est :
+
+A] 20 mg en 2 prises par jour (avant le repas matin et soir)
+B] 20 mg 2 fois par jour (avant le repas matin et soir)
+C] 40 mg en seule prise par jour (avant le repas matin)
+D] 40 mg en 2 prises par jour (avant le repas matin et soir)
+E] 40 mg deux fois 2 par jour (avant le repas matin et soir)
+
+Correction officielle - Normal 2026 Q33 = E
+
+# Normal 2026 Q34 - UGD
+
+34. Parmi ces antibiotiques quels sont utilisés dans la quadrithérapie bismuthé dans l'éradication de l’helicobater Pylori :
+
+A] Le métronidazole
+B] La clarithromycine
+C] Les cyclines
+D] La lévofloxacine
+E] L’amoxiciline
+
+Correction officielle - Normal 2026 Q34 = A,C
+
+# Normal 2026 Q35 - OMA
+
+35. Chez un enfant âgé de 3 ans présentant une otite moyenne aiguë congestive non compliquée, apyrétique, avec une otalgie modérée et un bon état général, évoluant depuis 24 heures, quelle(s) attitude(s) est/sont appropriée(s) ?
+
+A] Instituer immédiatement une antibiothérapie probabiliste
+B] Proposer une surveillance associée à un traitement symptomatique
+C] Réaliser une paracentèse en première intention
+D] Prescrire un anti-inflammatoire non stéroïdien en première intention
+E] Prescrire une antibiothérapie intraveineuse
+
+Correction officielle - Normal 2026 Q35 = B
+
+# Normal 2026 Q36 - Angine
+
+36. Un patient âgé de 30 ans consulte pour une odynophagie évoluant depuis 72 heures, associée à une fièvre à 38,2 °C, sans toux. L'examen clinique retrouve des amygdales érythémateuses non augmentée de volume, sans exsudat, sans adénopathies cervicales douloureuses. Dans notre contexte, quelle(s) attitude(s) est/sont appropriée(s) ?
+
+A] Instituer immédiatement une antibiothérapie probabiliste
+B] Proposer uniquement un traitement symptomatique avec réévaluation
+C] Prescrire un anti-inflammatoire non stéroïdien en première intention
+D] Prescrire un traitement antalgique et antipyrétique associé
+E] Hospitaliser le patient pour surveillance
+
+Correction officielle - Normal 2026 Q36 = A,D
+
+# Normal 2026 Q37 - Vaccination
+
+37. Le vaccin contre le rotavirus :
+
+A] Permet d'éliminer la maladie diarrhéique
+B] Évite plutôt les formes graves de la maladie
+C] Peut être donné à un enfant de 3 ans
+D] Est inclut dans le programme national d'immunisation
+E] Est donné par voie orale.
+
+Correction officielle - Normal 2026 Q37 = B,D,E
+
+# Normal 2026 Q38 - Vaccination
+
+38. Un enfant vacciné par le BCG :
+
+A] Est 100 % protégé contre la tuberculose
+B] Est surtout protégé contre les formes graves
+C] Doit contrôler son BCG par l'intradermoréaction à la tuberculine
+D] Doit avoir une intradermoréaction à la tuberculine négative
+E] Risque des effets secondaires graves s’il est immunodéprimé.
+
+Correction officielle - Normal 2026 Q38 = B,E
+
+# Normal 2026 Q39 - Vaccination
+
+39. Les vaccins disponibles au programme national d’immunisation sont :
+
+A] Le vaccin acellulaire contre la coqueluche
+B] Le vaccin contre le rotavirus
+C] L'hépatite B
+D] L'hémophilus
+E] Le vaccin contre la varicelle
+
+Correction officielle - Normal 2026 Q39 = B,C,D
+
+# Normal 2026 Q40 - Vaccination
+
+40. Les vaccins vivants atténués sont :
+
+A] Le BCG
+B] Le vaccin contre la rougeole
+C] Le vaccin contre la polio orale
+D] Le vaccin contre la polio injectable
+E] Le vaccin contre l’hépatite B
+
+Correction officielle - Normal 2026 Q40 = A,B,C
+
+# Normal 2026 Q41 - Vaccination
+
+41. la dernière épidémie de rougeole au Maroc est expliquée par :
+
+A] La pandémie COVID 19
+B] Le séisme
+C] L'inefficacité du vaccin
+D] La non disponibilité du vaccin
+E] La diminution de la couverture vaccinale
+
+Correction officielle - Normal 2026 Q41 = A,B,E
+
+# Normal 2026 Q42 - Asthme
+
+42. Les paramètres à vérifier à chaque consultation d’un patient asthmatique sont :
+
+A] La fréquence des symptômes sous traitement
+B] L'observance du traitement inhalé
+C] La technique d'utilisation des dispositifs d’inhalation
+D] La radiographie thoracique face
+E] La spirométrie après bronchodilatateurs
+
+Correction officielle - Normal 2026 Q42 = A,B,C
+
+# Normal 2026 Q43 - Asthme
+
+43. Quelle stratégie thérapeutique pour un patient asthmatique qui des symptômes diurnes plus de 2 fois par semaines et nocturnes plus de 3 fois par mois.
+
+A] Association béta 2 mimétique et corticoïde inhalé en cas de gène
+B] Association béta 2 mimétique et corticoïde inhalé en maintenance
+C] Béta2 mimétique de longue durée d’action seul en maintenance
+D] Béta2 mimétique de courte durée d'action seul en cas de gène
+E] Corticothérapie orale à faible dose en maintenance
+
+Correction officielle - Normal 2026 Q43 = B
+
+# Normal 2026 Q44 - Asthme
+
+44. Le traitement initial d’une crise d'asthme modérée comporte :
+
+A] Corticoïde par voie veineuse
+B] Oxygénothérapie ciblant une SaO2 à 90%
+C] Salméterol en nébulisation
+D] Salbutamol en nébulisation
+E] Sulfate de magnésium en nébulisation
+
+Correction officielle - Normal 2026 Q44 = A,D
+
+# Normal 2026 Q45 - Anti bacillaire
+
+45. Une pleurésie tuberculose est diagnostiquée chez un patient de 24 ans sans antécédents pathologiques, le schéma thérapeutique de tuberculose à adopter est :
+
+A] 2RHZ/4RHE
+B] 2RHZE/4RH
+C] 2RH/4RHZE
+D] 4RHZE/2RH
+E] 4RHZ/2RH
+
+Correction officielle - Normal 2026 Q45 = B
+
+# Normal 2026 Q46 - Anti bacillaire
+
+46. Le patient pèse 45 Kg, la posologie du traitement antibacillaire est :
+
+A] 2 comprimés par jour en une prise le matin
+B] 1 comprimé deux fois par jour : matin et soir
+C] 3 comprimés par jour en une prise le matin
+D] 1 comprimé 3 fois par jour : matin, midi, soir
+E] 4 comprimés par jour en une prise le matin
+
+Correction officielle - Normal 2026 Q46 = C
+
+# Normal 2026 Q47 - Anti bacillaire
+
+47. Quel est le régime thérapeutique pour une tuberculose ostéo-articulaire ?
+
+A] 2RHZ/4RHE
+B] 2RHZE/4RH
+C] 2RHZE/7RH
+D] 7RHZE/2RH
+E] 4RHZ/2RH
+
+Correction officielle - Normal 2026 Q47 = C
+
+# Normal 2026 Q48 - IRABC
+
+48. Quel traitement n’est pas indiqué dans une bronchite aigue non compliquée ?
+
+A] Amoxicilline
+B] Boissons abondantes
+C] Paracétamol
+D] Sevrage tabagique
+E] Vitamine C
+
+Correction officielle - Normal 2026 Q48 = A
+
+# Normal 2026 Q49 - IRABC
+
+49. Pneumonie aigue communautaire est diagnostiquée chez un patient de 70 ans, thérapeutique comporte :
+
+A] Amoxicilline + Acide clavulanique 1g x3 par jour
+B] Amoxicilline 1gx3 par jour par voie veineuse
+C] Fluidifiant bronchique
+D] Hospitalisation
+E] Traitement en ambulatoire
+
+Correction officielle - Normal 2026 Q49 = A,D
+
+# Normal 2026 Q50 - IRABC
+
+50. Le traitement de l’exacerbation sévère de BPCO repose sur :
+
+A] Antibiothérapie systématique
+B] Bronchodilatateurs en nébulisation
+C] Corticothérapie systémique
+D] Fluidifiants bronchiques
+E] Oxygénothérapie ciblant une SaO2 à 94%
+
+Correction officielle - Normal 2026 Q50 = A,B,C
 
 ---
 

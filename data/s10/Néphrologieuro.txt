@@ -1,7 +1,9 @@
 Néphrologie/uro
 
-total number of question = 797, between ratt 2025 to Mai 2018
+total number of question = 897, between Rattrapage 2026 to Mai 2018
 
+Rattrapage 2026 = 50/50 Questions
+Normal 2026 = 50/50 Questions
 ratt 2025 = 50/50 Questions
 Normal 2025 = 50/50 Questions
 Mai 2024 = 50/50 Questions
@@ -18,6 +20,1214 @@ Juin 2020 = 50/50 Questions
 Septembre 2020 = 49/49 Questions
 Mai 2019 = 50/50 Questions
 Mai 2018 = 48/50 Questions (2 missing = Q25, Q26)
+
+---
+
+// Rattrapage 2026 (Correction officielle) : https://drive.google.com/file/d/1dEapxjcST1MkCosFeM0bmFwABkM8CRGv/view
+
+# Rattrapage 2026 Q1 - Néphropathie tubulo interstitiel
+
+1. Le syndrome de néphropathie interstitielle peut se traduire par :
+
+A] Une hypertension artérielle sévère
+B] Un syndrome œdémateux récidivant
+C] Une hématurie macroscopique
+D] Une insuffisance rénale d'installation insidieuse
+E] Une leucocyturie
+
+Correction officielle - Rattrapage 2026 Q1 = D,E
+
+# Rattrapage 2026 Q2 - Intro néphrologie
+
+2. Le syndrome de néphropathie glomérulaire peut se traduire par :
+
+A] Une hypertension artérielle.
+B] Un œdème unilatéral du membre inférieur rouge et dur
+C] Une pollakiurie
+D] Une leucocyturie
+E] Une protéinurie
+
+Correction officielle - Rattrapage 2026 Q2 = A,E
+
+# Rattrapage 2026 Q3 - Transplantation rénale
+
+3. La transplantation rénale nécessite la disponibilité :
+
+A] D'un laboratoire d'immunologie
+B] D'un laboratoire de virologie
+C] D'un plateau technique et chirurgical très coûteux, et non accessible au Maroc
+D] Des équipes médicales et chirurgicales expérimentées
+E] La présence obligatoire des équipes étrangères pour garantir son succès au Maroc
+
+Correction officielle - Rattrapage 2026 Q3 = A,B,D
+
+# Rattrapage 2026 Q4 - Transplantation rénale
+
+4. La transplantation rénale :
+
+A] Nécessite une exploration cardio-vasculaire complète
+B] Nécessite un traitement immunosuppresseur à vie
+C] Nécessite un traitement immunosuppresseur les 06 premiers mois de la greffe
+D] Expose à un grand risque de mort imminente
+E] Expose les patients à une grosse morbidité
+
+Correction officielle - Rattrapage 2026 Q4 = A,B
+
+# Rattrapage 2026 Q5 - IRA
+
+5. L'insuffisance rénale aigue est définie par :
+
+A] Une baisse du débit de filtration glomérulaire pendant plus de 3 mois
+B] Une augmentation de la créatininémie de plus de 3 mg/l pendant 48 heures
+C] Une diurèse inférieure à 0,5 ml/kg/heure pendant plus de 6 heures
+D] Une polyurie
+E] Une hyperkaliémie
+
+Correction officielle - Rattrapage 2026 Q5 = B,C
+
+# Rattrapage 2026 Q6 - IRA
+
+6. La principale cause d'insuffisance rénale aigue communautaire est :
+
+A] L'insuffisance rénale aigue pré-rénale
+B] L'insuffisance rénale aigue obstructive
+C] La nécrose tubulaire aigue ischémique
+D] La glomérulonéphrite extracapillaire
+E] La néphrite interstitielle aigue
+
+Correction officielle - Rattrapage 2026 Q6 = B
+
+# Rattrapage 2026 Q7 - IRA
+
+7. Les facteurs de risque de l'insuffisance rénale aigue sont :
+
+A] L'âge jeune
+B] La préexistence d'une maladie rénale chronique
+C] Le diabète
+D] Les médicaments néphrotoxiques
+E] Le sexe masculin
+
+Correction officielle - Rattrapage 2026 Q7 = B,C,D
+
+# Rattrapage 2026 Q8 - IRA
+
+8. Les indications de la dialyse en cas d'insuffisance rénale aigue sont :
+
+A] L'anurie
+B] Le syndrome urémique
+C] La nécrose tubulaire aigue
+D] L'hyperkaliémie supérieure à 6,5 meq/l
+E] Le pH sanguin inférieur à 7
+
+Correction officielle - Rattrapage 2026 Q8 = A,B,D,E
+
+# Rattrapage 2026 Q9 - Myélome multiple
+
+9. L'atteinte tubulaire au cours du myélome multiple comprend :
+
+A] L'amylose AL
+B] La maladie de Randall
+C] Le syndrome de Fanconi
+D] La nécrose tubulaire aigue
+E] La tubulopathie myélomateuse
+
+Correction officielle - Rattrapage 2026 Q9 = C,D,E
+
+# Rattrapage 2026 Q10 - Glomerulonephrite extra membraneuse
+
+10. La glomérulonéphrite extramembraneuse est définie par :
+
+A] Une prolifération mésangiale
+B] Une prolifération extracapillaire
+C] Des dépôts d'immunoglobulines G sur le versant externe de la membrane basale glomérulaire
+D] Un caractère exsudatif
+E] Un double contour de la membrane basale glomérulaire
+
+Correction officielle - Rattrapage 2026 Q10 = C
+
+# Rattrapage 2026 Q11 - Glomerulonephrite extra membraneuse
+
+11. La glomérulonéphrite extramembraneuse est :
+
+A] La cause la plus fréquente du syndrome néphrotique de l'adulte
+B] Secondaire dans 80% des cas
+C] Plus fréquente chez la femme
+D] Le plus souvent secondaire à une cause tumorale après l'âge de 60 ans
+E] Rare chez l'enfant
+
+Correction officielle - Rattrapage 2026 Q11 = A,D,E
+
+# Rattrapage 2026 Q12 - GNA
+
+12. Les glomérulopathies se manifestant par un syndrome néphritique aigu sont :
+
+A] La hyalinose segmentaire et focale
+B] La glomérulonéphrite membranoproliférative
+C] La glomérulonéphrite extramembraneuse
+D] La lésion glomérulaire minime
+E] La glomérulonéphrite aigue post-infectieuse
+
+Correction officielle - Rattrapage 2026 Q12 = B,E
+
+# Rattrapage 2026 Q13 - GNA
+
+13. Les indications de la ponction-biopsie rénale au cours de la glomérulonéphrite aigue post-infectieuse sont :
+
+A] L'âge adulte
+B] Le sexe féminin
+C] L'absence de normalisation du taux sérique du complément C3 après 8 semaines d'évolution
+D] L'anurie pendant plus de 3 jours
+E] Un syndrome néphrotique pendant plus de 10 jours
+
+Correction officielle - Rattrapage 2026 Q13 = A,C,D,E
+
+# Rattrapage 2026 Q14 - HSF
+
+14. Les causes de la hyalinose segmentaire et focale secondaire sont :
+
+A] Les anticorps anti-récepteurs de la phospholipase A2
+B] L'héroïne
+C] La mutation génétique de la podocine
+D] L'infection par le streptocoque béta-hémolytique du groupe A
+E] L'infection virale parvovirus B19
+
+Correction officielle - Rattrapage 2026 Q14 = B,C,E
+
+# Rattrapage 2026 Q15 - Nephro diabétique
+
+15. Mr. K., 58 ans, diabétique de type 2 découvert il y a 3 mois, sans antécédents particuliers. Il est asymptomatique, sans œdèmes, TA = 128/78 mmHg. Il s'interroge sur la nécessité de réaliser des examens rénaux alors qu'il « se sent très bien ». Concernant le dépistage de la maladie rénale chronique chez ce patient, quelles affirmations sont correctes ?
+
+A] Il repose sur l'estimation du DFG et le dépistage de l'albuminurie
+B] Il doit être répété tous les 5 ans si le premier test est normal
+C] Il est indiqué chez tous les diabétiques de type 2 dès le diagnostic
+D] L'échographie rénale est systématiquement indiquée
+E] Le dépistage est utile même en l'absence de signes cliniques
+
+Correction officielle - Rattrapage 2026 Q15 = A,C,E
+
+# Rattrapage 2026 Q16 - Nephro diabétique
+
+16. Un homme de 58 ans, diabétique de type 2 depuis 10 ans, présente une fonction rénale stable (DFG estimé à 85 mL/min/1,73 m²). Le rapport albuminurie sur créatinurie (RAC) revient à 40 mg/mmol. Quelle est la prochaine étape de prise en charge la plus adaptée ?
+
+A] Répéter l'ACR dans un an
+B] Prescrire une clairance de la créatinine mesurée
+C] Réaliser une ponction-biopsie rénale
+D] Confirmer l'albuminurie par un second prélèvement à 3 mois
+E] Introduire systématiquement une insuline basale
+
+Correction officielle - Rattrapage 2026 Q16 = D
+
+# Rattrapage 2026 Q17 - Nephro lupique
+
+17. Mme S, 27 ans, suivie pour un lupus érythémateux systémique diagnostiqué il y a 2 ans, consulte pour des œdèmes des membres inférieurs apparus depuis 10 jours. La bandelette urinaire montre une protéinurie ++ et une hématurie +. Quel(s) élément(s) du bilan biologique oriente(nt) vers une néphropathie lupique en cours ?
+
+A] Protéinurie > 0,5 g/24h
+B] Hématurie glomérulaire microscopique
+C] Créatininémie normale
+D] Cylindres hématiques dans les urines
+E] Leucocyturie aseptique isolée
+
+Correction officielle - Rattrapage 2026 Q17 = A,B,D
+
+# Rattrapage 2026 Q18 - Nephro lupique
+
+18. Pour la même patiente (Mme S), le bilan immunologique complémentaire retrouve : FAN positifs à 1/640 (stables depuis le diagnostic), anti-DNA natif fortement positifs et en nette augmentation, C3 et C4 effondrés, CRP normale et anti-SSA positifs. Chez cette patiente, quels sont les éléments biologiques les plus évocateurs d'une atteinte rénale lupique active ?
+
+A] Anticorps anti-nucléaires (FAN) positifs
+B] Complément C3 et/ou C4 effondrés
+C] Anticorps anti-DNA natif fortement positifs
+D] CRP élevée
+E] Anticorps anti-SSA positifs
+
+Correction officielle - Rattrapage 2026 Q18 = B,C
+
+# Rattrapage 2026 Q19 - IRA
+
+19. Une hypocalcémie au cours de l'insuffisance rénale aigue peut être secondaire à :
+
+A] Lyses cellulaires.
+B] Amylose.
+C] Polykystose rénale.
+D] Rhabdomyolyse.
+E] Hémorragies.
+
+Correction officielle - Rattrapage 2026 Q19 = A,D
+
+# Rattrapage 2026 Q20 - Néphropathie tubulo interstitiel
+
+20. La triade caractéristique des manifestations précoces d'une néphrite tubulo-interstitielle aigue secondaire à une prise médicamenteuse :
+
+A] Faite d'arthralgie, fièvre et protéinurie.
+B] Faite de fièvre, éruption urticarienne et éosinophilie.
+C] Faite d'hématurie, leucocyturie et prurit.
+D] Présente à plus de 80%.
+E] Le délai d'apparition est de 3 à 5 jours après la première exposition.
+
+Correction officielle - Rattrapage 2026 Q20 = B
+
+# Rattrapage 2026 Q21 - Néphropathie tubulo interstitiel
+
+21. Les causes des néphrites tubulo-interstitielles chroniques par atteinte tubulaire proximale sont :
+
+A] La néphrocalcinose.
+B] Le syndrome de Sjögren.
+C] Le myélome.
+D] L'obstruction chronique.
+E] Les AINS
+
+Correction officielle - Rattrapage 2026 Q21 = C
+
+# Rattrapage 2026 Q22 - MRC
+
+22. Concernant l'hyperkaliémie au cours des maladies rénales chroniques :
+
+A] Favorisée par l'acidose métabolique.
+B] Nécessite des conseils diététiques pour la prévention.
+C] Peut être traitée par insuline en cas d'urgence.
+D] Nécessite la mise du patient sous IEC (inhibiteur de l'enzyme de conversion).
+E] Nécessite la mise du patient sous diurétiques épargneurs de K+
+
+Correction officielle - Rattrapage 2026 Q22 = A,B,C
+
+# Rattrapage 2026 Q23 - Amylose
+
+23. Quels éléments sont typiques d'une amylose AA ?
+
+A] Dépôts de chaînes légères monoclonales en immunofluorescence
+B] Précurseur dérivé de la protéine sérique amyloïde A (SAA)
+C] Présence d'anticorps anti-MBG circulants
+D] Coloration rouge Congo positive avec biréfringence vert-pomme en lumière polarisée
+E] Prolifération extracapillaire avec croissants comme lésion caractéristique
+
+Correction officielle - Rattrapage 2026 Q23 = B,D
+
+# Rattrapage 2026 Q24 - Amylose
+
+24. Quels éléments sont caractéristiques de l'atteinte rénale d'une amylose AA ?
+
+A] Protéinurie souvent de rang néphrotique
+B] Hématurie macroscopique récidivante comme signe inaugural habituel
+C] Reins de taille normale ou augmentée malgré l'insuffisance rénale
+D] Dépôts linéaires d'IgG le long de la membrane basale glomérulaire
+E] Régression spontanée des dépôts sans traitement de la maladie causale
+
+Correction officielle - Rattrapage 2026 Q24 = A,C
+
+# Rattrapage 2026 Q25 - Glomerunephrite extra capillaire
+
+25. Quels éléments caractérisent une glomérulonéphrite extracapillaire ?
+
+A] Présence de croissants dans l'espace de Bowman (chambre urinaire)
+B] Évolution lente sur plusieurs décennies sans traitement
+C] Syndrome néphrotique pur isolé sans hématurie
+D] Kystes rénaux bilatéraux à l'échographie
+E] Insuffisance rénale rapidement progressive
+
+Correction officielle - Rattrapage 2026 Q25 = A,E
+
+# Rattrapage 2026 Q26 - Glomerunephrite extra capillaire
+
+26. Quels éléments correspondent aux mécanismes immunologiques d'une glomérulonéphrite extracapillaire ?
+
+A] Absence constante d'hématurie
+B] Forme à anticorps anti-MBG avec fixation linéaire d'IgG
+C] Forme pauci-immune fréquemment associée aux ANCA
+D] Complément effondré dans tous les cas
+E] Lésions exclusivement tubulaires sans atteinte glomérulaire
+
+Correction officielle - Rattrapage 2026 Q26 = B,C
+
+# Rattrapage 2026 Q27 - Cancérologies
+
+27. Cas clinique (questions 27-28-29-30) : Mr MN, 56 ans, vu à la consultation pour dysurie et pollakiurie sans fièvre ni hématurie ; l'interrogatoire trouve dans les antécédents familiaux père et grand frère atteints de cancer de la prostate. Quels sont les deux diagnostics les plus plausibles ?
+
+A] Un cancer de la prostate
+B] Une prostatite
+C] Une hypertrophie bénigne de la prostate
+D] Une tumeur vésicale
+E] Calcul vésical
+
+Correction officielle - Rattrapage 2026 Q27 = A,C
+
+# Rattrapage 2026 Q28 - Cancérologies
+
+28. Quels examens et conduite à faire chez ce patient ?
+
+A] Un toucher rectal.
+B] Le PSA.
+C] Une échographie vésicale et prostatique.
+D] Une scintigraphie osseuse.
+E] Un uro-scanner.
+
+Correction officielle - Rattrapage 2026 Q28 = A,B,C
+
+# Rattrapage 2026 Q29 - Cancérologies
+
+29. Le PSA effectué chez ce patient est élevé à 15 ng/ml, la biopsie prostatique a mis en évidence un adénocarcinome prostatique score de Gleason 7 (4+3). Quels sont les deux bilans d'extension indispensables à faire chez ce patient ?
+
+A] TDM thoraco-abdominale
+B] TDM cérébrale
+C] Scintigraphie rénale
+D] Scintigraphie osseuse
+E] PET Scan PSMA
+
+Correction officielle - Rattrapage 2026 Q29 = A,D
+
+# Rattrapage 2026 Q30 - Cancérologies
+
+30. Le bilan d'extension est négatif, que peut-on proposer chez ce patient ?
+
+A] Cystectomie
+B] Radiothérapie prostatique
+C] Prostatectomie
+D] Chimiothérapie
+E] Blocage androgénique seul
+
+Correction officielle - Rattrapage 2026 Q30 = B,C
+
+# Rattrapage 2026 Q31 - Cancérologies
+
+31. La tumeur de la voie excrétrice supérieure :
+
+A] Est fréquemment un adénocarcinome
+B] A pour facteur de risque l'intoxication tabagique.
+C] Peut être révélée par des lombalgies.
+D] Son diagnostic repose sur l'URO-TDM.
+E] A pour traitement la néphrectomie
+
+Correction officielle - Rattrapage 2026 Q31 = B,C,D
+
+# Rattrapage 2026 Q32 - Cancérologies
+
+32. Cocher les propositions vraies pour le cancer du rein :
+
+A] Est un cancer urothélial
+B] Carcinome à cellules claires est le plus fréquent
+C] La forme sarcomatoïde est plus agressive
+D] Est un cancer chimio-résistant
+E] Son traitement chirurgical est la néphrectomie totale élargie en cas de tumeur volumineuse.
+
+Correction officielle - Rattrapage 2026 Q32 = B,C,D,E
+
+# Rattrapage 2026 Q33 - JPU
+
+33. Cas clinique : Une patiente âgée de 30 ans consulte pour des lombalgies chroniques du rein droit avec fièvre à 39 °C. Dans ses antécédents, on note un syndrome de jonction pyélo-urétérale (JPU) du rein droit grade III non opéré. Quelles sont les propositions justes ?
+
+A] Il s'agit d'une pyélonéphrite aigue secondaire
+B] Vous lui proposez un drainage des cavités rénales en urgence
+C] Le traitement est basé sur une antibiothérapie seule
+D] Vous lui prescrivez un uroscanner avec injection de produit de contraste.
+E] Une scintigraphie rénale est nécessaire au diagnostic.
+
+Correction officielle - Rattrapage 2026 Q33 = A,B,D
+
+# Rattrapage 2026 Q34 - JPU
+
+34. Quelles sont les propositions justes concernant le syndrome JPU ?
+
+A] C'est une pathologie qui peut se révéler à tout âge
+B] L'échographie permet de rechercher un retentissement sur le parenchyme rénal.
+C] L'atteinte est bilatérale
+D] La dyskinésie primitive de la JPU est l'étiologie la plus fréquente
+E] Son traitement est médical.
+
+Correction officielle - Rattrapage 2026 Q34 = A,B,D
+
+# Rattrapage 2026 Q35 - RVR
+
+35. Une jeune patiente âgée de 30 ans consulte pour un reflux vésico-rénal gauche unilatéral persistant ; la cystographie objective une opacification urétérale et pyélo-calicielle avec dilatation modérée des cavités rénales. Ce reflux vésico-rénal est classé :
+
+A] stade 1
+B] stade 2
+C] stade 3
+D] stade 4
+E] stade 5
+
+Correction officielle - Rattrapage 2026 Q35 = C
+
+# Rattrapage 2026 Q36 - Anurie obstructive
+
+36. Les signes de gravité d'une anurie obstructive sont :
+
+A] L'alcalose métabolique
+B] La présence de sifflement à l'auscultation des poumons
+C] Le caractère néoplasique de l'obstacle
+D] Un taux de créatinine à 80 mg/l
+E] Une hyperkaliémie > 7 meq/l et des troubles de repolarisation à l'ECG
+
+Correction officielle - Rattrapage 2026 Q36 = C,E
+
+# Rattrapage 2026 Q37 - Lithiase urinaire
+
+37. Un patient âgé de 25 ans consulte pour une crise de colique néphrétique et des vomissements évoluant depuis 3 jours. Quelle est votre attitude thérapeutique ?
+
+A] Vous demandez une UIV
+B] Vous prescrivez des antibiotiques
+C] Vous prescrivez des corticoïdes
+D] Vous prescrivez un uroscanner
+E] Vous traitez par des AINS.
+
+Correction officielle - Rattrapage 2026 Q37 = D,E
+
+# Rattrapage 2026 Q38 - Torsion du cordon
+
+38. Un adolescent âgé de 13 ans, non circoncis, consulte en urgence à l'hôpital de Chichaoua pour une douleur scrotale d'installation brutale. Le diagnostic clinique de torsion du cordon spermatique est retenu. Quelle est votre attitude thérapeutique ?
+
+A] Vous demandez une échographie du contenu scrotal et un Doppler
+B] Vous démarrez un traitement par 2 g de céphalosporine de 3ème génération
+C] Vous faites appel au chirurgien de garde pour une intervention immédiate
+D] Vous prescrivez un bilan d'hémostase
+E] Vous rassurez la famille et démarrez un traitement par 1 g de paracétamol injectable.
+
+Correction officielle - Rattrapage 2026 Q38 = C,D
+
+# Rattrapage 2026 Q39 - Infertilité masculine
+
+39. Les principaux paramètres qui sont évalués par un spermogramme sont :
+
+A] La concentration des spermatozoïdes
+B] La mobilité des spermatozoïdes
+C] La vitalité des spermatozoïdes
+D] La morphologie des spermatozoïdes
+E] Aucune réponse n'est juste
+
+Correction officielle - Rattrapage 2026 Q39 = A,B,C,D
+
+# Rattrapage 2026 Q40 - Incontinence urinaire
+
+40. L'anamnèse lors d'une incontinence urinaire doit :
+
+A] Préciser l'ancienneté des troubles et leur évolution dans le temps.
+B] Préciser les circonstances déclenchant des épisodes d'incontinence.
+C] Évaluer l'abondance des fuites par le port de protections et leur nombre.
+D] Rechercher une constipation et une incontinence anale.
+E] Évaluer le degré de retentissement sur la qualité de vie du patient.
+
+Correction officielle - Rattrapage 2026 Q40 = A,B,C,D,E
+
+# Rattrapage 2026 Q41 - Lithiase urinaire
+
+41. Le bilan métabolique chez un patient lithiasique :
+
+A] A pour but de rechercher une étiologie.
+B] A pour but de rechercher un éventuel facteur favorisant.
+C] Doit être de réalisation systématique.
+D] Repose sur un bilan sanguin et urinaire.
+E] Doit inclure un ECBU.
+
+Correction officielle - Rattrapage 2026 Q41 = A,B,C,D,E
+
+# Rattrapage 2026 Q42 - Infection urinaire
+
+42. Lors d'une cystite aigue simple (une seule réponse est juste) :
+
+A] Un examen cytobactériologique des urines doit être systématiquement réalisé.
+B] L'antibiothérapie doit être différée chaque fois que possible pour prescrire un traitement adapté à l'antibiogramme.
+C] Le traitement se base sur un antiseptique urinaire en premier lieu.
+D] La durée totale du traitement est de 7 jours.
+E] Une céphalosporine de troisième génération doit être prescrite.
+
+Correction officielle - Rattrapage 2026 Q42 = C
+
+# Rattrapage 2026 Q43 - Infection urinaire
+
+43. Les infections urinaires à risque de complications surviennent dans les situations suivantes :
+
+A] Une grossesse.
+B] Un âge jeune.
+C] Une anomalie fonctionnelle ou organique de l'arbre urinaire.
+D] Un sujet diabétique.
+E] Aucune réponse n'est juste.
+
+Correction officielle - Rattrapage 2026 Q43 = A,C
+
+# Rattrapage 2026 Q44 - Fistule uro génitale
+
+44. Dans les fistules uro-génitales, indiquez la ou les propositions exactes :
+
+A] Les causes obstétricales prédominent dans les pays industrialisés.
+B] Touchent principalement les femmes âgées.
+C] La fistule vésico-utérine est la forme la plus fréquente.
+D] L'interposition de tissus bien vascularisés entre les deux plans vaginaux et vésicaux est primordiale.
+E] Les deux plans sont suturés en opposés.
+
+Correction officielle - Rattrapage 2026 Q44 = D,E
+
+# Rattrapage 2026 Q45 - Cancérologies
+
+45. Concernant les tumeurs rétropéritonéales primitives :
+
+A] Les lymphomes font partie de cette catégorie.
+B] Représentent moins de 1% des tumeurs.
+C] Leur diagnostic est tardif, car bénignes le plus souvent.
+D] La biopsie est représentative du type histologique.
+E] Une exérèse en bloc est tout le temps possible/réalisable.
+
+Correction officielle - Rattrapage 2026 Q45 = B
+
+# Rattrapage 2026 Q46 - Cancérologies
+
+46. Dans le cancer de la verge, indiquez la ou les propositions exactes :
+
+A] Touche les sujets âgés essentiellement.
+B] L'infection par certains papillomavirus (HPV) est un facteur de risque.
+C] Les ganglions inguinaux sont le premier site de dissémination lymphatique.
+D] Le traitement peut être conservateur dans une grande majorité des cas.
+E] Des marges chirurgicales négatives lors de la biopsie sont d'une nécessité absolue.
+
+Correction officielle - Rattrapage 2026 Q46 = A,B,C,D,E
+
+# Rattrapage 2026 Q47 - Tbk urogénital
+
+47. La tuberculose génitale de l'homme :
+
+A] Est toujours secondaire à une inoculation directe du tractus génital par le bacille tuberculeux.
+B] Peut se présenter sous forme d'une épididymite chronique.
+C] Peut engendrer une infertilité masculine.
+D] Son diagnostic impose la recherche d'une atteinte urinaire associée.
+E] Peut nécessiter une ablation chirurgicale de l'épididyme à visée diagnostique.
+
+Correction officielle - Rattrapage 2026 Q47 = B,C,D,E
+
+# Rattrapage 2026 Q48 - Cancérologies
+
+48. Les tumeurs germinales non séminomateuses (TGNS) du testicule :
+
+A] Sont des tumeurs toujours pures (avec un seul contingent tumoral).
+B] Ne contiennent jamais de composante tumorale séminomateuse.
+C] Peuvent se présenter sous forme de gynécomastie.
+D] Donnent des métastases par voie lymphatique et hématogène.
+E] Sont toutes sensibles à la radiothérapie et à la chimiothérapie.
+
+Correction officielle - Rattrapage 2026 Q48 = C,D
+
+# Rattrapage 2026 Q49 - Tbk urogénital
+
+49. La tuberculose urinaire :
+
+A] Creuse des cavernes dans le parenchyme rénal.
+B] Atteint la voie excrétrice urinaire par voie canalaire urinaire descendante.
+C] Le tableau clinique de cystite aigue récidivante aseptique très évocateur du diagnostic.
+D] Est toujours diagnostiquée par la mise en évidence du bacille tuberculeux dans les urines.
+E] Nécessite un bilan lésionnel par une uro-tomodensitométrie.
+
+Correction officielle - Rattrapage 2026 Q49 = A,B,C,E
+
+# Rattrapage 2026 Q50 - Cancérologies
+
+50. Les tumeurs germinales séminomateuses (TGS) ou séminomes du testicule :
+
+A] Sont des tumeurs toujours pures.
+B] Ont une croissance tumorale lente.
+C] Donnent des métastases exclusivement par voie hématogène.
+D] Sont sensibles à la radiothérapie et à la chimiothérapie.
+E] Ont un bon pronostic par rapport aux tumeurs germinales non séminomateuses.
+
+Correction officielle - Rattrapage 2026 Q50 = A,B,D,E
+
+---
+
+// Normal 2026 (Correction officielle) : https://drive.google.com/file/d/12XytBKfCp5U_7Gepl35_qyv-3oOf2VKi/view
+
+# Normal 2026 Q1 - Intro néphrologie
+
+1. Dans le syndrome de néphropathie vasculaire :
+
+A] L'HTA est au premier plan
+B] Le sédiment urinaire et actif (protéinurie et hématurie)
+C] L'insuffisance rénale est sévère et progressive.
+D] La biopsie rénale est indispensable au diagnostic
+E] Le syndrome œdémateux est fréquent
+
+Correction officielle - Normal 2026 Q1 = A,C
+
+# Normal 2026 Q2 - Intro néphrologie
+
+2. Les contre- indications de la biopsie rénale :
+
+A] Un Taux de plaquettes bas
+B] Un TP-TCA correct
+C] Une prise d’anticoagulant ou antiagrégant plaquettaire
+D] Un rein unique anatomique
+E] Une hypertension artérielle bien traitée et bien contrôlée
+
+Correction officielle - Normal 2026 Q2 = A,C,D
+
+# Normal 2026 Q3 - Transplantation rénale
+
+3. La transplantation d’organe au Maroc :
+
+A] Est parfaitement régulée par un texte de loi
+B] Peut être réalisée dans toutes les structures, aussi bien publiques que privées
+C] Est autorisée uniquement dans les structures accréditées
+D] Concerne uniquement la greffe à partir de donneur vivant
+E] Ne Nécessite pas un consentement préalable du donneur
+
+Correction officielle - Normal 2026 Q3 = A,C
+
+# Normal 2026 Q4 - Transplantation rénale
+
+4. Le traitement immunosuppresseur en transplantation d’organe :
+
+A] A pour objectif de prévenir les thromboses vasculaires et chirurgicales
+B] A pour objectif de prévenir le rejet aigu du greffon
+C] A pour objectif de préserver une bonne fonction du greffon
+D] N’expose jamais à des complications infectieuses
+E] Comporte une phase d’induction et une phase de maintenance
+
+Correction officielle - Normal 2026 Q4 = B,C,E
+
+# Normal 2026 Q5 - Lgm
+
+5. La lésion glomérulaire minime :
+
+A] Est responsable de 90% des syndromes néphrotiques de l’adulte
+B] Est un syndrome clinico-pathologique
+C] Est le plus souvent corticorésistante
+D] Est le plus souvent idiopathique
+E] Peut évoluer vers la hyalinose segmentaire et focale
+
+Correction officielle - Normal 2026 Q5 = B,D,E
+
+# Normal 2026 Q6 - Lgm
+
+6. Les causes de la forme secondaire de la lésion glomérulaire minime sont :
+
+A] La dysfonction des lymphocytes T
+B] Les formes génétiques
+C] La maladie d’hodgkin
+D] Les formes idiopathiques
+E] Le cancer du rein
+
+Correction officielle - Normal 2026 Q6 = B,C,E
+
+# Normal 2026 Q7 - Lgm
+
+7. Les indications de la ponction-biopsie rénale devant un syndrome néphrotique pur sont :
+
+A] Le sexe féminin
+B] L'âge adulte
+C] La présence de signe extra-rénaux
+D] La corticosensibilité
+E] La baisse du complément
+
+Correction officielle - Normal 2026 Q7 = B,C,E
+
+# Normal 2026 Q8 - Glomerulonephrite membrano proliferatif
+
+8. La nouvelle classification physiopathologique de la glomérulonéphrite membranoproliférative comprend :
+
+A] La glomérulonéphrite membranoproliférative primitive
+B] La glomérulonéphrite membranoproliférative à dépôts de complexes immuns
+C] La glomérulopathie à C3
+D] La glomérulonéphrite membranoproliférative à dépôts sous-endothéliaux
+E] La glomérulonéphrite membranoproliférative à dépôts intra-membraneux
+
+Correction officielle - Normal 2026 Q8 = B,C
+
+# Normal 2026 Q9 - Glomerulonephrite membrano proliferatif
+
+9. Les causes de la glomérulonéphrite membranoproliférative à dépôts de complexes immuns sont:
+
+A] La glomérulopathie à C3
+B] La glomérulonéphrite membranoproliférative infectieuse
+C] La maladie des dépôts denses
+D] La glomérulonéphrite membranoproliférative auto-immune
+E] La glomérulonéphrite membranoproliférative monoclonale
+
+Correction officielle - Normal 2026 Q9 = B,D,E
+
+# Normal 2026 Q10 - GNA
+
+10. Les critères définissant la glomérulonéphrite aigue post-infectieuse sont :
+
+A] Des signes cliniques ou bactériologiques d’une infection en cours ou précédant le tableau rénal
+B] Un taux sérique normal du complément C3
+C] Une prolifération endocapillaire et exsudative
+D] Des dépôts mésangiaux d’IgA en immunofluorescence
+E] Des dépôts prépondérants du complément C3 en immunofluorescence
+
+Correction officielle - Normal 2026 Q10 = A,C,E
+
+# Normal 2026 Q11 - GNA
+
+11. Le tableau typique clinique et biologique de la glomérulonéphrite aigue post-infectieuse est :
+
+A] Début progressif du tableau clinique
+B] Enfant entre 2 et 6 ans
+C] Intervalle libre d’une à 2 semaine entre une infection ORL et le tableau rénal
+D] Syndrome néphrotique impur
+E] Syndrome néphritique aigu
+
+Correction officielle - Normal 2026 Q11 = B,C,E
+
+# Normal 2026 Q12 - GNA
+
+12. Les mesures thérapeutiques de la glomérulonéphrite aigue post- infectieuse sont :
+
+A] La restriction sodée
+B] Les diurétiques de l’anse
+C] Les inhibiteurs calciques
+D] Le traitement du foyer infectieux
+E] Le rituximab
+
+Correction officielle - Normal 2026 Q12 = A,B,C,D
+
+# Normal 2026 Q13 - Glomerulonephrite extra membraneuse
+
+13. La glomérulonéphrite extramembraneuse est :
+
+A] Secondaire dans 80% des cas
+B] Une glomérulopathie aigue
+C] Une glomérulopathie non proliférative
+D] Définie par la présence de dépôts immuns sur le versant externe de la membrane basale glomérulaire
+E] La cause la plus fréquente du syndrome néphrotique de l’adulte
+
+Correction officielle - Normal 2026 Q13 = C,D,E
+
+# Normal 2026 Q14 - Néphropathie tubulo interstitiel
+
+14. Concernant les néphropathies tubulo-interstitielle :
+
+A] Le tissu interstitiel occupe normalement 65% du volume total du rein.
+B] le tissu interstitiel est un espace inter tubulaire vasculaire.
+C] Le tissu interstitiel assure des fonctions endocriniennes du rein.
+D] Le tissu interstitiel assure l’échange de fluide et d’électrolytes.
+E] La protéinurie est de faible débit riche en albumine.
+
+Correction officielle - Normal 2026 Q14 = C,D
+
+# Normal 2026 Q15 - Néphropathie tubulo interstitiel
+
+15. Dans le Syndrome de néphropathie tubulo-interstitielle aigue on retrouve :
+
+A] Des douleurs lombaires.
+B] Une leucocyturie aseptique.
+C] Une leucocyturie septique.
+D] Une conservation de l’état générale.
+E] Une oligurie.
+
+Correction officielle - Normal 2026 Q15 = A,B,C
+
+# Normal 2026 Q16 - Néphropathie tubulo interstitiel
+
+16. Dans le syndrome de Néphrite tubulo-interstitielle aigue on retrouve :
+
+A] Des œdèmes.
+B] Des reins de petite taille à l’imagerie.
+C] Une pression artérielle souvent normale.
+D] Une hématurie microscopique.
+E] Une hématurie macroscopique.
+
+Correction officielle - Normal 2026 Q16 = C,D,E
+
+# Normal 2026 Q17 - Néphropathie tubulo interstitiel
+
+17. La PBR dans les Néphrite tubulo-interstitielle aigue :
+
+A] Est systématique pour le diagnostic.
+B] Est indiquée pour les diagnostics incertains.
+C] L’atteinte est prédominante au niveau des glomérules.
+D] L’atteinte est prédominante au niveau des vaisseaux.
+E] Il existe une infiltration cellulaire.
+
+Correction officielle - Normal 2026 Q17 = B,E
+
+# Normal 2026 Q18 - Amylose
+
+18. Quels éléments sont typiques d’une atteinte rénale liée à l’amylose ?
+
+A] Protéinurie abondante (> 6 g/j)
+B] Rein de petite taille
+C] Antécédents de surdité familiale
+D] Présence d’anticorps anti-DNA
+E] Coloration Rouge congo positive en microscopie optique
+
+Correction officielle - Normal 2026 Q18 = A,E
+
+# Normal 2026 Q19 - Glomerunephrite extra capillaire
+
+19. Quels éléments sont compatibles avec une Glomérulonéphrite extracapillaire
+
+A] Oligurie avec baisse rapide du DFG
+B] Syndrome néphrotique pur sans hématurie
+C] Hématurie macroscopique récidivante
+D] BU : leucocyturie isolée sans protéinurie
+E] Présence de croissant extracapillaire en microscopie optique
+
+Correction officielle - Normal 2026 Q19 = A,E
+
+# Normal 2026 Q20 - Nephro héréditaire
+
+20. Quels signes peuvent faire évoquer une néphropathie héréditaire ?
+
+A] Hématurie microscopique familiale
+B] Atrophie rénale brutale en quelques jours
+C] Surdité de perception chez un jeune adulte
+D] HTA sévère d’apparition récente à 70 ans
+E] Colique néphritique
+
+Correction officielle - Normal 2026 Q20 = A,C
+
+# Normal 2026 Q21 - Nephro héréditaire
+
+21. Quels signes peuvent évoquer une polykystose rénale héréditaire ?
+
+A] Hématurie liée à une cystite aiguë simple
+B] Reins de grande taille avec multiples kystes à l’échographie
+C] Fièvre avec douleurs lombaires unilatérales
+D] Antécédents familiaux d’insuffisance rénale
+E] Fièvre avec douleurs lombaires unilatérales
+
+Correction officielle - Normal 2026 Q21 = B,D
+
+# Normal 2026 Q22 - Nephro lupique
+
+22. Concernant la néphropathie lupique, quelles affirmations sont vraies ?
+
+A] Elle survient chez environ 80% des patients atteints de lupus érythémateux systémique
+B] L’hématurie microscopique peut être présente
+C] L’atteinte rénale est systématiquement symptomatique
+D] Une protéinurie isolée peut révéler l’atteinte rénale lupique
+E] La biopsie rénale est indispensable au diagnostic
+
+Correction officielle - Normal 2026 Q22 = A,B,D,E
+
+# Normal 2026 Q23 - Nephro lupique
+
+23. Parmi les éléments suivants, quels sont les marqueurs biologiques indirects d’une atteinte rénale lupique ?
+
+A] Diminution du complément C3/C4
+B] Anticorps anti-DNA natif élevés
+C] Anticorps anti-SM positifs
+D] Élévation de la créatinine isolée
+E] Anticorps anti-SSA
+
+Correction officielle - Normal 2026 Q23 = A,B,C
+
+# Normal 2026 Q24 - Nephro diabétique
+
+24. Un patient de 60 ans, diabétique de type 2 depuis 10 ans, consulte pour un suivi. Il est asymptomatique. Vous suspectez une atteinte rénale. Quelles explorations sont utiles pour dépister une néphropathie diabétique ?
+
+A] Dosage de la créatininémie et calcul du DFG estimé
+B] Rapport albuminurie/créatininurie sur échantillon d’urine du matin
+C] Bandelette urinaire seule suffisante pour affirmer la MRC
+D] Échographie rénale en première intention chez tout diabétique
+E] Examen cytobactériologique des urines systématique
+
+Correction officielle - Normal 2026 Q24 = A,B
+
+# Normal 2026 Q25 - Nephro diabétique
+
+25. Un homme de 55 ans, diabétique de type 2, présente une albuminurie persistante à 45mg/mmol et un DFG estimé à 85 mL/min/1,73 m². Quelles sont les premières mesures recommandées ?
+
+A] Prescrire un bloqueur du système rénine angiotensine aldostérone
+B] Proposer une éducation thérapeutique ciblée
+C] Arrêter la metformine immédiatement
+D] Dépister les autres atteintes macroangiopathiques du diabète
+E] Contrôler la pression artérielle à chaque visite
+
+Correction officielle - Normal 2026 Q25 = A,B,D,E
+
+# Normal 2026 Q26 - HBP
+
+26. Cocher les signes irritatifs de l’hypertrophie bénigne de la prostate :
+
+A] Faiblesse de jet
+B] Nycturie
+C] Poussées abdominales
+D] Gouttes retardataires
+E] Besoins impérieux
+
+Correction officielle - Normal 2026 Q26 = B,E
+
+# Normal 2026 Q27 - HBP
+
+27. Le score de l’IPSS dans l’hypertrophie bénigne de la prostate (cocher les propositions justes)
+
+A] Permet un classement en reposant seulement sur les signes obstructifs.
+B] Permet un classement en reposant seulement sur les signes irritatifs.
+C] Permet de classer les patients en très symptomatiques entre 20 et 35
+D] Permet de classer les patients en peu symptomatiques entre 8 et 19
+E] Ne permet pas de suggérer une corrélation entre le degré des symptômes et le volume de la prostate.
+
+Correction officielle - Normal 2026 Q27 = C,E (Rectifiée — grille : C,D,E)
+
+# Normal 2026 Q28 - Cancérologies
+
+28. La tumeur de la voie excrétrice urinaire supérieure (cocher la ou les propositions justes).
+
+A] A pour facteur de risque le tabagisme.
+B] Est souvent un carcinome urothélial.
+C] Se développe aux dépens du parenchyme rénal.
+D] Peut être associée à une tumeur vésicale.
+E] Traitée par néphrectomie élargie
+
+Correction officielle - Normal 2026 Q28 = A,B,D
+
+# Normal 2026 Q29 - Cancérologies
+
+29. CAS CLINIQUE (Questions 29, 30 et 31) : Mr Z.M, 65 ans en bon état général, admis au service d’urologie pour une tumeur de vessie latéro-vésicale gauche vue à l’échographie. L’exploration cystoscopique a mis en évidence une tumeur unique de 2cm pédiculée sur la face latérale gauche. La résection complète de la tumeur réalisée ; il s’agit d’un carcinome urothélial envahissant le chorion de haut grade. Quel est le stade de cette tumeur (une seule proposition est vraie) :
+
+A] CIS
+B] T2b
+C] T1
+D] T2a
+E] T3
+
+Correction officielle - Normal 2026 Q29 = C
+
+# Normal 2026 Q30 - Cancérologies
+
+30. Quelle conduite thérapeutique envisageable chez ce patient (une seule réponse est juste) :
+
+A] Une cysto-prostatectomie.
+B] Une radiothérapie.
+C] Une chimiothérapie endo-vésicale.
+D] Une chimiothérapie systémique.
+E] Une BCG thérapie endo-vésicale.
+
+Correction officielle - Normal 2026 Q30 = E
+
+# Normal 2026 Q31 - Cancérologies
+
+31. Après une année de suivi, le patient a eu une récidive. Après résection, l’examen histologique a mis en évidence une tumeur qui a progressé avec atteinte de la musculeuse. Le bilan d’extension n’a pas trouvé de métastases à distance. Quelle conduite à tenir envisageable ? (une seule réponse est juste) :
+
+A] Une cysto-prostatectomie
+B] Une abstention thérapeutique
+C] Une BCG thérapie
+D] Une chimiothérapie endo-vésicale
+E] Une chimiothérapie systémique
+
+Correction officielle - Normal 2026 Q31 = A
+
+# Normal 2026 Q32 - Traumatisme
+
+32. CAS CLINIQUE (Questions 32 et 33) : Une patiente âgée de 75 ans, cardiaque sous Sintrom, victime d’une chute de sa hauteur, consulte pour une hématurie totale avec douleurs lombaires gauches et une tension artérielle à 8 / 4 cmH20, sans impotence fonctionnelle ni perte de connaissance. Quelles sera votre attitude à son admission aux urgences ?
+
+A] Vous prescrivez une NFS et une créatinine
+B] Vous demandez un scanner abdomino-pelvien
+C] Vous perfusez par du sérum salé
+D] Vous lui prescrivez des anti-inflammatoires
+E] Vous lui prescrivez de l’atropine.
+
+Correction officielle - Normal 2026 Q32 = A,B,C
+
+# Normal 2026 Q33 - Traumatisme
+
+33. Il s’agit d’un traumatisme rénale stade IV vasculaire. Quelles sont les éléments qui vous imposent un traitement chirurgical ?
+
+A] La fièvre à 38°C
+B] La présence d’un épanchement de grande abondance
+C] Un hématome péri-rénale de 10 cm
+D] Une déglobulisation malgré une transfusion
+E] Une douleur persistante (EVA 6/10).
+
+Correction officielle - Normal 2026 Q33 = B,D
+
+# Normal 2026 Q34 - Lithiase urinaire
+
+34. CAS CLINIQUE (Questions 34 et 35) : Une patiente âgée de 60 ans ayant un antécédent de néphrectomie gauche, sous Aspégic, consulte pour des douleurs lombaires droites avec des nausées évoluant depuis 12 h. L'examen clinique retrouve une température à 37,4°, une TA à 15/8 cmH20 et une fréquence respiratoire à 16 cycles /min. L’échographie abdominale retrouve des cavités rénales droites dilatées. Quel bilan réalisez-vous en urgence ?
+
+A] Un arbre urinaire sans préparation
+B] Un uro-scanner sans injection de produit de contraste
+C] Une créatinémie
+D] Une kaliémie.
+E] Une URO- IRM
+
+Correction officielle - Normal 2026 Q34 = B,C,D
+
+# Normal 2026 Q35 - Lithiase urinaire
+
+35. Le bilan objective un calcul de 7 mm de l’uretère lombaire d’allure calcique. Quelle sera votre conduite thérapeutique (une seule réponse est juste) ?
+
+A] Un drainage par néphrostomie
+B] Un drainage par sonde double J
+C] Un traitement expulsif par un alpha- bloquant
+D] Une séance d’hémo-dialyse en premier
+E] Une séance de lithotripsie extracorporelle.
+
+Correction officielle - Normal 2026 Q35 = B
+
+# Normal 2026 Q36 - RVR
+
+36. Une jeune patiente âgée de 26 ans ayant un antécédent de reflux unilatéral stade I persistant depuis son enfance, consulte pour un deuxième avis. Quelles sont les mesures à prendre que vous lui conseillez ?
+
+A] De boire suffisamment d’eau
+B] De prendre des antibiotiques séquentiels
+C] De faire un ECBU une fois par trimestre
+D] Une alimentation riche en fibre
+E] Une miction post coïtale
+
+Correction officielle - Normal 2026 Q36 = A,D,E
+
+# Normal 2026 Q37 - JPU
+
+37. Quelles sont les circonstances de découvertes du syndrome de jonction pyélo-urétérale ?
+
+A] Des lombalgies après un apport excessif de boissons
+B] Des troubles digestifs
+C] Un calcul coralliforme
+D] Une crise de colique néphrétique
+E] Une hématurie macroscopique.
+
+Correction officielle - Normal 2026 Q37 = A,B,D
+
+# Normal 2026 Q38 - Incontinence urinaire
+
+38. Une patiente de 32 ans, se présente à votre consultation avec des fuites urinaires involontaires, précédées ou accompagnées d’urgence mictionnelle. La symptomatologie de votre patiente correspond à :
+
+A] Une incontinence à l’effort
+B] Une incontinence par urgenturie
+C] Une incontinence mixte
+D] Un trouble de la statique pelvienne
+E] Une insuffisance sphinctérienne
+
+Correction officielle - Normal 2026 Q38 = B
+
+# Normal 2026 Q39 - Infertilité masculine
+
+39. Les principaux paramètres qui sont évalués par un spermogramme sont les suivant :
+
+A] le volume du sperme
+B] la concentration des spermatozoïdes
+C] la mobilité des spermatozoïdes
+D] la vitalité des spermatozoïdes
+E] la morphologie des spermatozoïdes
+
+Correction officielle - Normal 2026 Q39 = A,B,C,D,E
+
+# Normal 2026 Q40 - Vessie neurologique
+
+40. Les buts du traitement des vessies neurologiques sont les suivants
+
+A] Maintenir des pressions vésicales basses lors du remplissage et de la miction
+B] Eviter le reflux vésico-rénal.
+C] Diminuer les épisodes d’infection urinaire.
+D] Assurer, si possible, la continence urinaire et diminuer ou éviter les fuites urinaires.
+E] préserver la fonction rénale et éviter le retentissement sur le haut appareil.
+
+Correction officielle - Normal 2026 Q40 = A,B,C,D,E
+
+# Normal 2026 Q41 - Lithiase urinaire
+
+41. Parmi les facteurs de risque de la lithogenèse on trouve
+
+A] une diurèse insuffisante.
+B] un excès de concentration urinaire en calcium et/ou oxalate.
+C] une glycosurie.
+D] une hyperuricurie.
+E] une hypocitraturie.
+
+Correction officielle - Normal 2026 Q41 = A,B,D,E
+
+# Normal 2026 Q42 - Infection urinaire
+
+42. La pyélonéphrite aigue
+
+A] Est définie par une infection urinaire bactérienne du parenchyme rénal et du système collecteur du rein
+B] Est une infection potentiellement grave des reins
+C] Survient, généralement, chez une femme jeune
+D] D'origine virale est la plus fréquente
+E] Ne nécessite pas d’investigations paracliniques (biologiques ou radiologiques)
+
+Correction officielle - Normal 2026 Q42 = A,B,C
+
+# Normal 2026 Q43 - Infection urinaire
+
+43. Parmi les complications d’une prostatite aigue on peut citer :
+
+A] la rétention aigue d’urine.
+B] un sepsis grave.
+C] un abcès prostatique.
+D] une épididymite aigue.
+E] une dégénérescence maligne
+
+Correction officielle - Normal 2026 Q43 = A,B,C,D
+
+# Normal 2026 Q44 - Fistule uro génitale
+
+44. Dans les fistules uro-génitales:
+
+A] Les fistules d’origine chirurgicales sont les plus fréquentes.
+B] l’incontinence urinaire majeure est un diagnostic différentiel.
+C] Le diagnostic par bleu de méthylène peut redresser le diagnostic en cas de petite fistule.
+D] L’interposition de tissus bien vascularisés entre les deux plans vaginaux et vésicaux est primordiale.
+E] Les deux plans sont sutures en opposes.
+
+Correction officielle - Normal 2026 Q44 = B,C,D,E
+
+# Normal 2026 Q45 - Cancérologies
+
+45. Concernant les tumeurs rétropéritonéales primitives :
+
+A] Inclues les métastases et les lymphomes.
+B] Sont majoritairement bénignes.
+C] Leur diagnostic est tardif.
+D] La biopsie est représentative du type histologique.
+E] Tous les malades sont opérables.
+
+Correction officielle - Normal 2026 Q45 = C
+
+# Normal 2026 Q46 - Cancérologies
+
+46. Concernant le cancer de la verge , indiquez la ou les propositions exactes :
+
+A] Il s’agit le plus souvent d’un carcinome épidermoïde.
+B] Affection des patients jeunes.
+C] Les lésions précancéreuses peuvent être traitée de façon conservatrice.
+D] Des marges chirurgicales positives lors de l’exérèse sont de bon pronostics.
+E] L’atteinte du corps caverneux traduit une forme agressive.
+
+Correction officielle - Normal 2026 Q46 = A,C,E
+
+# Normal 2026 Q47 - Cancérologies
+
+47. Un jeune homme de 25 ans, avec une cryptorchidie droite opérée à l’âge de 05 ans, se présente pour un scrotum droit qui augmente de volume depuis 02 mois sans fièvre ni signes urinaires. L'examen trouve une masse scrotale droite dure, sans signes inflammatoires avec un sillon épididyme-testiculaire conservé. Le(s) bilan (s) à lui prescrire dans un premier temps :
+
+A] Biopsie du testicule droit en passant à travers le scrotum
+B] Echographie-doppler des bourses
+C] ECBU
+D] Dosage du taux sérique des marqueurs tumoraux du testicule :
+E] Spermogramme
+
+Correction officielle - Normal 2026 Q47 = B,D
+
+# Normal 2026 Q48 - Cancérologies
+
+48. Les tumeurs germinales non séminomateuses (TGNS) du testicule:
+
+A] Sont des tumeurs souvent mixtes/mosaïques.
+B] Peuvent contenir un contingent tumoral séminomateux.
+C] Ont une croissance tumorale lente.
+D] Donnent des métastases exclusivement par voie lymphatique.
+E] Sont toutes sensibles à la radiothérapie et à la chimiothérapie.
+
+Correction officielle - Normal 2026 Q48 = A,B
+
+# Normal 2026 Q49 - Tbk urogénital
+
+49. La tuberculose urinaire :
+
+A] Creuse des cavernes dans le parenchyme rénal.
+B] Atteint la voie excrétrice urinaire par voie hématogène.
+C] Donne un tableau clinique de pyélonéphrite aigue récidivante aseptique très évocateur du diagnostic.
+D] Est toujours diagnostiquée par la mise en évidence du bacille tuberculeux dans les urines.
+E] Nécessite un bilan lésionnel par une uro-tomodensitométrie.
+
+Correction officielle - Normal 2026 Q49 = A,E
+
+# Normal 2026 Q50 - Tbk urogénital
+
+50. La tuberculose génitale de l’homme :
+
+A] Est toujours secondaire à une inoculation directe du tractus génital par le bacille tuberculeux
+B] Peut se présenter sous forme d’une épididymite chronique
+C] Peut engendrer une infertilité masculine
+D] Son diagnostic impose la recherche d’une atteinte urinaire associée
+E] Peut nécessiter une ablation chirurgicale de l’épididyme
+
+Correction officielle - Normal 2026 Q50 = B,C,D,E
 
 ---
 
