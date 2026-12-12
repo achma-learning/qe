@@ -1,0 +1,373 @@
+# Drive ↔ cours review log. Per module: "i -" reject the automatic match,
+# "i =0,1" keep only those candidates, "i + text" add the file(s) whose title
+# contains text (accents/case ignored). Unlisted cours keep the automatic match.
+## s9-gyneco-obstetricale
+19 -
+22 -
+27 + Hématome rétroplacentaire
+33 + Grossesse prolongée
+36 + Asphyxie_Foetale
+37 + Asphyxie_Foetale
+42 + Mortalité maternelle
+## s9-orl-ophtalmo-maxillo
+3 + PATH GLANDE SALIVAIRE
+4 + Limitation de lOB
+4 + LOB pptx
+5 + ANKYLOSE TEMPMANDIBULAIRE
+29 + oeil rouge
+31 -
+33 + traumatologie oculaire
+13 + LES OMC dangereuses
+## s9-sante-mentale
+2 + TB NON AUDIO23
+5 + APA cours final
+6 =0
+7 =0
+16 + personnalites pathologiques
+19 =1
+20 + tb psy grossesse
+21 + troubes sexuels
+22 + TROUBLES PSYCHIQUES DE L EPILEPSIE
+23 + NEUROSYPHILIS
+24 =1
+26 + Cours Depression pdf
+27 + Cours Maltraitance
+30 + ATD Cours
+31 + Neuroleptiques et ATP
+32 + AXL Cours
+35 + Sismotherapie
+## s9-urgence-rea-soins-palliatifs
+2 + anaphaylaxie
+5 + Insuffisance respiratoire FMPM
+9 + Arret cardio respiratoire
+10 + Traumatisme severe
+11 + TCG cours
+12 + mort encephalique
+12 + ME cours 2025
+13 + Brulures graves etudiants
+13 + brulure grave 25 26
+15 + envenimations fmpm
+15 + envenimation cours 25
+18 -
+19 + desequilibre hydro electrolytiques
+22 + equilibre acide base
+23 + Infections liees aux soins pneumonie
+23 + Infections liees aux catheters
+24 + 1Approche palliative
+27 + 3PEC des symptomes
+## s5-anatomie-pathologique
+0 =0
+2 -
+8 + Stoma reaction du cancer
+10 + SURCHARGE
+11 + INFLAMMATION pdf
+12 + INFLAMMATION pdf
+16 =1
+## s5-parasito-maladie-infectieuse
+2 + Flagelloses Cavitaires
+4 + Paludisme pdf
+4 + Le paludisme pptx
+7 + Trypanosomiases
+10 + 2 Nematodoses
+11 + Larva filarioses
+12 + Larva filarioses
+13 + teaniasis cysticercose
+14 + teaniasis cysticercose hydatidoses
+15 + Trematodes
+17 + ECTOPARASITES
+18 + Intro a la Myco
+19 + Candidoses
+19 + Cryptococcoses
+19 + Malassezioses
+19 + Pneumocystose
+20 + Dermatophytes
+20 + Aspergilloses
+21 + Epidemio Mal Inf
+24 + meningite TB
+29 + AES cours
+33 + septicemies Staph
+34 + Strptococcies
+39 + TIAC
+41 + bilharziose
+## s5-pharmacologie
+20 + SRAA
+26 + laxatifs
+27 + anti ulcereux
+32 -
+35 + ATB generalites
+## s5-radiologie
+1 =0,2
+3 + traumatismes craniens
+3 + trauma cranien cas cliniques
+5 + Cours n 1 TD
+11 + thorax normal
+12 + sd alveolaire
+13 + Sd br et tb de la vent
+22 =0
+23 + Infections osteo articulaires
+24 + spondylodiscites
+25 + Arthrose cours 2025
+26 + Imagerie du rachis
+32 =1
+35 + malf cong tube dig
+35 + masses intra peritoneales
+35 + Masses retro peritoneales
+## s6-cardio-ccv
+0 + RAA FMPM
+1 + EI UPM
+2 + IM FMPM
+3 + IA FMPM
+4 + RM FMPM
+5 + RAo UPM
+7 + MVTE UPM
+10 -
+12 + Maladies du pericarde
+13 + Maladies du pericarde
+19 + TDR sonorise
+19 + module rythmo
+20 + TDC sonorise
+21 + FA sonorise
+23 + LES Dissections
+25 + COARCTATION
+28 + ischemie aigue
+29 -
+29 + Varices
+## s6-gastro-viscerale
+1 + 22 HV cours
+3 + RCH COURS
+4 + HP pptx
+5 + ugd pptx
+9 + malabsorption
+10 + MC pptx
+13 + dig parazitose
+14 + Digestive tuberculosis
+16 + fa sam
+33 =0
+35 =1
+36 + cours hernies
+## s6-pneumo-chir-thoracique
+0 + PID 1
+1 + SARCOIDOSE
+3 + AAE pptx
+4 + IRABC
+10 + Cours mycoses
+11 + HTP cours
+12 + SAOS
+15 + DDB pptx
+16 + KHP pptx
+18 + TB Introduction
+19 + Primoinfection TB
+20 =0
+## s7-glandes-endocrines-revetement
+4 + TOXIDERMIES 2025
+6 + ACNEfinal
+10 + DB Cours pdf
+11 + cours EN pptx
+13 + TBK cutanee et Lepre
+14 + tuberculose cutanee et lepre
+14 + TBK cutanee et Lepre
+16 + Hman papilloma virus
+19 + VZV sono
+21 + ectoparisitoses sono
+23 + Hyper hypothyr
+27 + Sd de CUSHING
+28 + OBESITE
+29 + ISP DEFICIT CORTICOTROPE
+32 -
+33 + corticiinduit
+## s7-hematologie-oncologie
+0 + Anemie Ferriprive
+2 + Aplasies medullaires
+7 =0
+9 + LLC pptx
+10 + SMP Phi neg
+10 + SMP NOV 2023
+11 + Les LMNH
+17 + Urgences Leucemies Aigues ER
+18 + SLT pptx
+19 + epidemiololgie
+20 + Diagnostic des cancers
+20 + modalites d extension
+21 + Douleur KC
+22 + Les urgences EN ONCOLOGIE
+23 + Principes de la RTH
+26 + Therapie moleculaire ciblees
+## s7-maladie-enfant
+0 -
+0 + 2 hematurie
+1 + 4 GNA
+1 + cours GNA
+3 + 02 SN
+6 + IU 2021
+9 + pleuresies 2024
+10 + IRA FMPM 2025
+12 + Vomissements 2026
+14 + DA et DHA
+15 + Alimentation de l enfant
+18 + Retard statural
+19 + cours anemie25
+19 + ANEMIES DE L ENFANT
+20 + kc enft UPM24
+20 + CANCERS DE L ENFANT ET LA
+21 + Sd Hgique
+21 + TROUBLES DE L HEMOSTASE
+23 + Douleurs abd aigues de l enfant
+24 + retards psychomoteurs
+25 + tbk ppt
+26 =0
+26 + Fievres de l enfant pptx
+29 + COURS DI 2025
+32 + infections bacteriennes du nouveau ne
+37 =1
+44 + ONN1
+47 + Presentation1IIA
+48 + MAP pptx
+49 + Proctologie UPM
+51 + Pathologie du CPV
+56 + Boiterie cours magistral
+## s7-neuro-neurochir
+6 + Ataxies
+7 + AVCI Faculte
+10 + SEP presentation
+19 + CML SONOROSE
+20 + QDC ppt
+25 + hydatidose SNC
+26 + tuberculose du SNC
+30 + traumatismes craniencephaliques
+33 + les meningiomes
+## s8-anapath-2
+2 + 1 tumeurs hepatiques
+3 + polype colorectaux
+4 + Cancer colorectal
+9 + pathologie mammaire benigne
+10 + Cancer du poumon
+10 + 4 Cancers poumon
+## s8-appareil-locomoteur
+1 =0
+2 + Fr ESF
+3 =0
+9 + TRAUMATISMES DE LEPAULE
+11 + fracture main cours
+12 + TNP mars 2025
+15 + 1 Fr humerus
+16 + 2 FR palette
+18 + 3 Coude AV B
+19 + 06 POIGNET DU
+20 -
+20 + panaris
+21 + Introduction 2025 2026
+22 =0
+23 =0
+25 + Radiculalgies ppt
+26 =1
+27 =1
+28 =1
+29 + Ab Articulaire
+30 + Algoneurodystrophie
+32 + polyarthrite recente
+32 + Conduite a tenir devant une polyarthrite
+33 + PR 2026
+33 + PR avril 2025
+36 + lombalgie cours 2025
+37 + tuberculose OA 2025
+38 + SPA 2026
+38 + SPA 2025
+39 + Handicap
+40 + MPR intervenants
+40 + Intervenants et Therapies
+43 + MPR affections osteoartculaires
+43 + MPR et domaines
+44 =0
+## s8-immuno-genetique-med-interne
+0 + Presentation cours d Immunopathologie
+3 + HSTYPES II III
+3 + LES HYPERSENSIBILITES TYPES II III
+4 + HSTYPES II III
+4 + HYPERSENSIBILITE RETARDEE
+8 =0
+12 -
+12 + Polycopie de Genetique
+13 + Modes de transmission
+16 + Methodes d analyse des chromosomes
+17 + Types et mecanismes des anomalies chromo
+18 + Pathologie des autosomes
+23 + SMA cours
+27 + vascularites a ANCA
+28 + Classif vascularites ACG
+29 + Takayasu
+30 + Raynaud cours
+31 + syndrome des antiphospholipides
+32 + myopathies inflammatoires
+32 + Myopathie inflammatoire
+35 + BEHCET
+## s10-nephro-uro
+0 + 1 Introduction patho Nephro 2026
+6 -
+6 + GNEC
+8 + canevas pptx NIC
+9 + Atteintes renales myelome
+10 + MRD etudiants
+11 + NL 25
+13 + Genetic Kidney Disease
+15 + Mie Renale Chronique
+17 + l adenome Pr sarf
+19 -
+19 + Cours Tumeurs de vessie
+20 + TVES pptx
+23 =1
+23 + CANCER VERGE COURS
+36 + vessies neurologiques
+## s10-sante-publique
+2 + 3 concepts partie 1
+16 + Validite d un test
+17 -
+17 + 1 Intervetion SP
+17 + Intervention et mobilisation communautaire
+18 + 2 et 3 Planification et evaluation
+19 + Promotion et prevention
+20 -
+20 + Promotion et prevention
+20 + Charte d OTTAWA
+## s10-med-legal-ethique
+0 + Introduction ML
+1 + phenomenes cadaveriques
+2 + Formes ML des deces
+4 + Blessures
+12 + sevice
+15 + Avortement
+16 =0
+16 + Don et transplantation pdf
+18 + principes raisonnement
+21 + fin de vie 26
+22 + foetus PMA
+22 + foetus embryon
+29 + introduction pptx
+30 + role et missions du MT
+31 + AES
+32 + AT 2025 5eA
+33 + reparation MP
+35 + SURDITES PROF
+36 + asthme prof
+38 + silicose
+39 + TMS
+40 + RPS
+41 + RP en milieu du soins
+41 + RP MS
+42 + CARDIOPATHIES ET TRAVAIL
+## s10-synthese-therapeutique
+0 + vaccine 2026
+3 + Corticotherapie au long court
+4 + Synthese therapeutique Thyr
+5 + cours synthese diabeto
+5 + cours de pec de diabete
+7 + sca cours
+8 + HTA FMPM
+9 + Infections respiratoires 25
+11 + ttt TB synthese
+11 + Traitement de la tuberculose
+12 + TTT de UGD
+12 + traitement des maladies ulcereuses
+12 + Antiulcereux
+14 + Traitement des OMA
+20 + Traitement de l epilepsie
+22 + synthese therapeutique pptx
