@@ -1,5 +1,8 @@
 import re, html, json, time, urllib.request, os, sys
-ROOT = '1tNKvCq6DrvHlFScx-0xGJgrpzMaUSq0rBTpqVw1yd2uZEDGwV9iKs3v03_fqLV__fQys6FRO'
+# python3 crawl.py                      → the Promo 2022-2023 drive into tree.json
+# python3 crawl.py <folder id> <out.json> → any other folder (e.g. the hub's S10 folder → tree-s10.json)
+ROOT = sys.argv[1] if len(sys.argv) > 1 else '1tNKvCq6DrvHlFScx-0xGJgrpzMaUSq0rBTpqVw1yd2uZEDGwV9iKs3v03_fqLV__fQys6FRO'
+OUT = sys.argv[2] if len(sys.argv) > 2 else 'tree.json'
 os.makedirs('cache', exist_ok=True)
 n_req = 0
 def listing(fid):
@@ -32,5 +35,5 @@ def walk(fid, depth, path):
             node.append({'t': it['t'], 'href': it['href']} if not it['folder'] else {'t': it['t'], 'id': it['folder']})
     return node
 tree = walk(ROOT, 0, [])
-json.dump(tree, open('tree.json', 'w', encoding='utf-8'), ensure_ascii=False)
+json.dump(tree, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False)
 print('requests:', n_req)

@@ -300,3 +300,74 @@
 32 + myopathies inflammatoires
 32 + Myopathie inflammatoire
 35 + BEHCET
+## s10-nephro-uro
+0 + 1 Introduction patho Nephro 2026
+6 -
+6 + GNEC
+8 + canevas pptx NIC
+9 + Atteintes renales myelome
+10 + MRD etudiants
+11 + NL 25
+13 + Genetic Kidney Disease
+15 + Mie Renale Chronique
+17 + l adenome Pr sarf
+19 -
+19 + Cours Tumeurs de vessie
+20 + TVES pptx
+23 =1
+23 + CANCER VERGE COURS
+36 + vessies neurologiques
+## s10-sante-publique
+2 + 3 concepts partie 1
+16 + Validite d un test
+17 -
+17 + 1 Intervetion SP
+17 + Intervention et mobilisation communautaire
+18 + 2 et 3 Planification et evaluation
+19 + Promotion et prevention
+20 -
+20 + Promotion et prevention
+20 + Charte d OTTAWA
+## s10-med-legal-ethique
+0 + Introduction ML
+1 + phenomenes cadaveriques
+2 + Formes ML des deces
+4 + Blessures
+12 + sevice
+15 + Avortement
+16 =0
+16 + Don et transplantation pdf
+18 + principes raisonnement
+21 + fin de vie 26
+22 + foetus PMA
+22 + foetus embryon
+29 + introduction pptx
+30 + role et missions du MT
+31 + AES
+32 + AT 2025 5eA
+33 + reparation MP
+35 + SURDITES PROF
+36 + asthme prof
+38 + silicose
+39 + TMS
+40 + RPS
+41 + RP en milieu du soins
+41 + RP MS
+42 + CARDIOPATHIES ET TRAVAIL
+## s10-synthese-therapeutique
+0 + vaccine 2026
+3 + Corticotherapie au long court
+4 + Synthese therapeutique Thyr
+5 + cours synthese diabeto
+5 + cours de pec de diabete
+7 + sca cours
+8 + HTA FMPM
+9 + Infections respiratoires 25
+11 + ttt TB synthese
+11 + Traitement de la tuberculose
+12 + TTT de UGD
+12 + traitement des maladies ulcereuses
+12 + Antiulcereux
+14 + Traitement des OMA
+20 + Traitement de l epilepsie
+22 + synthese therapeutique pptx

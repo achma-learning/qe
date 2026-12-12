@@ -25,6 +25,10 @@ REC = {
  's9-orl-ophtalmo-maxillo': [['5A','s9 25-26','Enregistrements_','Maxillo-ORL-Ophtalmo'], ['5A','Enregistrement sono','Ophtalmo-ORL-maxillo']],
  's9-sante-mentale': [['5A','s9 25-26','Enregistrements_','Santé mentale'], ['5A','Enregistrement sono','Psychiatrie']],
  's9-urgence-rea-soins-palliatifs': [['5A','s9 25-26','Enregistrements_','Réa-Urgence-Chir plastique'], ['5A','Enregistrement sono','Urgence réanimation']],
+ 's10-nephro-uro': [['HUB-S10','S10 25-26','Enregistrements S10','Nephro uro'], ['HUB-S10','s10 aio','s10 24-25','Audios S10','Pathologie de l’appareil urinaire']],
+ 's10-sante-publique': [['HUB-S10','S10 25-26','Enregistrements S10','Santé publique'], ['HUB-S10','s10 aio','s10 24-25','Audios S10','Santé publique']],
+ 's10-med-legal-ethique': [['HUB-S10','S10 25-26','Enregistrements S10','Médecine légale'], ['HUB-S10','s10 aio','s10 24-25','Audios S10','Ethique et déontologie-médecine de travail-médecine légale']],
+ 's10-synthese-therapeutique': [['HUB-S10','S10 25-26','Enregistrements S10','Synthèse thérapeutique'], ['HUB-S10','s10 aio','s10 24-25','Audios S10','Synthèse therapeutique']],
 }
 FOLDER = 'https://drive.google.com/drive/folders/'
 def year(p): m = re.search(r'(\d\d)-(\d\d)', ' '.join(p)); return f'20{m.group(1)}-20{m.group(2)}' if m else ('2025-2026' if p[0] == '5A' else '')

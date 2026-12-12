@@ -1,8 +1,17 @@
 import json, re, unicodedata
 T = json.load(open('tree.json')); L = json.load(open('lessons.json'))
-def find(path, n=T):
+# Extra crawls: a path starting with one of these names is looked up in that tree
+# (HUB-S10 = the S10 folder of the FMPM drives hub; see README).
+EXTRA = {'HUB-S10': 'tree-s10.json'}
+_trees = {}
+def find(path, n=None):
+    if n is None:
+        if path[0] in EXTRA:
+            if path[0] not in _trees: _trees[path[0]] = json.load(open(EXTRA[path[0]]))
+            return find(path[1:], _trees[path[0]])
+        n = T
     for x in n:
-        if x['t'] == path[0]: return x if len(path) == 1 else find(path[1:], x.get('kids', []))
+        if x['t'] == path[0]: return x if len(path) == 1 else find(path[1:], x.get('kids') or [])
     raise KeyError(path)
 # module → course folders (newest first); recordings listed separately
 MOD = {
@@ -24,6 +33,10 @@ MOD = {
  's9-orl-ophtalmo-maxillo': [['5A','ORL - Maxillo - Ophtalmo'], ['5A','s9 25-26','ORL-Maxillo-Ophtalmo']],
  's9-sante-mentale': [['5A','Santé mentale'], ['5A','s9 25-26','Santé mentale']],
  's9-urgence-rea-soins-palliatifs': [['5A','Urgence - Réa - soins palliative'], ['5A','s9 25-26','Ugrence-Réa - Soins palliatifs - Chir plastique']],
+ 's10-nephro-uro': [['HUB-S10','S10 25-26','Néphro-Urologie'], ['HUB-S10','s10 aio','s10 24-25','Cours S10 (2024-2025)','urologie-nephrologie']],
+ 's10-sante-publique': [['HUB-S10','S10 25-26','Santé publique'], ['HUB-S10','s10 aio','s10 24-25','Cours S10 (2024-2025)','santé publique']],
+ 's10-med-legal-ethique': [['HUB-S10','S10 25-26','Méd légale - Ethique - Med de travail'], ['HUB-S10','s10 aio','s10 24-25','Cours S10 (2024-2025)','médecine légale -éthique-médecine de travail']],
+ 's10-synthese-therapeutique': [['HUB-S10','S10 25-26','Synthèse thérapeutique'], ['HUB-S10','s10 aio','s10 24-25','Cours S10 (2024-2025)','synthèse thérapeutique']],
 }
 def fix(s):
     s = unicodedata.normalize('NFC', s).replace('\ufe0f', '')

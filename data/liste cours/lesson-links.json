@@ -6174,5 +6174,1335 @@
     }
    ]
   }
+ },
+ "s10-nephro-uro": {
+  "folders": [
+   {
+    "t": "Cours 2025-2026",
+    "href": "https://drive.google.com/drive/folders/1FhMt6fefYCYimVDq9uf7d4dBKt8fs23Z"
+   },
+   {
+    "t": "Cours 2024-2025",
+    "href": "https://drive.google.com/drive/folders/1s6STje-mzEq6ij1BT3GR3gCbN-o46yR9"
+   },
+   {
+    "t": "Enregistrements 2025-2026",
+    "href": "https://drive.google.com/drive/folders/1UtKWEWJAFLie0bojkVI-_X6ZpLMpR_SS",
+    "rec": true
+   },
+   {
+    "t": "Enregistrements 2024-2025",
+    "href": "https://drive.google.com/drive/folders/1CAeMfmNZJY8cFXOXvVbUEQUJC1NLa7Ps",
+    "rec": true
+   }
+  ],
+  "cours": {
+   "Introduction à la pathologie néphrologique": [
+    {
+     "t": "Introduction à la pathologie néphrologique 2025.pptx",
+     "prof": "Pr Fadili",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1lPUITG-6Bds4RGreeCfI0bHSBCkavswj/view"
+    },
+    {
+     "t": "1 Introduction patho Néphro 2026.pdf",
+     "prof": "Pr Laoaud",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1toHZvV5r8ou7fRzzzOG9Rcw0vlyxHQJn/view"
+    }
+   ],
+   "Lésions glomérulaires minimes": [
+    {
+     "t": "Lésion glomérulaire minime. Pr Fadili Wafaa 2023.pptx",
+     "prof": "Pr Fadili",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1aUrXgGjr6JOQHhILYkOTGuSmyabbPuj6/view"
+    }
+   ],
+   "Hyalinose segmentaire et focale": [
+    {
+     "t": "hyalinose segmentaire et focale. Pr Fadili Wafaa 2023.pptx",
+     "prof": "Pr Fadili",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1gxihx1ihDxingzT_NqgNkvvZs4vg4gKn/view"
+    }
+   ],
+   "Glomérulonéphrite extra-membraneuse (GEM)": [
+    {
+     "t": "glomérulonéphrite extra membraneuse . Pr Fadili Wafaa 2023.pptx",
+     "prof": "Pr Fadili",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1hiLMpVj4CGn-0CCtlWAsTsroDCqM4qNX/view"
+    }
+   ],
+   "Glomérulonéphrite membrano-proliférative (GNMP)": [
+    {
+     "t": "6 Glomérulonéphrite membrano-proliférative .pdf",
+     "prof": "Pr Fadili",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/13J5Jz1ljltkPUDLfPuwWg25fwRVQnIFI/view"
+    }
+   ],
+   "Glomérulonéphrite aiguë post-infectieuse": [
+    {
+     "t": "glomérulonéphrite aigue post infectieuse UPM 2024.pptx",
+     "prof": "Pr Fadili",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/18vzxdO5dchz-5CW6uUe7PAP4_wZB6jWh/view"
+    }
+   ],
+   "Glomérulonéphrites extra-capillaires": [
+    {
+     "t": "GNEC_Cours_Nephrologie 2026.pptx",
+     "prof": "Pr Maoujoud",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1oTVSbrZvzOeMRuXjm9-8wt2B4kT618Rd/view"
+    },
+    {
+     "t": "GNEC.pptx",
+     "prof": "Pr Moujoud",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1sGW5-G5fFOs0EJkReOkza26YRe8V-OG1/view"
+    }
+   ],
+   "Néphropathie à IgA": [
+    {
+     "t": "néphropathie à IgA . Pr Fadili Wafaa 2023.pptx",
+     "prof": "Pr Fadili",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/18HOqjRv5ZH2_yJXtx5kqo-eJYhThwb-B/view"
+    }
+   ],
+   "Néphropathies tubulo-interstitielles": [
+    {
+     "t": "canevas.pptx NIC (1).pptx",
+     "prof": "Pr Zemraoui",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1Us0SQ8ZuYgSYMy9NI3JdJiAjxovO45PH/view"
+    }
+   ],
+   "Atteinte rénale au cours du myélome multiple": [
+    {
+     "t": "7 Atteinte rénale au cours du myélome multiple .pdf",
+     "prof": "Pr Fadili",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/123Xppgwn9t_NR66mbP2xEb8j_BtUH2XO/view"
+    },
+    {
+     "t": "Atteintes_rénales_myélome_cours_5A.pptx",
+     "prof": "Pr Moujoud",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1jYYQkz46Im9pWLHLUb9YLMxcNeriCFia/view"
+    }
+   ],
+   "Néphropathie diabétique": [
+    {
+     "t": "_MRD étudiants 2025 copy.pdf",
+     "prof": "Pr Chettati",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1zARfDppUPgW5BV934AGZQMxRB-_BEg-7/view"
+    }
+   ],
+   "Néphropathie lupique": [
+    {
+     "t": "NL 25.pdf",
+     "prof": "Pr Chettati",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1cUZZe4k2LKdWaiT1_Fdy6Ur3JqzSt8cp/view"
+    }
+   ],
+   "Les amyloses rénales": [
+    {
+     "t": "Amyloses_Renales_COURS_COMPLET_MAOUJOUD2026.pdf",
+     "prof": "Pr Maoujoud",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1TXpNl_MbYodUCqBRjwTz3HkG4nDFuIiF/view"
+    },
+    {
+     "t": "Amyloses_Renales_Cours5A.pptx",
+     "prof": "Pr Moujoud",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1IIt0YHNWXZ5DeE2DhCeVqspERCMH3dKK/view"
+    }
+   ],
+   "Les maladies rénales héréditaires": [
+    {
+     "t": "maladie hereditaires.pptx",
+     "prof": "Pr Moujoud",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1ucLdVcDAAjq3HypF9ccrXZ169qrTz7fT/view"
+    },
+    {
+     "t": "Genetic_Kidney_Disease_5eme annee 2026_MAOUJOUD.pdf",
+     "prof": "Pr Maoujoud",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1kamgE-SFlqKwmXQqZSPs8uudrlA5u2xE/view"
+    }
+   ],
+   "Insuffisance rénale aiguë": [
+    {
+     "t": "Insuffisance rénale aigue . Pr Fadili Wafaa 2022.pptx",
+     "prof": "Pr Fadili",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1fDzb1VjsPtyCrtkB6xKLlc-9dRZigPFw/view"
+    }
+   ],
+   "Maladie rénale chronique (MRC)": [
+    {
+     "t": "Canevas.pptx Mie Rénale Chronique(1)-1 (1).pptx",
+     "prof": "Pr Zemraoui",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1NdY54DVol7ssP3_sHSvnGaawyt8NJTEv/view"
+    },
+    {
+     "t": "Canevas.pptx Mie Rénale Chronique(1)-1.pptx",
+     "prof": "Pr Zemraoui",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1F-oZCd7CwEkzk4JHB2gb-qctElWegT5M/view"
+    }
+   ],
+   "Hypertrophie bénigne de la prostate (HBP)": [
+    {
+     "t": "l'adenome Pr sarf.pptx",
+     "prof": "Pr Serf",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/16I8TZKPM-8ocRSpCRc1kAgWolHCj-dE9/view"
+    }
+   ],
+   "Cancer de la prostate": [
+    {
+     "t": "Cancer de la prostate.pptx",
+     "prof": "Pr Serf",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1YWUyFXApOgbuVXAIFXXv58pc4GyEgCED/view"
+    }
+   ],
+   "Cancer de la vessie": [
+    {
+     "t": "Cours Tumeurs de vessie(1).pptx",
+     "prof": "Pr Serf",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1MMOtc9c8FDXECUO09aiaycPeX2T7YOZ7/view"
+    },
+    {
+     "t": "Cours Tumeurs de vessie.ppt",
+     "prof": "Pr Sarf",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1Y8xKDlJJW87xtk9GzB9BQ-8oHH_gS-FO/view"
+    }
+   ],
+   "Tumeurs des voies excrétrices": [
+    {
+     "t": "TVES.pptx",
+     "prof": "Pr Serf",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/19IehF7qlyIGag6IdIgnZAzDOCV5WcGN6/view"
+    }
+   ],
+   "Cancer du rein": [
+    {
+     "t": "Cancer du rein.pptx",
+     "prof": "Pr Serf",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1qgA-EzRdrb5nxaM7Jyo9RgtVwPFlab3L/view"
+    }
+   ],
+   "Tumeurs rétropéritonéales primitives": [
+    {
+     "t": "Les tumeurs retroperitoneales.pptx",
+     "prof": "Pr Moufid",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1jaIfvKIn59vjX0TrOdgYb8GNt2rTTYwx/view"
+    },
+    {
+     "t": "Les tumeurs retroperitoneales-pr Moufid.pptx",
+     "prof": "Pr Moufid",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1KXNILSJZ4JfvtBaGJ1XvuxGiPhg0UM00/view"
+    }
+   ],
+   "Cancer de la verge": [
+    {
+     "t": "cancer verge.pptx",
+     "prof": "Pr Moufid",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/15Y14RXZgKLKSNOtmsp5E0-ysvqOmisXa/view"
+    },
+    {
+     "t": "CANCER VERGE COURS.pptx",
+     "prof": "Pr Moufid",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1OvlDYBpxkkeP1ZdmPgMTWGYU9bhkkbii/view"
+    }
+   ],
+   "Cancer du testicule": [
+    {
+     "t": "Le cancer du testicule.pptx",
+     "prof": "Pr Hajji",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1hw-DnE9BdI5Z60-6wT8B4WsCfRex5s5z/view"
+    }
+   ],
+   "Tuberculose uro-génitale": [
+    {
+     "t": "Tuberculose uro-génitale.pptx",
+     "prof": "Pr Hajji",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1rH6N1UJpWNx-HmZvcRqznhpruFN9qtWw/view"
+    }
+   ],
+   "Syndrome de la jonction pyélo-urétérale": [
+    {
+     "t": "Syndrome de la jonction pyelo-ureterale.ppt",
+     "prof": "Pr Dahami",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1PEcWgKhPum4cHfQDigKaZT4tKx5iOjOo/view"
+    }
+   ],
+   "Reflux vésico-urétéral": [
+    {
+     "t": "Reflux vesico- renal.ppt",
+     "prof": "Pr Dahami",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1WPLz8HI1KA0afrXSSJk3EkdtA-iguvdv/view"
+    }
+   ],
+   "Les traumatismes uro-génitaux": [
+    {
+     "t": "Les traumatismes uro-génitaux 2026.ppt",
+     "prof": "Pr Dahami",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1gFgqohkyrq0OctkQhZxmPALtEZScX90H/view"
+    }
+   ],
+   "Anurie obstructive": [
+    {
+     "t": "Anurie obstructive 2025.ppt",
+     "prof": "Pr Dahami",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1-oKDkgsoVD514Dv2ldqdSv8ckai9FLfi/view"
+    }
+   ],
+   "Rétrécissement scléro-inflammatoire urétral de l'adulte": [
+    {
+     "t": "Rétrecissement scléro-inflammatoire de l_urètre_.ppt",
+     "prof": "Pr Dahami",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1GEE-VeLkvVWG6EsEF_Edxgm2U7VB42uQ/view"
+    }
+   ],
+   "Torsion du cordon spermatique": [
+    {
+     "t": "Torsion du cordon spermatique 2025.pptx",
+     "prof": "Pr Dahami",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1cZyGTkiOeqOHwu4QUBnELP3kqnVEEN87/view"
+    }
+   ],
+   "Incontinence urinaire": [
+    {
+     "t": "Incontinence urinaire.pptx",
+     "prof": "Pr Lakmichi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/126_5dpG3rPwehdUoJAe2Q47Cpguo4n-z/view"
+    }
+   ],
+   "Infection urinaire": [
+    {
+     "t": "Infection urinaire COURS 1.pptx",
+     "prof": "Pr Lakmichi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1Tpk8N6cS12Q485UrCQ-aVLlWy23DOMEN/view"
+    }
+   ],
+   "Lithiase urinaire": [
+    {
+     "t": "Lithiase urinaire.pptx",
+     "prof": "Pr Lakmichi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1TCyg5V6ah0JQJlwquQRNT0CMzcInWlEs/view"
+    }
+   ],
+   "Infertilité masculine": [
+    {
+     "t": "INFERTILITE MASCULINE cours 5ème année Urologie Pr Lakmichi.pptx",
+     "prof": "Pr Lakmichi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1SkXU_n2CFcc1RVwfOQWut8yJVUwT0HdX/view"
+    }
+   ],
+   "Vessie neurologique": [
+    {
+     "t": "Les vessies neurologiques cours 5ème année Urologie Pr Lakmichi.pptx",
+     "prof": "Pr Lakmichi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1jIr_QUR3HQ_ZpphAvibLkcQVhbcjvz5-/view"
+    }
+   ],
+   "Fistules uro-génitales": [
+    {
+     "t": "LES FISTULES UROGENITALES.pptx",
+     "prof": "Pr Moufid",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1VxKhGDHs--olEFWQI5lKQmvYBPg0mySj/view"
+    }
+   ]
+  }
+ },
+ "s10-sante-publique": {
+  "folders": [
+   {
+    "t": "Cours 2025-2026",
+    "href": "https://drive.google.com/drive/folders/1HII84l-yXtGocOq74j3zruSXu75LUA0G"
+   },
+   {
+    "t": "Cours 2024-2025",
+    "href": "https://drive.google.com/drive/folders/1de2DWboE-NtD_Ul9H9_uECwxoF_g_SmO"
+   },
+   {
+    "t": "Enregistrements 2025-2026",
+    "href": "https://drive.google.com/drive/folders/1JLzGrWWwZ1WdOF_aQiD_PMyz0QaquUOZ",
+    "rec": true
+   },
+   {
+    "t": "Enregistrements 2024-2025",
+    "href": "https://drive.google.com/drive/folders/1eKlRyaX_veKWXp8lnwmSxdCSrmzzG8_y",
+    "rec": true
+   }
+  ],
+  "cours": {
+   "Maladie et santé": [
+    {
+     "t": "1.Santé et maladie.pptx",
+     "prof": "Pr Adermouch",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1vs5cayMr6_7q6HH0bWipcY3ptmTNc33v/view"
+    }
+   ],
+   "Déterminants de la santé": [
+    {
+     "t": "2.Déterminants de la santé_.pptx",
+     "prof": "Pr Adermouch",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1uEdYGsczo23adpkCGCneTzE9Vx_HwvQu/view"
+    }
+   ],
+   "Concepts de base en santé publique (partie 1)": [
+    {
+     "t": "3.concepts partie 1 .pptx",
+     "prof": "Pr Adermouch",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1w4vpoZYZy2KWOShicMQ-FzHUzNdqTkGt/view"
+    }
+   ],
+   "Introduction à la santé environnementale": [
+    {
+     "t": "4.Introduction à la santé environnementale .pptx",
+     "prof": "Pr Adermouch",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1vrf5wihVtAW78mBSDQR7l1CfWLlw2OaI/view"
+    }
+   ],
+   "Caractériser l'exposition environnementale": [
+    {
+     "t": "5.Caractériser l_exposition environnementale .pptx",
+     "prof": "Pr Adermouch",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1SLzHVP-8s3x5qcj05qAlpMYmJZ0RX3Td/view"
+    }
+   ],
+   "Intervenir en santé environnementale": [
+    {
+     "t": "6.Intervention en santé environnementale .pptx",
+     "prof": "Pr Adermouch",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1ryBAXXNGE0gki6BSzmeU2cxo9RAVyV65/view"
+    }
+   ],
+   "Initiation à la méthodologie de la recherche clinique (3 parties)": [
+    {
+     "t": "Initiation à la méthodologie de la recherche Partie 1 Pr M. Amine.pptx",
+     "prof": "Pr Amine",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1I0_dtP439eMH41l4TbVau_Efk2k-jJLV/view"
+    }
+   ],
+   "Les études descriptives": [
+    {
+     "t": "Les études descriptives.pptx",
+     "prof": "Pr Amine",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1EVETwYpZGsl877iFACMQeZ0yaEH20dla/view"
+    }
+   ],
+   "Les études étiologiques : cas-témoins": [
+    {
+     "t": "Les études étio_ cas-témoin_.pptx",
+     "prof": "Pr Amine",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/18FWWQPoY_0gG3PPhgTYw2n-IVIB_TtmD/view"
+    }
+   ],
+   "Les études étiologiques : cohorte": [
+    {
+     "t": "Les études étiologiques -Cohorte .pptx",
+     "prof": "Pr Amine",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1coB6SVzHJbNVEqdOKsDafCq640dDq2Go/view"
+    }
+   ],
+   "Les mesures de fréquence en épidémiologie": [
+    {
+     "t": "Les mesures de fréquence en épidémiologie Pr M Amine.pdf",
+     "prof": "Pr Amine",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1ojzMNtWbfg7obJBOKFwoe252YAH1rNHz/view"
+    }
+   ],
+   "Les critères de causalité": [
+    {
+     "t": "Les critères de causalité .pdf",
+     "prof": "Pr Amine",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1BWTrG4mQtO2CBTn3DPDUYUTpHY4wF_HU/view"
+    }
+   ],
+   "L'essai clinique randomisé": [
+    {
+     "t": "L_essai clinique randomisé .pdf",
+     "prof": "Pr Amine",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1iPKSxU41hJ3mH3Dhw2LY6QhYnKxQ3ZCz/view"
+    }
+   ],
+   "Les indices de validité d'un test diagnostique": [
+    {
+     "t": "Validité d_un test Pr M Amine.pdf",
+     "prof": "Pr Amine",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1wk_sJFqYVNl5zJaBmBT1wY69XXf0O7PQ/view"
+    }
+   ],
+   "Intervention en santé publique": [
+    {
+     "t": "1. Intervetion-SP.pdf",
+     "prof": "Pr Sebbani",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1hUnS8Bn9GXxWBEd4MkdPiLt4UjrbrPdu/view"
+    },
+    {
+     "t": "Article- Intervention et mobilisation communautaire.pdf",
+     "prof": "Pr Sebbani",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1kGE5sNbLkg0W95on0fiSAImAYGPVXa18/view"
+    }
+   ],
+   "Planification d'une intervention": [
+    {
+     "t": "Planification d'une intervention .pdf",
+     "prof": "Pr Sebbani",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1DrmUtiSnfscu65HQfDPOpkqefwcAagnr/view"
+    },
+    {
+     "t": "2 et 3 Planification et évaluation des ISP.pdf",
+     "prof": "Pr Sebbani",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1sJF6-fw5K9W1oG7dt2hrUddIB9pBKleQ/view"
+    }
+   ],
+   "La prévention": [
+    {
+     "t": "4.5.Promotion et prévention .pdf",
+     "prof": "Pr Sebbani",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1DVHSqZ7FqoZEf0KJ8IJ7fenoVd0GSN0-/view"
+    }
+   ],
+   "La promotion de la santé": [
+    {
+     "t": "4.5.Promotion et prévention .pdf",
+     "prof": "Pr Sebbani",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1DVHSqZ7FqoZEf0KJ8IJ7fenoVd0GSN0-/view"
+    },
+    {
+     "t": "Charte d'OTTAWA WHO-EURO-1986-.pdf",
+     "prof": "Pr Sebbani",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/17RCtyRvHFUTdu_nx0WSEK4sMBuZyng-G/view"
+    }
+   ],
+   "Sécurité des soins": [
+    {
+     "t": "Sécurité et qualité des soins.pdf",
+     "prof": "Pr Sebbani",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1YMyOXi1FGmWMgQKUFe4rQ7tLRM9E-zfj/view"
+    }
+   ],
+   "Qualité des soins": [
+    {
+     "t": "Sécurité et qualité des soins.pdf",
+     "prof": "Pr Sebbani",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1YMyOXi1FGmWMgQKUFe4rQ7tLRM9E-zfj/view"
+    }
+   ]
+  }
+ },
+ "s10-med-legal-ethique": {
+  "folders": [
+   {
+    "t": "Cours 2025-2026",
+    "href": "https://drive.google.com/drive/folders/1vnGP2TlFL2H0Po5X8BYsYs3_JR1yy0hz"
+   },
+   {
+    "t": "Cours 2024-2025",
+    "href": "https://drive.google.com/drive/folders/12f88ZYcyXZbQcui_yWa5u8ISOSc9WSmQ"
+   },
+   {
+    "t": "Enregistrements 2025-2026",
+    "href": "https://drive.google.com/drive/folders/1H2M0P4ln06JudFSp4WtKfvksdGHqmfgx",
+    "rec": true
+   },
+   {
+    "t": "Enregistrements 2024-2025",
+    "href": "https://drive.google.com/drive/folders/1OaaIya6QT1Tdp_-cqWcVDAx_8ErZQHZJ",
+    "rec": true
+   }
+  ],
+  "cours": {
+   "Introduction à la médecine légale": [
+    {
+     "t": "Introduction ML .pdf",
+     "prof": "",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1MDmQngE3bqJc9iRn_layIjyXkMHIEisB/view"
+    }
+   ],
+   "Mort : phénomènes cadavériques et datation de la mort": [
+    {
+     "t": "phénomènes cadavériques .pdf",
+     "prof": "",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1lGA2G1GMSaFZ_D6SFR6zHrA41OqFq8KD/view"
+    }
+   ],
+   "Formes médico-légales de la mort et certification du décès": [
+    {
+     "t": "Formes ML des décès .pdf",
+     "prof": "",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/16NDcCzW4L-hlgQMxvzzwPV7WD-joZLHa/view"
+    }
+   ],
+   "Levée de corps et autopsie": [
+    {
+     "t": "levée du corps et autopsie  copie.pdf",
+     "prof": "",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1h42ykIhOmH3XPuALXa5sLf-q2mo0-G4Q/view"
+    },
+    {
+     "t": "levée du corps et autopsie .pdf",
+     "prof": "Pr Dami",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1I8T4MJHGsKYHlaB5fQXGf14ROR-5sKux/view"
+    }
+   ],
+   "Diagnostic médico-légal des blessures": [
+    {
+     "t": "Blessures Nouveau 2026.pdf",
+     "prof": "",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1Lzs1UhICoWf3wd6ujcKgFnrZJZti3Jxq/view"
+    },
+    {
+     "t": "Blessures .pdf",
+     "prof": "Pr Dami",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1W5Q1qdDmwlrJRekDpx8R5lyFifV1yA4_/view"
+    }
+   ],
+   "Les asphyxies mécaniques": [
+    {
+     "t": "Asphyxies mécaniques .pdf",
+     "prof": "",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1Pb06o6i-ZjFA0pzGaIB5mz7vUW7IG0ND/view"
+    }
+   ],
+   "Les responsabilités médicales": [
+    {
+     "t": "Responsabilité médicale Nouveau.pdf",
+     "prof": "",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1d8Uh5uGIjBkp7SBMbNTceMA2YTfJjmJB/view"
+    },
+    {
+     "t": "Responsabilité médicale .pdf",
+     "prof": "Pr Dami",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1ZM-t2Tq4QlwAJ47eRtjwPJCQH3COS8vu/view"
+    }
+   ],
+   "Les certificats médicaux": [
+    {
+     "t": "Certificats médicaux Nouveau.pdf",
+     "prof": "",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/16aS3f33lFLWaYrKDlFuIuIDhAswnyCj6/view"
+    },
+    {
+     "t": "Certificats médicaux .pdf",
+     "prof": "Pr Dami",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1fjlouSHCwAZq_0KF-Y0KKprrH_FozL0l/view"
+    }
+   ],
+   "Le contrat médical": [
+    {
+     "t": "Contrat médical .pdf",
+     "prof": "",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1y_HphWs1KL-Nd27kxDaCYQAbvKlIDpLs/view"
+    }
+   ],
+   "Le secret médical": [
+    {
+     "t": "SECRET MEDICAL FMPM.pdf",
+     "prof": "",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1vdumWNmv-UJDCotFTtZjkoqzeRM2hnTF/view"
+    }
+   ],
+   "Information et consentement du patient": [
+    {
+     "t": "Information et consentement .pdf",
+     "prof": "Pr Dami",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1LEf58V37gomMHhXsydtsfVvTsw9_86Dw/view"
+    }
+   ],
+   "Abstention fautive": [
+    {
+     "t": "Abstention fautive .pdf",
+     "prof": "Pr Dami",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1GcyjGdQjncAJKg1iWs-gLRbg314LmVBk/view"
+    }
+   ],
+   "Sévices à l'enfant : repérage et conduite à tenir": [
+    {
+     "t": "Sévice .pdf",
+     "prof": "",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1Gc5BXZh_BmMqD6Vx_vFr7_kfnJbi9eL2/view"
+    },
+    {
+     "t": "cours 6 sévice .pdf",
+     "prof": "Pr Dami",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1T9L5cYnaTGOc0XeOpXBalsKKZpzRyzHl/view"
+    }
+   ],
+   "Infanticide": [
+    {
+     "t": "Infanticide .pdf",
+     "prof": "",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1jXvzK8ehQAXt7OqQ0iGsp6Uel22rMJA9/view"
+    }
+   ],
+   "Avortement illégal et thérapeutique": [
+    {
+     "t": "Avortement .pdf",
+     "prof": "",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1aSel-bM3Ta-wBIAT1uDRsYEJ1TD-VeSq/view"
+    }
+   ],
+   "Prélèvement et transplantation d'organes": [
+    {
+     "t": "Don et transplantation d'organes  copie.pdf",
+     "prof": "",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1ynQ2Zl8e54RIUPjxCRdn99KfL5c_0ugb/view"
+    },
+    {
+     "t": "Don et transplantation .pdf",
+     "prof": "Pr Dami",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1rAR9PAEDUWN4EDQAVog30YxJ0dcqGZ3J/view"
+    }
+   ],
+   "Introduction à l'éthique": [
+    {
+     "t": "Introduction à l’éthique et la déontologie médicales 25.ppt",
+     "prof": "Pr Ait Batahar",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/19Iyc7mzUxd9vxjDw2psz2hRaV3RYMkEj/view"
+    }
+   ],
+   "Principes de l'éthique médicale": [
+    {
+     "t": "Principes De L’Éthique Médicale.pptx",
+     "prof": "Pr Ait Batahar",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1ElLg0WXpDm5_DSWJB9T8qdIveFr6onrD/view"
+    },
+    {
+     "t": "principes raisonnement éthiques.pdf",
+     "prof": "Pr Ait Batahar",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1LbQvr0QZx71pGk_cdTLL8e2yPzP_Z40S/view"
+    }
+   ],
+   "Code de déontologie médicale": [
+    {
+     "t": "code déonto 26.pdf",
+     "prof": "Pr Ait Batahar",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1avEFbqykQBbSUxvVqVxsUcXYIJUMDiRq/view"
+    },
+    {
+     "t": "Codes de Déontologie médicale 25.pptx",
+     "prof": "Pr Ait Batahar",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/16hQYZNr6CJsyFEmmYKuTm7ilDEvA-lvf/view"
+    },
+    {
+     "t": "Introduction à l’éthique et la déontologie médicales 25.ppt",
+     "prof": "Pr Ait Batahar",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/19Iyc7mzUxd9vxjDw2psz2hRaV3RYMkEj/view"
+    }
+   ],
+   "Éthique médicale et don d'organes": [
+    {
+     "t": "Ethique don d'organe 26.pptx",
+     "prof": "Pr Ait Batahar",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1nusxq_WuIGge4LdNs1nfvSKbV3WiWxgm/view"
+    },
+    {
+     "t": "Ethique médicale et transplantation d’organe.pptx",
+     "prof": "Pr Ait Batahar",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1dOzvvdf5GTbSrWXuZ6Q5zeLrLSciVtos/view"
+    },
+    {
+     "t": "Don et transplantation d'organes  copie.pdf",
+     "prof": "",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1ynQ2Zl8e54RIUPjxCRdn99KfL5c_0ugb/view"
+    }
+   ],
+   "Éthique médicale et fin de vie": [
+    {
+     "t": "fin de vie 26.pdf",
+     "prof": "Pr Ait Batahar",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1WarWLvLckakwuTAJUd8QJxonSAuvbBs-/view"
+    }
+   ],
+   "Procréation médicalement assistée, fœtus et embryon": [
+    {
+     "t": "foetus PMA 26.pdf",
+     "prof": "Pr Ait Batahar",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1tKkz7rdbfkO984OpsAD-FQTKSj44O6LE/view"
+    },
+    {
+     "t": "foetus embryon.pptx",
+     "prof": "Pr Ait Batahar",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/122IjUZnCdgWnyyEu2HKdeV8pBiLSBVK9/view"
+    }
+   ],
+   "Principes de l'éthique de la recherche": [
+    {
+     "t": "1 Principes de l_éthique de la recherche.pptx",
+     "prof": "Pr Adermouch",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/15E8EZ8pMzkiBAQhHEQ4e7MVcRRKHb0jY/view"
+    }
+   ],
+   "Conduite responsable de la recherche": [
+    {
+     "t": "2 Conduite responsable de la recherche.pptx",
+     "prof": "Pr Adermouch",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1SHy7JYA5q1XEy3HMdqPt-uARYf0Xh5CN/view"
+    }
+   ],
+   "Recherche internationale : aspects éthiques": [
+    {
+     "t": "4 Recherche intenationale- aspects éthiques.pptx",
+     "prof": "Pr Adermouch",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1EISJYD-voB7y5HKA74JX4TEVO4DGvUNt/view"
+    }
+   ],
+   "Justice et équité": [
+    {
+     "t": "3 Justice et équité.pptx",
+     "prof": "Pr Adermouch",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1SS23NuBztJweY-xp8ovPvW0391cEemBB/view"
+    }
+   ],
+   "Éthique en santé publique": [
+    {
+     "t": "5 Ethique en santé publique.pptx",
+     "prof": "Pr Adermouch",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1fmNfBYyHJWYoqUnNznjab7MPo5yHK2Np/view"
+    }
+   ],
+   "Introduction à la médecine du travail": [
+    {
+     "t": "introduction.pptx",
+     "prof": "Pr Benali",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1Ah9ycpK6pThJBkplg2mzViZTl__TrXZh/view"
+    }
+   ],
+   "Rôles et missions du médecin du travail": [
+    {
+     "t": "role et missions du MT.pdf",
+     "prof": "Pr Majida Lghabi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1NGfTHZmsN8vtBZJaT7PeSKtju9FPFjIj/view"
+    },
+    {
+     "t": "role et missions du MT- cours 5e.pdf",
+     "prof": "Pr Majida Lghabi",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1iGmuK57YdfZl3TC1hKYB0n6M5oKS-Ojg/view"
+    }
+   ],
+   "Accident d'exposition au sang (AES)": [
+    {
+     "t": "AES 2026.pdf",
+     "prof": "Pr Majida Lghabi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1kWM9UUHqUSiUviQE-GoKms28cMQXi4gA/view"
+    },
+    {
+     "t": "AES-5eA-2025.pdf",
+     "prof": "Pr Majida Lghabi",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1s6pYzLoLXzZ7PkSRAMdKbmMRLYxLk0en/view"
+    }
+   ],
+   "Réparation des accidents du travail": [
+    {
+     "t": "RÉPARATION DES ACCIDENTS DU TRAVAIL.pptx",
+     "prof": "Pr Benali",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/10Rqh2Qd_slHiNglOsYWRcLEtxWEJaUXi/view"
+    },
+    {
+     "t": "AT-2025-5eA.pdf",
+     "prof": "Pr Majida Lghabi",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1i5T72Zcdxlkxgf4opl0-exWg7-gPKgXN/view"
+    }
+   ],
+   "Réparation des maladies professionnelles": [
+    {
+     "t": "LA REPARATION DES MALADIES PROFESSIONNELLES.pptx",
+     "prof": "Pr Benali",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1D85OikDo34JfvcpoQ43hzH2gZnpq4tML/view"
+    },
+    {
+     "t": "réparation MP -cours 5 a.pdf",
+     "prof": "Pr Majida Lghabi",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/10YejHfxP3A24VBHoW-iIfPNWQCZRiIth/view"
+    }
+   ],
+   "Les cancers professionnels": [
+    {
+     "t": "LES CANCERS PROFESSIONNELS 21 22.pdf",
+     "prof": "Pr Benali",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1sJYE4RdiE990GU7lP5NMLf5n73QrJfQl/view"
+    }
+   ],
+   "Surdités professionnelles": [
+    {
+     "t": "SURDITES PROF.pdf",
+     "prof": "Pr Benali",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1CW1yy3yYiIDGxhS-ut4r5jOhbhG3dpcX/view"
+    }
+   ],
+   "Asthme professionnel": [
+    {
+     "t": "asthme prof 2026.pdf",
+     "prof": "Pr Majida Lghabi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1z5YFzJA-5vW6v8amWm4kW9sZv339OvJv/view"
+    },
+    {
+     "t": "asthme prof 5e année 2025.pdf",
+     "prof": "Pr Majida Lghabi",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1O8GovirhDOvtiMeSAqTp5mu1z4JlVKAw/view"
+    }
+   ],
+   "Dermatoses professionnelles": [
+    {
+     "t": "Dermatoses professionnelles.pdf",
+     "prof": "Pr Majida Lghabi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1XXvwSCLHxDiPIv8h9t7bfWvU8MpRq35x/view"
+    },
+    {
+     "t": "Dermatoses professionnelles cours 5eA.pdf",
+     "prof": "Pr Majida Lghabi",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1ogkikAmvioumShXE0rYdkwSgSN1gg-t-/view"
+    }
+   ],
+   "Pneumoconioses (silicose pulmonaire)": [
+    {
+     "t": "silicose.pdf",
+     "prof": "Pr Majida Lghabi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1reZ2mMbl6kAq7r7Rg4VR2CTnveNTXDmL/view"
+    },
+    {
+     "t": "silicose cours 5eA 2025.pdf",
+     "prof": "Pr Majida Lghabi",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1w0pSb2OTTLRwTgFXHAxAhmG6bbwkgWN5/view"
+    }
+   ],
+   "Les troubles musculo-squelettiques": [
+    {
+     "t": "TMS.pdf",
+     "prof": "Pr Majida Lghabi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/13ngQTdY6dyyF9p7h6jdOCWL3Cv8j_ePQ/view"
+    },
+    {
+     "t": "TMS-5eA-2025.pdf",
+     "prof": "Pr Majida Lghabi",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/13xFxK6jIms5VIgP1Ia7MR_vMrVPd2nAn/view"
+    }
+   ],
+   "Les risques psychosociaux en milieu de travail": [
+    {
+     "t": "levée du corps et autopsie  copie.pdf",
+     "prof": "",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1h42ykIhOmH3XPuALXa5sLf-q2mo0-G4Q/view"
+    },
+    {
+     "t": "RPS.pdf",
+     "prof": "Pr Majida Lghabi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1D7DoJ5RNi9VmZt_8GEo5gU_JpiRAMVFt/view"
+    },
+    {
+     "t": "levée du corps et autopsie .pdf",
+     "prof": "Pr Dami",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1I8T4MJHGsKYHlaB5fQXGf14ROR-5sKux/view"
+    }
+   ],
+   "Les risques professionnels en milieu de soins": [
+    {
+     "t": "RP en milieu du soins.pdf",
+     "prof": "Pr Majida Lghabi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1v7T6_p0UMpqN9Dmu-giuyY710wYcPNlg/view"
+    },
+    {
+     "t": "RP MS .pdf",
+     "prof": "Pr Benali",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1H2flv4-V6uQEP5YB6onK147rgWMHUF5b/view"
+    }
+   ],
+   "Troubles cardio-vasculaires professionnels": [
+    {
+     "t": "CARDIOPATHIES ET TRAVAIL.pdf",
+     "prof": "Pr Benali",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1nF_suoDGceC1U8wD__0LTUWDPTKwiIH4/view"
+    }
+   ],
+   "Radioprotection en milieu de soins": [
+    {
+     "t": "Radioprotection En milieux de soins.pdf",
+     "prof": "Pr Majida Lghabi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1Gv_HZk_ce4mn1m_fBWYfODXhShM1Y0oS/view"
+    }
+   ]
+  }
+ },
+ "s10-synthese-therapeutique": {
+  "folders": [
+   {
+    "t": "Cours 2025-2026",
+    "href": "https://drive.google.com/drive/folders/1q8siLclu4nwgdHcPAUjP9vBAYwefjmnH"
+   },
+   {
+    "t": "Cours 2024-2025",
+    "href": "https://drive.google.com/drive/folders/1P0xaKeBUBJZBbzRJ6-NoziCb1pYrUxIN"
+   },
+   {
+    "t": "Enregistrements 2025-2026",
+    "href": "https://drive.google.com/drive/folders/1jdRa_inhvqLiNeMdJ_Cb2CdiwIHiqgic",
+    "rec": true
+   },
+   {
+    "t": "Enregistrements 2024-2025",
+    "href": "https://drive.google.com/drive/folders/1fE_JCiWFvYqo1OL9Wy44p2IkJHQ54-_7",
+    "rec": true
+   }
+  ],
+  "cours": {
+   "Vaccination au Maroc": [
+    {
+     "t": "vaccine 2026.ppt",
+     "prof": "Pr Rada",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1XJi8fAAlh4EzZAu9YYrsI0EUiHp_DXrM/view"
+    }
+   ],
+   "Traitements locaux en dermatologie": [
+    {
+     "t": "Traitements locaux en dermatologie Final.pptx",
+     "prof": "Pr Amal",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/107YmGYcAWWVTlqrMQ-DVhBSWTRV0ArEY/view"
+    }
+   ],
+   "Les AINS": [
+    {
+     "t": "Les  complications des AINS.pptx",
+     "prof": "Pr Belkhou",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1RPX7ctWjdbbjLlwI6GEbVCWQdh2pdUpK/view"
+    }
+   ],
+   "Corticothérapie : CAT devant un patient sous corticoïdes au long cours": [
+    {
+     "t": "Conduite à tenir devant un patient sous corticothérapie1 (1) (1).ppt",
+     "prof": "Pr Belkhou",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/11p-_BHL7FiWwP40gNdypAliP609kRBCG/view"
+    },
+    {
+     "t": "Corticothérapie au long court",
+     "prof": "Pr Qacif",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1Z8ssVewEiMLeLOec9UKYoyh0H020iYXg/view"
+    }
+   ],
+   "Traitement de la pathologie thyroïdienne": [
+    {
+     "t": "Synthèse thérapeutique Thyr 2024-2025 pptx.pptx",
+     "prof": "Pr El Jadi",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/15HUseJDn1Lu7sVGv-TxZ9ju-zOR1pKCN/view"
+    }
+   ],
+   "Traitement du diabète (type 1 et 2)": [
+    {
+     "t": "cours synthèse diabéto 5ème année  2026 FMPM.pptx",
+     "prof": "Pr El Mghari",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1j4L3iztfRIoc0MmZOwGZxg-A0ReMNiTn/view"
+    },
+    {
+     "t": "cours de pec de diabete.pptx",
+     "prof": "Pr El Jadi",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1mDFtPi39BCIQ5JbVKIughDnUcMdqKkBR/view"
+    }
+   ],
+   "CAT devant une douleur thoracique aiguë": [
+    {
+     "t": "CAT devant une douleur thoracique aigue. FIN.pptx",
+     "prof": "Pr Bouzerda",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1LMvSJfI6aoj_w3SdgF6bT79SfJTDl258/view"
+    }
+   ],
+   "SCA : prise en charge thérapeutique": [
+    {
+     "t": "sca cours.FIN.pptx",
+     "prof": "Pr Bouzerda",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1_Ti1dLbaXjF3GkmMKLwco2UyZG71KKAn/view"
+    }
+   ],
+   "Prise en charge de l'HTA": [
+    {
+     "t": "HTA  FMPM.pptx",
+     "prof": "Pr Bouzerda",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1O2mfvMskXw_KvWdeKGKwHovbbbwRs55F/view"
+    }
+   ],
+   "Traitement de l'IRABC": [
+    {
+     "t": "IRABC synthèse 26 pdf.pdf",
+     "prof": "Pr Ait Batahar",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/15aV2gSEd6rIYT-9O9qh5ljMdUA6zmac9/view"
+    },
+    {
+     "t": "Infections respiratoires 25.pptx",
+     "prof": "Pr Ait Batahar",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1ku1cf7Pyu07OUefeQAmc_7IQi2IA6obx/view"
+    }
+   ],
+   "Traitement de l'asthme": [
+    {
+     "t": "traitement asthme 2026.pdf",
+     "prof": "Pr Ait Batahar",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1R0pvw06owmejWl247b7abtjQbeb0FMaT/view"
+    },
+    {
+     "t": "Traitement de l’asthme 1.pptx",
+     "prof": "Pr Ait Batahar",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1UECGWZ80NjL-4GRepmCNkkddg84mHpxP/view"
+    }
+   ],
+   "Traitement antibacillaire (tuberculose)": [
+    {
+     "t": "ttt TB synthèse 26.pdf",
+     "prof": "Pr Ait Batahar",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1fz0eNz-GcXAlKlklTV3xJtitVKem-uvF/view"
+    },
+    {
+     "t": "Traitement de la tuberculose 2025.pptx",
+     "prof": "Pr Ait Batahar",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/18tNraAdjweK5E7iaOi1cdoQJYrwKEXeZ/view"
+    }
+   ],
+   "Traitement de la maladie ulcéreuse gastro-duodénale": [
+    {
+     "t": "1.TTT de UGD.pdf",
+     "prof": "Pr Kerati",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/14fAUrKpgn-RQQtRgG4axqQnhXu8AwIpZ/view"
+    },
+    {
+     "t": "traitement des maladies ulcéreuses  cours  5éme année PR KRATI.pptx",
+     "prof": "Pr Krati",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1AFntOJACNgAKoiMTYDTkyaMl0sZmswsn/view"
+    },
+    {
+     "t": "Antiulcéreux.pptx",
+     "prof": "Pr Krati",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1gMPXhmGGgSTdFjXnD217gokGDYkkjj6A/view"
+    }
+   ],
+   "Traitement du RGO": [
+    {
+     "t": "TRAITEMENT DU RGO ( 20 ).ppt",
+     "prof": "Pr Krati",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/10vIBgICQSt_OmUkN_vSiuTHqN9j0t3Zm/view"
+    },
+    {
+     "t": "2.TTT de RGO.pdf",
+     "prof": "Pr Kerati",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/16e-TLilTtMPf-4bYErxsm4BVg1IJU4vo/view"
+    }
+   ],
+   "Traitement de l'otite moyenne aiguë (OMA)": [
+    {
+     "t": "Copie de 1 Traitement des OMA.pdf",
+     "prof": "Pr Raji",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1lEsiHh_ugCRo9szAXTurFmDJyCUrIF4z/view"
+    }
+   ],
+   "Traitement des angines aiguës": [
+    {
+     "t": "Copie de 3 Traitement des angines.pdf",
+     "prof": "Pr Raji",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1Do7PWUmowHs5cpbuIXSlhG6477H7qpvL/view"
+    }
+   ],
+   "Traitement de la sinusite aiguë": [
+    {
+     "t": "Copie de 2 Traitement des sinusites aigues.pdf",
+     "prof": "Pr Raji",
+     "y": "2024-2025",
+     "href": "https://drive.google.com/file/d/1FOqrdBBY6ARA7lA4Eip3S2E7BBXkry7c/view"
+    }
+   ],
+   "Les antidépresseurs": [
+    {
+     "t": "les antidepresseurs 11 mars 26 .pptx",
+     "prof": "Pr Manoudi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1vhaRoMrUcXK0Do3L8DNNUiE4COMBaqSi/view"
+    }
+   ],
+   "La prescription d'antibiotiques": [
+    {
+     "t": "Prescription d’antibiotiques.pdf",
+     "prof": "Pr Tassi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1cmJjD8VAgsZF4u8iPn_IOtcmFsxMMe82/view"
+    }
+   ],
+   "Échec de l'antibiothérapie": [
+    {
+     "t": "Echec de l’antibiothérapie.pdf",
+     "prof": "Pr Tassi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1FjxhwtwFq4D1jJ9FGqf6Eje_9O51TgRv/view"
+    }
+   ],
+   "Antiépileptiques": [
+    {
+     "t": "Copie de 2 Traitement de l'épilepsie.pdf",
+     "prof": "Pr Louhab",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1T-NzjDV1AInRvHaMm8V2dJ1WsGo5x-Tz/view"
+    }
+   ],
+   "Traitement de la migraine": [
+    {
+     "t": "Copie de 1 Traitement de la migraine.pdf",
+     "prof": "Pr Louhab",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1GsEoa7tafSBlZh2L-ssRawyjS7sT0GE0/view"
+    }
+   ],
+   "Synthèse thérapeutique en ophtalmologie": [
+    {
+     "t": "synthèse thérapeutique.pptx",
+     "prof": "Pr Belghmaidi",
+     "y": "2025-2026",
+     "href": "https://drive.google.com/file/d/1S0ZzVepAa4IlaoYGKcJ9ZgEA8hka7wdz/view"
+    }
+   ]
+  }
  }
 }
