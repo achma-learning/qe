@@ -345,7 +345,7 @@ C] ERPK 4 1 comprimé deux fois par jour : matin et soir
 D] ERPK 4 3 comprimés par jour en une prise le matin
 E] EIPK3 4 comprimés par jour en une prise le matin
 
-Correction officielle - Rattrapage 2026 Q27 = [pending]
+Correction probable - Rattrapage 2026 Q27 = A,D
 
 # Rattrapage 2026 Q28 - IRABC
 
