@@ -1,6 +1,260 @@
 {
  "module": "Médecine légale - Éthique - Médecine du travail",
  "q": {
+  "Normal 2026#1": {
+   "c": [
+    "Principes de l'éthique de la recherche"
+   ]
+  },
+  "Normal 2026#2": {
+   "c": [
+    "Principes de l'éthique de la recherche"
+   ]
+  },
+  "Normal 2026#3": {
+   "c": [
+    "Principes de l'éthique de la recherche"
+   ]
+  },
+  "Normal 2026#4": {
+   "c": [
+    "Principes de l'éthique de la recherche"
+   ]
+  },
+  "Normal 2026#5": {
+   "c": [
+    "Principes de l'éthique de la recherche"
+   ]
+  },
+  "Normal 2026#6": {
+   "c": [
+    "Éthique en santé publique"
+   ]
+  },
+  "Normal 2026#7": {
+   "c": [
+    "Éthique en santé publique"
+   ]
+  },
+  "Normal 2026#8": {
+   "c": [
+    "Justice et équité"
+   ]
+  },
+  "Normal 2026#9": {
+   "c": [
+    "Éthique en santé publique"
+   ]
+  },
+  "Normal 2026#10": {
+   "c": [
+    "Recherche internationale : aspects éthiques"
+   ]
+  },
+  "Normal 2026#11": {
+   "c": [
+    "Information et consentement du patient"
+   ]
+  },
+  "Normal 2026#12": {
+   "c": [
+    "Le secret médical"
+   ]
+  },
+  "Normal 2026#13": {
+   "c": [
+    "Éthique médicale et fin de vie"
+   ]
+  },
+  "Normal 2026#14": {
+   "c": [
+    "Éthique médicale et fin de vie"
+   ]
+  },
+  "Normal 2026#15": {
+   "c": [
+    "Code de déontologie médicale"
+   ]
+  },
+  "Normal 2026#16": {
+   "c": [
+    "Code de déontologie médicale"
+   ]
+  },
+  "Normal 2026#17": {
+   "c": [
+    "Procréation médicalement assistée, fœtus et embryon"
+   ]
+  },
+  "Normal 2026#18": {
+   "c": [
+    "Procréation médicalement assistée, fœtus et embryon"
+   ]
+  },
+  "Normal 2026#19": {
+   "c": [
+    "Éthique médicale et fin de vie"
+   ]
+  },
+  "Normal 2026#20": {
+   "c": [
+    "Éthique médicale et don d'organes"
+   ]
+  },
+  "Normal 2026#21": {
+   "c": [
+    "Introduction à la médecine légale"
+   ]
+  },
+  "Normal 2026#22": {
+   "c": [
+    "Introduction à la médecine légale"
+   ]
+  },
+  "Normal 2026#23": {
+   "c": [
+    "Introduction à la médecine légale"
+   ]
+  },
+  "Normal 2026#24": {
+   "c": [
+    "Mort : phénomènes cadavériques et datation de la mort"
+   ]
+  },
+  "Normal 2026#25": {
+   "c": [
+    "Formes médico-légales de la mort et certification du décès"
+   ]
+  },
+  "Normal 2026#26": {
+   "c": [
+    "Formes médico-légales de la mort et certification du décès"
+   ]
+  },
+  "Normal 2026#27": {
+   "c": [
+    "Les asphyxies mécaniques"
+   ]
+  },
+  "Normal 2026#28": {
+   "c": [
+    "Les responsabilités médicales"
+   ]
+  },
+  "Normal 2026#29": {
+   "c": [
+    "Information et consentement du patient"
+   ]
+  },
+  "Normal 2026#30": {
+   "c": [
+    "Diagnostic médico-légal des blessures"
+   ]
+  },
+  "Normal 2026#31": {
+   "c": [
+    "Sévices à l'enfant : repérage et conduite à tenir"
+   ]
+  },
+  "Normal 2026#32": {
+   "c": [
+    "Sévices à l'enfant : repérage et conduite à tenir"
+   ]
+  },
+  "Normal 2026#33": {
+   "c": [
+    "Diagnostic médico-légal des blessures"
+   ]
+  },
+  "Normal 2026#34": {
+   "c": [
+    "Le contrat médical",
+    "Les responsabilités médicales"
+   ],
+   "flags": [
+    "multi_topic"
+   ]
+  },
+  "Normal 2026#35": {
+   "c": [
+    "Diagnostic médico-légal des blessures"
+   ]
+  },
+  "Normal 2026#36": {
+   "c": [
+    "Les risques professionnels en milieu de soins"
+   ]
+  },
+  "Normal 2026#37": {
+   "c": [
+    "Les risques professionnels en milieu de soins"
+   ]
+  },
+  "Normal 2026#38": {
+   "c": [
+    "Les risques professionnels en milieu de soins"
+   ]
+  },
+  "Normal 2026#39": {
+   "c": [
+    "Les risques professionnels en milieu de soins"
+   ]
+  },
+  "Normal 2026#40": {
+   "c": [
+    "Les risques professionnels en milieu de soins"
+   ]
+  },
+  "Normal 2026#41": {
+   "c": [
+    "Les risques professionnels en milieu de soins"
+   ]
+  },
+  "Normal 2026#42": {
+   "c": [
+    "Les risques psychosociaux en milieu de travail"
+   ]
+  },
+  "Normal 2026#43": {
+   "c": [
+    "Les risques psychosociaux en milieu de travail"
+   ]
+  },
+  "Normal 2026#44": {
+   "c": [
+    "Accident d'exposition au sang (AES)"
+   ]
+  },
+  "Normal 2026#45": {
+   "c": [
+    "Accident d'exposition au sang (AES)"
+   ]
+  },
+  "Normal 2026#46": {
+   "c": [
+    "Réparation des accidents du travail"
+   ]
+  },
+  "Normal 2026#47": {
+   "c": [
+    "Réparation des maladies professionnelles"
+   ]
+  },
+  "Normal 2026#48": {
+   "c": [
+    "Surdités professionnelles"
+   ]
+  },
+  "Normal 2026#49": {
+   "c": [
+    "Les cancers professionnels"
+   ]
+  },
+  "Normal 2026#50": {
+   "c": [
+    "Surdités professionnelles"
+   ]
+  },
   "Rattrapage 2025#1": {
    "c": [
     "Introduction à l'éthique"

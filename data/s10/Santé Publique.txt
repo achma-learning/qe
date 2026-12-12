@@ -1,7 +1,8 @@
 Santé Publique
 
-total number of question = 550, between Normal 2025 to Mai 2017
+total number of question = 600, between Normal 2026 to Mai 2017
 
+Normal 2026 = 50/50 Questions
 Normal 2025 = 50/50 Questions
 juin 2024 = 50/50 Questions
 Novembre 2024 = 50/50 Questions
@@ -13,6 +14,606 @@ Mai 2019 = 50/50 Questions
 Juin 2019 = 50/50 Questions
 Mai 2018 = 50/50 Questions
 Mai 2017 = 50/50 Questions
+
+---
+
+// Normal 2026 (Correction officielle) : https://drive.google.com/file/d/16vYGPPqIAKWnggB3CbPlWoOUaYbjGg1K/view
+
+# Normal 2026 Q1 - Intervention de santé
+
+1. Une intervention en santé publique fait référence à:
+
+A] La mise en place d’une campagne de dépistage
+B] La surveillance des échanges socioéconomiques
+C] La sensibilisation de la population aux risques de santé
+D] Le traitement des maladies rares et mortelles
+E] La recherche active des pathogènes chez un malade
+
+Correction officielle - Normal 2026 Q1 = A,C
+
+# Normal 2026 Q2 - Prévention et promotion de santé
+
+2. Un dépistage est organisé si :
+
+A] La maladie est rare
+B] Le test est disponible
+C] Le diagnostic est simple
+D] L'histoire naturelle est connue
+E] La prise en charge est compliquée
+
+Correction officielle - Normal 2026 Q2 = B,D
+
+# Normal 2026 Q3 - Intervention de santé
+
+3. Dans la phase d'analyse de la situation, quelles actions sont pertinentes ?
+
+A] Identifier les déterminants du problème de santé
+B] Mettre en œuvre immédiatement une campagne de communication
+C] Analyser les données épidémiologiques disponibles
+D] Définir les indicateurs d'évaluation finale
+E] Identifier les populations à risque
+
+Correction officielle - Normal 2026 Q3 = A,C,E
+
+# Normal 2026 Q4 - Intervention de santé
+
+4. Concernant les objectifs d’une intervention en santé publique :
+
+A] Ils doivent être vagues pour permettre une flexibilité
+B] Ils doivent être adaptés aux ressources disponibles
+C] Ils doivent être indépendants du contexte
+D] Ils doivent être spécifiques et mesurables
+E] Ils doivent être temporellement définis
+
+Correction officielle - Normal 2026 Q4 = B,D,E
+
+# Normal 2026 Q5 - Intervention de santé
+
+5. Concernant l'évaluation d’une intervention en santé publique :
+
+A] Elle permet de mesurer l'atteinte des objectifs
+B] Elle doit être planifiée dès la conception de l'intervention
+C] Elle concerne uniquement les résultats finaux
+D] Elle inclut des indicateurs de processus
+E] Elle n’est utile que pour les projets de recherche
+
+Correction officielle - Normal 2026 Q5 = A,B,D
+
+# Normal 2026 Q6 - Prévention et promotion de santé
+
+6. Parmi les propositions suivantes, lesquelles ne correspondent pas aux objectifs de la prévention primaire ?
+
+A] Réduire l'incidence d'une maladie dans la population
+B] Détecter précocement une maladie asymptomatique
+C] Agir sur les facteurs de risque avant l'apparition de la maladie
+D] Limiter les complications d’une maladie installée
+E] Promouvoir des comportements défavorables à la santé
+
+Correction officielle - Normal 2026 Q6 = B,D,E
+
+# Normal 2026 Q7 - Prévention et promotion de santé
+
+7. Quels sont les objectifs de la prévention tertiaire ?
+
+A] Eviter les traitements inutiles
+B] Réduire l'incidence des maladies
+C] Limiter les complications et les séquelles
+D] Détecter les maladies à un stade précoce
+E] Protéger contre les procédures invasives
+
+Correction officielle - Normal 2026 Q7 = A,C
+
+# Normal 2026 Q8 - Prévention et promotion de santé
+
+8. Etude de cas 1: À Marrakech, une faculté de médecine observe une augmentation du stress, de la sédentarité et des troubles du sommeil chez les étudiants. Une enquête interne montre que : • 65% des étudiants déclarent un stress élevé • 40% pratiquent moins de 1 activité physique par semaine • 55% ont un sommeil insuffisant L'administration souhaite mettre en place une intervention de promotion de la santé visant à améliorer le bien-être des étudiants sur une période de 12 mois en partenariat avec des acteurs du secteurs du sport et des sciences humaines. Quelles actions relèvent d’une approche de promotion de la santé ?
+
+A] Prescrire des anxiolytiques aux étudiants stressés
+B] Mettre en place un dépistage systématique des troubles psychiatriques
+C] Orienter vers le système de soins les étudiants malades
+D] Organiser des ateliers de gestion du stress
+E] Aménager des espaces de détente sur le campus
+
+Correction officielle - Normal 2026 Q8 = D,E
+
+# Normal 2026 Q9 - Prévention et promotion de santé
+
+9. Parmi les éléments suivants, quels sont des déterminants modifiables ciblés par l'intervention ?
+
+A] Le comportement
+B] L'âge des étudiants
+C] L'activité physique
+D] Le sexe des étudiants
+E] L'organisation du temps universitaire
+
+Correction officielle - Normal 2026 Q9 = A,C
+
+# Normal 2026 Q10 - Prévention et promotion de santé
+
+10. Quelles stratégies sont cohérentes avec une approche de promotion de la santé ?
+
+A] Approche éducative individuelle uniquement
+B] Combinaison d'actions éducatives et environnementales
+C] Implication des étudiants dans la conception des actions
+D] Intervention limitée aux étudiants en difficulté
+E] Approche centrée uniquement sur les soins
+
+Correction officielle - Normal 2026 Q10 = B,C
+
+# Normal 2026 Q11 - Prévention et promotion de santé
+
+11. Quels principes sont respectés dans cette intervention ?
+
+A] Participation communautaire
+B] Approche centrée uniquement sur la maladie
+C] Renforcement des compétences individuelles
+D] Intervention curative prioritaire
+E] Action intersectorielle
+
+Correction officielle - Normal 2026 Q11 = A,C,E
+
+# Normal 2026 Q12 - Sécurité de soins
+
+12. Etude de cas 2 Dans un service, une patiente de 68 ans est hospitalisée pour une infection respiratoire. Elle est diabétique et hypertendue. Lors de son hospitalisation, une dose d'insuline rapide est administrée au lieu d’une insuline lente, entraînant une hypoglycémie sévère. L'analyse de l'incident met en évidence : • Une prescription manuscrite peu lisible • Une surcharge de travail dans le service • L'absence de protocole standardisé Cet incident peut être classé comme :
+
+A] Un événement indésirable associé aux soins
+B] Une complication inévitable de la maladie
+C] Une erreur médicamenteuse
+D] Un événement sans conséquence
+E] Un aléa thérapeutique
+
+Correction officielle - Normal 2026 Q12 = A,C
+
+# Normal 2026 Q13 - Sécurité de soins
+
+13. Quelles propositions sont exactes concernant les facteurs latents et patents selon le modèle de Reason ?
+
+A] Les facteurs patents correspondent aux erreurs actives commises
+B] Les facteurs latents sont liés à des défaillances organisationnelles
+C] Les facteurs patents sont toujours indépendants du système de soins
+D] Les facteurs latents sont immédiatement visibles lors de l'incident
+E] Les facteurs latents n’ont pas d'impact sur la survenue des erreurs
+
+Correction officielle - Normal 2026 Q13 = A,B
+
+# Normal 2026 Q14 - Sécurité de soins
+
+14. Quels éléments identifiés sont des facteurs contributifs à cet incident ?
+
+A] Prescription manuscrite illisible
+B] Âge et pathologie de la patiente
+C] Surcharge de travail
+D] Diagnostic de l'infection respiratoire
+E] Compétences de raisonnement
+
+Correction officielle - Normal 2026 Q14 = A,C
+
+# Normal 2026 Q15 - Sécurité de soins
+
+15. Concernant la culture de sécurité des soins :
+
+A] Elle repose sur une approche non punitive des erreurs
+B] Elle vise à sanctionner les professionnels fautifs
+C] Elle repose uniquement sur les pratiques professionnelles
+D] Elle encourage l’analyse rétrospective des incidents
+E] Elle exclut les patients du processus
+
+Correction officielle - Normal 2026 Q15 = A,D
+
+# Normal 2026 Q16 - Maladie et santé
+
+16. La notion de santé comme « capacité d'adaptation » correspond au modèle :
+
+A] Médical
+B] Écologique
+C] Biomédical
+D] Holistique
+E] Bio-psycho-social
+
+Correction officielle - Normal 2026 Q16 = B
+
+# Normal 2026 Q17 - Maladie et santé
+
+17. La déficience peut correspondre à :
+
+A] Une restriction des activités habituelles de l'individu
+B] Une anomalie de la structure anatomique
+C] Une diminution de la possibilité de réaliser une activité
+D] Un désavantage qui limite l’accomplissement d’un rôle social
+E] Une perturbation dans la fonction organique
+
+Correction officielle - Normal 2026 Q17 = B,E
+
+# Normal 2026 Q18 - Concept de base en santé publique
+
+18. Pendant le courant de l’hygiène publique, la santé publique avait pour objectif(s) de :
+
+A] Contrôler les maladies non transmissibles
+B] Protéger les groupes vulnérables
+C] Mettre en avant les déterminants sociaux de la santé
+D] Protéger la population contre les maladies infectieuses
+E] Promouvoir la santé de la population
+
+Correction officielle - Normal 2026 Q18 = D
+
+# Normal 2026 Q19 - Concept de base en santé publique
+
+19. La santé publique est caractérisée par :
+
+A] Le rôle majeur de la prévention
+B] L'action ciblant la population
+C] La responsabilité collective face à la santé
+D] Le rôle majeur de la médecine curative
+E] L'action sur les déterminants de la santé
+
+Correction officielle - Normal 2026 Q19 = A,B,C,E
+
+# Normal 2026 Q20 - Concept de base en santé publique
+
+20. Le programme national d’immunisation est préconisé par le ministère de la santé. Dans quelle fonction de santé publique peut-on classer cette intervention ?
+
+A] Législation et réglementation
+B] Prévention, surveillance et contrôle des maladies
+C] Protection de l’environnement
+D] Santé au travail
+E] Surveillance de l’état de santé
+
+Correction officielle - Normal 2026 Q20 = B
+
+# Normal 2026 Q21 - Déterminant de santé publique
+
+21. En tant que déterminant de la santé, le niveau de revenu est un déterminant :
+
+A] Économique
+B] Social
+C] Psychologique
+D] Collectif
+E] Comportemental
+
+Correction officielle - Normal 2026 Q21 = A,B (Rectifiée)
+
+# Normal 2026 Q22 - Concept de base en santé publique
+
+22. Dans le cadre des fonctions essentielles de santé publique, les fonctions « support » incluent ?
+
+A] La protection de la santé
+B] La promotion de la santé
+C] La recherche
+D] La surveillance
+E] La gouvernance
+
+Correction officielle - Normal 2026 Q22 = C,E
+
+# Normal 2026 Q23 - SANTE environmental
+
+23. Étude de cas 3 : Une population vivant à proximité d'une grande route très fréquentée présente une fréquence plus élevée de symptômes respiratoires. Les enquêteurs retrouvent une exposition prolongée aux particules fines et aux gaz d'échappement. À propos de cette situation, quelles propositions sont exactes ?
+
+A] Il s'agit d’une exposition environnementale.
+B] Les particules fines sont des agents physiques.
+C] Les gaz d'échappement sont des polluants chimiques.
+D] L'inhalation est une voie d'exposition possible.
+E] Cette situation exclut tout risque sanitaire.
+
+Correction officielle - Normal 2026 Q23 = A,C,D
+
+# Normal 2026 Q24 - SANTE environmental
+
+24. Dans cette situation, le vecteur le plus probable est ?
+
+A] L'eau
+B] L'air
+C] Le sol
+D] Les aliments
+E] L'humidité
+
+Correction officielle - Normal 2026 Q24 = B
+
+# Normal 2026 Q25 - SANTE environmental
+
+25. Concernant la relation exposition-effet, quelles propositions sont exactes ?
+
+A] La dose interne correspond à la quantité d'agent au niveau de l'organisme.
+B] La réponse biologique est forcément une maladie clinique.
+C] La relation dose-réponse peut être décrite graphiquement.
+D] Une faible dose ne peut jamais produire d'effet.
+E] Le risque dépend aussi de la durée d'exposition.
+
+Correction officielle - Normal 2026 Q25 = A,C,E
+
+# Normal 2026 Q26 - SANTE environmental
+
+26. Parmi les effets de santé possibles, quelles propositions sont exactes ?
+
+A] Un effet aigu peut survenir rapidement après l'exposition.
+B] Un effet chronique apparaît toujours dans les heures qui suivent.
+C] Un effet transitoire est irréversible.
+D] Les effets infra-cliniques sont toujours symptomatiques.
+E] L'âge et la susceptibilité modulent l'effet sur la santé.
+
+Correction officielle - Normal 2026 Q26 = A,E
+
+# Normal 2026 Q27 - SANTE environmental
+
+27. Étude de cas 4 : Dans une ville industrielle, des travailleurs utilisent un solvant volatil dans un atelier mal ventilé. Plusieurs cas d'irritation oculaire et de céphalées sont signalés. Quelles propositions sont exactes ?
+
+A] Le solvant volatil est un agent chimique.
+B] La ventilation peut réduire l'exposition.
+C] Le contact cutané est la seule voie d'exposition possible.
+D] L'inhalation est une voie d'entrée pertinente.
+E] Le problème relève uniquement de la médecine curative.
+
+Correction officielle - Normal 2026 Q27 = A,B,D
+
+# Normal 2026 Q28 - SANTE environmental
+
+28. Concernant la gestion du risque environnemental, quelles propositions sont exactes ?
+
+A] Elle se base sur l'évaluation du risque.
+B] Elle exclut les interventions techniques.
+C] Elle vise uniquement à diagnostiquer les malades.
+D] Elle peut inclure des mesures réglementaires.
+E] Elle prend en compte les dimensions sociales, économiques et politiques.
+
+Correction officielle - Normal 2026 Q28 = A,D,E
+
+# Normal 2026 Q29 - SANTE environmental
+
+29. Quelles mesures relèvent d’une stratégie de réduction du risque dans ce cas?
+
+A] Contrôle des processus industriels.
+B] Réduction des émissions.
+C] Formation des travailleurs.
+D] Augmentation volontaire de l'exposition pour tester la toxicité.
+E] Communication sur le risque.
+
+Correction officielle - Normal 2026 Q29 = A,B,C,E
+
+# Normal 2026 Q30 - Études descriptives
+
+30. Concernant l’épidémiologie descriptive, quelles propositions sont justes ?
+
+A] Elle décrit la fréquence des problèmes de santé.
+B] Elle permet de calculer des mesures d'association
+C] Elle permet de prouver la causalité.
+D] Elle est utile pour générer des hypothèses.
+E] Elle exclut l’utilisation des mesures de fréquence.
+
+Correction officielle - Normal 2026 Q30 = Annulée
+
+# Normal 2026 Q31 - Mesure des fréquences en SANTÉ publique
+
+31. L'incidence correspond à :
+
+A] Une mesure du risque de survenue d’une maladie.
+B] Une proportion de nouveaux cas parmi les sujets à risque.
+C] Une mesure qui nécessite un suivi dans le temps.
+D] Une mesure identique à la prévalence.
+E] Une mesure utile dans les études cas-témoins.
+
+Correction officielle - Normal 2026 Q31 = A,C
+
+# Normal 2026 Q32 - Études descriptives
+
+32. À propos de l'échantillonnage probabiliste, quelles propositions sont justes ?
+
+A] Chaque sujet de la population source a une probabilité d'être sélectionné.
+B] Le tirage aléatoire simple en fait partie.
+C] L'échantillon de volontaires en fait partie.
+D] Il favorise une meilleure représentativité que les méthodes de convenance.
+E] Il permet de contrôler toutes les sources de biais.
+
+Correction officielle - Normal 2026 Q32 = A,B,D
+
+# Normal 2026 Q33 - Études cas témoins
+
+33. Les études étiologiques incluent:
+
+A] Etude de cohorte
+B] Essai clinique randomisé
+C] Etude cas-témoins
+D] Etude transversale
+E] Série de cas
+
+Correction officielle - Normal 2026 Q33 = A,C
+
+# Normal 2026 Q34 - Études cas témoins
+
+34. L'étude cas-témoins permet de calculer:
+
+A] l'incidence
+B] L'odds-ratio
+C] La prévalence
+D] Le risque relatif
+E] Le taux de mortalité
+
+Correction officielle - Normal 2026 Q34 = B
+
+# Normal 2026 Q35 - Étude cohorte
+
+35. Méthodologie de l'étude de cohortes exposés- non exposés : Il s’agit d’une étude :
+
+A] Descriptive
+B] Interventionnelle
+C] Étiologique
+
+Correction officielle - Normal 2026 Q35 = C
+
+# Normal 2026 Q36 - Étude cohorte
+
+36. En ce qui concerne la séquence temporelle, il s’agit d’une étude :
+
+A] Prospective
+B] Rétrospective
+C] Transversale
+
+Correction officielle - Normal 2026 Q36 = A
+
+# Normal 2026 Q37 - Étude cohorte
+
+37. Elle permet de:
+
+A] Décrire des syndromes nouveaux
+B] Établir la fréquence d’une maladie
+C] Tester des hypothèses
+D] Evaluer l'efficacité d’une intervention
+E] Toutes les réponses sont fausses
+
+Correction officielle - Normal 2026 Q37 = C
+
+# Normal 2026 Q38 - Étude cohorte
+
+38. Elle est réalisée en recrutant:
+
+A] Un groupe de sujets à risque
+B] Deux groupes de sujets exposés et non exposés
+C] Deux groupes de malades et de non malades
+D] Deux groupes de sujets malades
+E] Deux groupes randomisés
+
+Correction officielle - Normal 2026 Q38 = B
+
+# Normal 2026 Q39 - Étude cohorte
+
+39. Elle à comme limite(s) :
+
+A] Elle est sujette aux biais de sélection
+B] Nécessite un long suivi
+C] Peu utile pour l'étude des maladies rares
+D] Très coûteuses
+E] Nécessite un grand nombre de sujets au début
+
+Correction officielle - Normal 2026 Q39 = B,C,D,E
+
+# Normal 2026 Q40 - Études descriptives
+
+40. Étude de cas 5 - Dépistage de l'hypertension artérielle Dans un centre de santé, un groupe d'étudiants de médecine évalue une campagne de dépistage de l'hypertension artérielle. Ils incluent 300 adultes vus pendant une semaine, mesurent la pression artérielle une seule fois, puis décrivent la proportion de personnes ayant une pression artérielle élevée. Ils recueillent aussi l'âge, le sexe, l'indice de masse corporelle et les antécédents familiaux. L'objectif principal de cette enquête est surtout de :
+
+A] Mesurer une prévalence.
+B] Mesurer une incidence.
+C] Etablir une association.
+D] Tester l'efficacité d’un traitement.
+E] Mettre en évidence une relation causale.
+
+Correction officielle - Normal 2026 Q40 = A
+
+# Normal 2026 Q41 - Études descriptives
+
+41. Si les investigateurs veulent explorer le lien entre surcharge pondérale et hypertension dans les données recueillies, quelles propositions sont justes ?
+
+A] Une analyse d'association est possible.
+B] L'analyse se fera chez le groupe ayant une pression artérielle élevée.
+C] L'étude devient automatiquement un essai randomisé.
+D] Un facteur de confusion peut exister.
+E] Le recueil simultané de l'exposition et de l'événement limite l’inférence causale.
+
+Correction officielle - Normal 2026 Q41 = A,D,E
+
+# Normal 2026 Q42 - Études descriptives
+
+42. Parmi les variables suivantes, lesquelles peuvent être considérées comme variables explicatives potentielles dans cette enquête ?
+
+A] l'âge.
+B] Le sexe.
+C] L'indice de masse corporelle.
+D] Les antécédents familiaux.
+E] La pression artérielle élevée.
+
+Correction officielle - Normal 2026 Q42 = A,B,C,D
+
+# Normal 2026 Q43 - Études descriptives
+
+43. Si 45 participants sur 300 présentent une pression artérielle élevée au dépistage, quelles propositions sont justes ?
+
+A] La prévalence observée est de 15 %.
+B] L'incidence observée est de 0,15.
+C] Il s'agit de 45 nouveaux cas incidents suivis dans le temps.
+D] Le résultat décrit une proportion observée dans l'échantillon étudié.
+E] Ce résultat peut être exprimé en Pourcentage ou en proportion.
+
+Correction officielle - Normal 2026 Q43 = A,D,E
+
+# Normal 2026 Q44 - Étude cohorte
+
+44. Étude de cas 6 - Activité physique et diabète Un échantillon de 2 000 adultes sains est constitué en 2020. Les participants sont classés en deux groupes selon la pratique régulière ou non d’une activité physique. Ils sont suivis pendant 5 ans pour enregistrer les nouveaux cas de diabète. À propos de cette étude, quelles propositions sont justes ?
+
+A] Il s’agit d'une étude de cohorte.
+B] Elle permet d'établir une relation temporelle entre exposition et maladie.
+C] Elle permet de calculer L'incidence.
+D] Elle permet de calculer le risque relatif.
+E] Elle constitue les groupes sur la base de la maladie présente au départ.
+
+Correction officielle - Normal 2026 Q44 = A,B,C,D
+
+# Normal 2026 Q45 - Étude cohorte
+
+45. De quel type d'étude s'agit-il ?
+
+A] Etude de cohorte
+B] Essai clinique randomisé
+C] Etude cas-témoins
+D] Etude transversale
+E] Série de cas
+
+Correction officielle - Normal 2026 Q45 = A
+
+# Normal 2026 Q46 - Étude cohorte
+
+46. Il s’agit d’une étude :
+
+A] Descriptive
+B] Etiologique
+C] Prospective
+D] Rétrospective
+E] Transversale
+
+Correction officielle - Normal 2026 Q46 = B,C
+
+# Normal 2026 Q47 - Étude cohorte
+
+47. Quelle(s) mesure(s) peut-on calculer dans une telle cohorte ?
+
+A] L'incidence.
+B] Le risque relatif.
+C] La proportion.
+D] La prévalence.
+E] Le taux de mortalité.
+
+Correction officielle - Normal 2026 Q47 = A,B (Rectifiée)
+
+# Normal 2026 Q48 - Étude cohorte
+
+48. Parmi les propositions suivantes, lesquelles sont justes ?
+
+A] Les participants doivent être indemnes de la maladie étudiée au départ si l’on veut mesurer l'incidence de nouveaux cas.
+B] L'exposition est mesurée avant la survenue de l'événement dans une cohorte prospective.
+C] La cohorte est utilisée pour calculer la prévalence de la maladie.
+D] Une cohorte peut étudier plusieurs événements chez les personnes ayant la même exposition.
+E] Une cohorte ne permet pas d'étudier des expositions rares.
+
+Correction officielle - Normal 2026 Q48 = A,B,D
+
+# Normal 2026 Q49 - Étude cohorte
+
+49. Si la mesure d’association entre le diabète et l’activité physique est de 0,6, quelles propositions sont justes ?
+
+A] L'activité physique pourrait avoir un effet protecteur.
+B] L'exposition augmente le risque de diabète.
+C] La valeur observée est compatible avec une diminution du risque.
+D] L'interprétation finale dépend aussi de l'intervalle de confiance.
+E] Une valeur de 0,6 signifie une absence d'association.
+
+Correction officielle - Normal 2026 Q49 = A,C,D
+
+# Normal 2026 Q50 - Étude cohorte
+
+50. L'intervalle de confiance de cette association est de [0,3-1.2]. Comment peut-on interpréter cette mesure d’association ?
+
+A] L'activité physique augmente le risque de survenue du diabète
+B] L'activité physique n’est pas associée à la survenue du diabète
+C] L'activité physique est associée à un plus faible risque de survenue de diabète
+D] L'activité physique favorise la survenue de diabète
+E] L'activité physique est une cause de survenue du diabète
+
+Correction officielle - Normal 2026 Q50 = B
 
 ---
 
