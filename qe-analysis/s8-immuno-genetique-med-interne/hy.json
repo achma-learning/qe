@@ -1,0 +1,1085 @@
+{
+ "slug": "s8-immuno-genetique-med-interne",
+ "pdf": "Immuno_Genetique_Medecine-Interne_QE_by_claude.ai.pdf",
+ "lessons": [
+  {
+   "r": 1,
+   "title": "PATHOLOGIE CHROMOSOMIQUE",
+   "meta": "Génétique • ~7.50 Q/examen (n°1 — 15,3 % de l'examen)",
+   "src": "Cours Génétique AIO (412 p.) · nomenclature ISCN",
+   "blocks": [
+    {
+     "h": "Trisomie 21 (Down) — 47,XX/XY,+21 — clinique",
+     "facts": [
+      "Épicanthus + fentes palpébrales obliques (yeux bridés), excès de peau à la nuque, pli palmaire transverse unique, écart exagéré 1er–2e orteils (sandal- gap), hypotonie.",
+      "Risque augmenté par l'ÂGE MATERNEL avancé (non-disjonction méiotique).",
+      "T21 libre et homogène (~95 %) → conseil génétique : récurrence faible (~1 %), caryotype parental NON indiqué."
+     ],
+     "traps": [
+      "⚠ FAUX : la fente labio-palatine n'est PAS un signe de T21 → c'est Patau (T13) ou Edwards (T18).",
+      "⚠ FAUX : l'âge PATERNEL avancé → maladies autosomiques DOMINANTES de novo, pas la T21."
+     ],
+     "vu": "Vu : N25 Q40, Sep24/Nov24 Q42, NG17 Q24/Q26"
+    },
+    {
+     "h": "Trisomie 18 (Edwards) et Trisomie 13 (Patau)",
+     "facts": [
+      "Edwards 47,+18 : hypotrophie/RCIU, oreilles bas implantées (« faunesques »), chevauchement des doigts, pieds en piolet (rocker-bottom), dysmorphie cranio- faciale.",
+      "Patau 47,+13 : fente labio-palatine bilatérale, microphtalmie, hexa/polydactylie, holoprosencéphalie."
+     ],
+     "traps": [
+      "⚠ Piolet + chevauchement des doigts = Edwards ; fente + microphtalmie + hexadactylie = Patau. Ne pas inverser."
+     ],
+     "vu": "Vu : Mai24 Q42, N25 Q46, Sep24/Nov24 Q41"
+    },
+    {
+     "h": "Syndromes par délétion — formule chromosomique à connaître",
+     "facts": [
+      "Cri-du-chat = del(5)(p15) → 46,XY,del(5)(p15) : cri aigu de chat, microcéphalie, retard.",
+      "Wolf-Hirschhorn = del(4)(p16) → 46,XX,del(4)(p16) : dysmorphie « en casque de guerrier grec ».",
+      "Syndrome 1p36 = del(1)(p36)."
+     ],
+     "traps": [
+      "⚠ Piège récurrent : del(4)(p16) = Wolf-Hirschhorn ; del(5)(p15) = Cri-du- chat. C'est le chiffre du bras court p qui les sépare."
+     ],
+     "vu": "Vu : N25 Q44, Mai24 Q44, Sep24/Nov24 Q43, NG17 Q28-29"
+    },
+    {
+     "h": "Turner (45,X) vs Klinefelter (47,XXY)",
+     "facts": [
+      "Turner 45,X (variantes : mos 45,X/46,XX ; anneau r(X) ; isochromosome i(Xq)) — fille : retard statural, impubérisme/dysgénésie gonadique, cou palmé, coarctation de l'aorte, lymphœdème.",
+      "Klinefelter 47,XXY (ou mosaïque) — garçon : grande taille, atrophie testiculaire, stérilité (azoospermie), hypogonadisme, gynécomastie ; risque de CANCER DU SEIN ×20–50.",
+      "Turner : conseil génétique RASSURANT (récurrence faible) si 45,X, mosaïque, anneau ou isochromosome X."
+     ],
+     "traps": [
+      "⚠ Turner = X manquant (monosomie) ; Klinefelter = X surnuméraire. Le cancer du sein masculin oriente vers Klinefelter.",
+      "⚠ Conseil NON rassurant si Turner secondaire à un remaniement parental."
+     ],
+     "vu": "Vu : N25 Q40/Q48, Mai24 Q45/Q46, Mai23 Q49, NG17 Q32/Q34"
+    },
+    {
+     "h": "Syndrome de l'X fragile (Martin-Bell)",
+     "facts": [
+      "Triade : dysmorphie faciale (visage long, grandes oreilles) + macro-orchidie À LA PUBERTÉ + retard mental (1re cause héréditaire de déficience intellectuelle).",
+      "Anomalie moléculaire : EXPANSION du triplet CGG du gène FMR1 (mutation instable).",
+      "Caryotype standard normal → 2e intention = méthyl-PCR / étude de FMR1 (le caryotype ne voit pas l'expansion)."
+     ],
+     "traps": [
+      "⚠ FAUX : macro-orchidie « congénitale » → elle apparaît À LA PUBERTÉ.",
+      "⚠ FAUX : duplication ou mutation faux-sens de FMR1 → c'est une EXPANSION de triplet CGG."
+     ],
+     "vu": "Vu : N25 Q41/Q42, NG17 Q31/Q37"
+    },
+    {
+     "h": "Anomalies de STRUCTURE vs de NOMBRE — définitions",
+     "facts": [
+      "Sur UN SEUL chromosome : délétion (terminale/interstitielle), duplication, inversion (péri/paracentrique), isochromosome, anneau.",
+      "Sur DEUX chromosomes : translocation réciproque et translocation robertsonienne.",
+      "Robertsonienne → uniquement chromosomes ACROCENTRIQUES : 13, 14, 15, 21, 22 (groupes D et G).",
+      "Aneuploïdie = nombre anormal non multiple de n (47,+18 ; 45,X). Polyploïdie = 69 (triploïde) / 92 (tétraploïde)."
+     ],
+     "traps": [
+      "⚠ Clé officielle discutable (N25 Q47) : une translocation réciproque implique DEUX chromosomes — ne pas la classer « sur un seul chromosome ». Retenir la règle académique ci-dessus.",
+      "⚠ FAUX : 69,XXX et 92,XXYY ne sont PAS des aneuploïdies (= polyploïdies)."
+     ],
+     "vu": "Vu : N25 Q47, Sep24/Nov24 Q46, Sep24/Nov24 Q48"
+    },
+    {
+     "h": "Quand demander le caryotype des PARENTS (enfant malade)",
+     "facts": [
+      "Devant un remaniement de STRUCTURE : der(14;21)+21, der(21;21)+21, del(4)(p16), t(15;21)… → recherche d'un parent porteur équilibré.",
+      "der(21;21) homologue chez un parent → 100 % de gamètes déséquilibrés (aucun enfant sain possible)."
+     ],
+     "traps": [
+      "⚠ FAUX : trisomie libre 47,+21 / 47,+13 de novo ou 47,XXY ne nécessitent PAS le caryotype parental."
+     ],
+     "vu": "Vu : N25 Q43, Mai24 Q47, Mai23 Q48, NG17 Q20"
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "title": "MODES DE TRANSMISSION DES MALADIES HÉRÉDITAIRES",
+   "meta": "Génétique • ~5.19 Q/examen (n°2 — 10,6 % de l'examen)",
+   "src": "Cours Génétique AIO (412 p.)",
+   "blocks": [
+    {
+     "h": "Risque de récurrence — règles mendéliennes (le cœur du sujet)",
+     "facts": [
+      "AR, 2 parents hétérozygotes → 1/4 (25 %) à CHAQUE grossesse (indépendant du nombre d'enfants déjà atteints).",
+      "Deux sujets ATTEINTS d'une AR (homozygotes) → 100 % d'enfants atteints (ex : drépanocytose × drépanocytose).",
+      "AD, 1 parent atteint hétérozygote × sain → 1/2 (50 %) (ex : achondroplasie).",
+      "Récessive LIÉE À L'X : mère conductrice → 1/2 des garçons atteints ; père atteint → TOUTES les filles conductrices, TOUS les garçons sains."
+     ],
+     "traps": [
+      "⚠ Les grossesses sont indépendantes : 2-3 enfants déjà atteints d'une AR ne changent pas le 1/4.",
+      "⚠ X récessive : pas de transmission père→fils (l'homme atteint transmet son X à ses filles)."
+     ],
+     "vu": "Vu : N25 Q36, Mai24 Q40/Q41, R22 Q42, récurrent"
+    },
+    {
+     "h": "Hardy-Weinberg — fréquence des hétérozygotes à partir de l'incidence",
+     "facts": [
+      "Incidence (homozygotes atteints) = q² → q = √incidence ; fréquence hétérozygotes = 2pq ≈ 2q.",
+      "Mucoviscidose 1/2500 → q = 1/50 → hétérozygotes ≈ 1/25.",
+      "Maladie AR 1/1 000 000 → q = 1/1000 → hétérozygotes ≈ 1/500.",
+      "Conditions : population large, pas de migration, pas de mutation, panmixie (unions au hasard), pas de sélection."
+     ],
+     "traps": [
+      "⚠ FAUX : « effectif limité » ou « présence de sélection » → ce sont les conditions qui INVALIDENT Hardy-Weinberg."
+     ],
+     "vu": "Vu : N25 Q39, N21 Q37, Mai23 Q40, N25 Q45"
+    },
+    {
+     "h": "Consanguinité et coefficient de parenté",
+     "facts": [
+      "La consanguinité augmente le risque de maladies AUTOSOMIQUES RÉCESSIVES.",
+      "Coefficient de parenté entre 2 cousins germains = 1/8.",
+      "Hétérozygote connu × cousin(e) germain(e), maladie AR : risque = 1 × 1/8 × 1/4 = 1/32."
+     ],
+     "traps": [
+      "⚠ FAUX : la consanguinité n'augmente PAS le risque d'AD (clé erronée à ce sujet dans une session ; retenir AR)."
+     ],
+     "vu": "Vu : Mai24 Q50, N25 Q38, N22 Q41, N21 Q38"
+    },
+    {
+     "h": "Hérédité mitochondriale",
+     "facts": [
+      "Transmission EXCLUSIVEMENT maternelle (mitochondries apportées par l'ovocyte).",
+      "Hétéroplasmie = mélange d'ADNmt muté et sain ; la gravité dépend de la PROPORTION mutée (effet de seuil).",
+      "Tous les enfants d'une mère atteinte peuvent être touchés ; un PÈRE atteint ne transmet PAS."
+     ],
+     "traps": [
+      "⚠ FAUX : transmission père→fils → impossible.",
+      "⚠ Le « mélange muté + sain » = HÉTÉROplasmie (pas homoplasmie)."
+     ],
+     "vu": "Vu : N21 Q42, Sep24 Q50, NG17 Q41"
+    },
+    {
+     "h": "Hémophilie (X récessive) et conductrices obligatoires",
+     "facts": [
+      "Conductrice OBLIGATOIRE = femme ayant un frère atteint ET un fils atteint ; ou toute fille d'un homme hémophile.",
+      "Hémophilie A/B = récessives liées à l'X (atteignent surtout les garçons)."
+     ],
+     "traps": [
+      "⚠ FAUX : « toutes les tantes maternelles » ou « toutes les sœurs » d'un hémophile ne sont PAS obligatoirement conductrices (seulement à risque)."
+     ],
+     "vu": "Vu : Mai23 Q47, R22 Q42, Sep24/Nov24 Q39"
+    },
+    {
+     "h": "Hétérozygote composite, hémizygote, hétérogénéité",
+     "facts": [
+      "Hétérozygote composite = 2 allèles mutés DIFFÉRENTS sur les 2 loci homologues (même gène).",
+      "État hémizygote = gènes portés par l'X chez le sexe MASCULIN (un seul allèle).",
+      "Hétérogénéité ALLÉLIQUE = mutations différentes d'un MÊME gène (intralocus) ; hétérogénéité de LOCUS = gènes différents (interlocus)."
+     ],
+     "traps": [
+      "⚠ Hétérozygote composite ≠ 2 mutations sur le même allèle ; les 2 allèles mutés sont différents mais sur le même locus."
+     ],
+     "vu": "Vu : NG17 Q4/Q5, N19 Q40"
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "title": "LES HYPERSENSIBILITÉS",
+   "meta": "Immunopathologie • ~4.38 Q/examen (n°3 — 8,9 % de l'examen)",
+   "src": "Cours Immunopathologie AIO (383 p.) · classification de Gell & Coombs",
+   "blocks": [
+    {
+     "h": "Les 4 types de Gell & Coombs (à savoir classer +++)",
+     "facts": [
+      "Type I (immédiate, IgE) : asthme, rhinite, urticaire, choc anaphylactique, dermatite atopique. Sensibilisation = production d'IgE spécifiques fixées sur mastocytes/basophiles.",
+      "Type II (cytotoxique, IgG/IgM anti-membrane) : accident transfusionnel, incompatibilité fœto-maternelle Rhésus (allo-immunisation), cytopénies auto- immunes, Basedow.",
+      "Type III (complexes immuns) : maladie sérique, cryoglobulinémie, néphrite lupique, GN post-infectieuse, alvéolite allergique extrinsèque (maladie des éleveurs d'oiseaux).",
+      "Type IV (retardée, lymphocytes T) : eczéma/dermite de contact, tuberculose (IDR), toxidermies médicamenteuses, rejet de greffe."
+     ],
+     "traps": [
+      "⚠ Incompatibilité Rhésus & accident transfusionnel = type II (pas III) ; maladie sérique & cryoglobulinémie = type III (pas II)."
+     ],
+     "vu": "Vu : N25 Q24/Q25/Q26, Mai24 Q22, Déc24 Q22, R19 Q28/Q30"
+    },
+    {
+     "h": "Type I — phases, cytokines et exploration",
+     "facts": [
+      "Phase de sensibilisation (1er contact, asymptomatique) → phase effectrice (réintroduction, dégranulation, manifestations en 15–30 min).",
+      "Cytokines PRO-allergiques (Th2) : IL-4, IL-5, IL-9, IL-13. Cytokine ANTI- allergique : IFN-γ (Th1).",
+      "Exploration d'une allergie IgE-dépendante : clinique + prick-tests (tests cutanés) + IgE SPÉCIFIQUES (± test d'activation des basophiles). Les IgE spécifiques confirment une sensibilisation à un allergène suspecté."
+     ],
+     "traps": [
+      "⚠ Les IgE TOTALES seules ne suffisent pas au diagnostic d'allergie (élevées aussi dans parasitoses, atopie, hyper-IgE)."
+     ],
+     "vu": "Vu : N25 Q22/Q23, Sep24/Nov24 Q20/Q21, Déc24 Q20/Q21"
+    },
+    {
+     "h": "Choc anaphylactique vs anaphylactoïde",
+     "facts": [
+      "Anaphylactique : IgE-dépendant, activation SPÉCIFIQUE mastocyte/basophile, ↑ tryptasémie, urgence → adrénaline immédiate.",
+      "Anaphylactoïde : NON IgE-dépendant, induit par les anaphylatoxines (C3a, C5a) ou histamino-libération directe ; mime cliniquement l'anaphylaxie ; urgence.",
+      "Désensibilisation/immunothérapie allergénique : réservée au type I IgE-médié."
+     ],
+     "traps": [
+      "⚠ FAUX : l'anaphylactoïde nécessite une désensibilisation → non (il n'est pas IgE-dépendant)."
+     ],
+     "vu": "Vu : Mai24 Q21, Mai23 Q21, N22 Q20, R19 Q27"
+    },
+    {
+     "h": "Type IV : toxidermies médicamenteuses et tuberculose",
+     "facts": [
+      "Médiée par les lymphocytes T ; lésions à 48–72 h (pas 30 min) ; phase de sensibilisation asymptomatique.",
+      "Toxidermies : DRESS (éosinophilie, Th2), AGEP (LTh17 + PNN), Stevens-Johnson / Lyell-NET (LT CD8 cytotoxiques).",
+      "Test IGRA (QuantiFERON) : libération in vitro d'IFN-γ par les LT mémoires après stimulation par des Ag spécifiques de M. tuberculosis ; dépiste la tuberculose LATENTE ; systématique avant biothérapie anti-TNFα."
+     ],
+     "traps": [
+      "⚠ Avantage clé de l'IGRA : NON faussement positivé par le BCG (contrairement à l'IDR).",
+      "⚠ L'IGRA peut être positif dans une mycobactériose non tuberculeuse ; il ne distingue pas latente/active."
+     ],
+     "vu": "Vu : N25 Q27, Mai24 Q23/Q24, Déc24 Q23/Q24, R19 Q31"
+    },
+    {
+     "h": "Cryoglobulinémie (type III)",
+     "facts": [
+      "Ig qui précipitent au froid et se resolubilisent à 37 °C ; prélèvement à 37 °C strict.",
+      "Associée/révélatrice : hépatite virale C (+++), hémopathies malignes, maladies auto-immunes.",
+      "Exploration d'une maladie à complexes immuns : dosage du complément (C3/C4 abaissés), recherche de cryoglobulines, complexes immuns circulants."
+     ],
+     "traps": [
+      "⚠ Le test de Coombs (direct/indirect) explore le type II, pas le type III."
+     ],
+     "vu": "Vu : Mai23 Q23, Sep24/Nov24/Déc24 Q22, R19 Q29"
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "title": "AUTO-IMMUNITÉ ET MALADIE AUTO-IMMUNE",
+   "meta": "Immunopathologie • ~2.56 Q/examen (n°4 — 5,2 % de l'examen)",
+   "src": "Cours Immunopathologie AIO (383 p.)",
+   "blocks": [
+    {
+     "h": "Tolérance immunitaire — centrale vs périphérique",
+     "facts": [
+      "Tolérance CENTRALE (thymus pour T, moelle pour B) : délétion clonale des clones auto-réactifs de forte affinité ; pour les B, receptor editing (BCR editing).",
+      "Tolérance PÉRIPHÉRIQUE : anergie (inhibition du 2e signal, ex. CTLA-4), ignorance immunologique (Ag des sites privilégiés — œil, testicule), suppression par Treg, apoptose (AICD/Fas).",
+      "CTLA-4 inhibe CD28 → anergie ; ophtalmie sympathique = rupture de l'ignorance immunologique."
+     ],
+     "traps": [
+      "⚠ Le receptor editing est un mécanisme CENTRAL (B), pas périphérique.",
+      "⚠ L'anergie est RÉVERSIBLE et n'est pas une immunosuppression au sens des Treg."
+     ],
+     "vu": "Vu : N25 Q28, Mai23 Q26, N22 Q26, R22 Q24, N20 Q18"
+    },
+    {
+     "h": "Auto-anticorps ↔ maladie (carte à mémoriser +++)",
+     "facts": [
+      "Anti-récepteur de la TSH (stimulant) → Basedow (TSH basse, T3/T4 hautes). Anti-récepteur de l'acétylcholine → myasthénie. Anti-membrane basale glomérulaire → Goodpasture.",
+      "Anti-ADN natif (double brin) IgG → LES (corrèle à l'atteinte rénale) ; anti-Sm → LES (spécifique). AAN → dépistage de toutes les connectivites.",
+      "Anti-Scl70 (anti-topo-isomérase I) → sclérodermie diffuse ; anti-centromère → forme limitée/CREST. Anti-Jo1 → myosites (antisynthétases). ANCA → vascularites."
+     ],
+     "traps": [
+      "⚠ Clé officielle erronée (Mai24 Q27) : c'est l'anti-Sm (et l'anti-ADNn) qui est spécifique du LES — l'anti-CCP est le marqueur de la POLYARTHRITE RHUMATOÏDE, pas du lupus."
+     ],
+     "vu": "Vu : Mai24 Q25/Q26/Q27, Sep24/Nov24/Déc24 Q24-Q28, N21 Q26, R21 Q26"
+    },
+    {
+     "h": "Maladies AI spécifiques d'organe vs systémiques ; techniques",
+     "facts": [
+      "Spécifiques d'organe : pemphigus, diabète de type 1, hépatite auto-immune, thyroïdite auto-immune, myasthénie, Goodpasture.",
+      "Systémiques (non spécifiques d'organe) : lupus, sclérodermie, Sjögren, polyarthrite rhumatoïde.",
+      "Technique de RÉFÉRENCE pour les AAN = immunofluorescence indirecte (IFI sur cellules HEp-2) ; puis identification des spécificités (anti-ENA, anti-ADNn).",
+      "Maladie cœliaque (1re intention) : anti-transglutaminase IgA + dosage pondéral des IgA (éliminer un déficit en IgA) ; confirmation par anti-endomysium IgA."
+     ],
+     "traps": [
+      "⚠ Le LES n'est PAS spécifique d'organe (maladie systémique).",
+      "⚠ Anti-CCP, anti-TPO, anti-tTG, facteur rhumatoïde = dosés par ELISA, pas par IFI."
+     ],
+     "vu": "Vu : R22 Q25, R21 Q27, N20 Q20, Mai23 Q27, N22 Q27"
+    },
+    {
+     "h": "Mécanismes des cytopénies auto-immunes et facteurs favorisants",
+     "facts": [
+      "Cytopénies auto-immunes (AHAI, PTI) : cytotoxicité dépendante des anticorps (ADCC) + cytotoxicité dépendante du complément (CDC).",
+      "Facteurs favorisant l'auto-immunité : génétiques (HLA), hormonaux (femme ++, œstrogènes), environnementaux (infections, médicaments, UV), immunologiques."
+     ],
+     "traps": [
+      "⚠ Une cytopénie auto-immune n'est PAS due à des anticorps anti-récepteurs ni à des dépôts de complexes immuns (mécanisme = ADCC + CDC)."
+     ],
+     "vu": "Vu : R19 Q19, N19 Q18, N19 Q19"
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "title": "IMMUNO-INTERVENTION (VACCINS, AC MONOCLONAUX, IMMUNOSUPPRESSEURS)",
+   "meta": "Immunopathologie • ~2.56 Q/examen (n°5 — 5,2 % de l'examen)",
+   "src": "Cours Immunopathologie AIO (383 p.)",
+   "blocks": [
+    {
+     "h": "Anticorps monoclonaux — nomenclature par le suffixe",
+     "facts": [
+      "-momab = murin ; -ximab = CHIMÉRIQUE (Infliximab, Rituximab, Cetuximab) ; - zumab = humanisé (Tocilizumab, Natalizumab, Alemtuzumab) ; -umab = humain (Adalimumab, Nivolumab, Certolizumab).",
+      "Anti-tumoraux : Rituximab (anti-CD20), Cetuximab (anti-EGFR), Trastuzumab (anti-HER2), Bevacizumab (anti-VEGF).",
+      "Immunomodulateurs (maladies inflammatoires) : anti-TNFα (Adalimumab, Infliximab, Certolizumab), Natalizumab, Tocilizumab.",
+      "Produits par la technique de l'HYBRIDOME."
+     ],
+     "traps": [
+      "⚠ Infliximab = chimérique (-ximab) ; Adalimumab/Nivolumab = humains (-umab). Le suffixe donne l'origine."
+     ],
+     "vu": "Vu : N25 Q31, Mai24 Q34, Sep24/Nov24/Déc24 Q34, N21 Q33"
+    },
+    {
+     "h": "Types de vaccins",
+     "facts": [
+      "Vivants atténués : BCG, ROR, fièvre jaune, varicelle — CONTRE-INDIQUÉS chez l'immunodéprimé et la femme enceinte.",
+      "Polysaccharidiques NON conjugués : thymo-INDÉPENDANTS, IgM, sans mémoire, INEFFICACES avant 2 ans.",
+      "Polysaccharidiques CONJUGUÉS (à une protéine) : deviennent thymo-DÉPENDANTS → font intervenir les LT → mémoire B et T, anticorps de différentes classes → EFFICACES chez le nourrisson contre les germes encapsulés (pneumocoque, Hib, méningocoque).",
+      "Vaccin HPV : pseudo-particules virales (VLP) → anticorps neutralisants → prévient le cancer du col."
+     ],
+     "traps": [
+      "⚠ Cancers évitables par vaccination : carcinome hépatocellulaire (VHB) et cancer du col (HPV).",
+      "⚠ Patient immunodéprimé/maladie chronique → vacciner précocement (grippe, pneumocoque) avec des vaccins INACTIVÉS, pas vivants."
+     ],
+     "vu": "Vu : N25 Q30, Mai24 Q31/Q32, R22 Q30/Q32, N20 Q32"
+    },
+    {
+     "h": "Adjuvants et immunosuppresseurs — classes",
+     "facts": [
+      "Adjuvants : améliorent l'immunogénicité, retardent l'élimination de l'Ag, activent les CPA ; souvent dans les vaccins inactivés (pas nécessaires aux vivants).",
+      "Anti-calcineurines : Ciclosporine, Tacrolimus. Anti-métabolites : Azathioprine, Mycophénolate mofétil, Méthotrexate. Anti-mitotique (alkylant) : Cyclophosphamide (Endoxan). Anti-mTOR : Sirolimus, Évérolimus. Déplétant : sérum anti-lymphocytaire (thymoglobuline)."
+     ],
+     "traps": [
+      "⚠ Méthotrexate = anti-métabolite ; Endoxan = anti-mitotique/alkylant ; Ciclosporine/Tacrolimus = anti-calcineurines. Ne pas mélanger les classes.",
+      "⚠ Les immunoglobulines polyvalentes ne sont PAS des immunosuppresseurs."
+     ],
+     "vu": "Vu : Mai24 Q33, Déc24 Q33, N22 Q33, R21 Q33, N21 Q31/Q32"
+    },
+    {
+     "h": "Immunoglobulines polyvalentes, CAR-T et BCG-thérapie",
+     "facts": [
+      "Ig polyvalentes : issues de pools de plasma (PAS hybridome), majoritairement IgG ; visées substitutive (déficits humoraux), immunomodulatrice/anti- inflammatoire (PTI, Kawasaki), anti-idiotypique.",
+      "CAR-T : réinjection de lymphocytes T AUTOLOGUES génétiquement modifiés (récepteur chimérique anti-Ag tumoral).",
+      "BCG-thérapie : immunothérapie du cancer urothélial vésical non invasif (instillation intravésicale)."
+     ],
+     "traps": [
+      "⚠ Les Ig polyvalentes ne sont ni anti-tumorales ni produites par hybridome.",
+      "⚠ CAR-T ≠ vaccin antitumoral ni anti-checkpoint : c'est un transfert de LT modifiés."
+     ],
+     "vu": "Vu : Mai24 Q30, N22 Q31/Q32, R22 Q33, N20 Q33"
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "title": "LUPUS ÉRYTHÉMATEUX SYSTÉMIQUE (LES)",
+   "meta": "Médecine interne • ~2.44 Q/examen (n°6 — 5,0 % de l'examen)",
+   "src": "Cours Maladies de système AIO (496 p.) · critères ACR/EULAR 2019 · classes ISN/RPS",
+   "blocks": [
+    {
+     "h": "Terrain, mécanisme et manifestations",
+     "facts": [
+      "Femme jeune en âge de procréer ; facteurs déclenchants : œstroprogestatifs, grossesse, UV.",
+      "Mécanisme : dépôt de COMPLEXES IMMUNS (hypersensibilité de type III) + auto- anticorps.",
+      "Atteintes : polyarthrite inflammatoire non érosive (peut mimer une PR au début), rash malaire/photosensibilité, sérites (PÉRICARDITE = atteinte cardiaque la plus fréquente, souvent bénigne, révélatrice possible), cytopénies auto-immunes (anémie hémolytique, leuco/lymphopénie, thrombopénie), néphropathie."
+     ],
+     "traps": [
+      "⚠ La péricardite est rarement compliquée de tamponnade et n'est PAS corticorésistante.",
+      "⚠ Endocardite de Libman-Sacks (verruqueuse aseptique) à connaître."
+     ],
+     "vu": "Vu : N25 Q1, N22 Q1-Q5, R21 Q1-Q6, N20 Q1-Q6"
+    },
+    {
+     "h": "Biologie et immunologie (très discriminant)",
+     "facts": [
+      "Dissociation VS–CRP : VS élevée mais CRP normale/basse (sauf sérite ou infection) — très caractéristique.",
+      "AAN (dépistage par IFI, quasi constants) ; anti-ADN natif IgG (spécifique, corrèle à l'activité et à l'atteinte rénale) ; anti-Sm (très spécifique) ; anti-nucléosome ; hypocomplémentémie C3/C4.",
+      "Démarche : IFI (AAN) → spécificités anti-ADNn/anti-Sm/anti-nucléosome → C3/C4 → confrontation clinico-immunologique."
+     ],
+     "traps": [
+      "⚠ Pas d'hyperleucocytose ni de thrombocytose (au contraire : cytopénies).",
+      "⚠ Anti-CCP = polyarthrite rhumatoïde ; anti-Scl70/anti-centromère = sclérodermie ; ANCA = vascularites — pas le lupus."
+     ],
+     "vu": "Vu : Déc24 Q1/Q2, Sep24/Nov24 Q1/Q2, R20 Q20, N19 Q20"
+    },
+    {
+     "h": "Néphropathie lupique et bilan d'extension",
+     "facts": [
+      "Classes ISN/RPS I→VI ; la classe IV (proliférative diffuse) est la plus grave et la plus fréquente.",
+      "Bilan d'extension : échographie cardiaque (sérite), protéinurie des 24 h + sédiment urinaire (atteinte rénale)."
+     ],
+     "traps": [
+      "⚠ La capillaroscopie et l'EFR ne sont pas systématiques dans le LES (capillaroscopie → sclérodermie/Raynaud)."
+     ],
+     "vu": "Vu : N25 Q1, Sep24/Nov24 Q3/Q4, N22 Q5, R21 Q6"
+    },
+    {
+     "h": "Traitement",
+     "facts": [
+      "Hydroxychloroquine (Plaquenil) : traitement de fond quasi systématique chez tout lupique (réduit les poussées, bénéfice de survie).",
+      "Néphropathie proliférative active (classe III/IV) — induction : mycophénolate mofétil OU cyclophosphamide + bolus de méthylprednisolone."
+     ],
+     "traps": [
+      "⚠ Le rituximab/bélimumab sont réservés aux formes sévères ou réfractaires (pas d'emblée en routine)."
+     ],
+     "vu": "Vu : N25 Q2, N20 Q6"
+    }
+   ]
+  },
+  {
+   "r": 7,
+   "title": "PHÉNOMÈNE DE RAYNAUD (ET SCLÉRODERMIE)",
+   "meta": "Médecine interne • ~2.44 Q/examen (n°7 — 5,0 % de l'examen)",
+   "src": "Cours Maladies de système AIO (496 p.)",
+   "blocks": [
+    {
+     "h": "Phénomène de Raynaud : phases et définition",
+     "facts": [
+      "Trouble vasomoteur paroxystique des extrémités déclenché par le froid/l'émotion.",
+      "Triphasique : 1) phase SYNCOPALE (pâleur) — OBLIGATOIRE, vasoconstriction/ischémie digitale ; 2) phase asphyxique (cyanose) — stase capillaire ; 3) phase érythermalgique/hyperhémique (rougeur) — vasodilatation réflexe, brûlure, dure 5–10 min.",
+      "La phase de pâleur (syncopale) est la seule phase constante exigée au diagnostic."
+     ],
+     "traps": [
+      "⚠ Les phases asphyxique et érythermalgique sont INCONSTANTES ; seule la pâleur est obligatoire."
+     ],
+     "vu": "Vu : N25 Q3, Mai23 Q3, N20 Q15"
+    },
+    {
+     "h": "Maladie de Raynaud (primitive) vs Raynaud secondaire",
+     "facts": [
+      "Maladie de Raynaud (primitive) : femme jeune, bilatéral et symétrique, pas de troubles trophiques, bilan étiologique négatif, AAN négatifs, capillaroscopie NORMALE, recul ≥ 2 ans.",
+      "Raynaud SECONDAIRE : unilatéral/asymétrique, troubles trophiques (ulcérations pulpaires, gangrène), AAN+, MÉGACAPILLAIRES à la capillaroscopie.",
+      "Étiologies : sclérodermie (++), lupus, dermatomyosite, Sjögren ; médicaments (bêtabloquants) ; maladie des engins vibrants, défilé thoraco-brachial ; cryoglobulinémie ; hypothyroïdie."
+     ],
+     "traps": [
+      "⚠ La capillaroscopie périunguéale est l'examen clé : mégacapillaires → sclérodermie ; normale → forme primitive."
+     ],
+     "vu": "Vu : N25 Q16, Mai24 Q3/Q4, Mai23 Q4, R22 Q12, N21 Q11"
+    },
+    {
+     "h": "Traitement du phénomène de Raynaud",
+     "facts": [
+      "Mesures : protection du froid, arrêt du tabac, éviction des vasoconstricteurs (bêtabloquants).",
+      "1re intention médicamenteuse : INHIBITEURS CALCIQUES (nifédipine).",
+      "Formes sévères/ulcères : analogues de la prostacycline (iloprost), inhibiteurs de la PDE5."
+     ],
+     "traps": [
+      "⚠ FAUX : bêtabloquants (aggravent) ou corticothérapie en 1re intention."
+     ],
+     "vu": "Vu : N25 Q4, R22 Q8, R20 Q14"
+    },
+    {
+     "h": "Sclérodermie systémique (continuum à partir du Raynaud)",
+     "facts": [
+      "Raynaud + sclérodactylie + ulcérations pulpaires + télangiectasies ; CREST = Calcinose, Raynaud, atteinte Œsophagienne, Sclérodactylie, Télangiectasies.",
+      "1re cause de MORTALITÉ = pneumopathie interstitielle diffuse (fibrose pulmonaire) → traitement : mycophénolate mofétil ou cyclophosphamide.",
+      "HTAP : dépistée par échocardiographie, CONFIRMÉE par cathétérisme cardiaque droit → prostacycline, antagonistes des récepteurs de l'endothéline (bosentan), inhibiteurs PDE5.",
+      "Crise rénale : HTA maligne + IRA (atteinte vasculaire) → les IEC (captopril) améliorent la survie."
+     ],
+     "traps": [
+      "⚠ Anti-Scl70 → fibrose pulmonaire ; anti-ARN-polymérase III → crise rénale ; anti-centromère → forme limitée/HTAP. Ne pas attribuer la crise rénale à l'anti-Scl70.",
+      "⚠ L'HTAP de la sclérodermie ne se traite PAS par inhibiteurs calciques (réservés au Raynaud)."
+     ],
+     "vu": "Vu : N25 Q5/Q6, Mai23 Q14-Q17, N22 Q6/Q7, R20 Q5-Q9"
+    }
+   ]
+  },
+  {
+   "r": 8,
+   "title": "GÉNÉRALITÉS EN GÉNÉTIQUE",
+   "meta": "Génétique • ~2.31 Q/examen (n°8 — 4,7 % de l'examen)",
+   "src": "Cours Génétique AIO (412 p.) Vocabulaire fondamental (questions de cours répétées presque chaque session)",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "Phénotype = manifestation apparente (la maladie observée).",
+      "Génotype = constitution génétique du gamète/zygote/individu.",
+      "Allèle = forme/version différente d'un gène.",
+      "Locus = position d'un gène sur le chromosome ; Gène = unité d'hérédité ; Génome = ensemble du matériel génétique."
+     ],
+     "traps": [
+      "⚠ Ne pas confondre : « manifestation apparente » = phénotype ; « constitution génétique » = génotype ; « forme différente d'un gène » = allèle."
+     ],
+     "vu": "Vu : N25 Q34, Mai24 Q35/Q36, N22 Q34/Q35, récurrent"
+    },
+    {
+     "h": "Facteurs de risque liés à l'âge parental et à la consanguinité",
+     "facts": [
+      "Âge MATERNEL avancé → maladies CHROMOSOMIQUES (trisomies, non-disjonction).",
+      "Âge PATERNEL avancé → maladies autosomiques DOMINANTES (nouvelles mutations).",
+      "Consanguinité → maladies autosomiques RÉCESSIVES."
+     ],
+     "traps": [
+      "⚠ Triade à mémoriser : Mère→chromosomique ; Père→AD ; Consanguinité→AR."
+     ],
+     "vu": "Vu : N25 Q35, R22 Q36, N22 Q36, N21 Q35"
+    },
+    {
+     "h": "Triploïdie et formules de polyploïdie",
+     "facts": [
+      "Triploïdie = 69 chromosomes : 69,XXX / 69,XXY / 69,XYY.",
+      "Tétraploïdie = 92 chromosomes (92,XXYY)."
+     ],
+     "traps": [
+      "⚠ FAUX : 46,XX = normal ; 47,+21 = aneuploïdie (trisomie), pas une triploïdie."
+     ],
+     "vu": "Vu : R22 Q35, NG18 Q2"
+    }
+   ]
+  },
+  {
+   "r": 9,
+   "title": "LES DÉFICITS IMMUNITAIRES",
+   "meta": "Immunopathologie • ~2.12 Q/examen (n°9 — 4,3 % de l'examen)",
+   "src": "Cours Immunopathologie AIO (383 p.)",
+   "blocks": [
+    {
+     "h": "DI humoral primitif vs déficit immunitaire combiné sévère (DICS/SCID)",
+     "facts": [
+      "DI HUMORAL : agammaglobulinémie de Bruton (liée à l'X, BTK), DICV, syndrome hyper-IgM (défaut de coopération B-T, CD40L), déficit sélectif en IgA. Révélé APRÈS 6 mois (protection par les IgG maternelles) ; infections à germes ENCAPSULÉS (ORL/respiratoires récidivantes).",
+      "DICS/SCID : urgence pédiatrique, révélé TÔT (< 6 mois), infections sévères à germes INTRACELLULAIRES/opportunistes, lymphopénie profonde, retard de croissance ; nécessite une GREFFE de CSH précoce.",
+      "Diagnostic : éliminer d'abord un déficit ACQUIS (sérologie VIH) ; puis dosage pondéral des Ig + EPP (adulte) + immunophénotypage lymphocytaire."
+     ],
+     "traps": [
+      "⚠ Devant un nourrisson < 6 mois avec infections sévères + lymphopénie profonde → penser DICS en premier (pas un déficit humoral).",
+      "⚠ Un déficit humoral est rarement révélé avant 6 mois (IgG maternelles)."
+     ],
+     "vu": "Vu : N21 Q19/Q20, R22 Q18, N20 Q21, R19 Q22/Q23"
+    },
+    {
+     "h": "Classification génétique du SCID (par phénotype lymphocytaire)",
+     "facts": [
+      "T-B+NK- : déficit en chaîne γc (IL2RG, lié à l'X — le plus fréquent), déficit en Jak3.",
+      "T-B-NK+ : déficit en RAG1/RAG2, déficit en Artemis (défaut de recombinaison V(D)J).",
+      "T-B-NK- : déficit en ADA (adénosine désaminase), dysgénésie réticulaire."
+     ],
+     "traps": [
+      "⚠ Clé officielle erronée (Mai23 Q18) : le déficit en ADA est T-B-NK- (toutes les lignées touchées), PAS T-B-NK+. Le phénotype T-B-NK+ correspond à RAG/Artemis (confirmé en R19 Q24)."
+     ],
+     "vu": "Vu : Mai23 Q18, N22 Q17, R19 Q24, N19 Q23"
+    },
+    {
+     "h": "Déficits des phagocytes et du complément",
+     "facts": [
+      "Phagocytes : granulomatose septique chronique (NADPH oxydase → burst test/explosion oxydative anormale, infections à germes catalase+ et aspergillus), Chediak-Higashi, Kostmann (neutropénie congénitale), déficit d'adhérence leucocytaire (LAD).",
+      "Complément : déficits terminaux (C5-C9) → infections à Neisseria/méningocoque à répétition ; exploration par CH50, C3, C4."
+     ],
+     "traps": [
+      "⚠ Signes d'alarme à relier : lymphopénie → cellulaire ; hypogammaglobulinémie → humoral ; neutropénie → phagocytes ; méningocoque récidivant → complément."
+     ],
+     "vu": "Vu : N22 Q18, R22 Q19, R20 Q22, R19 Q25"
+    }
+   ]
+  },
+  {
+   "r": 10,
+   "title": "DIAGNOSTIC ANTÉNATAL ET CARYOTYPE",
+   "meta": "Génétique • ~1.88 Q/examen (n°10 — 3,8 % de l'examen)",
+   "src": "Cours Génétique AIO (412 p.)",
+   "blocks": [
+    {
+     "h": "Le caryotype : technique et limites",
+     "facts": [
+      "Obtenu au stade de MÉTAPHASE (ou prométaphase) — chromosomes condensés.",
+      "Met en évidence les anomalies de NOMBRE et de STRUCTURE ; classement par taille, indice centromérique et bandes.",
+      "Sources anténatales : amniocytes (amniocentèse, 15–17 SA) ; trophoblastes/villosités choriales (12–14 SA, risque de fausse couche 1–2 %)."
+     ],
+     "traps": [
+      "⚠ FAUX : caryotype obtenu en télophase/interphase → c'est la MÉTAPHASE.",
+      "⚠ FAUX : le caryotype détecte les mutations géniques (ponctuelles) → NON, seulement nombre et structure."
+     ],
+     "vu": "Vu : Déc24 Q42, R19 Q47, NG18 Q29/Q37"
+    },
+    {
+     "h": "Indications du caryotype CONSTITUTIONNEL",
+     "facts": [
+      "Nouveau-né / enfant : anomalie de la différenciation sexuelle, syndrome dysmorphique, syndrome malformatif, retard mental.",
+      "Adulte : aménorrhée primaire, azoospermie/oligospermie sévère, ménopause précoce, fausses couches à répétition (maladie abortive), parents d'enfant porteur d'une anomalie chromosomique.",
+      "Anténatal : âge maternel > 38 ans, signes d'appel échographiques, remaniement équilibré chez un parent, antécédent d'enfant porteur d'anomalie chromosomique, diagnostic de sexe (maladies liées à l'X)."
+     ],
+     "traps": [
+      "⚠ FAUX : hypogonadisme d'origine HAUTE (central) → ce n'est PAS une indication de caryotype.",
+      "⚠ FAUX : antécédent d'enfant avec maladie AUTOSOMIQUE DOMINANTE → relève du diagnostic moléculaire, pas du caryotype."
+     ],
+     "vu": "Vu : N25 Q49, Mai24 Q43, N21 Q47/Q50, NG18 Q44"
+    },
+    {
+     "h": "Diagnostic anténatal (DPN) : nature et moyens",
+     "facts": [
+      "Acte de médecine PRÉDICTIVE : dépistage in utero d'anomalies géniques/chromosomiques ; doit être PRÉCÉDÉ d'un conseil génétique.",
+      "Permet de rassurer un couple à risque (résultat normal), de planifier l'accouchement/la prise en charge néonatale et de préparer psychologiquement.",
+      "Moyens biologiques (caryotype, biologie moléculaire) OU radiologiques (échographie).",
+      "Diagnostic moléculaire DIRECT : maladies monogéniques, si gène localisé ET identifié et mutation connue dans la famille."
+     ],
+     "traps": [
+      "⚠ FAUX : « acte de médecine préventive » et « traitement in utero pour TOUTES les pathologies » → non.",
+      "⚠ FAUX : moléculaire direct si « gène localisé mais NON identifié » → on passe alors à l'analyse indirecte (liaison)."
+     ],
+     "vu": "Vu : Mai24 Q49, N22 Q48, N21 Q45, NG18 Q43/Q45"
+    }
+   ]
+  },
+  {
+   "r": 11,
+   "title": "VASCULARITES SYSTÉMIQUES ET HORTON",
+   "meta": "Médecine interne • ~1.56 Q/examen (n°11 — 3,2 % de l'examen)",
+   "src": "Cours Maladies de système AIO (496 p.) · classification de Chapel Hill 2012",
+   "blocks": [
+    {
+     "h": "Classification de Chapel Hill 2012 (par calibre des vaisseaux)",
+     "facts": [
+      "Gros vaisseaux : artérite à cellules géantes (Horton), maladie de Takayasu.",
+      "Moyens vaisseaux : périartérite noueuse, Kawasaki.",
+      "Petits vaisseaux ANCA+ : GPA (Wegener), polyangéite microscopique, granulomatose éosinophilique (Churg-Strauss).",
+      "Calibre variable (artères ET veines) : maladie de Behçet."
+     ],
+     "traps": [
+      "⚠ Les vascularites se classent selon le CALIBRE, l'histologie et le caractère primitif/secondaire — pas selon l'organe ni la fièvre."
+     ],
+     "vu": "Vu : N25 Q15, R22 Q13"
+    },
+    {
+     "h": "Artérite à cellules géantes (Horton) — clinique",
+     "facts": [
+      "Sujet ÂGÉ > 50 ans (souvent > 70) ; vascularite des gros vaisseaux (artères crâniennes, aorte).",
+      "Céphalées temporales inhabituelles, hyperesthésie du cuir chevelu, claudication de la mâchoire (très évocatrice), abolition du pouls temporal, pseudo-polyarthrite rhizomélique associée.",
+      "Atteinte oculaire = neuropathie optique ischémique antérieure aiguë → risque de CÉCITÉ (urgence)."
+     ],
+     "traps": [
+      "⚠ L'atteinte oculaire n'est PAS un glaucome ; c'est une NOIAA potentiellement cécitante."
+     ],
+     "vu": "Vu : N25 Q13, Sep24 Q16, R22 Q14, N21 Q17"
+    },
+    {
+     "h": "Horton — histologie, biologie, traitement",
+     "facts": [
+      "Histologie (biopsie d'artère temporale) : infiltrat à cellules géantes/macrophages, atteinte segmentaire et PLURIFOCALE, DESTRUCTION de la limitante élastique interne.",
+      "Biologie : syndrome inflammatoire majeur (VS, CRP), bilan immunologique NÉGATIF (AAN-, ANCA-).",
+      "Traitement : CORTICOTHÉRAPIE en urgence (IV/bolus si atteinte oculaire, sans attendre la biopsie) ; méthotrexate ou tocilizumab en épargne/rechute."
+     ],
+     "traps": [
+      "⚠ Pas de nécrose fibrinoïde dans Horton (ça oriente vers PAN/vascularite à ANCA).",
+      "⚠ FAUX : AINS ou antibiotiques en 1re intention ; le traitement est corticoïde et urgent."
+     ],
+     "vu": "Vu : N25 Q14, R22 Q16/Q17, R21 Q12, N20 Q12/Q13"
+    },
+    {
+     "h": "Maladie de Takayasu (gros vaisseaux du sujet jeune)",
+     "facts": [
+      "Femme jeune < 40 ans ; atteinte de l'aorte, ses branches et les artères pulmonaires ; « maladie des femmes sans pouls ».",
+      "HTA rénovasculaire (sténose d'artère rénale) — facteur de mauvais pronostic ; claudication des membres, asymétrie tensionnelle, AVC, atteinte coronaire.",
+      "Complications : dissection/anévrisme aortique, artériopathie oblitérante des membres."
+     ],
+     "traps": [
+      "⚠ Horton = sujet âgé, cécité ; Takayasu = femme jeune, abolition de pouls/HTA. L'âge est le grand discriminant."
+     ],
+     "vu": "Vu : N21 Q15/Q16, R21 Q11, Mai23 Q7/Q8"
+    }
+   ]
+  },
+  {
+   "r": 12,
+   "title": "GRANULOMATOSE AVEC POLYANGÉITE (WEGENER / GPA)",
+   "meta": "Médecine interne • ~1.56 Q/examen (n°12 — 3,2 % de l'examen)",
+   "src": "Cours Maladies de système AIO (496 p.) · vascularite à ANCA",
+   "blocks": [
+    {
+     "h": "Présentation et triade d'atteinte",
+     "facts": [
+      "Vascularite des PETITS vaisseaux, granulomateuse nécrosante, à ANCA.",
+      "3 sites de prédilection : ORL (rhinorrhée purulente/croûteuse, sinusite, nez en selle), PULMONAIRE (nodules, hémorragie alvéolaire), RÉNAL (glomérulonéphrite).",
+      "Terrain : adulte, fièvre prolongée, purpura vasculaire, arthralgies."
+     ],
+     "traps": [
+      "⚠ Atteinte HÉPATIQUE et « articulaire » ne font PAS partie des 3 sites de prédilection (ORL-poumon-rein)."
+     ],
+     "vu": "Vu : Mai24 Q14/Q15, N22 Q13/Q14, N21 Q7/Q8, R20 Q1-Q3"
+    },
+    {
+     "h": "Marqueur immunologique et atteinte rénale",
+     "facts": [
+      "Marqueur : c-ANCA anti-PR3 (protéinase 3). (MPA et formes rénales → p-ANCA anti-MPO.)",
+      "Atteinte rénale : glomérulonéphrite rapidement progressive (GNRP) extracapillaire à croissants, PAUCI-IMMUNE (peu de dépôts), de mauvais pronostic."
+     ],
+     "traps": [
+      "⚠ L'atteinte rénale n'est PAS tubulo-interstitielle ni purement vasculaire : c'est une GNRP pauci-immune.",
+      "⚠ Ne pas confondre c-ANCA/PR3 (GPA) et p-ANCA/MPO (MPA, EGPA)."
+     ],
+     "vu": "Vu : Mai24 Q16/Q17, N22 Q15/Q16, N21 Q9, R20 Q4"
+    },
+    {
+     "h": "Traitement",
+     "facts": [
+      "Induction : corticothérapie + cyclophosphamide (Endoxan) ou rituximab ; entretien : rituximab/azathioprine."
+     ],
+     "traps": [
+      "⚠ FAUX : colchicine ou antipaludéens de synthèse pour une vascularite à ANCA — ce sont corticoïdes + immunosuppresseur."
+     ],
+     "vu": "Vu : N21 Q10, N19 Q8"
+    }
+   ]
+  },
+  {
+   "r": 13,
+   "title": "IMMUNITÉ ANTI-INFECTIEUSE",
+   "meta": "Immunopathologie • ~1.56 Q/examen (n°13 — 3,2 % de l'examen)",
+   "src": "Cours Immunopathologie AIO (383 p.)",
+   "blocks": [
+    {
+     "h": "Acteurs immunitaires selon le pathogène",
+     "facts": [
+      "Bactéries EXTRA-cellulaires : phagocytes (PNN), anticorps (opsonisation/neutralisation), complément.",
+      "Bactéries INTRA-cellulaires (mycobactéries, Listeria) : Th1 (IFN-γ → active les macrophages) + LT cytotoxiques. Le Th1 est l'acteur principal.",
+      "Virus : IFN α/β (innée) + cellules NK (innée) + LT CD8 cytotoxiques + anticorps neutralisants.",
+      "Parasites/helminthes : IgE, éosinophiles, Th2."
+     ],
+     "traps": [
+      "⚠ Contre les mycobactéries, ce sont les macrophages activés (Th1) et les CTL — pas les anticorps neutralisants ni le complément."
+     ],
+     "vu": "Vu : N25 Q29, Mai23 Q29, N20 Q28, R19 Q32"
+    },
+    {
+     "h": "Échappement viral : Drift vs Shift ; datation d'une infection",
+     "facts": [
+      "Drift (glissement) : mutations PONCTUELLES de l'hémagglutinine/neuraminidase → grippe humaine saisonnière, baisse d'efficacité des anticorps anti-H → échec vaccinal (reformulation annuelle).",
+      "Shift (cassure) : RÉASSORTIMENT (échange de segments) entre 2 souches → nouveaux sous-types → pandémies (grippe aviaire/porcine). Drift et Shift = VIRUS uniquement.",
+      "Datation d'une infection : cinétique IgM/IgG spécifiques + AVIDITÉ des IgG (faible = récente ; forte = ancienne). Sujet immunisé/ancien : IgM- IgG+ de forte avidité."
+     ],
+     "traps": [
+      "⚠ Drift = mutations ponctuelles (H) ; Shift = réassortiment génétique. Ne pas confondre.",
+      "⚠ Les marqueurs d'inflammation et le dosage pondéral ne datent PAS une infection."
+     ],
+     "vu": "Vu : Mai24 Q28/Q29, Mai23 Q30, R22 Q27, N22 Q29, R21 Q29"
+    },
+    {
+     "h": "Super-antigènes et orage cytokinique",
+     "facts": [
+      "Super-antigène : pontage CMH-II/TCR hors site spécifique → activation POLYCLONALE massive des LT → libération d'IL-2, TNF (toxi-infection alimentaire à toxines staph, choc toxique).",
+      "Hyper-inflammation du COVID-19 (SDRA) : largage massif d'IL-1, IL-6, TNFα. Le TNFα est impliqué dans le choc septique et l'hyperinflammation du COVID."
+     ],
+     "traps": [
+      "⚠ Un super-antigène active les LT (polyclonal), pas les LB ; il n'induit pas d'auto-anticorps.",
+      "⚠ Mimétisme moléculaire (RAA post-streptococcique, Guillain-Barré) ≠ super- antigène."
+     ],
+     "vu": "Vu : N22 Q28, R22 Q28, N21 Q28, N20 Q29"
+    }
+   ]
+  },
+  {
+   "r": 14,
+   "title": "MYOPATHIE INFLAMMATOIRE (POLY/DERMATOMYOSITE)",
+   "meta": "Médecine interne • ~1.50 Q/examen (n°14 — 3,1 % de l'examen)",
+   "src": "Cours Maladies de système AIO (496 p.)",
+   "blocks": [
+    {
+     "h": "Atteinte musculaire et bilan diagnostique",
+     "facts": [
+      "Déficit moteur PROXIMAL, bilatéral et symétrique, des 4 membres + axial (se peigner, monter les escaliers, relever la tête) ± troubles de déglutition.",
+      "Bilan : CPK élevées (cytolyse musculaire), EMG = tracé MYOGÈNE, biopsie musculaire (nécrose + régénération + infiltrat inflammatoire), IRM musculaire (guide la biopsie)."
+     ],
+     "traps": [
+      "⚠ L'EMG montre un tracé myogène, PAS neurogène.",
+      "⚠ Atteinte distale et asymétrique → évoquer une myosite à inclusions (sujet âgé, corticorésistante)."
+     ],
+     "vu": "Vu : N25 Q10/Q11, R22 Q1, N21 Q13, R19 Q15"
+    },
+    {
+     "h": "Dermatomyosite : signes cutanés et auto-anticorps",
+     "facts": [
+      "Érythro-œdème lilacé/héliotrope des paupières « en lunettes » et papules/signe de Gottron (en regard des MCP/IPP) — évocateurs.",
+      "Formes : DM sine myositis (cutanée pure), DM sine dermatitis (musculaire pure).",
+      "Auto-anticorps : anti-Mi2 (DM classique), anti-MDA5 (DM amyopathique + PID rapide), anti-TIF1γ (DM paranéoplasique) ; anti-Jo1/anti-SRP dans les myosites."
+     ],
+     "traps": [
+      "⚠ L'aphtose bipolaire est un signe de Behçet, pas de myosite."
+     ],
+     "vu": "Vu : Mai24 Q5, R22 Q1-Q3, Déc24 Q7-Q10, R19 Q14"
+    },
+    {
+     "h": "Pronostic, néoplasie et traitement",
+     "facts": [
+      "Mauvais pronostic : atteinte cardiaque (troubles de conduction → mort subite), atteinte respiratoire (PID, muscles respiratoires, pneumopathie de déglutition), NÉOPLASIE associée (surtout DM de l'adulte).",
+      "Bilan carcinologique systématique : TDM thoraco-abdomino-pelvienne, mammographie, écho prostatique/pelvienne, coloscopie.",
+      "Traitement : CORTICOTHÉRAPIE 1re intention + immunosuppresseurs (MTX, azathioprine, MMF), IgIV (formes réfractaires/dysphagie), rééducation."
+     ],
+     "traps": [
+      "⚠ Le taux de CPK ne préjuge pas du pronostic ; ce sont les atteintes viscérales et la néoplasie qui comptent.",
+      "⚠ FAUX : AINS ou chirurgie en traitement de la myosite."
+     ],
+     "vu": "Vu : N25 Q12, R22 Q4/Q11, N21 Q14, R21 Q14"
+    },
+    {
+     "h": "Syndrome des antisynthétases",
+     "facts": [
+      "Anti-Jo1 (++) ; tableau : myosite + PID + arthrite + « mains de mécanicien » (fissuration/hyperkératose des doigts) + Raynaud + fièvre ; souvent résistant aux immunosuppresseurs (PID sévère)."
+     ],
+     "traps": [
+      "⚠ Ce n'est PAS une entité du lupus ; les enzymes musculaires y sont généralement élevées."
+     ],
+     "vu": "Vu : R22 Q10"
+    }
+   ]
+  },
+  {
+   "r": 15,
+   "title": "SYNDROME DE GOUGEROT-SJÖGREN",
+   "meta": "Médecine interne • ~1.31 Q/examen (n°15 — 2,7 % de l'examen)",
+   "src": "Cours Maladies de système AIO (496 p.) · critères ACR/EULAR 2016",
+   "blocks": [
+    {
+     "h": "Tableau clinique et atteinte rénale",
+     "facts": [
+      "Exocrinopathie auto-immune → syndrome SEC (xérostomie + xérophtalmie/kérato- conjonctivite sèche) ; femme 40–60 ans ; primitif ou secondaire (PR, lupus, sclérodermie).",
+      "Atteinte rénale la plus fréquente : tubulo-interstitielle CHRONIQUE → ACIDOSE TUBULAIRE DISTALE (type 1) avec hypokaliémie."
+     ],
+     "traps": [
+      "⚠ L'atteinte rénale n'est PAS d'abord glomérulaire ; le trouble électrolytique typique est l'acidose tubulaire distale (pas une hyperkaliémie)."
+     ],
+     "vu": "Vu : N25 Q7/Q8"
+    },
+    {
+     "h": "Diagnostic immunologique et morphologique",
+     "facts": [
+      "Anti-SSA (anti-Ro) ++ et anti-SSB (anti-La) ; AAN+, facteur rhumatoïde+, hypergammaglobulinémie polyclonale.",
+      "Test de Schirmer (sécheresse oculaire) ; biopsie des glandes salivaires accessoires : sialadénite lymphocytaire focale (score de Chisholm III–IV)."
+     ],
+     "traps": [
+      "⚠ Anti-CCP, anti-ADN, anti-Sm, anti-topo-isomérase ne sont PAS les marqueurs du Sjögren (ce sont anti-SSA/SSB)."
+     ],
+     "vu": "Vu : Sep24/Nov24/Déc24 Q9/Q17, N22 Q8"
+    },
+    {
+     "h": "Diagnostics différentiels du syndrome sec et complication",
+     "facts": [
+      "Différentiels d'un syndrome sec : VIH, hépatite C (VHC), sarcoïdose (dosage de l'enzyme de conversion), médicaments, amylose.",
+      "Complication redoutée : LYMPHOME B (MALT) — risque nettement augmenté (surveillance)."
+     ],
+     "traps": [
+      "⚠ Devant un syndrome sec, penser à éliminer VIH/VHC/sarcoïdose avant de retenir un Sjögren primitif."
+     ],
+     "vu": "Vu : Sep24/Nov24 Q8, N22 Q9/Q10"
+    }
+   ]
+  },
+  {
+   "r": 16,
+   "title": "LE CONSEIL GÉNÉTIQUE",
+   "meta": "Génétique • ~1.31 Q/examen (n°16 — 2,7 % de l'examen)",
+   "src": "Cours Génétique AIO (412 p.)",
+   "blocks": [
+    {
+     "h": "Risque FACILE vs DIFFICILE à calculer",
+     "facts": [
+      "FACILE : maladies monogéniques mendéliennes (AD, AR, lié à l'X) avec diagnostic PRÉCIS ; trisomies libres et homogènes (21, 13, 18).",
+      "DIFFICILE : maladies par EXPANSION de triplets (anticipation), maladies MITOCHONDRIALES (hétéroplasmie), HÉTÉROGÉNÉITÉ génétique, diagnostic imprécis, maladies multifactorielles, cas isolés, maladies de l'empreinte."
+     ],
+     "traps": [
+      "⚠ Repère mnémotechnique : « triplets + mitochondries + hétérogénéité + imprécis » = DIFFICILE ; « mendélien précis + trisomie libre » = FACILE."
+     ],
+     "vu": "Vu : N25 Q50, N22 Q47, R22 Q48, Mai23 Q50"
+    },
+    {
+     "h": "Définition et indications",
+     "facts": [
+      "Consultation de médecine PRÉDICTIVE : préciser le diagnostic, le mode de transmission, le pronostic et estimer le risque de récurrence.",
+      "La décision dépend du risque estimé ET de la gravité de la maladie.",
+      "Conseil prénatal indispensable : anomalies à l'échographie fœtale, anomalies des marqueurs sériques maternels, remaniement équilibré parental, antécédent d'enfant atteint."
+     ],
+     "traps": [
+      "⚠ FAUX : le conseil génétique se fait « en urgence » → non, c'est une consultation programmée."
+     ],
+     "vu": "Vu : R20 Q44, R19 Q42, N19 Q48"
+    },
+    {
+     "h": "Possibilités offertes à un couple à risque (ex : translocation robertsonienne)",
+     "facts": [
+      "Ne pas avoir d'enfant ; adoption ; diagnostic préimplantatoire (DPI) ; diagnostic anténatal (DPN) avec IMG éventuelle ; avoir un enfant avec un autre partenaire ; ne pas tenir compte du conseil.",
+      "rob(13;13) ou rob(21;21) HOMOLOGUE → 100 % de gamètes déséquilibrés : aucun enfant sain/équilibré possible (le DPN n'apporte rien)."
+     ],
+     "traps": [
+      "⚠ Pour une robertsonienne HOMOLOGUE, l'option « enfant sain après DPN » est illusoire (tous les gamètes sont déséquilibrés)."
+     ],
+     "vu": "Vu : N21 Q49, NG18 Q26"
+    }
+   ]
+  },
+  {
+   "r": 17,
+   "title": "SYNDROME DES ANTIPHOSPHOLIPIDES (SAPL)",
+   "meta": "Médecine interne • ~1.25 Q/examen (n°17 — 2,5 % de l'examen)",
+   "src": "Cours Maladies de système AIO (496 p.) · critères de Sydney",
+   "blocks": [
+    {
+     "h": "Définition et critères biologiques",
+     "facts": [
+      "Thrombophilie ACQUISE auto-immune : thromboses (veineuses ET/OU artérielles) + morbidité obstétricale + anticorps antiphospholipides persistants.",
+      "Les 3 aPL : anticoagulant circulant de type lupique (allonge le TCA), anti- cardiolipine, anti-β2-glycoprotéine I. Persistance ≥ 12 semaines.",
+      "Primitif ou secondaire (au lupus ++)."
+     ],
+     "traps": [
+      "⚠ Paradoxe : l'anticoagulant lupique allonge le TCA in vitro mais est THROMBOSANT in vivo.",
+      "⚠ Les AAN et les ANCA ne font PAS partie des critères du SAPL."
+     ],
+     "vu": "Vu : Mai24 Q7, Sep24/Nov24/Déc24 Q28, N21 Q12, R21 Q15"
+    },
+    {
+     "h": "Manifestations et indications de recherche",
+     "facts": [
+      "Thromboses veineuses (parfois de siège inhabituel) et artérielles ; AVC ischémique = principale manifestation neurologique ; valvulopathie (Libman- Sacks) ; livedo ; thrombopénie.",
+      "Quand chercher des aPL : thrombose veineuse de siège inhabituel, thrombose du sujet jeune, ≥ 3 fausses couches précoces (< 10 SA), fausse sérologie syphilitique (VDRL+ / TPHA−)."
+     ],
+     "traps": [
+      "⚠ FAUX : rechercher des aPL devant un IDM du sujet âgé ou un athérome banal.",
+      "⚠ Fausse sérologie syphilitique = VDRL POSITIF / TPHA NÉGATIF (à connaître précisément)."
+     ],
+     "vu": "Vu : Mai23 Q1/Q2, N22 Q11/Q12, R21 Q15/Q16"
+    },
+    {
+     "h": "Traitement",
+     "facts": [
+      "Thrombose : héparine initiale puis relais par AVK, INR cible 2–3 (3–4 si thromboses artérielles récidivantes).",
+      "Prévention des pertes fœtales : aspirine faible dose + héparine (HBPM) + surveillance échographique mensuelle.",
+      "CAPS (SAPL catastrophique) : ≥ 3 organes atteints en < 1 semaine + microangiopathie histologique — urgence vitale."
+     ],
+     "traps": [
+      "⚠ FAUX : aspirine seule ou corticoïdes/immunosuppresseurs en routine pour la thrombose obstétricale → c'est aspirine + héparine."
+     ],
+     "vu": "Vu : Mai24 Q8, R19 Q17, N20 Q17, R20 Q17"
+    }
+   ]
+  },
+  {
+   "r": 18,
+   "title": "MALADIE DE BEHÇET",
+   "meta": "Médecine interne • ~0.94 Q/examen (n°18 — 1,9 % de l'examen)",
+   "src": "Cours Maladies de système AIO (496 p.)",
+   "blocks": [
+    {
+     "h": "Terrain et manifestations",
+     "facts": [
+      "Vascularite de calibre VARIABLE (artères + veines) ; homme jeune, bassin méditerranéen (Turquie/Maghreb), HLA-B51.",
+      "Aphtose BIPOLAIRE récidivante (buccale + génitale) ; atteinte oculaire = uvéite antérieure ET postérieure + vascularite rétinienne → risque de CÉCITÉ (mauvais pronostic).",
+      "Vasculaire : thromboses veineuses, thrombophlébite cérébrale (thrombose des sinus), anévrismes artériels ; neuro-Behçet (méningo-encéphalite, myélite). Pathergie cutanée."
+     ],
+     "traps": [
+      "⚠ L'atteinte n'est PAS exclusivement veineuse (atteinte artérielle possible) ; il n'y a pas d'auto-anticorps spécifiques (AAN-, ANCA-)."
+     ],
+     "vu": "Vu : Mai24 Q12, N21 Q1-Q4, N19 Q1-Q3"
+    },
+    {
+     "h": "Biologie et traitement",
+     "facts": [
+      "Syndrome inflammatoire INCONSTANT (son absence n'élimine pas le diagnostic).",
+      "Aphtose/articulaire : COLCHICINE. Thrombose : anticoagulation (HBPM puis AVK) + immunosuppression. Atteinte grave (œil, neuro, vasculaire) : corticoïdes + immunosuppresseurs/anti-TNF."
+     ],
+     "traps": [
+      "⚠ Pas d'anti-DNA, pas de déficit en protéine C : ce ne sont pas des critères de Behçet."
+     ],
+     "vu": "Vu : N21 Q5/Q6, N19 Q4/Q5"
+    }
+   ]
+  },
+  {
+   "r": 19,
+   "title": "SCLÉRODERMIE SYSTÉMIQUE",
+   "meta": "Médecine interne • ~0.88 Q/examen (n°19 — 1,8 % de l'examen)",
+   "src": "Cours Maladies de système AIO (496 p.) · critères ACR/EULAR 2013",
+   "blocks": [
+    {
+     "h": "Formes, auto-anticorps et atteintes viscérales",
+     "facts": [
+      "Forme cutanée DIFFUSE (anti-Scl70/topo-isomérase I) vs LIMITÉE/CREST (anti- centromère). Le pronostic dépend de l'extension cutanée et viscérale ; surmortalité.",
+      "Atteinte pulmonaire : PID (1re cause de mortalité) → MMF/cyclophosphamide ; HTAP (surtout forme limitée) confirmée par cathétérisme droit.",
+      "Crise rénale sclérodermique : HTA maligne + IRA (atteinte vasculaire) → IEC (captopril) qui améliorent la survie."
+     ],
+     "traps": [
+      "⚠ Anti-Scl70 → fibrose pulmonaire ; anti-ARN-polymérase III → crise rénale ; anti-centromère → HTAP/forme limitée. Ne pas attribuer la crise rénale à l'anti-Scl70.",
+      "⚠ L'atteinte rénale est vasculaire (pas une glomérulonéphrite primitive)."
+     ],
+     "vu": "Vu : Mai23 Q14-Q17, N22 Q6/Q7, R20 Q5-Q9 (cf. n°7 Raynaud)"
+    },
+    {
+     "h": "Bilan d'extension et traitement de fond",
+     "facts": [
+      "Bilan : échographie cardiaque, TDM thoracique (PID), EFR + DLCO, manométrie œsophagienne.",
+      "D-pénicillamine (Trolovol) : ancien traitement cutané ; effets indésirables : cytopénies, protéinurie, lupus induit."
+     ],
+     "traps": [
+      "⚠ L'HTAP sclérodermique ne se traite pas par inhibiteurs calciques (réservés au Raynaud)."
+     ],
+     "vu": "Vu : N22 Q7, R20 Q8"
+    }
+   ]
+  },
+  {
+   "r": 20,
+   "title": "IMMUNITÉ ANTI-TUMORALE",
+   "meta": "Immunopathologie • ~0.81 Q/examen (n°20 — 1,6 % de l'examen)",
+   "src": "Cours Immunopathologie AIO (383 p.)",
+   "blocks": [
+    {
+     "h": "Effecteurs et immunothérapie anti-tumorale",
+     "facts": [
+      "Effecteurs PRINCIPAUX : cellules NK (immunosurveillance, reconnaissance du « soi manquant » / perte du CMH-I, récepteurs activateurs) + LT cytotoxiques CD8. Aussi LT helper, anticorps (ADCC), cytokines (rôle accessoire).",
+      "Immunothérapie : anti-checkpoints (anti-PD-1/PD-L1, anti-CTLA-4), transfert adoptif (TIL, CAR-T), vaccins antitumoraux.",
+      "Facteurs oncogènes : mutation de p53, mutation de ras, translocations chromosomiques, virus oncogènes (HPV, EBV, VHB/VHC)."
+     ],
+     "traps": [
+      "⚠ L'immunothérapie ne repose PAS sur l'induction d'une anergie des CTL ni sur les Ig polyvalentes."
+     ],
+     "vu": "Vu : Mai23 Q31, R22 Q29, N21 Q29/Q30, N20 Q30"
+    },
+    {
+     "h": "Inhibiteurs de points de contrôle (checkpoints)",
+     "facts": [
+      "Anticorps monoclonaux bloquant PD-1/PD-L1 (et CTLA-4) → DÉSINHIBITION / levée de l'inhibition des LT cytotoxiques contre la tumeur."
+     ],
+     "traps": [
+      "⚠ FAUX : les anti-checkpoints « inhibent directement la tumeur » ou « activent les NK par cytokines » → leur cible est le frein des LT, pas la tumeur."
+     ],
+     "vu": "Vu : N25 Q32, Sep24/Nov24 Q30, R22 Q31, R21 Q31"
+    }
+   ]
+  },
+  {
+   "r": 21,
+   "title": "DERMATOMYOSITE",
+   "meta": "Médecine interne • ~0.25 Q/examen (n°21 — 0,5 % de l'examen)",
+   "src": "Cours Maladies de système AIO (496 p.) · cf. n°14 Myopathie inflammatoire",
+   "blocks": [
+    {
+     "h": "L'essentiel (sous-type de myopathie inflammatoire — voir aussi n°14)",
+     "facts": [
+      "Caractéristique clinique : éruption cutanée + faiblesse musculaire PROXIMALE.",
+      "Signes cutanés spécifiques : papules/signe de Gottron + érythème lilacé péri- orbitaire « en lunettes » (héliotrope).",
+      "Confirmation : CPK élevées (+ EMG myogène, biopsie) ; traitement de 1re intention = corticoïdes.",
+      "DM de l'adulte = forme souvent PARANÉOPLASIQUE → bilan carcinologique systématique."
+     ],
+     "traps": [
+      "⚠ L'érythème en aile de papillon (joues) = lupus ; en dermatomyosite c'est l'héliotrope des paupières + Gottron."
+     ],
+     "vu": "Vu : Déc24 Q7-Q10"
+    }
+   ]
+  },
+  {
+   "r": 22,
+   "title": "ARTÉRITE DE TAKAYASU",
+   "meta": "Médecine interne • ~0.12 Q/examen (n°22 — 0,2 % de l'examen)",
+   "src": "Cours Maladies de système AIO (496 p.) · cf. n°11 Vascularites",
+   "blocks": [
+    {
+     "h": "L'essentiel (vascularite des gros vaisseaux — voir aussi n°11)",
+     "facts": [
+      "Atteint l'aorte, ses branches principales et les artères pulmonaires ; femme jeune ; « maladie des femmes sans pouls ».",
+      "HTA = facteur de mauvais pronostic ; atteinte axillo-sous-clavière → claudication du membre supérieur ; diagnostic différentiel = athérome.",
+      "Traitement : corticothérapie (± immunosuppresseurs)."
+     ],
+     "traps": [
+      "⚠ La complication principale de Takayasu n'est PAS la cécité (c'est Horton) ; ici dominent HTA, ischémie de membre, anévrisme/dissection."
+     ],
+     "vu": "Vu : Mai23 Q8, R21 Q17"
+    }
+   ]
+  }
+ ]
+}

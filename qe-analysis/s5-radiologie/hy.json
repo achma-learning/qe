@@ -1,0 +1,1169 @@
+{
+ "slug": "s5-radiologie",
+ "pdf": "radiologie_qe_by_claude.ai.pdf",
+ "lessons": [
+  {
+   "r": 1,
+   "title": "L'EXPLORATION RADIOLOGIQUE DU THORAX",
+   "meta": "— • ~3.21 Q/examen — 45 Q (6.4%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Critères de réussite d'une radiographie thoracique DE FACE",
+     "facts": [
+      "Incidence postéro-antérieure (PA), patient DEBOUT, en inspiration profonde/forcée",
+      "Omoplates dégagées (projetées EN DEHORS des champs pulmonaires)",
+      "Extrémités internes des clavicules équidistantes de la ligne des épineuses (pas de rotation)",
+      "Poche à air gastrique visible en sous-diaphragmatique GAUCHE",
+      "Corps vertébraux visibles en rétrocardiaque = bonne pénétration ; 6e arc costal antérieur droit au-dessus de la coupole"
+     ],
+     "traps": [
+      "⚠ Incidence antéro-postérieure (AP) → cliché de mauvaise qualité / patient alité",
+      "⚠ Omoplates se projetant SUR les poumons = mauvais dégagement",
+      "⚠ Corps vertébraux INVISIBLES en rétrocardiaque = sous-pénétration",
+      "⚠ Cliché systématique de profil chez la femme enceinte au 1er trimestre = FAUX"
+     ],
+     "vu": "Vu : 26J, 24N Q20, 23N Q26, 22N Q26, 21N Q8, 21R Q20, 20N Q10-11, 19N Q2, 18N Q2 (≥9×)"
+    },
+    {
+     "h": "Radiographie thoracique DE PROFIL — que permet-elle ?",
+     "facts": [
+      "Explore les régions RÉTRO-STERNALE et RÉTRO-CARDIAQUE",
+      "Visualise les SCISSURES et les culs-de-sac costo-diaphragmatiques postérieurs",
+      "Localise le siège antérieur ou postérieur d'une opacité ; situe un lobe"
+     ],
+     "traps": [
+      "⚠ N'est PAS de réalisation systématique",
+      "⚠ Ne sert pas à explorer les HILES pulmonaires",
+      "⚠ Ne complète pas systématiquement un cliché de face en inspiration forcée"
+     ],
+     "vu": "Vu : 26J Q25, 21R Q21, 20N Q12, 19R Q24, 18N Q8 (≥5×)"
+    },
+    {
+     "h": "Cliché en DÉCUBITUS LATÉRAL à rayon horizontal / clichés dynamiques",
+     "facts": [
+      "Indiqué pour une pleurésie de FAIBLE abondance et un pneumothorax minime",
+      "Étude de la mobilité des coupoles diaphragmatiques (inspiration/expiration)",
+      "Diagnostic d'une pleurésie de faible abondance chez le patient de réanimation"
+     ],
+     "traps": [
+      "⚠ Ne fait pas le diagnostic étiologique d'une opacité alvéolaire ni d'un infiltrat interstitiel",
+      "⚠ Ne diagnostique pas les dilatations de bronches"
+     ],
+     "vu": "Vu : 26J Q26-27, 25J Q27, 24R Q14, 20N Q10, 20R Q1-2 (≥6×)"
+    },
+    {
+     "h": "Lignes médiastinales visibles sur le cliché DE FACE",
+     "facts": [
+      "Ligne para-trachéale droite",
+      "Ligne para-vertébrale gauche",
+      "Ligne para-œsophagienne",
+      "Ligne para-aortique gauche"
+     ],
+     "traps": [
+      "⚠ Ligne para-azygos GAUCHE = FAUX (l'arc azygo-œsophagien est à droite)",
+      "⚠ Ligne para-aortique DROITE = FAUX"
+     ],
+     "vu": "Vu : 23N Q27, 19N Q7 (2×)"
+    },
+    {
+     "h": "Définitions de taille (nodule pulmonaire) et rôle de la TDM thoracique",
+     "facts": [
+      "Masse = opacité > 30 mm ; nodule = 3–30 mm ; micronodule < 3 mm",
+      "TDM : caractérisation des masses médiastinales, bilan d'extension, bilan des PID, guidage de biopsie",
+      "Caractérise une densité graisseuse / calcique / hydrique / aérique"
+     ],
+     "traps": [
+      "⚠ Micronodule = « inférieur à 3 mm » et non 3–6 mm ou 6–10 mm",
+      "⚠ La radiographie de face seule n'évalue pas l'opérabilité d'une tumeur"
+     ],
+     "vu": "Vu : 24R Q13, 23N Q28, 21N Q11+Q13, 20R Q5, 19R Q27 (≥5×)"
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "title": "APPROCHE DIAGNOSTIQUE D'UNE LÉSION OSSEUSE",
+   "meta": "— • ~3.14 Q/examen — 44 Q (6.3%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Critères sémiologiques d'analyse d'une lésion osseuse (les 8 piliers)",
+     "facts": [
+      "L'ÂGE du patient et la LOCALISATION (sur l'os : épiphyse / métaphyse / diaphyse)",
+      "Le NOMBRE de lésions (unique vs multiple)",
+      "L'aspect radiologique, la VITESSE d'accroissement, les modifications structurales",
+      "La matrice tumorale et les CALCIFICATIONS ; l'état de la corticale ; la réaction périostée"
+     ],
+     "traps": [],
+     "vu": "Vu : 24N Q33, 24R Q31, 23N Q7, 22N Q17, 21N Q20, 20N Q26… (≥8×, items répétés à chaque session)"
+    },
+    {
+     "h": "Classification de LODWICK des ostéolyses (degré d'agressivité croissant)",
+     "facts": [
+      "Type IA = géographique « à l'emporte-pièce », liseré net (la moins agressive)",
+      "Type IB = géographique à limites floues ; IC = géographique sans sclérose marginale, contours flous",
+      "Type II = ostéolyse MITÉE ; Type III = ostéolyse PERMÉATIVE (la plus agressive)",
+      "Évalue l'agressivité ; mitée et perméative orientent vers la malignité"
+     ],
+     "traps": [
+      "⚠ « IA = limites floues » est faux : IA est nette à l'emporte-pièce",
+      "⚠ Confondre IB (limites floues) et IA (limites nettes)"
+     ],
+     "vu": "Vu : 25J Q9, 24R Q32, 21N Q24 (3×)"
+    },
+    {
+     "h": "Signes d'AGRESSIVITÉ / malignité d'une lésion osseuse",
+     "facts": [
+      "Ostéolyse mitée ou perméative à limites floues + RUPTURE de la corticale",
+      "Réaction périostée INTERROMPUE / agressive : éperon de Codman, feu d'herbe (spiculée), bulbe d'oignon (plurilamellaire)",
+      "L'éperon de Codman = activation des ostéoblastes sous-périostés, peut être continu ou discontinu, signe de malignité"
+     ],
+     "traps": [
+      "⚠ L'aspect en VERRE DÉPOLI n'est PAS un critère d'agressivité retenu ici (distracteur récurrent)",
+      "⚠ Les niveaux liquide-liquide n'ont pas été retenus comme signe d'agressivité dans ces QE",
+      "⚠ Réaction périostée pleine, continue et homogène = signe de BÉNIGNITÉ, pas de malignité"
+     ],
+     "vu": "Vu : 24R Q33, 22N Q19, 21N Q24, 19N Q18, 19R Q43-44 (≥6×)"
+    },
+    {
+     "h": "Apport respectif de l'IRM et de la TDM dans le bilan osseux",
+     "facts": [
+      "IRM : extension dans les parties molles et la médullaire, régions difficiles, hypersignal T2 franc des lésions à matrice cartilagineuse/liquidienne",
+      "TDM : analyse de la matrice, mise en évidence des calcifications, mesure de densité, guidage des biopsies"
+     ],
+     "traps": [
+      "⚠ L'IRM n'est pas l'examen des calcifications fines (c'est la TDM)"
+     ],
+     "vu": "Vu : 18N Q41-42, 19N Q16-17 (≥3×)"
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "title": "TRAUMATISMES CRÂNIO-ENCÉPHALIQUES",
+   "meta": "— • ~2.93 Q/examen — 41 Q (5.9%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "CAT et examen de 1re intention devant un traumatisme crânien",
+     "facts": [
+      "IMMOBILISER le rachis cervical (geste prioritaire répété)",
+      "Scanner cérébral SANS injection de produit de contraste en 1re intention + radiographie/scanner du rachis cervical",
+      "Le scanner SPC fait le diagnostic d'hémorragie méningée au stade précoce"
+     ],
+     "traps": [
+      "⚠ IRM cérébrale en 1re intention = FAUX (long, peu disponible en urgence)",
+      "⚠ Angioscanner / scanner AVEC injection en 1re intention = FAUX",
+      "⚠ « Radiographie / échographie / fond d'œil des pieds » = distracteurs absurdes récurrents"
+     ],
+     "vu": "Vu : 25J Q39, 24N Q4, 24R Q3-4, 23N Q4, 22N Q5, 21N Q4-5, 18N Q22-23 (≥9×)"
+    },
+    {
+     "h": "Hématome EXTRA-DURAL (HED) au scanner",
+     "facts": [
+      "Collection spontanément HYPERDENSE en LENTILLE BICONVEXE, juxta-osseuse",
+      "LIMITÉE par les sutures crâniennes"
+     ],
+     "traps": [
+      "⚠ « Respecte les sutures » associé à une forme en croissant = c'est l'HSD, pas l'HED",
+      "⚠ Hypodense au scanner sans injection = FAUX (l'HED aigu est hyperdense)"
+     ],
+     "vu": "Vu : 24N Q5, 22N Q6, 20N Q8-9, 19N Q29 (≥5×)"
+    },
+    {
+     "h": "Hématome SOUS-DURAL aigu (HSD)",
+     "facts": [
+      "Résulte de la rupture des veines cortico-durales (veines en pont)",
+      "Forme en CROISSANT (falciforme), juxta-osseuse, hyperdense, qui FRANCHIT les sutures"
+     ],
+     "traps": [
+      "⚠ Siège « à la jonction substance grise / substance blanche » = c'est la contusion / lésion axonale, pas l'HSD",
+      "⚠ Forme biconvexe = HED, pas HSD"
+     ],
+     "vu": "Vu : 26J Q6, 20R Q35-36, 19N Q27, 19R Q17 (≥5×)"
+    },
+    {
+     "h": "Hémorragie méningée (HSA) post-traumatique et confirmation d'anévrysme",
+     "facts": [
+      "Hyperdensité spontanée des espaces sous-arachnoïdiens et des citernes au scanner SPC",
+      "Devant une HSA non traumatique : suspicion d'anévrysme → ANGIOGRAPHIE pour confirmation/datation"
+     ],
+     "traps": [
+      "⚠ Doppler transcrânien, doppler des vaisseaux du cou, échographie transfontanellaire ne confirment pas l'anévrysme",
+      "⚠ Hypodensité des cervelets / hypodensités linéaires des ventricules ne décrivent pas l'HSA"
+     ],
+     "vu": "Vu : 26J Q4-5, 22N Q3, 20N Q4, 19N Q28 (≥5×)"
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "title": "IMAGERIE DU FOIE",
+   "meta": "— • ~2.79 Q/examen — 39 Q (5.6%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Carcinome hépatocellulaire (CHC) — sémiologie clé",
+     "facts": [
+      "Tumeur hépatique maligne PRIMITIVE la plus fréquente ; forme nodulaire ou diffuse",
+      "CHC typique = nodule hypervascularisé au temps artériel (WASH-IN) + lavage au temps portal (WASH-OUT)",
+      "Une CAPSULE périphérique est un signe évocateur ; peut survenir sur foie sain (mais surtout cirrhose)"
+     ],
+     "traps": [
+      "⚠ « Survient TOUJOURS / UNIQUEMENT sur foie de cirrhose » = FAUX (peut survenir sur foie sain)"
+     ],
+     "vu": "Vu : 26J Q13, 25J Q7, 24N Q9 (3×)"
+    },
+    {
+     "h": "Lésions hépatiques bénignes (HNF, angiome, adénome)",
+     "facts": [
+      "HNF : cicatrice centrale fibreuse se rehaussant au temps TARDIF ; lésion hypervasculaire",
+      "Angiome : prise de contraste en MOTTES périphériques discontinues, remplissage centripète",
+      "Adénome : facteur de risque = contraceptifs oraux ; risque de dégénérescence/hémorragie"
+     ],
+     "traps": [
+      "⚠ « HNF = lésion hypovasculaire » = FAUX",
+      "⚠ « L'adénome ne dégénère jamais » = FAUX",
+      "⚠ Contraceptifs oraux = facteur de risque de l'ADÉNOME (et non de l'angiome)"
+     ],
+     "vu": "Vu : 25J Q5, 24R Q9 (2×)"
+    },
+    {
+     "h": "Cirrhose hépatique — sémiologie et étiologies",
+     "facts": [
+      "Foie DYSMORPHIQUE à contours IRRÉGULIERS, hétérogène/granité",
+      "Hépatite virale C = étiologie majeure ; complication = hypertension portale"
+     ],
+     "traps": [
+      "⚠ « Foie homogène / contours réguliers » = FAUX",
+      "⚠ « TDM/IRM = examen de 1re intention » = FAUX (échographie en 1re intention)"
+     ],
+     "vu": "Vu : 25J Q6, 24N Q8 (2×)"
+    },
+    {
+     "h": "Kyste hydatique du foie vs kyste biliaire simple",
+     "facts": [
+      "Kyste biliaire simple : anéchogène pur, paroi fine, renforcement postérieur, NE se rehausse pas",
+      "Kyste hydatique : DD = kyste hydatique type I de Gharbi ; peut se surinfecter"
+     ],
+     "traps": [
+      "⚠ Kyste biliaire « à paroi propre / hypersignal T1 et hyposignal T2 » = FAUX (hyposignal T1, hypersignal T2 franc)",
+      "⚠ Membrane proligère décollée / aspect multivésiculaire = kyste hydatique, pas kyste simple"
+     ],
+     "vu": "Vu : 24N Q7, 24R Q8, 23N Q20, 22N Q11 (≥4×)"
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "title": "LE MÉDIASTIN NORMAL ET PATHOLOGIQUE",
+   "meta": "— • ~2.71 Q/examen — 38 Q (5.4%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Apport du PROFIL et du signe de la silhouette dans le médiastin",
+     "facts": [
+      "Le profil localise le siège ANTÉRIEUR ou POSTÉRIEUR d'une opacité du cliché de face",
+      "Signe de la silhouette = deux structures de même densité (hydrique) dont les limites s'effacent au contact"
+     ],
+     "traps": [
+      "⚠ Le profil n'oriente PAS vers la nature maligne ni liquidienne/tissulaire d'une opacité",
+      "⚠ Ne différencie pas une masse médiastinale d'une grosse artère pulmonaire (rôle de la TDM)"
+     ],
+     "vu": "Vu : 24R Q18, 22N Q30, 21N Q18 (3×)"
+    },
+    {
+     "h": "Caractère MÉDIASTINAL d'une opacité (vs opacité parenchymateuse)",
+     "facts": [
+      "Limite externe NETTE, régulière, convexe vers le poumon",
+      "Raccordement en PENTE DOUCE avec le médiastin ; limite interne NOYÉE dans le médiastin",
+      "Tonalité hydrique"
+     ],
+     "traps": [
+      "⚠ Limite externe spiculée / contours internes irréguliers = opacité parenchymateuse",
+      "⚠ Bronchogramme aérien, opacité systématisée, surélévation diaphragmatique = signes alvéolaires"
+     ],
+     "vu": "Vu : 22N Q28, 21R Q23, 20R Q6, 19N Q8, 19R Q31 (≥5×)"
+    },
+    {
+     "h": "Masses du médiastin POSTÉRIEUR (compartiment nerveux)",
+     "facts": [
+      "Tumeurs nerveuses : NEURINOMES, neurofibromes",
+      "Méningocèles",
+      "Causes vertébrales : spondylodiscites infectieuses, hématopoïèse extra- médullaire"
+     ],
+     "traps": [
+      "⚠ THYMOMES = médiastin ANTÉRIEUR (piège n°1, répété 5×)",
+      "⚠ Goitres plongeants, tératomes, adénomes parathyroïdiens = médiastin antéro- supérieur"
+     ],
+     "vu": "Vu : 22N Q29, 20N Q22, 20R Q7, 19N Q12, 19R Q32 (≥5×)"
+    },
+    {
+     "h": "Atélectasie du lobe supérieur droit et masses antérieures",
+     "facts": [
+      "Hyperdensité médiastinale supérieure droite = lésion tumorale proximale + COLLAPSUS du lobe supérieur droit",
+      "Médiastin antéro-supérieur : goitre, lymphome, tératome, tumeur thymique"
+     ],
+     "traps": [
+      "⚠ « Collapsus du lobe supérieur GAUCHE » dans une opacité droite = incohérence (piège)",
+      "⚠ Pleurésie enkystée / épanchement péricardique = autres mécanismes"
+     ],
+     "vu": "Vu : 25J Q25, 22N Q31, 21N Q12, 21R Q25, 19N Q10 (≥5×)"
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "title": "IMAGERIE PÉDIATRIQUE",
+   "meta": "— • ~2.57 Q/examen — 36 Q (5.1%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Neuroblastome (tumeur surrénalienne maligne de l'enfant < 5 ans)",
+     "facts": [
+      "Tumeur qui ENGAINE et thrombose les vaisseaux ; souvent calcifiée",
+      "Élévation des CATÉCHOLAMINES urinaires + scintigraphie à la MIBG = diagnostic",
+      "BIOPSIE percutanée CONTRE-INDIQUÉE (risque de dissémination/hémorragie ; tumeur fragile)"
+     ],
+     "traps": [
+      "⚠ « Palpation appuyée sans précaution » = FAUX (risque de rupture)",
+      "⚠ Néphroblastome (Wilms) = tumeur RÉNALE, à distinguer du neuroblastome surrénalien"
+     ],
+     "vu": "Vu : 25J Q21, 24N Q29-30, 24R Q28 (≥4×)"
+    },
+    {
+     "h": "Syndrome de la jonction pyélo-urétérale (SJPU) chez le nourrisson",
+     "facts": [
+      "Révélé par une infection urinaire ; ÉCHOGRAPHIE en 1re intention",
+      "Dilatation pyélo-calicielle marquée avec uretère de CALIBRE NORMAL ; URO-IRM utile"
+     ],
+     "traps": [
+      "⚠ Obstruction « urétéro-vésicale » = c'est le méga-uretère/VUP, pas le SJPU (haut)",
+      "⚠ UIV demandée en 1re intention = FAUX"
+     ],
+     "vu": "Vu : 25J Q20, 24R Q29 (2×)"
+    },
+    {
+     "h": "Occlusions néonatales — sémiologie de l'ASP / lavement",
+     "facts": [
+      "Image en DOUBLE BULLE = atrésie duodénale ; atrésie du grêle ; sténose œsophagienne ; Hirschsprung",
+      "Lavement aux hydrosolubles = diagnostique et parfois thérapeutique",
+      "Sténose hypertrophique du pylore : « olive pylorique » palpable, échographie de 1re intention"
+     ],
+     "traps": [
+      "⚠ TOGD en 1re intention pour la sténose du pylore = FAUX (échographie)",
+      "⚠ Pneumopéritoine / niveaux n'évoquent pas à eux seuls une étiologie précise"
+     ],
+     "vu": "Vu : 25J Q18, 23N Q48-50, 21N Q49, 20R Q48-50 (≥6×)"
+    }
+   ]
+  },
+  {
+   "r": 7,
+   "title": "MOYENS D'EXPLORATION EN NEURORADIOLOGIE",
+   "meta": "— • ~2.50 Q/examen — 35 Q (5.0%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Scanner cérébral SANS injection — caractéristiques et indications",
+     "facts": [
+      "Utilise les RAYONS X ; rapide (≈ qq minutes) ; 1re intention en traumatisme crânien",
+      "Diagnostic d'hémorragie méningée au stade précoce ; hyperdensité spontanée des espaces sous-arachnoïdiens"
+     ],
+     "traps": [
+      "⚠ « Non invasif sans contre-indication, utilise des ultrasons, dure 25 min » = FAUX",
+      "⚠ Contre-indiqué en cas d'insuffisance rénale = FAUX (c'est l'injection iodée qui pose problème)"
+     ],
+     "vu": "Vu : 26J Q1-2, 22N Q3, 20N Q2 (≥4×)"
+    },
+    {
+     "h": "Contre-indications de l'IRM cérébrale",
+     "facts": [
+      "Pacemaker / défibrillateur implantable",
+      "Corps étranger métallique INTRA-OCULAIRE",
+      "Clips vasculaires ferromagnétiques ; matériel d'ostéosynthèse ferromagnétique"
+     ],
+     "traps": [
+      "⚠ Dispositif intra-utérin (stérilet), appareil/implant dentaire, grossesse = NON contre-indiqués (pièges très répétés)",
+      "⚠ Allergie aux œufs, claustrophobie isolée = ne sont pas des CI absolues"
+     ],
+     "vu": "Vu : 25J Q35, 24N Q2, 22N Q1-2, 21N Q2, 21R Q3, 19N Q25, 19R Q15 (≥8×)"
+    },
+    {
+     "h": "Angiographie cérébrale et angioscanner",
+     "facts": [
+      "Angiographie : technique INVASIVE, utilise les rayons X, opacifie les vaisseaux ; cartographie vasculaire des tumeurs hypervascularisées",
+      "Angioscanner : explore le tronc basilaire, la carotide intracrânienne et ses branches ; recherche d'anévrysme"
+     ],
+     "traps": [
+      "⚠ Angioscanner explore « les faisceaux de substance blanche / le flux du LCR » = FAUX",
+      "⚠ L'angiographie n'est pas non invasive"
+     ],
+     "vu": "Vu : 26J Q1, 24N Q1, 23N Q2-3 (≥4×)"
+    }
+   ]
+  },
+  {
+   "r": 8,
+   "title": "EXPLORATION RADIOLOGIQUE DU PELVIS FÉMININ",
+   "meta": "— • ~2.43 Q/examen — 34 Q (4.9%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Hystérosalpingographie (HSG) — indications et contre-indications",
+     "facts": [
+      "INDICATIONS : bilan d'infertilité (perméabilité tubaire), recherche de malformation utérine, synéchie, cathétérisme de reperméabilisation tubaire",
+      "CONTRE-INDICATIONS : GROSSESSE, infection génitale en cours, hémorragie génitale abondante, allergie à l'iode"
+     ],
+     "traps": [
+      "⚠ L'HSG n'explore pas un fibrome / une tumeur ovarienne (c'est l'échographie/IRM)",
+      "⚠ « Avortements à répétition / endométriose » ne sont pas l'indication princeps de l'HSG"
+     ],
+     "vu": "Vu : 24R Q46, 24N Q48, 22N Q42, 20N Q45, 19R Q6-7, 18N Q33 (≥6×)"
+    },
+    {
+     "h": "IRM pelvienne — place dans la pathologie gynécologique",
+     "facts": [
+      "Bilan d'extension du cancer du COL et de l'ENDOMÈTRE",
+      "Diagnostic d'endométriose, malformations utérines, troubles de la statique pelvienne",
+      "Meilleure caractérisation tissulaire (kystique/solide/graisseux/calcique d'une masse)"
+     ],
+     "traps": [
+      "⚠ TDM pelvienne / AUSP / cystographie comme examen princeps de la pathologie utéro-ovarienne = FAUX (distracteurs très répétés)",
+      "⚠ Artériographie utérine = thérapeutique (embolisation), pas diagnostique de 1re ligne"
+     ],
+     "vu": "Vu : 25J Q49-50, 24R Q50, 23N Q44-46, 22N Q41-43 (≥8×)"
+    }
+   ]
+  },
+  {
+   "r": 9,
+   "title": "IMAGERIE DES CANCERS BRONCHO-PULMONAIRES",
+   "meta": "— • ~2.21 Q/examen — 31 Q (4.4%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Bilan d'extension et classification TNM du CBP",
+     "facts": [
+      "TDM thoraco-abdominale : staging TNM, opérabilité, RCP",
+      "Diagnostic de présomption à l'imagerie ; confirmation HISTOLOGIQUE indispensable (biopsie)",
+      "RECIST = évaluation de la réponse thérapeutique"
+     ],
+     "traps": [
+      "⚠ « Le stade T reflète l'extension ganglionnaire » = FAUX (T = tumeur ; N = ganglions)",
+      "⚠ Scintigraphie de ventilation/perfusion systématique = FAUX"
+     ],
+     "vu": "Vu : 26J Q37, 25J Q34 (≥3×)"
+    },
+    {
+     "h": "Signe de Golden (« S » inversé) et tumeur de l'apex",
+     "facts": [
+      "Signe « S » de Golden = bombement paradoxal de la scissure devant une tumeur proximale obstructive",
+      "Tumeur à contours irréguliers spiculés, pouvant s'excaver et envahir la paroi"
+     ],
+     "traps": [
+      "⚠ « Double contour de l'arc inférieur droit / signe du rétrécissement mitral » = autre contexte (piège)",
+      "⚠ « Pathognomonique du rétrécissement mitral » = FAUX"
+     ],
+     "vu": "Vu : 26J Q33, 24N Q18, 24R Q25 (≥3×)"
+    },
+    {
+     "h": "Contre-indications de la ponction-biopsie trans-thoracique scanno-guidée",
+     "facts": [
+      "Troubles de l'hémostase ; HTAP sévère ; insuffisance respiratoire sévère ; patient non coopérant ; suspicion de kyste hydatique"
+     ],
+     "traps": [
+      "⚠ Complications de la biopsie : PNEUMOTHORAX, hémorragie alvéolaire, hémothorax, embolie gazeuse (et non « collapsus » ou « atélectasie »)"
+     ],
+     "vu": "Vu : 22N Q33, 21N Q14, 20R Q14, 19N Q13-14, 18N Q13-14 (≥6×)"
+    }
+   ]
+  },
+  {
+   "r": 10,
+   "title": "LES TUMEURS OSSEUSES MALIGNES",
+   "meta": "— • ~2.07 Q/examen — 29 Q (4.1%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Ostéosarcome — terrain et sémiologie radiologique",
+     "facts": [
+      "Tumeur maligne ostéoformatrice ; sujet jeune ; siège MÉTAPHYSAIRE des os longs (près du genou, loin du coude)",
+      "Lésion MIXTE (ostéolyse + ostéocondensation), ostéolyse perméative/mitée (type III/IC de Lodwick)",
+      "Réaction périostée agressive : éperon de Codman, feu d'herbe, bulbe d'oignon ; envahit les parties molles"
+     ],
+     "traps": [
+      "⚠ « Réaction périostée pleine, continue et homogène » = signe de bénignité, PAS ostéosarcome",
+      "⚠ « Ostéolyse de type IA » = lésion bénigne, pas un ostéosarcome",
+      "⚠ Siège épiphysaire = oriente vers chondroblastome / TCG, pas ostéosarcome"
+     ],
+     "vu": "Vu : 26J Q17, 25J Q10, 24N Q38, 24R Q36, 22N Q22, 21N Q26-28, 20N Q28-29 (≥9×)"
+    },
+    {
+     "h": "Bilan d'extension d'une tumeur osseuse maligne",
+     "facts": [
+      "IRM de l'os concerné AVANT la biopsie (extension médullaire et parties molles)",
+      "TDM thoracique (métastases pulmonaires) + scintigraphie osseuse (lésions à distance)"
+     ],
+     "traps": [
+      "⚠ IRM/TDM CÉRÉBRALE dans le bilan d'extension osseux courant = FAUX (distracteur)",
+      "⚠ Demander la biopsie AVANT l'IRM = FAUX (l'IRM précède la biopsie)"
+     ],
+     "vu": "Vu : 26J Q18, 19N Q21, 19R Q45, 18N Q47 (≥4×)"
+    }
+   ]
+  },
+  {
+   "r": 11,
+   "title": "SYNDROME ALVÉOLAIRE ET INTERSTITIEL",
+   "meta": "— • ~2.00 Q/examen — 28 Q (4.0%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Syndrome ALVÉOLAIRE — sémiologie radiologique",
+     "facts": [
+      "Opacité CONFLUENTE, SYSTÉMATISÉE, à LIMITES FLOUES, à BRONCHOGRAMME AÉRIEN",
+      "Évolution RAPIDE ; aspect en « ailes de papillon » dans l'OAP",
+      "Étiologies : pneumopathies infectieuses/virales, OAP, hémorragie, carcinome bronchiolo-alvéolaire"
+     ],
+     "traps": [
+      "⚠ « Opacité à limites nettes, non systématisée, d'évolution lente » = syndrome interstitiel, pas alvéolaire",
+      "⚠ La présence d'un bronchogramme aérien n'exclut PAS une pneumopathie bactérienne ni un cancer"
+     ],
+     "vu": "Vu : 25J Q23, 24N Q23, 24R Q19, 23N Q32, 22N Q27, 21N Q10, 20N Q17, 20R Q3 (≥8×)"
+    },
+    {
+     "h": "Syndrome INTERSTITIEL — sémiologie radiologique",
+     "facts": [
+      "Micronodules à LIMITES NETTES, images en VERRE DÉPOLI",
+      "Épaississement péri-broncho-vasculaire et des septa ; images kystiques / rayon de miel (fibrose)",
+      "Évolution plutôt LENTE ; lésions non systématisées"
+     ],
+     "traps": [
+      "⚠ « Micronodules à limites floues / opacités confluentes systématisées » = syndrome alvéolaire",
+      "⚠ Rayon de miel = fibrose interstitielle, pas un syndrome alvéolaire"
+     ],
+     "vu": "Vu : 26J Q30, 25J Q22, 20N Q18, 20R Q4, 19N Q4, 18N Q11 (≥6×)"
+    }
+   ]
+  },
+  {
+   "r": 12,
+   "title": "EXPLORATION RADIOLOGIQUE DE L'APPAREIL URINAIRE",
+   "meta": "— • ~1.79 Q/examen — 25 Q (3.6%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "AUSP (arbre urinaire sans préparation) et URO-SCANNER",
+     "facts": [
+      "AUSP : doit couvrir TOUT l'appareil urinaire ; analyse squelette, bords des psoas, ombres rénales, trajet urétéral",
+      "Uro-scanner SANS contraste = 1re intention devant une colique néphrétique (recherche de calcul)",
+      "URO-IRM sans gadolinium (femme enceinte, dilatation)"
+     ],
+     "traps": [
+      "⚠ L'UIV n'est plus l'examen de 1re intention (largement remplacée par l'uro- scanner)",
+      "⚠ L'AUSP ne fait pas le diagnostic de cancer de prostate"
+     ],
+     "vu": "Vu : 26J Q40+Q42, 24N Q42-43, 24R Q38-39, 21R Q34 (≥6×)"
+    },
+    {
+     "h": "Urétro-cystographie rétrograde (UCR) — indications",
+     "facts": [
+      "Recherche de STÉNOSE URÉTRALE ; valve de l'urètre postérieur (VUP) chez le garçon",
+      "Recherche de reflux vésico-urétéral (par cystographie mictionnelle)"
+     ],
+     "traps": [
+      "⚠ UIV pour explorer une sténose urétrale = FAUX (c'est l'UCR)"
+     ],
+     "vu": "Vu : 24R Q41, 23N Q40-41, 22N Q39, 20N Q43, 19N Q43, 19R Q10 (≥6×)"
+    }
+   ]
+  },
+  {
+   "r": 13,
+   "title": "LES TUMEURS OSSEUSES BÉNIGNES",
+   "meta": "— • ~1.71 Q/examen — 24 Q (3.4%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Caractères radiologiques communs de BÉNIGNITÉ",
+     "facts": [
+      "Ostéolyse géographique TYPE IA de Lodwick (à l'emporte-pièce) avec liseré de condensation marginale",
+      "RESPECT de la corticale ; réaction périostée (si présente) continue, pleine et homogène ; évolution lente"
+     ],
+     "traps": [
+      "⚠ Ostéolyse mitée/perméative, réaction plurilamellaire, éperon de Codman, infiltration des parties molles, réaction spiculée = signes de MALIGNITÉ (jamais bénin)"
+     ],
+     "vu": "Vu : 26J Q19-20, 25J Q11-12, 24N Q36-37, 24R Q34-35, 23N Q11-12 (≥10×)"
+    },
+    {
+     "h": "Chondrome / enchondrome et autres bénignes typiques",
+     "facts": [
+      "Chondrome : tumeur CARTILAGINEUSE, la plus fréquente des os de la MAIN, lacune à calcifications ; peut dégénérer (chondrosarcome)",
+      "Ostéome ostéoïde : douleur NOCTURNE calmée par l'ASPIRINE, nidus avec ostéocondensation périphérique",
+      "Ostéochondrome (exostose) : métaphysaire, sessile ou pédiculé, peut dégénérer"
+     ],
+     "traps": [
+      "⚠ Ostéome ostéoïde « jamais douloureux » = FAUX (douleur nocturne typique)",
+      "⚠ Chondrome présenté comme « tumeur ostéoblastique / kystique » = FAUX (cartilagineuse)"
+     ],
+     "vu": "Vu : 26J Q20-21, 25J Q12, 23N Q12, 21N Q25, 21R Q13, 19N Q20, 18N Q43-44 (≥8×)"
+    }
+   ]
+  },
+  {
+   "r": 14,
+   "title": "EXPLORATION RADIOLOGIQUE DU SEIN",
+   "meta": "— • ~1.57 Q/examen — 22 Q (3.1%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Indications préférentielles de l'ÉCHOGRAPHIE mammaire (vs mammographie)",
+     "facts": [
+      "1re intention chez la FEMME JEUNE (< 30 ans), ENCEINTE ou ALLAITANTE, et sur SEINS DENSES",
+      "Contexte de mastite / abcès / inflammation mammaire ; traumatisme",
+      "Complément de la mammographie pour caractériser une lésion (kystique vs solide)"
+     ],
+     "traps": [
+      "⚠ L'échographie n'est PAS l'examen des microcalcifications (c'est la mammographie)",
+      "⚠ Mammographie en 1re intention chez la femme allaitante / sein inflammatoire = FAUX"
+     ],
+     "vu": "Vu : 26J Q47, 25J Q46, 24R Q44-45+Q49, 22N Q47-48, 21N Q41-43, 21R Q36, 19R Q1-2 (≥9×)"
+    },
+    {
+     "h": "Diagnostics différentiels d'une collection / masse du sein en échographie",
+     "facts": [
+      "Mastite compliquée ou non d'ABCÈS mammaire ; dystrophie kystique ; hématome ; tumeur bénigne vs cancer"
+     ],
+     "traps": [
+      "⚠ TDM mammaire / galactographie comme examens de débrouillage = FAUX (la galactographie explore un écoulement)"
+     ],
+     "vu": "Vu : 24R Q43, 22N Q47, 21N Q41, 20R Q41 (≥4×)"
+    }
+   ]
+  },
+  {
+   "r": 15,
+   "title": "ABDOMEN AIGU",
+   "meta": "— • ~1.57 Q/examen — 22 Q (3.1%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Volvulus du côlon sigmoïde — signes radiologiques",
+     "facts": [
+      "Image en « ARCEAU » / « grain de café » du sigmoïde, ampoule rectale VIDE",
+      "Signe du TOURBILLON au scanner ; arrêt en « bec d'oiseau » au lavement"
+     ],
+     "traps": [
+      "⚠ Image en « trognon de pomme » = sténose tumorale colique, pas un volvulus",
+      "⚠ Image en cocarde / cible = invagination intestinale"
+     ],
+     "vu": "Vu : 25J Q2, 24N Q10 (≥2×)"
+    },
+    {
+     "h": "Pneumopéritoine et causes d'« abdomen aigu non chirurgical » trompeuses",
+     "facts": [
+      "Pneumopéritoine = croissant gazeux clair sous-diaphragmatique sur ASP/radio centrée sur les coupoles DEBOUT",
+      "Causes médicales simulant un abdomen aigu : IDM, pancréatite aiguë, perforation d'ulcère, infarctus mésentérique"
+     ],
+     "traps": [
+      "⚠ Lithiase vésiculaire SIMPLE / appendicite ne donnent pas de pneumopéritoine",
+      "⚠ Aérobilie et calcifications sous-hépatiques ≠ pneumopéritoine"
+     ],
+     "vu": "Vu : 24N Q11-12, 22N Q13+Q16, 21R Q48-50, 20N Q37-38, 20R Q16-17 (≥8×)"
+    },
+    {
+     "h": "Examen de 1re intention devant une occlusion / urgence abdominale",
+     "facts": [
+      "ASP DEBOUT (niveaux hydro-aériques : grêle = centraux, plus larges que hauts ; côlon = périphériques, plus hauts que larges)",
+      "Angioscanner abdomino-pelvien si suspicion vasculaire (anévrysme rompu, dissection, infarctus mésentérique)"
+     ],
+     "traps": [
+      "⚠ IRM abdominale en 1re intention en urgence = FAUX",
+      "⚠ Endoscopie / fibroscopie comme examen radiologique d'urgence d'occlusion = FAUX"
+     ],
+     "vu": "Vu : 24R Q12, 22N Q14, 21R Q47, 20N Q36, 18N Q20 (≥5×)"
+    }
+   ]
+  },
+  {
+   "r": 16,
+   "title": "IMAGERIE DES VOIES BILIAIRES",
+   "meta": "— • ~1.50 Q/examen — 21 Q (3.0%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Lithiase biliaire — signe échographique cardinal",
+     "facts": [
+      "Image HYPERÉCHOGÈNE avec CÔNE D'OMBRE postérieur, mobile et déclive",
+      "Hyposignal T2 en bili-IRM ; non hypervascularisée au Doppler"
+     ],
+     "traps": [
+      "⚠ « Renforcement postérieur des échos » = c'est un kyste, pas une lithiase (qui donne un cône d'ombre)",
+      "⚠ « Toujours radio-opaque à l'ASP / toujours visible au scanner » = FAUX (la plupart sont radio-transparents)",
+      "⚠ Mobilité = signe de bénignité, pas de malignité"
+     ],
+     "vu": "Vu : 26J Q11, 25J Q3, 24R Q10, 22N Q8, 21R Q45, 20N Q33, 18N Q17 (≥7×)"
+    },
+    {
+     "h": "Cholécystite aiguë lithiasique — critères échographiques",
+     "facts": [
+      "Paroi vésiculaire ÉPAISSIE > 4 mm + lithiase ; épanchement et infiltration de la graisse péri-vésiculaire ; Murphy échographique"
+     ],
+     "traps": [
+      "⚠ « Paroi fine < 4 mm, bile fluide » = vésicule normale, pas une cholécystite",
+      "⚠ Complications de la lithiase = cholécystite, angiocholite, pancréatite (et non « cancer/polype » d'emblée)"
+     ],
+     "vu": "Vu : 26J Q12, 25J Q3, 24R Q10, 23N Q19, 21N Q31, 19N Q32 (≥6×)"
+    },
+    {
+     "h": "Stratégie d'exploration de la voie biliaire principale",
+     "facts": [
+      "Échographie hépatobiliaire en 1re intention ; BILI-IRM (cholangio-IRM) = référence non invasive ; écho-endoscopie pour les petits calculs cholédociens"
+     ],
+     "traps": [
+      "⚠ ASP / angioscanner / artériographie pour explorer les voies biliaires = FAUX"
+     ],
+     "vu": "Vu : 26J Q10, 23N Q16-17, 21N Q30, 19N Q31, 19R Q37 (≥5×)"
+    }
+   ]
+  },
+  {
+   "r": 17,
+   "title": "SYNDROME OBSTRUCTIF DES VOIES URINAIRES",
+   "meta": "— • ~1.36 Q/examen — 19 Q (2.7%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Bilan d'un syndrome obstructif urinaire bas / prostatique",
+     "facts": [
+      "IRM PROSTATIQUE pour le bilan local (signe le plus répété de cette leçon)",
+      "Échographie en 1re intention (normale au stade de début) ; sténose urétrale comme cause obstructive",
+      "Uro-scanner sans contraste pour le retentissement et la cause"
+     ],
+     "traps": [
+      "⚠ L'échographie peut être normale au tout début → ne pas l'utiliser seule pour éliminer l'obstruction",
+      "⚠ AUSP / UIV comme examen princeps de l'obstruction prostatique = FAUX"
+     ],
+     "vu": "Vu : 26J Q43-44, 25J Q41+Q43, 23N Q43, 22N Q44, 21N Q48, 21R Q35 (≥7×)"
+    }
+   ]
+  },
+  {
+   "r": 18,
+   "title": "IMAGERIE DES AVC",
+   "meta": "— • ~1.29 Q/examen — 18 Q (2.6%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Signes PRÉCOCES (< 6 h) de l'AVC ischémique au scanner SPC",
+     "facts": [
+      "HYPERDENSITÉ spontanée de l'artère cérébrale moyenne (sylvienne) = thrombus",
+      "Effacement du RUBAN CORTICAL / insulaire avec dédifférenciation substance grise–blanche",
+      "Effacement du noyau LENTICULAIRE ; effacement des sillons corticaux"
+     ],
+     "traps": [
+      "⚠ « Hyperdensité spontanée des méninges » = HSA, pas un AVC ischémique",
+      "⚠ Prise de contraste intense et diffuse / gyriforme = stade tardif (subaigu), pas précoce"
+     ],
+     "vu": "Vu : 26J Q3, 25J Q38, 20N Q5, 19N Q26 (≥4×)"
+    },
+    {
+     "h": "Chronologie densitométrique de l'infarctus constitué",
+     "facts": [
+      "< 24 h : signes précoces subtils ; 24 h–1 mois : HYPODENSITÉ SYSTÉMATISÉE à un territoire vasculaire",
+      "Au-delà : cavité porencéphalique séquellaire (hypodensité hydrique rétractile)"
+     ],
+     "traps": [
+      "⚠ « Hyperdensité spontanée systématisée » d'un infarctus = FAUX (l'infarctus est HYPODENSE)",
+      "⚠ « Hypodensité mal systématisée / en lentille biconvexe » = autre diagnostic"
+     ],
+     "vu": "Vu : 24N Q6, 24R Q6, 22N Q7, 21N Q7, 21R Q7, 18N Q28 (≥6×)"
+    },
+    {
+     "h": "Hématome intra-cérébral (AVC hémorragique)",
+     "facts": [
+      "Diagnostiqué dès les premières minutes sur le scanner SPC (hyperdensité spontanée intra-parenchymateuse)",
+      "Étiologie n°1 = HTA ; autres : rupture d'anévrysme/MAV, troubles de la coagulation"
+     ],
+     "traps": [
+      "⚠ « Invisible avant 24 h, mieux vu sur IRM, diagnostic clinique » = FAUX (visible d'emblée au scanner)",
+      "⚠ Un traumatisme minime n'est pas une cause d'hématome intracérébral non traumatique"
+     ],
+     "vu": "Vu : 25J Q37, 20N Q6, 18N Q26-27 (≥4×)"
+    }
+   ]
+  },
+  {
+   "r": 19,
+   "title": "IMAGERIE DES INFECTIONS PULMONAIRES",
+   "meta": "— • ~1.29 Q/examen — 18 Q (2.6%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Primo-infection tuberculeuse — sémiologie",
+     "facts": [
+      "Suit le 1er contact avec le BK ; souvent SANS traduction radiologique",
+      "Forme typique = COMPLEXE PRIMAIRE (chancre d'inoculation + adénopathie satellite)",
+      "Peut donner un nodule de faible tonalité à la base droite ; nodule calcifié séquellaire"
+     ],
+     "traps": [
+      "⚠ « Présente TOUJOURS une traduction radiologique » = FAUX",
+      "⚠ Germe ANAÉROBIE = FAUX (le BK est aérobie strict)"
+     ],
+     "vu": "Vu : 22N Q36, 21N Q16, 21R Q31, 20N Q23 (≥4×)"
+    },
+    {
+     "h": "Tuberculose pulmonaire commune et COVID-19",
+     "facts": [
+      "TB commune : excavations APICALES, micronodules « arbre en bourgeon », opacités nodulaires/alvéolaires, ADP médiastinale",
+      "COVID-19 : verre dépoli bilatéral périphérique des bases, classification CO- RADS, risque d'embolie pulmonaire, surinfection bactérienne possible"
+     ],
+     "traps": [
+      "⚠ « COVID = origine virale rare, nettoyage radiologique précoce » = FAUX (dissociation radio-clinique : retard radiologique)",
+      "⚠ Angioscanner systématique au COVID = FAUX (si suspicion d'EP seulement)"
+     ],
+     "vu": "Vu : 25J Q30-31, 24N Q16, 24R Q22+Q24 (≥5×)"
+    }
+   ]
+  },
+  {
+   "r": 20,
+   "title": "IMAGERIE DU TUBE DIGESTIF",
+   "meta": "— • ~1.29 Q/examen — 18 Q (2.6%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Examen de référence du rectum et des MICI",
+     "facts": [
+      "IRM PELVIENNE pour le rectum (cancer, fistules périnéales) et le bilan d'extension",
+      "Entéro-scanner/IRM dans les MICI : épaississement digestif, sclérolipomatose, adénopathies mésentériques, fistules"
+     ],
+     "traps": [
+      "⚠ Coloscopie / lavement baryté présentés comme examen radiologique d'extension = FAUX (la coloscopie n'est pas de l'imagerie en coupe)",
+      "⚠ Échographie/scanner pelvien comme référence du bas rectum = FAUX"
+     ],
+     "vu": "Vu : 25J Q1, 24N Q14, 21N Q35, 21R Q44, 20N Q32, 20R Q21, 19N Q36, 18N Q19 (≥8×)"
+    },
+    {
+     "h": "Sténose tumorale et atrésie de l'œsophage",
+     "facts": [
+      "Cancer colique : image en « TROGNON DE POMME » (sténose courte, irrégulière, asymétrique, angles aigus)",
+      "Atrésie de l'œsophage : anomalie congénitale la plus fréquente ; type III de Ladd le plus fréquent ; sonde enroulée dans le cul-de-sac supérieur"
+     ],
+     "traps": [
+      "⚠ Image en cocarde/cible/grain de café ≠ sténose tumorale œsophagienne",
+      "⚠ Sténose bénigne = courte, régulière, raccordement en pente douce (à l'opposé du trognon de pomme)"
+     ],
+     "vu": "Vu : 26J Q38-39, 24N Q10, 20N Q35, 19N Q38, 19R Q36 (≥5×)"
+    }
+   ]
+  },
+  {
+   "r": 21,
+   "title": "EXPLORATION RADIOLOGIQUE DU RACHIS",
+   "meta": "— • ~1.21 Q/examen — 17 Q (2.4%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Incidences radiographiques du rachis et éléments analysés",
+     "facts": [
+      "Incidences de FACE, de PROFIL, OBLIQUES (3/4, étude des isthmes et foramens), face haute bouche ouverte (C1-C2), clichés DYNAMIQUES flexion/extension",
+      "Analyse : statique rachidienne, hauteur des corps vertébraux, espaces intervertébraux, foramens, isthmes, pédicules, massifs articulaires postérieurs"
+     ],
+     "traps": [
+      "⚠ Les incidences obliques explorent surtout les ISTHMES et FORAMENS (pièges fréquents avec le corps vertébral)",
+      "⚠ Confondre l'étude de la statique (clichés debout) avec un cliché de profil couché"
+     ],
+     "vu": "Vu : 25J Q17, 24N Q40-41, 23N Q14-15, 22N Q24-25, 20R Q30, 18N Q49 (≥9×)"
+    },
+    {
+     "h": "Signes radiologiques de l'arthrose rachidienne",
+     "facts": [
+      "PINCEMENT de l'interligne articulaire",
+      "OSTÉOCONDENSATION sous-chondrale",
+      "OSTÉOPHYTOSE marginale",
+      "GÉODES sous-chondrales"
+     ],
+     "traps": [
+      "⚠ SYNDESMOPHYTES = spondylarthrite ankylosante, PAS arthrose (à ne pas confondre avec l'ostéophyte)"
+     ],
+     "vu": "Vu : 18N Q50 (signes classiques de l'arthrose)"
+    }
+   ]
+  },
+  {
+   "r": 22,
+   "title": "EXPLORATION RADIOLOGIQUE D'UNE MASSE PELVIENNE",
+   "meta": "— • ~1.14 Q/examen — 16 Q (2.3%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Examen de 1re intention devant une masse pelvienne",
+     "facts": [
+      "ÉCHOGRAPHIE (sus-pubienne + endovaginale) en 1re intention ; IRM en 2e intention pour caractériser/étendre",
+      "Kyste fonctionnel : masse à contrôler en échographie au cycle suivant"
+     ],
+     "traps": [
+      "⚠ TDM pelvienne / cystographie / UIV / ASP / artériographie en 1re intention = FAUX (distracteurs très répétés)",
+      "⚠ PET-scanner comme examen de débrouillage = FAUX"
+     ],
+     "vu": "Vu : 26J Q48+Q50, 24N Q47+Q50, 24R Q48, 21R Q37+Q40, 19R Q3+Q9 (≥8×)"
+    },
+    {
+     "h": "Diagnostics d'une masse pelvienne DOULOUREUSE aiguë",
+     "facts": [
+      "Grossesse extra-utérine (GEU)",
+      "Torsion de kyste ovarien",
+      "Fibrome utérin en nécrobiose aseptique"
+     ],
+     "traps": [
+      "⚠ Grossesse intra-utérine simple / appendicite / endométrite ne sont pas la réponse attendue à « masse pelvienne aiguë »"
+     ],
+     "vu": "Vu : 26J Q49, 24R Q47, 21R Q39, 19R Q8 (≥4×)"
+    }
+   ]
+  },
+  {
+   "r": 23,
+   "title": "LES OSTÉO-ARTHRITES — OSTÉOMYÉLITE",
+   "meta": "— • ~1.00 Q/examen — 14 Q (2.0%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Ostéomyélite aiguë vs chronique — sémiologie",
+     "facts": [
+      "Aiguë : ostéolyse mitée métaphysaire, réaction périostée, gonflement des parties molles ; SÉQUESTRE osseux",
+      "Chronique : remodelage et ÉPAISSISSEMENT de la corticale, séquestre, fistules, géodes en miroir"
+     ],
+     "traps": [
+      "⚠ « Réaction périostée en feu d'herbe / éperon de Codman » = malignité (ostéosarcome), pas ostéomyélite",
+      "⚠ Localisation épiphysaire d'emblée = atypique pour l'ostéomyélite hématogène (métaphysaire)"
+     ],
+     "vu": "Vu : 26J Q23-24, 25J Q14-15, 24R Q37, 22N Q23, 20R Q29, 19N Q23, 19R Q48, 18N Q48 (≥9×)"
+    },
+    {
+     "h": "Abcès de Brodie (ostéomyélite chronique localisée)",
+     "facts": [
+      "Lacune de type IA de Lodwick avec OSTÉOSCLÉROSE marginale, métaphysaire, peut contenir un séquestre",
+      "Diagnostic différentiel principal = OSTÉOME OSTÉOÏDE"
+     ],
+     "traps": [
+      "⚠ Présenté comme « tumeur cartilagineuse » = FAUX (origine infectieuse)"
+     ],
+     "vu": "Vu : 21N Q29, 21R Q17, 23N Q13, 20R Q28, 18N Q48 (≥5×)"
+    }
+   ]
+  },
+  {
+   "r": 24,
+   "title": "SYNDROME BRONCHIQUE ET TROUBLES DE LA VENTILATION",
+   "meta": "— • ~1.00 Q/examen — 14 Q (2.0%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Signes DIRECTS et INDIRECTS de l'atélectasie (collapsus)",
+     "facts": [
+      "Direct : opacité rétractile + DÉPLACEMENT et DÉFORMATION du hile attiré vers le lobe collabé ; déplacement scissural vers le côté collabé",
+      "Indirects (de RÉTRACTION) : attraction du médiastin vers le côté pathologique, surélévation de la coupole homolatérale, PINCEMENT des espaces intercostaux, hyperaération compensatrice controlatérale"
+     ],
+     "traps": [
+      "⚠ ABAISSEMENT de la coupole / ÉLARGISSEMENT des espaces intercostaux = signes d'hyperinflation, à l'OPPOSÉ de l'atélectasie (pièges répétés)",
+      "⚠ Refoulement du médiastin vers le côté controlatéral = effet de masse, pas une atélectasie pure"
+     ],
+     "vu": "Vu : 25J Q26, 24N Q28, 24R Q16, 23N Q38, 22N Q34, 21N Q19, 20N Q21, 19N Q6, 19R Q30, 18N Q7 (≥10×)"
+    },
+    {
+     "h": "Corps étranger inhalé et trouble de ventilation localisé",
+     "facts": [
+      "PIÉGEAGE d'air sur les clichés inspiration/expiration (emphysème obstructif localisé)",
+      "Rechercher un syndrome de pénétration ; bronchoscopie en urgence pour extraction ; risque vital si migration trachéale"
+     ],
+     "traps": [
+      "⚠ « Une simple surveillance suffit » devant un corps étranger inhalé = FAUX"
+     ],
+     "vu": "Vu : 18N Q40 (corps étranger / piégeage)"
+    }
+   ]
+  },
+  {
+   "r": 25,
+   "title": "SYNDROME DE MASSE RÉNALE",
+   "meta": "— • ~0.86 Q/examen — 12 Q (1.7%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Kyste rénal SIMPLE (Bosniak I) — critères",
+     "facts": [
+      "Contenu LIQUIDIEN PUR, paroi FINE, contours réguliers, NON vascularisé au Doppler/après injection",
+      "Échographie en 1re intention ; pas besoin de confirmation histologique"
+     ],
+     "traps": [
+      "⚠ « Paroi épaissie, contours irréguliers, vascularisé » = kyste atypique/malin, PAS un kyste simple",
+      "⚠ L'AUSP/UIV comme examen de choix d'une masse rénale = FAUX (échographie puis uro-TDM)"
+     ],
+     "vu": "Vu : 25J Q42, 24N Q44, 20N Q41, 19N Q44, 18N Q35 (≥5×)"
+    },
+    {
+     "h": "Classification de BOSNIAK et caractérisation d'un kyste atypique",
+     "facts": [
+      "Bosniak I = kyste simple bénin ; type IV = suspect de malignité (paroi/cloisons épaisses rehaussées, végétations)",
+      "Kyste atypique : exploration par TDM/IRM avec et sans injection ; surveillance ou geste selon le type"
+     ],
+     "traps": [
+      "⚠ Classer un kyste simple en « type IV » = FAUX",
+      "⚠ « L'échographie suffit pour un kyste atypique » = FAUX (TDM/IRM nécessaires)"
+     ],
+     "vu": "Vu : 24N Q44, 24R Q40, 22N Q40 (≥3×)"
+    }
+   ]
+  },
+  {
+   "r": 26,
+   "title": "IMAGERIE DU PANCRÉAS",
+   "meta": "— • ~0.79 Q/examen — 11 Q (1.6%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Pancréatite aiguë — diagnostic et score de Balthazar",
+     "facts": [
+      "Diagnostic = douleur abdominale aiguë + lipasémie > 3 N ; TDM injectée à 48–72 h pour la GRAVITÉ",
+      "Densification de la graisse péri-pancréatique = stade C de Balthazar ; nécrose = zone non rehaussée",
+      "Un scanner NORMAL n'élimine PAS une pancréatite ; faux kyste = complication tardive"
+     ],
+     "traps": [
+      "⚠ « Échographie = examen de référence en urgence » = FAUX (TDM ; l'écho cherche la lithiase)",
+      "⚠ « Scanner dès la 1re heure pour un diagnostic fiable » = FAUX (réalisé à 48–72 h pour le pronostic)",
+      "⚠ « Balthazar repose sur la lipasémie » = FAUX (score morphologique TDM)"
+     ],
+     "vu": "Vu : 26J Q8, 24N Q13, 24R Q11 (≥3×)"
+    },
+    {
+     "h": "Adénocarcinome et pancréatite chronique",
+     "facts": [
+      "ADK = type histologique le plus fréquent ; signes indirects = dilatation des voies biliaires et du Wirsung ; IRM > TDM/écho pour la détection ; queue = limite de l'échographie",
+      "Pancréatite chronique : CALCIFICATIONS parenchymateuses, dilatation du Wirsung, ATROPHIE glandulaire"
+     ],
+     "traps": [
+      "⚠ « Échographie = examen le plus performant pour les pseudo-anévrysmes » = FAUX (TDM/angio)",
+      "⚠ « Hypervascularisation intense au temps artériel » de l'ADK = FAUX (tumeur HYPO-vascularisée)"
+     ],
+     "vu": "Vu : 26J Q7+Q9, 23N Q22, 21N Q32, 19N Q33 (≥5×)"
+    }
+   ]
+  },
+  {
+   "r": 27,
+   "title": "RADIOLOGIE INTERVENTIONNELLE",
+   "meta": "— • ~0.64 Q/examen — 9 Q (1.3%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Technique de Seldinger et radiologie vasculaire",
+     "facts": [
+      "Seldinger = étape initiale d'abord vasculaire (ponction → guide → cathéter de calibre variable)",
+      "Permet des gestes THÉRAPEUTIQUES (pas seulement diagnostiques) : embolisation des hémoptysies, traitement de certaines tumeurs"
+     ],
+     "traps": [
+      "⚠ « Chirurgie à cœur ouvert / seulement diagnostique / sans risque » = FAUX",
+      "⚠ Guidage par scanner « tout au long » d'un geste vasculaire = FAUX (scopie pour l'endovasculaire)"
+     ],
+     "vu": "Vu : 25J Q32, 24N Q17 (≥2×)"
+    },
+    {
+     "h": "Microbiopsie percutanée guidée — contre-indications et complications",
+     "facts": [
+      "Microbiopsie sous guidage échographique ou scanner ; CI : troubles de l'hémostase, HTAP, insuffisance respiratoire sévère, suspicion de kyste hydatique"
+     ],
+     "traps": [
+      "⚠ Complications : pneumothorax, hémorragie intra-alvéolaire, hémomédiastin (et non « collapsus »)",
+      "⚠ Biopsie chirurgicale / bronchoscopie / cytoponction ≠ microbiopsie percutanée"
+     ],
+     "vu": "Vu : 25J Q33, 24N Q19, 21R Q28, 20N Q13-14 (≥4×)"
+    }
+   ]
+  },
+  {
+   "r": 28,
+   "title": "EXPLORATION RADIOLOGIQUE DU NODULE DU SEIN",
+   "meta": "— • ~0.64 Q/examen — 9 Q (1.3%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Caractérisation d'un nodule en échographie/mammographie",
+     "facts": [
+      "Nodule BÉNIN (type fibroadénome) : ovale, grand axe PARALLÈLE à la peau, contours réguliers, macrocalcifications en « pop-corn », fréquent < 30 ans",
+      "Kyste compliqué : cloisons épaisses, végétations endokystiques → vérification cytologique"
+     ],
+     "traps": [
+      "⚠ « Contours mal limités / non parallèle à la peau » = critères de MALIGNITÉ",
+      "⚠ Microcalcifications « rondes et régulières / poussiéreuses » à tort présentées comme suspectes : ce sont les microcalcifications VERMICULAIRES, branchées, < 0,5 mm qui inquiètent"
+     ],
+     "vu": "Vu : 25J Q45+Q47-48 (≥3×)"
+    },
+    {
+     "h": "Examen adapté à l'exploration d'un nodule du sein",
+     "facts": [
+      "ÉCHOGRAPHIE (femme jeune) + MAMMOGRAPHIE (microcalcifications) ; biopsie sous guidage échographique pour la preuve"
+     ],
+     "traps": [
+      "⚠ IRM mammaire / galactographie / TDM en 1re ligne pour un nodule = FAUX (galactographie = écoulement mamelonnaire)"
+     ],
+     "vu": "Vu : 24N Q49, 23N Q47, 20N Q46, 20R Q40 (≥4×)"
+    }
+   ]
+  },
+  {
+   "r": 29,
+   "title": "SYNDROME PLEURAL",
+   "meta": "— • ~0.57 Q/examen — 8 Q (1.1%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "PNEUMOTHORAX — sémiologie radiologique",
+     "facts": [
+      "HYPERCLARTÉ avasculaire périphérique avec MOIGNON pulmonaire rétracté contre le médiastin",
+      "Si compressif : élargissement des espaces intercostaux, abaissement de la coupole, refoulement du médiastin vers le côté CONTROLATÉRAL"
+     ],
+     "traps": [
+      "⚠ « ATTRACTION du hile vers le pneumothorax » = FAUX (c'est un refoulement/rétraction inverse) — piège répété 4×",
+      "⚠ Surélévation de la coupole homolatérale / attraction du médiastin homolatéral = atélectasie, pas pneumothorax"
+     ],
+     "vu": "Vu : 26J Q31, 24R Q17, 22N Q35, 21R Q29, 20N Q20 (≥5×)"
+    },
+    {
+     "h": "Épanchement pleural liquidien de FAIBLE abondance — détection",
+     "facts": [
+      "Cliché en DÉCUBITUS LATÉRAL à rayon horizontal ; ÉCHOGRAPHIE de la base thoracique",
+      "Opacité déclive effaçant la coupole / le bord du cœur (signe de la silhouette)"
+     ],
+     "traps": [
+      "⚠ Cliché en expiration forcée / position assise inspiration profonde / décubitus dorsal rayon vertical = non adaptés pour un épanchement minime"
+     ],
+     "vu": "Vu : 23N Q37+Q39, 18N Q6 (≥2×)"
+    }
+   ]
+  },
+  {
+   "r": 30,
+   "title": "LES SPONDYLODISCITES",
+   "meta": "— • ~0.14 Q/examen — 2 Q (0.3%)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Spondylodiscite infectieuse — sémiologie radiologique",
+     "facts": [
+      "PINCEMENT discal précoce, érosion des plateaux vertébraux, GÉODES EN MIROIR de part et d'autre du disque",
+      "Tassement cunéiforme, séquestres osseux ; IRM = examen le plus sensible et précoce"
+     ],
+     "traps": [
+      "⚠ « Vertèbre ivoire » = métastase ostéocondensante / Hodgkin, PAS une spondylodiscite",
+      "⚠ L'analyse porte sur les corps vertébraux et le disque (pas sur les lames/apophyses transverses)"
+     ],
+     "vu": "Vu : 25J Q16, 24N Q39 (≥2×)"
+    }
+   ]
+  }
+ ]
+}

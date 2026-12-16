@@ -1,0 +1,1138 @@
+{
+ "slug": "s10-med-legal-ethique",
+ "pdf": "med-legale-ethique-travail-deonto_qe_by_claude.ai.pdf",
+ "lessons": [
+  {
+   "r": 1,
+   "title": "ÉTHIQUE ET RECHERCHE",
+   "meta": "— • ~3.77 Q/examen",
+   "src": "Source : ethique-aio.pdf — Éthique & Déontologie FMPM Les 3 principes du Rapport de Belmont (1979) — la distinction la plus testée",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "Respect des personnes → autonomie + consentement éclairé + vie privée",
+      "Bienfaisance / Non-malfaisance → MAXIMISER les bénéfices, MINIMISER les risques",
+      "Justice → ÉVITER L'EXPLOITATION + sélection équitable des sujets"
+     ],
+     "traps": [
+      "⚠ Piège récurrent : « justice = minimiser les risques » → FAUX (c'est non- malfaisance)",
+      "⚠ « non-malfaisance = éviter l'exploitation » → FAUX (c'est la justice)",
+      "⚠ Le VOLONTARIAT concrétise le RESPECT DE L'AUTONOMIE (pas la bienfaisance)"
+     ],
+     "vu": "Vu : R2025 Q11-12, N2025 Q15, M2022 Q41, M2020 Q44-48, Nov2024 Q11 (≥10×)"
+    },
+    {
+     "h": "Documents historiques de l'éthique de la recherche",
+     "facts": [
+      "Code de Nuremberg (1947) — suite aux expériences nazies sur les prisonniers ; a imposé le CONSENTEMENT ÉCLAIRÉ",
+      "Déclaration d'Helsinki (1964, AMM) ; Rapport de Belmont (1979, 3 principes)"
+     ],
+     "traps": [
+      "⚠ Charte d'Ottawa & déclaration d'Alma-Ata = promotion de la santé / soins primaires — JAMAIS la réponse en éthique de la recherche",
+      "⚠ Chez les prisonniers, c'est le VOLONTARIAT qui est compromis (coercition)"
+     ],
+     "vu": "Vu : R2025 Q16, Jun2024 Q44-45, Jul2024 Q44-45, M2023 Q36-38 (≥8×)"
+    },
+    {
+     "h": "Inconduite scientifique (FFP) — fabrication vs falsification vs plagiat",
+     "facts": [
+      "FABRICATION = création de données NON RÉELLES (inventées)",
+      "FALSIFICATION = MANIPULATION / altération de données réelles",
+      "PLAGIAT = utilisation non autorisée des idées d'autrui sans citation"
+     ],
+     "traps": [
+      "⚠ Ne pas confondre fabrication (inventer) et falsification (manipuler) — piège systématique"
+     ],
+     "vu": "Vu : R2025 Q17, Jun2024 Q46, Jul2024 Q46, M2021 Q49, M2020 Q41 (≥6×)"
+    },
+    {
+     "h": "Le consentement VALIDE du participant — ses composantes",
+     "facts": [
+      "Volontariat (liberté de choix) + Information adéquate + Compréhension + Prise de décision",
+      "Le formulaire doit mentionner : objet, bénéfices potentiels, risques potentiels"
+     ],
+     "traps": [
+      "⚠ La CONFIDENTIALITÉ n'est PAS un critère de validité du consentement",
+      "⚠ Une INDEMNITÉ / rémunération importante n'est PAS un critère (= risque d'incitation excessive)",
+      "⚠ La liste des auteurs ne figure PAS dans le formulaire de consentement"
+     ],
+     "vu": "Vu : M2022 Q43, M2021 Q47, M2020 Q45-47, N2025 Q12 (≥6×)"
+    },
+    {
+     "h": "Validité scientifique vs Valeur sociale",
+     "facts": [
+      "Validité scientifique = MÉTHODOLOGIE de recherche RIGOUREUSE",
+      "Valeur sociale = amélioration de l'état de santé / bénéfice pour la société"
+     ],
+     "traps": [
+      "⚠ « validité scientifique = sélection équitable » → FAUX (c'est la justice)",
+      "⚠ « validité scientifique = amélioration de la santé » → FAUX (c'est la valeur sociale)"
+     ],
+     "vu": "Vu : R2025 Q13, Jun2024 Q41, Jul2024 Q41, M2022 Q42, M2020 Q49 (≥7×)"
+    },
+    {
+     "h": "Authorship (qualité d'auteur) — conduite responsable",
+     "facts": [
+      "Implique d'ACCORDER LE MÉRITE approprié aux chercheurs ayant contribué"
+     ],
+     "traps": [
+      "⚠ L'inclusion non justifiée d'un nom = « gift authorship » = faute",
+      "⚠ Authorship ≠ prévention des conflits d'intérêts, ≠ évaluation par les pairs"
+     ],
+     "vu": "Vu : M2023 Q31, M2022 Q44 (2×)"
+    },
+    {
+     "h": "Recherche internationale, exploitation & études scandaleuses",
+     "facts": [
+      "Recherche internationale = menée dans les pays en développement, FINANCÉE par les pays développés",
+      "Exploitation des populations pauvres → principe de JUSTICE compromis",
+      "Standard universel = meilleur traitement disponible offert au groupe contrôle"
+     ],
+     "traps": [
+      "⚠ Essai AZT (transmission VIH mère-enfant) → problème = USAGE DU PLACEBO dans le groupe contrôle",
+      "⚠ Tuskegee (syphilis) → RESPECT DES PERSONNES violé ; Antonio Benino (fièvre jaune) → VOLONTARIAT violé",
+      "⚠ Personnes vulnérables : autonomie compromise mais PEUVENT participer SOUS conditions (non exclues)"
+     ],
+     "vu": "Vu : R2025 Q14-15, Jun2024 Q42-43, M2020 Q50, M2023 Q40 (≥9×)"
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "title": "RISQUE PROFESSIONNEL EN MILIEU DE SOINS",
+   "meta": "— • ~3.15 Q/examen",
+   "src": "Source : med-travail-aio.pdf — Médecine du travail FMPM Classification des risques professionnels (le cœur du chapitre — à maîtriser",
+   "blocks": [
+    {
+     "h": "absolument)",
+     "facts": [
+      "ORGANISATION du travail → risque ERGONOMIQUE, risque PSYCHOSOCIAL, travail répétitif",
+      "ENVIRONNEMENT du travail → risque CHIMIQUE, PHYSIQUE (bruit, chaleur, froid), BIOLOGIQUE (virus/bactéries/parasites)",
+      "SÉCURITÉ → chute de plain-pied, INCENDIE, ÉLECTRISATION, AES, violence"
+     ],
+     "traps": [
+      "⚠ Chaleur/bruit = ENVIRONNEMENT, PAS sécurité ; chute/incendie = SÉCURITÉ, PAS environnement",
+      "⚠ Risque ergonomique & psychosocial = ORGANISATION, jamais environnement"
+     ],
+     "vu": "Vu : R2025 Q32-35, N2025 Q29-35, Jun2024 Q27-29, Jul2024 Q27-29 (≥15×)"
+    },
+    {
+     "h": "Hiérarchie des moyens de prévention",
+     "facts": [
+      "Le PLUS performant = SUPPRIMER le danger (action à la source)",
+      "Bases de la prévention : moyens techniques + organisationnels + comportement/formation + surveillance médicale"
+     ],
+     "traps": [
+      "⚠ Le moyen le MOINS adapté = AFFICHER le danger",
+      "⚠ Le « fatalisme » et « l'assurance maladie » ne sont JAMAIS des bases de prévention"
+     ],
+     "vu": "Vu : R2025, Jun2024 Q23-24/30, Jul2024 Q23-24/30, N2025 Q30 (≥8×)"
+    },
+    {
+     "h": "Ergonomie & nature de la médecine du travail",
+     "facts": [
+      "Ergonomie = adapter le POSTE de travail aux caractéristiques PHYSIOLOGIQUES et PSYCHOLOGIQUES du travailleur",
+      "Médecine du travail au Maroc = discipline médicale ESSENTIELLEMENT PRÉVENTIVE"
+     ],
+     "traps": [
+      "⚠ « Adapter le travailleur au poste » → FAUX (c'est l'inverse : le poste au travailleur)"
+     ],
+     "vu": "Vu : Jun2024 Q25, Jul2024 Q22/25, M2023 (≥4×)"
+    },
+    {
+     "h": "Cancer professionnel & couverture de l'étudiant",
+     "facts": [
+      "Cancer professionnel le plus fréquent = cancer BRONCHO-PULMONAIRE",
+      "L'étudiant en médecine est couvert (AT) pendant le STAGE HOSPITALIER"
+     ],
+     "traps": [
+      "⚠ Si le cancer broncho-pulmonaire n'est pas proposé → « aucune réponse juste » (piège M2021 Q25)"
+     ],
+     "vu": "Vu : R2025 Q31, M2021 Q25, M2020 Q6 (3×)"
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "title": "INTRODUCTION ET PRINCIPES DE L'ÉTHIQUE",
+   "meta": "— • ~3.00 Q/examen",
+   "src": "Source : ethique-aio.pdf — Éthique & Déontologie FMPM",
+   "blocks": [
+    {
+     "h": "Les 4 principes de l'éthique médicale",
+     "facts": [
+      "BIENFAISANCE — NON-MALFAISANCE — RESPECT DE LA PERSONNE (autonomie) — JUSTICE"
+     ],
+     "traps": [
+      "⚠ La DÉONTOLOGIE n'est PAS un principe de l'éthique ; le PATERNALISME non plus",
+      "⚠ Piège : on liste souvent 3 bonnes réponses parmi 5 — éliminer déontologie & paternalisme"
+     ],
+     "vu": "Vu : R2025 Q2, M2023 Q42 (≥4×)"
+    },
+    {
+     "h": "Éthique déontologique (kantienne) vs utilitariste (conséquentialiste)",
+     "facts": [
+      "Déontologique = KANTIENNE = centrée sur les DEVOIRS / la morale / les droits",
+      "Utilitariste = conséquentialiste = basée sur les CONSÉQUENCES / résultats attendus"
+     ],
+     "traps": [
+      "⚠ « kantienne = conséquentialiste » → FAUX ; ce sont deux courants opposés"
+     ],
+     "vu": "Vu : R2025 Q1, N2025 Q7, Jun2024 Q33, M2021 Q31, M2023 Q41 (≥6×)"
+    },
+    {
+     "h": "Contenu de chaque principe",
+     "facts": [
+      "Bienfaisance = l'acte doit avoir un EFFET BÉNÉFIQUE pour le patient",
+      "Non-malfaisance = ne pas nuire (au patient ET à l'entourage) ; bénéfice > effet nocif ; arrêter un traitement plus nocif qu'utile",
+      "Respect de la personne = consentement préalable + participation à la décision + confidentialité"
+     ],
+     "traps": [
+      "⚠ Un acte n'est entrepris que si le BÉNÉFICE est SUPÉRIEUR à l'effet nocif (pas égal)"
+     ],
+     "vu": "Vu : Jun2024 Q34-35, M2021 Q39-40, Nov2024 Q9-10 (≥8×)"
+    },
+    {
+     "h": "Autonomie & consentement éclairé",
+     "facts": [
+      "Patient autonome : comprend l'information, donne un consentement éclairé, PEUT REFUSER les soins",
+      "Consentement = accord AVANT tout acte + compréhension PAR LE PATIENT + participation à la décision"
+     ],
+     "traps": [
+      "⚠ « le patient doit suivre toutes les décisions sans hésiter » → FAUX (= paternalisme)",
+      "⚠ « compréhension de l'information par le MÉDECIN » → FAUX (c'est par le PATIENT)"
+     ],
+     "vu": "Vu : M2021 Q38, M2023 Q43, M2020 Q38, Nov2024 Q8 (≥6×)"
+    },
+    {
+     "h": "Exceptions au secret professionnel / à la confidentialité",
+     "facts": [
+      "Enseignement aux étudiants, intervention d'un interprète, maladies à déclaration obligatoire (MDO), implication de l'entourage dans la PEC, pathologies contagieuses"
+     ],
+     "traps": [
+      "⚠ « maladie grave / de mauvais pronostic » seule n'est PAS une exception au secret"
+     ],
+     "vu": "Vu : M2023 Q44, M2022 Q33 (2×)"
+    },
+    {
+     "h": "Conflit de principes & dignité",
+     "facts": [
+      "Patient refusant une chirurgie indiquée → conflit RESPECT DE LA PERSONNE ↔ BIENFAISANCE",
+      "Dignité capitale : incapables de décision, prélèvement d'organe, soins de fin de vie",
+      "Qualités du médecin : écoute, empathie, honnêteté, intégrité, professionnalisme"
+     ],
+     "traps": [
+      "⚠ Paternalisme (rôle directeur, décider à la place du patient) = contraire au respect de l'autonomie"
+     ],
+     "vu": "Vu : M2022 Q32, M2021 Q34, M2020 Q37 (≥4×)"
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "title": "FORME MÉDICO-LÉGALE DE LA MORT : CERTIFICAT DE DÉCÈS",
+   "meta": "— • ~2.77 Q/examen",
+   "src": "Source : med-legal-aio.pdf — Médecine légale FMPM",
+   "blocks": [
+    {
+     "h": "Structure du bulletin de décès — les deux parties (très piégé)",
+     "facts": [
+      "Partie SUPÉRIEURE (nominative) : identité, adresse, profession → destinée à l'ÉTAT CIVIL, remise à la famille, porte la mention obstacle médico-légal (oui/non)",
+      "Partie INFÉRIEURE (anonyme) : confidentielle → STATISTIQUES du ministère de la Santé ; causes médicales (Partie I = chaîne causale, Partie II = états contributifs) ; recherche grossesse si femme"
+     ],
+     "traps": [
+      "⚠ La partie supérieure N'est PAS destinée aux statistiques et NE contient PAS la cause de la mort",
+      "⚠ Volet médical (Partie I) : a) cause immédiate → b) → c) cause initiale"
+     ],
+     "vu": "Vu : R2025 Q37, Jun2024 Q5, M2020 Q20, M2017 Q8, M2022 Q9-10 (≥8×)"
+    },
+    {
+     "h": "Mort médico-légale (= obstacle médico-légal) — les situations",
+     "facts": [
+      "Mort violente/suspecte/de cause inconnue, TIAC, mort subite/brutale, complication d'un acte de soin, décès lié à un traumatisme même différé"
+     ],
+     "traps": [
+      "⚠ Le cas « chute au hammam → HSD opéré → décès » = MORT MÉDICO-LÉGALE (lien possible traumatisme-décès)",
+      "⚠ Mesure INAPPROPRIÉE : remettre à la famille un certificat attestant la CAUSE de la mort"
+     ],
+     "vu": "Vu : Jun2024 Q3-4, Jul2024 Q3-4/15, M2018 Q8 (≥8×)"
+    },
+    {
+     "h": "Critères de SUSPICION et formes particulières",
+     "facts": [
+      "L'élément qui rend une mort suspecte = la CAUSE INCONNUE du décès",
+      "Coexistence cause naturelle (athérome) + traumatisme (fracture cartilage thyroïde) → forme INDÉTERMINÉE"
+     ],
+     "traps": [
+      "⚠ L'ÂGE AVANCÉ n'est PAS un critère de suspicion (piège M2018 Q9)",
+      "⚠ Phosphure d'aluminium / odeur de poisson pourri → forme SUICIDAIRE (toxique classique au Maroc)"
+     ],
+     "vu": "Vu : Jun2024 Q13, M2020 Q29-30, M2019 Q8, M2016 Q5-6, Jul2024 Q14 (≥9×)"
+    },
+    {
+     "h": "Crime maquillé en suicide & effet juridique",
+     "facts": [
+      "Arguments de crime : deux sillons cervicaux, traumatisme crânien associé, plaie thoracique POSTÉRIEURE, lividités non concordantes",
+      "Coup mortel par un mineur → « coups et blessures ayant entraîné la mort SANS intention de la donner »"
+     ],
+     "traps": [
+      "⚠ Plaie de coupure à la face antérieure du poignet / plaie précordiale = compatibles avec un SUICIDE (pas un argument de crime)",
+      "⚠ Le statut de mineur n'exonère PAS de la responsabilité pénale"
+     ],
+     "vu": "Vu : M2018 Q14, M2019 Q11, M2017 Q10 (≥3×)"
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "title": "RESPONSABILITÉ MÉDICALE",
+   "meta": "— • ~2.31 Q/examen",
+   "src": "Source : med-legal-aio.pdf — Médecine légale FMPM",
+   "blocks": [
+    {
+     "h": "Les quatre types de responsabilité — la grande matrice",
+     "facts": [
+      "PÉNALE → but = SANCTION ; code pénal ; même pour faute INVOLONTAIRE ; peut interdire l'exercice",
+      "CIVILE → but = RÉPARATION/indemnisation ; obligation de MOYENS (parfois de RÉSULTAT) ; obligation de sécurité du matériel",
+      "ORDINALE/disciplinaire → but = sanction déontologique ; Conseil RÉGIONAL de l'Ordre statue en 1ère instance",
+      "ADMINISTRATIVE → médecin fonctionnaire (public) → tribunal administratif"
+     ],
+     "traps": [
+      "⚠ La responsabilité PÉNALE ne nécessite PAS forcément un dommage physique (piège récurrent)",
+      "⚠ La responsabilité CIVILE n'expose PAS à l'emprisonnement (c'est le pénal)",
+      "⚠ L'ordinale NE fait PAS indemniser le patient ; l'AMENDE n'est PAS une sanction ordinale"
+     ],
+     "vu": "Vu : M2018 Q22-24, M2017 Q22/25, M2016 Q23-24, M2020 Q26-27, N2025 Q42 (≥12×)"
+    },
+    {
+     "h": "Cumul des responsabilités & juridiction compétente",
+     "facts": [
+      "Médecin du PRIVÉ, faute involontaire avec dommage → PÉNALE + CIVILE + ORDINALE",
+      "Demande de réparation (privé) → tribunal CIVIL ; secteur public → tribunal administratif"
+     ],
+     "traps": [
+      "⚠ Refus de se déplacer en urgence → décès = Conseil Régional de l'Ordre (+ pénal pour non-assistance)",
+      "⚠ Publication Facebook diffamatoire : civile + pénale + ordinale + disciplinaire — MAIS PAS tribunal administratif"
+     ],
+     "vu": "Vu : N2025 Q42, M2022 Q13, M2017 Q24, M2016 Q21, M2019 Q25 (≥6×)"
+    },
+    {
+     "h": "La faute médicale & l'acte médico-légal",
+     "facts": [
+      "Faute = manquement à un devoir préexistant ; nécessite un LIEN DE CAUSALITÉ avec le préjudice pour indemniser ; peut être un défaut d'information",
+      "Un acte ML peut MATÉRIALISER une infraction et établir un lien de causalité ; éléments de l'infraction = LÉGAL + MATÉRIEL + MORAL"
+     ],
+     "traps": [
+      "⚠ La faute n'a PAS besoin d'être « grave » pour engager la responsabilité (une faute simple suffit)",
+      "⚠ Le médecin NE QUALIFIE PAS juridiquement l'infraction (rôle du juge) — il constate et décrit"
+     ],
+     "vu": "Vu : M2016 Q25, N2025 Q36/41, M2018 Q1 (≥5×)"
+    },
+    {
+     "h": "Activités médico-légales & droit à la vie",
+     "facts": [
+      "Civil : filiation, mise sous tutelle, dommage corporel (AVP) ; Pénal : âge de l'auteur, aptitude à la garde à vue, agression sexuelle",
+      "Pour éviter les poursuites : suivre les recommandations des sociétés savantes"
+     ],
+     "traps": [
+      "⚠ Mission ÉTHIQUEMENT INACCEPTABLE pour le légiste : test de virginité (atteinte à la dignité)",
+      "⚠ Au nom du droit à la vie : on PEUT hospitaliser sous contrainte un patient suicidaire (pas d'acharnement obligatoire)"
+     ],
+     "vu": "Vu : R2025 Q38, M2023 Q1, M2022 Q15, M2016 Q1-2 (≥6×)"
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "title": "PHÉNOMÈNES CADAVÉRIQUES ET DATATION",
+   "meta": "— • ~2.23 Q/examen",
+   "src": "Source : med-legal-aio.pdf — Médecine légale FMPM",
+   "blocks": [
+    {
+     "h": "Datation par la température (Vibert / abaque de Henssge)",
+     "facts": [
+      "Règle pratique à la phase moyenne : délai ≈ (37 − T° rectale) heures (~1 °C/h après plateau)",
+      "Exemples : T 33 °C → ~8 h ; T 31 °C → 6-12 h ; T 28 °C → 12-24 h"
+     ],
+     "traps": [
+      "⚠ La courbe de refroidissement n'est PAS linéaire (sigmoïde, plateau initial ~3 h)"
+     ],
+     "vu": "Vu : R2025 Q40, Jun2024 Q2/12, M2022 Q8, M2020 Q28, M2016 Q4 (≥8×)"
+    },
+    {
+     "h": "Refroidissement, lividités, rigidité — les pièges",
+     "facts": [
+      "Refroidissement ACCÉLÉRÉ par les courants d'air, RALENTI si corpulent ; plus marqué en surface",
+      "Lividités : zones DÉCLIVES, mobiles si position changée AVANT 12 h, fixées après ; couleur oriente (rose vif = CO/froid)",
+      "Rigidité : s'installe de HAUT en BAS ; touche muscles striés et lisses"
+     ],
+     "traps": [
+      "⚠ Lividités « aux zones d'appui » → FAUX (zones déclives) ; « apparaissent à 24 h » → FAUX (2-3 h)"
+     ],
+     "vu": "Vu : Jun2024 Q1/10, M2019 Q4-6, M2018 Q6 (≥8×)"
+    },
+    {
+     "h": "Putréfaction, identification & cadre de la médecine légale",
+     "facts": [
+      "Putréfaction favorisée par bactéries/champignons ; RALENTIE par l'adipocire (saponification)",
+      "ADN : filiation, salive, bulbe pileux, catastrophe de masse — mais PAS la détermination de l'âge",
+      "Médecine légale = spécialité à part entière, non curative, saisie en civil ET pénal (loi 77-17)"
+     ],
+     "traps": [
+      "⚠ La QUALIFICATION des faits (agression sexuelle, coups volontaires) relève du JUGE, pas du médecin"
+     ],
+     "vu": "Vu : M2018 Q7, M2016 Q7, M2020 Q16-17, M2019 Q1, M2022 Q1 (≥6×)"
+    }
+   ]
+  },
+  {
+   "r": 7,
+   "title": "LEVÉE DU CORPS ET AUTOPSIE",
+   "meta": "— • ~2.15 Q/examen",
+   "src": "Source : med-legal-aio.pdf — Médecine légale FMPM",
+   "blocks": [
+    {
+     "h": "La levée du corps",
+     "facts": [
+      "= examen EXTERNE du cadavre SUR LES LIEUX ; régie par le Code de procédure pénale ; sur RÉQUISITION ÉCRITE du parquet",
+      "Renseignements : ancienneté de la mort, âge, sexe, déplacement secondaire, agent vulnérant",
+      "Conduite finale : rapport ML + bulletin AVEC obstacle ML + transfert au service de ML"
+     ],
+     "traps": [
+      "⚠ Jamais sur demande ORALE ; le médecin ne peut refuser une réquisition",
+      "⚠ Ne renseigne PAS sur les blessures VISCÉRALES (→ autopsie) ni le propriétaire de l'arme"
+     ],
+     "vu": "Vu : R2025 Q39, N2025 Q37-39, M2021 Q3, M2018 Q10, M2022 Q2-3 (≥8×)"
+    },
+    {
+     "h": "Autopsie JUDICIAIRE vs SCIENTIFIQUE",
+     "facts": [
+      "Judiciaire : ordonnée par le PARQUET / juge d'instruction ; cadavre = PIÈCE À CONVICTION ; complète ; non refusable par la famille",
+      "Scientifique : demandée par le médecin traitant ; PEUT être refusée par la famille ; vise la cause médicale"
+     ],
+     "traps": [
+      "⚠ L'autopsie judiciaire n'est PAS « à des fins scientifiques » et n'a PAS pour but l'identification si le corps est déjà identifié",
+      "⚠ Le défunt NE peut PAS s'y opposer de son vivant ; ni la famille, ni le directeur d'hôpital ne l'ordonnent"
+     ],
+     "vu": "Vu : Jun2024 Q6, Jul2024 Q6, M2021 Q4, M2016 Q8, Nov2024 Q38 (≥7×)"
+    },
+    {
+     "h": "Forme ML selon le constat autopsique",
+     "facts": [
+      "Hémopéricarde par rupture du VG (post-IDM) → NATURELLE",
+      "Embolie pulmonaire après chute/alitement → lien causal PROBABLE avec la chute (indemnisation possible)"
+     ],
+     "traps": [
+      "⚠ Pendaison : possible même si les pieds touchent le sol (pendaison incomplète)",
+      "⚠ Examen du gardé à vue = situation idéale pour contrôler le respect de l'interdiction de la torture"
+     ],
+     "vu": "Vu : M2019 Q9, Jun2024 Q7, M2018 Q13, M2020 Q19 (≥5×)"
+    }
+   ]
+  },
+  {
+   "r": 8,
+   "title": "ÉTHIQUE ET SANTÉ PUBLIQUE",
+   "meta": "— • ~1.92 Q/examen",
+   "src": "Source : ethique-aio.pdf — Éthique & Déontologie FMPM",
+   "blocks": [
+    {
+     "h": "Les deux principes structurants de l'éthique de santé publique",
+     "facts": [
+      "Principe DÉONTOLOGIQUE = JUSTICE DISTRIBUTIVE (répartition équitable des ressources)",
+      "Principe CONSÉQUENTIALISTE = l'UTILITÉ (maximiser le bien-être collectif)",
+      "Focus : perspective COMMUNAUTAIRE, déterminants sociaux, distribution des ressources"
+     ],
+     "traps": [
+      "⚠ L'éthique de santé publique NE se centre PAS sur l'individu ni l'autonomie individuelle (≠ éthique clinique)"
+     ],
+     "vu": "Vu : R2025 Q18-19, N2025 Q17/19, Jun2024 Q48, M2022 Q46-47 (≥8×)"
+    },
+    {
+     "h": "Les mesures de santé publique = approche utilitariste",
+     "facts": [
+      "Confinement COVID, vaccination des enfants / PNI, déclaration obligatoire des maladies (MDO)",
+      "= approche UTILITARISTE / conséquentialiste visant à protéger le bien-être de la COMMUNAUTÉ",
+      "Triage en réanimation (ventilateurs limités) = éthique utilitariste"
+     ],
+     "traps": [
+      "⚠ Isolement obligatoire des cas → conflit NON-MALFAISANCE ↔ RESPECT DE LA PERSONNE",
+      "⚠ Ces mesures ne « respectent » PAS la liberté individuelle — elles la restreignent au profit du collectif"
+     ],
+     "vu": "Vu : M2021 Q41, Jun2024 Q47, M2020 Q33/39/42, M2023 Q32 (≥9×)"
+    }
+   ]
+  },
+  {
+   "r": 9,
+   "title": "RÉPARATION DES MALADIES PROFESSIONNELLES + ACCIDENTS DU TRAVAIL",
+   "meta": "— • ~1.69 Q/examen",
+   "src": "Source : med-travail-aio.pdf — Médecine du travail FMPM",
+   "blocks": [
+    {
+     "h": "Accident du travail (AT) vs maladie professionnelle (MP)",
+     "facts": [
+      "AT = action SOUDAINE et violente + lien avec le travail + lésion physique OU psychologique ; déclaré par l'EMPLOYEUR sous 48 h",
+      "MP indemnisable = figure dans un TABLEAU + CMI + délai de prise en charge respecté → indemnisation QUASI-AUTOMATIQUE ; déclarée par le SALARIÉ"
+     ],
+     "traps": [
+      "⚠ MP = installation PROGRESSIVE (s'oppose à l'AT soudain)",
+      "⚠ Maladie à CARACTÈRE professionnel : NE figure PAS dans un tableau, PAS d'indemnisation automatique"
+     ],
+     "vu": "Vu : R2025 Q26/33, N2025 Q28, M2022 Q16/28, M2023 Q19-20 (≥8×)"
+    },
+    {
+     "h": "Le tableau de réparation & le délai de prise en charge",
+     "facts": [
+      "Tableau = numéro + titre + délai de prise en charge + colonne maladies + liste indicative OU limitative des travaux à risque",
+      "Délai de prise en charge = délai pour demander réparation APRÈS l'arrêt de l'exposition"
+     ],
+     "traps": [
+      "⚠ Le délai n'est défini ni par le médecin traitant, ni par le médecin du travail, ni par le juge",
+      "⚠ L'incapacité permanente ne figure PAS dans la composition du tableau"
+     ],
+     "vu": "Vu : M2022 Q18-19, M2021 Q19-20, M2020 Q8/14, N2025 Q23 (≥8×)"
+    },
+    {
+     "h": "Intérêts de la déclaration & diagnostic",
+     "facts": [
+      "Intérêts : soins de la victime, indemnisation, amélioration de la prévention, données épidémiologiques",
+      "Diagnostic d'une maladie à caractère professionnel = avis du médecin du travail OU du médecin traitant"
+     ],
+     "traps": [
+      "⚠ « garder son poste à vie » n'est PAS un intérêt de la déclaration"
+     ],
+     "vu": "Vu : N2025 Q27, M2023 Q23/25, M2020 Q15 (≥5×)"
+    }
+   ]
+  },
+  {
+   "r": 10,
+   "title": "CODE DE DÉONTOLOGIE",
+   "meta": "— • ~1.46 Q/examen",
+   "src": "Source : ethique-aio.pdf — Éthique & Déontologie FMPM",
+   "blocks": [
+    {
+     "h": "Devoirs du médecin envers le patient",
+     "facts": [
+      "Attitude professionnelle exemplaire, secret professionnel, honnêteté, soins de qualité, soins d'urgence = devoir",
+      "Ne pas laisser le profit influencer le jugement professionnel"
+     ],
+     "traps": [
+      "⚠ Certifier seulement ce qu'il a PERSONNELLEMENT vérifié (pas ce qu'un confrère a vérifié)"
+     ],
+     "vu": "Vu : R2025 Q4, N2025 Q5, Jun2024 Q36, M2021 Q32 (≥6×)"
+    },
+    {
+     "h": "Interdits déontologiques",
+     "facts": [
+      "Recevoir/verser une COMMISSION pour adresser un patient (dichotomie), ATTIRER les patients des confrères, PUBLICITÉ sur les réseaux sociaux, utiliser un ALIAS, certifier ce qu'on n'a pas vérifié"
+     ],
+     "traps": [
+      "⚠ Participer à des campagnes d'information/promotion de la santé est AUTORISÉ (pas un interdit)"
+     ],
+     "vu": "Vu : R2025 Q5, N2025 Q4, Jun2024 Q37, M2023 Q46, M2021 Q33 (≥8×)"
+    },
+    {
+     "h": "Buts & portée du code",
+     "facts": [
+      "Définit les devoirs du médecin envers patients, confrères et la communauté ; établit les normes de l'exercice"
+     ],
+     "traps": [
+      "⚠ Le code NE résout PAS les conflits entre principes éthiques (rôle de l'éthique, pas de la déontologie)"
+     ],
+     "vu": "Vu : M2023 Q45, M2020 Q34 (2×)"
+    }
+   ]
+  },
+  {
+   "r": 11,
+   "title": "AGRESSIONS SEXUELLES",
+   "meta": "— • ~1.46 Q/examen",
+   "src": "Source : med-legal-aio.pdf — Médecine légale FMPM",
+   "blocks": [
+    {
+     "h": "Conduite à tenir devant une victime d'agression sexuelle",
+     "facts": [
+      "Cadre calme et isolé, hors urgences ; éliminer une détresse vitale ; CONSENTEMENT de la victime ; expliquer le déroulement ; présence d'une femme souhaitable",
+      "Soins en premier → prélèvements ML (jamais remis à la victime/famille) → certificat avec ITP",
+      "Mesures associées : contraception d'urgence, prophylaxie VIH/IST, vaccination HVB, soutien psychologique, sérologies"
+     ],
+     "traps": [
+      "⚠ L'examen génital sur réquisition exige tout de même le consentement",
+      "⚠ Les prélèvements NE sont JAMAIS remis à la victime/famille ; ne pas les détruire en cas de refus de plainte (conservation)"
+     ],
+     "vu": "Vu : R2025 Q42, N2025 Q43-44, M2023 Q7, M2022 Q11-12, M2021 Q15 (≥9×)"
+    },
+    {
+     "h": "Sperme, hymen & contraception d'urgence — pièges médico-légaux",
+     "facts": [
+      "PSA/sperme : identification de l'auteur, positif jusqu'à ~3 jours, congeler si examen différé",
+      "Contraception d'urgence : retarde/inhibe l'ovulation, non abortive, possible chez une mineure, pas de bilan préalable nécessaire"
+     ],
+     "traps": [
+      "⚠ Sperme intravaginal chez une adulte ≠ preuve de VIOL (le viol est une qualification juridique, pas médicale)",
+      "⚠ Un hymen intact n'écarte PAS une agression ; l'examen de l'hymen a peu de valeur en cas d'agression ANCIENNE chez une pubère",
+      "⚠ La contraception d'urgence NE protège PAS contre les IST"
+     ],
+     "vu": "Vu : M2019 Q17-18, M2020 Q24, M2018 Q17, M2016 Q16-17 (≥7×)"
+    }
+   ]
+  },
+  {
+   "r": 12,
+   "title": "JUSTICE ET ÉQUITÉ",
+   "meta": "— • ~1.38 Q/examen",
+   "src": "Source : ethique-aio.pdf — Éthique & Déontologie FMPM",
+   "blocks": [
+    {
+     "h": "Équité vs égalité & système de soins équitable",
+     "facts": [
+      "Équité = conception DIFFÉRENTIALISTE de la justice : prend en compte les différences, peut impliquer un traitement DIFFÉRENT pour une égalité EFFECTIVE",
+      "Système équitable : solidarité malades/non-malades + mutualisation des risques + couverture PROPORTIONNELLE aux besoins"
+     ],
+     "traps": [
+      "⚠ Équité ≠ traitement identique de tous ; ≠ contribution/distribution ÉGALE"
+     ],
+     "vu": "Vu : R2025 Q20, N2025 Q18, Jun2024 Q49, M2023 Q33, M2022 Q48 (≥8×)"
+    },
+    {
+     "h": "Discrimination positive & systèmes de financement",
+     "facts": [
+      "Discrimination positive = conception RÉPARATRICE/différentialiste : compensation des préjudices/handicaps, attribution préférentielle",
+      "Système nationalisé/étatique = BEVERIDGIEN (vs bismarckien = assurantiel)"
+     ],
+     "traps": [
+      "⚠ Discrimination positive ≠ traitement identique de tous"
+     ],
+     "vu": "Vu : M2023 Q34, M2022 Q49, M2021 Q42/44, M2020 Q43, Jun2024 Q50 (≥7×)"
+    }
+   ]
+  },
+  {
+   "r": 13,
+   "title": "PRÉLÈVEMENT ET TRANSPLANTATION D'ORGANE (loi 16-98)",
+   "meta": "— • ~1.38 Q/examen",
+   "src": "Source : med-legal-aio.pdf — Médecine légale FMPM",
+   "blocks": [
+    {
+     "h": "Diagnostic de la mort encéphalique",
+     "facts": [
+      "Coma profond flasque aréactif + ABSENCE de ventilation spontanée (épreuve d'hypercapnie) + angioscanner = défaut de perfusion cérébrale",
+      "Nécessite une assistance respiratoire totale ; des réflexes d'origine MÉDULLAIRE peuvent persister ; diurèse possible"
+     ],
+     "traps": [
+      "⚠ La mort est déclarée dès que la MORT ENCÉPHALIQUE est constatée (pas « mort de toutes les cellules »)",
+      "⚠ Les médecins qui constatent la mort encéphalique NE doivent PAS faire partie de l'équipe de prélèvement"
+     ],
+     "vu": "Vu : M2023 Q8, M2019 Q2-3, M2018 Q3, M2017 Q3, M2016 Q3 (≥7×)"
+    },
+    {
+     "h": "Consentement & règles du prélèvement (loi 16-98)",
+     "facts": [
+      "Donneur VIVANT : possible pour un proche/parent (consentement devant magistrat) ; ex : rein, moelle osseuse (mineur autorisé pour un proche)",
+      "Donneur DÉCÉDÉ : consentement présumé (absence de refus exprimé du vivant) ; transplantation en établissement PUBLIC agréé ; anonyme et gratuit"
+     ],
+     "traps": [
+      "⚠ Prélèvement interdit en clinique privée pour le don cadavérique (M2018 Q5)",
+      "⚠ Démarche ML sur sujet en mort encéphalique : chercher un refus exprimé du vivant + informer la famille/conjoint"
+     ],
+     "vu": "Vu : Jun2024 Q9, M2019 Q21-22, M2018 Q4-5, M2016 Q19 (≥7×)"
+    },
+    {
+     "h": "Contre-indications au prélèvement",
+     "facts": [
+      "Le carcinome BASO-cellulaire localisé n'est PAS une contre-indication (tumeur non métastatique)"
+     ],
+     "traps": [
+      "⚠ CI : septicémie cause du décès, hépatite C chronique, toxicomanie dure, néoplasie maligne, HTA sévère (vivant)"
+     ],
+     "vu": "Vu : M2017 Q23, M2016 Q20 (2×)"
+    }
+   ]
+  },
+  {
+   "r": 14,
+   "title": "BLESSURE (traumatologie médico-légale)",
+   "meta": "— • ~1.31 Q/examen",
+   "src": "Source : med-legal-aio.pdf — Médecine légale FMPM",
+   "blocks": [
+    {
+     "h": "Contusions, ecchymoses & abrasions",
+     "facts": [
+      "Ecchymose = contusion du 1er degré, lésion VITALE (anté-mortem) ; évolution chromatique, disparition en ~20-25 jours",
+      "Abrasions : renseignent sur le sens de friction, l'agent, le caractère anté/post-mortem (parcheminement)"
+     ],
+     "traps": [
+      "⚠ Les ecchymoses ne se produisent PAS après la mort (lésions vitales)",
+      "⚠ Ecchymose verdâtre = plus ANCIENNE que violacée (chronologie chromatique)"
+     ],
+     "vu": "Vu : R2025 Q49, M2021 Q8, M2020 Q21, M2019 Q12 (≥5×)"
+    },
+    {
+     "h": "Plaies par armes & plaies par arme à feu",
+     "facts": [
+      "Plaie par enfoncement : renseigne sur la longueur du manche/lame ; orifice d'entrée = collerette érosive/d'essuyage",
+      "Distinguer entrée/sortie : tatouage & enfumage (tirs rapprochés), collerette, chambre de mine (bout touchant)"
+     ],
+     "traps": [
+      "⚠ Le diamètre de l'orifice d'entrée n'est PAS toujours plus petit (M2017 Q14)",
+      "⚠ Tatouage à >3 m → FAUX (le tatouage = tir à distance intermédiaire/rapprochée)",
+      "⚠ CBV qualifiés selon CONSÉQUENCES/circonstances/qualité de la victime — le seuil d'ITP est de 21 jours"
+     ],
+     "vu": "Vu : M2017 Q13-14, M2016 Q9-10, M2019 Q13, M2018 Q11/19 (≥7×)"
+    }
+   ]
+  },
+  {
+   "r": 15,
+   "title": "SÉVICES À ENFANT + INFANTICIDE",
+   "meta": "— • ~1.23 Q/examen",
+   "src": "Source : med-legal-aio.pdf — Médecine légale FMPM",
+   "blocks": [
+    {
+     "h": "Signalement & prise en charge de la maltraitance",
+     "facts": [
+      "Signalement OBLIGATOIRE au Procureur du Roi (article 446 du code pénal lève le secret) ; hospitaliser + protéger ; avertir l'assistante sociale",
+      "Faveur de maltraitance : lésions de violence multiples d'âges différents, séquelles anciennes (cals, cicatrices), incohérence du récit, contexte de vulnérabilité",
+      "Certificat ML avec ITP ; intérêt à défendre EN PREMIER = celui de l'ENFANT"
+     ],
+     "traps": [
+      "⚠ Le consentement des parents n'est PAS requis pour signaler (signalement même malgré leur refus)",
+      "⚠ La maltraitance peut être qualifiée de CRIME (ex : perte d'un œil → infirmité permanente)"
+     ],
+     "vu": "Vu : R2025 Q47, Nov2024 Q47-48, M2023 Q14, M2022 Q6-7, M2021 Q9/13-14 (≥9×)"
+    },
+    {
+     "h": "Infanticide & éthique de l'enfant maltraité",
+     "facts": [
+      "Infanticide = décès d'un nourrisson < 1 an ; la mère bénéficie d'une dérogation de peine ; le médecin détermine terme/délai post-mortem/cause",
+      "Éthique : chercher la solution la moins nuisible, associer l'enfant aux décisions, ne pas le remettre aux parents maltraitants si grave"
+     ],
+     "traps": [
+      "⚠ NE PAS privilégier l'intérêt de « toute la famille » sur celui de l'enfant seul (M2018 Q16)",
+      "⚠ La maltraitance n'est PAS justifiée par le caractère turbulent de l'enfant"
+     ],
+     "vu": "Vu : R2025 Q44, M2020 Q22-23, M2019 Q16, M2018 Q15-16, M2017 Q1 (≥7×)"
+    }
+   ]
+  },
+  {
+   "r": 16,
+   "title": "RÔLES ET MISSIONS DU MÉDECIN DU TRAVAIL",
+   "meta": "— • ~1.15 Q/examen",
+   "src": "Source : med-travail-aio.pdf — Médecine du travail FMPM",
+   "blocks": [
+    {
+     "h": "Nature & rôles",
+     "facts": [
+      "Discipline ESSENTIELLEMENT PRÉVENTIVE ; préserve la santé PHYSIQUE et MENTALE ; rôles technique, gestionnaire, conseiller, urgences",
+      "Statue sur l'APTITUDE au poste ; surveille la santé ET le milieu de travail ; prend en charge TOUS les travailleurs"
+     ],
+     "traps": [
+      "⚠ Ne PRESCRIT PAS de traitements courants en dehors des urgences (pas de rôle curatif de soins)"
+     ],
+     "vu": "Vu : R2025 Q28, N2025 Q21, Jun2024 Q22, M2021 Q21, M2020 Q12 (≥7×)"
+    },
+    {
+     "h": "Visites médicales",
+     "facts": [
+      "Embauche (aptitude/inaptitude + examens si besoin), périodique/systématique, surveillance médicale renforcée (SMR), reprise, à la demande",
+      "Reprise OBLIGATOIRE après : MP, AT, absences répétées, absence santé > 3 semaines"
+     ],
+     "traps": [
+      "⚠ « absence de plus de 2 semaines » → FAUX (le seuil officiel est de 3 semaines / 21 jours)",
+      "⚠ Étudiant couvert AT : stages hospitaliers + travaux pratiques"
+     ],
+     "vu": "Vu : N2025 Q22, Nov2024 Q25, M2022 Q25-26, M2021 Q22 (≥6×)"
+    }
+   ]
+  },
+  {
+   "r": 17,
+   "title": "CERTIFICATS MÉDICAUX",
+   "meta": "— • ~1.08 Q/examen",
+   "src": "Source : med-legal-aio.pdf — Médecine légale FMPM",
+   "blocks": [
+    {
+     "h": "Certificats médicaux & certificat médico-légal",
+     "facts": [
+      "Écrits OFFICIELS constatant/interprétant un fait médical ; engagent la responsabilité PÉNALE et ORDINALE",
+      "CML : descriptif/positif, identité du rédacteur, papier en-tête, âge de la victime, 2 exemplaires, ITP/ITT ; peut être rédigé par un interne",
+      "Bonnes pratiques : mentionner date/heure, remettre une copie au patient, ne pas divulguer la vie privée"
+     ],
+     "traps": [
+      "⚠ Le CML NE qualifie PAS juridiquement l'infraction (rôle du juge)",
+      "⚠ Date du certificat de coups et blessures = date de RÉDACTION (pas de l'agression) ; peut être rédigé à distance"
+     ],
+     "vu": "Vu : R2025 Q45, N2025 Q40/45, M2023 Q15, M2019 Q19, M2016 Q18 (≥7×)"
+    },
+    {
+     "h": "Cadre légal, ITP & employeur",
+     "facts": [
+      "ITP : dépend du retentissement FONCTIONNEL ; différencie contravention/délit/crime ; seuil de 21 jours",
+      "Certificat de repos : contrôlé par l'organisme régulateur, ≤ 6 mois consécutifs"
+     ],
+     "traps": [
+      "⚠ Certificats SANS obligation légale : certificat de VIRGINITÉ, non-contre- indication au sport",
+      "⚠ L'employeur ne peut PAS recevoir un certificat détaillant les blessures d'un AT (confidentiel)",
+      "⚠ Fraude à la feuille de soins (faux) → responsabilité ORDINALE + PÉNALE (correctionnelle)"
+     ],
+     "vu": "Vu : M2018 Q20-21, M2019 Q20, M2017 Q21, R2025 Q46, Jun2024 Q11 (≥7×)"
+    }
+   ]
+  },
+  {
+   "r": 18,
+   "title": "ASPHYXIES MÉCANIQUES",
+   "meta": "— • ~1.08 Q/examen",
+   "src": "Source : med-legal-aio.pdf — Médecine légale FMPM",
+   "blocks": [
+    {
+     "h": "Strangulation manuelle vs au lien ; pendaison",
+     "facts": [
+      "Strangulation manuelle : signes asphyxiques MARQUÉS, signes cervicaux RICHES (ecchymoses, fracture os hyoïde/cartilage thyroïde), crimes passionnels",
+      "Pendaison : mode de suicide TRÈS fréquent, possible pieds au sol ; toujours évoquer un crime maquillé"
+     ],
+     "traps": [
+      "⚠ « signes autopsiques cervicaux pauvres dans la strangulation manuelle » → FAUX (ils sont riches)",
+      "⚠ Cas type (sillon horizontal + pétéchies + fracture os hyoïde) = STRANGULATION"
+     ],
+     "vu": "Vu : R2025 Q50, M2019 Q15, M2017 Q15, M2021 Q1, M2016 Q11 (≥6×)"
+    },
+    {
+     "h": "Suffocation, noyade & syndrome asphyxique",
+     "facts": [
+      "Suffocation par obstruction des VAE : souvent criminelle, fréquente dans l'infanticide, possible accidentelle/suicidaire (sac plastique : signes asphyxiques rares)",
+      "Submersion-inhibition : noyé BLANC, absence d'eau dans l'arbre trachéo- bronchique"
+     ],
+     "traps": [
+      "⚠ Le syndrome asphyxique n'est NI spécifique NI constant d'une asphyxie mécanique",
+      "⚠ « la suffocation ne peut survenir par accident » → FAUX (elle le peut)"
+     ],
+     "vu": "Vu : Jun2024 Q8, M2019 Q14, M2018 Q12, M2017 Q16-17 (≥6×)"
+    }
+   ]
+  },
+  {
+   "r": 19,
+   "title": "ÉTHIQUE ET FIN DE VIE",
+   "meta": "— • ~0.85 Q/examen",
+   "src": "Source : ethique-aio.pdf — Éthique & Déontologie FMPM",
+   "blocks": [
+    {
+     "h": "Conduite & euthanasie passive vs active",
+     "facts": [
+      "Fin de vie : soins palliatifs + accompagnement + soulagement de la souffrance + dignité (mort dans la dignité = droit du patient)",
+      "Euthanasie PASSIVE = arrêt des thérapeutiques qui prolongent la vie ; éthiquement plus acceptable ; relève de la non-malfaisance",
+      "Euthanasie ACTIVE = administrer une substance létale ; suicide assisté = le patient la prend lui-même"
+     ],
+     "traps": [
+      "⚠ Pas d'ACHARNEMENT thérapeutique ni de traitements curatifs inefficaces",
+      "⚠ Ne pas confondre euthanasie passive (arrêt) et active (administration létale)"
+     ],
+     "vu": "Vu : R2025 Q8/10, N2025 Q1-2, Jun2024 Q38, M2022 Q35-36, M2021 Q35 (≥9×)"
+    }
+   ]
+  },
+  {
+   "r": 20,
+   "title": "ÉTHIQUE ET PROCRÉATION",
+   "meta": "— • ~0.77 Q/examen",
+   "src": "Source : ethique-aio.pdf — Éthique & Déontologie FMPM",
+   "blocks": [
+    {
+     "h": "Statut de l'embryon & débat sur l'IVG",
+     "facts": [
+      "Embryon/fœtus = POTENTIELS êtres humains",
+      "Débat IVG : conflit protection de la VIE ↔ CHOIX de la femme ; début de la vie non consensuel"
+     ],
+     "traps": [
+      "⚠ Embryon/fœtus ≠ « êtres humains », ≠ « personnes » (piège récurrent)"
+     ],
+     "vu": "Vu : R2025 Q6, Jun2024 Q40, M2023 Q47, M2022 Q38, N2025 Q9 (≥7×)"
+    },
+    {
+     "h": "Problèmes éthiques de la PMA",
+     "facts": [
+      "Conservation des embryons/gamètes, choix du genre, DISSOCIATION des éléments de la procréation, devenir des embryons non implantés",
+      "Dissociation = don/vente de gamètes + mères porteuses (GPA)"
+     ],
+     "traps": [
+      "⚠ Clonage reproductif = violation de la dignité + risque d'exploitation (prélèvement d'organes)"
+     ],
+     "vu": "Vu : R2025 Q7, N2025 Q10, M2022 Q39-40, M2023 Q48 (≥6×)"
+    }
+   ]
+  },
+  {
+   "r": 21,
+   "title": "DERMATOSES PROFESSIONNELLES",
+   "meta": "— • ~0.77 Q/examen",
+   "src": "Source : med-travail-aio.pdf — Médecine du travail FMPM",
+   "blocks": [
+    {
+     "h": "Les deux principales dermatoses & diagnostic",
+     "facts": [
+      "Les 2 plus fréquentes d'origine chimique = dermatite d'IRRITATION + ECZÉMA de contact (allergique)",
+      "Élément diagnostique clé = INTERROGATOIRE bien conduit (antécédents pro, conditions de travail, produits, protections)"
+     ],
+     "traps": [
+      "⚠ Irritative = atteinte COLLECTIVE, lésion localisée, tests cutanés NÉGATIFS ; allergique = individuelle, tests positifs",
+      "⚠ L'aptitude est déterminée par le MÉDECIN DU TRAVAIL ; la DP peut causer une perte d'emploi"
+     ],
+     "vu": "Vu : R2025 Q24, Jun2024 Q16-17, M2022 Q20, M2021 Q24, Nov2024 Q26-27 (≥7×)"
+    }
+   ]
+  },
+  {
+   "r": 22,
+   "title": "TROUBLES MUSCULO-SQUELETTIQUES (TMS)",
+   "meta": "— • ~0.77 Q/examen",
+   "src": "Source : med-travail-aio.pdf — Médecine du travail FMPM",
+   "blocks": [
+    {
+     "h": "Définition, facteurs de risque & prévention",
+     "facts": [
+      "TMS = atteintes des MUSCLES, TENDONS, NERFS, vaisseaux — pathologies d'HYPERSOLLICITATION, multifactorielles, évitables",
+      "Facteurs biomécaniques : efforts/force élevée, répétitivité, postures contraignantes, manque de pause (+ stress, âge, sexe féminin)",
+      "Prévention = responsabilité de TOUS (travailleur + médecin traitant + médecin du travail + employeur)"
+     ],
+     "traps": [
+      "⚠ Les TMS n'atteignent PAS l'OS (piège : os exclu, M2020 Q13 / M2021 Q27)"
+     ],
+     "vu": "Vu : R2025 Q25, Jun2024 Q20, M2023 Q27-28, M2022 Q30, M2021 Q27-28 (≥8×)"
+    }
+   ]
+  },
+  {
+   "r": 23,
+   "title": "ÉTHIQUE ET DON D'ORGANE",
+   "meta": "— • ~0.62 Q/examen",
+   "src": "Source : ethique-aio.pdf — Éthique & Déontologie FMPM",
+   "blocks": [
+    {
+     "h": "Principes éthiques du don & problématiques du donneur vivant",
+     "facts": [
+      "GRATUITÉ (interdiction de commercialisation), VOLONTARIAT/altruisme, consentement préalable",
+      "Donneur vivant : exposition d'une personne SAINE aux risques, sentiment d'OBLIGATION familiale, donneur souvent pourvoyeur de la famille",
+      "Donneur en mort cérébrale : problème = absence de consentement préalable + consentement du tuteur"
+     ],
+     "traps": [
+      "⚠ « le donneur vivant est plus acceptable que le donneur en mort cérébrale » → FAUX (on privilégie l'inverse pour ne pas exposer un sujet sain)",
+      "⚠ Aucune compensation financière du donneur"
+     ],
+     "vu": "Vu : R2025 Q9, N2025 Q3, Jun2024 Q39, M2023 Q50, M2021 Q36, M2022 Q37 (≥8×)"
+    }
+   ]
+  },
+  {
+   "r": 24,
+   "title": "PNEUMOPATHIES PROFESSIONNELLES (silicose, asthme)",
+   "meta": "— • ~0.62 Q/examen",
+   "src": "Source : med-travail-aio.pdf — Médecine du travail FMPM",
+   "blocks": [
+    {
+     "h": "Silicose & asthme professionnel",
+     "facts": [
+      "Silicose = pneumoconiose FIBROGÈNE (silice), évolution LENTE, qui se poursuit après l'arrêt de l'exposition ; dépistage = RADIOGRAPHIE thoracique",
+      "Asthme professionnel : tableau RYTHMÉ par le travail (aggravation au travail, amélioration aux congés) ; forme avec PÉRIODE DE LATENCE la plus fréquente"
+     ],
+     "traps": [
+      "⚠ Silicose ≠ pneumoconiose de surcharge ; n'est PAS due à l'amiante",
+      "⚠ Asthme : amélioration AU travail → faux indice (au contraire, aggravation au travail)"
+     ],
+     "vu": "Vu : R2025 Q21/27, Jun2024 Q18-19, Jul2024 Q18-19, Nov2024 Q21/30 (≥7×)"
+    }
+   ]
+  },
+  {
+   "r": 25,
+   "title": "ACCIDENT D'EXPOSITION AU SANG (AES)",
+   "meta": "— • ~0.62 Q/examen",
+   "src": "Source : med-travail-aio.pdf — Médecine du travail FMPM",
+   "blocks": [
+    {
+     "h": "Définition & conduite à tenir immédiate",
+     "facts": [
+      "AES = contact avec du sang/liquide biologique (piqûre, coupure, projection muqueuse/peau lésée) ; géré comme un ACCIDENT DU TRAVAIL",
+      "CAT : 1) arrêter le geste + sécuriser ; 2) nettoyer à l'eau et au savon ; 3) antisepsie ≥5 min (muqueuse → rinçage sérum physiologique 15 min) ; 4) évaluer le risque + sérologies source ; 5) déclarer (48 h) + médecin référent"
+     ],
+     "traps": [
+      "⚠ Ne PAS faire saigner activement la plaie (item officiel) ; rôle du médecin référent = ÉVALUER le risque de contamination"
+     ],
+     "vu": "Vu : R2025 Q23, N2025 Q31, M2023 Q24, M2021 Q29-30, M2020 Q3/7 (≥8×)"
+    },
+    {
+     "h": "Précautions universelles/standard",
+     "facts": [
+      "NE PAS recapuchonner les aiguilles, NE PAS les désadapter à la main, gants si lésion cutanée, couvrir les plaies, hygiène des mains avant/après"
+     ],
+     "traps": [
+      "⚠ Recapuchonner ou désadapter à la main = faute de prévention"
+     ],
+     "vu": "Vu : R2025 Q23 (1×)"
+    }
+   ]
+  },
+  {
+   "r": 26,
+   "title": "RISQUES PSYCHOSOCIAUX (RPS)",
+   "meta": "— • ~0.62 Q/examen",
+   "src": "Source : med-travail-aio.pdf — Médecine du travail FMPM",
+   "blocks": [
+    {
+     "h": "Facteurs vs conséquences des RPS",
+     "facts": [
+      "FACTEURS (causes) : intensité/temps de travail ÉLEVÉS, exigences ÉMOTIONNELLES élevées, MANQUE d'autonomie, rapports sociaux DÉGRADÉS, conflits de valeur, insécurité de l'emploi",
+      "CONSÉQUENCES (troubles) : stress, anxio-dépression, burn-out/bore-out, troubles gastro-intestinaux, absentéisme, turn-over, grèves"
+     ],
+     "traps": [
+      "⚠ Ne pas confondre FACTEURS (intensité, manque d'autonomie) et CONSÉQUENCES (burn-out, absentéisme)",
+      "⚠ L'autonomie ÉLEVÉE et des rapports FAVORABLES sont PROTECTEURS (pas des facteurs de risque)"
+     ],
+     "vu": "Vu : Jun2024 Q21, M2023 Q29-30, M2022 Q27, M2021 Q26, M2020 Q11 (≥7×)"
+    }
+   ]
+  },
+  {
+   "r": 27,
+   "title": "SURDITÉ PROFESSIONNELLE",
+   "meta": "— • ~0.54 Q/examen",
+   "src": "Source : med-travail-aio.pdf — Médecine du travail FMPM",
+   "blocks": [
+    {
+     "h": "Caractéristiques de la surdité au bruit",
+     "facts": [
+      "Surdité de PERCEPTION (atteinte cochléaire), BILATÉRALE et SYMÉTRIQUE, irréversible, NE s'aggrave PAS après l'arrêt de l'exposition ; comporte des stades cliniques",
+      "Déficit minimal = 35 dB sur la meilleure oreille"
+     ],
+     "traps": [
+      "⚠ Ce n'est PAS une surdité de transmission ; si le seuil de 35 dB n'est pas proposé (25/45/55) → « aucune réponse juste »"
+     ],
+     "vu": "Vu : R2025 Q29-30, M2022 Q29, M2021 Q23, M2020 Q1 (≥6×)"
+    }
+   ]
+  },
+  {
+   "r": 28,
+   "title": "CONSENTEMENT DU PATIENT",
+   "meta": "— • ~0.46 Q/examen",
+   "src": "Source : ethique-aio.pdf — Éthique & Déontologie FMPM",
+   "blocks": [
+    {
+     "h": "Information & consentement",
+     "facts": [
+      "Information = condition du consentement ; porte sur diagnostic, options thérapeutiques, effets indésirables, conséquences du refus de soins",
+      "Consentement RÉVOCABLE à tout moment ; refus documenté au dossier ; inscrit dans la loi (obligatoire)"
+     ],
+     "traps": [
+      "⚠ Le consentement n'est PAS obligatoirement écrit (peut être oral) et n'est PAS facultatif",
+      "⚠ Exceptions à l'information : urgence vitale, refus d'être informé, troubles psychotiques sévères — PAS le niveau d'instruction",
+      "⚠ Défaut de consentement → responsabilité PÉNALE (prélèvement d'organe, expérimentation, PMA)"
+     ],
+     "vu": "Vu : N2025 Q47/50, M2023 Q11, M2021 Q11-12 (≥5×)"
+    }
+   ]
+  },
+  {
+   "r": 29,
+   "title": "QUESTIONS INCLASSIFIABLES (transversales)",
+   "meta": "— • ~0.31 Q/examen",
+   "src": "Sources : eth./med-legal/med-travail-aio.pdf",
+   "blocks": [
+    {
+     "h": "Items transversaux récurrents",
+     "facts": [
+      "IVG : début de la vie non consensuel + embryon = potentiel être humain",
+      "Cancer professionnel le plus fréquent = broncho-pulmonaire",
+      "Droit International Humanitaire (DIH) : s'applique en temps de CONFLIT, protège civils + personnel médical, ne régit pas le jus ad bellum, restreint les armes"
+     ],
+     "traps": [
+      "⚠ DIH : « protège le personnel médical en temps de PAIX » → FAUX (s'applique en temps de conflit)"
+     ],
+     "vu": "Vu : N2025 Q9, M2020 Q10, M2017 Q2 (≥3×)"
+    }
+   ]
+  },
+  {
+   "r": 30,
+   "title": "RADIOPROTECTION",
+   "meta": "— • ~0.31 Q/examen",
+   "src": "Source : med-travail-aio.pdf — Médecine du travail FMPM",
+   "blocks": [
+    {
+     "h": "Principes & moyens",
+     "facts": [
+      "3 principes (CIPR) : JUSTIFICATION, OPTIMISATION (ALARA), LIMITATION des doses",
+      "Réduire l'exposition externe = règle TDS : réduire le TEMPS, augmenter la DISTANCE, utiliser des ÉCRANS/blindage",
+      "Effets DÉTERMINISTES à forte dose (seuil) ; effets STOCHASTIQUES même à faible dose (sans seuil)"
+     ],
+     "traps": [
+      "⚠ « s'approcher de la source pour mieux la contrôler » → FAUX (augmenter la distance)"
+     ],
+     "vu": "Vu : N2025 Q24-26, M2023 Q22 (≥4×)"
+    }
+   ]
+  },
+  {
+   "r": 31,
+   "title": "ABSTENTION FAUTIVE (non-assistance)",
+   "meta": "— • ~0.31 Q/examen",
+   "src": "Source : med-legal-aio.pdf — Médecine légale FMPM",
+   "blocks": [
+    {
+     "h": "Réalité du péril & sanctions",
+     "facts": [
+      "Abstention fautive : péril ACTUEL ; le bénéficiaire peut être vieillard/mourant/nouveau-né (peu importe la viabilité s'il est vivant) ; péril traumatique ou pathologique",
+      "Refus de déplacement en urgence → décès = Conseil Régional de l'Ordre + tribunal de 1ère instance (pénal)"
+     ],
+     "traps": [
+      "⚠ Sanctions ordinales : avertissement, blâme, suspension (à temps), RADIATION — PAS d'AMENDE",
+      "⚠ Fraude à la feuille de soins (faux) → ordinal + correctionnel/pénal"
+     ],
+     "vu": "Vu : M2023 Q12-13, M2021 Q10, M2018 Q25 (≥4×)"
+    }
+   ]
+  },
+  {
+   "r": 32,
+   "title": "INTRODUCTION À LA MÉDECINE LÉGALE",
+   "meta": "— • ~0.15 Q/examen",
+   "src": "Source : med-legal-aio.pdf — Médecine légale FMPM",
+   "blocks": [
+    {
+     "h": "La réquisition & les missions civiles",
+     "facts": [
+      "Réquisition : ADMINISTRATIVE ou JUDICIAIRE ; c'est une INJONCTION (ordre) ; porte sur un fait médical",
+      "Missions CIVILES : dommage corporel (AVP, AT), filiation, tutelle, détermination de l'âge en civil"
+     ],
+     "traps": [
+      "⚠ La réquisition n'est PAS une expertise (l'expertise exige serment + rapport détaillé)",
+      "⚠ Examen du gardé à vue & agression sexuelle = missions PÉNALES (pas civiles)"
+     ],
+     "vu": "Vu : N2025 Q48-49 (2×)"
+    }
+   ]
+  },
+  {
+   "r": 33,
+   "title": "CONTRAT MÉDICAL",
+   "meta": "— • ~0.08 Q/examen",
+   "src": "Source : med-legal-aio.pdf — Médecine légale FMPM",
+   "blocks": [
+    {
+     "h": "Nature juridique du contrat médical",
+     "facts": [
+      "Contrat PERSONNEL (intuitu personae), SYNALLAGMATIQUE (obligations réciproques), consensuel, à cause LICITE"
+     ],
+     "traps": [
+      "⚠ Ce n'est PAS un contrat de subordination ; ne concerne PAS le médecin fonctionnaire (régi par le droit administratif)"
+     ],
+     "vu": "Vu : N2025 Q46 (1×)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,985 @@
+{
+ "slug": "s8-anapath-2",
+ "pdf": "v4-anapath_qe.pdf",
+ "lessons": [
+  {
+   "r": 1,
+   "title": "CANCER DU SEIN",
+   "meta": "Pr. Rais • ~6.79 Q/examen",
+   "src": "Classification OMS 2019 des tumeurs du sein 📎 Cours officiel : Ouvrir le cours officiel ↗ Le fixateur utilisé pour toute biopsie mammaire (ACR4/5, lésion",
+   "blocks": [
+    {
+     "h": "infraclinique)",
+     "facts": [
+      "le formol tamponné neutre à 4% (= formaldéhyde 10%)",
+      "minimiser le temps d'ischémie froide < 1 heure avant fixation"
+     ],
+     "traps": [
+      "⚠ Bouin à éviter ; Glutaraldéhyde = microscopie électronique UNIQUEMENT"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "L'adénofibrome mammaire",
+     "facts": [
+      "tumeur fibro-épithéliale bénigne — la plus fréquente du sein",
+      "tout âge, pic à la 3ème décennie",
+      "mammographie : opacité nodulaire BIEN LIMITÉE ; échographie : hypo-échogène homogène",
+      "exérèse recommandée si > 35 ans, taille > 3 cm, ou croissance rapide"
+     ],
+     "traps": [
+      "⚠ une opacité MAL LIMITÉE classée ACR5 = fausse pour l'adénofibrome"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "La tumeur phyllode",
+     "facts": [
+      "2 à 3% des tumeurs fibro-épithéliales du sein",
+      "peut naître De Novo ou sur un fibroadénome préexistant",
+      "touche les femmes de 45-50 ans",
+      "3 grades : bénigne (grade I), borderline (grade II), maligne (grade III)",
+      "récidive locale : 20% — métastases : 20% des grades III (os, poumon)"
+     ],
+     "traps": [
+      "⚠ les métastases ganglionnaires axillaires sont EXCEPTIONNELLES"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Le grade de Scarff Bloom Richardson (SBR) — 3 critères UNIQUEMENT",
+     "facts": [
+      "Différenciation glandulaire (% structures tubulo-glandulaires)",
+      "Atypies cytonucléaires (taille et irrégularité des noyaux)",
+      "Index mitotique (nombre de mitoses par champ au fort grossissement)",
+      "Grade I : score 3-5 (bon pronostic) ; Grade II : 6-7 (intermédiaire) ; Grade III : 8-9 (mauvais)"
+     ],
+     "traps": [
+      "⚠ NE FONT PAS PARTIE du SBR : stroma-réaction, emboles vasculaires, localisation"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Le statut HER2 — cancers HER2 POSITIFS éligibles au trastuzumab",
+     "facts": [
+      "HER2 (3+) en immunohistochimie = POSITIF",
+      "HER2 (2+) AMPLIFIÉ en hybridation in situ (FISH/CISH) = POSITIF",
+      "HER2 (0) = négatif",
+      "HER (1+) = LOW",
+      "HER2 (2+) NON amplifié = LOW (équivoque, FISH requis)",
+      "15 à 20% des cancers du sein sont HER2 positifs"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Les 4 biomarqueurs à évaluer OBLIGATOIREMENT",
+     "facts": [
+      "Récepteurs d'œstrogènes (RE) → hormonothérapie",
+      "Récepteurs à la progestérone (RP) → hormonothérapie",
+      "HER2 → trastuzumab",
+      "Ki-67 → index de prolifération (pronostic + réponse chimio)"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Le carcinome mammaire invasif de type non spécifique (TNS/NOS)",
+     "facts": [
+      "70-80% des carcinomes mammaires (le plus fréquent)",
+      "gradé selon SBR ; nécessite l'IHC pour la classification moléculaire",
+      "macroscopiquement : contours étoilés et mal limités, consistance dure"
+     ],
+     "traps": [
+      "⚠ N'EST PAS confiné au canal galactophorique (≠ carcinome in situ)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Le carcinome lobulaire infiltrant",
+     "facts": [
+      "sous-type spécial le plus fréquent : 5-15% des carcinomes",
+      "femmes âgées (> 50 ans) ; inactivation de l'E-cadhérine",
+      "cellules non cohésives, isolées ou en \"file indienne\"",
+      "bilatéralité et multicentricité fréquentes"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Les facteurs pronostiques du carcinome mammaire infiltrant",
+     "facts": [
+      "Grade SBR, Taille tumorale (pT), Envahissement ganglionnaire axillaire (pN) +++",
+      "Emboles vasculaires péri-tumoraux, Marges d'exérèse",
+      "Statut HER2, RE, RP, Ki-67",
+      "Stade pTNM (9ème édition 2025)"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "L'examen extemporané en pathologie mammaire",
+     "facts": [
+      "permet l'examen des MARGES d'EXÉRÈSE et le GANGLION SENTINELLE",
+      "à ÉVITER : prélèvement < 1 cm, cicatrice radiaire, lésion papillaire, hyperplasie épithéliale"
+     ],
+     "traps": [
+      "⚠ NE SE FAIT PAS sur un prélèvement FIXÉ au formol (tissu frais congelé)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Conduite à tenir devant une lésion mammaire ACR5",
+     "facts": [
+      "biopsie écho-guidée (microbiopsie) = première intention",
+      "si discordance (\"MFK\" sur ACR5) → nouvelle biopsie sous échographie"
+     ],
+     "traps": [
+      "⚠ mastectomie, pyramidectomie, cytologie, RDV à 1 an = FAUX en première intention"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "title": "CANCERS COLO-RECTAUX",
+   "meta": "Pr. Rachidi • ~4.50 Q/examen",
+   "src": "Cours Pr Rachidi + Pr Rais 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Le cancer colorectal — généralités",
+     "facts": [
+      "97% des cancers colorectaux sont des ADÉNOCARCINOMES",
+      "premier cancer DIGESTIF",
+      "principale lésion précancéreuse : l'adénome (séquence adénome-carcinome 80%)",
+      "peut être sporadique ou familial (Lynch, PAF)"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "L'adénome tubuleux",
+     "facts": [
+      "type le plus fréquent : 80% des adénomes",
+      "> 75% de structures glandulaires (tubules) ; aspect pédiculé"
+     ],
+     "traps": [
+      "⚠ les digitations munis d'un axe conjonctif = adénome VILLEUX (≠ tubuleux)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Les types d'adénomes et leurs fréquences",
+     "facts": [
+      "adénome tubuleux : 80%",
+      "adénome tubulo-villeux : 15%",
+      "adénome villeux : 5% (digitations à axe conjonctif, sessile, risque élevé)"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Les facteurs de risque de MALIGNITÉ d'un adénome colorectal",
+     "facts": [
+      "âge > 60 ans, sexe masculin",
+      "taille > 1 cm, composante villeuse prédominante",
+      "dysplasie de haut grade, siège rectal"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Les facteurs CARCINOGÈNES (≠ protecteurs)",
+     "facts": [
+      "CARCINOGÈNES : viande rouge, tabac, alcool, carence en folates, génétique"
+     ],
+     "traps": [
+      "⚠ FACTEURS PROTECTEURS : légumes, fruits, calcium, vitamine D, aspirine, AINS, 5-ASA"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "La dysplasie DE HAUT GRADE",
+     "facts": [
+      "augmentation marquée du rapport N/C ; atypies nucléaires et mitoses très augmentées",
+      "muco-sécrétion ABSENTE ; désorganisation architecturale MARQUÉE",
+      "membrane basale CONTINUE et intacte (SANS invasion du chorion)"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Les facteurs pronostiques de l'adénocarcinome colorectal infiltrant",
+     "facts": [
+      "stade pTNM +++ (stadification principale)",
+      "grade de différenciation, envahissement ganglionnaire (≥ 12 ganglions examinés)",
+      "emboles veineux et lymphatiques extramuraux",
+      "budding tumoral, invasion de la limitante élastique externe",
+      "marges d'exérèse chirurgicales"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Les NOUVEAUX facteurs pronostiques (triade récente)",
+     "facts": [
+      "budding tumoral",
+      "invasion de la limitante élastique externe",
+      "invasion veineuse extramurale (emboles veineux)"
+     ],
+     "traps": [
+      "⚠ grade et stade pTNM = facteurs CLASSIQUES, pas \"nouveaux\""
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Le budding tumoral dans le CCR",
+     "facts": [
+      "cellules isolées ou amas de MOINS DE 5 cellules au front d'invasion",
+      "facteur de MAUVAIS pronostic",
+      "présence dans un polype cancérisé → résection chirurgicale complémentaire"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Les facteurs prédictifs moléculaires de réponse thérapeutique (CCR)",
+     "facts": [
+      "mutation KRAS et NRAS (résistance aux anti-EGFR : cétuximab, panitumumab)",
+      "mutation BRAF (pronostic + cibles thérapeutiques)",
+      "statut MSI (instabilité microsatellitaire) → immunothérapie (pembrolizumab)"
+     ],
+     "traps": [
+      "⚠ mutation BRCA1 = sein/ovaire, PAS facteur prédictif colorectal"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Le polype hyperplasique",
+     "facts": [
+      "le plus fréquent des polypes NON adénomateux",
+      "siège : CÔLON DISTAL ET RECTUM (pas seulement rectum)",
+      "élevure lenticulaire de 3 à 5 mm, presque toujours multiple"
+     ],
+     "traps": [
+      "⚠ n'évolue PAS vers un carcinome ; n'est PAS réservé à l'enfant"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "La Polypose Adénomateuse Familiale (PAF)",
+     "facts": [
+      "mutation du gène APC (chromosome 5q) — autosomique dominant",
+      "plus de 100 adénomes colorectaux + atteinte digestive haute",
+      "cancérisation INÉLUCTABLE sans traitement (avant 40 ans)",
+      "traitement : colectomie totale prophylactique"
+     ],
+     "traps": [
+      "⚠ instabilité des microsatellites = SYNDROME DE LYNCH, PAS la PAF"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Le syndrome de Lynch (HNPCC)",
+     "facts": [
+      "autosomique dominant — CCR SANS polypose (≠ PAF)",
+      "mutations des gènes MMR : MLH1, MSH2, MSH6, PMS2",
+      "instabilité des microsatellites (MSI-H)",
+      "associé au cancer de l'endomètre (2ème localisation la plus fréquente)"
+     ],
+     "traps": [],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "title": "TUMEUR DE L'OVAIRE",
+   "meta": "Pr. Rais • ~3.50 Q/examen",
+   "src": "Classification OMS 2020 des tumeurs ovariennes 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Les tumeurs épithéliales de l'ovaire — généralités",
+     "facts": [
+      "à partir du revêtement cœlomique de surface ovarienne (et trompes)",
+      "65-70% des tumeurs ovariennes primitives",
+      "90% des TUMEURS MALIGNES de l'ovaire"
+     ],
+     "traps": [
+      "⚠ classification OMS 2020 (pas 2022, pas 2019)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Types cellulaires des tumeurs épithéliales ovariennes (OMS 2020)",
+     "facts": [
+      "Tumeurs séreuses (30%) → rappellent l'épithélium tubaire",
+      "Tumeurs mucineuses (25%) → épithélium endocervical ou intestinal",
+      "Tumeurs endométrioïdes (20%) → épithélium endomètre",
+      "Tumeurs à cellules claires, Brenner, mixtes"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Les marqueurs biologiques des tumeurs épithéliales ovariennes",
+     "facts": [
+      "CA125 : tumeurs SÉREUSES (faux positifs : kyste bénin, endométriose, grossesse)",
+      "CA19-9 + ACE : tumeurs MUCINEUSES"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Le cystadénocarcinome séreux de HAUT GRADE",
+     "facts": [
+      "tumeur maligne épithéliale primitive la plus fréquente de l'ovaire",
+      "femme > 60 ans, souvent bilatérale, d'évolution rapide",
+      "mutations P53 et BRCA",
+      "peut naître de novo ou à partir de lésions de STICS"
+     ],
+     "traps": [
+      "⚠ N'est PAS l'évolution d'une tumeur borderline (= bas grade)",
+      "⚠ mutations BRAF, KRAS, PTEN = cystadénocarcinome séreux de BAS GRADE"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Les tumeurs séreuses borderline",
+     "facts": [
+      "10% des tumeurs séreuses",
+      "65-70% diagnostiquées au stade I (survie 90-95% à 5 ans)",
+      "ABSENCE D'INVASION du stroma (critère définitionnel)"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Les facteurs de risque d'un carcinome ovarien primitif",
+     "facts": [
+      "âge > 50 ans, antécédents familiaux (risque ×3)",
+      "mutations BRCA1 et BRCA2, syndrome de Lynch",
+      "nulliparité, hormonothérapie substitutive, FIV"
+     ],
+     "traps": [
+      "⚠ multiparité et contraceptifs oraux (5-10 ans) = facteurs PROTECTEURS"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Les tumeurs germinales de l'ovaire",
+     "facts": [
+      "proviennent des cellules germinales — femme JEUNE (< 20 ans)",
+      "le tératome mature est le plus fréquent"
+     ],
+     "traps": [
+      "⚠ ne dérivent PAS du revêtement cœlomique (= épithéliales)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Le tératome IMMATURE",
+     "facts": [
+      "tumeur MALIGNE",
+      "présence de tissu NERVEUX IMMATURE (tube neural = critère décisif)",
+      "même si tissu mature prédomine → tératome immature"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Le dysgerminome ovarien",
+     "facts": [
+      "équivalent ovarien du séminome testiculaire",
+      "tumeur germinale maligne pure, femme jeune"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Le choriocarcinome ovarien",
+     "facts": [
+      "différenciation trophoblastique, élève la bêta-HCG sérique",
+      "métastases hématogènes précoces et fréquentes"
+     ],
+     "traps": [],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "title": "TUMEURS BRONCHO-PULMONAIRES",
+   "meta": "Pr. Rharrassi • ~3.29 Q/examen",
+   "src": "Classification OMS 2021 des tumeurs thoraciques (5ème édition) 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "La classification pratique des carcinomes broncho-pulmonaires",
+     "facts": [
+      "Carcinomes Bronchiques Non à Petites Cellules (CBNPC) : 85%",
+      "→ Adénocarcinome (40%) — le plus fréquent",
+      "→ Carcinome épidermoïde (30%)",
+      "→ Carcinome à grandes cellules NOS",
+      "Carcinomes Bronchiques à Petites Cellules (CBPC) : 15%",
+      "→ Carcinome neuroendocrine à petites cellules +++"
+     ],
+     "traps": [
+      "⚠ Classification OMS 2021 (pas 2019, pas 2022)",
+      "⚠ la distinction CBNPC / CBPC est FONDAMENTALE et OBLIGATOIRE"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "L'adénocarcinome pulmonaire",
+     "facts": [
+      "le plus fréquent (40%)",
+      "localisation souvent PÉRIPHÉRIQUE (distale)",
+      "origine : pneumocytes de type II ; patients peu ou jamais fumeurs",
+      "IHC : TTF-1 + (75%), Napsine A +, CK7 +, CK20 −",
+      "biomarqueurs moléculaires : EGFR, ALK, ROS1, PDL-1, KRAS G12C",
+      "thérapies ciblées : erlotinib, crizotinib, pembrolizumab, sotorasib"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Le carcinome épidermoïde broncho-pulmonaire",
+     "facts": [
+      "30% des cancers bronchiques",
+      "localisation CENTRALE (proximale, endobronchique)",
+      "fort lien avec le tabac ; origine : cellule basale bronchique",
+      "lésion précurseure : dysplasie MALPIGHIENNE",
+      "globes cornés de kératine, ponts d'union",
+      "IHC : P40 +++ (plus spécifique), CK5/6 +, P63 +, TTF-1 NÉGATIF"
+     ],
+     "traps": [
+      "⚠ localisation périphérique = ADK (PAS épidermoïde)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Le carcinome neuroendocrine à petites cellules (CPC)",
+     "facts": [
+      "13-20% des cancers broncho-pulmonaires",
+      "forte association au TABAC",
+      "localisation PROXIMALE (péri-hilaire) +++",
+      "petites cellules (< 3 lymphocytes), rapport N/C très élevé, nécrose",
+      "IHC : Chromogranine +, Synaptophysine +, Ki-67 très élevé, TTF-1 +",
+      "métastases cérébrales et osseuses PRÉCOCES",
+      "traitement : CHIMIO-SENSIBILITÉ ++ ; PAS de chirurgie"
+     ],
+     "traps": [
+      "⚠ DDx principal : LYMPHOME +++"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Le rôle du pathologiste dans la PEC du cancer du poumon",
+     "facts": [
+      "précise le type histologique (CBNPC vs CBPC ; ADK vs épidermoïde)",
+      "évalue le stade (pTNM 8ème édition)",
+      "fournit les éléments théranostiques (EGFR, ALK, ROS1, PDL-1)"
+     ],
+     "traps": [],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "title": "TUMEURS DU REIN",
+   "meta": "Pr. Azami • ~3.14 Q/examen",
+   "src": "Classification OMS 2022 des tumeurs rénales 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Les tumeurs rénales de l'adulte",
+     "facts": [
+      "dominées par les tumeurs ÉPITHÉLIALES MALIGNES (carcinomes rénaux) = 90%",
+      "classification OMS 2022",
+      "triade clinique : hématurie + douleurs lombaires + masse lombaire"
+     ],
+     "traps": [
+      "⚠ ne sont PAS dominées par les tumeurs mésenchymateuses"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Classification OMS 2022 des tumeurs rénales malignes de l'adulte",
+     "facts": [
+      "Carcinome rénal à cellules claires (CRCC) = Tumeur de Grawitz +++ (65-70%)",
+      "Carcinome papillaire (tubulo-papillaire) : ~10%",
+      "Carcinome chromophobe : ~5%",
+      "Carcinome des canaux collecteurs de Bellini : < 1%"
+     ],
+     "traps": [
+      "⚠ le néphroblastome = tumeur de L'ENFANT"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Le carcinome rénal à cellules claires (CRCC)",
+     "facts": [
+      "tumeur rénale maligne la plus fréquente chez l'adulte (65-70%)",
+      "dérive des cellules épithéliales des TUBULES PROXIMAUX",
+      "macroscopie : cortical, jaune-orangé, POLYCHROME (hémorragie, nécrose)",
+      "cellules CLAIRES (riches en glycogène et lipides), stroma vasculaire",
+      "grading ISUP/OMS APPLICABLE au CRCC +++"
+     ],
+     "traps": [
+      "⚠ invasion de la graisse péri-rénale = MAUVAIS pronostic (pT3a)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Le grading ISUP/OMS (ex-Fuhrman) pour les carcinomes rénaux",
+     "facts": [
+      "REMPLACE l'ancien système de Fuhrman",
+      "basé sur l'aspect NUCLÉAIRE (nucléole)",
+      "grade 4 : morphologie SARCOMATOÏDE ou RHABDOÏDE",
+      "S'APPLIQUE à : CRCC et carcinome PAPILLAIRE uniquement"
+     ],
+     "traps": [
+      "⚠ NE S'APPLIQUE PAS au carcinome chromophobe ni à Bellini"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Le Néphroblastome (Tumeur de Wilms)",
+     "facts": [
+      "85% des tumeurs rénales de l'ENFANT",
+      "tumeur EMBRYONNAIRE maligne dérivée du blastème néphrogénique",
+      "âge moyen : 3 ans (avant 5 ans)",
+      "histologie MONO, BI ou TRIPHASIQUE",
+      "sensible à la chimiothérapie ET à la radiothérapie",
+      "stadification : SIOP (européenne) vs NWTS (américaine)"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Tumeurs rénales bénignes de l'adulte à connaître",
+     "facts": [
+      "Oncocytome : CICATRICE FIBREUSE CENTRALE stellaire (bénin)",
+      "Adénome papillaire : < 1,5 cm, cortical (bénin)",
+      "Angiomyolipome : triple contingent (adipeux + musculaire + vasculaire)"
+     ],
+     "traps": [],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "title": "TUMEURS HÉPATIQUES + MÉTASTASES CPI",
+   "meta": "Pr. Rais • ~3.07 Q/examen",
+   "src": "Cours Pr Rais (Tumeurs hépatiques + Démarche diagnostique CPI) 📎 Cours Tumeurs hépatiques : Ouvrir le cours officiel ↗ 📎 Cours Démarche métastase CPI : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Les tumeurs hépatiques — définition",
+     "facts": [
+      "proliférations bénignes ou malignes, primitives ou secondaires",
+      "les métastases sont PLUS FRÉQUENTES que les tumeurs primitives (+++ digestives)",
+      "la nature du parenchyme ADJACENT à la tumeur est fondamentale (cirrhose → CHC)"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "L'origine tissulaire des tumeurs primitives hépatiques",
+     "facts": [
+      "CHC (Carcinome Hépatocellulaire) → hépatocytes",
+      "Cholangiocarcinome → canaux biliaires intra-hépatiques",
+      "Hémangiome / Angiosarcome → structures vasculaires",
+      "Hépatoblastome → tumeur embryonnaire"
+     ],
+     "traps": [
+      "⚠ cholangiocarcinome ≠ origine hépatocytaire"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Le carcinome hépatocellulaire (CHC)",
+     "facts": [
+      "cancer primitif hépatique le plus fréquent",
+      "tumeur maligne ÉPITHÉLIALE",
+      "se développe sur cirrhose : VHC > VHB > alcool > NASH",
+      "macroscopie polymorphe : nodulaire (unique ou multiple) ou diffus/infiltrant"
+     ],
+     "traps": [
+      "⚠ n'est PAS toujours nodulaire unique et bien limité"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "L'hépatoblastome",
+     "facts": [
+      "tumeur EMBRYONNAIRE MALIGNE du foie",
+      "enfant de MOINS DE 3-5 ANS",
+      "AFP ÉLEVÉE sérique",
+      "histologie : mono, bi ou triphasique (blastème + épithélial + mésenchyme)"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "La métastase hépatique",
+     "facts": [
+      "plus FRÉQUENTE que les tumeurs primitives",
+      "origine la plus fréquente : cancer COLORECTAL +++",
+      "souvent MULTINODULAIRE ; peut être révélatrice",
+      "nécessite l'IHC quand le primitif est inconnu (CK7/CK20 ++)"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "La Ponction Biopsie Hépatique (PBH)",
+     "facts": [
+      "N'est PAS réalisée de façon systématique",
+      "guidée par imagerie (écho ou scanner)"
+     ],
+     "traps": [
+      "⚠ CONTRE-INDICATIONS : trouble de l'hémostase, suspicion de KYSTE HYDATIQUE"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Démarche diagnostique devant une métastase hépatique de primitif inconnu (CPI)",
+     "facts": [
+      "étape 1 : Biopsie hépatique (confirme métastase, donne le type histologique)",
+      "étape 2 : IHC + CK7 / CK20 (orientation primitif)",
+      "CK7 + / CK20 − → poumon, sein, ovaire, pancréas",
+      "CK7 − / CK20 + → côlon-rectum +++",
+      "CK7 + / CK20 + → pancréas, estomac",
+      "étape 3 : TDM thoraco-abdomino-pelvienne (TAP)",
+      "étape 4 : Examens endoscopiques digestifs si orientation",
+      "étape 5 : Biologie moléculaire (NGS) si primitif toujours non retrouvé"
+     ],
+     "traps": [
+      "⚠ les marqueurs tumoraux seuls NE SUFFISENT PAS à identifier le primitif"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 7,
+   "title": "CANCER DE LA PROSTATE",
+   "meta": "Pr. Azami • ~2.86 Q/examen",
+   "src": "Classification OMS 2022 des tumeurs de la prostate 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "L'adénocarcinome acinaire de la prostate",
+     "facts": [
+      "type histologique le plus fréquent (95% des cancers prostatiques)",
+      "naît des cellules LUMINALES des glandes prostatiques",
+      "zone de prédilection : zone PÉRIPHÉRIQUE (pas centrale)",
+      "dépistage : PSA sérique + toucher rectal (TR)",
+      "diagnostic de certitude : BIOPSIE PROSTATIQUE",
+      "glandes tumorales invasives : disparition de la couche basale (P63 −)"
+     ],
+     "traps": [
+      "⚠ zone CENTRALE = faux ; cytologie urinaire = insuffisante"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Le couple de marqueurs IHC confirmant un adénocarcinome prostatique acinaire",
+     "facts": [
+      "RACÉMASE (AMACR / P504S) POSITIVE → cellules luminales néoplasiques",
+      "P63 NÉGATIVE → absence de couche basale"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Le score histopronostique de Gleason",
+     "facts": [
+      "inventé par Donald F. Gleason en 1966",
+      "basé sur des critères ARCHITECTURAUX au FAIBLE GROSSISSEMENT UNIQUEMENT",
+      "en pratique ON N'UTILISE QUE LES GRADES 3, 4 ET 5",
+      "NE TIENT PAS COMPTE des anomalies nucléaires ni des mitoses",
+      "le score le plus bas = 6 (3+3) ; le plus élevé = 10 (5+5)"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Score = grade le plus REPRÉSENTATIF (%) [en PREMIER] + grade le plus ÉLEVÉ",
+     "facts": [
+      "Exemple 1 : G3 (60%) + G4 (40%) → Score 7 (3+4) → Groupe ISUP 2",
+      "Exemple 2 : G4 (75%) + G3 (25%) → Score 7 (4+3) → Groupe ISUP 3",
+      "Exemple 3 : G4 (75%) + G5 (25%) → Score 9 (4+5) → Groupe ISUP 5",
+      "Exemple 4 : G5 (75%) + G3 (25%) → Score 8 (5+3) → Groupe ISUP 4",
+      "Exemple : Grade 4 seul → Score 8 (4+4) → Groupe ISUP 4",
+      "Exemple : Grade 3 seul → Score 6 (3+3) → Groupe ISUP 1",
+      "Exemple : G4 (60%) + G5 (10%) + G3 (30%) → Score 9 (4+5) → Groupe ISUP 5"
+     ],
+     "traps": [
+      "⚠ CAS SPÉCIAL — UN SEUL GRADE IDENTIFIÉ : DOUBLER CE GRADE",
+      "⚠ CAS DE 3 GRADES : même règle → représentatif + le plus élevé"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Correspondance Score de Gleason → Groupe grade ISUP",
+     "facts": [
+      "Score 6 (3+3) → Groupe grade ISUP 1",
+      "Score 7 (3+4) → Groupe grade ISUP 2",
+      "Score 7 (4+3) → Groupe grade ISUP 3",
+      "Score 8 (4+4), (3+5), (5+3) → Groupe grade ISUP 4",
+      "Score 9 (4+5), (5+4) → Groupe grade ISUP 5",
+      "Score 10 (5+5) → Groupe grade ISUP 5"
+     ],
+     "traps": [],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 8,
+   "title": "TUMEURS DE LA VESSIE",
+   "meta": "Pr. Azami • ~1.64 Q/examen",
+   "src": "Classification OMS 2022 des tumeurs de la vessie 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Les tumeurs de la vessie — généralités",
+     "facts": [
+      "les tumeurs urothéliales représentent > 90% des tumeurs vésicales",
+      "maladie de l'UROTHÉLIUM (multifocale sur tout l'arbre urinaire)",
+      "pronostic dépend de 4 paramètres : mode de croissance | stade | grade | type histologique"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Les facteurs de risque reconnus",
+     "facts": [
+      "tabagisme +++ (facteur principal)",
+      "exposition aux amines aromatiques et hydrocarbures (caoutchouc, peinture)",
+      "irritation chronique : bilharziose urinaire, lithiase, diverticule",
+      "cyclophosphamide, radiothérapie pelvienne"
+     ],
+     "traps": [
+      "⚠ la consommation chronique d'alcool n'est PAS un facteur de risque reconnu"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Les tumeurs urothéliales papillaires NON INVASIVES (OMS 2022)",
+     "facts": [
+      "Papillome urothélial, Papillome inversé",
+      "Tumeur urothéliale Papillaire de Bas Potentiel de Malignité (TUPBPM)",
+      "Carcinome urothélial papillaire non invasif de BAS GRADE → pTa",
+      "Carcinome urothélial papillaire non invasif de HAUT GRADE → pTa"
+     ],
+     "traps": [
+      "⚠ le Carcinome In Situ (CIS) = NON papillaire (plan, aplasique) → pTis"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Stadification pT des tumeurs urothéliales",
+     "facts": [
+      "pTis = carcinome in situ (plan, non invasif)",
+      "pTa = tumeur papillaire NON INVASIVE",
+      "pT1 = invasion du CHORION → traitement conservateur",
+      "pT2 = invasion du MUSCLE VÉSICAL → CYSTECTOMIE",
+      "pT3 = invasion de la GRAISSE péri-vésicale",
+      "pT4 = invasion des organes adjacents"
+     ],
+     "traps": [
+      "⚠ pT1 ≠ invasion musculaire ; invasion du muscle = pT2 minimum"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "LECTURE DE CAS RTUV — Clé concours",
+     "facts": [
+      "Atypies marquées + papillaire + INVASION MUSCLE → carcinome urothélial papillaire HG pT2",
+      "Atypies marquées + papillaire + INVASION CHORION (sans muscle) → carcinome urothélial infiltrant HG pT1",
+      "Atypies marquées + papillaire + SANS invasion → carcinome urothélial papillaire non invasif HG pTa",
+      "Architecture papillaire + SANS atypies marquées → TUPBPM"
+     ],
+     "traps": [],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 9,
+   "title": "MASTOPATHIES BÉNIGNES",
+   "meta": "Pr. Rharrassi • ~1.40 Q/examen",
+   "src": "Cours Rharrassi, Pathologie spéciale 2026 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Les lésions bénignes élémentaires du sein — 5 CATÉGORIES",
+     "facts": [
+      "Mastose fibro-kystique (MFK) +++",
+      "Papillomes intracanalaires et lésions apparentées",
+      "Adénofibromes et lésions apparentées +++",
+      "Autres tumeurs bénignes (myoépithéliomes, hémangiomes, fibromatose...)",
+      "Lésions inflammatoires (galactophorite ectasiante, mastopathie lymphocytaire)"
+     ],
+     "traps": [
+      "⚠ ces 5 catégories constituent les LÉSIONS BÉNIGNES ÉLÉMENTAIRES, pas seulement la MFK"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "La Mastose Fibro-Kystique (MFK) — 4 éléments UNIQUEMENT",
+     "facts": [
+      "Kystes (lobulaires, âge 35-50 ans)",
+      "Adénose (hyperplasie des lobules ; sclérosante, microglandulaire)",
+      "Hyperplasie épithéliale de TYPE CANALAIRE (simple, floride, atypique)",
+      "Cicatrice radiaire (centre prolifératif d'Aschoff)"
+     ],
+     "traps": [
+      "⚠ LE PAPILLOME N'EST PAS un élément de la MFK (catégorie séparée)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "La cicatrice radiaire",
+     "facts": [
+      "appartient à la MFK (centre prolifératif d'Aschoff)",
+      "aspect ÉTOILÉ à la mammographie → DDx difficile avec un petit cancer étoilé",
+      "VÉRIFICATION HISTOLOGIQUE OBLIGATOIRE de toute image stellaire",
+      "risque de cancer si : taille > 7 mm, femme > 50 ans, hyperplasie atypique associée",
+      "DDx : carcinome tubuleux, carcinome étoilé"
+     ],
+     "traps": [
+      "⚠ l'examen extemporané est à ÉVITER pour la cicatrice radiaire",
+      "⚠ risque augmenté si > 7 mm (pas < 7 mm)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Le papillome intracanalaire",
+     "facts": [
+      "prolifération circonscrite sur la paroi du galactophore",
+      "solitaire sous-aréolaire → écoulement mamelonnaire, masse palpable",
+      "multiple et périphérique → découverte fortuite, risque de cancer"
+     ],
+     "traps": [
+      "⚠ n'est PAS un composant de la MFK (catégorie séparée)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Le rôle du pathologiste devant une mastopathie",
+     "facts": [
+      "expliquer la concordance histologique avec les données radio-cliniques",
+      "éliminer formellement une lésion maligne",
+      "identifier les lésions à risque de cancérisation"
+     ],
+     "traps": [
+      "⚠ NE PAS poser le diagnostic de carcinome infiltrant sur cytologie seule"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 10,
+   "title": "POLYPES ET POLYPOSES DIGESTIVES",
+   "meta": "Pr. Rachidi • ~1.07 Q/examen",
+   "src": "Cours Pr Rachidi 📎 Cours officiel : Ouvrir le cours officiel ↗ (Voir aussi RANG 2 pour PAF et Lynch)",
+   "blocks": [
+    {
+     "h": "Classification des polypes colorectaux",
+     "facts": [
+      "Polypes épithéliaux adénomateux : tubuleux (80%), tubulo-villeux (15%), villeux (5%), festonné",
+      "Polypes épithéliaux NON adénomateux : hyperplasique, juvénile, Peutz-Jeghers (hamartomateux)",
+      "Polypes non épithéliaux : léiomyome, lipome, neurofibrome, lymphoïde",
+      "Pseudo-polypes inflammatoires : sur ulcération (ex. RCUH)"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Le polype juvénile",
+     "facts": [
+      "enfant de 2-8 ans (hamartomateux)",
+      "pédiculé, rougeâtre ; peut se compliquer de rectorragie",
+      "risque de cancérisation très faible (sauf polypose juvénile > 5 polypes)"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "La polypose de Peutz-Jeghers",
+     "facts": [
+      "autosomique dominante (gène STK11/LKB1)",
+      "polypes HAMARTOMATEUX (axe fibromusculaire de la musculaire muqueuse)",
+      "lentiginose péri-orificielle (lèvres, bouche...)",
+      "peut siéger dans l'estomac et l'intestin grêle (pas seulement côlon)"
+     ],
+     "traps": [
+      "⚠ \"ne cancérise jamais\" = FAUX (risque possible, faible mais réel)"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 11,
+   "title": "FICHE DE DEMANDE + LECTURE CRITIQUE CR",
+   "meta": "",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Pr. Rachidi • Questions transversales La fiche de demande d'examen anatomopathologique doit comporter",
+     "facts": [
+      "renseignements cliniques complets (âge, sexe, ATCD, traitements, imagerie)",
+      "site et mode de prélèvement",
+      "clinicien demandeur et coordonnées",
+      "fixateur utilisé + date de prélèvement",
+      "indication clinique et hypothèses diagnostiques"
+     ],
+     "traps": [
+      "⚠ une fiche incomplète peut rendre l'interprétation impossible"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Éléments d'un compte rendu anatomopathologique complet",
+     "facts": [
+      "type histologique (classification OMS, préciser l'année)",
+      "grade histologique (SBR, Gleason, ISUP selon organe)",
+      "taille tumorale, stade pTNM",
+      "limites d'exérèse (R0 = saines / R1 = micro / R2 = macroscopiques)",
+      "présence ou non d'emboles vasculaires (lymphatiques + veineux)",
+      "envahissement ganglionnaire (X envahis / Y examinés)",
+      "facteurs pronostiques spécifiques à l'organe"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Le processus de réalisation du diagnostic anatomopathologique",
+     "facts": [
+      "Réception → Macroscopie → Inclusion en paraffine → Enrobage → Microtomie",
+      "→ Coloration (HE standard) → Lecture + Compte rendu",
+      "→ ± IHC → ± Biologie moléculaire (FISH, PCR, NGS)"
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Le rôle général du pathologiste dans la PEC des cancers",
+     "facts": [
+      "diagnostic positif (typage histologique OMS)",
+      "éléments PRONOSTIQUES (grade, stade, emboles, ganglions, budding)",
+      "éléments THÉRANOSTIQUES (HER2, KRAS/NRAS/BRAF/MSI, EGFR/ALK/PDL-1, RE/RP)",
+      "participation aux RCP",
+      "dépistage des lésions précancéreuses et surveillance"
+     ],
+     "traps": [],
+     "vu": ""
+    }
+   ]
+  }
+ ]
+}

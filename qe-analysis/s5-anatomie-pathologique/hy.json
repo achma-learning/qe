@@ -1,0 +1,856 @@
+{
+ "slug": "s5-anatomie-pathologique",
+ "pdf": "Anatomie_Pathologique_qe_by_claude.ai.pdf",
+ "lessons": [
+  {
+   "r": 1,
+   "title": "L'INFLAMMATION (PROCESSUS + PHASES)",
+   "meta": "— • ~8.92 Q/examen — 116 Q (la lecon la plus rentable, ~18 % de l'epreuve)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Le processus inflammatoire — definition",
+     "facts": [
+      "Reponse de defense d'un organisme VIVANT a une agression, se deroulant preferentiellement dans un tissu VASCULARISE (lieu de predilection = tissu CONJONCTIF)",
+      "But : eliminer l'agent causal + reparer les lesions ; causes EXOgenes ET ENDOgenes",
+      "Son intensite depend de : virulence de l'agent, etat des defenses immunitaires, siege de la reaction, terrain de l'hote"
+     ],
+     "traps": [
+      "⚠ FAUX : « synonyme d'infection » (peut etre non infectieuse) — « toujours benefique » (peut etre nocive) — « organismes morts/unicellulaires »",
+      "⚠ FAUX : siege preferentiel = tissu epithelial / osseux / cartilagineux / mort (→ c'est le tissu CONJONCTIF vascularise)"
+     ],
+     "vu": "Vu : 2017N, 2019R, 2020N, 2022N, 2024N, 2025, 2026 (recurrent ≥7×)"
+    },
+    {
+     "h": "Moyens de defense STATIQUES (4)",
+     "facts": [
+      "Barriere cutanee (peau) • muqueuses (muqueuse paramalpighienne) • mucosecretions • Immunoglobulines A (IgA)"
+     ],
+     "traps": [
+      "⚠ FAUX : macrophages, mediateurs chimiques, IgG → ne sont PAS des moyens de defense statiques"
+     ],
+     "vu": "Vu : 2017N Q29, 2019R, 2020N, 2022N, 2024N, 2024R, 2025 (≥7×)"
+    },
+    {
+     "h": "Les PHAGOCYTES — 3 entites",
+     "facts": [
+      "Macrophages • Polynucleaires neutrophiles (PNN) • Polynucleaires eosinophiles",
+      "Cellules MOBILES, adherent et ingerent les corps figures, emettent des pseudopodes"
+     ],
+     "traps": [
+      "⚠ FAUX : lymphocytes, plasmocytes, plaquettes, fibroblastes → ne sont PAS des phagocytes",
+      "⚠ Cle officielle DISCUTABLE — 2018N Q44 inclut les PN BASOPHILES : les basophiles ne sont PAS des phagocytes classiques (les 3 entites = macrophages + PNN + PN eosinophiles)"
+     ],
+     "vu": "Vu : 2017N, 2018N, 2019R, 2020N, 2022N, 2024N, 2024R, 2025 (≥8×)"
+    },
+    {
+     "h": "Phagocytose vs diapedese (QCU pieges quasi-constants)",
+     "facts": [
+      "PHAGOCYTOSE = ingerer/ingurgiter des corps figures → caracteristique des MACROPHAGES",
+      "DIAPEDESE = franchir la paroi vasculaire/capillaire pour rejoindre le foyer → caracteristique des POLYNUCLEAIRES"
+     ],
+     "traps": [
+      "⚠ Ne pas confondre avec : opsonisation, chimiotactisme, bactericidie",
+      "⚠ Cle officielle DISCUTABLE — 2020N Q36 attribue la diapedese aux MASTOCYTES ; contredit par 5 autres sessions → diapedese = POLYNUCLEAIRES"
+     ],
+     "vu": "Vu : 2019N, 2020N, 2022N, 2024N, 2025, 2026 (≥8×)"
+    },
+    {
+     "h": "Mediateurs chimiques",
+     "facts": [
+      "PLASMATIQUES : Complement • Kinines (bradykinine) • Facteur XII de Hageman",
+      "CELLULAIRES : Histamine • Prostaglandines • Serotonine • Leucotrienes",
+      "1er mediateur a entrer en action = HISTAMINE",
+      "Facteur XII de Hageman = pivot central reliant COAGULATION + COMPLEMENT + KININES (question transversale ≥8×)"
+     ],
+     "traps": [
+      "⚠ FAUX : classer histamine/prostaglandines en « plasmatiques », ou Complement/Kinines en « cellulaires »"
+     ],
+     "vu": "Vu : 2017N Q39, 2018N, 2021N, 2023N, 2024N, 2024R, 2026 Q48 (≥8×)"
+    },
+    {
+     "h": "Cellules — ordre d'entree en action",
+     "facts": [
+      "PREMIERE cellule = Polynucleaire neutrophile (PNN) • cellule la plus caracteristique de l'inflammation AIGUE = PNN",
+      "DERNIERE cellule = Fibroblaste • cellule geante multinucleee = fusion de plusieurs MACROPHAGES"
+     ],
+     "traps": [],
+     "vu": "Vu : 2017N, 2018N, 2019R, 2020N, 2021N, 2024N, 2024R, 2025 (≥8×)"
+    },
+    {
+     "h": "Les 5 signes cardinaux",
+     "facts": [
+      "Rougeur • Chaleur • Tumeur (oedeme) • Douleur • Perte de fonction (impotence fonctionnelle)"
+     ],
+     "traps": [
+      "⚠ FAUX : la « froideur »"
+     ],
+     "vu": "Vu : 2017N Q33"
+    },
+    {
+     "h": "Les 3 phases du processus inflammatoire",
+     "facts": [
+      "1) Reaction VASCULO-SANGUINE = phase INITIALE → 2) reaction CELLULAIRE → 3) reparation/cicatrisation = phase FINALE (la detersion precede la reparation)",
+      "La phase vasculo-sanguine regroupe : CONGESTION ACTIVE + OEDEME inflammatoire + DIAPEDESE leucocytaire"
+     ],
+     "traps": [
+      "⚠ FAUX : y inclure la detersion, la phagocytose ou la cicatrisation"
+     ],
+     "vu": "Vu : 2017N, 2019N, 2019R, 2020N, 2023N, 2024N, 2024R, 2026 (≥8×)"
+    },
+    {
+     "h": "Congestion active & oedeme inflammatoire",
+     "facts": [
+      "Congestion active : 3 etapes, aboutit a une VASODILATATION arteriolaire/capillaire + ralentissement circulatoire",
+      "Oedeme inflammatoire = EXSUDAT riche en proteines (≠ transsudat), du a une ↑ de la permeabilite vasculaire",
+      "Roles : limitation du foyer par barriere fibrineuse, apport de mediateurs/Ig, dilution des toxines, favorise la diapedese"
+     ],
+     "traps": [
+      "⚠ FAUX : « debute par une vasoconstriction veinulaire » — « aboutit a un transsudat » — « concentre le foyer »"
+     ],
+     "vu": "Vu : 2017N Q35-38"
+    },
+    {
+     "h": "Detersion",
+     "facts": [
+      "Elimine l'agent pathogene + debris ; prepare OBLIGATOIREMENT la reparation ; peut etre spontanee ; assuree par le systeme lymphatique + macrophages",
+      "Si detersion INCOMPLETE → evolution vers l'inflammation CHRONIQUE"
+     ],
+     "traps": [],
+     "vu": "Vu : 2017N Q40"
+    },
+    {
+     "h": "Inflammation aigue & formes anatomo-cliniques",
+     "facts": [
+      "Inflammation aigue : reponse rapide, breve (jours), vasculo-exsudative intense, cellule = PNN ; peut laisser des sequelles si destruction importante",
+      "Forme OEDEMATEUSE → OEDEME DE QUINCKE (vignette : detresse respiratoire + oedeme langue/gorge = anomalie de l'inflammation AIGUE, exces d'OEDEME)",
+      "Forme FIBRINEUSE → fausses membranes diphteriques ; formes purulente, hemorragique, congestive…"
+     ],
+     "traps": [
+      "⚠ FAUX : « reponse tardive » — « dure plusieurs mois » — « granulomes epithelioides » (= chronique)"
+     ],
+     "vu": "Vu : 2019N, 2021N, 2023N, 2026 Q36-38 (vignette Quincke recurrente)"
+    },
+    {
+     "h": "Vignette hepatite virale B (lesions & evolution)",
+     "facts": [
+      "Lesions caracteristiques : aspect en VERRE DEPOLI (HBsAg) + NOYAU SABLEUX (HBcAg)",
+      "Evolution : CIRRHOSE → puis HEPATOCARCINOME (CHC)"
+     ],
+     "traps": [
+      "⚠ FAUX : granulome, depots amyloides, corps asteroides (= sarcoidose)"
+     ],
+     "vu": "Vu : 2019N, 2022N, 2025, 2026 Q30-32"
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "title": "TECHNIQUES EN ANATOMIE PATHOLOGIQUE (P1 + P2)",
+   "meta": "— • ~5.31 Q/examen — 69 Q",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Fixation optimale",
+     "facts": [
+      "IMMEDIATE (ischemie froide < 1 h) ; FORMOL tamponne neutre a 4 % (= formaldehyde 10 %), pH 7 ; volume fixateur = 10× le volume du prelevement ; recipients larges (eviter les deformations)",
+      "Conditionnement : pieces pleines en « feuillets de livre » (~1 cm) ; ouvrir les organes creux, eliminer sang/mucus/matieres fecales ; fixation sur liege pour les pieces d'oeso-gastrectomie",
+      "Role : inhibe l'autolyse et la putrefaction, maintient la morphologie proche de l'etat vivant"
+     ],
+     "traps": [
+      "⚠ FAUX : sechage a l'air ; alcool « meilleur fixateur pour NGS »",
+      "⚠ Cle officielle DISCUTABLE — 2018N Q6 marque « Bouin pour la biologie moleculaire » VRAI : FAUX, le Bouin (acide picrique) DEGRADE l'ADN — le cours AIO precise « Liquide de Bouin… non recommande pour les techniques de biologie moleculaire »"
+     ],
+     "vu": "Vu : 2017N, 2018N, 2019N, 2020N, 2022N, 2023N, 2024N, 2024R, 2025, 2026 (≥10×)"
+    },
+    {
+     "h": "Examen EXTEMPORANE (peroperatoire)",
+     "facts": [
+      "Sur tissu FRAIS NON fixe, durci par CONGELATION (enceinte −25/−30 °C, cryostat) ; consultation peroperatoire pouvant MODIFIER le geste",
+      "Indications : verifier que les limites d'exerese sont saines, adapter l'intervention ; confirmation differee par inclusion en paraffine (2e temps) ; a eviter si lesion < 1 cm ; pas pour l'IHC"
+     ],
+     "traps": [
+      "⚠ FAUX : « realise sur un prelevement fixe au formol » (→ tissu FRAIS)",
+      "⚠ FAUX : « consensuel pour le diagnostic de carcinome mammaire infiltrant » (deconseille pour le sein)",
+      "⚠ Cles officielles DISCUTABLES — 2026 Q3 (extempo « fixe au formol » VRAI + « modifie le geste » FAUX) et 2024N Q5 (extempo « consensuel pour le sein » VRAI) contredisent la definition standard"
+     ],
+     "vu": "Vu : 2018N, 2019N, 2019R, 2020N, 2022N, 2023N, 2024N, 2024R, 2025, 2026 (≥10×)"
+    },
+    {
+     "h": "Immunohistochimie (IHC)",
+     "facts": [
+      "Sur tissu FIXE + INCLUS EN PARAFFINE ; reaction specifique Antigene-Anticorps (antigenes tumoraux)",
+      "Interets : DIAGNOSTIQUE (tumeur indifferenciee), PRONOSTIQUE et THERANOSTIQUE/predictif ; aide a evaluer la differenciation"
+     ],
+     "traps": [
+      "⚠ FAUX : « systematique pour tout cancer » — « interet de depistage » — « necessite un tissu congele »"
+     ],
+     "vu": "Vu : 2017N, 2019N, 2026 Q4"
+    },
+    {
+     "h": "Cytopathologie & FCU",
+     "facts": [
+      "Etude des cellules ISOLEES ; raclage de cellules desquamees ou cytoponction a l'aiguille (sous controle radiologique) ; prelevements : FCU, LCR, urines, ascite, raclage de bulle",
+      "But PRINCIPAL du FCU = DEPISTAGE ; recherche de stigmates viraux (HPV) ; conventionnelle (etalement + laque/alcool-ether + Papanicolaou) ou couche mince (Cytolyt) ; peut montrer des atypies de haut grade"
+     ],
+     "traps": [
+      "⚠ FAUX : « pose le diagnostic d'un carcinome INFILTRANT » (ne juge pas l'invasion → necessite l'histologie)"
+     ],
+     "vu": "Vu : 2017N, 2018N, 2019N, 2019R, 2021N, 2023N, 2024N, 2024R, 2025 (≥9×)"
+    },
+    {
+     "h": "Examen macroscopique & compte-rendu",
+     "facts": [
+      "Macro realise par l'ANATOMOPATHOLOGISTE (pas le chirurgien) ; temps capital ; prelevements reperes/orientes, aux limites d'exerese + ganglions du meso ; peut orienter vers la malignite (sein)",
+      "Compte-rendu : identite + description macro/micro + diagnostic selon classifications internationales + elements pronostiques (type histo, taille, ganglions envahis, limites, emboles)"
+     ],
+     "traps": [
+      "⚠ FAUX : le CR « comporte le type de traitement a mettre en oeuvre » (→ clinicien / RCP)"
+     ],
+     "vu": "Vu : 2017N, 2018N, 2019N, 2020N Q11, 2021N, 2024N, 2025"
+    },
+    {
+     "h": "Circuit technique & cryopreservation",
+     "facts": [
+      "Automate de deshydratation/inclusion : deshydratation (bains d'ethanol croissants) → eclaircissement (toluene/xylene) → impregnation paraffine pure liquefiee (coupe au microtome + montage = APRES, hors automate)",
+      "Tumorotheque a but diagnostique : LYMPHOMES, tumeurs PEDIATRIQUES, SARCOMES ; Frais → azote liquide (IFD) ; Glutaraldehyde → microscopie electronique uniquement"
+     ],
+     "traps": [
+      "⚠ FAUX : « congelateur −20 °C » pour un acheminement standard (→ formol)"
+     ],
+     "vu": "Vu : 2017N Q21-23, 2019N Q9, 2019R Q8"
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "title": "INTRODUCTION A LA PATHOLOGIE TUMORALE",
+   "meta": "— • ~5.00 Q/examen — 65 Q",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Benin vs malin — criteres",
+     "facts": [
+      "BENIN (macro) : bien limite, souvent encapsule, plan de clivage, refoule/comprime sans infiltrer ; (micro) differencie, rares mitoses normales, pas d'atypie ; evolution locale, lente, pas de recidive apres exerese complete, ne metastase JAMAIS",
+      "MALIN (macro) : mal limite, non encapsule, infiltre/detruit, necrose + hemorragie ; (micro) atypies marquees, mitoses frequentes/atypiques, ↑ rapport nucleo-cytoplasmique, emboles ; croissance rapide, locoregionale + a distance, recidive frequente, pronostic sombre"
+     ],
+     "traps": [
+      "⚠ Exception : une tumeur benigne du tronc cerebral peut evoluer fatalement (compression) ; certaines benignes peuvent se transformer en malignes (l'inverse est FAUX)"
+     ],
+     "vu": "Vu : 2017N, 2019N, 2019R, 2020N, 2021N, 2022N, 2023N, 2024N, 2026 (≥9×)"
+    },
+    {
+     "h": "Nomenclature histogenetique (QCU recurrents)",
+     "facts": [
+      "Adipeux : benin = LIPOME / malin = LIPOSARCOME",
+      "Musculaire LISSE : benin = LEIOMYOME / malin = LEIOMYOSARCOME",
+      "Musculaire STRIE : benin = RHABDOMYOME / malin = RHABDOMYOSARCOME",
+      "Epithelial : benin = adenome (glandulaire) / papillome — malin = CARCINOME (epidermoide, adenocarcinome) ; mesenchymateux malin = SARCOME ; melanome = malin melanocytaire"
+     ],
+     "traps": [
+      "⚠ Cle officielle DISCUTABLE — 2022N Q29 : « tumeur maligne epitheliale = SARCOME » est FAUX → la bonne reponse est CARCINOME (le sarcome = mesenchymateux malin)"
+     ],
+     "vu": "Vu : 2017N, 2019N, 2021N, 2023N, 2024N, 2024R, 2025, 2026 (≥8×, QCU)"
+    },
+    {
+     "h": "Lesions elementaires (definitions QCU)",
+     "facts": [
+      "METAPLASIE = transformation d'un tissu normal en un AUTRE tissu de structure normale, fonction differente ; adaptatif ; peut predisposer au cancer (≠ transformation tumorale)",
+      "DYSPLASIE = lesion PRECANCEREUSE : anomalies de proliferation + differenciation CONFINEES a l'epithelium (ne franchit pas la membrane basale) ; bas/haut grade ; peut evoluer vers un carcinome infiltrant",
+      "CARCINOME IN SITU = atypies cyto-architecturales NE franchissant PAS la membrane basale (ne metastase pas)"
+     ],
+     "traps": [
+      "⚠ FAUX : « dysplasie = infiltration du chorion » ; « metaplasie = synonyme de dysplasie » ; « dysplasie n'evolue jamais »"
+     ],
+     "vu": "Vu : 2017N, 2019N, 2019R, 2020N, 2021N, 2024N, 2025, 2026 (≥8×)"
+    },
+    {
+     "h": "Tumeurs germinales",
+     "facts": [
+      "Derivees des cellules germinales primordiales ; surtout ovaire/testicule mais aussi axe cranio-caudal (mediastin, retroperitoine, sacro-coccyx, pineale)",
+      "Contingents : trophoblastique (choriocarcinome, β-hCG) • vitellin (sac vitellin/yolk-sac, AFP) • teratome",
+      "Tumeur du sac vitellin = germinale maligne, a partir des tissus EXTRA- embryonnaires"
+     ],
+     "traps": [
+      "⚠ FAUX : « melanome / sarcome = tumeurs germinales »"
+     ],
+     "vu": "Vu : 2017N, 2018N Q14, 2019N Q20, 2020N Q24, 2023N Q17, 2024N Q21"
+    },
+    {
+     "h": "Cancers hereditaires & cancerogenese",
+     "facts": [
+      "Penser hereditaire : sujet JEUNE, ATCD familiaux, localisations multiples (synchrones/metachrones), mutation constitutionnelle (BRCA1), association colon + endometre (Lynch) → enquete familiale + prevention",
+      "Cancerogenese en 3 phases : INITIATION → PROMOTION → PROGRESSION ; initiation et progression = genetiques ; la PROMOTION ne resulte PAS de modifications genetiques"
+     ],
+     "traps": [
+      "⚠ FAUX : « adenocarcinome colique a 70 ans » comme argument d'heredite (= sporadique)"
+     ],
+     "vu": "Vu : 2018N Q9, 2019N Q25, 2021N Q22, 2022N Q31-32, 2024N Q25"
+    },
+    {
+     "h": "Tumeurs sans metastases & origine epitheliale",
+     "facts": [
+      "NE metastasent pas : benignes (lipome, chondrome, osteome, leiomyome, adenome) + carcinome IN SITU",
+      "Origine EPITHELIALE : carcinome epidermoide, adenocarcinome, adenome ; NON epitheliaux : sarcomes, lymphomes, melanomes ; classification = tissu d'origine + type histologique + degre de malignite"
+     ],
+     "traps": [
+      "⚠ FAUX : « carcinome epidermoide infiltrant / melanome / osteosarcome ne metastasent pas »"
+     ],
+     "vu": "Vu : 2017N, 2018N, 2019N, 2021N, 2024N, 2024R, 2025, 2026 (≥8×)"
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "title": "LES MALADIES DE SURCHARGE",
+   "meta": "— • ~4.08 Q/examen — 53 Q (clusters de vignettes hepatiques quasi",
+   "src": "",
+   "blocks": [
+    {
+     "h": "identiques chaque session) STEATOSE hepatique (triglycerides)",
+     "facts": [
+      "Surcharge en TRIGLYCERIDES (lipides) ; macro : foie augmente, MOU, JAUNE PALE",
+      "Histo : hepatocytes a cytoplasme « optiquement vide » (vacuole lipidique) apres inclusion en paraffine",
+      "Technique : sur tissu CONGELE → ROUGE HUILE (Oil Red O) ou NOIR SOUDAN (lipides dissous par les solvants de la paraffine)"
+     ],
+     "traps": [],
+     "vu": "Vu : 2018N Q34-38, 2021N Q31-33"
+    },
+    {
+     "h": "HEMOCHROMATOSE (fer)",
+     "facts": [
+      "Surcharge en FER ; macro : foie ROUILLE ; histo : amas d'HEMOSIDERINE volumineux",
+      "Technique : reaction de PERLS (bleu de Prusse) → fer ionise en BLEU"
+     ],
+     "traps": [],
+     "vu": "Vu : 2018N, 2019N, 2021N, 2022N, 2024N, 2024R, 2025 (≥8×)"
+    },
+    {
+     "h": "CHOLESTASE (bilirubine)",
+     "facts": [
+      "Surcharge en BILIRUBINE ; contexte d'ICTERE ; macro : foie VERT/verdatre",
+      "Histo : amas/depots de bile (bruns-verdatres a l'HE) dans les canalicules inter-hepatocytaires, bouchons biliaires"
+     ],
+     "traps": [],
+     "vu": "Vu : 2018N Q35, 2020N, 2023N, 2024N, 2024R, 2026 Q26-29 (≥7×)"
+    },
+    {
+     "h": "Maladie de WILSON (cuivre)",
+     "facts": [
+      "Surcharge en CUIVRE ; coloration speciale = RHODANINE (confirme par le cours AIO)"
+     ],
+     "traps": [
+      "⚠ NB : certaines cles ecrivent « Rhodamine » — coquille ; la coloration du cuivre est la RHODANINE (orceine pour la proteine cuivre-associee)"
+     ],
+     "vu": "Vu : 2018N Q41, 2020N Q50, 2023N Q44, 2024N Q50"
+    },
+    {
+     "h": "Code couleur & colorations speciales — synthese",
+     "facts": [
+      "Jaune pale + mou → Steatose (TG) → Rouge Huile/Noir Soudan (congele)",
+      "Rouille → Hemochromatose (Fer) → Perls (bleu) ; Vert + ictere → Cholestase (Bilirubine) → bile a l'HE",
+      "Wilson (Cuivre) → Rhodanine ; Amylose → Rouge Congo ; Calcium → Von Kossa ; Mucus → Bleu Alcian/Mucicarmin ; Glycogene/champignons → PAS"
+     ],
+     "traps": [],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "title": "LES METASTASES",
+   "meta": "— • ~4.00 Q/examen — 52 Q",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Definition & revelation",
+     "facts": [
+      "Dissemination a DISTANCE d'un cancer, croissance AUTONOME, independante du primitif ; CRITERE MAJEUR de malignite ; propre aux tumeurs MALIGNES",
+      "Peut etre revelatrice ; revelation synchrone, metachrone (parfois des annees apres) ou inaugurale ; ses voies peuvent differer de celles du primitif"
+     ],
+     "traps": [
+      "⚠ FAUX : « caracterise les tumeurs benignes / borderline / le cancer in situ »"
+     ],
+     "vu": "Vu : 2017N, 2019R, 2020N, 2023N, 2024N, 2024R, 2025 (≥8×)"
+    },
+    {
+     "h": "Voies de dissemination (5) & tropisme",
+     "facts": [
+      "Lymphatique • Hematogene • Canalaire • Contiguite • Cavitaire (envahissement des sereuses)",
+      "CARCINOMES → voie LYMPHATIQUE predominante (epidermoides + adenocarcinomes lymphophiles)",
+      "SARCOMES → voie HEMATOGENE ; MELANOME → les deux ; tumeur de KRUKENBERG (metastase ovarienne d'un adenocarcinome gastrique) → voie CAVITAIRE"
+     ],
+     "traps": [],
+     "vu": "Vu : 2017N Q16-17, 2019R Q23, 2020N Q21, 2022N Q35-37"
+    },
+    {
+     "h": "Cascade metastatique & survie circulante",
+     "facts": [
+      "Detachement → invasion de la matrice extracellulaire → intravasation → survie circulante → arret/adhesion → extravasation → croissance du foyer secondaire",
+      "Survie dans le sang : resistance mecanique, agregation en emboles, s'entourer de plaquettes (echapper aux NK)"
+     ],
+     "traps": [
+      "⚠ FAUX : « la necrose tumorale » comme etape",
+      "⚠ Cle DISCUTABLE — la « synthese de stroma-reaction » comme mecanisme de survie DANS le sang (2019R Q15) : le stroma se constitue au SITE secondaire"
+     ],
+     "vu": "Vu : 2018N Q17, 2019R Q15, 2020N Q15"
+    },
+    {
+     "h": "Types de migration hematogene (drainage veineux)",
+     "facts": [
+      "Type CAVE (→ poumon) : pelvis/rein • Type PORTE (→ foie) : DIGESTIFS (colon) • Type PULMONAIRE • Type HEPATIQUE",
+      "1er site metastatique d'un carcinome COLIQUE = FOIE (drainage portal)"
+     ],
+     "traps": [
+      "⚠ FAUX : le « type jugulaire » (n'existe pas)"
+     ],
+     "vu": "Vu : 2022N Q38-40, 2023N Q20-21, 2026 Q22"
+    },
+    {
+     "h": "Cancers osteophiles & metastase d'origine indeterminee",
+     "facts": [
+      "OSTEOPHILES : Sein, Poumon, Prostate, Rein, Thyroide",
+      "Metastase hepatique d'un primitif inconnu → chercher d'abord un DIGESTIF + correlation clinique/radiologique + RCP (IHC seule insuffisante)",
+      "IHC : Keratine → carcinome ; TTF1 → poumon/thyroide ; Thyroglobuline → thyroide ; CD45 → lymphome ; Melan-A/HMB45 → melanome ; Vimentine → mesenchymateux"
+     ],
+     "traps": [
+      "⚠ FAUX : « anti-cytokeratine oriente vers un lymphome » (→ carcinome) ; « larynx » osteophile",
+      "⚠ Piege : une adenopathie volumineuse du territoire de drainage n'est PAS synonyme de metastase (peut etre reactionnelle)"
+     ],
+     "vu": "Vu : 2019N Q24, 2020N Q7/Q25, 2022N Q34/Q42/Q49-50, 2023N Q22, 2024N Q24"
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "title": "L'INFLAMMATION GRANULOMATEUSE (CHRONIQUE)",
+   "meta": "— • ~3.23 Q/examen — 42 Q",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Cellules & granulome",
+     "facts": [
+      "Cellule la plus caracteristique = le MACROPHAGE et ses variantes (cellule EPITHELIOIDE, cellule GEANTE multinucleee)",
+      "Cellule geante = fusion de MACROPHAGES ; granulome epithelio-gigantocellulaire = cellules epithelioides + cellules geantes (Langhans)"
+     ],
+     "traps": [],
+     "vu": "Vu : 2017N Q32, 2019N Q42, 2020N, 2022N, 2023N Q26, 2024N, 2026 Q42"
+    },
+    {
+     "h": "Tuberculose vs sarcoidose",
+     "facts": [
+      "TUBERCULOSE : cellules epithelioides + cellules geantes de Langhans + granulomes + NECROSE CASEEUSE (element distinctif)",
+      "SARCOIDOSE : granulome epithelioide/gigantocellulaire SANS necrose caseeuse (communs : epithelioides, geantes, granulomes ; different : pas de caseum)"
+     ],
+     "traps": [
+      "⚠ FAUX : « cellules de Virchow » dans la TB ou la sarcoidose (= lepre lepromateuse)"
+     ],
+     "vu": "Vu : 2019N Q33-34, 2021N Q43-44, 2022N Q6-7, 2026 Q33-34"
+    },
+    {
+     "h": "Arbre evolutif des lesions tuberculeuses",
+     "facts": [
+      "Lesion EXSUDATIVE → caseo-exsudative OU follicule simple",
+      "FOLLICULE SIMPLE → follicule FIBREUX (guerison)",
+      "CASEO-EXSUDATIVE → caseo-folliculaire OU caverne a paroi exsudative (par LIQUEFACTION)",
+      "CASEO-FOLLICULAIRE → caverne caseo-folliculaire OU caseo-fibreuse ; CAVERNE caseo-folliculaire → caverne FIBREUSE ; LIQUEFACTION = passage caseo- exsudative → caverne a paroi exsudative"
+     ],
+     "traps": [
+      "⚠ Cles inter-sessions DISCUTABLES — en 2024R (Q37/Q38) certaines evolutions sont en multi-reponses, contre le schema « une seule evolution » des autres sessions ; retenir l'arbre canonique"
+     ],
+     "vu": "Vu : 2017N Q43, 2018N Q50, 2019N Q35, 2020N Q37-39, 2024N, 2024R, 2025, 2026 (≥10×)"
+    },
+    {
+     "h": "Cancers a reaction granulomateuse",
+     "facts": [
+      "Les 3 cancers les plus associes : SEMINOME, LYMPHOME DE HODGKIN, HISTIOCYTOSE"
+     ],
+     "traps": [
+      "⚠ FAUX : carcinome lobulaire du sein, glioblastome, adenocarcinome gastrique, carcinome basocellulaire"
+     ],
+     "vu": "Vu : 2017N Q44, 2022N Q44"
+    }
+   ]
+  },
+  {
+   "r": 7,
+   "title": "LA PATHOLOGIE CIRCULATOIRE",
+   "meta": "— • ~3.23 Q/examen — 42 Q",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Atherosclerose — definition & siege",
+     "facts": [
+      "Remaniement de l'INTIMA des arteres de GRAND et moyen calibre (aorte ++, coronaires, carotides) : lipides, glucides complexes, sang, tissu fibreux, depots calcaires",
+      "FdR : sexe masculin, alimentation riche en graisses, tabac, stress (+ HTA, diabete, dyslipidemie, age…)"
+     ],
+     "traps": [
+      "⚠ FAUX : siege « capillaires / veines / petites arteres » ; « activite sportive reguliere » comme FdR (= protecteur)"
+     ],
+     "vu": "Vu : 2018N Q26-27, 2019R Q46-47, 2023N Q38"
+    },
+    {
+     "h": "Classification AHA & strie lipidique",
+     "facts": [
+      "2 lesions PRECOCES : (1) macrophages spumeux sous-endotheliaux isoles, (2) STRIE LIPIDIQUE ; puis lipides extracellulaires → centre lipidique + cristaux de cholesterol → plaque → plaque compliquee",
+      "Strie lipidique (macro) = trainee jaunatre a peine saillante, dans le sens du courant sanguin"
+     ],
+     "traps": [],
+     "vu": "Vu : 2018N Q28-29, 2021N Q26-27, 2022N Q26-27, 2023N Q41-42, 2024N Q44-45 (≥9×)"
+    },
+    {
+     "h": "Plaque compliquee & topographie clinique",
+     "facts": [
+      "Une plaque compliquee peut : s'ULCERER, se THROMBOSER, donner une EMBOLIE a distance, causer un ANEVRYSME (+ hemorragie intra-plaque, stenose)",
+      "Coronaires → infarctus du myocarde ; carotides → AVC ; aorte abdominale → anevrysme ; membres inferieurs → AOMI/gangrene ; artere renale → HTA reno- vasculaire"
+     ],
+     "traps": [
+      "⚠ FAUX : « se cancériser »"
+     ],
+     "vu": "Vu : 2018N Q30-31, 2019R Q50, 2021N Q28, 2023N Q43, 2024N Q46"
+    },
+    {
+     "h": "Thrombose — triade de Virchow & evolution",
+     "facts": [
+      "3 mecanismes (triade de VIRCHOW) : STASE + LESION parietale/endotheliale + HYPERCOAGULABILITE",
+      "Evolutions : thrombolyse, organisation (fibrose), repermeabilisation, calcification, EMBOLIE (migration)",
+      "Vignette « platre + douleur du mollet » → thrombose veineuse profonde → evolution par MIGRATION (risque d'embolie pulmonaire)"
+     ],
+     "traps": [
+      "⚠ FAUX : « infection » ou « hypersensibilite retardee » dans les 3 mecanismes"
+     ],
+     "vu": "Vu : 2018N Q32-33, 2021N Q29-30, 2023N Q40, 2024R Q48-49, 2025 Q25"
+    }
+   ]
+  },
+  {
+   "r": 8,
+   "title": "INTRODUCTION A L'ANATOMIE PATHOLOGIQUE",
+   "meta": "— • ~3.15 Q/examen — 41 Q",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Role de l'anatomie pathologique",
+     "facts": [
+      "Analyse morphologique (macro + micro) → diagnostic (ou hypotheses), pronostic, evaluation post-therapeutique, facteurs THERANOSTIQUES (sein), comprehension des causes/mecanismes (pathogenie)",
+      "Dans le cancer : depistage (FCU), diagnostic histopathologique, origine d'une metastase, grade, emboles, RCP"
+     ],
+     "traps": [
+      "⚠ FAUX : « doser les marqueurs tumoraux seriques » (= biologie) ; « arbre genealogique » ; « demi-vie d'une substance therapeutique » (= pharmacologie)"
+     ],
+     "vu": "Vu : 2017N Q1/Q4, 2018N Q1, 2021N Q3, 2023N Q8, 2024R Q3, 2025 Q28, 2026 Q1-2"
+    },
+    {
+     "h": "Les 5 grands processus pathologiques",
+     "facts": [
+      "Malformations • Inflammation • Troubles circulatoires • Phenomenes degeneratifs (surcharges/dystrophies) • Tumeurs (cancers)"
+     ],
+     "traps": [],
+     "vu": "Vu : 2017N Q1, 2019R Q1"
+    },
+    {
+     "h": "Lesions elementaires — definitions (QCU recurrents)",
+     "facts": [
+      "HYPERPLASIE = augmentation du NOMBRE de cellules (→ ↑ volume) sans modification architecturale ; physio/patho ; souvent associee a une hypertrophie ; ex. mammaire",
+      "HYPERTROPHIE = augmentation de la TAILLE des cellules (→ ↑ fonction) ; reponse a un stimulus chronique ; ex. myometre gravide",
+      "METAPLASIE = transformation en un autre tissu de structure normale, fonction differente ; DYSPLASIE = lesion precancereuse confinee a l'epithelium ; HETEROTOPIE = anomalie de SITUATION d'un tissu"
+     ],
+     "traps": [
+      "⚠ FAUX : « hyperplasie = augmentation de la taille des cellules » (→ c'est l'hypertrophie)"
+     ],
+     "vu": "Vu : 2017N Q2-3, 2018N Q2-3, 2019N Q10, 2021N Q4, 2023N Q9, 2024N Q7, 2024R Q14"
+    },
+    {
+     "h": "Anomalies du developpement & tumefaction",
+     "facts": [
+      "AGENESIE = absence complete d'un organe par absence de son ebauche embryonnaire (vs aplasie/hypoplasie = developpement insuffisant ; atrophie = diminution d'un organe constitue)",
+      "Une tumefaction (augmentation de volume localisee) peut etre NON tumorale : collection liquidienne, tumefaction inflammatoire, hypertrophie dystrophique"
+     ],
+     "traps": [],
+     "vu": "Vu : 2019N Q18, 2023N Q7, 2024N Q19"
+    },
+    {
+     "h": "Cytopathologie — but principal",
+     "facts": [
+      "But PRINCIPAL = DEPISTAGE (+ recherche de stigmates d'infection virale)"
+     ],
+     "traps": [
+      "⚠ FAUX : « diagnostic positif d'un cancer infiltrant » comme but principal"
+     ],
+     "vu": "Vu : 2017N Q6, 2019R Q6, 2021N Q5, 2024R Q4, 2025 Q29"
+    }
+   ]
+  },
+  {
+   "r": 9,
+   "title": "LA CICATRISATION",
+   "meta": "— • ~2.77 Q/examen — 36 Q",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Regeneration vs cicatrice",
+     "facts": [
+      "REGENERATION (restitution ad integrum, sans cicatrice) = cellules labiles/STABLES capables de se diviser + TRAME CONJONCTIVE DE SOUTIEN INTACTE",
+      "Cellules PERMANENTES (neurones, myocarde, muscle strie) → cicatrisation aboutit TOUJOURS a une cicatrice (pas de regeneration)"
+     ],
+     "traps": [
+      "⚠ FAUX : « regeneration grace a un infiltrat lymphocytaire / a l'histamine / a un granulome a corps etranger / a une necrose de coagulation »"
+     ],
+     "vu": "Vu : 2017N Q46, 2019R Q44-45, 2020N Q40, 2022N Q13, 2024N Q40, 2025 Q10"
+    },
+    {
+     "h": "Phases & anomalies",
+     "facts": [
+      "1re phase = BOURGEON CHARNU (tissu de granulation : neovaisseaux + fibroblastes + matrice), puis maturation/remodelage (fibrose, epithelialisation, contraction)",
+      "Exces de bourgeon charnu → BOTRIOMYCOME (granulome pyogenique) — anomalie de CETTE phase ; exces de collagene au remodelage → CHELOIDE / cicatrice hypertrophique"
+     ],
+     "traps": [
+      "⚠ FAUX : anomalie de cette phase = « cirrhose / amylose / sclerose / cheloide » (→ c'est le BOTRIOMYCOME)"
+     ],
+     "vu": "Vu : 2019N Q46-47, 2022N Q11-12, 2025 Q8-9, 2026 Q46-47"
+    },
+    {
+     "h": "1re vs 2e intention (vignettes)",
+     "facts": [
+      "1re intention : plaie nette, berges rapprochees, decalage minime, sans perte de substance (ex. incision chirurgicale) → cicatrice rapide/minime",
+      "2e intention : plaie profonde avec PERTE DE SUBSTANCE, souillee, berges ecartees → comblement par bourgeon charnu abondant, cicatrice large",
+      "Vignette « plaie profonde + perte de substance + souillee par la terre » → 2e intention (que le patient soit jeune sportif OU age diabetique)"
+     ],
+     "traps": [
+      "⚠ Les facteurs orientant vers la 2e intention = caracteristiques de la PLAIE (profonde, perte de substance, souillure) ; l'age/condition physique n'orientent PAS ; un diabete mal controle + complications vasculaires AGGRAVENT (retard)"
+     ],
+     "vu": "Vu : 2017N Q47, 2019N Q49-50, 2021N Q46-47, 2023N Q33-34, 2024N Q41, 2024R Q46-47, 2025 Q11, 2026 Q49-50"
+    }
+   ]
+  },
+  {
+   "r": 10,
+   "title": "L'INFLAMMATION SPECIFIQUE",
+   "meta": "— • ~2.62 Q/examen — 34 Q",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Cellules pathognomoniques (QCU recurrents)",
+     "facts": [
+      "Cellule de VIRCHOW (macrophage spumeux bourre de bacilles) → LEPRE LEPROMATEUSE",
+      "Cellule de MULLER (cellule geante a noyaux CENTRAUX) → REACTION A CORPS ETRANGER",
+      "Cellule de LANGHANS (noyaux peripheriques en fer a cheval) → tuberculose / granulome epithelio-gigantocellulaire ; cellule de TOUTON → xanthomes (lipides)"
+     ],
+     "traps": [],
+     "vu": "Vu : 2019N Q44, 2019R Q40, 2020N Q43, 2022N Q16, 2023N Q50, 2024N Q43, 2025 Q13, 2026 Q44 (≥7×)"
+    },
+    {
+     "h": "Marqueurs cytologiques par agent",
+     "facts": [
+      "KOILOCYTES → infection a HPV (Human Papillomavirus) — pathognomonique",
+      "EOSINOPHILIE → infection PARASITAIRE (helminthes) / allergie",
+      "Hepatite B : VERRE DEPOLI (HBsAg) + NOYAU SABLEUX (HBcAg)"
+     ],
+     "traps": [
+      "⚠ Cle officielle DISCUTABLE — 2017N Q48 : koilocytes → « Actinomycose » est FAUX → koilocytes = HPV (confirme par toutes les autres sessions)"
+     ],
+     "vu": "Vu : 2017N Q48, 2019R Q39, 2020N Q42, 2022N Q15, 2023N Q49, 2024N Q42, 2025 Q12 (≥7×)"
+    },
+    {
+     "h": "Sarcoidose & reaction a corps etranger",
+     "facts": [
+      "SARCOIDOSE : inflammation granulomateuse SANS necrose caseeuse + inclusions cytoplasmiques (corps ASTEROIDES + corps de SCHAUMANN)",
+      "Reaction a corps etranger : induite par substance NON resorbable (materiel exogene, lipides liberes par necrose) ; cellules geantes a noyaux CENTRAUX (Muller)",
+      "Cellules epithelioides : macrophages a fonction SECRETOIRE, role d'ISOLEMENT de l'agent ; non multinucleees, peu phagocytaires"
+     ],
+     "traps": [
+      "⚠ FAUX : « necrose caseeuse » dans la sarcoidose (= TB)",
+      "⚠ Cle DISCUTABLE — 2019R Q43 : « cellules de Muller communes a la sarcoidose » — les cellules de Muller = reaction a corps etranger, pas la sarcoidose"
+     ],
+     "vu": "Vu : 2017N Q45/Q49-50, 2019N Q32, 2019R Q43, 2026 Q45"
+    }
+   ]
+  },
+  {
+   "r": 11,
+   "title": "LES AMYLOSES",
+   "meta": "— • ~2.23 Q/examen — 29 Q",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Definition & microscopie",
+     "facts": [
+      "Depots EXTRA-cellulaires de materiel proteique AUTOLOGUE devenu INSOLUBLE, sous forme FIBRILLAIRE ; touche tous les organes (depots generalises OU localises)",
+      "Microscopie optique (HE) : substance EOSINOPHILE, AMORPHE, ANHISTE, extracellulaire ; architecture tissulaire generalement preservee ; depots sous les membranes basales epitheliales/endotheliales"
+     ],
+     "traps": [
+      "⚠ FAUX : « surcharge lipidique » ; « depots glucidiques intra-hepatiques » ; depots INTRA-cellulaires",
+      "⚠ Cle DISCUTABLE — 2020N Q17 decrit l'amylose comme « BASOPHILE » → a l'HE l'amyloide est EOSINOPHILE"
+     ],
+     "vu": "Vu : 2018N Q19, 2021N Q9, 2023N Q14-15, 2024N, 2024R Q6, 2026 Q7"
+    },
+    {
+     "h": "Structure & composant P",
+     "facts": [
+      "Configuration BETA-PLISSEE ANTIPARALLELE (≠ alpha) ; fibrillaire en microscopie electronique ; proprietes tinctoriales caracteristiques ; non soluble",
+      "Composant P (SAP) : glycoproteine, COMMUN a toutes les amyloses (non specifique), participe a la STABILITE des depots, responsable de l'affinite pour l'iode et le PAS (n'est PAS le composant fibrillaire)"
+     ],
+     "traps": [
+      "⚠ FAUX : composant P « lipoproteine » / « fibrillaire » / « specifique de l'amylose cerebrale »"
+     ],
+     "vu": "Vu : 2018N Q20-21, 2019N Q21/Q23, 2023N Q16, 2024N Q22"
+    },
+    {
+     "h": "Coloration, diagnostic & biopsie",
+     "facts": [
+      "Coloration de reference = ROUGE CONGO → birefringence/dichroisme VERT-POMME en lumiere POLARISEE",
+      "Diagnostic HISTOLOGIQUE ; typage de la proteine : IHC + spectrometrie de masse + test genetique + correlation clinique (le Rouge Congo ne TYPE pas)",
+      "Amylose systemique : biopsie de 1re intention = GLANDES SALIVAIRES ACCESSOIRES (BGSA) ; alternatives : graisse sous-cutanee, rectale"
+     ],
+     "traps": [
+      "⚠ FAUX comme coloration de l'amyloide : PAS, Bleu Alcian, Bleu de Toluidine, Mucicarmin, Fontana, Orceine, Trichrome de Masson, Picrosirius"
+     ],
+     "vu": "Vu : 2018N, 2019N Q22, 2019R Q16, 2020N Q16, 2021N Q10, 2023N, 2024N Q23, 2024R Q7/Q25, 2025 Q48-50, 2026 Q8 (≥10×)"
+    }
+   ]
+  },
+  {
+   "r": 12,
+   "title": "LA CELLULE CANCEREUSE",
+   "meta": "— • ~1.85 Q/examen — 24 Q",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Morphologie & proprietes biologiques",
+     "facts": [
+      "Morphologie : mitoses anormales/atypiques, anisocaryose, ↑ rapport nucleo- cytoplasmique, contours nucleaires irreguliers, hyperchromasie, nucleoles proeminents",
+      "Hallmarks : divisions desordonnees/autonomie, perte de l'inhibition de contact, perte de sensibilite aux signaux, IMMORTALITE (telomerase), echappement immunitaire, invasion + metastases ; une cellule cancereuse DIFFERENCIEE peut conserver des fonctions normales (les criteres de malignite sont rarement tous reunis)"
+     ],
+     "traps": [
+      "⚠ FAUX : « fibrose » ou « amylose » comme caracteristiques MORPHOLOGIQUES de la cellule cancereuse (= stroma/extracellulaire)",
+      "⚠ Cle DISCUTABLE — 2019R Q11 marque « fibrose » VRAI et « anisocaryose » FAUX : inverse (l'anisocaryose EST un critere cellulaire, la fibrose est stromale)"
+     ],
+     "vu": "Vu : 2017N Q13, 2018N Q13, 2020N Q12, 2021N Q15/Q25, 2023N Q6, 2024N Q15, 2024R Q20, 2025 Q42, 2026 Q17"
+    },
+    {
+     "h": "Grade vs stade & carcinome in situ",
+     "facts": [
+      "GRADE (de malignite) = differenciation + intensite des atypies nucleaires ; bas/haut grade ; HAUT grade = MAUVAIS pronostic",
+      "STADE = extension (TNM) : T = taille, N = ganglions, M = metastases ; la lettre N = atteinte ganglionnaire ; index mitotique + atypies ≠ TNM (= grade)",
+      "CARCINOME IN SITU : atteinte du revetement epithelial EXCLUSIVEMENT, CONSERVATION de la membrane basale (pas d'infiltration du chorion/musculaire/nerfs)"
+     ],
+     "traps": [
+      "⚠ FAUX : « grade = synonyme de stade » ; « haut grade = bon pronostic » ; anaplasie dans les carcinomes BIEN differencies (= peu/indifferencies)"
+     ],
+     "vu": "Vu : 2018N Q15, 2022N Q36, 2026 Q24-25"
+    },
+    {
+     "h": "IHC d'orientation & carcinomes infiltrants",
+     "facts": [
+      "Keratine → carcinome (epithelial) ; TTF1 + Thyroglobuline → thyroide ; TTF1 → poumon ; HMB45/Melan-A → melanome ; CD45 → lymphome ; Vimentine → mesenchymateux ; Synaptophysine → neuroendocrine",
+      "Carcinomes infiltrants : majorite SPORADIQUES, hereditaires chez le jeune, accompagnes d'une STROMA-REACTION, diagnosticables avec une metastase synchrone (diagnostic non porte par cytologie seule)"
+     ],
+     "traps": [],
+     "vu": "Vu : 2020N Q18, 2022N Q42/Q50, 2023N Q22"
+    }
+   ]
+  },
+  {
+   "r": 13,
+   "title": "LE STROMA TUMORAL",
+   "meta": "— • ~1.69 Q/examen — 22 Q",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Definition & nature",
+     "facts": [
+      "Tissu CONJONCTIF NON-TUMORAL provenant de l'HOTE ; charpente nourriciere et de soutien ; INDISPENSABLE a la croissance d'un carcinome infiltrant ; sous la dependance des cellules tumorales (induit par la tumeur)",
+      "Nuance genetique : le stroma ne porte PAS les mutations SOMATIQUES du clone tumoral ; en cancer HEREDITAIRE, il porte la mutation CONSTITUTIONNELLE (germinale, presente dans toutes les cellules)"
+     ],
+     "traps": [
+      "⚠ Cle officielle DISCUTABLE — 2017N Q19 marque « le stroma presente les anomalies genetiques des cellules tumorales » et « est un tissu tumoral » VRAI : FAUX, le stroma est NON-tumoral, de l'hote, genetiquement normal vis-a-vis des mutations somatiques (confirme par 2022N Q43, 2024N Q9)"
+     ],
+     "vu": "Vu : 2017N Q19, 2018N Q12, 2020N Q1, 2022N Q43, 2023N Q23, 2024N Q9, 2024R Q15, 2026 Q19"
+    },
+    {
+     "h": "Composition (4 elements)",
+     "facts": [
+      "Cellules conjonctives (fibroblastes/myofibroblastes) • matrice extracellulaire (glycoproteines, collagene, fibres elastiques) • vaisseaux (sanguins + lymphatiques) et nerfs • cellules de la reponse immunitaire/inflammatoire de l'hote"
+     ],
+     "traps": [
+      "⚠ Conceptuellement le stroma ≠ contingent tumoral (les cellules cancereuses siegent dans le stroma sans en faire partie) ; cles inter-sessions variables sur ce point"
+     ],
+     "vu": "Vu : 2017N Q20, 2019N Q12, 2024N Q11, 2024R Q16, 2025 Q38"
+    },
+    {
+     "h": "Angiogenese & roles cliniques",
+     "facts": [
+      "Neovascularisation simultanee de la tumeur ; vaisseaux EXCLUSIVEMENT capillaires, parois dilatees/fragiles/anarchiques → hemorragies intratumorales ; effet SHUNT → inefficacite de la chimiotherapie ; cellules eloignees des neovaisseaux → necrobiose aseptique",
+      "Roles : consistance dure si composante fibreuse majoritaire (squirrhe) ; richesse en lymphocytes (TILs) → immunotherapie ; depots amyloides du stroma → carcinome MEDULLAIRE de la THYROIDE"
+     ],
+     "traps": [
+      "⚠ Cle DISCUTABLE — 2019R Q10 marque « VEGF = facteur antiangiogenique » VRAI : FAUX, le VEGF est PRO-angiogenique",
+      "⚠ Piege : « stroma-reaction presente dans le carcinome IN SITU » = FAUX (elle n'apparait qu'avec l'infiltration)"
+     ],
+     "vu": "Vu : 2017N Q19-20, 2019R Q10, 2020N Q1/Q10, 2024N Q10, 2026 Q18"
+    }
+   ]
+  },
+  {
+   "r": 14,
+   "title": "GENERALITES SUR LES TUMEURS BENIGNES",
+   "meta": "— • ~1.15 Q/examen — 15 Q",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Caracteres",
+     "facts": [
+      "Bien limitee (limitation peripherique nette/macroscopique), souvent encapsulee, plan de clivage, croissance lente, refoulement/compression sans infiltration ni destruction",
+      "Histologiquement differenciee (semblable au tissu d'origine), rares mitoses normales, pas d'atypie, pas d'embole ; ne metastase JAMAIS ; pas de recidive apres exerese complete ; pronostic favorable, evolution locale"
+     ],
+     "traps": [
+      "⚠ FAUX : « destruction des tissus voisins », « emboles vasculaires », « metastases »"
+     ],
+     "vu": "Vu : 2018N Q7, 2019R Q24, 2021N Q11, 2024N Q6, 2024R Q13, 2025 Q35, 2026 Q13"
+    },
+    {
+     "h": "Complications & nomenclature",
+     "facts": [
+      "Complications : COMPRESSION des structures de voisinage, calcifications, kystisation, saignement occulte/hemorragie, torsion, infection, parfois transformation maligne",
+      "Nomenclature benigne (QCU) : adipeux = lipome, musculaire lisse = leiomyome, musculaire strie = rhabdomyome, epithelial glandulaire = adenome, malpighien/papillaire = papillome"
+     ],
+     "traps": [
+      "⚠ FAUX : « infiltration des tissus de voisinage » comme complication (= maligne)"
+     ],
+     "vu": "Vu : 2023N Q19, 2025 Q46-47, 2026 Q14"
+    }
+   ]
+  },
+  {
+   "r": 15,
+   "title": "BASES FONDAMENTALES DE L'ONCOGENESE",
+   "meta": "— • ~0.54 Q/examen — 7 Q",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Agents carcinogenes",
+     "facts": [
+      "ENDOGENES : activation des proto-oncogenes, inactivation des anti-oncogenes, mutation germinale constitutionnelle (RB1), erreurs de replication/defauts de reparation de l'ADN",
+      "EXOGENES — physiques : radiations ionisantes/UV → carcinomes cutanes ; chimiques : hydrocarbures polycycliques, amines aromatiques (vessie), aflatoxine → CHC, tabac → cancers bronchiques ; biologiques : EBV → Burkitt, HPV haut risque → carcinome du col, VHB/VHC → CHC"
+     ],
+     "traps": [
+      "⚠ FAUX : « erreurs de replication de l'ADN » classees comme EXOgenes ; « consommation de graisses alimentaires » comme agent direct"
+     ],
+     "vu": "Vu : 2018N Q10-11, 2019N Q11, 2022N Q33, 2024N Q8"
+    },
+    {
+     "h": "Proto-oncogenes vs anti-oncogenes & hallmarks",
+     "facts": [
+      "PROTO-ONCOGENES : regulateurs POSITIFS ; activation DOMINANTE (gain de fonction → oncogene) ; mecanismes : mutation ponctuelle, amplification, translocation",
+      "ANTI-ONCOGENES (suppresseurs) : regulateurs NEGATIFS ; inactivation RECESSIVE (« two-hit » de Knudson) ; ex. RB1, TP53, APC",
+      "Hallmarks de l'oncogenese : autonomie de croissance, insensibilite aux signaux anti-proliferatifs, ECHAPPEMENT a l'apoptose, immortalisation (telomerase), angiogenese, invasion/metastases"
+     ],
+     "traps": [
+      "⚠ FAUX : proto-oncogenes « regulateurs negatifs » ou « reparant l'ADN » ; « activation des mecanismes de l'apoptose » comme hallmark (→ c'est l'ECHAPPEMENT a l'apoptose)"
+     ],
+     "vu": "Vu : 2018N Q10, 2019R Q9, 2020N Q10"
+    }
+   ]
+  }
+ ]
+}

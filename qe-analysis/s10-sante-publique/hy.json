@@ -1,0 +1,764 @@
+{
+ "slug": "s10-sante-publique",
+ "pdf": "Sante_Publique_QE_analyse.pdf",
+ "lessons": [
+  {
+   "r": 1,
+   "title": "ÉTUDES ÉTIOLOGIQUES (CAS-TÉMOINS + COHORTE)",
+   "meta": "Pr. Amine • ~8.45 Q/examen (17.2% de l'examen)",
+   "src": "Méthodologie de recherche clinique — études analytiques observationnelles 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Les études étiologiques incluent",
+     "facts": [
+      "Étude cas-témoins (observationnelle, rétrospective)",
+      "Étude de cohorte (observationnelle, prospective ou rétrospective)"
+     ],
+     "traps": [
+      "⚠ L'essai clinique randomisé est INTERVENTIONNEL, PAS étiologique observationnel",
+      "⚠ L'étude transversale est DESCRIPTIVE, pas étiologique"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "L'étude cas-témoins — caractéristiques",
+     "facts": [
+      "Compare un groupe « cas » (malades) à un groupe « témoins » (non malades)",
+      "Recherche rétrospective de l'exposition antérieure",
+      "Calcule l'ODDS RATIO (OR) — PAS le risque relatif, PAS l'incidence",
+      "Adaptée aux maladies rares et à longue période de latence",
+      "Rapide, peu coûteuse"
+     ],
+     "traps": [
+      "⚠ Sujette aux BIAIS D'INFORMATION (biais de mémoire +++)",
+      "⚠ NE permet PAS de calculer l'incidence ni la prévalence ni le risque relatif",
+      "⚠ NE prouve PAS la causalité (séquence temporelle ambiguë)",
+      "⚠ NON randomisée (pas d'essai clinique sur cas-témoins)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "L'étude de cohorte — caractéristiques",
+     "facts": [
+      "Compare un groupe exposé à un groupe non exposé",
+      "Suivi prospectif de l'apparition de la maladie",
+      "Calcule l'INCIDENCE + le RISQUE RELATIF (RR)",
+      "Établit la RELATION TEMPORELLE exposition → maladie (preuve de chronologie)",
+      "Adaptée aux expositions fréquentes"
+     ],
+     "traps": [
+      "⚠ Long suivi nécessaire → coût élevé, perdus de vue",
+      "⚠ Inadaptée aux maladies rares (nécessite gros échantillon)",
+      "⚠ NE permet PAS le calcul de la prévalence (= étude transversale)",
+      "⚠ Coût ÉLEVÉ (pas « coût faible »)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Interprétation de l'intervalle de confiance (IC 95%)",
+     "facts": [
+      "Association significative si IC NE CONTIENT PAS 1 (pour OR ou RR)",
+      "Si IC = [0.4 ; 6.2] et contient 1 → ASSOCIATION NON SIGNIFICATIVE",
+      "RR > 1 ou OR > 1 → facteur de RISQUE",
+      "RR < 1 ou OR < 1 → facteur PROTECTEUR (si significatif)"
+     ],
+     "traps": [
+      "⚠ Le seuil de signification est 1 (PAS 0) pour OR/RR",
+      "⚠ Le seuil 0 s'applique aux différences (différence de moyennes, de pourcentages)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Cohorte prospective vs rétrospective",
+     "facts": [
+      "Prospective : exposition mesurée AVANT la survenue de la maladie",
+      "Rétrospective (historique) : exposition recherchée dans des dossiers antérieurs",
+      "Les deux types sont des études étiologiques observationnelles longitudinales"
+     ],
+     "traps": [
+      "⚠ Une cohorte rétrospective ≠ étude cas-témoins (la cohorte part de l'exposition)"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "title": "ÉTUDES DESCRIPTIVES",
+   "meta": "Pr. Amine • ~5.45 Q/examen (11.1% de l'examen)",
+   "src": "Méthodologie de recherche clinique — études descriptives 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Types d'études descriptives",
+     "facts": [
+      "Étude transversale (= prévalence à un instant donné)",
+      "Étude de série de cas",
+      "Étude écologique (population)",
+      "Étude longitudinale descriptive (sans groupe de comparaison)"
+     ],
+     "traps": [
+      "⚠ L'étude cas-témoins est ANALYTIQUE, pas descriptive",
+      "⚠ L'essai clinique est INTERVENTIONNEL, pas descriptif"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "L'étude transversale — but et résultat principal",
+     "facts": [
+      "Mesure la PRÉVALENCE (cas existants à un instant donné)",
+      "Estime l'ampleur d'un problème de santé dans une population",
+      "Génératrice d'hypothèses (PAS de test d'hypothèse causale)",
+      "Rapide, peu coûteuse"
+     ],
+     "traps": [
+      "⚠ NE permet PAS de mesurer l'incidence (= apparition de nouveaux cas, nécessite suivi)",
+      "⚠ NE permet PAS d'établir une séquence temporelle exposition-maladie",
+      "⚠ NE permet PAS de calculer un risque relatif"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Types d'échantillonnage",
+     "facts": [
+      "Échantillon probabiliste (aléatoire simple, systématique, stratifié, en grappes)",
+      "Sondage systématique : probabilité égale pour chaque unité d'être tirée",
+      "Échantillon non probabiliste (accidentel, par convenance, en boule de neige)"
+     ],
+     "traps": [
+      "⚠ Un échantillon « accidentel » est NON probabiliste",
+      "⚠ Inférence statistique impossible avec un échantillon non probabiliste"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Types de variables et de questions",
+     "facts": [
+      "Variables quantitatives (continues / discrètes)",
+      "Variables qualitatives (nominales / ordinales)",
+      "Questions FERMÉES : rapides à remplir, simples à coder, limitent la liberté d'expression",
+      "Questions OUVERTES : laissent libre expression, mais difficiles à coder"
+     ],
+     "traps": [
+      "⚠ Les questions fermées NE SONT PAS difficiles à interpréter (au contraire, simples à coder)",
+      "⚠ Le poids est une variable QUANTITATIVE CONTINUE (correspond à une question fermée numérique)"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "title": "PROMOTION ET PRÉVENTION EN SANTÉ PUBLIQUE",
+   "meta": "Pr. Sebbani • ~5.18 Q/examen (10.5% de l'examen)",
+   "src": "Charte d'Ottawa OMS 1986 — Promotion de la santé 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Promotion vs Prévention — différences fondamentales",
+     "facts": [
+      "Promotion = modèle BIO-PSYCHO-SOCIAL, agit sur les DÉTERMINANTS de la santé",
+      "Promotion considère la population comme SUJET (acteur, pas objet)",
+      "Prévention = action sur les facteurs de risque d'une maladie spécifique",
+      "Prévention considère plus souvent la population comme OBJET"
+     ],
+     "traps": [
+      "⚠ La promotion N'EST PAS basée sur la responsabilité individuelle (= prévention)",
+      "⚠ La promotion N'ADOPTE PAS une approche verticale par programmes",
+      "⚠ Ne pas confondre EPS (éducation pour la santé) avec promotion globale"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Les niveaux de prévention",
+     "facts": [
+      "Prévention PRIMAIRE : empêcher l'apparition de la maladie (vaccination, hygiène, éducation)",
+      "Prévention SECONDAIRE : dépistage précoce + traitement précoce (frottis, mammographie)",
+      "Prévention TERTIAIRE : limiter complications et séquelles, réadaptation",
+      "Certains auteurs : prévention QUATERNAIRE (éviter le surmédicalisation iatrogène)"
+     ],
+     "traps": [
+      "⚠ Le dépistage est de la prévention SECONDAIRE (pas primaire)",
+      "⚠ La rééducation post-AVC est TERTIAIRE (pas secondaire)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Les 5 axes de la Charte d'Ottawa (OMS 1986)",
+     "facts": [
+      "Élaborer des politiques publiques saines",
+      "Créer des milieux favorables à la santé",
+      "Renforcer l'action communautaire",
+      "Acquérir des aptitudes individuelles (éducation pour la santé)",
+      "Réorienter les services de santé"
+     ],
+     "traps": [
+      "⚠ La sensibilisation individuelle SEULE ne couvre que « aptitudes individuelles » (PAS les 4 autres axes)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Prévention de l'HTA (mesures non médicamenteuses)",
+     "facts": [
+      "Réduction de l'apport sodé (idéal < 5-6 g/j)",
+      "Activité physique aérobie régulière (≥ 150 min/semaine)",
+      "Régime DASH (riche en fruits, légumes, faible en graisses saturées)",
+      "Observance des recommandations thérapeutiques",
+      "Arrêt du tabac, réduction de l'alcool, perte de poids"
+     ],
+     "traps": [
+      "⚠ Le régime hyperprotidique N'EST PAS recommandé dans l'HTA",
+      "⚠ Réduction du sodium à 7 g/j est INSUFFISANTE (cible < 5 g/j idéalement)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Modèle de soins de Wagner pour les maladies chroniques (CCM)",
+     "facts": [
+      "Soins INTÉGRÉS, GLOBAUX et CONTINUS centrés sur le patient",
+      "Soins PRIMAIRES coordonnés",
+      "Implique : patient activé + équipe préparée + système organisé",
+      "Particulièrement adapté aux troubles mentaux et maladies chroniques"
+     ],
+     "traps": [
+      "⚠ Le modèle Wagner N'EST PAS basé sur les soins d'urgence ni les soins tertiaires",
+      "⚠ Soins continus ≠ soins épisodiques"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "title": "CONCEPTS EN SANTÉ PUBLIQUE",
+   "meta": "Pr. Adermouch • ~5.18 Q/examen (10.5% de l'examen)",
+   "src": "Classification Internationale du Fonctionnement (CIF) — OMS 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Triade CIF (OMS) : déficience / incapacité / handicap",
+     "facts": [
+      "DÉFICIENCE = anomalie de la structure anatomique ou de la fonction organique",
+      "INCAPACITÉ = diminution de la possibilité de réaliser une ACTIVITÉ",
+      "HANDICAP (désavantage social) = désavantage qui limite l'accomplissement d'un RÔLE social"
+     ],
+     "traps": [
+      "⚠ Déficience ≠ incapacité ≠ handicap (PIÈGE CLASSIQUE répété chaque année)",
+      "⚠ L'incapacité N'EST PAS une anomalie anatomique (= déficience)",
+      "⚠ L'incapacité N'EST PAS un désavantage social (= handicap)",
+      "⚠ L'incapacité N'EST PAS une manifestation de la phase pré-clinique"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Modèles de définition de la santé",
+     "facts": [
+      "Modèle BIOMÉDICAL : santé = absence de maladie",
+      "Modèle ÉCOLOGIQUE / capacité d'adaptation : santé = capacité d'adaptation à l'environnement (OMS révisée)",
+      "Modèle BIO-PSYCHO-SOCIAL : intègre dimensions physiques, mentales, sociales",
+      "Modèle HOLISTIQUE : approche globale incluant spirituel"
+     ],
+     "traps": [
+      "⚠ Capacité d'adaptation = modèle ÉCOLOGIQUE (PAS holistique, PAS bio-psycho- social)",
+      "⚠ Le modèle biomédical EST RÉDUCTEUR (centré sur la maladie)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Caractéristiques fondamentales de la santé publique",
+     "facts": [
+      "Rôle MAJEUR de la PRÉVENTION (≠ médecine curative)",
+      "Responsabilité COLLECTIVE face à la santé",
+      "Action ciblant la POPULATION (PAS l'individu)",
+      "Action sur les DÉTERMINANTS de la santé"
+     ],
+     "traps": [
+      "⚠ La SP n'est PAS basée sur la médecine curative individuelle",
+      "⚠ Différence claire avec la médecine clinique (individu vs population)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Phases du processus de développement de la maladie",
+     "facts": [
+      "Phase d'exposition aux facteurs de risque",
+      "Phase pré-clinique (subclinique, asymptomatique) — dépistage possible",
+      "Phase clinique (manifestation des symptômes)",
+      "Phase de résolution / chronicité / complications"
+     ],
+     "traps": [
+      "⚠ L'incapacité survient APRÈS la phase clinique (résultat de la maladie)",
+      "⚠ Le dépistage cible la phase PRÉ-CLINIQUE"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "title": "DÉTERMINANTS DE LA SANTÉ",
+   "meta": "Pr. Adermouch • ~4.64 Q/examen (9.4% de l'examen)",
+   "src": "Modèles de Lalonde, Dahlgren-Whitehead, OMS — déterminants sociaux de la santé 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Les grandes catégories de déterminants de la santé",
+     "facts": [
+      "Déterminants BIOLOGIQUES : âge, sexe, génétique, hérédité",
+      "Déterminants COMPORTEMENTAUX : tabac, alcool, alimentation, sédentarité, sexualité",
+      "Déterminants SOCIAUX : niveau d'éducation, revenu, profession, conditions de vie",
+      "Déterminants ENVIRONNEMENTAUX : qualité air/eau/sol, habitat, milieu de travail",
+      "Déterminants liés au SYSTÈME DE SANTÉ : accès, qualité, couverture"
+     ],
+     "traps": [
+      "⚠ L'âge est un déterminant BIOLOGIQUE (PAS comportemental ni social)",
+      "⚠ Le tabagisme est COMPORTEMENTAL (PAS biologique)",
+      "⚠ La pauvreté est un déterminant SOCIAL (PAS biologique)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Le système de soins marocain — caractéristiques",
+     "facts": [
+      "Budget annuel alloué à la santé par l'État (mais part FAIBLE dans le budget total)",
+      "Contribution DIRECTE des ménages importante (out-of-pocket élevé)",
+      "Assurance maladie ne couvre PAS la totalité de la population (taux en progression)",
+      "Système mixte : public, privé, traditionnel"
+     ],
+     "traps": [
+      "⚠ L'assurance maladie NE COUVRE PAS la totalité de la population au Maroc",
+      "⚠ La part du budget santé est FAIBLE (souvent < 6% du budget total)",
+      "⚠ La contribution directe des ménages est IMPORTANTE (signe de barrière financière)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Approches d'intervention en santé publique",
+     "facts": [
+      "Approche BIOMÉDICALE : centrée sur la maladie, individuelle (= médecin clinicien)",
+      "Approche BIO-PSYCHO-SOCIALE : intègre les dimensions sociales et psychologiques",
+      "Approche GLOBALE / holistique",
+      "Approche PRÉVENTIVE : agit avant la maladie",
+      "Approche PROMOTIONNELLE : agit sur les déterminants"
+     ],
+     "traps": [
+      "⚠ L'intervention du médecin traitant est principalement BIOMÉDICALE + PRÉVENTIVE",
+      "⚠ Une consultation de sevrage tabagique est PRÉVENTIVE (PAS promotionnelle au sens large)"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "title": "SÉCURITÉ ET QUALITÉ DE SOINS",
+   "meta": "Pr. Sebbani • ~4.18 Q/examen (8.5% de l'examen)",
+   "src": "Définitions OMS — Sécurité du patient & dimensions de la qualité des soins 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Définitions clés en sécurité des soins",
+     "facts": [
+      "ÉVÉNEMENT INDÉSIRABLE (EI) = situation DÉFAVORABLE au patient",
+      "ERREUR MÉDICALE = EI ÉVITABLE (caractère évitable identifié)",
+      "EI ASSOCIÉ AUX SOINS (EIAS) = EI lié aux activités de soins",
+      "Presque accident (near miss) = événement évité de justesse"
+     ],
+     "traps": [
+      "⚠ Un retard d'intervention chirurgicale par perte de bilan = EI + erreur médicale + EIAS",
+      "⚠ Le résultat lié à l'évolution NATURELLE de la maladie n'est PAS un EI",
+      "⚠ Tout EI n'est PAS forcément une erreur médicale (≠ caractère évitable)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Les 6-7 dimensions de la qualité des soins (IOM / OMS)",
+     "facts": [
+      "EFFICACITÉ : capacité à atteindre le résultat thérapeutique attendu",
+      "EFFICIENCE : rapport qualité-prix, optimisation des ressources",
+      "SÉCURITÉ : minimiser les risques pour le patient",
+      "ACCEPTABILITÉ / centrage patient",
+      "ACCESSIBILITÉ : géographique, financière, culturelle",
+      "ÉQUITÉ : même qualité pour tous",
+      "CONTINUITÉ : suivi cohérent dans le temps"
+     ],
+     "traps": [
+      "⚠ Efficacité ≠ efficience (efficience inclut le COÛT)",
+      "⚠ L'efficience inclut le rapport qualité-prix (« délivrer des soins optimaux au moindre coût »)",
+      "⚠ Efficacité = atteindre le résultat ; efficience = l'atteindre avec un coût optimal"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Méthodes d'amélioration de la qualité et analyse des EI",
+     "facts": [
+      "AUDIT CLINIQUE (interne ou externe) : comparaison à un référentiel",
+      "REVUE DE MORBIDITÉ-MORTALITÉ (RMM) : analyse rétrospective des EI graves",
+      "PATIENT TRACEUR : suit le parcours d'un patient pour évaluer les pratiques",
+      "ENQUÊTE DE SATISFACTION : perception patient",
+      "MÉTHODE DES 5 POURQUOI : analyse de cause racine",
+      "RECOMMANDATIONS DE BONNES PRATIQUES + ALARM",
+      "CERTIFICATION / accréditation des établissements"
+     ],
+     "traps": [
+      "⚠ Pour un EI à incidence élevée (fièvre post-injection) → RMM est l'approche la plus appropriée",
+      "⚠ Un signalement à l'équipe + analyse + formation = recommandations communes (PAS sanction)",
+      "⚠ Le simple constat n'est PAS une méthode d'amélioration de la qualité"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Évaluation d'un programme de santé",
+     "facts": [
+      "Évaluation NORMATIVE : conformité aux normes / atteinte des objectifs opérationnels",
+      "Évaluation PRAGMATIQUE : conformité du processus (souvent en cours de programme)",
+      "Évaluation de RECHERCHE : études pharmaco-épidémiologiques, RCT",
+      "Évaluation peut être faite À DIFFÉRENTS MOMENTS (avant, pendant, après)"
+     ],
+     "traps": [
+      "⚠ L'évaluation N'EST PAS uniquement faite en fin de programme",
+      "⚠ L'efficacité THÉORIQUE intermédiaire n'est pas un standard reconnu (on parle d'efficacité réelle)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Transmission des agents infectieux",
+     "facts": [
+      "Transmission DIRECTE : contact physique direct (toucher, gouttelettes proches)",
+      "Transmission INDIRECTE : via vecteur, support contaminé, aérosols, fluides",
+      "Exemples directs : grippe (gouttelettes), tuberculose (aérosols)",
+      "Exemples indirects : hépatite A (eau/aliments), tétanos (sol), paludisme (moustique)"
+     ],
+     "traps": [
+      "⚠ Le tétanos est INDIRECT (par contamination tellurique)",
+      "⚠ Le paludisme est INDIRECT (vecteur = moustique)",
+      "⚠ L'hépatite A est INDIRECTE (féco-orale via eau/aliments)"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 7,
+   "title": "SANTÉ ENVIRONNEMENTALE",
+   "meta": "Pr. Adermouch • ~3.82 Q/examen (7.8% de l'examen)",
+   "src": "Modèle DPSEEA (OMS) — Driving forces, Pressures, States, Exposures, Effects, Actions 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Types d'agents environnementaux",
+     "facts": [
+      "Agents PHYSIQUES : radiations ionisantes/UV, bruit, chaleur, vibrations",
+      "Agents CHIMIQUES : polluants atmosphériques, pesticides, métaux lourds, aérosols industriels",
+      "Agents BIOLOGIQUES : bactéries, virus, champignons, allergènes",
+      "Agents VIVANTS : vecteurs (moustiques, tiques), faune nuisible"
+     ],
+     "traps": [
+      "⚠ Les radiations (accident nucléaire) sont des agents PHYSIQUES (PAS chimiques)",
+      "⚠ Les aérosols industriels sont CHIMIQUES (PAS physiques ni biologiques)",
+      "⚠ Un moustique vecteur est un agent VIVANT (PAS biologique au sens strict)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Vecteurs / milieux d'exposition",
+     "facts": [
+      "AIR (inhalation de polluants, aérosols, particules fines)",
+      "EAU (ingestion d'eau contaminée — bactéries, métaux lourds)",
+      "SOL (contact cutané, ingestion de poussières)",
+      "ALIMENTS (ingestion d'aliments contaminés ou avec résidus de pesticides)"
+     ],
+     "traps": [
+      "⚠ Un seul agent peut emprunter plusieurs vecteurs (ex. plomb : air + eau + aliments)",
+      "⚠ L'identification du vecteur conditionne la stratégie de prévention"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Modèles temporels d'exposition",
+     "facts": [
+      "CONTINUE : exposition permanente (ex. tabagisme régulier)",
+      "INTERMITTENTE : exposition répétée à intervalles (ex. exposition professionnelle)",
+      "CONCENTRÉE : exposition brève mais à forte dose (ex. accident industriel)",
+      "ALÉATOIRE (random) : exposition imprévisible"
+     ],
+     "traps": [
+      "⚠ Une exposition CONCENTRÉE = courte durée + forte dose (pas une exposition étalée)",
+      "⚠ Une exposition continue n'est pas forcément intermittente"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Voies d'exposition (pénétration dans l'organisme)",
+     "facts": [
+      "INHALATION (voie respiratoire) — la plus fréquente pour les polluants atmosphériques",
+      "INGESTION (voie digestive) — eau/aliments contaminés",
+      "ABSORPTION CUTANÉE — pesticides, solvants",
+      "Voie transplacentaire (effet sur le fœtus)"
+     ],
+     "traps": [
+      "⚠ Inhalation = voie respiratoire (PAS digestive)",
+      "⚠ Pour un polluant dans l'air → la voie principale est l'inhalation (pas l'ingestion)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Types d'effets sur la santé",
+     "facts": [
+      "Effet AIGU : apparition rapide après l'exposition (ex. syndrome d'irradiation aiguë)",
+      "Effet CHRONIQUE : apparition après exposition prolongée",
+      "Effet RETARDÉ : apparition années après l'exposition (ex. cancer de la thyroïde post-irradiation)",
+      "Effet INFRACLINIQUE : modifications biologiques sans symptômes"
+     ],
+     "traps": [
+      "⚠ L'irradiation aiguë + cancer thyroïdien tardif illustrent les effets AIGU + RETARDÉ (PAS chronique)",
+      "⚠ Un effet « positif » n'a pas de sens en toxicologie environnementale"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 8,
+   "title": "INTERVENTION EN SANTÉ PUBLIQUE",
+   "meta": "Pr. Sebbani • ~2.91 Q/examen (5.9% de l'examen)",
+   "src": "Critères SMART + Principes de l'offre de soins au Maroc 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Les 5 composantes d'une intervention en santé publique",
+     "facts": [
+      "Les ACTEURS (qui intervient)",
+      "Les STRUCTURES (où l'intervention a lieu)",
+      "Le PROCESSUS (comment elle se déroule)",
+      "Les MOYENS (ressources mobilisées)",
+      "Les RÉSULTATS (objectifs atteints)",
+      "L'ENVIRONNEMENT (contexte de l'intervention)",
+      "La FINALITÉ (but général visé)"
+     ],
+     "traps": [
+      "⚠ Une intervention sans description du PROCESSUS ou des MOYENS est incomplète"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Type d'intervention (niveau et population cible)",
+     "facts": [
+      "Intervention PRÉCLINIQUE : avant l'apparition de symptômes (vaccination, hygiène)",
+      "Intervention CLINIQUE : sur patient symptomatique (consultation, prescription)",
+      "Intervention POST-CLINIQUE : rééducation, réadaptation",
+      "Intervention INDIVIDUELLE : ciblée sur une personne",
+      "Intervention POPULATIONNELLE : ciblée sur un groupe"
+     ],
+     "traps": [
+      "⚠ Une consultation avec prescription = intervention CLINIQUE + INDIVIDUELLE"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Critères SMART pour un objectif d'intervention",
+     "facts": [
+      "S = Spécifique (précis)",
+      "M = Mesurable",
+      "A = Atteignable",
+      "R = Réaliste",
+      "T = Temps défini"
+     ],
+     "traps": [
+      "⚠ Un objectif SMART doit être PRÉCIS + MESURABLE + TEMPS DÉFINI minimum",
+      "⚠ « Sensible » n'est PAS un critère SMART (piège classique)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Critères d'inclusion d'une intervention de dépistage (OMS Wilson-Jungner)",
+     "facts": [
+      "Maladie GRAVE = problème de santé publique important",
+      "Histoire naturelle de la maladie CONNUE",
+      "Test de dépistage FIABLE, EFFICACE, ACCEPTABLE, peu coûteux",
+      "Traitement disponible à un stade précoce",
+      "Coût du programme acceptable",
+      "Proportion importante de la population concernée"
+     ],
+     "traps": [
+      "⚠ L'ABSENCE de test fiable est un CONTRE-ARGUMENT (pas un argument de dépistage)",
+      "⚠ Un coût FAIBLE de PEC est un argument (un coût élevé est un frein, pas un argument)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Principes de l'offre de soins au Maroc",
+     "facts": [
+      "ÉGALITÉ : même droit aux soins pour tous les citoyens",
+      "ÉQUITÉ : adaptation aux besoins spécifiques",
+      "SOLIDARITÉ : entraide collective (assurance maladie)",
+      "GRADATION : organisation par niveaux (primaire → secondaire → tertiaire)",
+      "COMPLÉMENTARITÉ : entre niveaux et secteurs",
+      "PARTENARIAT public-privé",
+      "INTERSECTORIALITÉ : action de plusieurs secteurs (santé, éducation, social)"
+     ],
+     "traps": [
+      "⚠ Quand un patient saute le centre de santé pour aller directement au CHU → défaut de GRADATION",
+      "⚠ L'action concertée DRS + CHU illustre COMPLÉMENTARITÉ + INTERSECTORIALITÉ"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 9,
+   "title": "ESSAI CLINIQUE RANDOMISÉ (ECR)",
+   "meta": "Pr. Amine • ~2.55 Q/examen (5.2% de l'examen)",
+   "src": "Méthodologie de recherche clinique — niveau de preuve le plus élevé (étude expérimentale) 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Définition et caractéristiques de l'ECR",
+     "facts": [
+      "Étude INTERVENTIONNELLE (≠ observationnelle)",
+      "Étude LONGITUDINALE et PROSPECTIVE (suivi des patients)",
+      "Comparaison entre ≥ 2 groupes (traitement vs placebo, ou nouveau vs standard)",
+      "Niveau de preuve LE PLUS ÉLEVÉ pour évaluer l'efficacité d'un traitement"
+     ],
+     "traps": [
+      "⚠ L'ECR N'EST PAS une étude observationnelle",
+      "⚠ L'ECR N'EST PAS rétrospective"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "La randomisation",
+     "facts": [
+      "RÉPARTITION ALÉATOIRE (tirage au sort) des sujets en 2 groupes ou plus",
+      "Basée sur le HASARD (pas sur choix du chercheur ni faisabilité)",
+      "Permet de constituer des groupes COMPARABLES sur les caractéristiques connues ET INCONNUES",
+      "Permet de contrôler les facteurs de confusion CONNUS ET INCONNUS",
+      "Rend possible l'inférence statistique causale"
+     ],
+     "traps": [
+      "⚠ La randomisation NE PEUT PAS être réalisée dans une étude cas-témoins (observationnelle)",
+      "⚠ La randomisation N'EST PAS basée sur les contraintes du terrain",
+      "⚠ Elle NE constitue PAS deux groupes IDENTIQUES (mais COMPARABLES)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Insu (aveugle)",
+     "facts": [
+      "Simple aveugle : le patient ignore son groupe",
+      "Double aveugle : patient + investigateur ignorent",
+      "Triple aveugle : + statisticien aussi",
+      "Réduit le BIAIS DE MESURE et le biais d'évaluation"
+     ],
+     "traps": [
+      "⚠ L'insu réduit les biais d'INFORMATION (PAS de sélection)",
+      "⚠ L'insu n'est pas toujours possible (chirurgie, thérapies comportementales)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Sondage systématique",
+     "facts": [
+      "Probabilité égale pour chaque unité statistique d'être tirée au sort",
+      "Méthode probabiliste d'échantillonnage",
+      "Tirage d'une unité tous les « k » éléments (k = N/n)"
+     ],
+     "traps": [
+      "⚠ Si on tire « toutes les k unités » à partir d'un point aléatoire → PROBABILITÉ ÉGALE (VRAI)"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 10,
+   "title": "SANTÉ ET MALADIE",
+   "meta": "Pr. Adermouch • ~2.09 Q/examen (4.2% de l'examen)",
+   "src": "Théorie de la transition épidémiologique (Omran 1971) 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "La transition épidémiologique",
+     "facts": [
+      "DIMINUTION des maladies infectieuses + AUGMENTATION des maladies chroniques (non transmissibles)",
+      "Causée par : urbanisation, allongement espérance de vie, vaccination, antibiotiques",
+      "Au Maroc : transition en cours, double fardeau (maladies infectieuses encore présentes + maladies chroniques)"
+     ],
+     "traps": [
+      "⚠ Ce n'est PAS « augmentation des deux » (piège fréquent)",
+      "⚠ Ce n'est PAS « diminution des deux »",
+      "⚠ C'est diminution infectieuses + AUGMENTATION chroniques"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Les transitions impactant le Maroc (et les systèmes de santé)",
+     "facts": [
+      "Transition DÉMOGRAPHIQUE (vieillissement, baisse fécondité)",
+      "Transition ÉPIDÉMIOLOGIQUE (changement profil des maladies)",
+      "Transition NUTRITIONNELLE (sous-nutrition → surnutrition / obésité)",
+      "Transition SOCIALE / urbaine"
+     ],
+     "traps": [
+      "⚠ Les DEUX transitions qui impactent le PLUS l'utilisation des services de santé = DÉMOGRAPHIQUE + ÉPIDÉMIOLOGIQUE"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Effets sur la santé (rappel transversal avec santé environnementale)",
+     "facts": [
+      "Effet AIGU vs CHRONIQUE",
+      "Effet RETARDÉ (cancers post-exposition)",
+      "Effet INFRACLINIQUE (modifications biologiques asymptomatiques)"
+     ],
+     "traps": [
+      "⚠ Un effet peut être à la fois CHRONIQUE et RETARDÉ (ex. cancer, fibrose)"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 11,
+   "title": "MESURE DE FRÉQUENCE EN ÉPIDÉMIOLOGIE",
+   "meta": "Pr. Amine • ~0.45 Q/examen (0.9% de l'examen)",
+   "src": "Indicateurs épidémiologiques fondamentaux — Incidence, prévalence, mortalité 📎 Cours officiel : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Incidence vs Prévalence",
+     "facts": [
+      "INCIDENCE = nouveaux cas survenant pendant une période donnée",
+      "Incidence CUMULÉE = nouveaux cas / personnes à risque au début de la période",
+      "Densité d'INCIDENCE = nouveaux cas / personnes-temps de suivi (= TAUX)",
+      "PRÉVALENCE = tous les cas (anciens + nouveaux) à un INSTANT donné",
+      "Prévalence ponctuelle ≠ prévalence de période"
+     ],
+     "traps": [
+      "⚠ La prévalence n'est PAS « le nombre de nouveaux cas » (= incidence)",
+      "⚠ Incidence est un TAUX (avec dénominateur personnes-temps)",
+      "⚠ Prévalence est une PROPORTION (sans dimension temporelle au numérateur)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Taux brut de mortalité (TBM)",
+     "facts": [
+      "TBM = (nombre de décès durant une période) / (effectif moyen de la population durant la même période)",
+      "Exprimé pour 1 000 ou 100 000 habitants",
+      "Indicateur GLOBAL de mortalité (toutes causes confondues)"
+     ],
+     "traps": [
+      "⚠ Le TBM N'EST PAS spécifique d'une cause (= taux spécifique par cause)",
+      "⚠ Le TBM N'EST PAS spécifique d'une tranche d'âge (= taux spécifique par âge)",
+      "⚠ Le dénominateur est l'effectif MOYEN, pas la population « au milieu » de la période"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Autres indicateurs de fréquence courants",
+     "facts": [
+      "Taux de létalité = décès dus à une maladie / cas de la maladie (gravité)",
+      "Taux de natalité = naissances vivantes / population moyenne",
+      "Taux de mortalité infantile (TMI) = décès < 1 an / naissances vivantes",
+      "Taux de fécondité = naissances vivantes / femmes en âge de procréer"
+     ],
+     "traps": [
+      "⚠ Létalité ≠ mortalité (létalité = parmi les malades ; mortalité = parmi la population générale)"
+     ],
+     "vu": ""
+    }
+   ]
+  }
+ ]
+}

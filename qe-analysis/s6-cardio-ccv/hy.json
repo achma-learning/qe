@@ -1,0 +1,996 @@
+{
+ "slug": "s6-cardio-ccv",
+ "pdf": "cardio_ccv_qe_by_claude.ai.pdf",
+ "lessons": [
+  {
+   "r": 1,
+   "title": "HTA",
+   "meta": "— • ~4.53 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Définitions des grades (au cabinet, mmHg)",
+     "facts": [
+      "Normale haute / préhypertension : 130–139 / 85–89",
+      "Grade 1 : 140–159 / 90–99",
+      "Grade 2 : 160–179 / 100–109",
+      "Grade 3 : ≥ 180 / ≥ 110"
+     ],
+     "traps": [
+      "⚠ Grade 2 confondu avec ≥140/80 — c'est 160–179/100–109",
+      "⚠ « Normale haute » n'impose PAS de traitement pharmacologique si RCV faible"
+     ],
+     "vu": "Vu : Mai2024 Q27, Juin2024 Q27, Nov2024 Q27, Mai2023 Q33, Déc2024 Q27 (très répété)"
+    },
+    {
+     "h": "Seuils HORS cabinet (le piège le plus fréquent)",
+     "facts": [
+      "Automesure / MAPA diurne : ≥ 135/85",
+      "MAPA sur 24 h : ≥ 130/80",
+      "MAPA nocturne : ≥ 120/70",
+      "HTA masquée = normale au cabinet mais ≥135/85 en ambulatoire ; HTA blouse blanche = élevée au cabinet, normale en ambulatoire"
+     ],
+     "traps": [
+      "⚠ Ne pas appliquer le seuil 140/90 (cabinet) aux mesures ambulatoires",
+      "⚠ HTA blouse blanche = PAS de traitement d'emblée (juste surveillance)"
+     ],
+     "vu": "Vu : Mai2022 Q29, Mai2021 Q29, Juin2021 Q29-30, Mai2020 Q5, Juin2019 Q5, Mai19 Q22"
+    },
+    {
+     "h": "Confirmation diagnostique",
+     "facts": [
+      "Repose sur des mesures répétées sur plusieurs consultations OU le recours à la mesure ambulatoire (MAPA/automesure)",
+      "Brassard adapté à la circonférence du bras"
+     ],
+     "traps": [
+      "⚠ Une seule consultation ne suffit JAMAIS",
+      "⚠ L'hérédité familiale ou une PAS très élevée ne dispensent pas de confirmer"
+     ],
+     "vu": "Vu : ≥10× (Mai2024 Q29, Juin2024 Q29, Nov2024 Q29, Mai2022 Q31, Mai19 Q23…)"
+    },
+    {
+     "h": "HTA comme facteur de risque & traitement",
+     "facts": [
+      "FdR cardiovasculaire MAJEUR, MODIFIABLE et QUANTITATIF (relation dose-effet)",
+      "Bithérapie d'emblée à faible dose le plus souvent (sujet à RCV élevé / grade ≥2)",
+      "HTA résistante = non contrôlée sous trithérapie à doses optimales incluant un diurétique → confirmer par MAPA, ajouter un diurétique distal (spironolactone) ou bêtabloquant",
+      "Sténose bilatérale des artères rénales → éviter les IEC ; IEC → surveiller la fonction rénale (kaliémie/créat)"
+     ],
+     "traps": [
+      "⚠ « Qualitatif » et « non modifiable » sont les faux classiques",
+      "⚠ Diurétiques thiazidiques à éviter si goutte/hyperuricémie"
+     ],
+     "vu": "Vu : Mai2024 Q39, Mai2023 Q32, Juin2021 Q34, Juin2020 Q6-7, Mai2020 Q14, Juin19 Q14"
+    },
+    {
+     "h": "Retentissement & bilan",
+     "facts": [
+      "HVG à l'ECG : onde S profonde en V1 + onde R ample en V5-V6 ; indice de Cornell / Sokolow",
+      "Atteinte rénale médiée : ratio albuminurie/créatininurie > 30 mg/g",
+      "Urgence hypertensive = HTA sévère AVEC retentissement viscéral aigu (pas un simple chiffre)"
+     ],
+     "traps": [
+      "⚠ HVG ≠ onde Q de nécrose ni onde R en D1",
+      "⚠ Grade 3 sans retentissement viscéral n'est pas une urgence hypertensive"
+     ],
+     "vu": "Vu : Juin2024 Q33, Nov2024 Q33, Mai2023 Q38, Juin2025 Q28-29, Mai2020 Q12"
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "title": "TROUBLES DU RYTHME, DE CONDUCTION & FIBRILLATION ATRIALE",
+   "meta": "— • ~3.80 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Blocs auriculo-ventriculaires (ECG)",
+     "facts": [
+      "BAV 1 : PR allongé constant > 200 ms (0,20 s)",
+      "BAV 2 Mobitz I (Luciani-Wenckebach) : allongement PROGRESSIF du PR jusqu'à une onde P bloquée",
+      "BAV 3 (complet) : dissociation auriculo-ventriculaire complète",
+      "Syncope d'Adams-Stokes = perte de connaissance à l'emporte-pièce (sans prodrome)"
+     ],
+     "traps": [
+      "⚠ Ne pas confondre Mobitz I (PR progressif) et BAV complet (dissociation)",
+      "⚠ Bradycardie 30 bpm + syncope = BAV complet, pas bradycardie sinusale"
+     ],
+     "vu": "Vu : Mai2023 Q26, Juin2023 Q26, Mai2021 Q6, Juin2021 Q8, Mai2020 Q20-21"
+    },
+    {
+     "h": "Indication / type de stimulation",
+     "facts": [
+      "BAV complet dégénératif symptomatique → pacemaker double chambre DÉFINITIF",
+      "BAV complet RÉVERSIBLE (hyperkaliémie sur dialyse manquée, intoxication BB/amiodarone) → stimulation provisoire (SEES) + traiter la cause (hémodialyse, mesures hypokaliémiantes) — PAS de pacemaker définitif"
+     ],
+     "traps": [
+      "⚠ BAV 1° asymptomatique → AUCUN pacemaker",
+      "⚠ Cause réversible ⇒ jamais de pacemaker définitif d'emblée"
+     ],
+     "vu": "Vu : Mai2024 Q24-25, Juin2024 Q24-25, Nov2024 Q24-25, Ratt2025 Q26"
+    },
+    {
+     "h": "Anticoagulation de la FA (CHA₂DS₂-VASc)",
+     "facts": [
+      "FA NON valvulaire → AOD en 1ère intention (apixaban, rivaroxaban)",
+      "FA VALVULAIRE (rétrécissement mitral, prothèse mécanique) → AVK obligatoire (AOD contre-indiqués)",
+      "CHA₂DS₂-VASc = 0 (cœur sain, sujet jeune) → AUCUNE anticoagulation",
+      "Avant cardioversion : ETO sans thrombus auriculaire OU anticoagulation efficace (INR 2-3) ≥ 3 semaines"
+     ],
+     "traps": [
+      "⚠ Antiagrégants (aspirine/clopidogrel) n'ont PAS de place dans la prévention embolique de la FA",
+      "⚠ clé discutable : « AVK contre-indiqué si DFG<30 » est faux — les AVK restent utilisables ; ce sont les AOD qui sont prudents en IRC sévère"
+     ],
+     "vu": "Vu : Mai2023 Q24, Mai2024 Q26, Juin2024 Q26, Mai2021 Q7, Juin2021 Q10, Mai2020 Q23"
+    },
+    {
+     "h": "Ralentir vs cardioverser / flutter",
+     "facts": [
+      "Ralentissement : bêtabloquant ; amiodarone (cordarone) si FEVG altérée",
+      "Restauration du rythme : flécaïne si FEVG conservée et cœur sain ; amiodarone si cardiopathie/FEVG altérée",
+      "FA + choc (état de choc, FA rapide) → cardioversion électrique synchronisée en urgence",
+      "Flutter atrial : macro-réentrée auriculaire, ondes à ~300/min en DII-DIII-aVF, ablation par radiofréquence dans la forme typique ; complications thrombo- emboliques"
+     ],
+     "traps": [
+      "⚠ Flécaïne CONTRE-INDIQUÉE si cardiopathie ischémique / FEVG altérée",
+      "⚠ Flutter n'a PAS d'onde delta (≠ pré-excitation) et n'est pas ventriculaire"
+     ],
+     "vu": "Vu : Nov2024 Q26, Déc2024 Q26, Mai2021 Q9, Juin2021 Q11, Mai2023 Q25, Juin2023 Q25"
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "title": "CARDIOPATHIES CONGÉNITALES",
+   "meta": "— • ~3.60 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Tétralogie de Fallot (cyanogène, la + fréquente)",
+     "facts": [
+      "4 éléments : CIV + sténose pulmonaire + aorte à cheval + HVD",
+      "Squatting (accroupissement) et malaise anoxique (perte de connaissance avec MAJORATION de la cyanose + tachycardie) sont caractéristiques",
+      "Radio : cœur « en sabot »"
+     ],
+     "traps": [
+      "⚠ Piège constant : c'est CIV (pas CIA) et sténose PULMONAIRE (pas aortique)",
+      "⚠ Malaise anoxique = cyanose qui AUGMENTE (pas qui disparaît), avec tachycardie"
+     ],
+     "vu": "Vu : Mai2024 Q13, Juin2024 Q13, Nov2024 Q13, Mai2020 Q38-39, Juin2023 Q14 (très répété)"
+    },
+    {
+     "h": "Transposition des gros vaisseaux (D-TGV)",
+     "facts": [
+      "Radio : cœur « en œuf » couché ; nouveau-né cyanosé (SaO₂ basse ~76 %)",
+      "TGV + CIV/CIA large → cure totale (switch artériel) d'emblée",
+      "TGV ISOLÉE (septum intact) → Rashkind (atrioseptostomie) EN URGENCE ± prostaglandine pour maintenir le canal artériel ouvert"
+     ],
+     "traps": [
+      "⚠ Distinguer TGV + CIV large (cure d'emblée) vs TGV isolée (Rashkind urgent)",
+      "⚠ Blalock-Taussig = palliatif des cardiopathies à débit pulmonaire diminué (Fallot), pas la TGV"
+     ],
+     "vu": "Vu : Mai2024 Q14, Juin2024 Q14, Mai2021 Q26, Juin2021 Q26, Mai2023 Q13"
+    },
+    {
+     "h": "Shunts gauche-droite (CIA, CIV, PCA)",
+     "facts": [
+      "CIA : dilatation des cavités DROITES ; ECG = HAD + HVD (souvent BBD incomplet)",
+      "CIV large : souffle systolique au 4e EIC gauche en rayon de roue ; risque d'HTAP/Eisenmenger ; cerclage de l'AP si non opérable d'emblée",
+      "PCA (canal artériel) : souffle CONTINU sous-claviculaire gauche",
+      "Complication commune des shunts G-D larges : HTAP (Eisenmenger) + dilatation cavitaire"
+     ],
+     "traps": [
+      "⚠ CIA → cavités DROITES (HVG/HAG sur l'ECG = incompatible avec CIA)",
+      "⚠ Souffle CONTINU = PCA ; rayon de roue 4e EICG = CIV ; ne pas inverser"
+     ],
+     "vu": "Vu : Juin2024 Q11-12, Nov2024 Q11-12, Mai2020 Q36-37, Mai2022 Q13-14, Juin2021 Q28"
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "title": "INSUFFISANCE CARDIAQUE (+ CARDIOMYOPATHIES)",
+   "meta": "— • ~3.47 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Classification par FEVG",
+     "facts": [
+      "IC à FE ALTÉRÉE (systolique) : FEVG < 40 %",
+      "IC à FE préservée (diastolique) : FEVG > 50 % (altération exclusive de la fonction diastolique) — fréquente chez le sujet âgé, HTA, SAOS",
+      "Stades AHA : A = à risque (pas encore d'IC), … D = avancée"
+     ],
+     "traps": [
+      "⚠ FE préservée n'est pas « rare » et ne prédomine pas chez le sujet jeune",
+      "⚠ Stade A = situation à RISQUE, pas une IC décompensée"
+     ],
+     "vu": "Vu : Mai2022 Q36-37, Mai2021 Q37, Juin2021 Q37, Mai2020 Q8, Mai2023 Q35"
+    },
+    {
+     "h": "Diagnostic positif",
+     "facts": [
+      "Triade : dyspnée d'effort + anomalie fonction systolique OU diastolique + élévation du (Pro)BNP",
+      "Signes de forte probabilité : bruit de galop, crépitants, turgescence jugulaire + reflux hépato-jugulaire (= congestif)",
+      "NYHA II = dyspnée à la montée de ≥ 2 étages"
+     ],
+     "traps": [
+      "⚠ Un BNP/ProBNP normal rend l'IC peu probable",
+      "⚠ Crépitants unilatéraux ou OMI isolés sans RHJ ne suffisent pas"
+     ],
+     "vu": "Vu : Nov2024 Q34, Mai2020 Q10, Juin2023 Q36, Mai2023 Q36, Juin2020 Q10"
+    },
+    {
+     "h": "Traitement — congestion vs pronostic",
+     "facts": [
+      "Congestion (PA normale) : diurétiques de l'ANSE (furosémide)",
+      "Traitement à visée PRONOSTIQUE (FE altérée) : bloqueurs SRA (IEC/ARA/ARNI) + bêtabloquants (± anti-aldostérone, iSGLT2)",
+      "IC systolique + BBG complet + FEVG basse → resynchronisation (pacemaker TRIPLE chambre / CRT ± défibrillateur)"
+     ],
+     "traps": [
+      "⚠ Diurétiques et digoxine soulagent mais n'améliorent PAS le pronostic",
+      "⚠ Inhibiteurs calciques (non dihydropyridines) délétères dans l'IC systolique"
+     ],
+     "vu": "Vu : Juin2024 Q36/Q40, Nov2024 Q36/Q40, Juin2023 Q37, Juin2020 Q13, Mai2023 Q37/Q39"
+    },
+    {
+     "h": "Facteurs pronostiques",
+     "facts": [
+      "Mauvais pronostic : hyponatrémie marquée, BBG complet, pic VO₂ bas, ProBNP élevé",
+      "Congestion pulmonaire = pression capillaire pulmonaire ÉLEVÉE"
+     ],
+     "traps": [
+      "⚠ Hyponatrémie (pas hypercalcémie/hypomagnésémie) est le marqueur recherché"
+     ],
+     "vu": "Vu : Mai2020 Q13, Mai2023 Q39, Juin2023 Q39, Mai2021 Q38, Juin2021 Q38"
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "title": "RISQUE CARDIOVASCULAIRE",
+   "meta": "— • ~2.80 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Score SCORE2",
+     "facts": [
+      "Évalue la morbi-mortalité CV à 10 ans, chez l'homme ET la femme (40–69 ans)",
+      "Composantes : âge, sexe, tabac, PA systolique, cholestérol NON-HDL",
+      "Ne s'applique pas au diabétique ni au patient en prévention secondaire (déjà à haut/très haut risque)"
+     ],
+     "traps": [
+      "⚠ SCORE2 = morbi-MORTALITÉ (pas mortalité seule) ; n'inclut pas le score calcique ni l'âge <40 ans",
+      "⚠ Cholestérol NON-HDL (pas le cholestérol total ni les triglycérides)"
+     ],
+     "vu": "Vu : Mai2024 Q37-38, Juin2024 Q37-38, Nov2024 Q37-38, Mai2022 Q39-40, Juin2025 Q38"
+    },
+    {
+     "h": "Stratification (catégories à reconnaître d'emblée)",
+     "facts": [
+      "TRÈS élevé : maladie CV documentée (coronarien, AOMI, sténose carotidienne), diabète + atteinte d'organe/protéinurie",
+      "ÉLEVÉ : diabétique avec IRC modérée (stade 3), HTA grade 3, hypercholestérolémie familiale",
+      "Patient coronarien / artéritique = très élevé → recherche systématique des autres localisations athéromateuses"
+     ],
+     "traps": [
+      "⚠ Un patient à maladie CV avérée ne se « calcule » pas par SCORE2 — il est d'emblée (très) élevé",
+      "⚠ Score de Genève = embolie pulmonaire, PAS le RCV"
+     ],
+     "vu": "Vu : Juin2024 Q39, Nov2024 Q39, Mai2024 Q30, Juin2023 Q28, Mai19 Q27"
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "title": "SCA ST+ (IDM avec sus-décalage)",
+   "meta": "— • ~2.60 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Diagnostic ECG (topographie)",
+     "facts": [
+      "Mécanisme : occlusion COMPLÈTE d'une coronaire par thrombose",
+      "Antérieur : V1–V6 ; Inférieur : DII-DIII-aVF ; Latéral : DI-aVL (haut) / V5-V6 ; Postérieur (VD/basal) : V7-V9",
+      "Douleur constrictive de repos prolongée + sus-décalage persistant"
+     ],
+     "traps": [
+      "⚠ Occlusion PARTIELLE / sub-occlusive = SCA ST− (pas ST+)"
+     ],
+     "vu": "Vu : Juin2025 Q19-20, Mai2024 Q19, Juin2024 Q20, Nov2024 Q19, Mai2023 Q20"
+    },
+    {
+     "h": "Reperfusion",
+     "facts": [
+      "Angioplastie primaire = traitement de CHOIX (revascularisation percutanée sans fibrinolyse préalable, voie radiale → moins d'hémorragies)",
+      "Fibrinolyse (ténectéplase/Metalyse) si angioplastie non accessible dans les délais"
+     ],
+     "traps": [
+      "⚠ Ne pas confondre angioplastie primaire (sans fibrinolyse) et angioplastie de sauvetage (après fibrinolyse)"
+     ],
+     "vu": "Vu : Mai2024 Q20, Nov2024 Q21, Juin2021 Q4, Mai2020 Q16, Mai19 Q12, Juin19 Q25"
+    },
+    {
+     "h": "Double antiagrégation (doses de charge — piège chiffré)",
+     "facts": [
+      "Si ANGIOPLASTIE primaire : Aspirine 250 mg + Clopidogrel 600 mg (ou ticagrelor 180 mg / prasugrel 60 mg)",
+      "Si FIBRINOLYSE : Aspirine 250 mg + Clopidogrel 300 mg (charge réduite, ≤75 ans)",
+      "+ anticoagulant (HBPM/enoxaparine) ; prévention secondaire = bithérapie antiplaquettaire ~12 mois"
+     ],
+     "traps": [
+      "⚠ Mémoriser : angioplastie → clopidogrel 600 ; fibrinolyse → clopidogrel 300",
+      "⚠ Aspirine 250 mg (pas 1 g) dans ce contexte"
+     ],
+     "vu": "Vu : Mai2024 Q19, Juin2024 Q21, Nov2024 Q20, Ratt2025 Q20, Mai2021 Q14"
+    }
+   ]
+  },
+  {
+   "r": 7,
+   "title": "MALADIE VEINEUSE THROMBO-EMBOLIQUE (TVP / EP)",
+   "meta": "— • ~2.47 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "TVP — clinique & physiopathologie",
+     "facts": [
+      "Triade de Virchow : stase veineuse + hypercoagulabilité + lésion pariétale",
+      "Œdème inflammatoire blanc, chaud, DUR, ne prenant pas le godet ; signe de Homans = douleur à la dorsiflexion du pied",
+      "Phlébite bleue (phlegmatia caerulea) = membre gros, FROID, cyanosé (forme grave, ischémique)"
+     ],
+     "traps": [
+      "⚠ Homans = dorsiflexion (pas palpation du mollet)",
+      "⚠ Œdème de TVP ne prend PAS le godet"
+     ],
+     "vu": "Vu : Nov2024 Q9, Juin2023 Q9, Mai2022 Q10, Mai2021 Q18, Mai2024 Q8"
+    },
+    {
+     "h": "Stratégie diagnostique (D-dimères / angioscanner)",
+     "facts": [
+      "Probabilité FAIBLE + D-dimères NÉGATIFS → diagnostic EXCLU (pas d'imagerie)",
+      "D-dimères POSITIFS → confirmer : angioscanner thoracique (EP) / écho-doppler veineux (TVP)",
+      "EP à HAUT risque (choc/instabilité) sans angioscanner disponible → ÉCHOCARDIOGRAPHIE en urgence (cœur pulmonaire aigu)"
+     ],
+     "traps": [
+      "⚠ D-dimères positifs ne CONFIRMENT pas (faible spécificité) — toujours imager",
+      "⚠ Pas de D-dimères si haute probabilité/instabilité — on impose l'imagerie/ETT"
+     ],
+     "vu": "Vu : Mai2024 Q9, Juin2024 Q9-10, Mai2023 Q11, Juin2023 Q10, Mai2022 Q11"
+    },
+    {
+     "h": "Traitement & durée",
+     "facts": [
+      "AOD seul d'emblée possible (apixaban, rivaroxaban) ; AVK → chevauchement HBPM ≥5 j jusqu'à INR 2-3 (sur 48 h)",
+      "Durée : facteur transitoire (chirurgie, plâtre) = 3 mois ; idiopathique = ≥ 6 mois ; récidivante / FdR persistant = à vie"
+     ],
+     "traps": [
+      "⚠ AVK jamais en monothérapie initiale (relais avec HBPM)",
+      "⚠ TVP provoquée 3 mois ≠ idiopathique 6 mois ≠ récidivante à vie"
+     ],
+     "vu": "Vu : Mai2024 Q10, Nov2024 Q10, Mai2022 Q12, Mai2021 Q19, Mai19 Q40, Juin19 Q39"
+    }
+   ]
+  },
+  {
+   "r": 8,
+   "title": "ATHÉROSCLÉROSE",
+   "meta": "— • ~2.13 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Plaque vulnérable & complications",
+     "facts": [
+      "Plaque vulnérable = chape fibreuse FINE + gros corps lipidique + inflammation → molle, non calcifiée",
+      "Mécanisme clé des complications aiguës = rupture de plaque → THROMBOSE",
+      "Complications : IDM, AVC ischémique, AOMI (pas l'ulcère veineux ni l'AVC hémorragique)"
+     ],
+     "traps": [
+      "⚠ Plaque calcifiée/à chape épaisse = STABLE (le faux fréquent)",
+      "⚠ Complication = AVC ISCHÉMIQUE (pas hémorragique)"
+     ],
+     "vu": "Vu : Juin2025 Q31, Ratt2025 Q32-33, Mai19 Q3, Juin19 Q17/Q26, Juin2020 Q23"
+    },
+    {
+     "h": "Maladie systémique & dépistage croisé",
+     "facts": [
+      "Une localisation impose la recherche des autres : coronaropathie ↔ AOMI ↔ sténose carotidienne",
+      "Patient coronarien/artéritique = RCV (très) élevé d'emblée"
+     ],
+     "traps": [
+      "⚠ Sténose carotidienne → chercher coronaropathie/AOMI (pas anévrisme cérébral ni TVP)"
+     ],
+     "vu": "Vu : Mai2024 Q31, Juin2024 Q30-31, Nov2024 Q30-31, Mai2023 Q30-31, Juin2021 Q33"
+    },
+    {
+     "h": "Hypercholestérolémie familiale & cibles LDL",
+     "facts": [
+      "HF évoquée si LDL > 1,90 g/l + xanthomes tendineux (± hérédité, sujet jeune)",
+      "Cible LDL chez le coronarien (très haut risque) : < 0,7 g/l (et baisse ≥50 %)"
+     ],
+     "traps": [
+      "⚠ Cible coronarien = < 0,70 g/l (pas 1,3 ni 1,6)"
+     ],
+     "vu": "Vu : Juin2024 Q32, Nov2024 Q32, Mai2024 Q33, Mai2020 Q4, Juin2021 Q35, Mai2021 Q35"
+    }
+   ]
+  },
+  {
+   "r": 9,
+   "title": "RHUMATISME ARTICULAIRE AIGU",
+   "meta": "— • ~2.00 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Étiologie & critères de Jones",
+     "facts": [
+      "Streptocoque β-hémolytique du groupe A + terrain (bas niveau socio-économique, génétique)",
+      "Critères MAJEURS : cardite, polyarthrite, chorée, érythème marginé, nodules de Meynet ; MINEURS : fièvre, arthralgies, VS/CRP élevées, PR allongé",
+      "Diagnostic : 2 majeurs OU 1 majeur + 2 mineurs + preuve d'infection streptococcique (ASLO)"
+     ],
+     "traps": [
+      "⚠ Compter rigoureusement (ex. polyarthrite = 1 majeur ; PR allongé = 1 mineur)",
+      "⚠ Nodules de Meynet = sous-cutanés indolores, mobiles, surfaces d'extension (critère MAJEUR)"
+     ],
+     "vu": "Vu : Mai2024 Q1-2, Juin2024 Q1, Juin2025 Q1-2, Déc2024 Q1, Ratt2025 Q1"
+    },
+    {
+     "h": "Traitement & prophylaxie",
+     "facts": [
+      "Sans cardite : aspirine ; AVEC cardite sévère : corticothérapie (prednisone), au long cours dans les formes sévères",
+      "Prophylaxie secondaire des rechutes : benzathine-pénicilline (Extencilline) IM toutes les 3 semaines, durée selon l'atteinte (jusqu'à 21 ans / 5 ans / à vie si cardite)"
+     ],
+     "traps": [
+      "⚠ Corticothérapie réservée à la cardite ; l'aspirine suffit dans l'arthrite sans cardite"
+     ],
+     "vu": "Vu : Nov2024 Q1-2, Juin2024 Q2, Ratt2025 Q2, Déc2024 Q2"
+    }
+   ]
+  },
+  {
+   "r": 10,
+   "title": "ANGOR CHRONIQUE STABLE (SCC)",
+   "meta": "— • ~2.00 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Diagnostic",
+     "facts": [
+      "Douleur rétrosternale constrictive, à l'effort, cédant au repos/trinitrine, irradiant mâchoire/membre sup. gauche",
+      "Confirmation par test d'ischémie : écho de stress, scintigraphie myocardique d'effort, ECG d'effort",
+      "Cascade ischémique : métabolique (lactates) → diastolique → systolique → ECG (ST/T) → douleur"
+     ],
+     "traps": [
+      "⚠ Angor de novo (<1 mois) = forme instable, pas stable",
+      "⚠ L'HTA ne fait pas partie de la cascade ischémique"
+     ],
+     "vu": "Vu : Mai2023 Q17-18, Juin2023 Q17, Mai2022 Q20, Mai2021 Q11-12, Mai19 Q10-11"
+    },
+    {
+     "h": "Traitement médical optimal",
+     "facts": [
+      "Association : Aspirine + bêtabloquant + IEC + STATINE (prévention + anti- ischémique)",
+      "Dépistage de l'athérosclérose infraclinique : score calcique coronaire"
+     ],
+     "traps": [
+      "⚠ Pas d'anticoagulant (AVK/AOD) ni de double antiagrégation systématique dans l'angor stable non revascularisé"
+     ],
+     "vu": "Vu : Juin2023 Q18, Mai2022 Q21, Juin2021 Q6-7"
+    }
+   ]
+  },
+  {
+   "r": 11,
+   "title": "MALADIE DU PÉRICARDE (aiguë, constrictive, tamponnade)",
+   "meta": "— • ~2.00 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Péricardite aiguë — diagnostic",
+     "facts": [
+      "Douleur thoracique positionnelle (majorée à l'inspiration et en décubitus, soulagée penché en avant)",
+      "Frottement péricardique : méso-cardiaque, superficiel, systolo-diastolique, en « cuir neuf », variable, PERSISTE en apnée",
+      "ECG (stades de Holzman) : I = sus-décalage ST DIFFUS CONCAVE vers le haut, sans miroir ; II = ondes T plates ; III = T négatives symétriques ; IV = normalisation ; sous-décalage du PQ",
+      "Forme virale du sujet jeune : début brutal, évolution rapide bénigne"
+     ],
+     "traps": [
+      "⚠ Sus-décalage CONCAVE diffus SANS image en miroir (≠ SCA ST+ convexe localisé)",
+      "⚠ L'absence de frottement n'élimine PAS le diagnostic ; biopsie non indispensable"
+     ],
+     "vu": "Vu : Mai2022 Q22-23, Mai2021 Q1-2, Mai2023 Q15-16, Juin2023 Q16, Ratt2025 Q22"
+    },
+    {
+     "h": "Traitement de la péricardite aiguë idiopathique/virale",
+     "facts": [
+      "AINS (aspirine 1 g ×3/j ou AINS) + COLCHICINE en 1ère intention"
+     ],
+     "traps": [
+      "⚠ Pas d'anticoagulant (risque hémorragique péricardique) ; corticoïdes en 2e ligne seulement"
+     ],
+     "vu": "Vu : Juin2025 Q21, Mai2023 Q16, Mai2022 Q24, Mai19 Q2"
+    },
+    {
+     "h": "Tamponnade",
+     "facts": [
+      "Adiastolie AIGUË : assourdissement des bruits, signes d'insuffisance cardiaque droite aiguë, pouls paradoxal, choc",
+      "Traitement en état de choc : drainage / ponction péricardique écho-guidée EN URGENCE"
+     ],
+     "traps": [
+      "⚠ Tamponnade = adiastolie aiguë (pas chronique), ne donne pas d'HTA ni de pouls bondissant",
+      "⚠ En état de choc : drainage immédiat (pas d'AINS/anticoagulants)"
+     ],
+     "vu": "Vu : Juin2023 Q15, Mai2020 Q18, Juin19 Q27, Ratt2025 Q21 (inclassifiable fusionnée)"
+    },
+    {
+     "h": "Péricardite chronique constrictive",
+     "facts": [
+      "Étiologie la plus fréquente (notre contexte) : TUBERCULEUSE",
+      "Tableau d'insuffisance cardiaque DROITE ; confirmation : aspect « dip-plateau » au cathétérisme droit"
+     ],
+     "traps": [
+      "⚠ Ne donne pas d'HTP précapillaire isolée ni de cirrhose directe ; le dip- plateau est la clé"
+     ],
+     "vu": "Vu : Juin2025 Q22, Mai2020 Q19, Mai2021 Q4, Mai19 Q13"
+    }
+   ]
+  },
+  {
+   "r": 12,
+   "title": "ENDOCARDITES INFECTIEUSES",
+   "meta": "— • ~1.73 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Porte d'entrée → germe",
+     "facts": [
+      "Bucco-dentaire → streptocoque NON groupable (viridans, α-hémolytique)",
+      "Cutanée / toxicomanie / cathéter → STAPHYLOCOQUE",
+      "Sur prothèse < 1 an = endocardite PRÉCOCE (souvent staph) ; > 1 an = tardive"
+     ],
+     "traps": [
+      "⚠ Streptocoque α-hémolytique NON groupable (viridans) — pas le β- hémolytique du groupe A (= RAA)"
+     ],
+     "vu": "Vu : Juin2025 Q3, Mai2024 Q3, Mai2023 Q3, Mai19 Q30, Déc2024 Q3"
+    },
+    {
+     "h": "Critères de Duke & signes",
+     "facts": [
+      "2 critères MAJEURS suffisent (hémocultures positives typiques + végétations à l'échocardiographie)",
+      "Signes périphériques : faux panaris d'Osler, taches de Janeway, nodules/taches de Roth, purpura",
+      "Antibiothérapie prolongée : 4–6 semaines"
+     ],
+     "traps": [
+      "⚠ Hémocultures + + végétations = 2 majeurs → diagnostic certain (rien ne manque)",
+      "⚠ Nodules de Roth/Osler ≠ nodules de Meynet (RAA)"
+     ],
+     "vu": "Vu : Mai2023 Q4, Juin19 Q31, Ratt2025 Q3, Juin2024 Q4, Nov2024 Q4"
+    },
+    {
+     "h": "Antibioprophylaxie & antibiothérapie probabiliste",
+     "facts": [
+      "Prophylaxie (cardiopathie à haut risque, soins dentaires) : Amoxicilline 2 g, 1 heure AVANT le geste",
+      "Hémocultures négatives → antibiothérapie probabiliste type Ceftriaxone + pénicilline G (couverture large)"
+     ],
+     "traps": [
+      "⚠ Prophylaxie = 1 dose AVANT le geste (pas après, pas 8 jours)",
+      "⚠ Haut risque = prothèse valvulaire / cardiopathie congénitale cyanogène / ATCD d'endocardite (pas l'âge ni le sexe)"
+     ],
+     "vu": "Vu : Mai2024 Q4, Juin2024 Q3, Juin19 Q30, Nov2024 Q3"
+    }
+   ]
+  },
+  {
+   "r": 13,
+   "title": "PROTHÈSES VALVULAIRES CARDIAQUES",
+   "meta": "— • ~1.73 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Mécanique vs biologique",
+     "facts": [
+      "MÉCANIQUE : anticoagulation par AVK À VIE, indiquée chez le SUJET JEUNE, risque de thrombose, durée illimitée",
+      "BIOLOGIQUE (bioprothèse) : pas d'anticoagulation au long cours, sujet âgé / désir de grossesse, mais DÉGÉNÈRE avec le temps",
+      "Choix selon : âge, désir de grossesse, FA associée, contre-indication aux AVK, observance"
+     ],
+     "traps": [
+      "⚠ Mécanique → AVK à vie (jamais AOD) ; biologique → dégénère (durée limitée)",
+      "⚠ Le sexe et la localisation ne dictent pas le choix"
+     ],
+     "vu": "Vu : Juin2025 Q50, Juin2024 Q49, Nov2024 Q49, Mai2023 Q49-50"
+    },
+    {
+     "h": "Greffes valvulaires",
+     "facts": [
+      "Homogreffe = valve biologique HUMAINE (cadavérique) ; pas d'anticoagulation ; utile en cas d'endocardite ; peut dégénérer",
+      "Autogreffe = valve/tissu prélevé chez le patient lui-même (ex. intervention de Ross)"
+     ],
+     "traps": [
+      "⚠ Homogreffe = humaine (pas porcine = hétérogreffe) ; aucune ne « ne dégénère jamais »"
+     ],
+     "vu": "Vu : Mai2024 Q44, Nov2024 Q50, Juin2025 Q47, Mai2023 Q45"
+    }
+   ]
+  },
+  {
+   "r": 14,
+   "title": "ANÉVRISME DE L'AORTE ABDOMINALE",
+   "meta": "— • ~1.67 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Définition & terrain",
+     "facts": [
+      "Dilatation avec perte de parallélisme des bords, > 3 cm ; siège AORTE SOUS- RÉNALE (le + fréquent des anévrismes artériels)",
+      "Origine athéromateuse ; homme âgé, tabagique ; souvent asymptomatique → découverte fortuite",
+      "Dépistage par ÉCHOGRAPHIE abdominale (homme âgé + FdR CV)"
+     ],
+     "traps": [
+      "⚠ Dépistage = échographie (pas TDM systématique)",
+      "⚠ Sous-rénal (pas sus-rénal) ; rarement symptomatique"
+     ],
+     "vu": "Vu : Mai2023 Q41, Mai2022 Q42, Juin2021 Q43, Mai2020 Q43, Juin19 Q45"
+    },
+    {
+     "h": "Indications chirurgicales & complications",
+     "facts": [
+      "Chirurgie si diamètre ≥ 5 cm (homme) / ~4,5 cm (femme), croissance > 10 mm/an, ou symptomatique",
+      "Rupture = urgence chirurgicale vitale ; peut se révéler par ischémie de membre / signes digestifs",
+      "Traitement médical : antiagrégants + contrôle des FdR (n'réduit pas la taille)"
+     ],
+     "traps": [
+      "⚠ Seuil chirurgical = 5 cm (pas 30 mm) ; fissuration ≠ traitement médical seul"
+     ],
+     "vu": "Vu : Mai2023 Q42, Mai2022 Q43, Juin2023 Q42, Déc2024 Q41"
+    }
+   ]
+  },
+  {
+   "r": 15,
+   "title": "AOMI (artériopathie oblitérante des membres inférieurs)",
+   "meta": "— • ~1.60 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Clinique & diagnostic",
+     "facts": [
+      "Localisation athéromateuse fréquente ; tabac = principal FdR modifiable ; diabète → risque élevé d'amputation",
+      "Révélée par claudication intermittente (symptôme le + fréquent) ; abolition des pouls (valeur localisatrice) ; dysfonction érectile si atteinte aorto- iliaque",
+      "Examen de 1ère intention : ÉCHO-DOPPLER artériel ; IPS < 0,9 (l'artériographie n'est pas systématique)"
+     ],
+     "traps": [
+      "⚠ Origine ATHÉROMATEUSE (pas inflammatoire) ; coexistence d'autres localisations FRÉQUENTE",
+      "⚠ Douleur de DÉCUBITUS = ischémie critique (signe de gravité)"
+     ],
+     "vu": "Vu : Juin2025 Q46, Mai2024 Q50, Juin2024 Q44, Nov2024 Q43, Mai2023 Q43"
+    },
+    {
+     "h": "Prise en charge",
+     "facts": [
+      "Contrôle des FdR + arrêt du tabac (ralentit l'évolution) ; antiagrégant plaquettaire ; réadaptation à la marche chez le claudicant",
+      "Revascularisation (chirurgicale ou endovasculaire) selon le stade ; bons résultats à moyen/long terme"
+     ],
+     "traps": [
+      "⚠ L'anticoagulant n'est PAS systématique ; la revascularisation n'est pas TOUJOURS indiquée (claudication = d'abord médical + marche)"
+     ],
+     "vu": "Vu : Juin2024 Q45, Nov2024 Q44, Juin2023 Q46, Mai2022 Q46, Juin2020 Q45"
+    }
+   ]
+  },
+  {
+   "r": 16,
+   "title": "DISSECTION DE L'AORTE",
+   "meta": "— • ~1.60 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Diagnostic",
+     "facts": [
+      "Douleur thoracique brutale, intense, déchirante, migratrice (vers le dos) ; asymétrie tensionnelle/des pouls",
+      "Confirmation aux urgences : ANGIOSCANNER thoraco-abdominal (ou ETO) ; radio = élargissement médiastinal (inconstant)",
+      "Classification de Stanford : A = aorte ASCENDANTE ; B = uniquement descendante (au-delà de la sous-clavière gauche)"
+     ],
+     "traps": [
+      "⚠ Faire ECG + troponines pour éliminer/associer un SCA avant tout",
+      "⚠ Élargissement médiastinal n'est PAS constant"
+     ],
+     "vu": "Vu : Mai2024 Q41-43, Juin2024 Q50, Nov2024 Q45-46, Ratt2025 Q50, Juin2025 Q49"
+    },
+    {
+     "h": "Traitement selon le type",
+     "facts": [
+      "Type A : URGENCE CHIRURGICALE (remplacement prothétique de l'aorte ascendante + fermeture de la porte d'entrée) ; complications : IA aiguë, IDM, tamponnade, rupture",
+      "Type B non compliqué : traitement médical (antalgique + contrôle strict de la PA/FC)",
+      "Mortalité spontanée du type A très élevée (≈1-2 %/heure les premières 24-48 h)"
+     ],
+     "traps": [
+      "⚠ Type A = chirurgie (pas endovasculaire seul, pas traitement médical seul)",
+      "⚠ Antalgique + antihypertenseur ne sont PAS les seules options dans le type A"
+     ],
+     "vu": "Vu : Nov2024 Q47, Mai2021 Q44, Juin2021 Q50, Mai2020 Q46, Mai19 Q43"
+    }
+   ]
+  },
+  {
+   "r": 17,
+   "title": "INSUFFISANCE MITRALE",
+   "meta": "— • ~1.47 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Souffle & retentissement",
+     "facts": [
+      "Souffle SYSTOLIQUE à la pointe, doux en « jet de vapeur », irradiant vers l'aisselle, mieux entendu en décubitus latéral GAUCHE",
+      "Retentissement d'AMONT : dilatation de l'OG → HTAP ; d'AVAL : dilatation du VG (surcharge volumétrique)"
+     ],
+     "traps": [
+      "⚠ Systolique (pas diastolique) ; « amont » = OG/HTAP, « aval » = VG — bien orienter"
+     ],
+     "vu": "Vu : Mai2024 Q7, Juin2024 Q7, Mai2022 Q5, Juin2023 Q7, Juin2025 Q5"
+    },
+    {
+     "h": "IM aiguë",
+     "facts": [
+      "Étiologies : IDM avec rupture de pilier, rupture de cordage, endocardite",
+      "Tableau : OAP brutal ; ECG souvent NORMAL (pas le temps de dilater les cavités)"
+     ],
+     "traps": [
+      "⚠ IM aiguë → OAP + ECG normal (l'absence d'HVG/HAG n'élimine pas)",
+      "⚠ Le RAA donne l'IM chronique, pas l'IM aiguë par rupture"
+     ],
+     "vu": "Vu : Mai2023 Q6, Mai2022 Q6, Juin2021 Q23, Mai2021 Q24, Mai19 Q34"
+    }
+   ]
+  },
+  {
+   "r": 18,
+   "title": "VARICES DES MEMBRES INFÉRIEURS",
+   "meta": "— • ~1.20 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Définition & clinique",
+     "facts": [
+      "Dilatation permanente des veines SUPERFICIELLES (altération pariétale + incontinence valvulaire)",
+      "FdR : station debout prolongée, sédentarité, grossesse, hérédité ; symptômes peu spécifiques (lourdeurs)",
+      "Examen de 1ère intention : ÉCHO-DOPPLER veineux des 2 MI"
+     ],
+     "traps": [
+      "⚠ Signe fonctionnel = lourdeur (PAS la claudication intermittente = AOMI) ; pas d'abolition des pouls",
+      "⚠ FdR ≠ ceux de l'AOMI (le faux récurrent)"
+     ],
+     "vu": "Vu : Juin2025 Q41-42, Mai2024 Q49, Juin2024 Q41, Mai2022 Q44, Mai2020 Q48"
+    },
+    {
+     "h": "Complications & anatomie veineuse",
+     "facts": [
+      "Complications : thrombose veineuse superficielle, rupture, ulcère de jambe, dermite ocre (pigmentation = chronicité)",
+      "Réseau profond draine ~90 % du sang du MI ; superficiel ~10 % ; perforantes traversent le fascia (profond↔superficiel) ; communicantes relient 2 veines superficielles"
+     ],
+     "traps": [
+      "⚠ Le réseau SUPERFICIEL draine 10 % (pas 90 %)",
+      "⚠ Perforante = profond↔superficiel ; communicante = superficiel↔superficiel"
+     ],
+     "vu": "Vu : Nov2024 Q42, Mai2021 Q45, Mai2020 Q49, Juin19 Q49, Mai19 Q45"
+    }
+   ]
+  },
+  {
+   "r": 19,
+   "title": "SCA ST− (sans sus-décalage)",
+   "meta": "— • ~1.13 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Définition & évaluation",
+     "facts": [
+      "Urgence ; thrombose coronaire aiguë SUB-occlusive (non transmurale)",
+      "Évaluation indispensable : ECG + troponine hypersensible ; stratification du risque ischémique par le score GRACE",
+      "Peut évoluer vers l'occlusion complète (passage en SCA ST+)"
+     ],
+     "traps": [
+      "⚠ Score GRACE (ischémique) — pas Genève (EP), pas CHA₂DS₂-VASc (FA), pas Wells",
+      "⚠ THROMBOLYSE CONTRE-INDIQUÉE dans le SCA ST− (à la différence du ST+)"
+     ],
+     "vu": "Vu : Mai2024 Q17-18, Juin2024 Q17-18, Nov2024 Q17, Mai2023 Q19, Juin2023 Q19"
+    },
+    {
+     "h": "Traitement",
+     "facts": [
+      "Antithrombotique = pierre angulaire : Aspirine + inhibiteur P2Y12 + anticoagulant (enoxaparine)",
+      "Coronarographie ± angioplastie selon le risque : < 2 h si très haut risque ; ≤ 24 h si haut risque"
+     ],
+     "traps": [
+      "⚠ Très haut risque → coronarographie < 2 heures"
+     ],
+     "vu": "Vu : Juin2024 Q19, Nov2024 Q18, Juin2023 Q20, Juin2025 Q18, Ratt2025 Q18"
+    }
+   ]
+  },
+  {
+   "r": 20,
+   "title": "ISCHÉMIE AIGUË DES MEMBRES INFÉRIEURS",
+   "meta": "— • ~1.13 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Diagnostic (urgence)",
+     "facts": [
+      "Urgence diagnostique ET thérapeutique, pronostic vital et fonctionnel engagés",
+      "Diagnostic CLINIQUE : douleur + impotence + froideur + pâleur + abolition des pouls (± paralysie sensitivomotrice = gravité)",
+      "Cause emboligène fréquente : cardiopathie sous AVK arrêté / FA"
+     ],
+     "traps": [
+      "⚠ Diagnostic clinique — ne pas retarder par l'artériographie",
+      "⚠ Phlyctènes/cyanose marbrée fixe = ischémie dépassée (signe tardif, pas initial)"
+     ],
+     "vu": "Vu : Juin2025 Q44, Juin2021 Q48, Juin2020 Q41-42, Mai19 Q46, Juin19 Q41"
+    },
+    {
+     "h": "Traitement",
+     "facts": [
+      "Héparinothérapie IV SANS DÉLAI",
+      "Revascularisation : embolectomie à la sonde de Fogarty (artère saine, embolie) ; thrombo-aspiration + traitement de la lésion (artère pathologique)",
+      "Surveiller le syndrome de revascularisation (IRA, hyperkaliémie)"
+     ],
+     "traps": [
+      "⚠ Héparine immédiate (pas AVK en urgence) ; amputation = ultime recours"
+     ],
+     "vu": "Vu : Ratt2025 Q41, Mai2021 Q49, Juin2021 Q46, Mai2020 Q47, Juin19 Q44"
+    }
+   ]
+  },
+  {
+   "r": 21,
+   "title": "COARCTATION AORTIQUE",
+   "meta": "— • ~1.13 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Deux formes",
+     "facts": [
+      "Nouveau-né : forme GRAVE, tableau d'insuffisance cardiaque (dyspnée), pronostic plus sévère ; circulation collatérale par les artères intercostales",
+      "Grand enfant : souvent fortuite, HTA aux membres SUPÉRIEURS + diminution/abolition des pouls fémoraux, souffle inter-scapulo-vertébral, circulation collatérale (érosions costales)",
+      "Siège isthmique ; souvent associée à une bicuspidie aortique ; confirmation par échocardiographie ; risque d'endocardite"
+     ],
+     "traps": [
+      "⚠ HTA aux membres SUP (pas hypotension) ; forme du nouveau-né plus grave que celle du grand enfant",
+      "⚠ Bicuspidie aortique (pas mitrale) est l'association classique"
+     ],
+     "vu": "Vu : Mai2024 Q45, Juin2024 Q46-47, Nov2024 Q48, Mai2023 Q46, Mai19 Q44"
+    },
+    {
+     "h": "Traitement chirurgical & complications",
+     "facts": [
+      "Résection-anastomose termino-terminale par thoracotomie postéro-latérale gauche (sans CEC) ou voie endovasculaire",
+      "Complications : recoarctation, hémorragie, ischémie médullaire (paraplégie), chylothorax"
+     ],
+     "traps": [
+      "⚠ Pas de CEC pour la coarctation isolée ; traitement non médical seul"
+     ],
+     "vu": "Vu : Mai2024 Q46, Mai2023 Q47, Mai2020 Q45, Juin2020 Q44, Juin19 Q46"
+    }
+   ]
+  },
+  {
+   "r": 22,
+   "title": "INSUFFISANCE AORTIQUE",
+   "meta": "— • ~1.07 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Souffle & signes périphériques",
+     "facts": [
+      "Souffle DIASTOLIQUE doux, aspiratif, foyer aortique, irradiant le long du bord sternal gauche ; mieux entendu penché en avant, en expiration forcée",
+      "Élargissement de la différentielle (PA diastolique basse, ex. 130/40) ; signes périphériques : Musset, Durozier, pouls bondissant (hyperpulsatilité)"
+     ],
+     "traps": [
+      "⚠ Diastolique (pas systolique) ; PA différentielle ÉLARGIE (≠ pincée du RAo)",
+      "⚠ Position d'auscultation = penché en avant en EXPIRATION"
+     ],
+     "vu": "Vu : Mai2024 Q6, Juin2024 Q6, Nov2024 Q7, Mai2021 Q22, Mai19 Q35"
+    },
+    {
+     "h": "IA aiguë",
+     "facts": [
+      "Étiologies aiguës : dissection aortique, endocardite ; tableau d'OAP",
+      "IA chronique sévère : dilatation du VG (surcharge volumétrique)"
+     ],
+     "traps": [
+      "⚠ IA aiguë → penser DISSECTION / endocardite (urgence)"
+     ],
+     "vu": "Vu : Mai2022 Q9, Juin2020 Q31, Ratt2025 Q8"
+    }
+   ]
+  },
+  {
+   "r": 23,
+   "title": "RÉTRÉCISSEMENT AORTIQUE",
+   "meta": "— • ~1.00 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Souffle & retentissement",
+     "facts": [
+      "Souffle SYSTOLIQUE éjectionnel, rude, râpeux, foyer aortique, irradiant vers les vaisseaux du cou ; abolition de B2 + pincement de la différentielle si serré",
+      "Retentissement d'AMONT = HVG (concentrique) ; d'AVAL = ischémie myocardique (hypoperfusion coronaire malgré coronaires saines)",
+      "Triade symptomatique : angor, syncope d'effort, dyspnée ; serré si surface < 1 cm²"
+     ],
+     "traps": [
+      "⚠ « Aval » = ischémie myocardique ; « amont » = HVG (bien distinguer)",
+      "⚠ L'angor du RAo s'explique par la sténose elle-même (pas obligatoirement une plaque coronaire)"
+     ],
+     "vu": "Vu : Mai2024 Q5, Juin2024 Q5, Nov2024 Q6, Juin2020 Q33, Mai19 Q36"
+    }
+   ]
+  },
+  {
+   "r": 24,
+   "title": "RÉTRÉCISSEMENT MITRAL",
+   "meta": "— • ~0.80 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Auscultation (triade de Duroziez) & retentissement",
+     "facts": [
+      "Triade de Duroziez : éclat de B1 + claquement d'OUVERTURE de la mitrale + roulement DIASTOLIQUE (apexien)",
+      "Retentissement d'amont : dilatation OG → cavités droites + HTAP ; FA fréquente ; risque thrombo-embolique",
+      "ECG/Radio : dilatation OG + cavités DROITES (HTAP). Le VG reste NORMAL (non dilaté)"
+     ],
+     "traps": [
+      "⚠ Le RM ne dilate PAS le ventricule gauche (la « discordance » classique des QE)",
+      "⚠ Roulement DIASTOLIQUE (pas systolique) ; claquement d'OUVERTURE"
+     ],
+     "vu": "Vu : Juin2025 Q6, Juin2023 Q5-6, Mai2022 Q7, Mai2021 Q21, Juin2020 Q32, Mai19 Q32"
+    }
+   ]
+  },
+  {
+   "r": 25,
+   "title": "HTAP / HYPERTENSION PULMONAIRE",
+   "meta": "— • ~0.73 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Définitions hémodynamiques",
+     "facts": [
+      "HTP = PAPm ≥ 20-25 mmHg (cathétérisme droit)",
+      "PRÉ-capillaire (HTAP groupe 1) : PAPO ≤ 15 mmHg + résistances pulmonaires > 3 UW",
+      "POST-capillaire (groupe 2, cardiopathies gauches) : PAPO > 15 mmHg"
+     ],
+     "traps": [
+      "⚠ Pré-capillaire = PAPO basse + RVP élevées ; post-capillaire = PAPO élevée"
+     ],
+     "vu": "Vu : Mai2020 Q11, Juin2020 Q11, Mai2021 Q39, Mai2023 Q40"
+    },
+    {
+     "h": "Classification & traitement",
+     "facts": [
+      "Groupe 1 (HTAP) ; 2 (cardiopathies gauches) ; 3 (maladies respiratoires/hypoxie) ; 4 (post-embolique) ; 5 (multifactoriel)",
+      "Traitement spécifique de l'HTAP (groupe 1) : antagonistes des récepteurs de l'endothéline, inhibiteurs PDE5 (sildénafil), analogues de la prostacycline"
+     ],
+     "traps": [
+      "⚠ Les IEC ne sont PAS le traitement spécifique de l'HTAP groupe 1"
+     ],
+     "vu": "Vu : Mai2020 Q9, Juin2020 Q9/Q12, Juin2023 Q40, Mai2021 Q40, Juin2021 Q40"
+    }
+   ]
+  },
+  {
+   "r": 26,
+   "title": "SYNCOPE",
+   "meta": "— • ~0.53 Q/examen",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Stratification du risque",
+     "facts": [
+      "HAUT risque : syncope à l'effort ou en décubitus, ATCD de coronaropathie/cardiopathie structurelle, ECG anormal, PAS < 90 mmHg",
+      "BAS risque : longue histoire de syncopes avec prodromes vagaux, examen et ECG normaux"
+     ],
+     "traps": [
+      "⚠ Syncope à l'effort ou allongée = TOUJOURS haut risque (cause cardiaque)",
+      "⚠ Prodromes vagaux + ECG normal = bas risque (vasovagale)"
+     ],
+     "vu": "Vu : Juin2025 Q23, Mai2024 Q23, Juin2024 Q23, Nov2024 Q23"
+    }
+   ]
+  }
+ ]
+}

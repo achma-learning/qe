@@ -4800,6 +4800,9 @@
   // high-yield analysis doc (PDF / Word / txt) from qe-analysis/<slug>/. The
   // available docs come from window.QE_ANALYSIS, baked by tools/build-analysis.js.
   function bootHighYield() {
+    const hyParams = new URLSearchParams(location.search);
+    if (hyParams.get('m') && hyParams.get('print')) { bootHYPrint(hyParams.get('m')); return; }
+    if (hyParams.get('m')) { bootHYTrainer(hyParams.get('m'), hyParams.get('d') === 'quiz'); return; }
     buildTopbar({ search: false, active: 'highyield', crumbHtml: `<a href="index.html">Dashboard</a> · <b>Forte rentabilité</b>` });
     const root = document.getElementById('qe-root') || document.body.appendChild(Object.assign(document.createElement('div'), { id: 'qe-root' }));
     const mods = window.QE_MODULES || [];
@@ -4844,9 +4847,16 @@
           </span>
         </div>`;
       }).join('');
+      const hx = (window.QE_HY_INDEX || {})[m.slug];
+      const train = hx ? `<div class="hy-train">
+          <a class="mini hy-go" href="high-yield.html?m=${encodeURIComponent(m.slug)}" title="Les vraies questions (corrections officielles), classées par rang HY, corrigées avec la fiche">▶ Questions officielles <b>${hx.linked}</b></a>
+          <a class="mini" href="high-yield.html?m=${encodeURIComponent(m.slug)}&amp;d=quiz" title="Cartes vrai/faux tirées de la fiche HY">🧠 Quiz fiche <b>${hx.quiz}</b></a>
+          ${hx.qpdf ? `<a class="mini" href="qe-analysis/${encodeURIComponent(m.slug)}/quiz/${encodeURIComponent(hx.qpdf)}" download="${escapeHtml(hx.qpdf)}" title="Tout le module en quiz fiche, corrigé à la fin">⬇ PDF</a>` : ''}
+        </div>` : '';
       return `<div class="hy-card has">
         <div class="hy-title">${escapeHtml(m.name)} <span class="hy-badge">${files.length}</span></div>
         <div class="hy-meta">${meta}</div>
+        ${train}
         <div class="hy-docs">${docs}</div>
         <div class="hy-preview"></div>
       </div>`;
@@ -4931,6 +4941,135 @@
       if (handleGlobalKeys(e)) return;
       if (e.key === '0' || (e.key === 'd' && !e.ctrlKey && !e.metaKey)) { e.preventDefault(); window.location.href = 'index.html'; }
     }, true);
+  }
+
+  // ----- High-yield trainer (high-yield.html?m=<slug>[&d=quiz]) -----
+  // Two decks on the Condensé trainer, from data/<slug>.hy.js (tools/build-hy.js):
+  //  · « Questions officielles » — the module's Condensé items (real questions,
+  //    official keys) ordered by the high-yield PDF's lesson rank; the correction
+  //    shows the fiche block the question tests (exact "📋 Vu" link, else the
+  //    closest block by text). Progress: LS 'hy.<slug>'.
+  //  · « Quiz fiche » (&d=quiz) — one card per fiche block: facts true, traps
+  //    false with their correction. Progress: LS 'hyq.<slug>'.
+  function loadScriptOnce(src, test) {
+    return new Promise((resolve, reject) => {
+      if (test()) { resolve(); return; }
+      const s = document.createElement('script');
+      s.src = src; s.onload = () => test() ? resolve() : reject(new Error('unexpected data'));
+      s.onerror = () => reject(new Error('missing ' + src));
+      document.head.appendChild(s);
+    });
+  }
+  // Printable « Quiz fiche » of a whole module (high-yield.html?m=<slug>&d=quiz&print=1):
+  // the cards lesson by lesson with empty boxes, then the answer key with each
+  // false statement's correction. tools/build-hy-pdf.js prints it to
+  // qe-analysis/<slug>/quiz/<slug>-quiz-fiche.pdf.
+  function bootHYPrint(slug) {
+    document.documentElement.classList.add('hy-print-doc');
+    const root = document.getElementById('qe-root') || document.body.appendChild(Object.assign(document.createElement('div'), { id: 'qe-root' }));
+    const mod = (window.QE_MODULES || []).find(m => m.slug === slug) || { slug, name: slug, sem: '' };
+    loadScriptOnce('data/' + slug + '.hy.js', () => window.QE_HY && window.QE_HY.slug === slug).then(() => {
+      const H = window.QE_HY;
+      let n = 0;
+      const num = new Map();
+      H.quiz.forEach(it => num.set(it.id, ++n));
+      const stem = (it) => it.stem.replace(/\s+—\s+cochez les propositions justes$/, '');
+      const byLesson = new Map();
+      H.quiz.forEach(it => (byLesson.get(it.li) || byLesson.set(it.li, []).get(it.li)).push(it));
+      const lessonHead = (L) => `<h2 class="hp-lesson"><span class="hp-rank">RANG ${L.r}</span> ${escapeHtml(L.title)}${L.meta ? ` <small>${escapeHtml((L.meta.match(/~?[\d.,]+\s*Q\/exam\w*/) || [''])[0])}</small>` : ''}</h2>`;
+      const cards = [...byLesson.entries()].map(([li, its]) => lessonHead(H.lessons[li]) + its.map(it => `
+        <div class="hp-card">
+          <div class="hp-q"><b>${num.get(it.id)}.</b> ${escapeHtml(stem(it))} <span class="hp-hint">— cochez les propositions justes</span></div>
+          ${it.props.map((p, i) => `<div class="hp-opt"><span class="hp-box"></span><b>${cdLetter(i)}</b> ${escapeHtml(p.t)}</div>`).join('')}
+        </div>`).join('')).join('');
+      const key = H.quiz.map(it => {
+        const ok = it.props.map((p, i) => p.ok ? cdLetter(i) : null).filter(Boolean).join(', ') || '—';
+        const fx = it.props.map((p, i) => !p.ok ? `<div class="hp-fx"><b>${cdLetter(i)}</b> ✗ ${escapeHtml(p.t)}${p.fix ? ` <span class="hp-arrow">→ ${escapeHtml(p.fix)}</span>` : ''}${p.g ? ' <i>(reformulé)</i>' : ''}</div>` : '').join('');
+        return `<div class="hp-key"><div><b>${num.get(it.id)}.</b> ${ok}</div>${fx}</div>`;
+      }).join('');
+      const date = new Date().toLocaleDateString('fr-FR');
+      root.innerHTML = `<div class="hy-print">
+        <header class="hp-title">
+          <h1>${escapeHtml(mod.name)} — Quiz fiche HY</h1>
+          <p>${escapeHtml(String(mod.sem || '').toUpperCase())} · ${H.quiz.length} cartes · ${H.lessons.length} leçons classées par fréquence aux examens · source : ${escapeHtml(H.pdf || 'fiche HY')} · ${date}</p>
+          <p class="hp-warn">Cartes construites depuis la fiche high-yield : faits = vrais, pièges = faux. Ce ne sont pas des énoncés officiels de la faculté ; « reformulé » = phrase négative de la fiche retournée automatiquement. Corrigé en fin de document.</p>
+        </header>
+        ${cards}
+        <section class="hp-keys"><h2 class="hp-lesson">Corrigé</h2>${key}</section>
+      </div>`;
+      document.title = `${mod.name} — Quiz fiche HY`;
+      document.documentElement.classList.add('hy-print-ready');
+    }).catch(() => { root.innerHTML = `<p style="padding:20px">Pas de quiz fiche pour ${escapeHtml(mod.name)}.</p>`; });
+  }
+
+  function bootHYTrainer(slug, quiz) {
+    const mod = (window.QE_MODULES || []).find(m => m.slug === slug) || { slug, name: slug, sem: '' };
+    buildTopbar({ search: false, active: 'highyield', crumbHtml: `<a href="index.html">Dashboard</a> · <a href="high-yield.html">Forte rentabilité</a> · <b>${escapeHtml(mod.name)}</b>` });
+    const root = document.getElementById('qe-root') || document.body.appendChild(Object.assign(document.createElement('div'), { id: 'qe-root' }));
+    root.innerHTML = '<div class="cd-landing"><p>Chargement…</p></div>';
+    const fail = () => { root.innerHTML = `<div class="cd-landing"><p>Pas de fiche HY en questions pour <b>${escapeHtml(mod.name)}</b>.</p><p><a href="high-yield.html">← Forte rentabilité</a></p></div>`; };
+    const hyOk = () => window.QE_HY && window.QE_HY.slug === slug;
+    const loads = [loadScriptOnce('data/' + slug + '.hy.js', hyOk)];
+    if (!quiz) loads.push(loadCondensed(slug, ''));
+    Promise.all(loads).then(() => {
+      const H = window.QE_HY;
+      const nLinked = Object.keys(H.link).length;
+      const enc = encodeURIComponent(slug);
+      const top = `<div class="hy-tabs">
+          <a class="hy-tab ${quiz ? '' : 'on'}" href="high-yield.html?m=${enc}" title="Vraies questions, corrections officielles, classées par rang HY">📋 Questions officielles <small>${nLinked}</small></a>
+          <a class="hy-tab ${quiz ? 'on' : ''}" href="high-yield.html?m=${enc}&amp;d=quiz" title="Cartes vrai/faux construites depuis la fiche HY">🧠 Quiz fiche <small>${H.quiz.length}</small></a>
+          ${quiz ? '<div class="hy-note">Cartes tirées de la fiche HY : faits = vrais, pièges = faux. Ce ne sont pas des énoncés officiels — « reformulé » = phrase négative de la fiche retournée automatiquement.</div>' : ''}
+          ${quiz ? `<a class="hy-tab" href="${(window.QE_HY_INDEX || {})[slug] && window.QE_HY_INDEX[slug].qpdf ? `qe-analysis/${enc}/quiz/${encodeURIComponent(window.QE_HY_INDEX[slug].qpdf)}" download="${escapeHtml(window.QE_HY_INDEX[slug].qpdf)}` : `high-yield.html?m=${enc}&amp;d=quiz&amp;print=1" target="_blank" rel="noopener`}" title="Tout le module en quiz fiche (PDF, corrigé à la fin)">⬇ Quiz PDF</a>` : ''}
+          ${H.pdf ? `<a class="hy-tab ghost" href="qe-analysis/${enc}/${encodeURIComponent(H.pdf)}" target="_blank" rel="noopener">📄 PDF</a>` : ''}
+        </div>`;
+      const lessonName = (li) => li >= 0 && H.lessons[li] ? `#${H.lessons[li].r} ${H.lessons[li].title}` : 'Hors fiche HY';
+      const rankHead = (li) => {
+        const L = H.lessons[li];
+        if (!L) return '<div class="hy-rank off">Hors fiche HY</div>';
+        return `<div class="hy-rank"><span class="hy-rank-n">RANG ${L.r}</span> ${escapeHtml(L.title)}${L.meta ? ` <span class="hy-rank-meta">${escapeHtml((L.meta.match(/~?[\d.,]+\s*Q\/exam\w*/) || [''])[0])}</span>` : ''}</div>`;
+      };
+      const ul = (arr, cls) => arr.length ? `<ul class="${cls}">${arr.map(x => `<li>${escapeHtml(x)}</li>`).join('')}</ul>` : '';
+      const blockHtml = (L, B) => `<div class="hy-blk">
+          ${B.h ? `<div class="hy-blk-h">${escapeHtml(B.h)}</div>` : ''}
+          ${ul(B.facts, 'hy-facts')}${ul(B.traps.map(t => t.replace(/^(⚠\s*)+/, '')), 'hy-traps')}
+          ${B.vu ? `<div class="hy-vu">📋 ${escapeHtml(B.vu)}</div>` : ''}
+        </div>`;
+      const ficheHtml = (li, bi, how, notes, ownCard) => {
+        const L = H.lessons[li];
+        if (!L) return '';
+        const HOW = { v: ['📋 fiche liée', 'La fiche cite cette question (📋 Vu)'], s: ['≈ fiche la plus proche', 'Rapprochement automatique par le texte — à vérifier'], l: ['leçon', 'Aucune fiche précise : toute la leçon'] };
+        const h = HOW[how] || null;
+        const B = bi >= 0 ? L.blocks[bi] : null;
+        const others = L.blocks.filter((_, j) => j !== bi);
+        return `<div class="hy-fiche">
+          <div class="hy-fiche-head">📈 Fiche HY · RANG ${L.r} — ${escapeHtml(L.title)}${h ? ` <span class="hy-how ${how}" title="${escapeHtml(h[1])}">${h[0]}</span>` : ''}</div>
+          ${notes && notes.length ? `<div class="hy-notes">${notes.map(n => `⚠ ${escapeHtml(n)}`).join('<br>')}</div>` : ''}
+          ${B && !ownCard ? blockHtml(L, B) : ''}
+          ${B && ownCard && B.vu ? `<div class="hy-vu">📋 ${escapeHtml(B.vu)}</div>` : ''}
+          ${others.length ? `<details class="hy-more"${B ? '' : ' open'}><summary>${B ? 'Le reste de la leçon' : 'Toute la leçon'} (${others.length} fiche${others.length > 1 ? 's' : ''})</summary>${others.map(x => blockHtml(L, x)).join('')}</details>` : ''}
+          ${L.src ? `<div class="hy-src">📖 ${escapeHtml(L.src)}</div>` : ''}
+        </div>`;
+      };
+      const common = {
+        top, noFilter: quiz,
+        sideTitle: `${mod.name} · HY ${quiz ? 'quiz' : 'officielles'}`,
+        groupName: lessonName,
+      };
+      let runner;
+      if (quiz) {
+        const D = { slug, name: mod.name, codes: H.codes, items: H.quiz };
+        runner = runCondensed(D, root, { ...common, ns: 'hyq', group: (it) => it.li, head: (it) => rankHead(it.li), after: (it) => ficheHtml(it.li, it.bi, null, it.notes, true) });
+      } else {
+        const C = window.QE_CONDENSED;
+        const pos = (it) => { const l = H.link[it.id]; return l ? [l[0], l[1] < 0 ? 999 : l[1]] : [9999, 0]; };
+        const items = C.items.slice().sort((a, b) => { const pa = pos(a), pb = pos(b); return pa[0] - pb[0] || pa[1] - pb[1] || b.n - a.n; });
+        const D = { ...C, items };
+        const li = (it) => (H.link[it.id] || [-1])[0];
+        runner = runCondensed(D, root, { ...common, ns: 'hy', group: li, head: (it) => rankHead(li(it)),
+          after: (it) => { const l = H.link[it.id]; return l ? ficheHtml(l[0], l[1], l[2]) : '<div class="hy-fiche"><div class="hy-fiche-head">📈 Aucune fiche HY ne couvre cette question.</div></div>'; } });
+      }
+      state.viewer = runner;
+    }).catch(fail);
   }
 
   // =====================================================================
@@ -5235,13 +5374,18 @@
       .catch(() => { root.innerHTML = `<div class="cd-landing"><p>Pas de version condensée pour <b>${escapeHtml(mod.name)}</b>.</p><p><a href="condensed.html">← Modules condensés</a></p></div>`; });
   }
 
-  // The trainer itself, used by condensed.html?m=<slug> and by a module page in
-  // Condensé mode. Returns { hwNav } for the Android volume buttons.
-  function runCondensed(D, root) {
+  // The trainer itself, used by condensed.html?m=<slug>, by a module page in
+  // Condensé mode and by the high-yield trainer (high-yield.html?m=<slug>).
+  // opts (all optional): ns (progress namespace, default 'condensed'),
+  // group(it) / groupName(g) (sidebar sections), head(it) (HTML above the
+  // stem), after(it) (HTML under the correction), top (HTML above the card),
+  // sideTitle, noFilter. Returns { hwNav } for the Android volume buttons.
+  function runCondensed(D, root, opts = {}) {
     const slug = D.slug;
     const items = D.items;
     const code = (l) => (D.codes && D.codes[l]) || l;
-    const LSK = 'condensed.' + slug, LSC = 'condensed.cur.' + slug;
+    const NS = opts.ns || 'condensed';
+    const LSK = NS + '.' + slug, LSC = NS + '.cur.' + slug;
     let prog = LS.get(LSK, {}) || {};
     let idx = Math.min(Math.max(0, +LS.get(LSC, 0) || 0), items.length - 1);
     const hash = parseInt((location.hash || '').replace('#', ''), 10);
@@ -5261,7 +5405,7 @@
     const info = (window.QE_LESSONS || {})[slug] || null;
     const itemKeys = items.map(it => [...new Set(it.keys.flatMap(k => lessonKeysFor(info, k, (it.tp || {})[k])))]);
     const known = new Set(itemKeys.flat());
-    const LSF = 'condensed.filter.' + slug;
+    const LSF = NS + '.filter.' + slug;
     let sel = new Set((LS.get(LSF, []) || []).filter(k => known.has(k)));
     let view = null;                         // item indexes inside the filter, or null = all
     const rebuildView = () => {
@@ -5371,8 +5515,13 @@
         // After checking: in how many sessions this proposition was asked, when,
         // and how each session's key answered it when they disagree.
         let meta = '';
+        if (checked && (p.fix || p.g || p.w)) {
+          meta += `<div class="hy-fix">${!p.ok && p.fix ? '→ ' + escapeHtml(p.fix) : ''}` +
+            (p.g ? ' <span class="hy-gen" title="Énoncé faux obtenu en retournant une phrase négative de la fiche (pas un énoncé officiel)">reformulé</span>' : '') +
+            (p.w ? ' <span class="hy-warn" title="Piège signalé par la fiche — l\'énoncé est vrai">⚠ piège</span>' : '') + '</div>';
+        }
         if (checked && p.s) {
-          meta = `<div class="cd-opt-meta"><span class="cd-opt-n">${p.n || p.s.length}×</span> ${sessChips(p.s)}` +
+          meta += `<div class="cd-opt-meta"><span class="cd-opt-n">${p.n || p.s.length}×</span> ${sessChips(p.s)}` +
             (p.yes ? `<span class="cd-conflict" title="Les corrections officielles ne sont pas d'accord">⚠ vrai : ${p.yes.map(l => escapeHtml(code(l))).join(', ')} · faux : ${p.no.map(l => escapeHtml(code(l))).join(', ')}</span>` : '') +
             (p.ok === null ? '<span class="cd-conflict">pas de correction officielle</span>' : '') + '</div>';
         }
@@ -5386,10 +5535,12 @@
     function navHtml() {
       let html = '', cur = -1;
       const o = order();
+      const grpOf = opts.group || ((it) => cdTier(it.n));
+      const grpName = opts.groupName || ((g) => CD_TIERS[g]);
       o.forEach(i => {
         const it = items[i];
-        const t = cdTier(it.n);
-        if (t !== cur) { if (cur !== -1) html += '</div></div>'; cur = t; html += `<div class="exam-group"><div class="exam-name"><span class="name">${CD_TIERS[t]}</span><span class="stats">${o.filter(j => cdTier(items[j].n) === t).length}</span></div><div class="q-list">`; }
+        const t = grpOf(it);
+        if (t !== cur) { if (cur !== -1) html += '</div></div>'; cur = t; html += `<div class="exam-group"><div class="exam-name"><span class="name">${escapeHtml(String(grpName(t)))}</span><span class="stats">${o.filter(j => grpOf(items[j]) === t).length}</span></div><div class="q-list">`; }
         const r = prog[it.id];
         let cls = 'q-chip';
         if (r && r.c) cls += r.v === 'ok' ? ' correct' : r.v === 'partial' ? ' partial' : r.v === 'bad' ? ' wrong' : ' picked';
@@ -5421,7 +5572,7 @@
       if (checked) {
         const v = grade(it);
         const right = it.kind === 'case' ? '' : it.props.map((p, i) => p.ok ? cdLetter(i) : null).filter(Boolean).join(', ');
-        const src = `<small>Posée ×${it.n} : ${it.sessions.map(l => escapeHtml(l)).join(' · ')}<br>Sources : ${it.keys.map(k => escapeHtml(k.replace('#', ' Q')) + (it.inv && it.inv.includes(k) ? ' ↺' : '')).join(', ')}${it.inv ? '<br>↺ posée en « cochez la réponse fausse » : sa clé est inversée ici' : ''}</small>`;
+        const src = !it.keys.length ? (it.sessions && it.sessions.length ? `<small>Fiche vue en : ${it.sessions.map(l => escapeHtml(l)).join(' · ')}</small>` : '') : `<small>Posée ×${it.n} : ${it.sessions.map(l => escapeHtml(l)).join(' · ')}<br>Sources : ${it.keys.map(k => escapeHtml(k.replace('#', ' Q')) + (it.inv && it.inv.includes(k) ? ' ↺' : '')).join(', ')}${it.inv ? '<br>↺ posée en « cochez la réponse fausse » : sa clé est inversée ici' : ''}</small>`;
         feedback = v === 'unknown' ? `<div class="feedback show">Pas de correction officielle pour cet item.${src}</div>`
           : v === 'ok' ? `<div class="feedback show ok">✓ Correct${right ? ` (${right})` : ''}${src}</div>`
           : v === 'partial' ? `<div class="feedback show partial">~ Partiel${right ? ` — bonne(s) réponse(s) : ${right}` : ''}${src}</div>`
@@ -5429,14 +5580,16 @@
       }
       root.innerHTML = `
         <div class="viewer cd-viewer ${sideHidden ? 'no-sidebar' : ''}">
-          ${sideHidden ? '' : `<aside class="sidebar"><h3>${escapeHtml(D.name)} · condensé</h3>${navHtml()}</aside>`}
+          ${sideHidden ? '' : `<aside class="sidebar"><h3>${escapeHtml(opts.sideTitle || D.name + ' · condensé')}</h3>${navHtml()}</aside>`}
           <div class="qpane">
+            ${opts.top || ''}
             <div class="qhead">
               <div class="qmeta">Item <b>${idx + 1}</b> / ${items.length} · ${doneN}${view ? ` / ${view.length}` : ''} faits · ${okN}✓</div>
               ${cours.length ? `<div class="qtopic" title="${escapeHtml(cours.join(' · '))}">${escapeHtml(cours[0])}${cours.length > 1 ? ` <span class="lf-tag more">+${cours.length - 1}</span>` : ''}</div>` : it.cours ? `<div class="qtopic">${escapeHtml(it.cours)}</div>` : ''}
             </div>
             ${filterBarHtml()}
-            <div class="cd-years">${badge(it)}${sessChips(it.sessions)}</div>
+            ${opts.head ? opts.head(it) : ''}
+            ${it.n || (it.sessions || []).length ? `<div class="cd-years">${it.n ? badge(it) : ''}${sessChips(it.sessions || [])}</div>` : ''}
             ${body}
             <div class="controls">
               <div class="ctl-nav">
@@ -5448,13 +5601,15 @@
                 <button id="cd-reset" title="Effacer la réponse (R)">Effacer</button>
                 <button id="cd-side" title="Navigation (H)">${sideHidden ? '☰ Afficher' : '☰ Masquer'}</button>
                 <button id="cd-todo" title="Prochain item pas encore fait (U)">⏭ Non fait</button>
-                ${info || known.size > 1 ? `<button id="cd-filter" class="${view ? 'active' : ''}" title="Filtrer par sous-module ou cours (C)">🏷 ${view ? 'Filtre' : 'Cours'}</button>` : ''}
+                ${!opts.noFilter && (info || known.size > 1) ? `<button id="cd-filter" class="${view ? 'active' : ''}" title="Filtrer par sous-module ou cours (C)">🏷 ${view ? 'Filtre' : 'Cours'}</button>` : ''}
                 ${hasCoursLinks(info) ? '<button id="cd-cours" title="Ouvrir le cours de cet item (Google Drive)">📄 Drive</button>' : ''}
+                ${NS === 'condensed' && (window.QE_HY_INDEX || {})[slug] ? `<a class="btn" id="cd-hy" href="${location.pathname.includes('/modules/') ? '../' : ''}high-yield.html?m=${encodeURIComponent(slug)}" title="Même module, classé par rang HY et corrigé avec la fiche high-yield">📈 HY</a>` : ''}
                 ${focusBtnHtmlCd()}
               </div>
               <div class="progress" title="${doneN}/${scope.length}"><span style="width:${scope.length ? doneN / scope.length * 100 : 0}%"></span></div>
             </div>
             ${feedback}
+            ${checked && opts.after ? opts.after(it) : ''}
             ${checked && hasCoursLinks(info) ? `<button type="button" class="cp-revise" id="cd-cours-fb">📄 Revoir le cours${cours.length ? ' : ' + escapeHtml(cours[0]) + (cours.length > 1 ? ' +' + (cours.length - 1) : '') : ''}</button>` : ''}
           </div>
         </div>`;
@@ -5543,8 +5698,8 @@
       } else if (k === ' ' || k === 'Enter') { e.preventDefault(); check(); }
       else if (k === 'ArrowRight' || k === 'j' || k === 'J') { e.preventDefault(); go(step(1)); }
       else if (k === 'ArrowLeft' || k === 'k' || k === 'K') { e.preventDefault(); go(step(-1)); }
-      else if (k === 'c') { e.preventDefault(); openFilter(); }
-      else if (k === 'C') { e.preventDefault(); if (view) setFilter([]); }
+      else if (k === 'c' && !opts.noFilter) { e.preventDefault(); openFilter(); }
+      else if (k === 'C' && !opts.noFilter) { e.preventDefault(); if (view) setFilter([]); }
       else if ((k === 'ArrowDown' || k === 'ArrowUp') && items[idx].kind === 'case' && !checked) {
         e.preventDefault();
         activeSub = Math.min(Math.max(0, activeSub + (k === 'ArrowDown' ? 1 : -1)), items[idx].qs.length - 1);

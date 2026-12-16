@@ -1,0 +1,1156 @@
+{
+ "slug": "s6-gastro-viscerale",
+ "pdf": "gastro_visceral_qe_by_claude.ai.pdf",
+ "lessons": [
+  {
+   "r": 1,
+   "title": "APPENDICITE AIGUË",
+   "meta": "Chirurgie • ~2.93 Q/examen (44 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Plastron appendiculaire (forme la PLUS interrogée)",
+     "facts": [
+      "Masse de la FID INDOLORE + fébricule, évoluant depuis ≥ 5–15 jours",
+      "Diagnostics à évoquer devant cette masse : plastron appendiculaire ET tumeur cæcale (le couple gagnant)",
+      "TRAITEMENT = antibiothérapie + appendicectomie DIFFÉRÉE (à froid, 6–8 sem). Jamais de chirurgie en urgence"
+     ],
+     "traps": [
+      "⚠ FAUX : « intervention chirurgicale en urgence » — c'est le piège n°1, le plastron est une contre-indication opératoire immédiate",
+      "⚠ FAUX : abstention thérapeutique / coelioscopie diagnostique"
+     ],
+     "vu": "Vu dans 15/15 sessions — ex. Mai/Juin/Sept/Déc 2024, Juin 2023 — plastron répété ≥8×"
+    },
+    {
+     "h": "Formes topographiques atypiques",
+     "facts": [
+      "RÉTRO-CÆCALE → psoïtis (psoïtisme) + douleur lombaire ; signes urinaires possibles",
+      "PELVIENNE → signes rectaux (ténesme) + signes urinaires (pollakiurie)",
+      "MÉSO-CŒLIAQUE → occlusion fébrile (tableau pseudo-occlusif fébrile)"
+     ],
+     "traps": [
+      "⚠ FAUX rétro-cæcale : « défense manifeste de la FID » (elle est justement pauvre/trompeuse)",
+      "⚠ Ne pas confondre pelvienne (signes rectaux/urinaires) et rétro-cæcale (psoïtis)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Diagnostic positif & paraclinique",
+     "facts": [
+      "Tableau jeune femme/homme : douleur FID + fébricule + défense FID → AA + (chez la femme) salpingite, GEU, abcès appendiculaire",
+      "Examens utiles : échographie abdominale, TDM abdominale, NFS, CRP",
+      "AA confirmée → hospitalisation en chirurgie + appendicectomie (chirurgie)"
+     ],
+     "traps": [
+      "⚠ FAUX : coloscopie / lipasémie dans le bilan d'une AA",
+      "⚠ FAUX : traitement ambulatoire par ordonnance ATB + antalgique"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "title": "HÉPATITES VIRALES AIGUËS & CHRONIQUES",
+   "meta": "Médecine • ~2.80 Q/examen (42 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Note taxonomique",
+     "facts": [
+      "Le tag QE « Hépatites » fusionne 3 leçons officielles (hépatites aiguës/chroniques, hépatites virales, hépatites chroniques B et C)."
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Hépatite aiguë — critères de GRAVITÉ (insuffisance hépatocellulaire)",
+     "facts": [
+      "TP / facteur V abaissé (< 50 %) = LE marqueur de gravité",
+      "Encéphalopathie hépatique (astérixis, troubles de conscience)",
+      "Ictère intense + syndrome hémorragique"
+     ],
+     "traps": [
+      "⚠ FAUX : une cytolyse élevée (transaminases très hautes) N'EST PAS un critère de gravité — c'est le TP/V qui compte",
+      "⚠ La gravité = défaillance de synthèse, pas l'intensité de la cytolyse"
+     ],
+     "vu": "Vu dans 14/15 sessions — ex. Juin 2024, Sept 2024, Mai 2021"
+    },
+    {
+     "h": "Chronicité selon le virus",
+     "facts": [
+      "VHA et VHE : JAMAIS de passage à la chronicité (hépatites aiguës pures ; VHE chronique seulement si immunodéprimé)",
+      "Virus de l'hépatite chronique chez l'immunocompétent : VHB, VHC, VHD (delta)",
+      "VHA : transmission FÉCO-ORALE ; incubation courte ; guérison spontanée"
+     ],
+     "traps": [
+      "⚠ FAUX : « le VHA évolue vers la cirrhose » — non, jamais",
+      "⚠ Le VHD ne survient qu'en coïnfection/surinfection avec le VHB"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Sérologie VHB — savoir LIRE le profil",
+     "facts": [
+      "Ag HBs négatif + Ac anti-HBs positif + Ac anti-HBc NÉGATIF = sujet VACCINÉ",
+      "Ag HBs négatif + anti-HBc positif + anti-HBs positif = infection ANCIENNE GUÉRIE",
+      "Ag HBs positif > 6 mois = infection CHRONIQUE ; Ag HBe / ADN VHB = réplication",
+      "Hépatite chronique = persistance > 6 mois (Ag HBs ou ARN VHC) + lésions histologiques"
+     ],
+     "traps": [
+      "⚠ Anti-HBc isolé ≠ vaccination (le vacciné n'a PAS d'anti-HBc)",
+      "⚠ Avant chimiothérapie : dépister le VHB (risque de réactivation)"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "title": "TROUBLES FONCTIONNELS INTESTINAUX (SII)",
+   "meta": "Médecine • ~2.33 Q/examen (35 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Syndrome de l'intestin irritable (SII) — définition",
+     "facts": [
+      "Douleur abdominale chronique liée à la défécation + modification de la fréquence/consistance des selles (critères de Rome IV)",
+      "Diagnostic POSITIF clinique, sans lésion organique ; examen physique normal",
+      "Pas de signes d'alarme (pas d'amaigrissement, pas de rectorragie, pas de fièvre)"
+     ],
+     "traps": [
+      "⚠ FAUX : « le SII s'accompagne de rectorragies / amaigrissement » — ce sont des signes d'alarme qui FONT SORTIR du SII",
+      "⚠ FAUX : « diagnostic d'élimination par coloscopie systématique » — c'est un diagnostic positif clinique"
+     ],
+     "vu": "Vu dans 14/15 sessions — ex. Mai/Juin/Sept/Déc 2024"
+    },
+    {
+     "h": "Physiopathologie (multifactorielle)",
+     "facts": [
+      "Hypersensibilité viscérale + troubles de la motricité intestinale",
+      "Axe cerveau-intestin / dysbiose du microbiote + facteurs psychologiques (stress)",
+      "Micro-inflammation de bas grade"
+     ],
+     "traps": [
+      "⚠ FAUX : « cause unique infectieuse » ou « lésion inflammatoire macroscopique »"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "title": "OCCLUSION INTESTINALE AIGUË (OIA)",
+   "meta": "Chirurgie • ~2.00 Q/examen (30 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Cas clinique emblématique (répété ~10×) — OIA sur BRIDE",
+     "facts": [
+      "Femme, ATCD de césarienne/chirurgie, douleurs + vomissements + arrêt des matières et gaz, orifices herniaires LIBRES → OIA sur BRIDE (adhérences)",
+      "Confirmation = TDM abdominale (scanner) — examen de référence",
+      "Cause la plus fréquente d'OIA du GRÊLE = brides/adhérences"
+     ],
+     "traps": [
+      "⚠ FAUX : « transit œso-gastro-duodénal », « coloscopie », « FOGD » pour confirmer une OIA aiguë",
+      "⚠ Orifices herniaires libres → écarte l'étranglement herniaire"
+     ],
+     "vu": "Vu dans 14/15 sessions — ex. Mai/Juin/Sept/Déc 2024, 2018→2021 — cas bride ~10×"
+    },
+    {
+     "h": "Étiologies par siège & urgence",
+     "facts": [
+      "OIA du GRÊLE → brides/adhérences (1ʳᵉ cause), hernie étranglée",
+      "OIA du CÔLON → cancer colorectal (1ʳᵉ cause), volvulus du sigmoïde",
+      "Urgence (Hassan/Mr R admis la nuit) → RÉANIMATION hydro-électrolytique + sonde naso-gastrique (aspiration) AVANT tout"
+     ],
+     "traps": [
+      "⚠ FAUX : opérer d'emblée sans réanimer ni poser la SNG",
+      "⚠ Complications du retard : déshydratation, nécrose/perforation, péritonite, choc septique"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "title": "MALADIES INFLAMMATOIRES CHRONIQUES DE L'INTESTIN (MICI)",
+   "meta": "Médecine • ~1.93 Q/examen (29 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Crohn vs RCH — différenciation (cœur du sujet)",
+     "facts": [
+      "CROHN : atteinte segmentaire de la bouche à l'anus, transmurale, intervalles de muqueuse saine, granulome épithélioïde, LAP/fistules anales fréquentes",
+      "RCH : atteinte continue rectum→côlon, muqueuse/sous-muqueuse, pas de granulome, pas d'atteinte du grêle",
+      "Diarrhée GLAIRO-SANGLANTE + manifestations extra-digestives (érythème noueux, épisclérite/uvéite, polyarthralgies)"
+     ],
+     "traps": [
+      "⚠ Fistule anale + érythème noueux → oriente vers CROHN (pas RCH)",
+      "⚠ FAUX : « la RCH atteint tout le tube digestif » ; « le Crohn épargne toujours l'anus »"
+     ],
+     "vu": "Vu dans 11/15 sessions — ex. Mai/Juin/Sept/Déc 2024, Mai 2021/2022/2023"
+    },
+    {
+     "h": "Diagnostic & bilan",
+     "facts": [
+      "Diagnostic de confirmation = ILÉO-COLOSCOPIE avec biopsies étagées (histologie)",
+      "Anémie de Crohn : carence martiale (saignement) + carence B12/folates (atteinte iléale) + inflammation chronique",
+      "Diagnostics différentiels d'une diarrhée chronique au Maroc : tuberculose intestinale ++ , MICI, parasitoses"
+     ],
+     "traps": [
+      "⚠ Toujours évoquer la TBC intestinale avant de conclure à un Crohn iléo-cæcal (contexte marocain)"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "title": "SYNDROMES DE MALABSORPTION & MALADIE CŒLIAQUE",
+   "meta": "Médecine • ~1.93 Q/examen (29 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Note taxonomique",
+     "facts": [
+      "Tag QE fusionnant « syndromes de malabsorption » et « maladie cœliaque »."
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Maladie cœliaque — mécanisme & diagnostic",
+     "facts": [
+      "Entéropathie auto-immune au GLUTEN → atrophie villositaire du grêle proximal (duodénum) → malabsorption",
+      "Sérologie : IgA anti-transglutaminase tissulaire (+ dosage IgA totales) ; confirmation = biopsies duodénales",
+      "Associations : dermatite herpétiforme, diabète type 1, thyroïdite, déficit en IgA"
+     ],
+     "traps": [
+      "⚠ Mécanisme = atrophie villositaire (réduction surface d'absorption), pas une « hypersécrétion »",
+      "⚠ Le régime sans gluten À VIE est le seul traitement"
+     ],
+     "vu": "Vu dans 14/15 sessions — ex. Mai/Juin/Sept/Déc 2024, Mai 2023"
+    },
+    {
+     "h": "Complications de la maladie cœliaque",
+     "facts": [
+      "Carences : fer (anémie), folates/B12, calcium/vit D (ostéomalacie), vit K",
+      "Lymphome T du grêle et adénocarcinome du grêle (risque accru)",
+      "Cœliaque réfractaire"
+     ],
+     "traps": [
+      "⚠ Une anémie ferriprive isolée inexpliquée doit faire chercher une cœliaque"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 7,
+   "title": "CIRRHOSE & HYPERTENSION PORTALE",
+   "meta": "Médecine • ~1.93 Q/examen (29 Q au total)",
+   "src": "Score de Child-Pugh (A/B/C) 📎 Banque de QE (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Note taxonomique",
+     "facts": [
+      "Inclut l'hypertension portale (leçon officielle sans tag QE distinct)."
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Score de Child-Pugh — les 5 paramètres (tombe ~6×)",
+     "facts": [
+      "5 items : Bilirubine, Albumine, TP/INR, Ascite, Encéphalopathie (mnémo « ABATE »)",
+      "Classe A/B/C selon le score → valeur PRONOSTIQUE (survie, opérabilité)"
+     ],
+     "traps": [
+      "⚠ FAUX : y inclure les transaminases, la créatinine, ou les plaquettes (ce sont MELD/autres, pas Child-Pugh)",
+      "⚠ Child-Pugh ≠ score de gravité d'une hépatite aiguë"
+     ],
+     "vu": "Vu dans 13/15 sessions — ex. 2018→2024, Juin 2021 — Child-Pugh répété"
+    },
+    {
+     "h": "Étiologies (au Maroc)",
+     "facts": [
+      "Virales B et C (++), alcool, NASH/stéatohépatite métabolique",
+      "Auto-immunes, cholestatiques (CBP), génétiques (hémochromatose, Wilson)"
+     ],
+     "traps": [
+      "⚠ Penser systématiquement aux virus B/C en première intention au Maroc"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Complications",
+     "facts": [
+      "Hémorragie digestive par rupture de varices œsophagiennes (HTP)",
+      "Ascite + infection du liquide d'ascite (ILA)",
+      "Encéphalopathie hépatique, syndrome hépato-rénal",
+      "CARCINOME HÉPATOCELLULAIRE (dépistage écho/6 mois)"
+     ],
+     "traps": [
+      "⚠ Toute cirrhose impose le dépistage du CHC ; le CHC complique surtout la cirrhose"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Diagnostic positif",
+     "facts": [
+      "Clinique : foie dur à bord tranchant, signes d'IHC + d'HTP (splénomégalie, circulation collatérale, ascite)",
+      "Confirmation : élastométrie (FibroScan), biologie, ± PBH",
+      "Foie d'aspect nodulaire/dysmorphique en imagerie"
+     ],
+     "traps": [
+      "⚠ Une échographie normale n'élimine PAS une cirrhose débutante"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 8,
+   "title": "REFLUX GASTRO-ŒSOPHAGIEN (RGO)",
+   "meta": "Médecine • ~1.93 Q/examen (29 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Physiopathologie",
+     "facts": [
+      "Défaillance de la barrière anti-reflux : hypotonie du SIO + relaxations transitoires inappropriées du SIO",
+      "Facteurs : hernie hiatale, hyperpression abdominale (obésité, grossesse), retard de vidange gastrique"
+     ],
+     "traps": [
+      "⚠ Le RGO physiopathologique n'est PAS une simple « hypersécrétion acide » isolée — c'est un trouble de la barrière/motricité"
+     ],
+     "vu": "Vu dans 15/15 sessions — ex. Juin 2025, Mai/Juin/Sept/Déc 2024 — 15/15 sessions"
+    },
+    {
+     "h": "Clinique, complications & CAT",
+     "facts": [
+      "Pyrosis + régurgitations acides, syndrome postural ; manifestations extra- digestives (toux, laryngite)",
+      "FOGD si signes d'alarme ou > 50 ans : recherche d'œsophagite, d'endobrachyœsophage (EBO/Barrett)",
+      "Séquence : RGO chronique → EBO (métaplasie de Barrett) → dysplasie → ADÉNOCARCINOME du bas œsophage"
+     ],
+     "traps": [
+      "⚠ RGO typique du sujet jeune sans alarme : traitement d'épreuve par IPP SANS endoscopie d'emblée",
+      "⚠ L'EBO est une complication, à surveiller (dégénérescence)"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 9,
+   "title": "TRAUMATISMES DE L'ABDOMEN",
+   "meta": "Chirurgie • ~1.87 Q/examen (28 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Traitement non opératoire (TNO) — critères",
+     "facts": [
+      "TNO réservé au patient HÉMODYNAMIQUEMENT STABLE (ou stabilisé), avec TDM disponible et surveillance rapprochée",
+      "Organes pleins (rate, foie) : TNO possible si stabilité ; embolisation artérielle en option"
+     ],
+     "traps": [
+      "⚠ Instabilité hémodynamique persistante = laparotomie en urgence, PAS de TNO ni de TDM",
+      "⚠ Une plaie pénétrante avec éviscération/péritonite → chirurgie"
+     ],
+     "vu": "Vu dans 15/15 sessions — ex. Juin 2025, Mai/Juin/Sept 2024 — 15/15 sessions"
+    },
+    {
+     "h": "Contusion vs plaie & indications opératoires",
+     "facts": [
+      "Contusion (trauma fermé) : foie et rate = organes les plus touchés ; FAST/TDM pour le bilan lésionnel",
+      "Plaie pénétrante : la pénétration péritonéale s'étudie par exploration ; indication chirurgicale si instabilité, péritonite, éviscération, hémorragie active"
+     ],
+     "traps": [
+      "⚠ Une plaie peut être pénétrante sans atteinte viscérale ; l'inverse aussi — la clinique guide"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 10,
+   "title": "MALADIE ULCÉREUSE GASTRO-DUODÉNALE",
+   "meta": "Médecine • ~1.80 Q/examen (27 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Facteurs de risque & étiologies",
+     "facts": [
+      "Helicobacter pylori (cause majeure) + AINS/aspirine (les 2 piliers)",
+      "Tabac, stress, Zollinger-Ellison (gastrinome) pour les formes atypiques"
+     ],
+     "traps": [
+      "⚠ Tout ulcère gastrique → biopsies multiples + contrôle endoscopique de cicatrisation (risque de cancer) ; l'ulcère duodénal ne dégénère pas"
+     ],
+     "vu": "Vu dans 15/15 sessions — ex. Juin 2025, Mai/Déc 2024, Mai 2023"
+    },
+    {
+     "h": "Complications",
+     "facts": [
+      "HÉMORRAGIE digestive (hématémèse/méléna) — la plus fréquente",
+      "Perforation (péritonite), sténose pyloro-bulbaire",
+      "Cancérisation : ulcère GASTRIQUE uniquement"
+     ],
+     "traps": [
+      "⚠ Ulcère duodénal hémorragique : réanimation + FOGD hémostatique (clip/adrénaline) + IPP IV ; chirurgie si échec",
+      "⚠ FAUX : « l'ulcère duodénal peut dégénérer en cancer »"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Douleur ulcéreuse typique",
+     "facts": [
+      "Épigastralgie à type de crampe/faim douloureuse, rythmée par les repas, périodique (poussées)",
+      "Calmée par l'alimentation ou les anti-acides (ulcère duodénal)"
+     ],
+     "traps": [
+      "⚠ Une douleur atypique/permanente avec AEG doit faire chercher un cancer gastrique"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 11,
+   "title": "DYSPEPSIE",
+   "meta": "Médecine • ~1.73 Q/examen (26 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Clinique de la dyspepsie fonctionnelle",
+     "facts": [
+      "Inconfort/douleur épigastrique, satiété précoce, ballonnement post-prandial, sans lésion organique",
+      "Sujet jeune < 50 ans, sans signe d'alarme : test & treat H. pylori ou IPP, PAS d'endoscopie d'emblée"
+     ],
+     "traps": [
+      "⚠ Ne pas confondre dyspepsie (épigastrique) et SII (douleur liée à la défécation, étage sous-ombilical)"
+     ],
+     "vu": "Vu dans 14/15 sessions — ex. Mai/Juin/Sept/Déc 2024, Mai 2023"
+    },
+    {
+     "h": "Signes d'ALARME imposant la FOGD",
+     "facts": [
+      "Âge > 50 ans (nouvelle dyspepsie), amaigrissement, dysphagie, anémie/hémorragie, vomissements persistants, masse, ATCD familial de cancer gastrique"
+     ],
+     "traps": [
+      "⚠ Tout signe d'alarme → endoscopie SANS délai (recherche de cancer)"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 12,
+   "title": "LITHIASE VÉSICULAIRE & COMPLICATIONS",
+   "meta": "Chirurgie • ~1.73 Q/examen (26 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Colique hépatique / cholécystite — tableau type",
+     "facts": [
+      "Femme, obèse, contraception orale (« 4 F »), douleur de l'HYPOCHONDRE DROIT post-prandiale, irradiant à l'épaule droite / inter-scapulaire",
+      "Cholécystite aiguë = douleur HCD + fièvre + Murphy + : écho = paroi épaissie > 4 mm, lithiase"
+     ],
+     "traps": [
+      "⚠ Colique hépatique simple = pas de fièvre, pas d'ictère, examen souple"
+     ],
+     "vu": "Vu dans 13/15 sessions — ex. Mai/Juin/Sept/Déc 2024, 2022/2023"
+    },
+    {
+     "h": "Cholécystectomie cœlioscopique",
+     "facts": [
+      "Voie cœlioscopique = GOLD STANDARD de la lithiase vésiculaire symptomatique",
+      "Avantages : moins de douleur, hospitalisation/convalescence courtes, meilleur résultat esthétique, reprise rapide"
+     ],
+     "traps": [
+      "⚠ CONTRE-INDICATION : suspicion de DÉGÉNÉRESCENCE MALIGNE de la vésicule (cancer) → pas de cœlioscopie",
+      "⚠ « Diminution du coût » n'est PAS un avantage reconnu (piège classique)"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 13,
+   "title": "GASTRITES",
+   "meta": "Médecine • ~1.67 Q/examen (25 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Gastrite auto-immune (Biermer)",
+     "facts": [
+      "Atrophie FUNDIQUE auto-immune, Ac anti-cellules pariétales / anti-facteur intrinsèque",
+      "Carence en B12 → anémie de Biermer (macrocytaire) ; achlorhydrie + hypergastrinémie",
+      "Risque : tumeurs neuroendocrines + adénocarcinome gastrique"
+     ],
+     "traps": [
+      "⚠ Atteinte FUNDIQUE (corps), épargne l'antre — l'inverse de la gastrite à HP",
+      "⚠ Carence B12 et non martiale"
+     ],
+     "vu": "Vu dans 13/15 sessions — ex. Mai/Juin/Sept/Déc 2024 — Biermer répété"
+    },
+    {
+     "h": "Gastrite chronique à H. pylori",
+     "facts": [
+      "Prédomine sur l'ANTRE ; évolue vers atrophie → métaplasie intestinale → dysplasie → adénocarcinome",
+      "Associée à l'ulcère et au lymphome du MALT"
+     ],
+     "traps": [
+      "⚠ Gastrite atrophiante = état précancéreux ; l'éradication d'HP réduit le risque"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 14,
+   "title": "TUMEURS DU FOIE",
+   "meta": "Chirurgie • ~1.60 Q/examen (24 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Carcinome hépatocellulaire (CHC)",
+     "facts": [
+      "Tumeur maligne PRIMITIVE la plus fréquente du foie ; survient sur cirrhose (B/C, alcool)",
+      "Traitements CURATIFS : résection chirurgicale, transplantation hépatique, destruction percutanée (radiofréquence/ablation)",
+      "AFP : marqueur d'orientation ; diagnostic souvent non invasif si nodule typique sur cirrhose"
+     ],
+     "traps": [
+      "⚠ FAUX curatif : chimiothérapie systémique, transfusion — non curatives",
+      "⚠ La tumeur maligne LA PLUS FRÉQUENTE du foie (toutes causes) = MÉTASTASES ; le primitif le plus fréquent = CHC"
+     ],
+     "vu": "Vu dans 10/15 sessions — ex. Ratt/Juin 2025, Mai/Juin/Sept 2024"
+    },
+    {
+     "h": "Tumeurs bénignes & métastases",
+     "facts": [
+      "Adénome hépatique : femme, contraception orale ; risque d'hémorragie et de dégénérescence → surveillance/exérèse",
+      "Kyste biliaire simple : bénin, liquidien, asymptomatique, pas de traitement si non compliqué",
+      "Métastases : surtout d'origine colorectale"
+     ],
+     "traps": [
+      "⚠ Adénome ≠ HNF : l'HNF (hyperplasie nodulaire focale) ne dégénère pas et ne saigne quasi jamais"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 15,
+   "title": "HELICOBACTER PYLORI",
+   "meta": "Médecine • ~1.60 Q/examen (24 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Méthodes diagnostiques",
+     "facts": [
+      "INVASIVES (FOGD) : test rapide à l'uréase, histologie, culture",
+      "NON INVASIVES : test respiratoire à l'urée marquée, Ag dans les selles, sérologie",
+      "Contrôle d'ÉRADICATION : test respiratoire ou Ag selles (à distance, après arrêt IPP/ATB)"
+     ],
+     "traps": [
+      "⚠ La SÉROLOGIE ne sert PAS au contrôle d'éradication (reste positive longtemps)",
+      "⚠ IPP et ATB faussent (négativent) les tests directs → fenêtre d'arrêt avant contrôle"
+     ],
+     "vu": "Vu dans 14/15 sessions — ex. Mai/Juin/Sept/Déc 2024, Mai/Juin 2023"
+    },
+    {
+     "h": "Traitement & pathologies associées",
+     "facts": [
+      "Trithérapie/quadrithérapie : IPP + association d'antibiotiques (selon résistance)",
+      "Associé : ulcère GD, gastrite chronique antrale, adénocarcinome gastrique, lymphome du MALT"
+     ],
+     "traps": [
+      "⚠ Bactérie à transmission oro-orale/féco-orale ; pas de vaccin"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 16,
+   "title": "CANCER DU PANCRÉAS",
+   "meta": "Chirurgie • ~1.53 Q/examen (23 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Facteurs de risque",
+     "facts": [
+      "TABAC (facteur majeur), pancréatite CHRONIQUE, diabète, alcool, obésité, ATCD familiaux"
+     ],
+     "traps": [
+      "⚠ FAUX : « cystadénome SÉREUX » comme FdR (le séreux est bénin) ; « pancréatite aiguë » n'est pas un FdR de cancer",
+      "⚠ C'est la pancréatite CHRONIQUE (pas l'aiguë) qui est à risque"
+     ],
+     "vu": "Vu dans 12/15 sessions — ex. Ratt/Juin 2025, Mai 2024, 2019→2022"
+    },
+    {
+     "h": "Présentation selon le siège",
+     "facts": [
+      "TÊTE : ictère cholestatique nu, progressif + grosse vésicule (loi de Courvoisier-Terrier) + AEG",
+      "CORPS/QUEUE : douleur épigastrique/dorsale transfixiante, AEG, diagnostic tardif (pauci-symptomatique)"
+     ],
+     "traps": [
+      "⚠ L'ictère est typique de la tête ; la queue donne surtout douleur + AEG (révélation tardive)"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 17,
+   "title": "PANCRÉATITES AIGUËS",
+   "meta": "Chirurgie • ~1.47 Q/examen (22 Q au total)",
+   "src": "Score de gravité (Balthazar TDM / SIRS-CRP) 📎 Banque de QE (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Diagnostic positif",
+     "facts": [
+      "Épigastralgie transfixiante + LIPASÉMIE > 3 N (examen de confirmation de référence)",
+      "TDM abdominale à 48–72 h pour la gravité (score de Balthazar/CTSI)"
+     ],
+     "traps": [
+      "⚠ FAUX : confirmer par troponines, ECBU, ponction hépatique, FOGD",
+      "⚠ L'amylasémie est moins spécifique que la lipasémie"
+     ],
+     "vu": "Vu dans 14/15 sessions — ex. Juin 2025, Mai/Juin/Sept/Déc 2024, 2023"
+    },
+    {
+     "h": "Étiologie & mortalité",
+     "facts": [
+      "Au MAROC : 1ʳᵉ cause = LITHIASE BILIAIRE (biliaire > alcoolique)",
+      "Gravité évaluée par SIRS, CRP > 150 à 48 h, Balthazar/CTSI",
+      "1ʳᵉ cause de MORTALITÉ de la PA grave = défaillance multiviscérale / complications infectieuses (nécrose infectée)"
+     ],
+     "traps": [
+      "⚠ Ne pas répondre « alcool » comme 1ʳᵉ cause au Maroc — c'est la lithiase",
+      "⚠ La mortalité précoce = défaillance d'organes ; tardive = sepsis sur nécrose infectée"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 18,
+   "title": "CANCER DE L'ESTOMAC",
+   "meta": "Chirurgie • ~1.47 Q/examen (22 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "États précancéreux (TRÈS interrogé)",
+     "facts": [
+      "Gastrite chronique atrophiante, métaplasie intestinale, polype ADÉNOMATEUX, maladie de Biermer (gastrite atrophique fundique), maladie de Ménétrier, moignon de gastrectomie"
+     ],
+     "traps": [
+      "⚠ FAUX : infection à PAPILLOMAVIRUS (HPV) comme état précancéreux gastrique — c'est H. pylori l'agent en cause",
+      "⚠ Le polype HYPERPLASIQUE n'est pas (ou peu) précancéreux ; c'est l'ADÉNOMATEUX"
+     ],
+     "vu": "Vu dans 13/15 sessions — ex. Ratt/Juin 2025, Mai/Déc 2024, 2023"
+    },
+    {
+     "h": "Bilan d'extension & complications",
+     "facts": [
+      "Bilan TOUJOURS : FOGD + biopsies, écho-endoscopie (T/N), TDM TAP (extension/métastases)",
+      "Complications : hémorragie, sténose, perforation, dénutrition ; métastase de Krukenberg (ovaire), ganglion de Troisier"
+     ],
+     "traps": [
+      "⚠ ADK de type diffus (linite) : pronostic plus sombre, infiltrant"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 19,
+   "title": "KYSTE HYDATIQUE DU FOIE",
+   "meta": "Chirurgie • ~1.33 Q/examen (20 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Kyste hydatique du DÔME hépatique (question quasi identique répétée)",
+     "facts": [
+      "FRÉQUENT au Maroc (zone d'endémie, Echinococcus granulosus)",
+      "Intéresse surtout les SEGMENTS 7 et 8 (dôme)",
+      "Peut se compliquer d'une fistule/rupture biliaire ou thoracique (pleuro- pulmonaire)"
+     ],
+     "traps": [
+      "⚠ FAUX : « très rare au Maroc » ; « toujours unique » ; « se complique TOUJOURS d'une fistule »",
+      "⚠ FAUX : « se prête à la cœlioscopie par excellence » — le KH du dôme est d'abord d'abord chirurgical ouvert (risque de dissémination)"
+     ],
+     "vu": "Vu dans 15/15 sessions — ex. Juin 2025, Mai/Juin/Sept/Déc 2024, Mai 2023 — 15/15 sessions"
+    }
+   ]
+  },
+  {
+   "r": 20,
+   "title": "CANCER DE L'ŒSOPHAGE",
+   "meta": "Chirurgie • ~1.33 Q/examen (20 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Deux types histologiques & facteurs de risque",
+     "facts": [
+      "CARCINOME ÉPIDERMOÏDE (tiers sup/moyen) : alcool + tabac (synergie) ; le plus fréquent au Maroc",
+      "ADÉNOCARCINOME (tiers inf) : RGO chronique → endobrachyœsophage (Barrett) ; obésité",
+      "Signe d'appel : DYSPHAGIE progressive (solides puis liquides) + amaigrissement"
+     ],
+     "traps": [
+      "⚠ Ne pas attribuer l'adénocarcinome à l'alcool/tabac ; il vient du Barrett/RGO",
+      "⚠ Dysphagie + AEG = cancer jusqu'à preuve du contraire → FOGD + biopsies"
+     ],
+     "vu": "Vu dans 15/15 sessions — ex. Ratt/Juin 2025, Mai/Déc 2024, 2023 — 15/15 sessions"
+    }
+   ]
+  },
+  {
+   "r": 21,
+   "title": "PATHOLOGIE HERNIAIRE DE LA PAROI ABDOMINALE",
+   "meta": "Chirurgie • ~1.27 Q/examen (19 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Traitement & facteurs de risque",
+     "facts": [
+      "Seul traitement CURATIF = la CHIRURGIE (cure herniaire, prothèse/plaque)",
+      "FdR : effort/hyperpression (toux chronique, BPCO, constipation, dysurie/prostate), obésité, âge, grossesses, faiblesse pariétale"
+     ],
+     "traps": [
+      "⚠ FAUX curatif : bandage, gaine, antalgiques, activité physique — purement palliatifs/aggravants",
+      "⚠ Hernie ÉTRANGLÉE = urgence chirurgicale (risque de nécrose/occlusion)"
+     ],
+     "vu": "Vu dans 11/15 sessions — ex. Ratt/Juin 2025, Mai/Juin 2024"
+    },
+    {
+     "h": "Éventration vs hernie",
+     "facts": [
+      "Éventration = sur cicatrice opératoire (défect acquis post-op) ; hernie = par un orifice anatomique faible",
+      "Évisceration = lâchage pariétal précoce post-op (urgence)"
+     ],
+     "traps": [
+      "⚠ Ne pas confondre éventration (tardive, sur cicatrice) et évisceration (précoce, lâchage)"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 22,
+   "title": "ISCHÉMIE INTESTINALE AIGUË (INFARCTUS MÉSENTÉRIQUE)",
+   "meta": "Chirurgie • ~1.13 Q/examen (17 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Sémiologie & le piège diagnostique",
+     "facts": [
+      "Phase DÉBUTANTE : douleur abdominale INTENSE contrastant avec un examen abdominal PAUVRE (distorsion clinique)",
+      "Terrain : sujet âgé, ACFA, athérome, état de choc",
+      "Évolution : infarctus → péritonite → choc, acidose lactique, défaillance"
+     ],
+     "traps": [
+      "⚠ Le contraste « douleur intense / abdomen souple » est LE signe précoce — ne pas se rassurer faussement",
+      "⚠ Confirmation = angio-TDM ; retard = nécrose irréversible"
+     ],
+     "vu": "Vu dans 12/15 sessions — ex. Juin 2025, Mai/Juin/Sept 2024"
+    },
+    {
+     "h": "Mécanismes",
+     "facts": [
+      "ARTÉRIEL : embolie (ACFA) ou thrombose de l'artère mésentérique supérieure ; non occlusif (bas débit)",
+      "VEINEUX : thrombose veineuse mésentérique → états d'hypercoagulabilité, HTP, thrombophilie, post-op, sepsis intra-abdominal"
+     ],
+     "traps": [
+      "⚠ Étiologies VEINEUSES = causes de thrombose (hypercoagulabilité), pas emboligènes cardiaques"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 23,
+   "title": "CANCER DU CÔLON",
+   "meta": "Chirurgie • ~1.07 Q/examen (16 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Épidémiologie & facteurs (question répétée à l'identique)",
+     "facts": [
+      "Adénocarcinome ; un des cancers digestifs les plus fréquents ; FRÉQUENT au Maroc",
+      "Hérédité = facteur favorisant (PAF, Lynch/HNPCC) ; séquence ADÉNOME → CANCER (polype négligé)",
+      "Souvent révélé au stade de COMPLICATION : occlusion (côlon gauche), anémie (côlon droit)"
+     ],
+     "traps": [
+      "⚠ FAUX : « l'hérédité n'est pas un facteur » ; « ne peut compliquer un polype » ; « rare au Maroc » ; « traitement basé sur la radiothérapie »",
+      "⚠ Traitement = CHIRURGIE (± chimio) ; la radiothérapie concerne le RECTUM, pas le côlon"
+     ],
+     "vu": "Vu dans 15/15 sessions — ex. Juin 2025, Mai/Juin/Sept/Déc 2024, 2023 — 15/15 sessions"
+    }
+   ]
+  },
+  {
+   "r": 24,
+   "title": "CANCER DU RECTUM",
+   "meta": "Chirurgie • ~0.93 Q/examen (14 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Cas clinique T3 répété (~10×) — stratégie thérapeutique selon la hauteur",
+     "facts": [
+      "Adénocarcinome du rectum, IRM = T3 → RADIO-CHIMIOTHÉRAPIE NÉO-ADJUVANTE puis chirurgie d'exérèse (exérèse totale du mésorectum)",
+      "Tumeur du HAUT/MOYEN rectum (≥ ~10–14 cm) → résection antérieure (conservation sphinctérienne) après RCT",
+      "Tumeur du BAS rectum proche de la marge → amputation abdomino-périnéale (colostomie définitive) si envahissement sphinctérien"
+     ],
+     "traps": [
+      "⚠ Le traitement du T3 n'est PAS « chirurgie première » : la RCT néo-adjuvante précède (sauf T1-2 N0)",
+      "⚠ La hauteur par rapport à la marge anale détermine conservation vs amputation"
+     ],
+     "vu": "Vu dans 14/15 sessions — ex. Ratt/Juin 2025, Mai/Juin/Sept/Déc 2024, 2023 — cas T3 ~10×"
+    }
+   ]
+  },
+  {
+   "r": 25,
+   "title": "PÉRITONITES AIGUËS",
+   "meta": "Chirurgie • ~0.87 Q/examen (13 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Diagnostic & étiologies (jeune femme, défense généralisée)",
+     "facts": [
+      "Tableau : douleurs abdominales + fièvre + DÉFENSE/contracture généralisée → péritonite",
+      "Chez la jeune femme évoquer : appendiculaire, génitale (salpingite/pyosalpinx), perforation d'ulcère",
+      "Examens utiles : TDM/écho, ASP (pneumopéritoine si perforation), NFS-CRP, bilan pré-op"
+     ],
+     "traps": [
+      "⚠ Péritonite = URGENCE chirurgicale (lavage + traitement de la cause) + ATB + réanimation",
+      "⚠ Contracture (« ventre de bois ») = signe majeur"
+     ],
+     "vu": "Vu dans 6/15 sessions — ex. Juin 2023, Mai/Juin 2021, Mai 2022"
+    }
+   ]
+  },
+  {
+   "r": 26,
+   "title": "TUBERCULOSE ABDOMINALE (PÉRITONÉALE & INTESTINALE)",
+   "meta": "Médecine • ~0.80 Q/examen (12 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Tuberculose péritonéale",
+     "facts": [
+      "Ascite EXSUDATIVE riche en PROTÉINES (> 25–30 g/L) à prédominance LYMPHOCYTAIRE ; ADA élevée",
+      "Contexte : fièvre, AEG, amaigrissement ; diagnostic par ponction + biopsie péritonéale (cœlioscopie) → granulome caséeux"
+     ],
+     "traps": [
+      "⚠ Ascite de la TBC = exsudat lymphocytaire (≠ transsudat de la cirrhose)",
+      "⚠ Au Maroc, diagnostic différentiel majeur d'une ascite/diarrhée chronique"
+     ],
+     "vu": "Vu dans 11/15 sessions — ex. Juin 2025, Mai/Juin/Sept/Déc 2024"
+    },
+    {
+     "h": "Tuberculose intestinale (iléo-cæcale)",
+     "facts": [
+      "Localisation iléo-cæcale préférentielle ; ulcérations + sténose → grand mime de la maladie de Crohn",
+      "Diagnostic : biopsies (granulome caséeux), GeneXpert/culture"
+     ],
+     "traps": [
+      "⚠ Éliminer la TBC avant de traiter un « Crohn » par immunosuppresseurs (risque de dissémination)"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 27,
+   "title": "FISTULES ANALES & SUPPURATIONS",
+   "meta": "Médecine • ~0.80 Q/examen (12 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Présentation & complications",
+     "facts": [
+      "Origine cryptoglandulaire le plus souvent ; manifestation : écoulement/suppuration péri-anale, abcès récidivant, douleur",
+      "Complications : abcès, récidive, incontinence (après chirurgie mal conduite), extension complexe ; rechercher une maladie de Crohn"
+     ],
+     "traps": [
+      "⚠ Toute fistule anale complexe/récidivante → chercher un CROHN sous-jacent",
+      "⚠ Traitement = chirurgical (mise à plat / drainage par séton) ; les ATB seuls ne guérissent pas"
+     ],
+     "vu": "Vu dans 9/15 sessions — ex. Ratt 2025, Mai/Juin/Sept/Déc 2024, 2022/2023"
+    }
+   ]
+  },
+  {
+   "r": 28,
+   "title": "INGESTION DE CAUSTIQUES",
+   "meta": "Chirurgie • ~0.73 Q/examen (11 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Gestes à PROSCRIRE (question répétée — souvent A,B,C,D,E TOUS faux)",
+     "facts": [
+      "À PROSCRIRE : vomissements provoqués, lavage gastrique, sonde naso-gastrique à l'aveugle, neutralisation/charbon, décubitus dorsal (risque d'inhalation)"
+     ],
+     "traps": [
+      "⚠ Tous ces gestes aggravent les lésions (re-brûlure, perforation) — réponse type : TOUS sont à proscrire",
+      "⚠ Pas de produit « neutralisant » : réaction exothermique délétère"
+     ],
+     "vu": "Vu dans 8/15 sessions — ex. Juin 2025, Mai 2024, Ratt 2025"
+    },
+    {
+     "h": "Endoscopie & prise en charge",
+     "facts": [
+      "FOGD précoce (12–24 h, avant 48 h) pour classer les lésions (stade de Zargar) et décider",
+      "À jeun strict, bilan, ± chirurgie si nécrose/perforation ; contexte suicidaire → évaluation psychiatrique"
+     ],
+     "traps": [
+      "⚠ FOGD contre-indiquée après 48 h (zone de fragilité maximale → perforation) et si perforation patente"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 29,
+   "title": "DIVERTICULOSE COLIQUE",
+   "meta": "Médecine • ~0.73 Q/examen (11 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Définitions & spectre",
+     "facts": [
+      "Diverticulose = diverticules asymptomatiques (surtout sigmoïde) ; fréquence ↑ avec l'âge, régime pauvre en fibres",
+      "Maladie diverticulaire : diverticulite (sigmoïdite), abcès, perforation, hémorragie, fistule, sténose"
+     ],
+     "traps": [
+      "⚠ Diverticule colique = pseudo-diverticule (hernie de muqueuse/sous- muqueuse), pas une paroi complète",
+      "⚠ Coloscopie contre-indiquée en phase aiguë de diverticulite (risque de perforation) → TDM"
+     ],
+     "vu": "Vu dans 11/15 sessions — ex. Mai/Juin/Sept/Déc 2024, 2020/2021/2023"
+    }
+   ]
+  },
+  {
+   "r": 30,
+   "title": "ABCÈS HÉPATIQUE",
+   "meta": "Chirurgie • ~0.67 Q/examen (10 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Abcès à pyogènes — étiologies/voies",
+     "facts": [
+      "Voies : BILIAIRE (angiocholite — la plus fréquente), PORTALE (sepsis abdominal : appendicite, sigmoïdite), artérielle, contiguïté, post-traumatique",
+      "Terrain : diabète, immunodépression ; tableau : fièvre + douleur HCD + hépatomégalie douloureuse"
+     ],
+     "traps": [
+      "⚠ Distinguer abcès AMIBIEN (sérologie amibienne, unique, lobe droit, contexte de séjour tropical) de l'abcès à PYOGÈNES",
+      "⚠ Traitement : ATB + drainage (percutané écho/TDM-guidé) ; chirurgie si échec"
+     ],
+     "vu": "Vu dans 9/15 sessions — ex. Juin 2025, Mai/Déc 2024, 2021→2023"
+    }
+   ]
+  },
+  {
+   "r": 31,
+   "title": "PARASITOSES DIGESTIVES (AMIBIASE)",
+   "meta": "Médecine • ~0.60 Q/examen (9 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Amibiase intestinale (Entamoeba histolytica)",
+     "facts": [
+      "Dysenterie amibienne : diarrhée GLAIRO-SANGLANTE, syndrome dysentérique (épreintes, ténesme), APYREXIE/fièvre modérée",
+      "Contexte : zone tropicale/d'endémie, péril fécal ; diagnostic : examen parasitologique des selles (formes hématophages)",
+      "Complication : abcès amibien du foie (lobe droit) ; traitement : métronidazole + amœbicide de contact"
+     ],
+     "traps": [
+      "⚠ La dysenterie amibienne est typiquement APYRÉTIQUE ou peu fébrile (≠ dysenterie bacillaire/shigellose très fébrile)"
+     ],
+     "vu": "Vu dans 6/15 sessions — ex. Juin 2025, Mai/Juin/Sept/Déc 2024, Mai 2019"
+    }
+   ]
+  },
+  {
+   "r": 32,
+   "title": "CANCERS BILIAIRES (CHOLANGIOCARCINOME)",
+   "meta": "Chirurgie • ~0.47 Q/examen (7 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Cholangiocarcinome — clinique & traitement",
+     "facts": [
+      "Ictère CHOLESTATIQUE : permanent, progressif, avec urines foncées + selles décolorées + prurit",
+      "Tumeur de KLATSKIN = cholangiocarcinome du HILE (confluent biliaire supérieur)",
+      "Seul traitement CURATIF = RÉSECTION CHIRURGICALE (exérèse) — souvent diagnostic tardif/non résécable"
+     ],
+     "traps": [
+      "⚠ FAUX : « selles foncées » — dans la cholestase les selles sont DÉCOLORÉES (mastic)",
+      "⚠ FdR : cholangite sclérosante, lithiase intra-hépatique, kyste du cholédoque, parasitoses biliaires"
+     ],
+     "vu": "Vu dans 4/15 sessions — ex. Juin 2025, Mai 2024, Juin 2023, Mai 2022"
+    }
+   ]
+  },
+  {
+   "r": 33,
+   "title": "TROUBLES MOTEURS ŒSOPHAGIENS (ACHALASIE)",
+   "meta": "Médecine • ~0.40 Q/examen (6 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Note taxonomique",
+     "facts": [],
+     "traps": [
+      "⚠ Topic présent dans les QE mais ABSENT de la liste officielle S6 fournie pour 2026 — traité comme au programme par prudence (aucune annulation confirmée)."
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Achalasie",
+     "facts": [
+      "Absence de relaxation du SIO + apéristaltisme du corps œsophagien (perte des plexus myentériques)",
+      "Clinique : DYSPHAGIE paradoxale (liquides ET solides), régurgitations, douleur thoracique, amaigrissement",
+      "Diagnostic : MANOMÉTRIE œsophagienne (référence) ; TOGD = aspect en « bec d'oiseau » ; FOGD pour éliminer un cancer (pseudo-achalasie)"
+     ],
+     "traps": [
+      "⚠ Dysphagie aux liquides dès le début (paradoxale) — différent d'une sténose organique (solides d'abord)",
+      "⚠ Toujours FOGD pour éliminer un cancer du cardia (pseudo-achalasie) avant de conclure"
+     ],
+     "vu": "Vu dans 6/15 sessions — ex. Mai/Juin/Sept/Déc 2024, Mai 2022/2023"
+    }
+   ]
+  },
+  {
+   "r": 34,
+   "title": "PANCRÉATITE CHRONIQUE",
+   "meta": "Médecine • ~0.33 Q/examen (5 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Étiologies & évolution",
+     "facts": [
+      "Cause principale : ALCOOL ; autres : obstructive, génétique, auto-immune, métabolique (hypercalcémie)",
+      "Évolution : douleur chronique, insuffisance pancréatique EXOCRINE (stéatorrhée) puis ENDOCRINE (diabète), calcifications",
+      "Risque accru d'adénocarcinome du pancréas"
+     ],
+     "traps": [
+      "⚠ Pancréatite AUTO-IMMUNE : forme particulière (IgG4), répond aux corticoïdes, mime un cancer"
+     ],
+     "vu": "Vu dans 3/15 sessions — ex. Mai 2018/2021, Juin 2021"
+    },
+    {
+     "h": "Pseudo-kyste — complications",
+     "facts": [
+      "Pseudo-kyste : infection, rupture, hémorragie (faux anévrisme/wirsungorragie), compression (estomac, VBP), fistule"
+     ],
+     "traps": [
+      "⚠ Un pseudo-kyste peut comprimer la voie biliaire → ictère, ou se rompre → ascite pancréatique"
+     ],
+     "vu": ""
+    }
+   ]
+  },
+  {
+   "r": 35,
+   "title": "PATHOLOGIES PROCTOLOGIQUES FRÉQUENTES",
+   "meta": "Médecine • ~0.07 Q/examen (1 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Note taxonomique",
+     "facts": [
+      "Inclut maladie hémorroïdaire & fissure anale (leçons officielles peu/pas taguées séparément)."
+     ],
+     "traps": [],
+     "vu": ""
+    },
+    {
+     "h": "Repères proctologiques",
+     "facts": [
+      "Maladie hémorroïdaire : rectorragie rouge vif terminale, prolapsus, douleur si thrombose ; traitement gradué (hygiéno-diététique → instrumental → chirurgie)",
+      "Fissure anale : douleur intense rythmée par la défécation + contracture sphinctérienne ; siège postérieur médian typique"
+     ],
+     "traps": [
+      "⚠ Toute rectorragie après 50 ans → coloscopie (ne pas attribuer d'emblée aux hémorroïdes : risque de méconnaître un cancer)"
+     ],
+     "vu": "Vu dans 1/15 sessions"
+    }
+   ]
+  },
+  {
+   "r": 36,
+   "title": "HÉMOCHROMATOSE",
+   "meta": "Médecine • ~0.07 Q/examen (1 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Hémochromatose génétique (HFE)",
+     "facts": [
+      "Surcharge en FER (gène HFE, C282Y) → coefficient de saturation de la transferrine ↑↑ + ferritine ↑",
+      "Atteintes : cirrhose (+ risque CHC), diabète bronzé, cardiomyopathie, arthropathie, mélanodermie",
+      "Traitement : SAIGNÉES (phlébotomies)"
+     ],
+     "traps": [
+      "⚠ Marqueur de dépistage = coefficient de saturation de la transferrine (plus précoce que la ferritine)"
+     ],
+     "vu": "Vu dans 1/15 sessions"
+    }
+   ]
+  },
+  {
+   "r": 37,
+   "title": "MALADIE DE WILSON",
+   "meta": "Médecine • ~0.07 Q/examen (1 Q au total)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Maladie de Wilson (surcharge en cuivre)",
+     "facts": [
+      "Mutation ATP7B → accumulation de CUIVRE (foie, cerveau, cornée) ; sujet JEUNE",
+      "Bio : céruloplasmine BASSE, cuivre urinaire ÉLEVÉ ; anneau de Kayser-Fleischer (cornée)",
+      "Atteintes : hépatite/cirrhose + signes neuro-psychiatriques ; traitement : chélateurs (D-pénicillamine), zinc"
+     ],
+     "traps": [
+      "⚠ Évoquer Wilson devant toute hépatopathie du sujet jeune + signes neurologiques"
+     ],
+     "vu": "Vu dans 1/15 sessions"
+    }
+   ]
+  },
+  {
+   "r": 38,
+   "title": "QUESTIONS TRANSVERSALES / INCLASSIFIABLES",
+   "meta": "Transversal • ~1.93 Q/examen (29 Q — non rattachées à une leçon unique)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Indications & limites de la cœlioscopie (récurrent)",
+     "facts": [
+      "Indications larges : cholécystite lithiasique/alithiasique, appendicite, hernie, exploration",
+      "CONTRE-INDICATION majeure : suspicion de dégénérescence MALIGNE (ex. vésicule) → risque de dissémination"
+     ],
+     "traps": [
+      "⚠ « Lithiase vésiculaire avec dégénérescence maligne » = la seule NON indiquée en cœlio (piège classique)"
+     ],
+     "vu": ""
+    },
+    {
+     "h": "Démarche devant une urgence abdominale",
+     "facts": [
+      "Épigastralgie aiguë → évoquer PA, ulcère/perforation, gastrite, abcès hépatique (penser large)",
+      "Masse FID indolore chronique → plastron appendiculaire + tumeur cæcale"
+     ],
+     "traps": [
+      "⚠ Ces questions mélangent plusieurs leçons : réviser les diagnostics différentiels par symptôme-clé"
+     ],
+     "vu": "Vu dans 2/15 sessions — ex. Juin 2025, autres"
+    }
+   ]
+  }
+ ]
+}

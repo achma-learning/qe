@@ -1,0 +1,1527 @@
+{
+ "slug": "s7-glandes-endocrines-revetement",
+ "pdf": "Dermato_Endocrino_QE_by_claude.ai.pdf",
+ "lessons": [
+  {
+   "r": 1,
+   "title": "DIABETE",
+   "meta": "Pr. Elmghari • ~8.09 Q/examen — 16% de CHAQUE examen, la lecon n°1",
+   "src": "📖 Ref : SFD 2023–24 · CEEDMM · recomedicales.fr (diabete type 1 / type 2) 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Criteres du diagnostic POSITIF de diabete",
+     "facts": [
+      "Glycemie a jeun (GAJ) veineuse ≥ 1,26 g/l",
+      "Glycemie aleatoire / post-prandiale ≥ 2 g/l (+ signes)",
+      "HbA1c ≥ 6,5 %"
+     ],
+     "traps": [
+      "⚠ GAJ ≥ 0,92 g/l = seuil du diabete GESTATIONNEL, pas du diabete",
+      "⚠ HbA1c ≥ 5,7 % seule = prediabete",
+      "⚠ Cetonurie / glycosurie isolees ≠ critere diagnostique"
+     ],
+     "vu": "Vu : N2019, N2020, N2022, Nov2024, N2025 (≈chaque session)"
+    },
+    {
+     "h": "Etats PREDIABETIQUES — les 3 seuils",
+     "facts": [
+      "Hyperglycemie moderee a jeun (HMJ) : GAJ 1,10–1,25 g/l",
+      "Intolerance au glucose : glycemie 2h post-HGPO 75g entre 1,40 et 1,99 g/l",
+      "HbA1c entre 5,7 et 6,4 %"
+     ],
+     "traps": [
+      "⚠ Cas type : GAJ 1,24 + HbA1c 6,2 % → HMJ (GAJ <1,26 ET HbA1c <6,5)",
+      "⚠ Glycemie post-prandiale 1,69 g/l → intolerance au glucose, pas diabete"
+     ],
+     "vu": "Vu : N2020, N2024, R2024, N2025 (cas de classification repetes)"
+    },
+    {
+     "h": "L'HbA1c (hemoglobine glyquee)",
+     "facts": [
+      "Index valide, reflete la moyenne glycemique des 2–3 derniers mois",
+      "Basee sur la glycation des proteines et de l'hemoglobine",
+      "Exprimee en % ; dosee tous les 3 mois",
+      "−1 point d'HbA1c ≈ −16 % de risque d'infarctus du myocarde"
+     ],
+     "traps": [
+      "⚠ N'est pas exprimee en g/l ni µg/dl",
+      "⚠ Ne se dose pas chaque semaine"
+     ],
+     "vu": "Vu : N2019, N2026"
+    },
+    {
+     "h": "L'effet incretine",
+     "facts": [
+      "Concerne 2 peptides intestinaux : GLP-1 et GIP",
+      "Implique dans la physiopathologie du DT2",
+      "Explique la difference de secretion d'insuline glucose oral vs IV",
+      "Base des nouveaux traitements (analogues GLP-1, gliptines)"
+     ],
+     "traps": [
+      "⚠ N'explique pas les hypoglycemies severes",
+      "⚠ Pas implique dans le DT1 ni le diabete insipide",
+      "⚠ Ce ne sont pas la lipase/amylase"
+     ],
+     "vu": "Vu : R2019, N2019, R2021, N2024, N2026"
+    },
+    {
+     "h": "L'insulinoresistance (DT2)",
+     "facts": [
+      "1er mecanisme physiopathologique du DT2 (precede l'insulinopenie)",
+      "Concerne MUSCLE squelettique, TISSU ADIPEUX et FOIE",
+      "Peut donner un hyperinsulinisme et, au long cours, une apoptose des cellules beta",
+      "Liee a l'obesite androide/viscerale"
+     ],
+     "traps": [
+      "⚠ Ne concerne pas cerveau, medullosurrenale, corticosurrenale, hypophyse",
+      "⚠ Au foie elle AUGMENTE la neoglucogenese (ne l'inhibe pas)",
+      "⚠ Obesite androide, pas gynoide"
+     ],
+     "vu": "Vu : N2019, R2019, Nov2024, N2025, N2026"
+    },
+    {
+     "h": "Diabete de type 1",
+     "facts": [
+      "Atteinte AUTO-IMMUNE des cellules beta du pancreas ENDOCRINE → insulinocarence",
+      "Avant 30 ans, pic a l'adolescence ; traite par INSULINE",
+      "Debut aigu : acidocetose / syndrome cardinal (amaigrissement, appetit conserve)",
+      "Anticorps : anti-GAD, anti-IA2, anti-insuline, anti-ZnT8"
+     ],
+     "traps": [
+      "⚠ Pancreas ENDOCRINE, pas exocrine",
+      "⚠ Pas d'insulinoresistance ni d'obesite",
+      "⚠ Pas d'anti-TPO / anti-DNA / anti-muscle lisse"
+     ],
+     "vu": "Vu : N2019, R2021, Nov2024, N2026"
+    },
+    {
+     "h": "Diabete cortico-induit",
+     "facts": [
+      "≈ 2 % des diabetes ; depend de la dose ET de la duree de corticotherapie",
+      "FdR : surcharge ponderale, ATCD familiaux de diabete",
+      "Depiste par cycle de glycemies capillaires (8h–12h–14h/16h–20h)"
+     ],
+     "traps": [
+      "⚠ HbA1c seule INSUFFISANTE (diabete recent, post-prandial)",
+      "⚠ Pas de depistage par CLU",
+      "⚠ Pas 20 % des diabetes"
+     ],
+     "vu": "Vu : N2019, R2019"
+    },
+    {
+     "h": "Diabete gestationnel",
+     "facts": [
+      "Depiste par HGPO 75 g entre 24e et 28e SA",
+      "FdR : age > 35 ans, ATCD personnel de diabete gestationnel",
+      "Risque foetal : macrosomie + hypoglycemie neonatale",
+      "Risque maternel : DT2 dans le post-partum"
+     ],
+     "traps": [
+      "⚠ Pas de depistage par HbA1c a la 8e SA"
+     ],
+     "vu": "Vu : R2019, N2019"
+    },
+    {
+     "h": "Etiologies de diabete SECONDAIRE / iatrogene",
+     "facts": [
+      "Pancreatiques : pancreatite, cancer/pancreatectomie",
+      "Endocriniennes : acromegalie, Cushing/hypercorticisme, pheochromocytome",
+      "Iatrogenes : corticoides, antiretroviraux, psychotropes, interferon alpha"
+     ],
+     "traps": [
+      "⚠ Maladie d'Addison N'EST PAS une cause (→ hypoglycemie)",
+      "⚠ Insuffisance cardiaque n'est pas une cause",
+      "⚠ Les sulfamides TRAITENT le diabete"
+     ],
+     "vu": "Vu : R2021, N2025, N2026"
+    },
+    {
+     "h": "Hyperglycemie de stress vs diabete revele (cas SCA/IDM)",
+     "facts": [
+      "Glycemie elevee a l'admission d'un evenement aigu chez non-diabetique",
+      "Bilan : GAJ + HbA1c ; reevaluer a distance",
+      "Si normalisation → stress/HMJ/IGT ; si HbA1c ≥ 6,5 % ou persistance → diabete"
+     ],
+     "traps": [
+      "⚠ Une glycemie a 2,84 g/l a l'admission peut etre un DT2 revele OU un stress (les deux)"
+     ],
+     "vu": "Vu : N2019, N2021, N2022, N2024, N2026 (cas repete)"
+    },
+    {
+     "h": "Retinopathie diabetique",
+     "facts": [
+      "Complication microangiopathique LA PLUS frequente",
+      "Lesion CARACTERISTIQUE du stade proliferatif = NEOVAISSEAUX",
+      "Non-proliferante : microanevrysmes, exsudats, nodules cotonneux, oedeme maculaire",
+      "Depistage annuel (FO) ; traitement proliferatif = panphotocoagulation laser"
+     ],
+     "traps": [
+      "⚠ Aggravee par HTA, anticoagulants, grossesse",
+      "⚠ Reponse unique « stade proliferatif » = neovaisseaux"
+     ],
+     "vu": "Vu : N2019, R2021, N2021, Nov2024"
+    },
+    {
+     "h": "Pied diabetique — physiopathologie & types d'ulcere",
+     "facts": [
+      "Pathogenie = neuropathie + arteriopathie + microtraumatismes + infection",
+      "Ulcere NEUROPATHIQUE : INDOLORE, zone d'hyperpression, hyperkeratose peripherique, pouls PRESENTS",
+      "Ulcere ARTERITIQUE : DOULOUREUX, necrose, pouls ABSENTS",
+      "Avant amputation : echo-doppler arteriel, radio (osteite), bilan infectieux, pus"
+     ],
+     "traps": [
+      "⚠ Retinopathie/nephropathie ne font pas partie de la pathogenie du pied",
+      "⚠ Hyperkeratose peripherique n'est pas un critere d'ulcere arteritique"
+     ],
+     "vu": "Vu : N2020, N2024, R2024, Nov2024"
+    },
+    {
+     "h": "Neuropathie diabetique peripherique",
+     "facts": [
+      "Anesthesie thermo-algique ; atteinte motrice → deformations du pied",
+      "Depistage principal = test au monofilament (10 g)"
+     ],
+     "traps": [
+      "⚠ EMG / echo-doppler ne sont pas le depistage de 1re intention"
+     ],
+     "vu": "Vu : N2020"
+    },
+    {
+     "h": "Hypoglycemie (triade de Whipple & signes)",
+     "facts": [
+      "Triade de Whipple : glycemie < 0,60 g/l + signes neuroglycopeniques + correction au resucrage",
+      "Signes NEUROGLYCOPENIQUES : diplopie, convulsions, confusion, troubles du comportement",
+      "Causes chez le diabetique : surdosage insuline/sulfamides/glinides, insuffisance surrenale, effort intense",
+      "Hypoglycemies organiques endocriniennes : insulinome, insuffisance surrenale/corticotrope"
+     ],
+     "traps": [
+      "⚠ Tremblements/sueurs/palpitations = ADRENERGIQUES, pas neuroglycopeniques",
+      "⚠ Pheochromocytome et hyperthyroidie ne donnent pas d'hypoglycemie organique"
+     ],
+     "vu": "Vu : N2022"
+    },
+    {
+     "h": "Suivi & objectifs",
+     "facts": [
+      "HbA1c trimestrielle ; objectif ≤ 7 % (glycemie pre-prandiale 0,80–1,20 g/l)",
+      "Microalbuminurie annuelle (des le dg en DT2, apres 5 ans en DT1)",
+      "Fond d'oeil annuel"
+     ],
+     "traps": [
+      "⚠ Pas d'ECG trimestriel systematique"
+     ],
+     "vu": "Vu : R2021, N2021"
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "title": "ADENOME HYPOPHYSAIRE",
+   "meta": "Pr. Ansari • ~5.91 Q/examen",
+   "src": "📖 Ref : SFE · CEEDMM — adenomes hypophysaires / hyperprolactinemie / acromegalie 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Imagerie & classification de taille",
+     "facts": [
+      "Examen de REFERENCE = IRM hypophysaire",
+      "Microadenome < 10 mm ; Macroadenome ≥ 10 mm",
+      "Adenome le PLUS frequent = prolactinome"
+     ],
+     "traps": [
+      "⚠ Pas radio de selle turcique, scanner cerebral, ni octreoscanner pour classer",
+      "⚠ « Picoadenome » n'existe pas"
+     ],
+     "vu": "Vu : N2020, R2021, N2021, N2022, N2024"
+    },
+    {
+     "h": "Syndrome tumoral selon l'extension",
+     "facts": [
+      "SUPRA-sellaire → compression du chiasma → anomalies du champ visuel ; cephalees (frontotemporales, retro-orbitaires par etirement du diaphragme sellaire)",
+      "LATERO-sellaire → sinus caverneux → diplopie, strabisme, ophtalmoplegie (III, IV, VI)"
+     ],
+     "traps": [
+      "⚠ Diplopie/strabisme = sinus caverneux (laterosellaire), pas suprasellaire",
+      "⚠ La diplopie n'est pas constante dans le macroadenome"
+     ],
+     "vu": "Vu : R2021, N2021, N2022, N2025, N2026"
+    },
+    {
+     "h": "Hyperprolactinemie — diagnostic biologique",
+     "facts": [
+      "UN dosage de prolactinemie de base simple, a n'importe quelle heure",
+      "Macroprolactinome : PRL souvent > 200 ng/ml (ex. 500 ng/ml + macroadenome)",
+      "Hyperprolactinemie de DECONNEXION : macroadenome non secretant comprimant la tige → PRL moderement elevee"
+     ],
+     "traps": [
+      "⚠ Pas de test TRH, ni dosage stimule, ni 3 dosages repetes",
+      "⚠ Gros adenome + PRL peu elevee = deconnexion, pas prolactinome"
+     ],
+     "vu": "Vu : N2020, R2024, Nov2024"
+    },
+    {
+     "h": "Avant de retenir un adenome : eliminer une hyperprolactinemie secondaire",
+     "facts": [
+      "Medicaments (neuroleptiques, antidepresseurs, antiemetiques)",
+      "Insuffisance renale ; hypothyroidie primaire ; grossesse ; stress"
+     ],
+     "traps": [
+      "⚠ Paracetamol, insuffisance cardiaque, insuffisance hepatocellulaire ne donnent pas d'hyperprolactinemie"
+     ],
+     "vu": "Vu : N2024, N2026"
+    },
+    {
+     "h": "Manifestations & gynecomastie",
+     "facts": [
+      "Femme : amenorrhee, galactorrhee, infertilite — Homme : dysfonction erectile, baisse de libido, gynecomastie, atrophie testiculaire",
+      "Gynecomastie = insuffisance gonadotrope → balance oestrogenes/testosterone EN FAVEUR des oestrogenes",
+      "Gynecomastie pathologique : hypogonadisme, homme adulte, galactorrhee associee"
+     ],
+     "traps": [
+      "⚠ Pas un effet DIRECT de la PRL sur le sein, ni un exces de testosterone",
+      "⚠ Physiologique : nouveau-ne, puberte"
+     ],
+     "vu": "Vu : N2020, R2021, N2025"
+    },
+    {
+     "h": "Acromegalie (adenome somatotrope) — clinique & diagnostic",
+     "facts": [
+      "Syndrome dysmorphique facial, doigts boudines, raucite de la voix, protuberance occipitale, cyphoscoliose, hepatomegalie",
+      "Diagnostic = GH NON freinee sous HGPO + IGF-1 elevee",
+      "Enfance + persistance = acrogigantisme",
+      "Comorbidites : diabete, goitre, HTA, SAOS, cardiopathie, dyslipidemie, articulations"
+     ],
+     "traps": [
+      "⚠ Pas le test GHRH, point isole de GH, ni hypoglycemie insulinique",
+      "⚠ Bosse de bison = Cushing, pas acromegalie"
+     ],
+     "vu": "Vu : R2021, N2021, N2024, R2024"
+    },
+    {
+     "h": "Traitement selon le type — LE piege therapeutique",
+     "facts": [
+      "Prolactinome (micro ET macro) : agonistes dopaminergiques en 1re intention (cabergoline, bromocriptine)",
+      "Acromegalie : chirurgie trans-sphenoidale + analogues de la somatostatine",
+      "Chirurgie 1re intention : maladie de Cushing, acromegalie, macroadenome non fonctionnel COMPRESSIF",
+      "Microadenome non secretant non compressif : surveillance"
+     ],
+     "traps": [
+      "⚠ Le prolactinome (meme macro) ne releve PAS de la chirurgie 1re → traitement MEDICAL",
+      "⚠ Pas de somatostatine pour le prolactinome ; pas d'agonistes dopa en 1re pour l'acromegalie"
+     ],
+     "vu": "Vu : N2020, R2021, N2021, N2024, R2024, N2025, N2026"
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "title": "IST — SYPHILIS, VIH, ECOULEMENT & ULCERATION GENITALE",
+   "meta": "Pr. Bouhamidi • ~4.18 Q/examen",
+   "src": "📖 Ref : recomedicales.fr (syphilis, IST) · CMIT · OMS 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Toute ulceration genitale aigue",
+     "facts": [
+      "Est une IST jusqu'a preuve du contraire ET une urgence diagnostique",
+      "Bilan IST systematique (TPHA-VDRL, serologie VIH...)"
+     ],
+     "traps": [
+      "⚠ Pas « toujours syphilitique » ni « benigne »"
+     ],
+     "vu": "Vu : N2026"
+    },
+    {
+     "h": "Chancre syphilitique vs chancre mou",
+     "facts": [
+      "Chancre SYPHILITIQUE (T. pallidum) : UNIQUE, INDOLORE, INDURE, fond propre, incubation ≈ 3 sem (10–90 j)",
+      "Chancre MOU (H. ducreyi) : DOULOUREUX, sale/purulent, mou, multiple, incubation courte (3–5 j)",
+      "Traitement chancre mou : azithromycine 1 g PO ou ceftriaxone 250 mg IM ou ciprofloxacine 500 mg, dose unique"
+     ],
+     "traps": [
+      "⚠ Une ulceration douloureuse purulente = chancre mou, PAS syphilitique",
+      "⚠ Parmi herpes/chancre mou/aphte/syphilis, seule la syphilis est typiquement INDOLORE"
+     ],
+     "vu": "Vu : N2019, N2022, R2024, N2025, N2026"
+    },
+    {
+     "h": "Ulcerations genitales A REPETITION",
+     "facts": [
+      "Herpes genital, aphtose genitale, erytheme pigmente fixe bulleux (toxidermie)"
+     ],
+     "traps": [
+      "⚠ La syphilis (chancre) et le chancre mou ne RECIDIVENT pas a repetition"
+     ],
+     "vu": "Vu : N2020, R2021, Nov2024"
+    },
+    {
+     "h": "Ecoulement uretral",
+     "facts": [
+      "Purulent, abondant, incubation courte (2–5 j) → uretrite GONOCOCCIQUE (N. gonorrhoeae)",
+      "Clair/minime, incubation plus longue (7–15 j) → uretrite a chlamydia / mycoplasme (non gonococcique)",
+      "Traitement gonococcie : ceftriaxone 500 mg IM + doxycycline 200 mg/j x 7 j (co-traiter chlamydia)",
+      "Germes des uretrites : gonocoque, Chlamydia trachomatis, Trichomonas"
+     ],
+     "traps": [
+      "⚠ Treponema pallidum et Candida ne sont pas des germes d'uretrite"
+     ],
+     "vu": "Vu : R2021, R2024, N2024, N2025, N2026"
+    },
+    {
+     "h": "Serologie syphilitique (VDRL / TPHA)",
+     "facts": [
+      "VDRL = non treponemique (Ag cardiolipidique non specifique), le VDRL quantitatif suit l'evolution/traitement",
+      "TPHA = treponemique specifique",
+      "VDRL− TPHA− : elimine la syphilis ; VDRL− TPHA+ : peut se voir en syphilis tertiaire/cicatrice",
+      "VDRL+ TPHA+ asymptomatique = syphilis latente"
+     ],
+     "traps": [
+      "⚠ VDRL+ TPHA− = FAUX POSITIF (pas une syphilis latente) → chez la femme enceinte avec examen normal : rassurer (apres controle)",
+      "⚠ Latente precoce (<1 an) : 1 injection benzathine penicilline 2,4 MU ; tardive : 3 injections hebdomadaires"
+     ],
+     "vu": "Vu : N2021, N2022, N2024, Nov2024"
+    },
+    {
+     "h": "VIH — primo-infection & manifestations cutanees",
+     "facts": [
+      "Primo-infection : 2–3 sem post-exposition, exantheme maculo- papuleux/scarlatiniforme + enantheme + fievre ± signes neurologiques",
+      "Confirmation : charge virale VIH (Western blot encore negatif en fenetre)",
+      "Manifestations cutanees : a TOUS les stades, parfois revelatrices, valeur pronostique",
+      "Dermatoses faisant demander une serologie VIH : molluscum etendu, zona du sujet jeune, chancre, Kaposi"
+     ],
+     "traps": [
+      "⚠ L'exantheme n'est pas constant, n'est pas toujours prurigineux, n'epargne pas les muqueuses",
+      "⚠ Manifestations cutanees PAS toujours tardives ni toujours infectieuses"
+     ],
+     "vu": "Vu : N2020, R2021, N2026"
+    },
+    {
+     "h": "Ulcerations / lesions au stade SIDA",
+     "facts": [
+      "Ulceration perineale/peri-anale chronique : herpes, carcinome epidermoide, ulceration a CMV",
+      "Papules perlees ombiliquees : molluscum contagiosum (etendu)",
+      "Papules angiomateuses : maladie de Kaposi, angiomatose bacillaire, histoplasmose"
+     ],
+     "traps": [
+      "⚠ Une ulceration chronique au stade SIDA n'est pas anodine : penser carcinome epidermoide et CMV"
+     ],
+     "vu": "Vu : N2021, N2022, R2024, N2024, N2025"
+    },
+    {
+     "h": "Condylomes & HPV ano-genitaux",
+     "facts": [
+      "Bilan : serologie VIH + TPHA-VDRL + frottis cervico-vaginal",
+      "Traitement : electrocoagulation, podophyllotoxine, cryotherapie, imiquimod",
+      "Le vaccin HPV est PREVENTIF (ne traite pas les lesions existantes)"
+     ],
+     "traps": [
+      "⚠ Le vaccin 16/18 ne guerit pas les condylomes deja presents"
+     ],
+     "vu": "Vu : N2021"
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "title": "PATHOLOGIE THYROIDIENNE & NODULE",
+   "meta": "Pr. Baizri • ~4.00 Q/examen",
+   "src": "📖 Ref : SFE · CEEDMM · EU-TIRADS (nodule) · recomedicales.fr (hypo/hyperthyroidie) 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Syndrome thyrotoxique & diagnostic de thyrotoxicose",
+     "facts": [
+      "Syndrome thyrotoxique = ensemble des manifestations cliniques d'une HYPERthyroidie, commun a toutes les etiologies",
+      "Diagnostic biologique de 1re intention = couple TSH/LT4 (puis TSH/LT3 si LT4 normale)",
+      "Hyperthyroidie PATENTE : TSH basse + LT4 (ou LT3) elevee",
+      "Hyperthyroidie FRUSTE : TSH basse, LT4 et LT3 normales"
+     ],
+     "traps": [
+      "⚠ Le syndrome thyrotoxique seul ne suffit pas a poser le diagnostic (biologie indispensable)",
+      "⚠ Les Ac anti-TPO ne sont pas le 1er examen (etiologie apres dg positif)"
+     ],
+     "vu": "Vu : R2019, R2021, N2024, R2024, N2025, N2026"
+    },
+    {
+     "h": "Manifestations cardio-vasculaires de l'hyperthyroidie",
+     "facts": [
+      "Tachycardie sinusale permanente, palpitations de repos",
+      "ACFA (arythmie complete par FA)",
+      "Insuffisance cardiaque a DEBIT ELEVE"
+     ],
+     "traps": [
+      "⚠ Pas de bradycardie, pas d'IC a FE basse, pas d'AOMI, pas de souffle diastolique"
+     ],
+     "vu": "Vu : R2019, R2021"
+    },
+    {
+     "h": "Maladie de Basedow & nodule chaud toxique",
+     "facts": [
+      "Basedow plus frequente chez la FEMME ; diagnostic positif = Ac anti-RECEPTEURS de la TSH (TRAK)",
+      "Aspect « Thyroid inferno » (hypervascularisation diffuse) au doppler = Basedow",
+      "Nodule chaud toxique a la scintigraphie I123 = hyperfixation LOCALISEE avec EXTINCTION du reste du parenchyme",
+      "3 etiologies principales d'hyperthyroidie : Basedow, nodule toxique, goitre multinodulaire toxique"
+     ],
+     "traps": [
+      "⚠ Basedow : PAS le diagnostic par anti-TPO/anti-Tg (ce sont surtout Hashimoto)",
+      "⚠ Pas plus frequente chez le sujet age/enfant",
+      "⚠ Cancer thyroidien et thyroidites ne sont pas dans le trio principal"
+     ],
+     "vu": "Vu : N2021, N2024, R2024, Nov2024, N2025, N2026"
+    },
+    {
+     "h": "Hypothyroidie — generalites & clinique",
+     "facts": [
+      "Majoritairement d'origine PERIPHERIQUE ; plus frequente chez la femme",
+      "Clinique (patente) : frilosite, constipation, raucite voix, hypoacousie, macroglossie, ralentissement psychomoteur, prise de poids"
+     ],
+     "traps": [
+      "⚠ N'est pas rare au Maroc",
+      "⚠ Amaigrissement / diarrhee = signes d'HYPER, pas d'hypothyroidie"
+     ],
+     "vu": "Vu : R2019, N2019, R2021, N2020"
+    },
+    {
+     "h": "Etiologies des hypothyroidies PERIPHERIQUES",
+     "facts": [
+      "Thyroidites auto-immunes (Hashimoto = 1re cause auto-immune chez la femme), thyroidite du post-partum",
+      "Thyroidectomie totale, irradiation cervico-thoracique",
+      "Carence iodee, surcharge iodee"
+     ],
+     "traps": [
+      "⚠ Le pan-hypopituitarisme est une cause CENTRALE, pas peripherique",
+      "⚠ Basedow et goitre multinodulaire toxique = hyperthyroidie",
+      "⚠ Pas la « surcharge en zinc »"
+     ],
+     "vu": "Vu : N2020, N2024, R2024, Nov2024, N2025, N2026"
+    },
+    {
+     "h": "Nodule thyroidien",
+     "facts": [
+      "Frequent ; cancereux dans ≈ 5 % des cas (majorite benins)",
+      "Bilan : echographie cervicale systematique + classification EU-TIRADS (imperative) + TSH",
+      "Si TSH basse → scintigraphie ; cytoponction echoguidee : EU-TIRADS 5 >5 mm, EU-TIRADS 4 >10 mm, EU-TIRADS 3 >20 mm"
+     ],
+     "traps": [
+      "⚠ Classification EU-TIRADS, PAS BIRADS (sein) ni Bethesda (= cytologie)",
+      "⚠ Scintigraphie si TSH BASSE (pas si TSH elevee)",
+      "⚠ Pas de chirurgie systematique sur la seule taille, quel que soit le TIRADS"
+     ],
+     "vu": "Vu : N2019, N2020, N2021, Nov2024, N2025, N2026"
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "title": "QUESTIONS TRANSVERSALES — DIAGNOSTIC DIFFERENTIEL DERMATO",
+   "meta": "— (transversal dermato) • ~3.73 Q/examen — questions integratives de",
+   "src": "📖 Ref : CEDEF (College des Enseignants de Dermatologie) · recomedicales.fr 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "raisonnement Lesions VESICULEUSES (le piege du « sauf »)",
+     "facts": [
+      "Vesiculeuses : herpes, varicelle, zona, eczema, gale, dermatophytie (bordure), erytheme polymorphe"
+     ],
+     "traps": [
+      "⚠ Molluscum contagiosum = PAPULE (non vesiculeux)",
+      "⚠ Urticaire = papule oedemateuse (non vesiculeux)"
+     ],
+     "vu": "Vu : N2019, N2020"
+    },
+    {
+     "h": "Plaque erythemato-squameuse / squameuse du CUIR CHEVELU",
+     "facts": [
+      "DD : psoriasis, eczema (dermite seborrheique), teigne",
+      "Prurit du cuir chevelu de l'enfant : pediculose (lentes), folliculite, dermite seborrheique, etat pityriasique"
+     ],
+     "traps": [
+      "⚠ Pelade = alopecie NON squameuse ; urticaire ≠ squameux"
+     ],
+     "vu": "Vu : R2019, N2020, N2021, R2021"
+    },
+    {
+     "h": "Plaques erythemato-squameuses chroniques (coudes/genoux, >10 ans) = PSORIASIS",
+     "facts": [
+      "Diagnostic le plus probable ; evolution par poussees",
+      "CAT chez un hypertendu : conseiller l'arret du tabac + dermocorticoides",
+      "Psoriasis : traitement topique 1re intention = dermocorticoides + analogue de vitamine D (calcipotriol)"
+     ],
+     "traps": [
+      "⚠ Ne pas arreter l'inhibiteur calcique (ne donne pas de psoriasis) ; ce sont les BB et IEC qui aggravent",
+      "⚠ Pas de biopsie systematique (diagnostic clinique) ; pas de corticotherapie orale (risque de rebond)"
+     ],
+     "vu": "Vu : N2020, N2022, N2024, Nov2024, R2024, N2026"
+    },
+    {
+     "h": "Signes unguaux & autres semiologies transversales",
+     "facts": [
+      "Bande pigmentee unguaale s'etendant au repli proximal (signe de Hutchinson) → MELANOME unguaal",
+      "Pachyonychie (hyperkeratose sous-unguaale) : psoriasis, onychomycose",
+      "Atteinte articulaire + dermatose : psoriasis, syndrome de Fiessinger-Leroy- Reiter, gonococcie, erytheme noueux"
+     ],
+     "traps": [
+      "⚠ Hematome unguaal ne s'etend pas au repli et migre distalement",
+      "⚠ Urticaire aigue ne donne pas d'atteinte articulaire"
+     ],
+     "vu": "Vu : N2021, N2024"
+    },
+    {
+     "h": "Urgences dermatologiques & risque de cecite",
+     "facts": [
+      "Erythrodermie (urgence) : dermatite atopique, psoriasis, toxidermie",
+      "Risque de CECITE : syndrome de Lyell, Stevens-Johnson, erytheme polymorphe (majeur), pemphigoide cicatricielle"
+     ],
+     "traps": [
+      "⚠ Impetigo bulleux et « erysipele generalise » ne sont pas des causes d'erythrodermie",
+      "⚠ La gale ne donne pas de cecite"
+     ],
+     "vu": "Vu : N2020, R2021"
+    },
+    {
+     "h": "DD des plis & lesions infantiles classiques",
+     "facts": [
+      "Plis : erythrasma (brunatre, Wood rouge corail) vs candidose (depots blanchatres, pustules satellites) vs dermatophytie vs psoriasis inverse",
+      "Nourrisson + pustules palmoplantaires + fratrie qui se gratte = gale",
+      "Enfant + erosions labio-gingivales aigues + fievre + adenopathie = primo- infection herpetique",
+      "Croutes melicériques peri-orificielles, apyrexie = impetigo"
+     ],
+     "traps": [
+      "⚠ « Depots blanchatres » des plis → candidose (pas erythrasma)"
+     ],
+     "vu": "Vu : R2019, N2021, N2024, Nov2024, N2025, N2026"
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "title": "Sd DE CUSHING & INSUFFISANCE SURRENALIENNE",
+   "meta": "Pr. Ansari • ~3.09 Q/examen (23 + 11 fusionnees)",
+   "src": "📖 Ref : SFE · CEEDMM — hypercorticisme / insuffisance surrenale 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗ CONFIRMER l'hypercorticisme (= perte du rythme circadien & non-freinabilite)",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "Cortisol libre urinaire (CLU) sur 24h + creatininurie associee",
+      "Cortisol de minuit (salivaire ou plasmatique ; catheter prealable si plasmatique)",
+      "Freinage MINUTE a la dexamethasone (1 mg) — non-freinage = positif"
+     ],
+     "traps": [
+      "⚠ Le cortisol de 8h SEUL ne confirme pas (rythme circadien) ; il sert a l'insuffisance surrenale",
+      "⚠ CLU sur 24h (pas 12h) ; pas de natriurese ni de dexamethasone la veille du CLU"
+     ],
+     "vu": "Vu : R2019, N2019, N2020, N2026"
+    },
+    {
+     "h": "LOCALISER apres confirmation = dosage de l'ACTH plasmatique",
+     "facts": [
+      "ACTH elevee/normale-haute → ACTH-DEPENDANT : maladie de Cushing (adenome corticotrope) ou ACTH ectopique",
+      "ACTH basse → ACTH-INDEPENDANT (surrenalien) → TDM surrenalienne",
+      "ACTH-dependant : IRM hypophysaire + TDM thoracique fines coupes + octreoscanner"
+     ],
+     "traps": [
+      "⚠ L'ACTH aide a LOCALISER, il ne confirme pas l'hypercorticisme"
+     ],
+     "vu": "Vu : R2019, N2019, N2020, N2025, N2026"
+    },
+    {
+     "h": "Causes ACTH-dependantes vs ACTH-independantes",
+     "facts": [
+      "ACTH-DEPENDANTES : maladie de Cushing (adenome corticotrope, micro/macro), tumeur neuroendocrine ectopique secretant l'ACTH",
+      "ACTH-INDEPENDANTES : adenome cortisolique, corticosurrenalome, hyperplasie nodulaire des surrenales"
+     ],
+     "traps": [
+      "⚠ Tumeur surrenalienne et ectopie secretant le CORTISOL ne sont pas ACTH- dependantes",
+      "⚠ Adenome cortisolique = surrenalien (independant), pas une maladie de Cushing"
+     ],
+     "vu": "Vu : R2019, N2019, N2024, N2026"
+    },
+    {
+     "h": "Maladie de Cushing & signe distinctif clinique",
+     "facts": [
+      "Maladie de Cushing = ACTH-dependante, adenome corticotrope (micro/macro), signes d'hypercatabolisme",
+      "Traitement 1re intention = exerese chirurgicale par voie TRANS-SPHENOIDALE",
+      "La MELANODERMIE / hyperpigmentation (par exces d'ACTH/MSH) ne s'observe QUE dans l'hypercorticisme ACTH-dependant"
+     ],
+     "traps": [
+      "⚠ La maladie de Cushing ne se diagnostique pas par le cortisol de 8h",
+      "⚠ Absence de melanodermie → oriente vers une origine surrenalienne (independante)"
+     ],
+     "vu": "Vu : R2019, N2019, N2022, N2025, N2026"
+    },
+    {
+     "h": "Clinique de l'hypercorticisme & complications",
+     "facts": [
+      "Obesite facio-tronculaire, membres greles, vergetures pourpres larges, HTA, hirsutisme",
+      "Complications : diabete, maladies cardio-vasculaires, atteinte rhumatologique (osteoporose), respiratoire (SAOS), infections"
+     ],
+     "traps": [
+      "⚠ Pas de tremblements, ni myxoedeme, ni fievre chronique",
+      "⚠ La pancreatite ne fait pas partie des complications du Cushing"
+     ],
+     "vu": "Vu : N2020, N2025, N2026"
+    },
+    {
+     "h": "Cushing EXOGENE (iatrogene)",
+     "facts": [
+      "Cause la plus frequente d'hypercorticisme ; tableau biologique OPPOSE a l'endogene (ACTH et cortisol BAS, axe freine)",
+      "Peut se decompenser en insuffisance surrenale aigue a l'arret brutal"
+     ],
+     "traps": [
+      "⚠ Tableau hormonal oppose : ce n'est pas une hypersecretion mais une freination de l'axe"
+     ],
+     "vu": "Vu : N2025"
+    },
+    {
+     "h": "Insuffisance surrenalienne — confirmation & tests",
+     "facts": [
+      "Insuffisance PERIPHERIQUE (Addison) : ACTH ELEVE + cortisolemie de 8h BASSE",
+      "Si cortisol de 8h non franchement bas → test au Synacthene / hypoglycemie insulinique"
+     ],
+     "traps": [
+      "⚠ Le test de FREINAGE est pour le Cushing, pas pour l'insuffisance surrenale"
+     ],
+     "vu": "Vu : R2019, N2019, N2020"
+    },
+    {
+     "h": "Etiologies de l'insuffisance surrenale",
+     "facts": [
+      "Peripheriques (Addison) : auto-immune (1re cause, ex. avec DT1), tuberculose surrenalienne, hemorragie bilaterale, infiltration/metastases",
+      "Centrales (deficit corticotrope) : micro/macroadenome, radiotherapie hypophysaire, necrose hemorragique (Sheehan), traumatisme cranien grave"
+     ],
+     "traps": [
+      "⚠ L'adenome cortisolique cause un Cushing, pas une insuffisance"
+     ],
+     "vu": "Vu : R2019, N2019, N2020"
+    },
+    {
+     "h": "Clinique & substitution selon le niveau",
+     "facts": [
+      "ADDISON (peripherique) : melanodermie, appetence pour le sel, hyponatremie + HYPERkaliemie ; substitution = hydrocortisone + FLUDROCORTISONE, regime NORMOSALE",
+      "Deficit CORTICOTROPE (central) : pas de melanodermie, pas de deficit mineralocorticoide ; substitution = hydrocortisone SEULE",
+      "Hydrocortisone orale quotidienne ; education (doublement des doses en cas de stress, ne jamais arreter)"
+     ],
+     "traps": [
+      "⚠ Addison : PAS de regime sans sel, PAS de potassium per os (deja hyperkaliemique), pas d'injection hebdomadaire",
+      "⚠ Deficit corticotrope : pas besoin de fludrocortisone (aldosterone preservee)"
+     ],
+     "vu": "Vu : R2019, N2019, N2020"
+    }
+   ]
+  },
+  {
+   "r": 7,
+   "title": "DERMATOSES BULLEUSES",
+   "meta": "Pr. Aboudourib • ~2.73 Q/examen",
+   "src": "📖 Ref : CEDEF — dermatoses bulleuses auto-immunes (pemphigus, pemphigoide, DH) 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "PEMPHIGUS (vulgaire/profond)",
+     "facts": [
+      "Dermatose bulleuse auto-immune INTRA-epidermique ; bulles FLASQUES sur peau normale",
+      "Atteinte MUQUEUSE frequente (erosions buccales/genitales, souvent revelatrices)",
+      "Signe de Nikolsky POSITIF ; cellules ACANTHOLYTIQUES (cytodiagnostic de Tzanck)",
+      "Auto-Ac anti-desmogleine (1/3) ; depots d'IgG a la surface des keratinocytes (IFD)"
+     ],
+     "traps": [
+      "⚠ Le pemphigus est INTRA-epidermique (pas sous-epidermique)",
+      "⚠ Auto-Ac anti-desmogleine, PAS anti-collagene VII (= EBA)"
+     ],
+     "vu": "Vu : R2019, N2019, N2021, N2026"
+    },
+    {
+     "h": "PEMPHIGOIDE BULLEUSE",
+     "facts": [
+      "Sujet AGE ; bulles TENDUES sur peau erythemateuse ; PRURIT intense ; lesions urticariennes",
+      "RESPECTE habituellement les muqueuses ; signe de Nikolsky NEGATIF",
+      "Bulle SOUS-epidermique ; hypereosinophilie ; depot lineaire d'IgG + C3 sur la membrane basale (IFD)",
+      "Traitement 1re intention : DERMOCORTICOIDES tres forts (clobetasol) ± corticotherapie orale"
+     ],
+     "traps": [
+      "⚠ Pas de cellules acantholytiques (≠ pemphigus) ; pas d'antibiotiques anti- staph ni aciclovir"
+     ],
+     "vu": "Vu : R2021, R2024, Nov2024, N2025, N2026"
+    },
+    {
+     "h": "DERMATITE HERPETIFORME",
+     "facts": [
+      "Adolescent/adulte jeune ; vesicules prurigineuses groupees « en bouquet » sur les faces d'EXTENSION (coudes, genoux, fesses)",
+      "Associee a la maladie coeliaque ; Nikolsky negatif ; depots GRANULEUX d'IgA (papilles dermiques, IFD)",
+      "Traitement : Disulone (dapsone) + regime sans gluten"
+     ],
+     "traps": [
+      "⚠ Atteinte des faces d'extension, sans atteinte muqueuse"
+     ],
+     "vu": "Vu : R2019, R2021, N2022"
+    },
+    {
+     "h": "Epidermolyse bulleuse acquise (EBA)",
+     "facts": [
+      "Bulle sous-epidermique ; auto-Ac anti-COLLAGENE VII ; grains de milium + cicatrices atrophiques ; fragilite mecanique"
+     ],
+     "traps": [
+      "⚠ Devant des bulles laissant des grains de milium sur les zones de friction → penser EBA"
+     ],
+     "vu": "Vu : N2019, N2022"
+    },
+    {
+     "h": "Signe de NIKOLSKY positif",
+     "facts": [
+      "Pemphigus ; syndrome de Lyell (NET) ; epidermolyse staphylococcique (SSSS)"
+     ],
+     "traps": [
+      "⚠ NEGATIF dans pemphigoide bulleuse, dermatite herpetiforme, dermatose a IgA lineaire"
+     ],
+     "vu": "Vu : N2021, N2025, N2026"
+    },
+    {
+     "h": "Confirmation diagnostique d'une dermatose bulleuse",
+     "facts": [
+      "Biopsie d'une bulle recente (histologie) + biopsie de peau PERI-lesionnelle pour IFD + recherche d'Ac circulants (IFI)"
+     ],
+     "traps": [
+      "⚠ Pas les Ac antinucleaires, ni les IgE totales, ni les patch-tests, ni le Tzanck seul"
+     ],
+     "vu": "Vu : N2024, Nov2024, N2026"
+    }
+   ]
+  },
+  {
+   "r": 8,
+   "title": "INFECTIONS CUTANEES VIRALES (HSV / VZV / HPV / MOLLUSCUM)",
+   "meta": "Pr. Hocar • ~2.55 Q/examen",
+   "src": "📖 Ref : CEDEF — herpes, zona/varicelle, verrues, molluscum 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Primo-infection herpetique (gingivostomatite)",
+     "facts": [
+      "Le plus souvent HSV1, chez l'enfant ; asymptomatique dans ≈ 90 %, patente dans 10 % ; incubation ≈ 1 semaine ; souvent benigne",
+      "Prise en charge nourrisson : aciclovir systemique si besoin chez l'enfant + traitement topique chez la mere"
+     ],
+     "traps": [
+      "⚠ Inversion piege : « asymptomatique 10 % / patente 90 % » est FAUX",
+      "⚠ Pas due a HSV2, incubation ≠ 2 mois"
+     ],
+     "vu": "Vu : N2019, N2020, N2024, Nov2024, N2025"
+    },
+    {
+     "h": "Traitement preventif (suppressif) de l'herpes",
+     "facts": [
+      "Indique si > 6 recurrences/an ; valaciclovir 500 mg/j pendant 6 a 12 mois"
+     ],
+     "traps": [
+      "⚠ Les seuils « >3 genitales » ou « >2 orofaciales » sont faux ; non contre- indique chez la femme enceinte/nouveau-ne"
+     ],
+     "vu": "Vu : N2019, N2024, Nov2024, R2024, N2025"
+    },
+    {
+     "h": "Zona (reactivation VZV)",
+     "facts": [
+      "Eruption vesiculeuse METAMERIQUE, unilaterale, sur un territoire sensitif (ex. hemi-ceinture, douleur a type de brulure)",
+      "Zona OPHTALMIQUE (V1) = urgence ophtalmologique",
+      "Chez le sujet jeune ou immunodeprime (chimiotherapie, Hodgkin) → rechercher une infection VIH"
+     ],
+     "traps": [
+      "⚠ Devant un zona du sujet jeune : serologie VIH en priorite"
+     ],
+     "vu": "Vu : R2019, N2020, N2024, Nov2024, N2025"
+    },
+    {
+     "h": "Varicelle (primo-infection VZV)",
+     "facts": [
+      "Contagieuse ; eruption vesiculeuse d'ages differents ; BENIGNE chez l'enfant, SEVERE chez l'adulte/immunodeprime/femme enceinte",
+      "Complications : pneumopathie varicelleuse, ataxie cerebelleuse, encephalite, surinfection bacterienne, syndrome de Reye (aspirine)",
+      "Varicelle gravidique → syndrome de varicelle congenitale : microphtalmie, microcephalie, cicatrices deprimees achromiques, hypoplasie de membre"
+     ],
+     "traps": [
+      "⚠ Due au VZV (pas HSV1, pas HPV) ; eviter l'aspirine (Reye)"
+     ],
+     "vu": "Vu : N2019, R2019, R2021, N2024, Nov2024, N2025, N2026"
+    },
+    {
+     "h": "Molluscum contagiosum (poxvirus)",
+     "facts": [
+      "Tumeur cutanee benigne virale ; plus frequent chez l'ENFANT ; papules perlees, fermes, ombiliquees (1–6 mm), possibles sur muqueuses"
+     ],
+     "traps": [
+      "⚠ N'atteint pas « essentiellement l'adulte immunocompetent » (forme etendue/adulte → penser immunodepression)"
+     ],
+     "vu": "Vu : R2019, R2024, N2024, N2025"
+    },
+    {
+     "h": "Verrues (HPV)",
+     "facts": [
+      "Verrues vulgaires : enfant, mains/avant-bras",
+      "Myrmecie : verrue plantaire ENDOPHYTIQUE DOULOUREUSE (HPV1)"
+     ],
+     "traps": [
+      "⚠ La myrmecie n'est pas une verrue superficielle ni un durillon"
+     ],
+     "vu": "Vu : R2019, N2024"
+    }
+   ]
+  },
+  {
+   "r": 9,
+   "title": "CANCERS CUTANES & MELANOME",
+   "meta": "Pr. Amal • ~2.27 Q/examen",
+   "src": "📖 Ref : CEDEF · INCa — carcinomes cutanes / melanome 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Carcinome BASOCELLULAIRE (CBC) — le stem le plus repete",
+     "facts": [
+      "Lesion nodulaire TRANSLUCIDE TELANGIECTASIQUE du visage/front/cuir chevelu evoluant depuis 2–3 ans → CBC",
+      "Cancer cutane le plus frequent ; malignite LOCALE, ne metastase PAS ; zones photo-exposees ; traitement chirurgical",
+      "Bilan d'extension : AUCUN"
+     ],
+     "traps": [
+      "⚠ Une lesion nodulaire translucide telangiectasique = CBC (pas carcinome epidermoide, pas melanome achromique)"
+     ],
+     "vu": "Vu : N2020, N2022, R2024, N2024, N2026 (repete)"
+    },
+    {
+     "h": "Carcinome EPIDERMOIDE (CE / spinocellulaire)",
+     "facts": [
+      "Lesion ULCERO-VEGETANTE (cuir chevelu, levre inferieure) evoluant 2 ans → CE",
+      "Survient le plus souvent sur une lesion PRECANCEREUSE ; aspect ulcero-vegetant ; PEUT metastaser",
+      "Confirmation : biopsie cutanee ; bilan d'extension : echographie abdominale + radio thorax"
+     ],
+     "traps": [
+      "⚠ Le CE ne respecte pas les muqueuses et DONNE des metastases ; traitement = chirurgie (pas essentiellement chimiotherapie)"
+     ],
+     "vu": "Vu : N2019, N2021, R2024, N2024, N2025"
+    },
+    {
+     "h": "Lesions PRECANCEREUSES & keratoses actiniques",
+     "facts": [
+      "Keratoses actiniques : taches rugueuses brunatres, zones photo-exposees, phototype clair (agriculteurs) → se transforment en CE ; traitement cryotherapie/5-FU/imiquimod",
+      "Autres precancereuses : corne cutanee, leucoplasie (levre), maladie de Bowen, radiodermite, melanose de Dubreuilh"
+     ],
+     "traps": [
+      "⚠ Les keratoses actiniques se transforment en CARCINOME EPIDERMOIDE (pas CBC, pas melanome)",
+      "⚠ La keratose seborrheique est BENIGNE (non precancereuse)"
+     ],
+     "vu": "Vu : N2020, R2021, N2026"
+    },
+    {
+     "h": "MELANOME",
+     "facts": [
+      "Survient le plus souvent sur un naevus PRE-EXISTANT (ou de novo) ; malignite GENERALE (metastase)",
+      "Au Maroc : siege le plus souvent au niveau PLANTAIRE (melanome acral) ; peut atteindre les ONGLES et le cuir chevelu",
+      "Devant une macule pigmentee plantaire → eliminer en premier un melanome",
+      "FdR : phototype clair, ATCD familial de melanome, naevus congenital geant, naevus multiples, expositions solaires"
+     ],
+     "traps": [
+      "⚠ Le melanome N'EST PAS a malignite locale (il metastase)",
+      "⚠ La prevention n'est pas d'enlever tous les naevus systematiquement (= photoprotection + surveillance ABCDE)",
+      "⚠ FdR : pas le tabac, pas l'HPV"
+     ],
+     "vu": "Vu : N2019, R2021, N2021, N2022, N2024, Nov2024, N2026"
+    }
+   ]
+  },
+  {
+   "r": 10,
+   "title": "DERMATOSES BACTERIENNES",
+   "meta": "Pr. Hocar • ~2.00 Q/examen",
+   "src": "📖 Ref : CEDEF — infections cutanees bacteriennes (staph/strepto) 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Folliculites / furoncle / anthrax (Staphylococcus aureus)",
+     "facts": [
+      "Folliculite superficielle : pustule centree par un poil + macule erythemateuse ; favorisee par dermocorticoides et obesite ; pas toujours d'ATB general",
+      "Furoncle : folliculite profonde necrosante (bourbillon) ; traitement anti- staph (acide fusidique, penicilline M)",
+      "Anthrax : agglomerat de furoncles (nuque/dos), chez le diabetique, avec fievre/AEG",
+      "Furoncle du VISAGE manipule → staphylococcie maligne de la face (urgence)"
+     ],
+     "traps": [
+      "⚠ Ne JAMAIS inciser/manipuler un furoncle centro-facial (risque de staphylococcie maligne)"
+     ],
+     "vu": "Vu : R2019, N2019, R2021, N2024, N2026"
+    },
+    {
+     "h": "Panaris",
+     "facts": [
+      "Infection peri-unguaale a Staphylococcus aureus ; peut se compliquer d'arthrite/osteite"
+     ],
+     "traps": [
+      "⚠ Ne siege pas « essentiellement au visage » et n'est pas du a un strepto ; n'est pas centre par une pustule folliculaire (≠ folliculite)"
+     ],
+     "vu": "Vu : R2019, N2019"
+    },
+    {
+     "h": "Impetigo",
+     "facts": [
+      "Contagieux, bacterien ; croutes MELICERIQUES peri-orificielles ; apyrexie, bon etat general (enfant)",
+      "Impetigo bulleux : bulle superficielle (exfoliatine staphylococcique), nourrisson, fratrie atteinte",
+      "Peut se compliquer de glomerulonephrite post-streptococcique (bandelette urinaire a 3 semaines)"
+     ],
+     "traps": [
+      "⚠ Devant des croutes melicériques chez l'enfant apyretique → impetigo (pas furoncle, pas eczema)"
+     ],
+     "vu": "Vu : R2021, N2022"
+    },
+    {
+     "h": "Erysipele (dermo-hypodermite, streptocoque A)",
+     "facts": [
+      "Placard rouge chaud douloureux bien limite de jambe, fievre 38,5–40 °C, lymphangite, porte d'entree (intertrigo/plaie)",
+      "Traitement : penicilline G IV 12–20 MU/j jusqu'a l'apyrexie puis relais oral ; si allergie aux betalactamines → macrolide",
+      "Hospitalisation : fievre >40/sepsis, polypnee, decollement bulleux etendu, signes de purpura/necrose, comorbidites (diabete), doute avec fasciite"
+     ],
+     "traps": [
+      "⚠ La CREPITATION n'existe JAMAIS dans l'erysipele simple (= gaz → fasciite necrosante)",
+      "⚠ Pas d'AINS (risque de fasciite necrosante), pas de corticoides"
+     ],
+     "vu": "Vu : R2019, N2020, N2021, N2022"
+    },
+    {
+     "h": "SSSS (epidermolyse staphylococcique aigue)",
+     "facts": [
+      "Enfant ; decollement diffus, signe de Nikolsky POSITIF, RESPECTE les muqueuses ; complique un foyer staph ; clivage sous-corne"
+     ],
+     "traps": [
+      "⚠ Respecte les muqueuses (≠ Lyell), pas de grains de milium"
+     ],
+     "vu": "Vu : N2020"
+    },
+    {
+     "h": "Autres : anite streptococcique & erythrasma",
+     "facts": [
+      "Anite/dermite peri-anale streptococcique (enfant) : erytheme bien limite ; ATB general 3 semaines ; bandelette urinaire a 3 semaines",
+      "Erythrasma : Corynebacterium minutissimum, plis (aisselle/aine) brunatres, fluorescence ROUGE CORAIL a la lampe de Wood, diabetique"
+     ],
+     "traps": [
+      "⚠ Erythrasma (depots absents) vs candidose des plis (depots blanchatres + pustules satellites)"
+     ],
+     "vu": "Vu : N2024, N2026"
+    }
+   ]
+  },
+  {
+   "r": 11,
+   "title": "MYCOSES SUPERFICIELLES",
+   "meta": "Pr. Hocar • ~1.91 Q/examen",
+   "src": "📖 Ref : CEDEF — dermatophytoses, candidoses, pityriasis versicolor 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Dermatophytes (generalites)",
+     "facts": [
+      "Champignons KERATINOPHILES → peau, poils (atteinte pilaire), ongles",
+      "Dermatophytie de la peau glabre (herpes circine) : extension CENTRIFUGE, bordure vesiculeuse active, centre evolutif",
+      "Intertrigo inter-orteil : 3e–4e espace ++, favorise par piscines, complique d'eczema dyshidrosique et d'erysipele (porte d'entree)"
+     ],
+     "traps": [
+      "⚠ Les dermatophytes ne donnent PAS de localisation viscerale ni muqueuse (= candida)"
+     ],
+     "vu": "Vu : N2020, N2022, R2021"
+    },
+    {
+     "h": "Teignes du cuir chevelu",
+     "facts": [
+      "MICROSPORIQUE : Microsporum (canis zoophile...), GRANDES plaques alopeciques, peu nombreuses, fluorescence VERTE a la lampe de Wood",
+      "TRICHOPHYTIQUE : Trichophyton anthropophile, PETITES plaques multiples, cheveux casses a l'emergence, Wood NEGATIF",
+      "FAVIQUE : T. schoenleinii, godet favique, alopecie CICATRICIELLE (definitive)",
+      "Inflammatoire (kerion) : dermatophyte zoophile, possible fievre, possible hors cuir chevelu ; les teignes tondantes guerissent a la puberte"
+     ],
+     "traps": [
+      "⚠ Wood VERT = microsporique ; Wood negatif = trichophytique",
+      "⚠ La teigne favique ne guerit pas spontanement (alopecie cicatricielle)"
+     ],
+     "vu": "Vu : N2020, R2021, R2024, Nov2024, N2025, N2026"
+    },
+    {
+     "h": "Traitement des teignes",
+     "facts": [
+      "Griseofulvine PO 20 mg/kg/j x 6–8 semaines (≈ 250 mg x2/j pour 25 kg) + soins locaux (keratolytiques + antifongiques locaux)",
+      "Coupe des cheveux autour des plaques, desinfection bonnets/peignes, eviction scolaire, recherche d'animaux infectes (zoophile)"
+     ],
+     "traps": [
+      "⚠ Pas de penicilline (infection fongique, pas bacterienne)"
+     ],
+     "vu": "Vu : N2020, R2021, N2024"
+    },
+    {
+     "h": "Candidoses (Candida albicans)",
+     "facts": [
+      "Favorisees par : diabete, maceration, protheses dentaires, contraceptifs oraux, corticotherapie, antibiotiques",
+      "Atteignent : muqueuses (muguet, vulvovaginite = IST possible), grands plis (intertrigo), ONGLES des MAINS, langue noire villeuse"
+     ],
+     "traps": [
+      "⚠ Le candida ne donne PAS de teigne (= dermatophytes) ; ongles des mains (vs dermatophytes : pieds)"
+     ],
+     "vu": "Vu : N2020, R2021, N2022"
+    },
+    {
+     "h": "Pityriasis versicolor & folliculite pityrosporique (Malassezia)",
+     "facts": [
+      "Pityriasis versicolor : Malassezia furfur, favorise par hypersudation + climat chaud/humide ; macules chamois/brunatres/achromiques, fine desquamation",
+      "Folliculite pityrosporique : papules/pustules folliculaires du dos/epaules (adulte d'age moyen) ; traitement ANTIFONGIQUE"
+     ],
+     "traps": [
+      "⚠ Diagnostic par examen mycologique direct (PAS le Tzanck)",
+      "⚠ Folliculite pityrosporique traitee par antifongiques (pas antibiotiques)"
+     ],
+     "vu": "Vu : R2021, N2024"
+    },
+    {
+     "h": "Examen mycologique",
+     "facts": [
+      "Indispensable pour confirmer une dermatophytie ; AVANT tout antifongique",
+      "Apres fenetre therapeutique : 4 semaines (antifongiques locaux), 3 mois (terbinafine) ; peau glabre → prelever la BORDURE active"
+     ],
+     "traps": [
+      "⚠ Ne pas prelever le centre de la lesion sur peau glabre (= bordure active)"
+     ],
+     "vu": "Vu : R2021"
+    }
+   ]
+  },
+  {
+   "r": 12,
+   "title": "NUTRITION CLINIQUE",
+   "meta": "Pr. Baizri • ~1.91 Q/examen",
+   "src": "📖 Ref : PNNS · recomedicales.fr — nutrition / equilibre alimentaire 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Macronutriments vs micronutriments",
+     "facts": [
+      "MACRONUTRIMENTS = glucides, lipides, proteines → seules sources d'energie du corps",
+      "MICRONUTRIMENTS = vitamines (liposolubles + hydrosolubles) + oligo-elements + mineraux ; non energetiques ; leur carence peut causer une maladie"
+     ],
+     "traps": [
+      "⚠ Les macronutriments ne sont pas les vitamines/oligo-elements",
+      "⚠ Les micronutriments ne sont pas une source d'energie"
+     ],
+     "vu": "Vu : N2020, R2021, N2024, Nov2024, N2025, N2026"
+    },
+    {
+     "h": "Vitamines & valeurs caloriques",
+     "facts": [
+      "13 vitamines au total ; LIPOSOLUBLES = A, D, E, K ; hydrosolubles = complexe B et C",
+      "Valeurs caloriques : glucides 4 kcal/g, proteines 4 kcal/g, LIPIDES 9 kcal/g (10 g de lipides = 90 kcal)",
+      "Exemple : 150 g glucides + 80 g protides + 100 g lipides = 1820 kcal"
+     ],
+     "traps": [
+      "⚠ La vitamine C est HYDROSOLUBLE (pas liposoluble) ; la K est liposoluble",
+      "⚠ Apports proteiques conseilles ≈ 0,8–1 g/kg/j (pas 2 g/kg/j)"
+     ],
+     "vu": "Vu : R2019, N2019, N2020, R2021, N2021"
+    },
+    {
+     "h": "Index glycemique (IG) & charge glycemique (CG)",
+     "facts": [
+      "IG a prendre en compte ; bas si < 55, eleve si > 70 ; varie chez une meme personne selon fibres/lipides/proteines du repas",
+      "IG du pain blanc > pain complet/cereales ; glucides des legumineuses « meilleurs » (IG plus bas) que ceux du miel",
+      "CHARGE glycemique = IG x (g de glucides) / 100 ; plus pertinente que l'IG ; basse ≤ 10, elevee ≥ 20 (ex. IG 60 % x 40 g = 24 → elevee)",
+      "« Sucre » dans l'industrie alimentaire = saccharose"
+     ],
+     "traps": [
+      "⚠ IG 40/45/55 % = NON eleve ; un IG a 80 % est eleve",
+      "⚠ Densite nutritionnelle FAIBLE + densite energetique ELEVEE = malbouffe (fritures, soda, sans legumes)"
+     ],
+     "vu": "Vu : R2019, N2019, N2020, R2021, N2021, N2022, N2024, Nov2024, N2025, N2026"
+    }
+   ]
+  },
+  {
+   "r": 13,
+   "title": "OBESITE",
+   "meta": "Pr. Baizri • ~1.45 Q/examen",
+   "src": "📖 Ref : OMS (IMC) · recomedicales.fr — obesite de l'adulte 📎 Correction officielle Normal 2024 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Definition & classification IMC (OMS)",
+     "facts": [
+      "Obesite = exces de MASSE GRASSE avec consequences nefastes pour la sante",
+      "Surpoids 25–30 ; obesite moderee 30–35 ; severe 35–40 ; MORBIDE ≥ 40 (IMC 55 → morbide)",
+      "Tour de taille = bon indicateur de l'obesite VISCERALE (androide ♀ > 80 cm, ♂ > 94 cm)"
+     ],
+     "traps": [
+      "⚠ L'IMC ne renseigne PAS sur le type androide/gynoide (= tour de taille)"
+     ],
+     "vu": "Vu : R2019, N2024, R2024, Nov2024, N2025"
+    },
+    {
+     "h": "Facteurs & causes secondaires",
+     "facts": [
+      "Facteurs : genetiques, troubles du comportement alimentaire, sedentarite, troubles emotionnels/psychologiques",
+      "Obesites secondaires medicamenteuses : corticoides, neuroleptiques, antidepresseurs"
+     ],
+     "traps": [
+      "⚠ Rechercher une cause secondaire AVANT de conclure a une obesite essentielle"
+     ],
+     "vu": "Vu : N2024, R2024, Nov2024"
+    },
+    {
+     "h": "Complications & bilan",
+     "facts": [
+      "Complications : prediabete, diabete, maladie coronaire, SAOS, HTA, dyslipidemie, atteinte articulaire (arthrose)",
+      "Bilan systematique : HbA1c, bilan lipidique, recherche de SAOS, complications articulaires"
+     ],
+     "traps": [
+      "⚠ Arthrose (pas « polyarthrite ») ; pas de TDM abdominale systematique"
+     ],
+     "vu": "Vu : N2024, R2024, Nov2024"
+    },
+    {
+     "h": "Traitement de 1re intention (obesite essentielle)",
+     "facts": [
+      "Correction des erreurs alimentaires + activite physique + soutien psychosocial + education therapeutique"
+     ],
+     "traps": [
+      "⚠ Pas de chirurgie en 1re intention ; pas de liposuccion/abdominoplastie (cosmetique, pas un traitement de l'obesite)"
+     ],
+     "vu": "Vu : N2024, R2024, Nov2024"
+    }
+   ]
+  },
+  {
+   "r": 14,
+   "title": "TOXIDERMIES MEDICAMENTEUSES",
+   "meta": "Pr. Bouhamidi • ~1.18 Q/examen",
+   "src": "📖 Ref : CEDEF · CRPV — toxidermies graves (NET/SJS/DRESS/PEAG) 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Syndrome de Lyell (NET — necrolyse epidermique toxique)",
+     "facts": [
+      "Toxidermie GRAVE ; decollement cutane > 30 % (Lyell) [SJS < 10 %, overlap 10– 30 %]",
+      "Signe de Nikolsky POSITIF ; febrile ; dermatose bulleuse ; erosions muqueuses (cheilite, conjonctivite, « decollement en linge mouille »)",
+      "Peut se compliquer de CECITE (sequelles oculaires)"
+     ],
+     "traps": [
+      "⚠ N'est PAS photodistribue ; n'est pas une epidermolyse staphylococcique (= SSSS) ; n'epargne pas les muqueuses",
+      "⚠ Le « < 10 % » correspond au SJS, pas au Lyell"
+     ],
+     "vu": "Vu : N2019, N2021, N2024, Nov2024, N2025"
+    },
+    {
+     "h": "Erytheme pigmente fixe (EPF)",
+     "facts": [
+      "SEULE toxidermie EXCLUSIVEMENT medicamenteuse ; recidive au MEME site"
+     ],
+     "traps": [
+      "⚠ Devant des ulcerations genitales a repetition d'origine medicamenteuse → EPF bulleux"
+     ],
+     "vu": "Vu : N2019, N2024, R2024, Nov2024, N2025"
+    },
+    {
+     "h": "Toxidermies GRAVES & risque de cecite",
+     "facts": [
+      "Graves : NET/Lyell, Stevens-Johnson, DRESS (syndrome d'hypersensibilite), PEAG (pustulose exanthematique aigue generalisee)",
+      "Risque de cecite : Lyell et Stevens-Johnson"
+     ],
+     "traps": [
+      "⚠ Erytheme polymorphe MINEUR et simple photosensibilite ne sont pas des toxidermies graves"
+     ],
+     "vu": "Vu : R2019, N2026"
+    },
+    {
+     "h": "Ce qui n'est JAMAIS une toxidermie",
+     "facts": [
+      "La dermatite atopique (constitutionnelle) n'est jamais un accident cutane medicamenteux"
+     ],
+     "traps": [
+      "⚠ Psoriasis, eczema, EPF, erytheme polymorphe PEUVENT etre declenches/lies a un medicament — pas la dermatite atopique"
+     ],
+     "vu": "Vu : N2022"
+    }
+   ]
+  },
+  {
+   "r": 15,
+   "title": "ECZEMA (DERMATITE ATOPIQUE + ECZEMA DE CONTACT)",
+   "meta": "Pr. Hocar • ~1.09 Q/examen (9 + 3 fusionnees)",
+   "src": "📖 Ref : CEDEF — dermatite atopique / eczema de contact 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Dermatite atopique — clinique & topographie par age",
+     "facts": [
+      "Evolue par POUSSEES ; peut s'etendre sur toute la surface ; peut se compliquer de surinfection a HSV (Kaposi-Juliusberg)",
+      "NOURRISSON : zones CONVEXES (joues, front, cuir chevelu, faces d'extension) — ENFANT (>2 ans, ex. 4 ans) : plis de FLEXION",
+      "Diagnostic : atopie personnelle/familiale (asthme, rhinoconjonctivite allergique), lesions similaires des zones convexes du visage"
+     ],
+     "traps": [
+      "⚠ Ne disparait pas TOUJOURS a l'age adulte ; epargne la region perineo- fessiere",
+      "⚠ Pas d'argument : ATCD de psoriasis, symptomatologie articulaire"
+     ],
+     "vu": "Vu : N2019, N2024, R2024, Nov2024, N2025"
+    },
+    {
+     "h": "Dermatite atopique — traitement",
+     "facts": [
+      "Base OBLIGATOIRE : nettoyant surgras + emollients",
+      "Poussees : dermocorticoides (activite moderee pour le visage/nourrisson)"
+     ],
+     "traps": [
+      "⚠ Les dermocorticoides ne sont PAS interdits chez le nourrisson ; la vaccination n'est pas contre-indiquee"
+     ],
+     "vu": "Vu : R2024, Nov2024, N2025, N2026"
+    },
+    {
+     "h": "Eczema de contact",
+     "facts": [
+      "Mecanisme = hypersensibilite RETARDEE de TYPE IV",
+      "Allergene metallique le plus frequent = NICKEL (pulpite des doigts, bijoux fantaisie) ; diagnostic = patch-tests"
+     ],
+     "traps": [
+      "⚠ Ce n'est PAS une allergie IgE de type I, ni un depot d'immuns complexes, ni une action toxique directe, ni phototoxique"
+     ],
+     "vu": "Vu : N2022, N2026"
+    }
+   ]
+  },
+  {
+   "r": 16,
+   "title": "PRURIT",
+   "meta": "Pr. Aboudourib • ~0.82 Q/examen",
+   "src": "📖 Ref : CEDEF — prurit (demarche etiologique) 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Traitement symptomatique du prurit",
+     "facts": [
+      "PHOTOTHERAPIE (UVB) ± antihistaminiques per os (prurit chronique)"
+     ],
+     "traps": [
+      "⚠ Pas d'hydrocortisone injectable, pas d'adrenaline SC, pas de derives cholinergiques, pas d'histamine PO (l'histamine donne le prurit)"
+     ],
+     "vu": "Vu : N2019, N2024, R2024, Nov2024, N2025"
+    },
+    {
+     "h": "Bilan d'un prurit generalise sans dermatose",
+     "facts": [
+      "Bilan minimal : VS, creatinine, NFS, bilan hepatique, TSH, glycemie, calcemie (recherche d'une cause systemique)"
+     ],
+     "traps": [
+      "⚠ Pas d'echographie cutanee ni de prelevement mycologique des ongles en 1re intention"
+     ],
+     "vu": "Vu : R2019, N2020"
+    },
+    {
+     "h": "Orientations etiologiques cles",
+     "facts": [
+      "Prurit + asthenie + amaigrissement chez un sujet jeune → lymphome de Hodgkin (prurit paraneoplasique)",
+      "Prurit + bulles tendues sur peau erythemateuse chez le sujet age → pemphigoide bulleuse"
+     ],
+     "traps": [
+      "⚠ Un prurit chronique inexplique doit faire chercher une cause systemique/hematologique"
+     ],
+     "vu": "Vu : R2021, N2026"
+    }
+   ]
+  },
+  {
+   "r": 17,
+   "title": "ACNE",
+   "meta": "Pr. Amal • ~0.73 Q/examen",
+   "src": "📖 Ref : CEDEF · recomedicales.fr — acne 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗ Acne RETENTIONNELLE (microkystes/comedons, aspect luisant, sans",
+   "blocks": [
+    {
+     "h": "inflammation)",
+     "facts": [
+      "Traitement = RETINOIDE TOPIQUE SEUL (adapalene)"
+     ],
+     "traps": [
+      "⚠ Pas de cyclines ni d'antibiotique local pour une acne purement retentionnelle"
+     ],
+     "vu": "Vu : R2021, N2022, R2024, N2025, N2026 (reponse repetee)"
+    },
+    {
+     "h": "Acne INFLAMMATOIRE / MIXTE",
+     "facts": [
+      "Papulo-pustuleuse diffuse : cyclines PO + retinoide topique (ou cyclines + peroxyde de benzoyle + retinoide topique)",
+      "Mixte a predominance inflammatoire : cyclines PO + peroxyde de benzoyle + retinoide topique",
+      "Cyclines : minimum 3 mois, JAMAIS en monotherapie (toujours + retinoide topique)"
+     ],
+     "traps": [
+      "⚠ Pas d'antibiothérapie locale en monotherapie (resistances) ; cyclines pas « 6 mois » en routine",
+      "⚠ Isotretinoine PO reservee aux formes severes/nodulokystiques ou resistantes"
+     ],
+     "vu": "Vu : N2021, Nov2024, N2024"
+    }
+   ]
+  },
+  {
+   "r": 18,
+   "title": "ECTOPARASITOSES & TEIGNES DU CUIR CHEVELU",
+   "meta": "Pr. Hocar • ~0.55 Q/examen",
+   "src": "📖 Ref : CEDEF — gale, pediculoses 📎 Correction officielle Normal 2024 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Gale (Sarcoptes scabiei)",
+     "facts": [
+      "Prurit a recrudescence nocturne, contage familial (fratrie qui se gratte), sillons + nodules scabieux ; nourrisson : pustules palmoplantaires",
+      "Traitement (benzoate de benzyle) : application le SOIR, laisser poser, traiter TOUT l'entourage, desinfecter linge/literie",
+      "« Gale des gens propres » : prurigineuse, pauci-lesionnelle (diagnostic difficile)"
+     ],
+     "traps": [
+      "⚠ La gale EST contagieuse (la « gale des gens propres » n'est pas non contagieuse)",
+      "⚠ Eviter l'application le matin ; chez le nourrisson, soins particuliers (visage/cuir chevelu inclus)"
+     ],
+     "vu": "Vu : R2019, N2020, N2021"
+    },
+    {
+     "h": "Pediculose du cuir chevelu (poux)",
+     "facts": [
+      "Prurit du cuir chevelu/nuque + lentes (petits corps gris ovoides fixes lateralement au cheveu) + folliculite + adenopathies cervicales",
+      "Pediculus pubis (morpion) : peut etre une IST"
+     ],
+     "traps": [
+      "⚠ Devant un prurit du cuir chevelu de l'enfant avec lentes → pediculose"
+     ],
+     "vu": "Vu : R2019, N2020, N2021"
+    },
+    {
+     "h": "Teignes (rappel — voir aussi Mycoses)",
+     "facts": [
+      "Microsporique : grandes plaques, Wood VERT ; trichophytique : petites plaques multiples, Wood negatif",
+      "Folliculite pityrosporique : papulo-pustules folliculaires du dos/epaules"
+     ],
+     "traps": [
+      "⚠ Les teignes sont des dermatophytoses (traitement = griseofulvine, pas antibiotique)"
+     ],
+     "vu": "Vu : N2021, N2022, N2024"
+    }
+   ]
+  },
+  {
+   "r": 19,
+   "title": "ERYTHEME NOUEUX",
+   "meta": "Pr. Aboudourib • ~0.36 Q/examen",
+   "src": "📖 Ref : CEDEF — erytheme noueux (demarche etiologique) 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Semiologie",
+     "facts": [
+      "Nouures DOULOUREUSES, BILATERALES, face ANTERIEURE des jambes, SANS ulceration ni necrose (dermo-hypodermite)"
+     ],
+     "traps": [
+      "⚠ Pas de bulles a Nikolsky+ (= bulleuse), pas de nodules ulceres chroniques, pas de papules purpuriques necrotiques"
+     ],
+     "vu": "Vu : N2026"
+    },
+    {
+     "h": "Etiologies & syndrome de Lofgren",
+     "facts": [
+      "Etiologies : infection streptococcique (post-strep), SARCOIDOSE, tuberculose (primo-infection), MICI (Crohn, RCH), medicaments, Yersinia, Behcet",
+      "Syndrome de LOFGREN = erytheme noueux + adenopathies hilaires/mediastinales bilaterales + arthralgies + fievre → sarcoidose aigue"
+     ],
+     "traps": [
+      "⚠ Ni syphilis secondaire, ni syndrome de Fiessinger-Leroy-Reiter, ni psoriasis"
+     ],
+     "vu": "Vu : N2019, N2022, R2024, N2025"
+    }
+   ]
+  },
+  {
+   "r": 20,
+   "title": "TUBERCULOSE CUTANEE",
+   "meta": "Pr. Aboudourib • ~0.27 Q/examen",
+   "src": "📖 Ref : CEDEF · PNLAT Maroc — tuberculose cutanee 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Generalites",
+     "facts": [
+      "Evolution chronique et lente ; certaines formes mutilantes/cicatricielles ; l'immunodepression favorise les formes etendues/disseminees"
+     ],
+     "traps": [
+      "⚠ N'est pas TOUJOURS secondaire a une atteinte pulmonaire active ; la guerison spontanee n'est pas frequente"
+     ],
+     "vu": "Vu : N2026"
+    },
+    {
+     "h": "Formes cliniques",
+     "facts": [
+      "Tuberculose verruqueuse : contamination professionnelle/accidentelle ou auto- inoculation ; IDR fortement positive",
+      "Gomme tuberculeuse : immunodeprime/denutri, membres inferieurs, abces qui se ramollit puis s'ulcere (laisse une cicatrice)"
+     ],
+     "traps": [
+      "⚠ Traitement = antibacillaires standard (phase intensive de 4 antibacillaires 2 mois puis 2 antibacillaires) — « 4 antibacillaires pendant 6 mois » est inexact"
+     ],
+     "vu": "Vu : N2019, N2021"
+    }
+   ]
+  },
+  {
+   "r": 21,
+   "title": "PSORIASIS",
+   "meta": "Pr. Amal • ~0.27 Q/examen",
+   "src": "📖 Ref : CEDEF · recomedicales.fr — psoriasis 📎 Correction officielle normal 2025 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Medicaments AGGRAVANTS",
+     "facts": [
+      "Beta-bloquants, antipaludeens de synthese, IEC, lithium, AINS"
+     ],
+     "traps": [
+      "⚠ Le methotrexate et la ciclosporine TRAITENT le psoriasis (ne l'aggravent pas) ; les inhibiteurs calciques ne l'aggravent pas"
+     ],
+     "vu": "Vu : N2021, N2024"
+    },
+    {
+     "h": "Indications du traitement SYSTEMIQUE",
+     "facts": [
+      "Atteinte etendue (> 10 % surface corporelle), rhumatisme psoriasique, psoriasis pustuleux generalise, erythrodermie, retentissement majeur",
+      "Topique 1re intention : dermocorticoides + analogue de vitamine D"
+     ],
+     "traps": [
+      "⚠ Le seuil n'est pas « > 3 % de surface » (≈ 10 %)"
+     ],
+     "vu": "Vu : N2025"
+    }
+   ]
+  },
+  {
+   "r": 22,
+   "title": "URTICAIRE",
+   "meta": "Pr. Bouhamidi • ~0.18 Q/examen",
+   "src": "📖 Ref : CEDEF — urticaire aigue/chronique 📎 Correction officielle normal 2026 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Urticaire superficielle",
+     "facts": [
+      "Papules OEDEMATEUSES FUGACES (< 24 h), PRURIT frequent, oedeme dermique, SANS cicatrice residuelle"
+     ],
+     "traps": [
+      "⚠ Des lesions > 48 h ou laissant une cicatrice → vascularite urticarienne (pas une urticaire simple)"
+     ],
+     "vu": "Vu : N2026"
+    },
+    {
+     "h": "Etiologies / facteurs declenchants",
+     "facts": [
+      "Infestation parasitaire, hepatite virale, medicaments, froid, effort, aliments, infections"
+     ],
+     "traps": [
+      "⚠ L'urticaire chronique (> 6 semaines) est le plus souvent idiopathique"
+     ],
+     "vu": "Vu : N2022"
+    }
+   ]
+  },
+  {
+   "r": 23,
+   "title": "LEPRE",
+   "meta": "Pr. Aboudourib • ~0.18 Q/examen",
+   "src": "📖 Ref : CEDEF · OMS — lepre (Mycobacterium leprae) 📎 Correction officielle normal 2021 (e-qe.online) : Ouvrir le cours officiel ↗",
+   "blocks": [
+    {
+     "h": "Lepre lepromateuse (multibacillaire)",
+     "facts": [
+      "> 20 lesions, topographie SYMETRIQUE bilaterale, facies LEONIN, madarose (alopecie des queues des sourcils), tres contagieuse"
+     ],
+     "traps": [
+      "⚠ N'atteint pas electivement l'enfant ; atteinte neurologique symetrique/tardive (severe asymetrique = tuberculoide/borderline)"
+     ],
+     "vu": "Vu : N2021"
+    },
+    {
+     "h": "Formes tuberculoide & borderline",
+     "facts": [
+      "Tuberculoide (paucibacillaire) : peu de lesions hypochromiques anesthesiques a limites nettes, atteinte nerveuse severe asymetrique",
+      "Borderline-borderline : lesions annulaires, intermediaires"
+     ],
+     "traps": [
+      "⚠ Les plaques infiltrees anesthesiques a limites nettes orientent vers une forme tuberculoide"
+     ],
+     "vu": "Vu : N2019"
+    }
+   ]
+  }
+ ]
+}
