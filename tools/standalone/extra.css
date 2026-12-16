@@ -1,0 +1,40 @@
+
+.topbar .topbar-link, #qe-mode-pill { display: none !important; }
+.sa-top { display: flex; align-items: center; justify-content: space-between; padding: 12px 20px; border-bottom: 1px solid var(--border); }
+.sa-brand { display: flex; align-items: center; gap: 8px; font-weight: 700; color: var(--text); text-decoration: none; }
+.sa-brand .logo { background: var(--accent); color: #fff; font-family: var(--mono); font-weight: 800; border-radius: 6px; padding: 2px 6px; font-size: 13px; }
+.sa-theme { font-size: 16px; }
+.sa-page { max-width: 1060px; margin: 0 auto; padding: 22px 20px 50px; }
+.sa-page h1 { margin: 0 0 6px; font-size: 24px; }
+.sa-sub { color: var(--text-dim); margin: 0 0 18px; }
+.sa-mods { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.sa-mod { background: var(--panel); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: var(--radius); padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+.sa-mod-t { font-weight: 700; font-size: 16px; }
+.sa-mod-m { font-family: var(--mono); font-size: 12px; color: var(--text-dim); }
+.sa-acts { display: flex; flex-wrap: wrap; gap: 6px; }
+.sa-btn { font-size: 13px; padding: 6px 10px; border-radius: 7px; border: 1px solid var(--border); background: var(--bg-soft); color: var(--text-dim); text-decoration: none; }
+.sa-btn small { font-family: var(--mono); color: var(--text-faint); }
+.sa-btn.main { border-color: var(--accent); color: var(--text); background: rgba(108,141,255,.12); }
+.sa-btn:hover { border-color: var(--accent); color: var(--text); }
+.sa-prog { display: flex; flex-wrap: wrap; gap: 8px; font-size: 11.5px; color: var(--text-faint); font-family: var(--mono); }
+.sa-toc { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 4px 14px; margin: 0 0 18px; padding: 12px; background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); font-size: 13px; }
+.sa-toc button { all: unset; cursor: pointer; color: var(--text-dim); padding: 3px 0; } .sa-toc button:hover { color: var(--text); } .sa-toc button b { color: var(--accent); font-family: var(--mono); margin-right: 4px; }
+.hy-print-doc .sa-top { background: #fff; border-color: #ddd; } .hy-print-doc .sa-top .sa-brand { color: #111; }
+.hy-tab[href*="quiz-fiche.pdf"], .hy-tab[href*="print=1"] { display: none; }
+.sa-lesson { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; margin-bottom: 14px; font-size: 14px; line-height: 1.5; }
+.sa-lesson h2 { font-size: 17px; margin: 0 0 6px; } .sa-lesson h2 small { font-size: 12px; color: var(--text-faint); font-weight: 500; }
+/* laptop: 2 × 2 module grid, even buttons */
+@media (min-width: 760px) { .sa-mods { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; } .sa-mod { padding: 16px 18px; } }
+.sa-acts { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+.sa-btn { text-align: center; padding: 9px 8px; display: flex; align-items: center; justify-content: center; gap: 5px; min-height: 40px; }
+.sa-fiche { max-width: 900px; }
+/* phone */
+@media (max-width: 600px) {
+  #qe-cmdk { display: none !important; }
+  .sa-top { padding: 10px 12px; }
+  .sa-page { padding: 16px 12px 40px; }
+  .sa-page h1 { font-size: 20px; }
+  .sa-toc { grid-template-columns: 1fr; }
+  .sa-lesson { padding: 12px; font-size: 14.5px; }
+  .sa-btn { font-size: 13.5px; min-height: 44px; }
+}
