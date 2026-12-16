@@ -91,7 +91,7 @@ cp index.html report.html high-yield.html condensed.html curriculum.html playlis
 mkdir -p android/app/src/main/assets/docs/validation
 cp docs/validation/*.pdf android/app/src/main/assets/docs/validation/
 cp -r assets/app.js assets/modules.js assets/style.css android/app/src/main/assets/assets/
-cp data/_counts.js data/_topics.js data/_lessons.js data/_condensed.js data/*.data.js data/*.condensed.js android/app/src/main/assets/data/
+cp data/_counts.js data/_topics.js data/_lessons.js data/_condensed.js data/_hy.js data/*.data.js data/*.condensed.js data/*.hy.js android/app/src/main/assets/data/
 cp "data/liste cours/_curriculum.js" "android/app/src/main/assets/data/liste cours/"
 cp modules/*.html android/app/src/main/assets/modules/
 cp qe-analysis/_analysis.js android/app/src/main/assets/qe-analysis/
@@ -107,6 +107,8 @@ for(const [slug,files] of Object.entries(window.QE_ANALYSIS)){
   fs.mkdirSync(path.join(dst,slug),{recursive:true});
   for(const f of files) fs.copyFileSync(path.join('qe-analysis',slug,f), path.join(dst,slug,f));
 }"
+# High-yield quiz PDFs (tools/build-hy-pdf.js) — the "⬇ PDF" buttons.
+for d in qe-analysis/*/quiz; do mkdir -p "android/app/src/main/assets/$d" && cp "$d"/*.pdf "android/app/src/main/assets/$d/"; done
 
 cd android
 ./gradlew assembleDebug

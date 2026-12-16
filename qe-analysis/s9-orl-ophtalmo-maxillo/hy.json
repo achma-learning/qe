@@ -1,0 +1,895 @@
+{
+ "slug": "s9-orl-ophtalmo-maxillo",
+ "pdf": "orl-ophtalmo-maxillo_qe_by_claude.ai.pdf",
+ "lessons": [
+  {
+   "r": 1,
+   "title": "TRAUMATISME DU GLOBE OCULAIRE",
+   "meta": "Ophtalmologie • ~6.07 Q/examen • 85 Q sur 14 sessions",
+   "src": "Brûlures oculaires : classification de Roper-Hall Anatomie cornéenne (de la surface vers la profondeur)",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "5 couches : épithélium → membrane de Bowman → stroma → membrane de Descemet → endothélium",
+      "L'endothélium a une cellularité FIXE (non renouvelable) ; couplé à la Descemet il assure la déturgescence (transparence) cornéenne"
+     ],
+     "traps": [
+      "⚠ les cellules ganglionnaires sont RÉTINIENNES, PAS cornéennes",
+      "⚠ « la cornée contient des vaisseaux » est FAUX : la cornée saine est avasculaire"
+     ],
+     "vu": "Vu : Jan2017 Q35, Jan2018 Q35, Jan2020 Q46, Jan2021 Q46, Jan2021 Q48, Jan2021 Q50, Jan2022 Q47 … (+17) (24×)"
+    },
+    {
+     "h": "Contusion du globe — complications possibles",
+     "facts": [
+      "Segment ANTÉRIEUR : hyphéma, mydriase traumatique, cataracte contusive, iridodonésis (subluxation du cristallin), hémorragie sous-conjonctivale",
+      "Segment POSTÉRIEUR : œdème de Berlin, décollement de rétine, trou/atrophie maculaire, décollement choroïdien, neuropathie optique",
+      "Pression : glaucome post-traumatique (HTO)"
+     ],
+     "traps": [
+      "⚠ la kératite herpétique n'est PAS une complication de contusion",
+      "⚠ « la contusion ne touche jamais le segment postérieur » est FAUX : œdème de Berlin, DR, atteinte maculaire sont possibles",
+      "⚠ œil le plus fragile après contusion = fort MYOPE ou œil déjà OPÉRÉ — PAS rétinopathie diabétique / ptérygion / cataracte"
+     ],
+     "vu": "Vu : Juin2024 Q14, Juin2024 Q17, Nx2025 Q28, Nx2025 Q31, Nx2026 Q32, Nx2026 Q33 (6×)"
+    },
+    {
+     "h": "Hyphéma (sang dans la chambre antérieure)",
+     "facts": [
+      "Mesurer le tonus oculaire ; repos + boissons abondantes ; hypotonisant SI hypertonie",
+      "Échographie B si fond d'œil inaccessible (pour éliminer une lésion postérieure)"
+     ],
+     "traps": [
+      "⚠ drainage / lavage chirurgical PAS systématique (réservé aux formes compliquées : HTO rebelle, hématocornée)"
+     ],
+     "vu": "Vu : Jan2020 Q45, Jan2020 Q48, Jan2021 Q45, Jan2022 Q48, Jan2023 Q33, Jan2023 Q34, Jan2023 Q36 … (+6) (13×)"
+    },
+    {
+     "h": "Plaie du globe (rupture / perforation) — signes",
+     "facts": [
+      "HYPOTONIE = signe majeur (mais un TO normal ou élevé NE l'élimine PAS)",
+      "Hernie / incarcération de l'iris, déformation pupillaire, trajet irien",
+      "Seidel POSITIF = fuite d'humeur aqueuse (plaie cornéenne) ; chémosis hémorragique dense = plaie sclérale",
+      "Athalamie / hypothalamie (chambre antérieure plate), corps étranger intra- oculaire (CEIO)"
+     ],
+     "traps": [
+      "⚠ le strabisme et la mydriase traumatique ne sont PAS des signes de plaie du globe"
+     ],
+     "vu": "Vu : Jan2017 Q31, Jan2017 Q33, Jan2017 Q35, Jan2021 Q46, Jan2021 Q47, Jan2021 Q48, Jan2021 Q49 … (+23) (30×)"
+    },
+    {
+     "h": "Plaie du globe — conduite à tenir",
+     "facts": [
+      "Hospitalisation, patient À JEUN (chirurgie en urgence), statut antitétanique à jour (SAT/VAT)",
+      "Coque rigide protectrice ; NE PAS comprimer le globe",
+      "Imagerie (TDM / écho) si suspicion de CEIO ; parage + suture en urgence"
+     ],
+     "traps": [
+      "⚠ NE PAS mesurer la pression intra-oculaire (risque d'extrusion du contenu)",
+      "⚠ ne jamais appliquer de pansement compressif sur un globe ouvert"
+     ],
+     "vu": "Vu : Jan2017 Q31, Jan2017 Q33, Jan2017 Q35, Jan2020 Q45, Jan2021 Q45, Jan2021 Q46, Jan2021 Q47 … (+31) (38×)"
+    },
+    {
+     "h": "Corps étranger intra-oculaire (CEIO)",
+     "facts": [
+      "Souvent métallique : FER → sidérose ; CUIVRE → chalcose",
+      "Extraction par vitrectomie en urgence ; pronostic souvent réservé",
+      "Peut se compliquer d'endophtalmie"
+     ],
+     "traps": [
+      "⚠ un CEIO métallique ne doit pas être laissé en place « pour surveillance »"
+     ],
+     "vu": "Vu : Jan2017 Q33, Jan2018 Q34, Jan2020 Q50, Jan2021 Q47, Juin2023 Q13, Juin2023 Q15, Juin2023 Q16 … (+12) (19×)"
+    },
+    {
+     "h": "Endophtalmie post-traumatique / post-opératoire",
+     "facts": [
+      "Suspecter devant une douleur INSOMNIANTE + hypopion après plaie ou chirurgie",
+      "URGENCE thérapeutique : INJECTIONS INTRA-VITRÉENNES d'antibiotiques +++ ± vitrectomie ; ablation d'un CEIO",
+      "Facteurs de risque : plaie pénétrante, CEIO, masses cristalliniennes en chambre antérieure, retard de consultation"
+     ],
+     "traps": [
+      "⚠ antibiotiques par voie générale (IV / per os) ou collyres SEULS sont insuffisants : l'IVT est indispensable"
+     ],
+     "vu": "Vu : Jan2017 Q32, Jan2017 Q33, Jan2017 Q34, Juin2023 Q14, Juin2023 Q15, Juin2023 Q17, Juin2024 Q17 … (+8) (15×)"
+    },
+    {
+     "h": "Brûlures oculaires — gravité et CAT",
+     "facts": [
+      "Les brûlures par BASE (alcalines) sont PLUS GRAVES que par acide (pénétration profonde, lésions évolutives)",
+      "Geste le PLUS important = LAVAGE abondant immédiat, débuté SUR LES LIEUX (sérum physiologique ou eau)",
+      "Éverser les paupières + retirer les particules ; gravité jugée sur l'atteinte LIMBIQUE (++ pronostique) — classification de Roper-Hall"
+     ],
+     "traps": [
+      "⚠ « l'acide est plus grave que la base » est FAUX (piège classique)",
+      "⚠ la NEUTRALISATION n'est PAS le premier geste ; les corticoïdes ne se donnent JAMAIS d'emblée avant lavage",
+      "⚠ ne pas différer le lavage en attendant un transfert"
+     ],
+     "vu": "Vu : Jan2018 Q32, Jan2018 Q33, Jan2020 Q45, Jan2020 Q50, Jan2021 Q50, Jan2022 Q50, Juin2023 Q15 … (+14) (21×)"
+    },
+    {
+     "h": "Notions associées (Berlin, ophtalmie sympathique)",
+     "facts": [
+      "Œdème de Berlin = pâleur du pôle postérieur + macula « rouge cerise » après contusion (≠ OACR)",
+      "Ophtalmie sympathique = baisse de vision du 2ᵉ œil (sain) après plaie perforante de l'œil controlatéral (uvéite auto-immune tardive)"
+     ],
+     "traps": [
+      "⚠ l'ophtalmie sympathique n'est pas immédiate : elle est tardive et bilatéralise l'inflammation"
+     ],
+     "vu": "Vu : Jan2017 Q35, Jan2020 Q47, Jan2023 Q35, Juin2023 Q18 (4×)"
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "title": "TRAUMATISMES DE LA FACE",
+   "meta": "Chir. maxillo-faciale • ~6.00 Q/examen • 84 Q sur 14 sessions",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Fractures de Le Fort (étage moyen)",
+     "facts": [
+      "Le Fort I = mobilité du MAXILLAIRE seul (fracture horizontale basse)",
+      "Le Fort III = DISJONCTION CRANIO-FACIALE : mobilité de tout le massif facial p/r au crâne + béance antérieure + hématome « en lunettes »"
+     ],
+     "traps": [
+      "⚠ Le Fort II n'est ni purement maxillaire ni purement cranio-facial : c'est la pyramide naso-maxillaire (intermédiaire)"
+     ],
+     "vu": "Vu : Jan2020 Q22, Jan2021 Q20, Jan2022 Q19, Jan2023 Q40, Juin2023 Q40, Jan2024 Q39, Juin2024 Q38 … (+5) (12×)"
+    },
+    {
+     "h": "Fractures de la mandibule — sémiologie topographique",
+     "facts": [
+      "Branche HORIZONTALE → hypoesthésie labio-mentonnière (V3, nerf alvéolaire inférieur)",
+      "Parasymphyse → décalage de l'arcade dentaire ; Angle → atteinte V3 + limitation de l'ouverture buccale",
+      "Portion DENTÉE = risque INFECTIEUX (foyer ouvert dans la cavité buccale)"
+     ],
+     "traps": [
+      "⚠ une fracture de la portion non dentée n'a pas le même risque septique que la portion dentée"
+     ],
+     "vu": "Vu : Jan2017 Q38, Jan2017 Q40, Jan2017 Q41, Jan2018 Q36, Jan2018 Q38, Jan2020 Q20, Jan2020 Q23 … (+34) (41×)"
+    },
+    {
+     "h": "Fracture du condyle chez l'ENFANT",
+     "facts": [
+      "Risque évolutif majeur = ANKYLOSE temporo-mandibulaire + dysmorphose mandibulo-faciale (trouble de croissance)"
+     ],
+     "traps": [
+      "⚠ chez l'enfant le risque n'est PAS la pseudarthrose / la névralgie / l'ostéite, mais l'ankylose"
+     ],
+     "vu": "Vu : Jan2017 Q41, Jan2018 Q38, Jan2020 Q26, Jan2022 Q18, Jan2022 Q20, Jan2023 Q44, Juin2023 Q44 … (+8) (15×)"
+    },
+    {
+     "h": "Fracture du plancher de l'orbite (blow-out)",
+     "facts": [
+      "DIPLOPIE (incarcération du droit inférieur) + hypoesthésie V2 + énophtalmie + hémorragie sous-conjonctivale"
+     ],
+     "traps": [
+      "⚠ pas d'otorragie / rhinorrhée / trouble de l'articulé dentaire ; le rebord orbitaire SUPÉRIEUR n'est pas concerné"
+     ],
+     "vu": "Vu : Jan2017 Q39, Jan2017 Q40, Jan2020 Q24, Jan2020 Q25, Jan2021 Q21, Jan2022 Q21, Jan2022 Q22 … (+15) (22×)"
+    },
+    {
+     "h": "Fracture du malaire / zygomatique",
+     "facts": [
+      "Affaissement de la pommette + hypoesthésie sous-orbitaire (V2) + hémorragie sous-conjonctivale ± limitation d'ouverture buccale"
+     ],
+     "traps": [
+      "⚠ le blocage maxillo-mandibulaire (BMM) ne traite PAS le malaire (cf. mandibule)"
+     ],
+     "vu": "Vu : Jan2017 Q40, Jan2018 Q37, Jan2020 Q20, Jan2020 Q25, Jan2021 Q23, Jan2022 Q18, Jan2022 Q22 … (+12) (19×)"
+    },
+    {
+     "h": "Imagerie du traumatisé facial",
+     "facts": [
+      "Examen de référence = TDM (scanner) du massif facial (coupes axiales + coronales + 3D)"
+     ],
+     "traps": [
+      "⚠ ni IRM, ni orthopantomogramme seul, ni EMG, ni PET-scan en première intention"
+     ],
+     "vu": "Vu : Jan2017 Q43, Nx2026 Q43 (2×)"
+    },
+    {
+     "h": "Plaies de la face — règles",
+     "facts": [
+      "Morsure de chien jugale vue > 24 h → LAVAGE + PARAGE, SANS suture (cicatrisation dirigée)",
+      "Ligne lobule de l'oreille → commissure labiale : structures nobles = nerf FACIAL (VII) + canal de STÉNON (parotidien) + glande parotide"
+     ],
+     "traps": [
+      "⚠ ne jamais suturer d'emblée / reconstruire (lambeau, greffe) une morsure de chien souillée vue tardivement",
+      "⚠ le canal de WHARTON (submandibulaire) n'est PAS sur cette ligne jugale"
+     ],
+     "vu": "Vu : Jan2018 Q46, Jan2018 Q47, Jan2020 Q21, Jan2021 Q23, Jan2022 Q25, Jan2023 Q39, Juin2023 Q38 … (+7) (14×)"
+    },
+    {
+     "h": "Urgences vitales du traumatisme facial",
+     "facts": [
+      "Les 2 urgences VITALES = HÉMORRAGIE + OBSTRUCTION des voies aériennes / corps étranger intra-buccal"
+     ],
+     "traps": [
+      "⚠ une section du nerf facial n'est PAS une urgence VITALE (c'est une urgence fonctionnelle) — clé officielle parfois discutable sur ce point"
+     ],
+     "vu": "Vu : Jan2017 Q39, Jan2018 Q37, Jan2018 Q46, Jan2021 Q21, Nx2026 Q42 (5×)"
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "title": "APPAREIL OTOLOGIQUE (OTITES & SURDITÉS)",
+   "meta": "ORL • ~4.86 Q/examen • 68 Q sur 14 sessions",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Tympanométrie — décision diagnostique (surdité de transmission, tympan normal)",
+     "facts": [
+      "Courbe PLATE (type B) → otite séro-muqueuse (OSM)",
+      "Pic centré sur 0 + compliance NORMALE → OTOSPONGIOSE (fixation stapédienne, Valsalva +)",
+      "Compliance DIMINUÉE → fixation de la tête du marteau",
+      "Compliance ÉLEVÉE / ample → LUXATION de la chaîne ossiculaire"
+     ],
+     "traps": [
+      "⚠ devant ST à tympan normal + tympanogramme plat, le diagnostic est l'OSM (pas l'otospongiose)"
+     ],
+     "vu": "Vu : Jan2017 Q4, Jan2017 Q5, Jan2018 Q1, Jan2018 Q6, Jan2020 Q1, Jan2020 Q3, Jan2020 Q8 … (+22) (29×)"
+    },
+    {
+     "h": "Otospongiose",
+     "facts": [
+      "Tympan NORMAL, surdité de transmission, Valsalva POSITIVE, Rinne négatif, Weber latéralisé du côté sourd",
+      "À différencier d'une luxation ossiculaire par la tympanométrie + TDM des rochers / oreille moyenne"
+     ],
+     "traps": [
+      "⚠ PEA et IRM ne sont pas les examens clés (TDM oreille moyenne ++)"
+     ],
+     "vu": "Vu : Jan2017 Q5, Jan2017 Q10, Jan2018 Q1, Jan2018 Q4, Jan2018 Q6, Jan2020 Q1, Jan2020 Q3 … (+23) (30×)"
+    },
+    {
+     "h": "Otite séro-muqueuse (OSM)",
+     "facts": [
+      "Tympan mat, niveau / bulles derrière un tympan INTACT, surdité de TRANSMISSION, tympanogramme plat",
+      "OSM UNILATÉRALE chez l'ADULTE → rechercher en PREMIER un CANCER DU CAVUM (rhinocavoscopie obligatoire)",
+      "OSM chez l'enfant → végétations adénoïdes"
+     ],
+     "traps": [
+      "⚠ l'OSM ne donne PAS de surdité de perception",
+      "⚠ ne pas banaliser une OSM unilatérale de l'adulte : c'est un cancer du cavum jusqu'à preuve du contraire"
+     ],
+     "vu": "Vu : Jan2017 Q3, Jan2017 Q4, Jan2018 Q1, Jan2018 Q4, Jan2020 Q1, Jan2020 Q8, Jan2021 Q1 … (+19) (26×)"
+    },
+    {
+     "h": "Otite moyenne aiguë (OMA)",
+     "facts": [
+      "OMA collectée = otalgie + tympan BOMBÉ ± fièvre / otorrhée",
+      "Paracentèse si : OMA hyperalgique, compliquée, fièvre persistante, nourrisson < 3 mois",
+      "Récidives favorisées par : RGO, tabagisme passif, végétations, crèche, carence martiale"
+     ],
+     "traps": [
+      "⚠ une tuméfaction inflammatoire RÉTRO-auriculaire (décollement du pavillon) signe une MASTOÏDITE, pas une OMA simple",
+      "⚠ le coton-tige n'est pas un facteur de récidive d'OMA"
+     ],
+     "vu": "Vu : Jan2017 Q1, Jan2017 Q10, Jan2018 Q1, Jan2018 Q4, Jan2018 Q5, Jan2018 Q13, Jan2020 Q1 … (+35) (42×)"
+    },
+    {
+     "h": "Otite moyenne chronique (OMC) — cholestéatomateuse vs simple",
+     "facts": [
+      "OMC CHOLESTÉATOMATEUSE : otorrhée FÉTIDE tenace + perforation MARGINALE + débris épidermiques / masse blanchâtre — dangereuse",
+      "OMC SIMPLE : perforation NON marginale (centrale), tympanosclérose, lyse ossiculaire, perforation séquellaire"
+     ],
+     "traps": [
+      "⚠ une perforation centrale + tympanosclérose = OMC SIMPLE, pas cholestéatome",
+      "⚠ l'otite tuberculeuse donne une otorrhée traînante SANS cholestéatome + perforations multiples / tympan nécrotique"
+     ],
+     "vu": "Vu : Jan2017 Q1, Jan2017 Q2, Jan2017 Q10, Jan2018 Q7, Jan2020 Q4, Jan2021 Q1, Jan2021 Q2 … (+18) (25×)"
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "title": "CANCERS ORL (LARYNX · CAVUM · VADS)",
+   "meta": "ORL • ~4.00 Q/examen • 56 Q sur 14 sessions",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Cancer du LARYNX",
+     "facts": [
+      "Signe d'appel ++ = DYSPHONIE chronique (± dyspnée, dysphagie, ADP) chez un sujet alcoolo-tabagique",
+      "Mobilité des cordes vocales → laryngoscopie INDIRECTE / nasofibroscopie (patient éveillé)",
+      "Biopsie + bilan d'extension → laryngoscopie DIRECTE (sous AG) ; panendoscopie des VADS pour tumeurs synchrones"
+     ],
+     "traps": [
+      "⚠ l'hématémèse n'est PAS un signe d'appel de cancer laryngé",
+      "⚠ la laryngoscopie directe (AG) n'évalue PAS la mobilité cordale (cordes immobilisées par la curarisation)"
+     ],
+     "vu": "Vu : Jan2017 Q17, Jan2017 Q18, Jan2018 Q14, Jan2020 Q13, Jan2020 Q14, Jan2021 Q9, Jan2021 Q12 … (+23) (30×)"
+    },
+    {
+     "h": "Laryngectomie — totale vs partielle",
+     "facts": [
+      "Laryngectomie TOTALE = traitement de choix des T4 : curage ganglionnaire, trachéostomie DÉFINITIVE, perte de la voix laryngée, alimentation orale reprise après cicatrisation",
+      "Contre-indications à la chirurgie PARTIELLE : mauvais état respiratoire, aryténoïdes fixés, extension sous-glottique, extension pré-épiglottique massive"
+     ],
+     "traps": [
+      "⚠ la commissure antérieure n'est pas en soi une contre-indication à la laryngectomie partielle",
+      "⚠ après laryngectomie totale la respiration se fait par le trachéostome, pas par les voies naturelles"
+     ],
+     "vu": "Vu : Jan2017 Q18, Jan2018 Q14, Jan2020 Q14, Jan2021 Q13, Jan2021 Q14, Jan2022 Q14, Juin2023 Q31 … (+4) (11×)"
+    },
+    {
+     "h": "Cancer du CAVUM (UCNT)",
+     "facts": [
+      "4 syndromes : otologique + rhinologique + neurologique + ganglionnaire",
+      "ADP cervicale haute/postérieure, épistaxis récidivante, obstruction nasale unilatérale, atteinte des nerfs crâniens (diplopie/VI)",
+      "Virus associé = EBV ; tumeur très lymphophile ; traitement = RADIO- CHIMIOthérapie (non chirurgical)"
+     ],
+     "traps": [
+      "⚠ la DYSPHAGIE n'est PAS un signe du cancer du cavum (piège fréquent)",
+      "⚠ le cavum ne se traite pas chirurgicalement en première intention"
+     ],
+     "vu": "Vu : Jan2017 Q19, Jan2017 Q20, Jan2018 Q15, Jan2020 Q15, Jan2021 Q11, Juin2023 Q29, Jan2024 Q11 … (+4) (11×)"
+    },
+    {
+     "h": "Adénopathie / masse cervicale et examen clé",
+     "facts": [
+      "Masse latéro-cervicale dure + alcoolo-tabac + otalgie/dysphonie → 1ᵉʳ examen = NASOFIBROSCOPIE (recherche du primitif)",
+      "Ulcération buccale maligne : induration, bords irréguliers surélevés, ADP dure/fixe, saignement au contact → examen CLÉ = BIOPSIE (anatomopathologie)",
+      "Masse médiane sous-hyoïdienne mobile à la protraction de la langue = KYSTE DU TRACTUS THYRÉOGLOSSE"
+     ],
+     "traps": [
+      "⚠ ne JAMAIS biopsier / exérérer le ganglion en premier devant une ADP cervicale suspecte (nasofibroscopie d'abord)"
+     ],
+     "vu": "Vu : Jan2018 Q16, Jan2020 Q19, Jan2022 Q15, Jan2023 Q10, Jan2023 Q15, Juin2023 Q37, Jan2024 Q9 … (+6) (13×)"
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "title": "PARALYSIE FACIALE PÉRIPHÉRIQUE",
+   "meta": "ORL • ~3.57 Q/examen • 50 Q sur 14 sessions",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Orientation étiologique de la PFP",
+     "facts": [
+      "Vésicules dans la conque / zona → PFP ZOSTÉRIENNE (syndrome de Ramsay-Hunt, VZV)",
+      "Début brutal + otoscopie normale + sans surdité ni vertige → PFP IDIOPATHIQUE (a frigore, dx d'élimination, évolution souvent favorable, peut être complète)",
+      "Installation progressive + surdité de perception RÉTRO-cochléaire + vertige → NEURINOME de l'acoustique"
+     ],
+     "traps": [
+      "⚠ la PFP a frigore ne comporte ni vésicules, ni vertige, ni surdité de perception, ni trouble sensitif de la face",
+      "⚠ une PFP PÉRIPHÉRIQUE atteint les territoires SUPÉRIEUR + inférieur ; une atteinte CENTRALE épargne le front (territoire supérieur)"
+     ],
+     "vu": "Vu : Jan2017 Q8, Jan2017 Q9, Jan2018 Q2, Jan2018 Q3, Jan2018 Q10, Jan2018 Q11, Jan2018 Q12 … (+43) (50×)"
+    },
+    {
+     "h": "Tests TOPOGRAPHIQUES vs tests de GRAVITÉ",
+     "facts": [
+      "Tests TOPOGRAPHIQUES (localisation) = réflexe stapédien + test de Schirmer + électrogustométrie",
+      "Tests de GRAVITÉ (pronostic) = testing musculaire + EMG + ÉlectroNeuronoGraphie (ENoG)"
+     ],
+     "traps": [
+      "⚠ ne pas confondre : Schirmer/stapédien/gustométrie LOCALISENT, ils n'évaluent pas la gravité",
+      "⚠ certaines clés officielles mélangent topographie et gravité — la gravité repose sur testing + EMG + ENoG"
+     ],
+     "vu": "Vu : Jan2017 Q8, Jan2017 Q9, Jan2018 Q3, Jan2018 Q10, Jan2018 Q12, Jan2020 Q5, Jan2020 Q10 … (+21) (28×)"
+    },
+    {
+     "h": "Localisation lésionnelle sur le trajet du VII",
+     "facts": [
+      "Schirmer abaissé (larmoiement aboli) → atteinte LABYRINTHIQUE / proximale (au niveau ou au-dessus du ganglion géniculé)",
+      "Réflexe stapédien aboli + goût altéré mais Schirmer NORMAL → portion TYMPANIQUE",
+      "Réflexe stapédien PRÉSENT + goût altéré → portion MASTOÏDIENNE (basse)"
+     ],
+     "traps": [
+      "⚠ une fracture du rocher passant par le ganglion géniculé abolit le réflexe stapédien"
+     ],
+     "vu": "Vu : Jan2018 Q10, Jan2018 Q12, Jan2021 Q7, Jan2022 Q8, Jan2023 Q5, Juin2023 Q25, Jan2024 Q7 … (+6) (13×)"
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "title": "GLAUCOMES",
+   "meta": "Ophtalmologie • ~3.36 Q/examen • 47 Q sur 14 sessions",
+   "src": "Excavation glaucomateuse : règle ISNT (Inf > Sup > Nasal > Temporal) Glaucome chronique à angle ouvert (GCAO)",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "Obstacle TRABÉCULAIRE à l'écoulement ; cécité IRRÉVERSIBLE (atteinte du nerf optique)",
+      "Diagnostic : HTO + champ visuel + excavation papillaire (règle ISNT) + angle OUVERT à la gonioscopie ; souvent asymétrique, héréditaire",
+      "Traitement MÉDICAL en 1ᵉʳ (collyres hypotonisants) ± laser SLT ± trabéculectomie ; surveillance = TO + champ visuel"
+     ],
+     "traps": [
+      "⚠ la cécité du GCAO n'est PAS réversible",
+      "⚠ pas de myosis dans la prise en charge du GCAO (≠ crise aiguë)"
+     ],
+     "vu": "Vu : Jan2017 Q26, Jan2018 Q29, Jan2018 Q30, Jan2020 Q41, Jan2021 Q41, Jan2022 Q40, Jan2024 Q25 … (+7) (14×)"
+    },
+    {
+     "h": "Glaucome aigu par fermeture de l'angle (GFA)",
+     "facts": [
+      "BLOCAGE PUPILLAIRE = primum movens → fermeture de l'angle → HTO majeure brutale",
+      "SEMI-MYDRIASE aréflexique, cercle périkératique, œdème de cornée, chambre antérieure étroite, douleur + BAV brutales, œil rouge",
+      "Traitement de la CRISE : hospitalisation + acétazolamide + mannitol + myotiques (pilocarpine) + antiglaucomateux ; traitement DÉFINITIF/préventif = IRIDOTOMIE laser des DEUX yeux"
+     ],
+     "traps": [
+      "⚠ le GFA donne une SEMI-MYDRIASE, PAS un myosis (piège majeur)",
+      "⚠ JAMAIS de mydriatiques / atropine dans un GFA",
+      "⚠ facteurs de risque = HYPERMÉTROPIE + mydriase + stress — PAS le diabète ni l'HTA ; ne survient pas sur un œil parfaitement sain (angle étroit préexistant)"
+     ],
+     "vu": "Vu : Jan2017 Q25, Jan2018 Q30, Juin2023 Q8, Juin2023 Q12, Jan2024 Q26, Juin2024 Q2, Juin2024 Q3 … (+14) (21×)"
+    },
+    {
+     "h": "Glaucome congénital",
+     "facts": [
+      "Anomalie de l'angle irido-cornéen ; URGENCE CHIRURGICALE",
+      "Buphtalmie (gros œil) + larmoiement + photophobie, souvent bilatéral ; mesure du TO sous anesthésie générale ; risque d'amblyopie"
+     ],
+     "traps": [
+      "⚠ pas d'énophtalmie (au contraire : buphtalmie)",
+      "⚠ le traitement n'est pas médical : il est chirurgical"
+     ],
+     "vu": "Vu : Jan2017 Q23, Jan2021 Q42, Jan2022 Q39, Jan2023 Q30, Jan2024 Q25 (5×)"
+    },
+    {
+     "h": "Médicaments antiglaucomateux",
+     "facts": [
+      "Familles : prostaglandines + bêta-bloquants + alpha-2-AGONISTES + inhibiteurs de l'anhydrase carbonique (± myotiques)"
+     ],
+     "traps": [
+      "⚠ ne font PAS partie des antiglaucomateux : antimitotiques, alpha-BLOQUANTS, inhibiteurs calciques, IPP"
+     ],
+     "vu": "Vu : Jan2018 Q31, Jan2022 Q44, Juin2023 Q9, Jan2024 Q26, Jan2024 Q27, Juin2024 Q3, Oct2024 Q21 … (+3) (10×)"
+    }
+   ]
+  },
+  {
+   "r": 7,
+   "title": "CAT : ADÉNOPATHIE CERVICALE & NODULE THYROÏDIEN",
+   "meta": "ORL • ~3.21 Q/examen • 45 Q sur 14 sessions",
+   "src": "Nodule thyroïdien : EU-TIRADS + cytologie de Bethesda Nodule thyroïdien — bilan de 1ʳᵉ intention",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "1ʳᵉ intention = TSH + ÉCHOGRAPHIE thyroïdienne (EU-TIRADS)",
+      "Cytoponction conditionnée par la TAILLE + le score EU-TIRADS (ex. TIRADS 4 → cytoponction ; < 1 cm même TIRADS 5 → surveillance)",
+      "Cytologie de Bethesda : II → surveillance ; IV → chirurgie ; malignité CONFIRMÉE par l'anatomopathologie seule"
+     ],
+     "traps": [
+      "⚠ T3/T4, scintigraphie, calcitonine ne sont PAS systématiques d'emblée",
+      "⚠ la cytoponction n'est PAS systématique pour tout nodule",
+      "⚠ le SEXE féminin n'est pas un signe de gravité ; le carcinome MÉDULLAIRE ne fixe PAS l'iode radioactif (traitement chirurgie ± chimio/RT)"
+     ],
+     "vu": "Vu : Jan2017 Q6, Jan2017 Q7, Jan2018 Q9, Jan2018 Q21, Jan2020 Q12, Jan2020 Q16, Jan2021 Q15 … (+38) (45×)"
+    },
+    {
+     "h": "Adénopathie cervicale — démarche",
+     "facts": [
+      "ADP chronique → imagerie cervicale + thoracique + NFS + VS/CRP",
+      "ADP métastatique → recherche du primitif + PANENDOSCOPIE des VADS (le primitif peut rester inconnu)",
+      "ADP sus-claviculaire GAUCHE (Troisier) → origine pulmonaire / digestive / hémopathie / TB",
+      "Masse cervicale chronique + alcoolo-tabac + dysphonie → ADP métastatique d'un CANCER DU LARYNX"
+     ],
+     "traps": [
+      "⚠ la cervicotomie / biopsie ganglionnaire n'est JAMAIS le 1ᵉʳ geste",
+      "⚠ les sérologies ne sont pas systématiques devant toute ADP"
+     ],
+     "vu": "Vu : Jan2017 Q7, Jan2018 Q21, Jan2020 Q16, Jan2021 Q18, Jan2023 Q16, Jan2023 Q17, Juin2023 Q35 … (+13) (20×)"
+    }
+   ]
+  },
+  {
+   "r": 8,
+   "title": "CANCÉROLOGIE MAXILLO-FACIALE",
+   "meta": "Chir. maxillo-faciale • ~3.21 Q/examen • 45 Q sur 14 sessions",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Tumeurs MALIGNES des maxillaires / mandibule",
+     "facts": [
+      "Évolution RAPIDE, signe de VINCENT (hypoesthésie V3 mandibulaire / V2 maxillaire), mobilités dentaires, révélation par une complication ou perte dentaire spontanée",
+      "Champ histologique LARGE (odontogènes ET non odontogènes) ; extension possible (maxillaire → exophtalmie) ; fatales si non traitées"
+     ],
+     "traps": [
+      "⚠ « jamais de curage ganglionnaire » est FAUX",
+      "⚠ « évolution lente » est FAUX pour les tumeurs malignes"
+     ],
+     "vu": "Vu : Jan2018 Q50, Jan2021 Q28, Jan2022 Q26, Jan2022 Q27, Juin2023 Q47, Jan2024 Q46, Juin2024 Q34 … (+5) (12×)"
+    },
+    {
+     "h": "Critères radiologiques bénin / malin",
+     "facts": [
+      "BÉNIGNITÉ : soufflure des corticales + refoulement du nerf alvéolaire inférieur (NAI) + rhizalyse (lyse des racines)",
+      "MALIGNITÉ : RUPTURE des corticales + image de « DENTS FLOTTANTES » (lyse osseuse avec racines intègres)"
+     ],
+     "traps": [
+      "⚠ des dents flottantes (os détruit, racines intactes) orientent vers la malignité, pas la bénignité"
+     ],
+     "vu": "Vu : Jan2017 Q37, Jan2018 Q49, Jan2020 Q28, Jan2021 Q26, Jan2023 Q50, Nx2025 Q2, Nx2025 Q4 (7×)"
+    },
+    {
+     "h": "Tumeurs des glandes salivaires & cavité buccale",
+     "facts": [
+      "Adénome PLÉOMORPHE (tumeur mixte) = tumeur parotidienne la PLUS FRÉQUENTE : FERME, INDOLORE, sans PF, sans ADP",
+      "Cancer de la cavité buccale = carcinome ÉPIDERMOÏDE ; biopsie = clé, scanner = os, IRM = parties molles, panendoscopie = 2ᵉ localisation"
+     ],
+     "traps": [
+      "⚠ PF + douleur + ADP devant une tumeur parotidienne orientent vers la MALIGNITÉ (pas l'adénome pléomorphe)",
+      "⚠ l'imagerie ne remplace pas la biopsie pour le diagnostic de cancer buccal"
+     ],
+     "vu": "Vu : Jan2017 Q46, Jan2017 Q49, Jan2018 Q44, Jan2021 Q31, Jan2022 Q32, Jan2023 Q46, Juin2023 Q49 … (+6) (13×)"
+    }
+   ]
+  },
+  {
+   "r": 9,
+   "title": "INFECTIONS RHINO-PHARYNGO-LARYNGÉES",
+   "meta": "ORL • ~3.07 Q/examen • 43 Q sur 14 sessions",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Angines",
+     "facts": [
+      "MNI : angine érythémato-pultacée + ASTHÉNIE + RASH + SPLÉNOMÉGALIE (EBV, syndrome mononucléosique)",
+      "Angine UNILATÉRALE ulcéreuse → angine de VINCENT (fuso-spirillaire)"
+     ],
+     "traps": [
+      "⚠ « NFS normale » dans la MNI est FAUX (lymphocytose avec lymphocytes atypiques)"
+     ],
+     "vu": "Vu : Jan2017 Q16, Jan2018 Q8, Jan2020 Q11, Jan2022 Q7, Jan2023 Q4, Juin2023 Q24, Jan2024 Q8 … (+6) (13×)"
+    },
+    {
+     "h": "Rhinosinusite maxillaire aiguë",
+     "facts": [
+      "Souvent VIRALE, guérison spontanée fréquente ; diagnostic CLINIQUE ; douleur exacerbée par l'ANTÉFLEXION",
+      "Critères d'origine BACTÉRIENNE : douleur infra-orbitaire unilatérale persistante/croissante + rhinorrhée de plus en plus purulente",
+      "Sinusite récidivante/unilatérale → rechercher une origine DENTAIRE (prémolaires/molaires, cacosmie)"
+     ],
+     "traps": [
+      "⚠ TDM, prélèvement bactériologique et antibiotiques ne sont PAS systématiques",
+      "⚠ sinusite « bloquée » = compliquée : accentuation des douleurs + DISPARITION de la rhinorrhée (risque abcès cérébral)"
+     ],
+     "vu": "Vu : Jan2017 Q11, Jan2017 Q12, Jan2018 Q18, Jan2021 Q10, Jan2023 Q11, Jan2023 Q13, Juin2023 Q28 … (+8) (15×)"
+    },
+    {
+     "h": "Pathologies de l'enfant",
+     "facts": [
+      "Ethmoïdite aiguë = complication de rhinopharyngite : fièvre élevée + œdème sous-orbitaire (risque orbitaire) — ne guérit PAS spontanément",
+      "Rhinopharyngite = maladie d'ADAPTATION, virale, guérison spontanée ; complications : OMA, abcès rétropharyngé, ethmoïdite, torticolis de Grisel"
+     ],
+     "traps": [
+      "⚠ les BACTÉRIES ne sont pas les principaux agents de la rhinopharyngite ; antibiotiques non systématiques"
+     ],
+     "vu": "Vu : Jan2017 Q13, Jan2018 Q20, Jan2022 Q17, Jan2023 Q14, Jan2024 Q13, Juin2024 Q49, Oct2024 Q45 … (+2) (9×)"
+    },
+    {
+     "h": "Rhinite allergique",
+     "facts": [
+      "Hypersensibilité de TYPE I (IgE) ; associée à l'asthme ; terrain familial ; classification ARIA (durée + retentissement)",
+      "Diagnostic = interrogatoire + tests cutanés (prick-test + si papule > 3 mm) ; traitement minimal = antihistaminiques"
+     ],
+     "traps": [
+      "⚠ la sensibilisation allergénique initiale est ASYMPTOMATIQUE (les symptômes apparaissent au ré-contact)"
+     ],
+     "vu": "Vu : Jan2017 Q14, Jan2017 Q15, Jan2018 Q19, Jan2020 Q17, Jan2020 Q18, Jan2021 Q8 (6×)"
+    }
+   ]
+  },
+  {
+   "r": 10,
+   "title": "ŒIL ROUGE",
+   "meta": "Ophtalmologie • ~3.07 Q/examen • 43 Q sur 14 sessions",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Cadre nosologique de l'œil rouge",
+     "facts": [
+      "Rouge NON douloureux SANS BAV → conjonctivite / hémorragie sous-conjonctivale / épisclérite",
+      "Rouge DOULOUREUX SANS BAV → sclérite",
+      "Rouge DOULOUREUX AVEC BAV → URGENCES : GFA + uvéite antérieure + kératite/ulcère herpétique"
+     ],
+     "traps": [
+      "⚠ un œil rouge douloureux AVEC baisse de vision n'est jamais banal : éliminer GFA, uvéite, kératite"
+     ],
+     "vu": "Vu : Jan2017 Q28, Jan2017 Q29, Jan2018 Q25, Jan2020 Q35, Jan2020 Q39, Jan2021 Q33, Jan2021 Q35 … (+36) (43×)"
+    },
+    {
+     "h": "Conjonctivites",
+     "facts": [
+      "Allergique : prurit + chémosis, mastocytes/histamine → ANTIHISTAMINIQUES (forme giganto-papillaire = porteurs de lentilles)",
+      "Virale : très contagieuse, ADP PRÉTRAGIENNE ; Bactérienne : sécrétions purulentes → ANTIBIOTIQUES collyre + lavage"
+     ],
+     "traps": [
+      "⚠ pas de corticoïdes dans une conjonctivite virale ou bactérienne non étiquetée"
+     ],
+     "vu": "Vu : Jan2017 Q28, Jan2021 Q40, Jan2022 Q42, Jan2022 Q45, Jan2023 Q22, Jan2024 Q28, Jan2024 Q29 … (+4) (11×)"
+    },
+    {
+     "h": "Épisclérite vs sclérite",
+     "facts": [
+      "ÉPISCLÉRITE : rougeur localisée, bénigne, qui BLANCHIT à la néosynéphrine (test +)",
+      "SCLÉRITE : douleur profonde, ne blanchit PAS à la néosynéphrine, impose un bilan ÉTIOLOGIQUE général"
+     ],
+     "traps": [
+      "⚠ confondre les deux fait manquer une maladie de système derrière une sclérite"
+     ],
+     "vu": "Vu : Jan2023 Q22, Juin2023 Q1, Jan2024 Q19, Juin2024 Q1, Oct2024 Q14, Nov2024 Q1, Nx2025 Q16 … (+2) (9×)"
+    },
+    {
+     "h": "Kératite / ulcère herpétique",
+     "facts": [
+      "Ulcère DENDRITIQUE (test à la FLUORESCÉINE) + HYPOesthésie cornéenne = HERPÈS (HSV) → ANTIVIRAUX",
+      "Forme PSEUDO-dendritique chez un porteur de LENTILLES → amibiase (Acanthamoeba) → anti-amibiens"
+     ],
+     "traps": [
+      "⚠ les CORTICOÏDES sont CONTRE-INDIQUÉS dans la kératite herpétique (risque de PERFORATION) — piège critique"
+     ],
+     "vu": "Vu : Jan2017 Q29, Jan2018 Q25, Jan2020 Q39, Jan2021 Q33, Jan2021 Q40, Jan2023 Q21, Juin2023 Q1 … (+14) (21×)"
+    }
+   ]
+  },
+  {
+   "r": 11,
+   "title": "CELLULITES CERVICO-FACIALES D'ORIGINE DENTAIRE",
+   "meta": "Chir. maxillo-faciale • ~2.86 Q/examen • 40 Q sur 14 sessions",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Cellulite cervico-faciale d'origine dentaire — principes",
+     "facts": [
+      "Infection POLYMICROBIENNE (anaérobies +++) d'origine dentaire",
+      "Expression : comblement vestibulaire + trismus + ADP sous-maxillaire + pus au collet dentaire ± dyspnée",
+      "Traitement précoce → bon pronostic ; drainage chirurgical SI collectée/abcédée"
+     ],
+     "traps": [
+      "⚠ les AINS sont PROSCRITS (contre-indiqués) — favorisent l'extension (piège le plus répété)",
+      "⚠ l'ÉPISTAXIS n'est pas un signe de cellulite (faux fréquent)",
+      "⚠ le drainage n'est pas « toujours » indiqué : seulement si collection"
+     ],
+     "vu": "Vu : Jan2017 Q36, Jan2017 Q42, Jan2017 Q50, Jan2018 Q39, Jan2018 Q45, Jan2018 Q48, Jan2020 Q27 … (+33) (40×)"
+    },
+    {
+     "h": "Gravité et complications",
+     "facts": [
+      "3 signes de GRAVITÉ = gêne RESPIRATOIRE + à la DÉGLUTITION + à l'ÉLOCUTION",
+      "Complications : thrombophlébite du sinus CAVERNEUX + MÉDIASTINITE (diffusion postérieure) — pronostic vital engagé"
+     ],
+     "traps": [
+      "⚠ une cellulite diffuse n'est jamais bénigne : risque de médiastinite mortelle"
+     ],
+     "vu": "Vu : Jan2017 Q36, Jan2018 Q48, Jan2020 Q30, Jan2022 Q29, Jan2023 Q48, Jan2023 Q49, Juin2023 Q45 … (+7) (14×)"
+    },
+    {
+     "h": "Lithiases salivaires (accidents)",
+     "facts": [
+      "Accidents MÉCANIQUES = hernie salivaire + colique salivaire (liés au repas)",
+      "Accidents INFECTIEUX = whartonite + sténonite + sous-maxillite (sous- mandibulite) aiguë"
+     ],
+     "traps": [
+      "⚠ l'articulé dentaire désigne la relation OCCLUSALE maxillo-mandibulaire (à ne pas confondre avec les accidents lithiasiques)"
+     ],
+     "vu": "Vu : Jan2017 Q50, Jan2018 Q45, Jan2020 Q32, Jan2021 Q32, Jan2022 Q33, Jan2023 Q47, Juin2023 Q50 … (+6) (13×)"
+    }
+   ]
+  },
+  {
+   "r": 12,
+   "title": "CATARACTES",
+   "meta": "Ophtalmologie • ~1.86 Q/examen • 26 Q sur 14 sessions",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Bilan pré-opératoire & calcul de l'implant",
+     "facts": [
+      "Calcul de l'implant (IOL) = kératométrie + LONGUEUR AXIALE + constante A"
+     ],
+     "traps": [
+      "⚠ ni l'épaisseur cornéenne ni l'épaisseur du cristallin n'entrent dans le calcul de l'implant"
+     ],
+     "vu": "Vu : Jan2020 Q34, Nx2026 Q21 (2×)"
+    },
+    {
+     "h": "Formes cliniques typiques",
+     "facts": [
+      "Cataracte DIABÉTIQUE : précoce, sous-capsulaire postérieure, aspect « tempête de neige », parfois totale",
+      "Cataracte sous-capsulaire postérieure → BAV de PRÈS prédominante (diabète, corticoïdes, post-contusion)",
+      "Cataracte NUCLÉAIRE → diplopie MONOCULAIRE + myopie d'indice (longueur axiale normale)"
+     ],
+     "traps": [
+      "⚠ une diplopie MONOCULAIRE oriente vers une cataracte, PAS vers une paralysie oculomotrice (qui donne une diplopie binoculaire)"
+     ],
+     "vu": "Vu : Jan2017 Q22, Jan2018 Q23, Jan2018 Q26, Jan2018 Q27, Jan2020 Q33, Jan2020 Q34, Jan2020 Q36 … (+19) (26×)"
+    },
+    {
+     "h": "Cataracte congénitale",
+     "facts": [
+      "URGENCE (risque d'amblyopie) ; rechercher embryofœtopathie / TORCH (rubéole) ; traitement chirurgical + rééducation ; peut être héréditaire, associée au glaucome congénital",
+      "Leucocorie → évoquer rétinoblastome / cataracte congénitale / persistance du vitré primitif"
+     ],
+     "traps": [
+      "⚠ la cataracte congénitale n'est pas « purement médicale » et ne s'opère pas « après 5 ans » : prise en charge précoce"
+     ],
+     "vu": "Vu : Jan2017 Q22, Jan2018 Q23, Jan2018 Q26, Jan2018 Q27, Jan2020 Q42, Jan2022 Q36, Jan2023 Q20 … (+1) (8×)"
+    },
+    {
+     "h": "Complications de la chirurgie",
+     "facts": [
+      "Cataracte SECONDAIRE = opacification de la capsule postérieure après chirurgie (traitement : capsulotomie YAG)",
+      "ENDOPHTALMIE = complication la plus grave : prophylaxie par bétadine + céfuroxime intracamérulaire ; traitement = IVT antibiotiques"
+     ],
+     "traps": [
+      "⚠ la « cataracte secondaire » n'est pas une récidive du cristallin (déjà retiré) mais une opacification capsulaire"
+     ],
+     "vu": "Vu : Jan2020 Q37, Jan2020 Q38, Jan2020 Q40, Jan2021 Q37, Jan2021 Q38, Jan2022 Q35, Ratt2025 Q48 (7×)"
+    }
+   ]
+  },
+  {
+   "r": 13,
+   "title": "LIMITATION DE L'OUVERTURE BUCCALE",
+   "meta": "Chir. maxillo-faciale • ~1.79 Q/examen • 25 Q sur 14 sessions",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Blocage maxillo-mandibulaire (BMM) — indication",
+     "facts": [
+      "Le BMM est indiqué dans le traitement d'une fracture MANDIBULAIRE"
+     ],
+     "traps": [
+      "⚠ le BMM ne traite PAS les fractures du malaire, du plancher de l'orbite, des os propres du nez, ni de l'arcade zygomatique"
+     ],
+     "vu": "Vu : Nx2025 Q10, Ratt2025 Q25 (2×)"
+    },
+    {
+     "h": "Constriction des mâchoires — TRANSITOIRE vs PERMANENTE",
+     "facts": [
+      "Constriction TRANSITOIRE (réversible) = TÉTANOS (trismus) +++",
+      "Constriction PERMANENTE (organique, fixée) = ankylose temporo-mandibulaire + maladie de Langenbeck + sclérose des parties molles POST-RADIQUE + hématome CALCIFIÉ du muscle temporal"
+     ],
+     "traps": [
+      "⚠ classer le tétanos en constriction PERMANENTE est FAUX (il est transitoire)",
+      "⚠ classer l'ankylose / Langenbeck / sclérose post-radique / hématome calcifié en TRANSITOIRE est FAUX (ce sont des causes permanentes)",
+      "⚠ nuance : l'ankylose est intra-articulaire, la « constriction permanente » classique est extra-articulaire — mais la clé officielle regroupe l'ankylose avec les causes permanentes"
+     ],
+     "vu": "Vu : Jan2017 Q47, Jan2018 Q42, Jan2021 Q29, Jan2022 Q30, Jan2023 Q45, Juin2023 Q48, Jan2024 Q47 … (+5) (12×)"
+    },
+    {
+     "h": "Ankylose temporo-mandibulaire BILATÉRALE de l'enfant",
+     "facts": [
+      "SOUVENT secondaire à une fracture SOUS-CONDYLIENNE ; entraîne une micro- rétrognathie SYMÉTRIQUE (car bilatérale)",
+      "RETENTIT sur l'hygiène bucco-dentaire ; diagnostic positif RADIO-CLINIQUE (clinique + imagerie)"
+     ],
+     "traps": [
+      "⚠ « évolue spontanément vers la guérison » est FAUX (traitement chirurgical nécessaire)",
+      "⚠ « micro-rétrognathie ASYMÉTRIQUE » est FAUX pour une forme bilatérale (l'asymétrie = atteinte unilatérale)",
+      "⚠ « diagnostic clinique » seul est FAUX (il est radio-CLINIQUE) ; « ne retentit pas sur l'hygiène » est FAUX"
+     ],
+     "vu": "Vu : Jan2017 Q47, Jan2017 Q48, Jan2018 Q42, Jan2018 Q43, Jan2020 Q31, Jan2021 Q29, Jan2021 Q30 … (+16) (23×)"
+    }
+   ]
+  },
+  {
+   "r": 14,
+   "title": "RÉTINOPATHIE DIABÉTIQUE",
+   "meta": "Ophtalmologie • ~1.64 Q/examen • 23 Q sur 14 sessions",
+   "src": "RD : classification ALFEDIAM / proliférante vs non proliférante Physiopathologie & dépistage",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "MICRO-angiopathie secondaire à l'hyperglycémie chronique (perte des péricytes, atteinte de la paroi vasculaire)",
+      "1ᵉʳ signe ophtalmoscopique = MICRO-ANÉVRISME ; rechercher une NÉPHROPATHIE associée",
+      "Surveillance = fond d'œil + angiographie à la fluorescéine (+ OCT pour l'œdème maculaire)"
+     ],
+     "traps": [
+      "⚠ ce n'est PAS une macro-angiopathie ; le 1ᵉʳ signe n'est ni l'hémorragie ni les exsudats mais le micro-anévrisme"
+     ],
+     "vu": "Vu : Jan2017 Q27, Jan2018 Q22, Jan2020 Q43, Jan2021 Q43, Jan2022 Q37, Jan2022 Q38, Jan2023 Q25 … (+16) (23×)"
+    },
+    {
+     "h": "Classification & traitement",
+     "facts": [
+      "Classification fondée sur la NÉOVASCULARISATION (proliférante vs non proliférante) + examen ophtalmoscopique",
+      "RD non proliférante = micro-anévrismes + exsudats (sans néovaisseaux)",
+      "Traitement : équilibre glycémique + contrôle des FdR (HTA, néphropathie) + LASER (PPR) si indiqué + anti-VEGF / corticoïdes IVT pour l'œdème maculaire"
+     ],
+     "traps": [
+      "⚠ la photocoagulation pan-rétinienne n'est PAS systématique d'emblée (selon le stade)",
+      "⚠ BAV brutale chez un diabétique → hémorragie intra-vitréenne ou décollement (forme proliférante)"
+     ],
+     "vu": "Vu : Jan2017 Q27, Jan2018 Q22, Jan2020 Q43, Jan2021 Q43, Jan2022 Q38, Jan2023 Q25, Jan2023 Q26 … (+6) (13×)"
+    }
+   ]
+  },
+  {
+   "r": 15,
+   "title": "GREFFE DE CORNÉE (KÉRATOPLASTIE)",
+   "meta": "Ophtalmologie • ~0.50 Q/examen • 7 Q sur 14 sessions",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Kératoplastie — indications",
+     "facts": [
+      "Indications : kératocône + taies/opacités + dystrophies + complications cornéennes de chirurgie de cataracte",
+      "Indication la PLUS FRÉQUENTE = KÉRATOCÔNE ; greffe la plus pratiquée au monde, bons résultats fonctionnels ; rejet à prévenir"
+     ],
+     "traps": [
+      "⚠ le kératocône (dystrophie ectasiante du sujet jeune, aggravée par le frottement oculaire) est la 1ʳᵉ indication, pas une contre-indication"
+     ],
+     "vu": "Vu : Jan2017 Q30, Jan2018 Q28, Jan2020 Q44, Jan2022 Q34, Jan2023 Q27, Jan2024 Q21, Nov2024 Q5 (7×)"
+    },
+    {
+     "h": "Don de cornée (contexte marocain)",
+     "facts": [
+      "Le don d'organes/de cornée est régi par la LOI (loi 16-98) ; banque des yeux = structure de conservation ; offre insuffisante → nécessité de promotion"
+     ],
+     "traps": [],
+     "vu": "Vu : Jan2017 Q30, Jan2020 Q44, Jan2022 Q34 (3×)"
+    }
+   ]
+  },
+  {
+   "r": 16,
+   "title": "RÉTINOBLASTOME",
+   "meta": "Ophtalmologie • ~0.50 Q/examen • 7 Q sur 14 sessions",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Rétinoblastome",
+     "facts": [
+      "Tumeur rétinienne MALIGNE la plus fréquente de l'ENFANT ; origine GÉNÉTIQUE (forme bilatérale héréditaire, gène RB1)",
+      "Signes d'alarme = LEUCOCORIE + STRABISME ; extension par le nerf optique / la choroïde ; engage le pronostic VITAL",
+      "Prise en charge MULTIDISCIPLINAIRE (chirurgie ± chimiothérapie) ; dépistage de la fratrie"
+     ],
+     "traps": [
+      "⚠ le rétinoblastome n'est ni « purement chirurgical » ni « purement médical » : il est multidisciplinaire",
+      "⚠ une leucocorie de l'enfant impose d'évoquer un rétinoblastome EN PREMIER"
+     ],
+     "vu": "Vu : Jan2017 Q21, Jan2017 Q24, Jan2018 Q24, Jan2023 Q29, Juin2023 Q4, Juin2023 Q5, Jan2024 Q22 (7×)"
+    }
+   ]
+  },
+  {
+   "r": 17,
+   "title": "TROUBLES DE LA RÉFRACTION",
+   "meta": "Ophtalmologie • ~0.36 Q/examen • 5 Q sur 14 sessions",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Amétropies & presbytie",
+     "facts": [
+      "HYPERMÉTROPIE : globe trop COURT (forme axile), souvent associée au strabisme convergent + céphalées, souvent latente chez l'enfant",
+      "Myopie d'INDICE = cataracte nucléaire ; PRESBYTIE = 1ʳᵉ cause de BAV de près après ~45 ans",
+      "Chirurgie LASER de la myopie = photoablation cornéenne (aussi pour hypermétropie) — nécessite un bilan cornéen préalable"
+     ],
+     "traps": [
+      "⚠ le laser ne traite pas « tous les types » sans condition et JAMAIS « sans bilan cornéen » préalable",
+      "⚠ l'amblyopie (complique strabisme / cataracte congénitale / anisométropie) doit être traitée AVANT 8 ans"
+     ],
+     "vu": "Vu : Jan2021 Q34, Jan2021 Q36, Jan2023 Q23, Jan2023 Q24, Jan2024 Q23 (5×)"
+    }
+   ]
+  },
+  {
+   "r": 18,
+   "title": "QUESTIONS INCLASSIFIABLES",
+   "meta": "— • ~0.07 Q/examen • 1 Q sur 14 sessions",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Item isolé (hors des grands chapitres)",
+     "facts": [
+      "1 seule question recensée : accidents infectieux des lithiases salivaires (whartonite / sous-maxillite / sténonite) — voir RANG 11"
+     ],
+     "traps": [
+      "⚠ ne pas en faire un chapitre à part : le fond est déjà couvert par la cellulite / lithiases salivaires (RANG 11)"
+     ],
+     "vu": ""
+    }
+   ]
+  }
+ ]
+}

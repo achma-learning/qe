@@ -1,0 +1,611 @@
+{
+ "slug": "s7-hematologie-oncologie",
+ "pdf": "hemato-onco_QE_haute-frequence_by_claude.pdf",
+ "lessons": [
+  {
+   "r": 1,
+   "title": "LES ANÉMIES",
+   "meta": "Hématologie (Pr Raissi & coll.) • ~7,1 Q/examen · 85 Q au total (12",
+   "src": "Classification morphologique : microcytaire (VGM↓) / normocytaire / macrocytaire ; régénérative vs arégénérative (réticulocytes). 📎 Correction officielle N2025 (e-qe.online) : Ouvrir ↗ 📎 Correction officielle N2024 (e-qe.online) : Ouvrir ↗ Anémie microcytaire / carence martiale",
+   "blocks": [
+    {
+     "h": "sessions, 2019→2025)",
+     "facts": [
+      "Devant une anémie hypochrome microcytaire, l'examen INDISPENSABLE en 1re intention est la FERRITINÉMIE (reflet des réserves) — pas le fer sérique, pas la B12.",
+      "Critère d'ARRÊT du traitement martial = NORMALISATION de la ferritinémie (la ferritine est le dernier paramètre à se corriger).",
+      "Anémie ferriprive chez une femme jeune réglée = carence par spoliation menstruelle ; prise en charge = corriger le fer JUSQU'À normalisation de la ferritine + bilan étiologique (gynéco ± digestif), pas de transfusion d'emblée.",
+      "Étiologies d'une microcytaire hypochrome : carence martiale, thalassémie, anémie inflammatoire."
+     ],
+     "traps": [
+      "⚠ Ne pas transfuser en urgence une ferriprive bien tolérée : on traite la cause + supplémentation orale."
+     ],
+     "vu": "Vu : ferritine = 1er examen / critère d'arrêt — N2019 Q13-16, R2019 Q9, N2025 Q15-16 ; drépanocytose électrophorèse Hb ×4 (N2019 Q16, N2020 Q4, N2021 Q6, Oct2024 Q24)."
+    },
+    {
+     "h": "Anémie macrocytaire / mégaloblastique (carence B12-folates)",
+     "facts": [
+      "Le caractère MÉGALOBLASTIQUE repose sur le FROTTIS / MYÉLOGRAMME (mégaloblastes médullaires), pas sur le VGM seul.",
+      "Tableau « macrocytaire arégénérative + paresthésies/troubles neuro » → carence en vitamine B12 (syndrome neuro-anémique).",
+      "Diagnostic suspecté à l'hémogramme, CONFIRMÉ par le dosage de la vitamine B12.",
+      "Durée du traitement d'une anémie par carence en B12 = traitement À VIE (si cause non curable, ex. Biermer)."
+     ],
+     "traps": [
+      "⚠ Contradiction inter-sessions sur la VOIE : N2024 admet la supplémentation B12 PAR VOIE ORALE comme possible/juste (N2024 Q14 → E vrai ; N2024 Q15 → E vrai), alors que R2024 marque la MÊME affirmation « traitement basé sur la supplémentation orale » comme FAUSSE (R2024, E exclu). EBM : la voie parentérale/IM reste la référence classique, mais l'oral à forte dose est validé dans de nombreux cas. → Retenir la version de l'énoncé de l'année."
+     ],
+     "vu": "Vu : B12 « à vie » ×3 (R2019 Q14, N2021 Q18, Oct2024 Q20) ; macrocytaire+paresthésies = B12 ×4 (N2020 Q2, N2021 Q7, Nov2024 Q22, Oct2024 Q29)."
+    },
+    {
+     "h": "Hémoglobinopathies (drépanocytose · thalassémies)",
+     "facts": [
+      "Examen INDISPENSABLE au diagnostic de drépanocytose ET des thalassémies = ÉLECTROPHORÈSE DE L'HÉMOGLOBINE (pas l'électrophorèse des protides, pas le myélogramme).",
+      "Thalassémie hétérozygote = trait thalassémique → pseudo-polyglobulie microcytaire (GR↑, VGM↓), souvent sans traitement.",
+      "α-thalassémies : délétion des 4 gènes α = Hydrops fœtalis (mort fœtale) ; délétion de 3 gènes = hémoglobinose H."
+     ],
+     "traps": [
+      "⚠ PIÈGE récurrent : la crise vaso-occlusive / syndrome pied-main n'est PAS une manifestation de la thalassémie mais de la DRÉPANOCYTOSE (×5).",
+      "⚠ Maladie de Cooley = β-thalassémie MAJEURE homozygote, à ne pas confondre avec le trait hétérozygote."
+     ],
+     "vu": "Vu : électrophorèse Hb (drépano) ×4 ; thalassémie hétérozygote N2024 Q10."
+    },
+    {
+     "h": "Anémies hémolytiques constitutionnelles",
+     "facts": [
+      "Sphérocytose héréditaire (maladie de Minkowski-Chauffard) = anomalie de MEMBRANE du GR ; triade ictère néonatal / splénomégalie / lithiase biliaire pigmentaire ; traitement curatif = SPLÉNECTOMIE ; réticulocytose élevée (régénérative).",
+      "Déficit en G6PD (favisme) = transmission liée à l'X, hémolyse déclenchée par oxydants (fèves, médicaments)."
+     ],
+     "traps": [
+      "⚠ La supplémentation en folates est un traitement adjuvant des hémolyses chroniques, pas le traitement de fond de la sphérocytose (qui est la splénectomie)."
+     ],
+     "vu": "Vu : sphérocytose membrane/splénectomie/réticulocytes — R2019 Q22, N2020 Q9, N2021."
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "title": "RADIOTHÉRAPIE",
+   "meta": "Pr El Omrani • ~4,7 Q/examen · 56 Q au total (12 sessions, 2019→2025)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Appareillage & techniques",
+     "facts": [
+      "Accélérateur LINÉAIRE (LINAC) = production de faisceaux de haute énergie (photons/électrons) À VISÉE THÉRAPEUTIQUE (irradiation externe).",
+      "Le SIMULATEUR = appareil de RADIODIAGNOSTIC servant au repérage / positionnement / définition des volumes, PAS au traitement.",
+      "Curiethérapie (brachythérapie) = source radioactive AU CONTACT/dans la tumeur : interstitielle (prostate, sein) ou endocavitaire (col utérin)."
+     ],
+     "traps": [
+      "⚠ PIÈGE majeur (×5) : le simulateur n'irradie pas le patient à visée curative — c'est un outil d'imagerie/repérage."
+     ],
+     "vu": "Vu : « un simulateur » ×5 (R2019 Q48, N2022 Q34, Nov2024 Q33, Oct2024 Q31, R2024 Q33) ; « accélérateurs linéaires » ×4 (N2019 Q47, R2019 Q49, N2020 Q47, N2025 Q33)."
+    },
+    {
+     "h": "Effets secondaires : aigus vs tardifs",
+     "facts": [
+      "Effets AIGUS : pendant/juste après l'irradiation, RÉVERSIBLES (mucite, radioépidermite, « mal des rayons ») — liés à l'atteinte des tissus à renouvellement rapide.",
+      "Effets TARDIFS/séquelles : > 6 mois, IRRÉVERSIBLES (fibrose, sténoses, nécrose, cancers radio-induits) — liés aux tissus à renouvellement lent."
+     ],
+     "traps": [
+      "⚠ Ne pas classer les séquelles tardives (fibrose, cancer radio-induit) parmi les effets aigus réversibles."
+     ],
+     "vu": "Vu : séquelles de la radiothérapie externe ×4 (N2019 Q49, R2019 Q45, N2020 Q48, R2022 Q32)."
+    },
+    {
+     "h": "Curiethérapie par localisation",
+     "facts": [
+      "Cancer de la PROSTATE → curiethérapie INTERSTITIELLE (implants).",
+      "Cancer du SEIN → curiethérapie interstitielle (boost).",
+      "Cancer du COL utérin → curiethérapie ENDOCAVITAIRE (applicateurs intra- utérins/vaginaux)."
+     ],
+     "traps": [],
+     "vu": "Vu : curiethérapie prostate ×4 (R2019 Q46, N2021 Q34, N2022 Q32, N2024 Q48) ; sein ×4 (R2019 Q47, N2022 Q31, Nov2024 Q31, R2024 Q31)."
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "title": "LES LEUCÉMIES (LA · LMC · LLC)",
+   "meta": "Pr Raissi / Pr Lahlimi • ~4,6 Q/examen · 55 Q au total (12 sessions,",
+   "src": "LA : ≥ 20 % de blastes médullaires (OMS). LMC : syndrome myéloprolifératif BCR- ABL+. LLC : prolifération lymphoïde B mature, stadification Binet (A/B/C). 📎 Correction officielle N2025 (e-qe.online) : Ouvrir ↗ 📎 Correction officielle R2024 (e-qe.online) : Ouvrir ↗ Leucémie myéloïde chronique (LMC)",
+   "blocks": [
+    {
+     "h": "2019→2025)",
+     "facts": [
+      "LMC = chromosome Philadelphie t(9;22) → gène de fusion BCR-ABL ; diagnostic confirmé par le CARYOTYPE/biologie moléculaire.",
+      "Tableau typique : splénomégalie + hyperleucocytose avec MYÉLÉMIE équilibrée sans excès de blastes (phase chronique).",
+      "Traitement de 1re intention = INHIBITEURS DE TYROSINE KINASE (imatinib/ITK) → permet la guérison/rémission moléculaire profonde."
+     ],
+     "traps": [
+      "⚠ Un priapisme ou une leucostase peut révéler une LMC/LA hyperleucocytaire — urgence."
+     ],
+     "vu": "Vu : ITK 1re intention/guérison ×3 (R2019 Q4, Nov2024 Q30, Oct2024 Q9) + N2019 Q19, R2022 Q12 ; cas LMC N2025 Q17."
+    },
+    {
+     "h": "Leucémie lymphoïde chronique (LLC)",
+     "facts": [
+      "LLC : diagnostic = hémogramme (hyperlymphocytose) + IMMUNOPHÉNOTYPAGE (score de Matutes).",
+      "Stade Binet A = ABSTENTION thérapeutique + surveillance.",
+      "Complication redoutée = syndrome de RICHTER (transformation en lymphome agressif)."
+     ],
+     "traps": [
+      "⚠ Syndrome de Richter = complication de la LLC (piège répété ×4, classé ailleurs dans certaines sessions)."
+     ],
+     "vu": "Vu : Richter = LLC ×4 (N2019 Q10, N2021 Q5, R2022 Q29, Oct2024 Q21)."
+    },
+    {
+     "h": "Leucémies aiguës (LAM · LAL)",
+     "facts": [
+      "Diagnostic de LA = présence de BLASTES en excès au MYÉLOGRAMME (≥ 20 %).",
+      "Corps/bâtonnets d'AUER = signature de la lignée MYÉLOÏDE (LAM).",
+      "LAL = la plus fréquente chez l'ENFANT ; sanctuaires = SNC et testicules.",
+      "Deux examens indispensables au diagnostic d'une LA = hémogramme + myélogramme."
+     ],
+     "traps": [
+      "⚠ LAM3 (promyélocytaire) = recherche SYSTÉMATIQUE d'une CIVD (cf. chapitre CIVD)."
+     ],
+     "vu": "Vu : bâtonnets d'Auer = LAM ×3 (N2021 Q3, Nov2024 Q29, Oct2024 Q8) ; examens dgc LA (R2019 Q13, Oct2024 Q18) ; LA la + fréquente chez l'enfant (N2020 Q29, N2021 Q24)."
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "title": "CHIMIOTHÉRAPIE",
+   "meta": "Pr Essadi • ~4,3 Q/examen · 52 Q au total (12 sessions, 2019→2025)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Principes généraux",
+     "facts": [
+      "La chimiothérapie est un traitement SYSTÉMIQUE, non spécifique, agissant sur les cellules en DIVISION (tumorales ET saines → toxicité).",
+      "Modalités : NÉOADJUVANTE (avant chirurgie, réduire la tumeur) / ADJUVANTE (après, détruire la maladie micrométastatique) / palliative.",
+      "But de la chimio adjuvante = éradiquer les micrométastases et diminuer le risque de rechute."
+     ],
+     "traps": [
+      "⚠ « Adjuvante » ≠ « néoadjuvante » : l'adjuvante est POST-opératoire (micrométastases)."
+     ],
+     "vu": "Vu : chimio = traitement systémique ×4 (N2024 Q40, Nov2024 Q45, Oct2024 Q38, R2024 Q48) ; buts adjuvante (N2021 Q44, N2023 Q43)."
+    },
+    {
+     "h": "Familles & mécanismes d'action",
+     "facts": [
+      "Alkylants & SELS DE PLATINE (cisplatine) : action DIRECTE sur l'ADN (pontages), indépendante du cycle.",
+      "ANTHRACYCLINES : inhibent la topo-isomérase II — toxicité CARDIAQUE CUMULATIVE dose-dépendante.",
+      "ANTIMÉTABOLITES (5-FU, méthotrexate) : phase S, blocage de la synthèse d'ADN (thymidylate synthase / dihydrofolate réductase).",
+      "TAXANES & VINCA-ALCALOÏDES : phase M, action sur les microtubules du fuseau.",
+      "Irinotécan/topotécan : inhibiteurs de la topo-isomérase I."
+     ],
+     "traps": [
+      "⚠ Cisplatine = NÉPHROTOXICITÉ → hyperhydratation obligatoire ; anthracyclines = surveillance FEVG."
+     ],
+     "vu": "Vu : toxicité (cardiaque/rénale) ×4 (N2021 Q46, N2024 Q42, Nov2024 Q46, Oct2024 Q40) ; cytotoxiques (N2019 Q40, R2019 Q33)."
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "title": "LES LYMPHOMES (HODGKIN · LMNH)",
+   "meta": "Pr Lahlimi • ~3,7 Q/examen · 44 Q au total (12 sessions, 2019→2025)",
+   "src": "Stadification d'ANN ARBOR (I-IV ± A/B) = principal facteur pronostique. Hodgkin : cellule de Reed-Sternberg CD30+ / CD15+. 📎 Correction officielle N2025 (e-qe.online) : Ouvrir ↗ 📎 Correction officielle N2020 (e-qe.online) : Ouvrir ↗ Lymphome de Hodgkin",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "Cellule de REED-STERNBERG = CD30+ / CD15+ (diagnostic histologique).",
+      "Pourcentage de guérison après traitement d'un Hodgkin de stade I ≈ 90 % (excellent pronostic).",
+      "« BULKY » médiastinal = rapport médiastino-thoracique > 0,35 (facteur de mauvais pronostic)."
+     ],
+     "traps": [
+      "⚠ Stadification = ANN ARBOR ; l'atteinte SPLÉNIQUE ne fait PAS passer automatiquement au stade IV (la rate est considérée comme un territoire ganglionnaire).",
+      "⚠ Bulky = ratio > 0,35 (piège chiffré répété ×4)."
+     ],
+     "vu": "Vu : guérison stade I ≈90 % ×4 (N2019 Q26, N2020 Q15, N2021 Q25, Oct2024 Q1) ; Bulky >0,35 ×4 (N2019 Q22, N2020 Q19, N2021 Q10, Oct2024 Q11)."
+    },
+    {
+     "h": "Lymphomes non hodgkiniens (LMNH)",
+     "facts": [
+      "LMNH agressif à grandes cellules B → protocole R-CHOP (rituximab + CHOP).",
+      "Chez l'enfant : Burkitt (forme abdominale) et lymphoblastique T (forme médiastinale) sont les plus fréquents."
+     ],
+     "traps": [],
+     "vu": "Vu : lymphomes les + fréquents chez l'enfant ×2 (R2022 Q14, Oct2024 Q10)."
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "title": "DOULEUR ET CANCER",
+   "meta": "Pr El Fadli • ~2,7 Q/examen · 32 Q au total (12 sessions, 2019→2025)",
+   "src": "Paliers analgésiques OMS : I non-opioïdes · II opioïdes faibles · III opioïdes forts (morphine). 📎 Correction officielle N2024 (e-qe.online) : Ouvrir ↗ 📎 Correction officielle R2024 (e-qe.online) : Ouvrir ↗ Mécanismes & types de douleur",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "Douleur NOCICEPTIVE : excès de stimulation des nocicepteurs → répond aux antalgiques des 3 paliers OMS.",
+      "Douleur NEUROPATHIQUE : lésion du système nerveux → traitement par antiépileptiques (gabapentine/prégabaline) et/ou antidépresseurs, PAS par les paliers classiques seuls.",
+      "La douleur cancéreuse est souvent MIXTE (nociceptive + neuropathique)."
+     ],
+     "traps": [
+      "⚠ La douleur neuropathique répond mal aux antalgiques de palier — d'où les co-antalgiques spécifiques."
+     ],
+     "vu": "Vu : douleur cancéreuse ×4 (N2024 Q33, Nov2024 Q42, Oct2024 Q46, R2024 Q39) ; neuropathique ×3 (N2021 Q37, N2024 Q34, Oct2024 Q47)."
+    },
+    {
+     "h": "Principes de traitement (OMS)",
+     "facts": [
+      "Échelle OMS à 3 paliers ; titration des opioïdes, prévention systématique de la constipation sous morphiniques.",
+      "Réévaluation régulière, prise en compte des accès douloureux paroxystiques."
+     ],
+     "traps": [],
+     "vu": "Vu : traitement de la douleur cancéreuse ×2 (N2024 Q35, Oct2024 Q48) ; nociceptive ×2 (Nov2024 Q43, R2024 Q40)."
+    }
+   ]
+  },
+  {
+   "r": 7,
+   "title": "ÉPIDÉMIOLOGIE DES CANCERS",
+   "meta": "Pr El Omrani • ~2,6 Q/examen · 31 Q au total (12 sessions, 2019→2025)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Types d'études épidémiologiques",
+     "facts": [
+      "Épidémiologie DESCRIPTIVE : décrit la fréquence/répartition (incidence, prévalence, mortalité) — registres des cancers.",
+      "Épidémiologie ANALYTIQUE : recherche les facteurs de risque/causalité (cas- témoins, cohortes).",
+      "Étude CAS-TÉMOINS : rétrospective, part de la maladie → expose ; mesure l'ODDS RATIO ; adaptée aux maladies rares.",
+      "Étude de COHORTE : prospective, part de l'exposition → maladie ; mesure le RISQUE RELATIF / l'incidence."
+     ],
+     "traps": [
+      "⚠ Cas-témoins → odds ratio (pas d'incidence directe) ; cohorte → risque relatif/incidence. Ne pas inverser."
+     ],
+     "vu": "Vu : épidémio descriptive (N2024 Q31, Oct2024 Q44) ; cas-témoins (N2024 Q32, Oct2024 Q45) ; analytique (Nov2024 Q40, R2024 Q37) ; cohortes (Nov2024 Q41, R2024 Q38)."
+    },
+    {
+     "h": "Contexte marocain",
+     "facts": [
+      "Le Maroc dispose de registres des cancers régionaux (ex. Grand Casablanca, Rabat) alimentant les données nationales d'incidence."
+     ],
+     "traps": [],
+     "vu": "Vu : registre des cancers du Maroc ×2 (N2020 Q33-34)."
+    }
+   ]
+  },
+  {
+   "r": 8,
+   "title": "HORMONOTHÉRAPIE",
+   "meta": "Pr El Omrani • ~2,4 Q/examen · 29 Q au total (12 sessions, 2019→2025)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Hormonothérapie du cancer du sein",
+     "facts": [
+      "Indication = tumeurs HORMONO-SENSIBLES (récepteurs hormonaux RH+).",
+      "TAMOXIFÈNE = SERM : ANTI-œstrogène sur le sein mais effet PRO-œstrogène sur l'endomètre → risque de cancer de l'endomètre ; utilisé surtout en PRÉ- ménopause.",
+      "ANTI-AROMATASES (létrozole, anastrozole) : réservées à la POST-ménopause ; effet indésirable = perte osseuse/ostéoporose (PAS de risque endométrial)."
+     ],
+     "traps": [
+      "⚠ Tamoxifène → surveillance gynécologique (risque endomètre) ; anti- aromatases → surveillance osseuse. Ne pas prescrire d'anti-aromatase seule chez une femme non ménopausée."
+     ],
+     "vu": "Vu : tamoxifène ×5 (R2019 Q41, N2022 Q40, N2023 Q36, N2024 Q38, N2025 Q48)."
+    },
+    {
+     "h": "Hormonothérapie suppressive (cancer prostate / sein)",
+     "facts": [
+      "Agonistes de la LH-RH = castration médicale ; risque d'effet « FLARE-UP » initial (poussée de testostérone) PRÉVENU par un anti-androgène (bicalutamide) en début de traitement.",
+      "L'hormonothérapie est historiquement considérée comme la 1re « thérapie ciblée » de l'histoire de l'oncologie."
+     ],
+     "traps": [
+      "⚠ Flare-up des agonistes LH-RH = aggravation transitoire ; toujours couvrir par anti-androgène au démarrage."
+     ],
+     "vu": "Vu : hormonothérapie des cancers ×3 (N2024 Q36, Oct2024 Q49, R2024 Q41) ; suppressive ×2 (N2024 Q37, Oct2024 Q50)."
+    }
+   ]
+  },
+  {
+   "r": 9,
+   "title": "PURPURA THROMBOPÉNIQUE IMMUNOLOGIQUE (PTI)",
+   "meta": "Hématologie • ~2,3 Q/examen · 28 Q au total (12 sessions, 2019→2025)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Définition & diagnostic",
+     "facts": [
+      "PTI = thrombopénie PÉRIPHÉRIQUE par destruction immunologique (auto-anticorps anti-glycoprotéines plaquettaires) — destruction périphérique, PAS centrale.",
+      "C'est un diagnostic d'ÉLIMINATION (moelle normale/riche en mégacaryocytes).",
+      "PTI dit CHRONIQUE après 12 MOIS d'évolution.",
+      "Pronostic globalement meilleur chez l'ENFANT (souvent résolutif)."
+     ],
+     "traps": [
+      "⚠ PIÈGE ×4 : l'HÉMARTHROSE n'appartient PAS au PTI (purpura cutanéo-muqueux : pétéchies, ecchymoses, bulles) — l'hémarthrose évoque l'hémophilie."
+     ],
+     "vu": "Vu : dgc d'élimination N2019 Q5 ; chronique = 12 mois ×2 (R2019 Q7, N2020 Q22) ; hémarthrose inhabituelle ×2 (N2021 Q12, Oct2024 Q14)."
+    },
+    {
+     "h": "Traitement",
+     "facts": [
+      "1re intention = CORTICOTHÉRAPIE (± immunoglobulines IV si urgence hémorragique).",
+      "2e intention/chronique réfractaire = splénectomie, agonistes du récepteur de la TPO, rituximab.",
+      "PAS de transfusion de plaquettes systématique (détruites immédiatement, réservée aux hémorragies vitales)."
+     ],
+     "traps": [
+      "⚠ Ne pas transfuser des plaquettes en routine dans le PTI."
+     ],
+     "vu": "Vu : corticoïdes 1re intention ×3 (N2019 Q23, N2021 Q13, Oct2024 Q15) ; traitement 1re intention ×2 (N2024 Q12, R2024 Q13)."
+    }
+   ]
+  },
+  {
+   "r": 10,
+   "title": "THÉRAPIES CIBLÉES",
+   "meta": "Pr Essadi • ~2,3 Q/examen · 27 Q au total (12 sessions, 2019→2025)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Généralités",
+     "facts": [
+      "Thérapies ciblées = traitement SYSTÉMIQUE, plus spécifique que la chimio, avec un spectre de toxicité PARTICULIER (≠ chimio classique) ; exigent un bilan du terrain (ex. statut HER2, mutations) avant prescription.",
+      "Deux grandes classes : ANTICORPS MONOCLONAUX (suffixe -MAB, voie IV, haut poids moléculaire) et PETITES MOLÉCULES (suffixe -NIB, voie ORALE)."
+     ],
+     "traps": [],
+     "vu": "Vu : « innovation/traitement systémique spécifique » ×6 (N2022 Q49, N2023 Q44, N2024 Q44, Nov2024 Q48, Oct2024 Q41, R2024 Q49)."
+    },
+    {
+     "h": "Cibles & molécules (à connaître)",
+     "facts": [
+      "Anti-HER2 : TRASTUZUMAB, PERTUZUMAB (anticorps, IV) ; lapatinib (-nib, oral) — cancer du sein HER2+.",
+      "Anti-EGFR : CETUXIMAB, PANITUMUMAB — toxicité CUTANÉE caractéristique (rash acnéiforme).",
+      "Anti-VEGF / antiangiogénique : BEVACIZUMAB.",
+      "Pertuzumab : protéine de haut poids moléculaire, administrée par voie IV."
+     ],
+     "traps": [
+      "⚠ ERREUR D'ÉNONCÉ signalée : Nov2024 Q49 affirme « le Panitumumab est un anticorps monoclonal anti-HER2 » — c'est FAUX : le panitumumab est ANTI-EGFR (comme le cetuximab, N2024 Q46). Toxicité cutanée. Ne pas mémoriser l'énoncé erroné.",
+      "⚠ Bevacizumab cible le VEGF (angiogenèse), pas la famille HER — distracteur classique."
+     ],
+     "vu": "Vu : cetuximab anti-EGFR N2024 Q46, Oct2024 Q43 ; pertuzumab anti-HER2 N2024 Q45 ; famille HER (trastuzumab/pertuzumab) N2021 Q42."
+    }
+   ]
+  },
+  {
+   "r": 11,
+   "title": "TRANSFUSION SANGUINE",
+   "meta": "Hématologie • ~2,2 Q/examen · 26 Q au total (12 sessions, 2019→2025)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Produits sanguins labiles & qualifications",
+     "facts": [
+      "Culots globulaires (CGR) : conservés à +4 °C, jusqu'à 42 JOURS ; NE sont PAS conservés sous agitation ni congelés.",
+      "La DÉLEUCOCYTATION (filtration) du CGR prévient la réaction FRISSONS- HYPERTHERMIE (non hémolytique fébrile).",
+      "Qualifications du PLASMA FRAIS CONGELÉ (PFC) = VIRO-INACTIVÉ et SÉCURISÉ (≠ phénotypé, ≠ irradié).",
+      "Concentrés plaquettaires : irradiés chez l'immunodéprimé (prévention du GVH transfusionnel) ; sang O négatif = donneur universel en urgence."
+     ],
+     "traps": [
+      "⚠ Qualifications du PFC = viro-inactivé + sécurisé (piège répété ×5 : ni phénotypé, ni irradié, ni d'aphérèse)."
+     ],
+     "vu": "Vu : qualifications PFC ×5 (R2019 Q25, N2022 Q26, R2022 Q15, Nov2024 Q16, Oct2024 Q26) ; CGR ×4 (N2019 Q9, R2019 Q15, N2022 Q29, R2022 Q27)."
+    },
+    {
+     "h": "Accidents transfusionnels",
+     "facts": [
+      "Accidents IMMÉDIATS : incompatibilité ABO (hémolyse aiguë), réaction frissons- hyperthermie, allergie, surcharge volémique, choc septique.",
+      "Hémolyse aiguë par incompatibilité ABO = hémolyse INTRAVASCULAIRE, se complique de CIVD, évolution souvent défavorable.",
+      "Incompatibilité Rhésus = accident plutôt RETARDÉ (vs ABO immédiat)."
+     ],
+     "traps": [
+      "⚠ Nuance/contradiction sur le SENS de l'hémolyse ABO : N2022 Q27 valide l'item « lyse des hématies du RECEVEUR par les anticorps du DONNEUR ». Classiquement, le mécanisme dominant et le plus grave est l'INVERSE (anticorps anti-A/B du RECEVEUR lysant les hématies du DONNEUR, incompatibilité majeure). → Connaître la version de l'énoncé tout en gardant le mécanisme physiopathologique de référence en tête."
+     ],
+     "vu": "Vu : hémolyse ABO ×2 (N2019 Q30, N2022 Q27) ; accidents immédiats R2019 Q11, N2021 Q27."
+    }
+   ]
+  },
+  {
+   "r": 12,
+   "title": "MYÉLOME MULTIPLE",
+   "meta": "Pr Lahlimi • ~2,1 Q/examen · 25 Q au total (12 sessions, 2019→2025)",
+   "src": "Critères CRAB (hyperCalcémie · insuffisance Rénale · Anémie · Bone/atteinte osseuse). Maladie de Kahler. 📎 Correction officielle N2021 (e-qe.online) : Ouvrir ↗ 📎 Correction officielle R2022 (e-qe.online) : Ouvrir ↗ Diagnostic",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "Myélome = maladie de KAHLER ; principale anomalie du MYÉLOGRAMME = PLASMOCYTES DYSTROPHIQUES en excès (plasmocytose médullaire).",
+      "Retentissement = CRAB ; pic monoclonal à l'électrophorèse des protéines sériques."
+     ],
+     "traps": [
+      "⚠ PIÈGE ×4 : « il n'existe PAS de signe radiologique SPÉCIFIQUE » du myélome — les lacunes à l'emporte-pièce (crâne) sont CARACTÉRISTIQUES mais non spécifiques. L'item « signe radiologique spécifique » est donc à manier prudemment selon la formulation de l'énoncé."
+     ],
+     "vu": "Vu : plasmocytes au myélogramme ×4 (N2019 Q20, N2020 Q14, N2021 Q4, Oct2024 Q13) ; signe radiologique « spécifique » ×4 (N2019 Q28, N2020 Q13, N2021 Q11, Oct2024 Q12)."
+    },
+    {
+     "h": "Traitement & pronostic",
+     "facts": [
+      "THALIDOMIDE : effet principal = ANTI-ANGIOGÉNIQUE (+ immunomodulateur).",
+      "Stratégie : immuno-chimiothérapie ± AUTOGREFFE de cellules souches (pas d'allogreffe en standard) ; maladie INCURABLE (rémissions/rechutes)."
+     ],
+     "traps": [
+      "⚠ Myélome = autogreffe (pas allogreffe en routine) ; maladie chronique incurable."
+     ],
+     "vu": "Vu : effet thalidomide (anti-angiogénique) ×4 (N2019 Q17, R2019 Q20, N2021 Q20, Oct2024 Q25)."
+    }
+   ]
+  },
+  {
+   "r": 13,
+   "title": "APLASIE MÉDULLAIRE",
+   "meta": "Hématologie • ~1,8 Q/examen · 22 Q au total (12 sessions, 2019→2025)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Définition & diagnostic",
+     "facts": [
+      "Aplasie médullaire = insuffisance médullaire QUANTITATIVE (moelle pauvre/désertique) → PANCYTOPÉNIE périphérique.",
+      "Diagnostic de CERTITUDE = BIOPSIE OSTÉO-MÉDULLAIRE (BOM) montrant une moelle pauvre — PAS le myélogramme seul.",
+      "Devant une pancytopénie isolée, l'examen clé = exploration médullaire (BOM)."
+     ],
+     "traps": [
+      "⚠ PIÈGE ×5 : la certitude diagnostique repose sur la BIOPSIE médullaire (BOM), le myélogramme pouvant être faussement rassurant (« moelle pauvre »).",
+      "⚠ Absence d'organomégalie / d'adénopathies (≠ leucémie/lymphome)."
+     ],
+     "vu": "Vu : BOM = certitude ×2 (N2019 Q21, R2019 Q1) ; pancytopénie isolée → exploration médullaire ×3 (N2020 Q30, N2021 Q1, Oct2024 Q2) ; « moelle pauvre » ×2 (N2024 Q2, R2024 Q8)."
+    },
+    {
+     "h": "Étiologies",
+     "facts": [
+      "Causes : idiopathique (la + fréquente), toxiques/médicamenteuses, radiques, virales.",
+      "CHLORAMPHÉNICOL = cause d'aplasie médullaire IRRÉVERSIBLE classique."
+     ],
+     "traps": [],
+     "vu": "Vu : « dans une aplasie médullaire on retrouve » ×3 (N2023 Q1, N2024 Q1, R2024 Q1)."
+    }
+   ]
+  },
+  {
+   "r": 14,
+   "title": "POLYGLOBULIE DE VAQUEZ (SMP Ph-)",
+   "meta": "Hématologie • ~1,8 Q/examen · 22 Q au total (12 sessions, 2019→2025)",
+   "src": "Syndrome myéloprolifératif Philadelphie-NÉGATIF, mutation JAK2 V617F. 📎 Correction officielle N2021 (e-qe.online) : Ouvrir ↗ 📎 Correction officielle R2024 (e-qe.online) : Ouvrir ↗ Diagnostic & arguments",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "Vaquez = polyglobulie PRIMITIVE, mutation JAK2 positive, ÉRYTHROPOÏÉTINE (EPO) BASSE.",
+      "Arguments en faveur : hyperplaquettose, polynucléose neutrophile, splénomégalie, prurit À L'EAU (aquagénique).",
+      "Polyglobulies SECONDAIRES = EPO élevée, pas de splénomégalie ni de mutation JAK2."
+     ],
+     "traps": [
+      "⚠ PIÈGE EMBLÉMATIQUE ×6 : l'HIPPOCRATISME DIGITAL n'est PAS en faveur d'une maladie de Vaquez — il oriente vers une polyglobulie SECONDAIRE (hypoxie chronique). Question quasi identique répétée sur 6 sessions."
+     ],
+     "vu": "Vu : « hippocratisme digital » = item FAUX ×6 (N2019 Q15, R2019 Q18, N2020 Q20, N2021 Q21, R2022 Q3, Oct2024 Q23) ; prurit aquagénique ×2 (N2021 Q28, N2022 Q23)."
+    },
+    {
+     "h": "Traitement & complications",
+     "facts": [
+      "Traitement : SAIGNÉES (phlébotomies) pour normaliser l'hématocrite ± hydroxyurée (cytoréduction), aspirine à faible dose.",
+      "Complications évolutives : transformation en leucémie aiguë ou myélofibrose ; risque thrombotique."
+     ],
+     "traps": [],
+     "vu": "Vu : « la polyglobulie de Vaquez » ×3 (N2023 Q10, Nov2024 Q19, R2024 Q22)."
+    }
+   ]
+  },
+  {
+   "r": 15,
+   "title": "HÉMOPHILIE",
+   "meta": "Hématologie • ~1,6 Q/examen · 19 Q au total (12 sessions, 2019→2025)",
+   "src": "Maladie récessive liée à l'X. Sévérité : sévère < 1 % · modérée 1-5 % · mineure > 5 % de facteur. 📎 Correction officielle N2024 (e-qe.online) : Ouvrir ↗ 📎 Correction officielle R2024 (e-qe.online) : Ouvrir ↗ Diagnostic",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "Hémophilie = déficit en facteur de la coagulation, transmission LIÉE À L'X (garçons atteints, mères conductrices).",
+      "Hémophilie A (déficit en FACTEUR VIII) plus fréquente que B (facteur IX).",
+      "Biologie : ALLONGEMENT ISOLÉ du TCA (TP/plaquettes normaux) ; au Maroc, révélation fréquente lors de la CIRCONCISION.",
+      "Manifestation typique = HÉMARTHROSES (genou, coude) répétées."
+     ],
+     "traps": [
+      "⚠ TCA allongé + TP normal + plaquettes normales = anomalie de la voie intrinsèque → doser FVIII/FIX."
+     ],
+     "vu": "Vu : « l'hémophilie A » ×3 (N2020 Q26, N2022 Q30, Nov2024 Q5) ; hémarthroses ×2 (N2024 Q9, R2024 Q14) ; hémophilie majeure ×2 (R2019 Q24, Oct2024 Q5)."
+    },
+    {
+     "h": "Traitement & contre-indications",
+     "facts": [
+      "Traitement = substitution du facteur déficitaire (FVIII ou FIX) ; en urgence hémorragique, ADMINISTRER LE FACTEUR EN PREMIER.",
+      "Contre-indications ABSOLUES : aspirine, AINS, injections INTRAMUSCULAIRES, prise de température RECTALE, gestes invasifs sans couverture."
+     ],
+     "traps": [
+      "⚠ Médicaments/gestes à ne JAMAIS faire chez l'hémophile : aspirine, AINS, IM, voie rectale (piège répété ×3)."
+     ],
+     "vu": "Vu : « médicament(s) à ne jamais administrer » ×3 (N2024 Q7, Nov2024 Q28, R2024 Q9) ; traitement hémophilie B ×2 (N2024 Q8, R2024 Q10)."
+    }
+   ]
+  },
+  {
+   "r": 16,
+   "title": "CIVD (Coagulation Intravasculaire Disséminée)",
+   "meta": "Pr Raissi — Urgences hématologiques • ~1,3 Q/examen · 16 Q au total (12",
+   "src": "",
+   "blocks": [
+    {
+     "h": "sessions, 2019→2025) Biologie & diagnostic",
+     "facts": [
+      "CIVD = activation diffuse de la coagulation → consommation des facteurs et des plaquettes.",
+      "Profil biologique : TCA ALLONGÉ, TP/TQ DIMINUÉ, FIBRINOGÈNE BAS (consommé), D- DIMÈRES/PDF ÉLEVÉS, thrombopénie.",
+      "Le traitement essentiel = TRAITER LA CAUSE déclenchante."
+     ],
+     "traps": [
+      "⚠ Fibrinogène BAS (consommé) + D-dimères HAUTS = signature ; ne pas confondre avec une simple fibrinolyse."
+     ],
+     "vu": "Vu : CIVD fréquente dans certaines hémopathies ×4 (R2019 Q23, N2020 Q24, N2021 Q23, Oct2024 Q27)."
+    },
+    {
+     "h": "Étiologies",
+     "facts": [
+      "Hémopathie emblématique = LEUCÉMIE AIGUË PROMYÉLOCYTAIRE (LAM3) → recherche SYSTÉMATIQUE d'une CIVD.",
+      "Causes obstétricales/solides : utérus (hématome rétroplacentaire, embolie amniotique), poumon, prostate ; sepsis ; polytraumatisme."
+     ],
+     "traps": [
+      "⚠ Devant une LAM3, toujours rechercher et anticiper la CIVD (urgence)."
+     ],
+     "vu": "Vu : CIVD obstétricale/LAM3 ×2 (N2024 Q4, R2024 Q5)."
+    }
+   ]
+  },
+  {
+   "r": 17,
+   "title": "LES URGENCES EN ONCOLOGIE",
+   "meta": "Pr El Fadli • ~1,0 Q/examen · 12 Q au total (12 sessions, 2019→2025)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Urgences fréquentes",
+     "facts": [
+      "NEUTROPÉNIE FÉBRILE : PNN < 500/mm³ + fièvre ≥ 38,3 °C → antibiothérapie à large spectre URGENTE (anti-BGN, ± anti-Pseudomonas).",
+      "SYNDROME DE LYSE TUMORALE : hyperkaliémie, hyperuricémie, hyperphosphorémie, HYPOcalcémie → hyperhydratation + hypo-uricémiant (rasburicase/allopurinol).",
+      "Autres : compression médullaire, syndrome cave supérieur, hypercalcémie maligne, leucostase, HTIC."
+     ],
+     "traps": [
+      "⚠ Neutropénie fébrile = URGENCE : antibiothérapie probabiliste sans attendre les résultats microbiologiques."
+     ],
+     "vu": "Vu : urgences oncologiques — N2023 Q50, N2024 Q49-50, N2025 Q11-13 & Q37."
+    }
+   ]
+  },
+  {
+   "r": 18,
+   "title": "TRANSVERSAL — RECONNAISSANCE HÉMATOLOGIQUE",
+   "meta": "— • ~0,8 Q/examen · 10 Q au total (12 sessions, 2019→2025)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Questions de reconnaissance / d'élimination",
+     "facts": [
+      "Reliquat de questions transversales recoupant plusieurs cours (associations pathologie ↔ signe/examen, items « dans quelle pathologie on n'observe jamais… »).",
+      "Réviser surtout les associations exclusives : adénopathies (présentes dans LLC/lymphomes, absentes dans certaines pathologies), syndrome de Richter ↔ LLC."
+     ],
+     "traps": [
+      "⚠ Ces items « jamais/toujours » sont très discriminants : raisonner par élimination."
+     ],
+     "vu": "Vu : « dans quelle pathologie on n'observe jamais d'adénopathies » ×3 (N2019 Q27, R2022 Q16, Oct2024 Q4) ; Richter ↔ LLC ×4."
+    }
+   ]
+  },
+  {
+   "r": 19,
+   "title": "DIAGNOSTIC ET BILAN D'EXTENSION DES CANCERS",
+   "meta": "Pr El Fadli • ~0,8 Q/examen · 9 Q au total (12 sessions, 2019→2025)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Imagerie du bilan d'extension",
+     "facts": [
+      "TEP-SCAN (tomographie par émission de positons) : haute sensibilité pour les atteintes ganglionnaires et les métastases à distance (ex. cancer bronchique).",
+      "TDM thoraco-abdomino-pelvienne = bilan d'extension de base ; IRM pour cerveau/pelvis/moelle.",
+      "La cellule cancéreuse se définit par : prolifération incontrôlée, perte de la régulation, capacité d'invasion/métastase."
+     ],
+     "traps": [
+      "⚠ TEP = sensibilité élevée mais pièges de faux positifs inflammatoires — corrélation au contexte."
+     ],
+     "vu": "Vu : TEP ×3 (N2020 Q45, N2022 Q37, R2024 Q36) ; TDM ×2 (R2019 Q50, R2022 Q35)."
+    }
+   ]
+  }
+ ]
+}

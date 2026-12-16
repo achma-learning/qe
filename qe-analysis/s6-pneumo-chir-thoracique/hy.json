@@ -1,0 +1,1213 @@
+{
+ "slug": "s6-pneumo-chir-thoracique",
+ "pdf": "pneumologie_chir_thoracique_qe_by_claude.ai.pdf",
+ "lessons": [
+  {
+   "r": 1,
+   "title": "PNEUMOPATHIES INTERSTITIELLES DIFFUSES (PID)",
+   "meta": "— • ~4.64 Q/examen (65 Q sur 14 sessions)",
+   "src": "Cadre : PID aiguës vs chroniques (>3 mois) ; classification ATS/ERS",
+   "blocks": [
+    {
+     "h": "Définition / présentation de la PID chronique",
+     "facts": [
+      "Groupe très hétérogène ; évolue >3 mois ; TDM thoracique HR = gold standard d'analyse des lésions",
+      "Dyspnée = symptôme le plus fréquent ; toux souvent sèche ; signes extra- respiratoires de grande valeur d'orientation étiologique",
+      "Enquête étiologique exhaustive nécessaire"
+     ],
+     "traps": [
+      "⚠ « évolue < 3 mois » = FAUX (c'est >3 mois pour la forme chronique)",
+      "⚠ « le TVO est l'anomalie fonctionnelle la plus fréquente » = FAUX → c'est un TVR"
+     ],
+     "vu": "Vu chaque session — ex. Mai 2021 Q31, Mai 2020 Q24, Mai 2019 Q2, Juin 2019 Q32"
+    },
+    {
+     "h": "Diagnostics à évoquer devant un tableau de PID",
+     "facts": [
+      "Miliaire tuberculeuse, sarcoïdose, pneumopathie d'hypersensibilité (PHS/AAE), fibrose pulmonaire idiopathique (FPI), silicose, connectivites"
+     ],
+     "traps": [
+      "⚠ Kyste hydatique = FAUX (piège récurrent quasi chaque session)",
+      "⚠ Aspergillome = FAUX",
+      "⚠ Tuberculose pulmonaire commune = FAUX (donne une caverne, pas une PID)"
+     ],
+     "vu": "Vu ~chaque session — ex. Juin 2025 Q24, Mai 2024 Q29, Juin 2023 Q29, Mai 2022 Q2"
+    },
+    {
+     "h": "Bilan systématique de la PID",
+     "facts": [
+      "TDM thoracique HR ; fibroscopie bronchique + LBA ; biopsies bronchiques étagées + biopsies trans-bronchiques ; bilan immunologique ; pléthysmographie/EFR ; test de marche de 6 min ; DLCO"
+     ],
+     "traps": [
+      "⚠ Scintigraphie myocardique = FAUX",
+      "⚠ TDM cérébrale = FAUX"
+     ],
+     "vu": "Vu chaque session — ex. Juin 2025 Q25, Mai 2024 Q30, Juin 2021 Q27, Mai 2018 Q2"
+    },
+    {
+     "h": "Anomalie fonctionnelle ALTÉRÉE LE PLUS PRÉCOCEMENT",
+     "facts": [
+      "DLCO (diminution = signe le plus précoce)",
+      "Anomalie typique installée = trouble ventilatoire restrictif (TVR) + baisse de la compliance statique + hypoxémie d'effort puis de repos (stades avancés)"
+     ],
+     "traps": [
+      "⚠ VEMS / VEMS-CVF / CV ne sont PAS les plus précoces — la DLCO l'est",
+      "⚠ « augmentation de la compliance / élévation de la DLCO » = FAUX"
+     ],
+     "vu": "Vu chaque session — ex. Juin 2025 Q26, Mai 2024 Q31, Mai 2021 Q32, Mai 2020 Q26"
+    },
+    {
+     "h": "Fibrose pulmonaire idiopathique (FPI) — éléments en faveur",
+     "facts": [
+      "Survient après 50 ans ; tabac + RGO = facteurs de risque ; cas familiaux possibles ; début chronique",
+      "Lésions en rayon de miel + bronchectasies de traction, prédominant aux bases et en sous-pleural (pattern UIP) ; hippocratisme digital fréquent ; baisse de la DLCO ; alvéolite NEUTROPHILE au LBA"
+     ],
+     "traps": [
+      "⚠ Fréquente avant 40 ans = FAUX",
+      "⚠ Lésions péribroncho-vasculaires = FAUX (ça oriente vers sarcoïdose)",
+      "⚠ Lymphocytose / verre dépoli typique au LBA = FAUX (FPI = neutrophile ; verre dépoli ≠ pattern UIP typique)"
+     ],
+     "vu": "Vu chaque session — ex. Mai 2024 Q32, Juin 2021 Q30, Mai 2018 Q4, Juin 2025 Q27"
+    },
+    {
+     "h": "LBA — orientation selon le type d'alvéolite",
+     "facts": [
+      "Alvéolite LYMPHOCYTAIRE → sarcoïdose, PHS/AAE, connectivite (stade précoce), pneumopathie médicamenteuse",
+      "Alvéolite NEUTROPHILE → FPI, sarcoïdose au stade de fibrose",
+      "LBA = intérêt diagnostique ET pronostique"
+     ],
+     "traps": [
+      "⚠ FPI dans l'alvéolite lymphocytaire = FAUX (FPI = neutrophile)",
+      "⚠ Clé discutable : Juin 2020 Q29 cote « aucun intérêt » comme vrai — erreur de clé ; le LBA a bien un intérêt dg/pronostique"
+     ],
+     "vu": "Vu chaque session — ex. Mai 2024 Q33, Mai 2021 Q33, Mai 2020 Q27, Juin 2019 Q35"
+    },
+    {
+     "h": "PID en rapport avec le tabac",
+     "facts": [
+      "FPI, pneumopathie interstitielle desquamative, histiocytose X (Langerhans), bronchiolite respiratoire avec PID"
+     ],
+     "traps": [
+      "⚠ Tuberculose pulmonaire commune = FAUX",
+      "⚠ PHS = FAUX (mécanisme immuno-allergique, non tabagique)"
+     ],
+     "vu": "Vu : Septembre 2024 Q34, Juin 2023 Q39, Mai 2022 Q11"
+    },
+    {
+     "h": "Complications des PID chroniques",
+     "facts": [
+      "Insuffisance respiratoire chronique, HTP + cœur pulmonaire chronique (insuffisance cardiaque droite), pneumothorax, surinfections, sur-risque de cancer du poumon"
+     ],
+     "traps": [
+      "⚠ La miliaire est une CAUSE de PID, pas une complication (clés discordantes selon sessions sur cet item)"
+     ],
+     "vu": "Vu : Mai 2023 Q4, Mai 2019 Q5, Mai 2018 Q3"
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "title": "LES PLEURÉSIES",
+   "meta": "— • ~4.14 Q/examen (58 Q sur 14 sessions)",
+   "src": "Distinction TRANSSUDAT vs EXSUDAT (critères de Light)",
+   "blocks": [
+    {
+     "h": "La ponction pleurale (épanchement liquidien)",
+     "facts": [
+      "Confirme le diagnostic de pleurésie ; permet une orientation étiologique ; peut être un geste thérapeutique (évacuatrice)",
+      "Radio de thorax post-ponction systématique ; peut se compliquer de pneumothorax ; geste réalisé en RASANT LE BORD SUPÉRIEUR DE LA CÔTE INFÉRIEURE (paquet vasculo-nerveux sous-costal)"
+     ],
+     "traps": [
+      "⚠ « rase le bord inférieur de la côte inférieure » = FAUX (lèse le pédicule intercostal)",
+      "⚠ « geste anodin / sans complication » = FAUX",
+      "⚠ Contre-indication relative : troubles de l'hémostase (clés variables selon session)"
+     ],
+     "vu": "Vu chaque session — ex. Juin 2025 Q1, Mai 2024 Q1, Mai 2023 Q30, Mai 2021 Q1"
+    },
+    {
+     "h": "Pleurésie TRANSSUDATIVE",
+     "facts": [
+      "Pauvre en protides (<25-30 g/L) ; plèvre saine ; aspect jaune clair/citrin ; origine mécanique ; biopsie pleurale NON indiquée",
+      "Étiologies : insuffisance cardiaque, syndrome néphrotique, cirrhose / hépatopathie chronique"
+     ],
+     "traps": [
+      "⚠ Origine tuberculeuse = FAUX (la TBK donne un EXSUDAT)",
+      "⚠ Mésothéliome / tumeur pleurale = FAUX (exsudats)"
+     ],
+     "vu": "Vu chaque session — ex. Juin 2025 Q2, Mai 2024 Q4, Mai 2021 Q3, Juin 2021 Q1"
+    },
+    {
+     "h": "Pleurésie EXSUDATIVE",
+     "facts": [
+      "Riche en protides (>30 g/L) ; plèvre malade ; biopsie pleurale indiquée ; peut être tuberculeuse ou tumorale",
+      "Étiologies : tuberculose pleurale, mésothéliome, tumeur pleurale secondaire, connectivites",
+      "Cas type Maroc : jeune, bas niveau socio-éco, exsudat séro-fibrineux protides 45 g/L → tuberculose"
+     ],
+     "traps": [
+      "⚠ Insuffisance cardiaque / syndrome néphrotique / cirrhose = FAUX (transsudats)"
+     ],
+     "vu": "Vu chaque session — ex. Mai 2024 Q2, Juillet 2024 Q2, Mai 2022 Q27, Juin 2025 Q3"
+    },
+    {
+     "h": "Pleurésie tuberculeuse — traitement",
+     "facts": [
+      "Antibacillaires (quadrithérapie) + ponctions évacuatrices + kinésithérapie respiratoire (prévention de la pachypleurite/symphyse)"
+     ],
+     "traps": [
+      "⚠ Antibiotiques non spécifiques = FAUX",
+      "⚠ Diurétiques = FAUX (c'est le traitement d'un transsudat cardiaque)"
+     ],
+     "vu": "Vu : Mai 2024 Q3"
+    },
+    {
+     "h": "Pleurésie purulente (empyème)",
+     "facts": [
+      "Urgence thérapeutique ; rare depuis l'ère des antibiotiques ; survient sur terrain fragile/immunodéprimé ; mesure du pH pleural capitale ; traitement dépend du stade ; PEC HOSPITALIÈRE ; antibiothérapie prolongée (4-8 sem) ; fibroscopie indiquée"
+     ],
+     "traps": [
+      "⚠ Prise en charge ambulatoire = FAUX",
+      "⚠ Survient sur terrain immunocompétent = FAUX",
+      "⚠ Clés discordantes sur « fréquente » : l'empyème est devenu RARE depuis les ATB"
+     ],
+     "vu": "Vu chaque session — ex. Juin 2025 Q4, Mai 2024 Q5, Mai 2023 Q33, Juin 2021 Q4"
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "title": "BPCO",
+   "meta": "— • ~3.86 Q/examen (54 Q sur 14 sessions)",
+   "src": "GOLD — groupes A/B/E ; mMRC ; score BODE",
+   "blocks": [
+    {
+     "h": "Facteurs de risque de la BPCO",
+     "facts": [
+      "Exogènes : tabac (principal), pollution atmosphérique, exposition aux biomasses (cuisson/chauffage), polluants professionnels, bas niveau socio- économique, infections respiratoires",
+      "Endogène : déficit en alpha-1-antitrypsine"
+     ],
+     "traps": [
+      "⚠ Exposition allergénique = FAUX (c'est l'asthme)",
+      "⚠ HTA = FAUX",
+      "⚠ Le déficit en α1-AT est ENDOGÈNE → faux si la question demande les FdR « exogènes »",
+      "⚠ Clé discutable : Juin 2020 Q35 cote « exposition aux allergènes » comme seul FdR (clé erronée)"
+     ],
+     "vu": "Vu chaque session — ex. Juin 2025 Q29, Mai 2024 Q34, Mai 2022 Q7, Mai 2018 Q9"
+    },
+    {
+     "h": "Signes cliniques évocateurs",
+     "facts": [
+      "Dyspnée d'effort (sévérité = échelle mMRC) ; toux + expectoration chronique matinale ; distension thoracique / thorax en tonneau ; signe de Campbell et de Hoover ; hippocratisme digital ; TVO non réversible sous bronchodilatateurs"
+     ],
+     "traps": [
+      "⚠ Érythème noueux = FAUX (sarcoïdose)",
+      "⚠ Syndrome cave supérieur = FAUX (cancer/médiastin)",
+      "⚠ TVR = FAUX (la BPCO donne un TVO)",
+      "⚠ Clé discutable : Juin 2020 Q36 cote érythème noueux + sd cave comme vrais (erreur de clé)"
+     ],
+     "vu": "Vu : Mai 2023 Q10, Juin 2021 Q28, Mai 2019 Q9, Mai 2018 Q10"
+    },
+    {
+     "h": "Définition de la bronchite chronique",
+     "facts": [
+      "Toux productive chronique, la plupart des jours, ≥3 mois/an, durant ≥2 années consécutives"
+     ],
+     "traps": [
+      "⚠ « 4 années consécutives » = FAUX"
+     ],
+     "vu": "Vu : Juin 2021 Q21, Juin 2019 Q30"
+    },
+    {
+     "h": "Bilan de la BPCO",
+     "facts": [
+      "Radiographie thoracique ; spirométrie/EFR (diagnostic + sévérité) ; évaluation cardio-vasculaire ; bronchoscopie selon le contexte"
+     ],
+     "traps": [
+      "⚠ TDM cérébrale = FAUX",
+      "⚠ Tests cutanés / dosage des IgE = FAUX (bilan d'asthme)"
+     ],
+     "vu": "Vu chaque session — ex. Juin 2025 Q30, Mai 2024 Q35, Juin 2023 Q36, Mai 2019 Q10"
+    },
+    {
+     "h": "Spirométrie au cours de la BPCO",
+     "facts": [
+      "Permet le diagnostic positif (TVO non réversible, VEMS/CVF <70%) ; diagnostic différentiel avec l'asthme ; évalue la sévérité ; apprécie le pronostic ; guide le choix thérapeutique"
+     ],
+     "traps": [],
+     "vu": "Vu chaque session — ex. Juin 2025 Q37, Juillet 2024 Q42, Mai 2021 Q29, Juin 2019 Q29"
+    },
+    {
+     "h": "Traitement de fond (groupe E / GOLD) & exacerbation",
+     "facts": [
+      "Fond groupe E : association LABA + LAMA ; bronchodilatateurs = base ; O2 longue durée au stade d'IRC",
+      "Exacerbation : dominée par les causes infectieuses ; SABA ; O2 si hypoxémie ; VNI si hypercapnie/acidose ; déclencheurs = infection, EP, pneumothorax, mauvaise observance"
+     ],
+     "traps": [
+      "⚠ La corticothérapie inhalée n'est PAS le traitement de fond de référence de la BPCO",
+      "⚠ Réponse unique groupe E = LABA+LAMA (pas SABA seul, pas CSI seule)"
+     ],
+     "vu": "Vu : Juin 2025 Q31, Mai 2024 Q46, Juin 2023 Q38, Mai 2020 Q38"
+    },
+    {
+     "h": "Complications & comorbidités",
+     "facts": [
+      "Aiguës : exacerbation infectieuse, pneumothorax, embolie pulmonaire",
+      "Chroniques : HTP + cœur pulmonaire chronique, IRC obstructive, emphysème",
+      "Comorbidités : anémie, dépression, cancer bronchique, ostéoporose, cardiopathie, SAOS",
+      "Score BODE = pronostique (BMI, Obstruction VEMS, Dyspnée mMRC, test de marche 6 min)"
+     ],
+     "traps": [
+      "⚠ Insuffisance respiratoire RESTRICTIVE = FAUX (la BPCO est obstructive)"
+     ],
+     "vu": "Vu : Mai 2021 Q30, Juin 2021 Q22, Mai 2020 Q39/Q40, Mai 2018 Q11"
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "title": "PNEUMOTHORAX",
+   "meta": "Chirurgie • ~3.79 Q/examen (53 Q sur 14 sessions)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Pneumothorax spontané PRIMAIRE (PSP)",
+     "facts": [
+      "Sujet jeune, longiligne, tabagique (rupture de blebs/bulles apicales) ; radio = hyperclarté avasculaire ; récidive fréquente (~30-50%)",
+      "Traitement selon taille/tolérance : repos + O2 (petit, bien toléré) ou exsufflation/drainage ; chirurgie réservée aux récidives/complications"
+     ],
+     "traps": [
+      "⚠ Dû à une tuberculose pulmonaire = FAUX (ça oriente vers un PSS)",
+      "⚠ Chirurgie d'emblée dès le 1er épisode = FAUX pour le PSP simple"
+     ],
+     "vu": "Vu : Juin 2025 Q45, Mai 2024 Q26, Mai 2020 Q50, Juin 2019 Q26"
+    },
+    {
+     "h": "Pneumothorax spontané SECONDAIRE (PSS)",
+     "facts": [
+      "Complique/révèle une affection pulmonaire préexistante ; BPCO = cause la plus fréquente (aussi TBK) ; sujet plus âgé ; récidives fréquentes",
+      "TDM thoracique = examen de choix pour l'étiologie ; chirurgie indiquée dès le 1er épisode"
+     ],
+     "traps": [
+      "⚠ « secondaire à une plaie/traumatisme » = FAUX (ce serait un pneumothorax traumatique)",
+      "⚠ Récidives exceptionnelles = FAUX"
+     ],
+     "vu": "Vu : Juin 2025 Q46, Juin 2023 Q22, Mai 2020 Q49, Juin 2019 Q25"
+    },
+    {
+     "h": "Pneumothorax SUFFOCANT (compressif)",
+     "facts": [
+      "Mécanisme à soupape ; tamponnade gazeuse ; déplacement médiastinal ; signes de gravité (cyanose, polypnée) ; URGENCE = exsufflation/drainage immédiat SANS attendre le scanner"
+     ],
+     "traps": [
+      "⚠ « opacité pleurale homogène » = FAUX (c'est une HYPERCLARTÉ avasculaire)",
+      "⚠ « attendre le scanner avant de traiter » = FAUX (urgence absolue)"
+     ],
+     "vu": "Vu : Juin 2025 Q44, Mai 2023 Q29, Mai 2019 Q47"
+    },
+    {
+     "h": "Pneumothorax CATAMÉNIAL",
+     "facts": [
+      "Femme jeune (20-30 ans) ; côté DROIT le plus atteint ; récidives rythmées par les menstruations ; associé à une endométriose thoracique ; traitement des récidives chirurgical"
+     ],
+     "traps": [
+      "⚠ « femme > 50 ans » = FAUX",
+      "⚠ « côté gauche » = FAUX (c'est à droite)"
+     ],
+     "vu": "Vu : Juin 2025 Q49, Juin 2021 Q49, Mai 2019 Q46"
+    },
+    {
+     "h": "Signes de gravité & drainage thoracique",
+     "facts": [
+      "Gravité : état de choc, détresse respiratoire, polypnée >30, cyanose, respiration paradoxale",
+      "Drain dans la CAVITÉ PLEURALE ; uni- ou bilatéral ; surveillance quotidienne (peau, fixation, bullage, intégrité du système, radio) ; évacue air/liquide ; raccordement à un système collecteur obligatoire ; drain de Joly/Monod ; voies axillaire ou antérieure (2e EIC médio-claviculaire)"
+     ],
+     "traps": [
+      "⚠ Drain « dans le poumon / le médiastin » = FAUX",
+      "⚠ « exclusivement axillaire » = FAUX",
+      "⚠ Raccordement au collecteur « facultatif » = FAUX"
+     ],
+     "vu": "Vu : Mai 2024 Q25, Juillet 2024 Q22/Q26, Mai 2019 Q50, Mai 2018 Q48"
+    },
+    {
+     "h": "Indications chirurgicales & traitement des récidives",
+     "facts": [
+      "Récidive homolatérale ; 1er épisode controlatéral ; fuite aérienne prolongée ; récidive immédiate à l'ablation du drain ; PSS ; pneumothorax chronique ou à bascule",
+      "Récidive : drainage itératif, thoracotomie/thoracoscopie (VATS), abrasion/avivement pleural, pleurectomie, résection des blebs, symphyse ; chirurgie = traitement le plus efficace"
+     ],
+     "traps": [
+      "⚠ Pleurectomie = ablation de la plèvre PARIÉTALE (et non viscérale — piège récurrent)"
+     ],
+     "vu": "Vu : Mai 2024 Q27, Juillet 2024 Q24, Juin 2025 Q50, Juin 2021 Q50"
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "title": "ASTHME",
+   "meta": "— • ~3.57 Q/examen (50 Q sur 14 sessions)",
+   "src": "GINA — paliers de traitement ; contrôle",
+   "blocks": [
+    {
+     "h": "Définition & physiopathologie",
+     "facts": [
+      "Maladie inflammatoire chronique multifactorielle, allergique ou non",
+      "Mécanismes : hyperréactivité bronchique + inflammation bronchique + bronchospasme"
+     ],
+     "traps": [
+      "⚠ Déficit en alpha-1-antitrypsine = FAUX (BPCO)",
+      "⚠ Le tabac n'est pas un mécanisme physiopathologique de l'asthme"
+     ],
+     "vu": "Vu : Juin 2025 Q33, Mai 2021 Q34, Juin 2021 Q23, Juin 2019 Q36"
+    },
+    {
+     "h": "Éléments cliniques en faveur",
+     "facts": [
+      "Toux/sifflements nocturnes, post-exercice, après pneumallergènes/irritants ; recrudescence et périodicité des symptômes ; terrain atopique / atopie familiale ; rhinite associée"
+     ],
+     "traps": [
+      "⚠ DEP « augmenté » = FAUX (le DEP est abaissé/variable)"
+     ],
+     "vu": "Vu : Mai 2023 Q6, Juin 2020 Q32, Mai 2018 Q6, Juillet 2024 Q38"
+    },
+    {
+     "h": "Diagnostic positif",
+     "facts": [
+      "Clinique évocatrice + TVO RÉVERSIBLE sous bronchodilatateurs à la spirométrie (réversibilité ≥12% et ≥200 mL) + test de provocation bronchique non spécifique positif (HRB)"
+     ],
+     "traps": [
+      "⚠ TVO non réversible = FAUX (c'est la BPCO)",
+      "⚠ TVR = FAUX",
+      "⚠ Tests cutanés/IgE = bilan ÉTIOLOGIQUE allergologique, pas le diagnostic positif"
+     ],
+     "vu": "Vu : Mai 2023 Q7, Juin 2020 Q33, Mai 2018 Q7, Mai 2020 Q35"
+    },
+    {
+     "h": "Bilan étiologique (allergologique) de certitude",
+     "facts": [
+      "Tests cutanés (pricks) ; dosage des IgE sériques spécifiques ; tests de provocation bronchique SPÉCIFIQUES",
+      "Allergènes : phanères d'animaux, pollens, acariens"
+     ],
+     "traps": [
+      "⚠ Interrogatoire / NFS ne sont pas des examens « de certitude »",
+      "⚠ Virus & tabac = facteurs déclenchants, pas des allergènes"
+     ],
+     "vu": "Vu : Juin 2025 Q38, Mai 2024 Q49, Mai 2019 Q15, Juin 2019 Q39"
+    },
+    {
+     "h": "Place de la radiographie & contrôle",
+     "facts": [
+      "Radio : utile au bilan initial (éliminer un DD), peut montrer une distension, indiquée lors des exacerbations (pneumonie, pneumothorax) ; PAS systématique dans le suivi",
+      "Contrôle : symptômes diurnes, nocturnes, limitation d'activité, exacerbations, fonction respiratoire (VEMS/DEP)"
+     ],
+     "traps": [
+      "⚠ Radiographie systématique dans le suivi = FAUX"
+     ],
+     "vu": "Vu : Mai 2024 Q36, Juin 2023 Q40, Juin 2025 Q34, Mai 2022 Q14"
+    },
+    {
+     "h": "Asthme aigu grave & traitement",
+     "facts": [
+      "FdR d'AAG : mauvaise observance, déni de la maladie, VEMS <40%, tabac, arrêt récent de la corticothérapie, ATCD d'AAG/intubation",
+      "Traitement de fond : corticothérapie INHALÉE = pierre angulaire, ± LABA selon sévérité, adapté au niveau de contrôle, tiotropium au palier 4, éducation thérapeutique indispensable ; crise = SABA (salbutamol)"
+     ],
+     "traps": [
+      "⚠ CSI « non recommandée comme traitement de fond » = FAUX"
+     ],
+     "vu": "Vu : Juillet 2024 Q48, Mai 2023 Q8, Mai 2019 Q16, Mai 2020 Q37"
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "title": "DILATATION DES BRONCHES (DDB)",
+   "meta": "— • ~3.00 Q/examen (42 Q sur 14 sessions)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Étiologies CONGÉNITALES",
+     "facts": [
+      "Mucoviscidose ; dyskinésie ciliaire primitive ; déficit immunitaire congénital"
+     ],
+     "traps": [
+      "⚠ SIDA / déficit immunitaire ACQUIS = FAUX (acquis)",
+      "⚠ RGO = FAUX (acquis)",
+      "⚠ Infections respiratoires de l'enfance = FAUX (acquises)"
+     ],
+     "vu": "Vu : Juin 2025 Q7, Mai 2024 Q8, Mai 2023 Q37, Mai 2021 Q8"
+    },
+    {
+     "h": "Étiologies ACQUISES",
+     "facts": [
+      "Infections respiratoires de l'enfance ; RGO ; déficit immunitaire acquis (VIH) ; corps étranger ; abcès ; ABPA (aspergillose) ; polyarthrite rhumatoïde ; séquelles de tuberculose"
+     ],
+     "traps": [
+      "⚠ Mucoviscidose / dyskinésie ciliaire / déficit immunitaire congénital = FAUX (congénitaux)"
+     ],
+     "vu": "Vu : Juillet 2024 Q7, Juin 2023 Q7, Mai 2022 Q33, Mai 2018 Q31"
+    },
+    {
+     "h": "Bilan diagnostique",
+     "facts": [
+      "TDM thoracique HR = examen de RÉFÉRENCE (aspect en bague à chaton / rails) ; la TDM peut être normale dans les formes minimes",
+      "Radio thoracique (une radio normale n'élimine PAS le diagnostic) ; EFR (retentissement) ; fibroscopie bronchique (bilan étiologique) ; ECBE"
+     ],
+     "traps": [
+      "⚠ Bronchographie = examen ABANDONNÉ / plus de routine (réponse « sauf un » récurrente)",
+      "⚠ Fibroscopie = examen de référence du diagnostic = FAUX (c'est la TDM HR)"
+     ],
+     "vu": "Vu : Juin 2025 Q8, Mai 2023 Q36, Mai 2022 Q32, Juin 2019 Q7"
+    },
+    {
+     "h": "Complications",
+     "facts": [
+      "Aiguës : hémoptysies, surinfections bronchiques, insuffisance respiratoire aiguë",
+      "Chroniques : insuffisance cardiaque droite (cœur pulmonaire chronique), amylose rénale (AA), retard staturo-pondéral chez l'enfant, insuffisance respiratoire chronique"
+     ],
+     "traps": [
+      "⚠ Classement aigu/chronique = piège fréquent : hémoptysie & surinfection = aiguës ; amylose, IC droite, retard SP = chroniques"
+     ],
+     "vu": "Vu : Juin 2025 Q9, Mai 2024 Q9, Juillet 2024 Q8, Mai 2023 Q38"
+    },
+    {
+     "h": "Traitement",
+     "facts": [
+      "ATB si surinfection bactérienne ; kinésithérapie respiratoire pluriquotidienne (drainage) ; vaccination antigrippale + antipneumococcique ; embolisation artérielle si hémoptysie",
+      "Chirurgie : formes LOCALISÉES compliquées (hémoptysies récidivantes/graves, suppurations à répétition)"
+     ],
+     "traps": [
+      "⚠ « toujours chirurgical » = FAUX",
+      "⚠ Chirurgie chez l'asymptomatique / les formes diffuses / tous les patients = FAUX"
+     ],
+     "vu": "Vu : Mai 2019 Q35, Juin 2025 Q10, Mai 2024 Q10, Juin 2023 Q9"
+    }
+   ]
+  },
+  {
+   "r": 7,
+   "title": "LES TRAUMATISMES THORACIQUES",
+   "meta": "Chirurgie • ~2.93 Q/examen (41 Q sur 14 sessions)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Volet thoracique (flail chest)",
+     "facts": [
+      "≥2 séries de fractures costales (double foyer) ; désolidarisation d'un fragment pariétal ; responsable d'une respiration paradoxale ; associé le plus souvent à une contusion pulmonaire",
+      "Volet postérieur MOINS mobile que l'antérieur/latéral ; traitement : ventilation (stabilisation pneumatique interne) ± ostéosynthèse costale"
+     ],
+     "traps": [
+      "⚠ « une seule série de fractures » = FAUX",
+      "⚠ « volet postérieur plus mobile que l'antérieur » = FAUX"
+     ],
+     "vu": "Vu : Juin 2025 Q43, Mai 2024 Q24, Juillet 2024 Q25, Mai 2022 Q50"
+    },
+    {
+     "h": "Plaies thoraciques",
+     "facts": [
+      "Pénétrante = ouverture de la PLÈVRE ; pénétrantes ou non pénétrantes ; au Maroc fréquemment par armes blanches",
+      "Peuvent causer : hémopneumothorax, pyothorax, chylothorax, plaie/tamponnade cardiaque, lésions abdominales associées (thoraco-abdominales)"
+     ],
+     "traps": [
+      "⚠ Pénétrante définie par l'ouverture cutanée/musculaire/péritonéale = FAUX (c'est la PLÈVRE)"
+     ],
+     "vu": "Vu : Juin 2025 Q47, Mai 2024 Q28, Mai 2023 Q26, Mai 2021 Q26"
+    },
+    {
+     "h": "Traumatismes fermés & prise en charge globale",
+     "facts": [
+      "Plus fréquents que les plaies ; AVP = cause la plus fréquente ; sujet jeune ; mécanismes = décélération, effet blast ; souvent dans un polytraumatisme",
+      "PEC multidisciplinaire ; ~80% gérés par simple drainage thoracique ; chirurgie d'emblée rare"
+     ],
+     "traps": [
+      "⚠ « nécessite une chirurgie d'emblée » = FAUX (rare)",
+      "⚠ « atteint surtout le sujet âgé » = FAUX (sujet jeune)"
+     ],
+     "vu": "Vu : Mai 2024 Q23, Juin 2023 Q26, Mai 2021 Q27, Mai 2020 Q45"
+    },
+    {
+     "h": "Hémothorax / contusion pulmonaire / pneumomédiastin",
+     "facts": [
+      "Hémothorax : syndrome d'épanchement liquidien ; traité par simple drainage le plus souvent (chirurgie si massif/persistant)",
+      "Contusion pulmonaire : 30-70% des trauma graves ; atteinte alvéolo-capillaire (œdème+sang) ; radio peu sensible les 1res heures, TDM immédiate ; pronostic grave si surinfection/SDRA ; traitement médical/ventilatoire",
+      "Pneumomédiastin : évoque une lésion trachéo-bronchique → bronchoscopie ; peut s'accompagner d'un pneumothorax"
+     ],
+     "traps": [
+      "⚠ Hémothorax évoquant une lésion trachéale / nécessitant une bronchoscopie = FAUX (c'est le pneumomédiastin)",
+      "⚠ Contusion pulmonaire « traitée chirurgicalement » = FAUX"
+     ],
+     "vu": "Vu : Mai 2024 Q22, Mai 2023 Q28, Mai 2020 Q48, Septembre 2024 Q46"
+    },
+    {
+     "h": "Facteurs d'hypoxie & lésions sternales",
+     "facts": [
+      "Hypoxie : douleur, trouble de la mécanique ventilatoire, épanchements pleuraux, contusion pulmonaire",
+      "Lésions sternales : signent la violence du traumatisme → rechercher une contusion myocardique ; douleur exquise à la palpation",
+      "Fracture costale isolée : douleur exquise, traitement antalgiques + repos (pas de chirurgie, pas de respiration paradoxale)"
+     ],
+     "traps": [
+      "⚠ Épanchement péritonéal comme facteur d'hypoxie = FAUX"
+     ],
+     "vu": "Vu : Mai 2023 Q25/Q27, Juin 2023 Q28, Septembre 2024 Q50"
+    }
+   ]
+  },
+  {
+   "r": 8,
+   "title": "INSUFFISANCE RESPIRATOIRE AIGUË",
+   "meta": "— • ~2.50 Q/examen (35 Q sur 14 sessions)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Signes cliniques d'HYPERCAPNIE",
+     "facts": [
+      "Vasodilatation cutanée ; HTA ; sueurs ; astérixis (flapping tremor) ; somnolence/troubles de conscience ; céphalées"
+     ],
+     "traps": [
+      "⚠ Hypotension artérielle = FAUX (l'hypercapnie donne une HTA)",
+      "⚠ La cyanose traduit l'HYPOXÉMIE, pas spécifiquement l'hypercapnie"
+     ],
+     "vu": "Vu chaque session — ex. Juin 2025 Q18, Mai 2022 Q43, Juin 2021 Q13, Mai 2019 Q38"
+    },
+    {
+     "h": "Orientation diagnostique selon le contexte (vignettes récurrentes)",
+     "facts": [
+      "Post-op fracture du bassin (J3) ou post-partum (J2) + IRA → EMBOLIE PULMONAIRE",
+      "Mollet douloureux à la dorsiflexion (Homans) + IRA → embolie pulmonaire",
+      "Atopie + râles sibilants + IRA → asthme aigu grave",
+      "Sujet jeune longiligne + brutal + tympanisme + ↓ vibrations vocales + ↓ murmure vésiculaire → pneumothorax"
+     ],
+     "traps": [],
+     "vu": "Vu : Juin 2023 Q21, Mai 2020 Q12, Juin 2021 Q12, Mai 2019 Q40"
+    },
+    {
+     "h": "IRA selon la radiographie thoracique",
+     "facts": [
+      "Radio NORMALE → embolie pulmonaire (avant constitution de l'infarctus), intoxication au CO, polyradiculonévrite (Guillain-Barré), asthme aigu grave",
+      "Radio avec OPACITÉ → pneumonie, OAP, infarctus pulmonaire/atélectasie, pleurésie"
+     ],
+     "traps": [],
+     "vu": "Vu : Juin 2020 Q21, Juin 2019 Q11, Mai 2018 Q44"
+    },
+    {
+     "h": "IRA par obstruction des voies aériennes",
+     "facts": [
+      "Décompensation de BPCO ; asthme aigu grave ; (corps étranger ; tumeur sténosante)"
+     ],
+     "traps": [
+      "⚠ Pleurésie / fracture de côtes / pneumonie ne sont pas des obstructions des VA"
+     ],
+     "vu": "Vu : Juin 2019 Q10"
+    }
+   ]
+  },
+  {
+   "r": 9,
+   "title": "TUMEURS MÉDIASTINALES",
+   "meta": "— • ~2.43 Q/examen (34 Q sur 14 sessions)",
+   "src": "Topographie : médiastin antérieur / moyen / postérieur",
+   "blocks": [
+    {
+     "h": "Médiastin ANTÉRIEUR — corrélations clés (QCM à réponse unique)",
+     "facts": [
+      "+ MYASTHÉNIE → THYMOME",
+      "+ GYNÉCOMASTIE ou β-HCG augmentée (hors grossesse) → CHORIOCARCINOME (tumeur germinale)",
+      "Contenu : thymome, tératome, tumeurs germinales (séminome, choriocarcinome), goitre plongeant, lymphome, adénopathies (« les 4 T » + goitre)"
+     ],
+     "traps": [
+      "⚠ Neurofibrome = médiastin POSTÉRIEUR (pas antérieur)"
+     ],
+     "vu": "Vu chaque session — ex. Mai 2024 Q17, Juin 2023 Q17/Q18, Mai 2021 Q17, Juin 2021 Q15"
+    },
+    {
+     "h": "Médiastin POSTÉRIEUR — corrélation clé",
+     "facts": [
+      "+ TACHES CAFÉ AU LAIT (neurofibromatose) → NEUROFIBROME",
+      "Contenu : tumeurs neurogènes (neurofibrome, schwannome, neuroblastome), kyste para-œsophagien"
+     ],
+     "traps": [
+      "⚠ Thymome / tératome / goitre = médiastin ANTÉRIEUR"
+     ],
+     "vu": "Vu chaque session — ex. Juin 2025 Q22, Mai 2024 Q18, Mai 2023 Q49, Mai 2020 Q16"
+    },
+    {
+     "h": "Médiastin MOYEN",
+     "facts": [
+      "Kyste bronchogénique, adénopathies, kyste pleuro-péricardique"
+     ],
+     "traps": [],
+     "vu": "Vu : Juin 2021 Q14 (topographie antérieure), Juin 2020 Q16"
+    },
+    {
+     "h": "Syndromes de compression",
+     "facts": [
+      "Dysphonie / paralysie d'une corde vocale → nerf RÉCURRENT (laryngé inférieur) GAUCHE",
+      "Œdème en pèlerine + circulation collatérale → syndrome cave supérieur",
+      "Dysphagie → compression œsophagienne ; hoquet/paralysie diaphragme → nerf phrénique"
+     ],
+     "traps": [
+      "⚠ La dysphonie n'est pas due au phrénique ni à la chaîne sympathique"
+     ],
+     "vu": "Vu : Mai 2021 Q19, Mai 2020 Q17, Juin 2023 Q16 (β-HCG → choriocarcinome)"
+    }
+   ]
+  },
+  {
+   "r": 10,
+   "title": "CANCER BRONCHIQUE",
+   "meta": "— • ~2.36 Q/examen (33 Q sur 14 sessions)",
+   "src": "TNM ; CBNPC vs CBPC",
+   "blocks": [
+    {
+     "h": "Circonstances de découverte",
+     "facts": [
+      "Hémoptysie ; amaigrissement ; douleur thoracique ; pneumopathie récidivante dans des territoires DIFFÉRENTS ; signes de compression locorégionale (sd cave sup, dysphonie, dysphagie, sd de Claude-Bernard-Horner = Pancoast-Tobias) ; céphalées/troubles de conscience (métastases cérébrales)"
+     ],
+     "traps": [],
+     "vu": "Vu chaque session — ex. Mai 2022 Q15, Mai 2021 Q38, Mai 2019 Q17, Mai 2018 Q12"
+    },
+    {
+     "h": "Syndrome de Claude-Bernard-Horner",
+     "facts": [
+      "Associe PTOSIS + MYOSIS + ÉNOPHTALMIE (+ anhidrose) ; traduit l'atteinte de la chaîne sympathique cervicale (tumeur de l'apex / Pancoast)"
+     ],
+     "traps": [
+      "⚠ Exophtalmie = FAUX (c'est une énophtalmie)",
+      "⚠ Œdème en pèlerine = syndrome cave supérieur, PAS le CBH (clé Juin 2020 Q41 discutable)"
+     ],
+     "vu": "Vu : Juin 2020 Q41, Mai 2018 Q13"
+    },
+    {
+     "h": "Moyens du diagnostic de CERTITUDE (histologique)",
+     "facts": [
+      "Bronchoscopie + biopsies (tumeurs proximales) ; biopsie scanno-guidée (tumeurs périphériques) ; biopsie d'une lésion périphérique/ganglionnaire ; écho- endoscopie bronchique (EBUS) ; biopsie d'un site métastatique ; chirurgie",
+      "Fibroscopie : aspect macroscopique + prélèvements (biopsie du bourgeon, aspiration, brossage) ; plus rentable dans les tumeurs PROXIMALES"
+     ],
+     "traps": [
+      "⚠ Échographie abdominale = bilan d'extension, pas un moyen de certitude",
+      "⚠ La TDM seule oriente mais ne CONFIRME pas le diagnostic"
+     ],
+     "vu": "Vu : Mai 2020 Q32, Juin 2020 Q42, Mai 2019 Q18, Mai 2021 Q39"
+    },
+    {
+     "h": "Bilan d'extension / pré-thérapeutique",
+     "facts": [
+      "Examen clinique complet ; TDM thoracique ; échographie ou TDM abdominale ; TDM cérébrale (métastases) ; EFR/spirométrie (opérabilité) ; NFS ; (TEP-scan)"
+     ],
+     "traps": [],
+     "vu": "Vu : Mai 2022 Q16, Mai 2021 Q40, Juin 2019 Q42, Juin 2020 Q43"
+    },
+    {
+     "h": "Hémoptysie chez un ancien tuberculeux",
+     "facts": [
+      "Évoquer : rechute tuberculeuse, dilatation des bronches, aspergillome (greffe sur caverne), cancérisation sur séquelles de tuberculose"
+     ],
+     "traps": [
+      "⚠ Kyste hydatique = FAUX (clé Mai 2019 Q1)"
+     ],
+     "vu": "Vu : Mai 2020 Q43, Mai 2019 Q1, Mai 2022 Q1"
+    }
+   ]
+  },
+  {
+   "r": 11,
+   "title": "KYSTE HYDATIQUE PULMONAIRE (KHP)",
+   "meta": "— • ~2.21 Q/examen (31 Q sur 14 sessions)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Généralités / cycle parasitaire",
+     "facts": [
+      "Anthropozoonose (Echinococcus granulosus), fréquente au Maroc / pays d'élevage ; HÔTE DÉFINITIF = chien ; hôte intermédiaire = mouton ; l'HOMME est un hôte ACCIDENTEL (intermédiaire, en impasse)",
+      "Localisation : foie = 1re localisation ; POUMON = 2e localisation chez l'adulte ; traitement essentiellement CHIRURGICAL (kystectomie/périkystectomie), médical (albendazole) adjuvant"
+     ],
+     "traps": [
+      "⚠ L'homme est un hôte DÉFINITIF = FAUX (piège récurrent)",
+      "⚠ « poumon = 1re localisation chez l'adulte » = FAUX (c'est le foie)",
+      "⚠ Traitement « surtout médical » = FAUX (chirurgical)"
+     ],
+     "vu": "Vu chaque session — ex. Juin 2025 Q11, Mai 2024 Q11, Mai 2021 Q10, Juin 2021 Q16"
+    },
+    {
+     "h": "Diagnostic",
+     "facts": [
+      "Radio thoracique = oriente (opacité ronde ; si rompu : image hydro-aérique, membrane flottante = signe du nénuphar) ; sérologie hydatique = élément important du diagnostic, quantitative/qualitative, élément de surveillance post-chirurgicale ; certitude = membranes hydatiques (vomique/fibroscopie) + sérologie positive"
+     ],
+     "traps": [
+      "⚠ NE PAS PONCTIONNER le kyste (risque de choc anaphylactique + dissémination) — piège",
+      "⚠ « sérologie négative élimine le diagnostic » = FAUX (KHP sain souvent séronégatif)",
+      "⚠ « sérologie toujours positive » = FAUX"
+     ],
+     "vu": "Vu : Juin 2021 Q17/Q18, Mai 2020 Q19, Mai 2022 Q35"
+    },
+    {
+     "h": "KHP COMPLIQUÉ (fissuré / rompu)",
+     "facts": [
+      "Symptomatique ; vomique hydatique (eau de roche + membranes) ; réactions allergiques / urticaire (jusqu'à l'anaphylaxie) ; sérologie souvent POSITIVE (sensibilisation antigénique)"
+     ],
+     "traps": [
+      "⚠ « souvent asymptomatique » = FAUX (le KHP compliqué est symptomatique)",
+      "⚠ Image en « boulet de canon » caractéristique = FAUX (les boulets de canon = métastases ; l'image du KHP rompu = nénuphar/grelot/membrane flottante)"
+     ],
+     "vu": "Vu : Juin 2025 Q12, Mai 2024 Q12, Juin 2023 Q11, Mai 2022 Q36"
+    }
+   ]
+  },
+  {
+   "r": 12,
+   "title": "ABCÈS PULMONAIRE",
+   "meta": "— • ~2.00 Q/examen (28 Q sur 14 sessions)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Abcès du poumon — caractéristiques",
+     "facts": [
+      "Maladie RARE (moins fréquente depuis l'ère des ATB) ; souvent d'origine BACTÉRIENNE (anaérobies++) ; survient sur terrain FRAGILE / immunodéprimé ; fibroscopie bronchique indispensable (éliminer cancer/corps étranger)",
+      "Traitement : antibiothérapie PROLONGÉE (4-8 semaines), prise en charge hospitalière ; peut se compliquer de DDB, pyopneumothorax, hémoptysie"
+     ],
+     "traps": [
+      "⚠ « fréquent » = FAUX (rare)",
+      "⚠ Origine virale/parasitaire (forme commune) = FAUX (bactérienne)",
+      "⚠ Survient sur terrain immunocompétent = FAUX",
+      "⚠ Antibiothérapie courte (7-10 j) = FAUX"
+     ],
+     "vu": "Vu chaque session — ex. Mai 2023 Q34, Mai 2022 Q30, Mai 2021 Q5, Mai 2018 Q27"
+    },
+    {
+     "h": "Abcès amibien du poumon",
+     "facts": [
+      "Origine PARASITAIRE (Entamoeba histolytica) ; localisation BASALE DROITE (contiguïté avec l'abcès amibien du foie via le diaphragme) ; vomique brun chocolat (« pâte d'anchois ») ; rechercher des ATCD d'amibiase intestinale / abcès amibien du foie ; traitement = MÉTRONIDAZOLE"
+     ],
+     "traps": [
+      "⚠ « répond bien à l'amoxicilline » = FAUX (métronidazole)",
+      "⚠ Clés discordantes selon session sur « droite vs gauche » et « bactérien vs parasitaire » : la médecine correcte = parasitaire, basale droite"
+     ],
+     "vu": "Vu chaque session — ex. Juin 2025 Q6, Mai 2023 Q35, Juin 2023 Q6, Mai 2018 Q28"
+    }
+   ]
+  },
+  {
+   "r": 13,
+   "title": "PRIMO-INFECTION TUBERCULEUSE",
+   "meta": "— • ~1.93 Q/examen (27 Q sur 14 sessions)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Primo-infection tuberculeuse (PIT)",
+     "facts": [
+      "Souvent LATENTE/asymptomatique ; au Maroc touche surtout les ENFANTS (<15 ans) ; peut évoluer vers une tuberculose-maladie",
+      "Diagnostic IMMUNOLOGIQUE (IDR à la tuberculine = virage tuberculinique ; IGRA)",
+      "Signes d'une PIT patente : érythème noueux, kérato-conjonctivite phlycténulaire, tableau pseudo-typhoïdique ; complication = fistule ganglio- bronchique"
+     ],
+     "traps": [
+      "⚠ Diagnostic « bactériologique » (BK dans les expectorations) = FAUX (= TBK-maladie/commune)",
+      "⚠ « touche surtout les adultes » = FAUX (enfants au Maroc)"
+     ],
+     "vu": "Vu chaque session — ex. Juin 2025 Q13, Mai 2024 Q13, Mai 2023 Q41, Mai 2022 Q37"
+    },
+    {
+     "h": "IDR à la tuberculine NÉGATIVE (anergie)",
+     "facts": [
+      "Immunodépression : co-infection VIH/TBK, corticothérapie/immunosuppresseurs au long cours, anti-TNFα ; sujet sain non infecté et non vacciné ; sarcoïdose ; formes graves/miliaire (anergie) ; dénutrition"
+     ],
+     "traps": [
+      "⚠ La vaccination par le BCG rend l'IDR POSITIVE → « BCG → IDR négative » = FAUX",
+      "⚠ Attention : les clés officielles de cet item DIVERGENT fortement d'une session à l'autre (notamment sur BCG et sujet sain) — se fier à la physiopathologie : l'anergie = immunodépression / absence de contact / BCG = positivité"
+     ],
+     "vu": "Vu chaque session — ex. Juin 2025 Q14, Mai 2023 Q42, Mai 2021 Q13, Juin 2021 Q9"
+    }
+   ]
+  },
+  {
+   "r": 14,
+   "title": "INFECTIONS RESPIRATOIRES BASSES COMMUNAUTAIRES (IRABC)",
+   "meta": "— • ~1.50 Q/examen (21 Q sur 14 sessions)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Bronchite aiguë",
+     "facts": [
+      "Inflammation des BRONCHES ; origine VIRALE dans ~90% ; forme la plus fréquente des IRABC ; pas de foyer auscultatoire ; traitement SYMPTOMATIQUE"
+     ],
+     "traps": [
+      "⚠ « inflammation du parenchyme » = FAUX (c'est bronchique)",
+      "⚠ Antibiothérapie systématique = FAUX",
+      "⚠ Origine bactérienne 90% = FAUX"
+     ],
+     "vu": "Vu : Mai 2024 Q42, Juin 2023 Q48, Mai 2022 Q22"
+    },
+    {
+     "h": "Pneumonie franche lobaire aiguë (pneumocoque)",
+     "facts": [
+      "Début BRUTAL ; fièvre élevée (40°) + frissons ; douleur thoracique latéralisée ; expectorations rouillées ; herpès labial ; syndrome de condensation ; opacité alvéolaire SYSTÉMATISÉE (germes : pneumocoque, Klebsiella)"
+     ],
+     "traps": [
+      "⚠ Opacité interstitielle = FAUX pour la PFLA (oriente vers atypique)"
+     ],
+     "vu": "Vu : Mai 2024 Q43, Juin 2023 Q49, Mai 2022 Q23, Mai 2020 Q41"
+    },
+    {
+     "h": "Pneumonie atypique & pneumonie caséeuse",
+     "facts": [
+      "Atypique (mycoplasme, chlamydia, virus, légionelle) : début progressif, prodrome grippal/rhinopharyngé, toux sèche, signes extra-respiratoires, opacité interstitielle, PAS d'herpès labial",
+      "Pneumonie caséeuse (vs bactérienne) : absence d'herpès labial, hyperleucocytose peu marquée, échec des ATB non spécifiques, AEG/amaigrissement"
+     ],
+     "traps": [
+      "⚠ Herpès labial fréquent dans l'atypique = FAUX (évoque le pneumocoque)"
+     ],
+     "vu": "Vu : Juin 2020 Q47, Juin 2019 Q44, Juin 2025 Q17, Mai 2018 Q20"
+    },
+    {
+     "h": "COVID-19 & terrains à risque",
+     "facts": [
+      "COVID-19 : SARS-CoV-2 ; syndrome grippal ; PCR respiratoire = confirmation ; TDM = verre dépoli périphérique ; risque thromboembolique accru ; pronostic réservé (âge, comorbidités)",
+      "FdR de pneumopathie grave : asplénie, diabète, VIH, tabac, corticothérapie au long cours, âge avancé"
+     ],
+     "traps": [],
+     "vu": "Vu : Mai 2021 Q50, Juin 2021 Q37/Q38, Juin 2025 Q42"
+    }
+   ]
+  },
+  {
+   "r": 15,
+   "title": "TUBERCULOSES AIGUËS",
+   "meta": "— • ~1.36 Q/examen (19 Q sur 14 sessions)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Composantes de la tuberculose pulmonaire aiguë",
+     "facts": [
+      "Miliaire tuberculeuse ; pneumonie caséeuse ; phtisie galopante (bronchopneumonie tuberculeuse)"
+     ],
+     "traps": [
+      "⚠ Primo-infection tuberculeuse = FAUX",
+      "⚠ Tuberculose pulmonaire commune = FAUX (forme chronique)",
+      "⚠ Pleurésie/TBK ganglionnaire = FAUX (extra-pulmonaires/subaiguës)"
+     ],
+     "vu": "Vu : Juillet 2024 Q15, Mai 2023 Q44, Mai 2022 Q40, Juin 2021 Q7"
+    },
+    {
+     "h": "Caractéristiques & conduite",
+     "facts": [
+      "Entité RARE mais GRAVE ; terrain FRAGILE/immunodéprimé ; tableau d'insuffisance respiratoire aiguë ; URGENCE thérapeutique ; MAUVAIS pronostic ; traitement instauré IMMÉDIATEMENT, sans attendre la confirmation bactériologique"
+     ],
+     "traps": [
+      "⚠ « bon pronostic » / « terrain immunocompétent » / « la plus fréquente » = FAUX",
+      "⚠ « le traitement peut attendre la confirmation » = FAUX"
+     ],
+     "vu": "Vu : Juin 2025 Q16, Mai 2024 Q16, Mai 2023 Q45, Juin 2023 Q15"
+    },
+    {
+     "h": "Miliaire tuberculeuse",
+     "facts": [
+      "Dissémination HÉMATOGÈNE ; micronodulaire diffuse (« grains de mil ») ; tableau pseudo-typhique de Landouzy (forme généralisée) ; ponction lombaire systématique (méningite associée) ; IDR souvent négative (anergie)"
+     ],
+     "traps": [],
+     "vu": "Vu : Mai 2018 Q35"
+    }
+   ]
+  },
+  {
+   "r": 16,
+   "title": "SYNDROME D'APNÉE OBSTRUCTIVE DU SOMMEIL (SAOS)",
+   "meta": "— • ~1.36 Q/examen (19 Q sur 14 sessions)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Facteurs de risque",
+     "facts": [
+      "Obésité ; sexe masculin ; ménopause ; macroglossie ; rétrognathisme/micrognathie ; âge ; anomalies ORL ; alcool/sédatifs"
+     ],
+     "traps": [],
+     "vu": "Vu chaque session — ex. Mai 2024 Q39, Mai 2023 Q19, Juin 2023 Q45, Mai 2018 Q22"
+    },
+    {
+     "h": "Symptômes",
+     "facts": [
+      "Nocturnes : ronflements, apnées rapportées, nycturie",
+      "Diurnes : somnolence diurne excessive (Epworth), asthénie, céphalées matinales, troubles cognitifs/attention"
+     ],
+     "traps": [],
+     "vu": "Vu chaque session — ex. Mai 2024 Q40, Mai 2022 Q18, Mai 2021 Q46, Juin 2020 Q50"
+    },
+    {
+     "h": "Diagnostic, associations & traitement",
+     "facts": [
+      "Confirmation : polygraphie ventilatoire ou polysomnographie ; IAH (index apnée-hypopnée) >5 confirme le diagnostic",
+      "Associations : HTA résistante, diabète de type 2, sur-risque cardiovasculaire, accidents de la voie publique ; pathologie sous-diagnostiquée",
+      "Traitement : PPC (pression positive continue) = référence ; traitement positionnel ; orthèse d'avancée mandibulaire ; perte de poids"
+     ],
+     "traps": [],
+     "vu": "Vu : Mai 2022 Q19, Juin 2021 Q35, Mai 2020 Q44, Mai 2019 Q23"
+    }
+   ]
+  },
+  {
+   "r": 17,
+   "title": "TUBERCULOSE PULMONAIRE COMMUNE",
+   "meta": "— • ~1.07 Q/examen (15 Q sur 14 sessions)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Tuberculose pulmonaire commune",
+     "facts": [
+      "Forme clinique de tuberculose pulmonaire LA PLUS FRÉQUENTE ; polymorphisme clinique ; à évoquer devant toute pneumopathie traînante non améliorée par une ATB non spécifique",
+      "Diagnostic surtout BACTÉRIOLOGIQUE (BK présents dans les sécrétions bronchiques/expectorations — forme bacillifère, contagieuse ; GeneXpert/culture)",
+      "Aspect radiologique évocateur = CAVERNE (+ infiltrats des sommets) ; peut se compliquer de DDB et de greffe aspergillaire ; traitement = antibacillaires (RHZE)"
+     ],
+     "traps": [
+      "⚠ Diagnostic « immunologique » ou « histologique » = FAUX (= immunologique pour la PIT)",
+      "⚠ « complexe primaire » comme aspect évocateur = FAUX (c'est la primo- infection)",
+      "⚠ « fait partie des tuberculoses aiguës » = FAUX"
+     ],
+     "vu": "Vu chaque session — ex. Juin 2025 Q15, Mai 2024 Q15, Mai 2021 Q14, Juin 2020 Q14"
+    },
+    {
+     "h": "Pneumonie caséeuse (en faveur)",
+     "facts": [
+      "Début progressif ; échec d'une antibiothérapie bien conduite ; présence de cavernes à la radiographie"
+     ],
+     "traps": [
+      "⚠ Herpès labial / hyperleucocytose franche = FAUX (orientent vers le pneumocoque)"
+     ],
+     "vu": "Vu : Juin 2021 Q8, Mai 2020 Q8"
+    }
+   ]
+  },
+  {
+   "r": 18,
+   "title": "PATHOLOGIE DU TABAC",
+   "meta": "— • ~1.00 Q/examen (14 Q sur 14 sessions)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Composants de la fumée & nicotine",
+     "facts": [
+      "Composants : nicotine, CO, goudrons (cancérigènes), irritants",
+      "Nicotine = substance responsable de la DÉPENDANCE ; augmente l'acidité gastrique ; diminue le taux d'œstrogènes ; augmente les dépenses énergétiques/lipolyse ; bonne diffusion alvéolo-capillaire ; éliminée dans les urines (cotinine)"
+     ],
+     "traps": [
+      "⚠ Allergènes = FAUX (pas un composant de la fumée de tabac)"
+     ],
+     "vu": "Vu : Juin 2025 Q36, Mai 2021 Q43, Juin 2021 Q39, Mai 2019 Q21"
+    },
+    {
+     "h": "Manifestations respiratoires liées au tabac",
+     "facts": [
+      "BPCO, emphysème, cancer bronchique ; PID liées au tabac : histiocytose langerhansienne (X), pneumopathie interstitielle desquamative, FPI, bronchiolite respiratoire avec PID"
+     ],
+     "traps": [
+      "⚠ Sarcoïdose = FAUX (non liée au tabac)",
+      "⚠ HTA = FAUX (manifestation cardiovasculaire, non respiratoire)",
+      "⚠ TBK commune = FAUX"
+     ],
+     "vu": "Vu : Juin 2025 Q32, Mai 2024 Q47, Juin 2021 Q40, Mai 2019 Q20"
+    }
+   ]
+  },
+  {
+   "r": 19,
+   "title": "LA SARCOÏDOSE",
+   "meta": "— • ~1.00 Q/examen (14 Q sur 14 sessions)",
+   "src": "Stades radiologiques 0–IV ; granulome épithélioïde sans nécrose",
+   "blocks": [
+    {
+     "h": "Caractéristiques générales",
+     "facts": [
+      "Granulomatose bénigne (granulome épithélioïde et giganto-cellulaire SANS nécrose caséeuse) ; atteinte médiastino-pulmonaire FRÉQUENTE ; atteinte extra- pulmonaire fréquente"
+     ],
+     "traps": [
+      "⚠ « atteinte médiastino-pulmonaire rare » / « extra-pulmonaire absente » = FAUX"
+     ],
+     "vu": "Vu : Juin 2025 Q40, Juillet 2024 Q45, Septembre 2024 Q42"
+    },
+    {
+     "h": "Atteinte ganglionnaire médiastinale",
+     "facts": [
+      "BILATÉRALE, SYMÉTRIQUE, NON compressive ; peut se calcifier (tardivement, en coquille d'œuf) ; peut s'associer à une atteinte interstitielle"
+     ],
+     "traps": [
+      "⚠ Unilatérale / compressive = FAUX"
+     ],
+     "vu": "Vu : Mai 2024 Q41, Mai 2023 Q5, Juin 2023 Q47, Juin 2021 Q32"
+    },
+    {
+     "h": "Révélation, bilan & histologie",
+     "facts": [
+      "Révélation : dyspnée d'effort, toux sèche, baisse d'acuité visuelle (uvéite), arthralgies, érythème noueux, syndrome de Löfgren, découverte systématique",
+      "Bilan systématique : TDM thoracique HR, examen ophtalmologique, radio mains/pieds, ECG, calcémie + calciurie, EFR, fibroscopie + biopsies bronchiques étagées + LBA (alvéolite lymphocytaire, rapport CD4/CD8 élevé), dosage de l'ECA",
+      "Atteinte interstitielle : prédomine aux régions SUPÉRIEURES/moyennes"
+     ],
+     "traps": [
+      "⚠ Atteinte interstitielle prédominant aux bases et en sous-pleural = FAUX (ça, c'est la FPI — piège récurrent)"
+     ],
+     "vu": "Vu : Mai 2023 Q12, Mai 2021 Q48, Juin 2019 Q49/Q50"
+    }
+   ]
+  },
+  {
+   "r": 20,
+   "title": "MYCOSES RESPIRATOIRES (ASPERGILLOSE)",
+   "meta": "— • ~0.93 Q/examen (13 Q sur 14 sessions)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Aspergillome",
+     "facts": [
+      "Greffe aspergillaire sur cavité préexistante (séquelle de tuberculose) ; révélé par des HÉMOPTYSIES (signe principal, parfois sévères) ; image en GRELOT / croissant gazeux à la radio-TDM ; traitement essentiellement CHIRURGICAL (résection)"
+     ],
+     "traps": [
+      "⚠ Traitement par corticothérapie (inhalée/orale) = FAUX"
+     ],
+     "vu": "Vu : Juillet 2024 Q29, Juin 2019 Q46, Mai 2018 Q24"
+    },
+    {
+     "h": "Aspergillose pulmonaire invasive (API)",
+     "facts": [
+      "Atteinte aspergillaire LA PLUS FRÉQUENTE et LA PLUS REDOUTABLE chez l'immunodéprimé SÉVÈRE (neutropénie, greffe) ; causée par un champignon ; pronostic GRAVE (mortalité élevée) ; diagnostic = galactomannane + Aspergillus au LBA (signe du halo au scanner) ; traitement antifongique (voriconazole)"
+     ],
+     "traps": [
+      "⚠ « infection bactérienne » = FAUX",
+      "⚠ Terrain atopique/asthmatique = FAUX (ça oriente vers l'ABPA)",
+      "⚠ Clé discutable : Juin 2020 Q44 cote plusieurs réponses alors que « la plus redoutable » = API (réponse unique)"
+     ],
+     "vu": "Vu : Mai 2024 Q44, Mai 2023 Q17, Juin 2023 Q50, Juin 2019 Q47"
+    },
+    {
+     "h": "Aspergillose broncho-pulmonaire allergique (ABPA)",
+     "facts": [
+      "Terrain : asthme difficile / mucoviscidose ; hyperéosinophilie ; DDB proximales ; IgE totales élevées + IgE/IgG spécifiques aspergillaires ; test cutané positif ; traitement = corticoïdes ± antifongique"
+     ],
+     "traps": [
+      "⚠ Élévation du galactomannane = FAUX (c'est l'API)"
+     ],
+     "vu": "Vu : Mai 2018 Q25"
+    }
+   ]
+  },
+  {
+   "r": 21,
+   "title": "INFECTIONS RESPIRATOIRES AU COURS DU VIH",
+   "meta": "— • ~0.86 Q/examen (12 Q sur 14 sessions)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Pneumocystose (Pneumocystis jirovecii)",
+     "facts": [
+      "Infection respiratoire LA PLUS FRÉQUENTE au cours du SIDA ; survient pour CD4 <200 ; début aigu/subaigu ; pneumopathie INTERSTITIELLE hypoxémiante ; lymphopénie profonde ; lésions kystiques → risque de pneumothorax ; traitement = cotrimoxazole (sulfaméthoxazole-triméthoprime) ± corticoïdes"
+     ],
+     "traps": [
+      "⚠ Pneumonie franche alvéolaire = FAUX (c'est interstitiel)",
+      "⚠ « isolement de l'aspergillus au LBA » en faveur d'une pneumocystose = FAUX (clé Juin 2020 Q46 discutable)"
+     ],
+     "vu": "Vu : Mai 2023 Q18, Mai 2021 Q41, Mai 2020 Q29, Juin 2019 Q43"
+    },
+    {
+     "h": "Tuberculose au cours du SIDA avancé",
+     "facts": [
+      "Présentation ATYPIQUE (≠ immunocompétent) ; forme MILIAIRE fréquente ; atteinte médiastinale + extrathoracique fréquente ; mycobactéries atypiques fréquentes ; coinfections à rechercher ; imagerie atypique (prédominance aux bases, peu de cavernes)"
+     ],
+     "traps": [
+      "⚠ « se manifeste comme chez l'immunocompétent » = FAUX",
+      "⚠ « atteinte extrathoracique peu observée » = FAUX"
+     ],
+     "vu": "Vu : Mai 2022 Q20, Mai 2020 Q30, Mai 2019 Q25, Mai 2018 Q18"
+    },
+    {
+     "h": "Seuils de CD4",
+     "facts": [
+      "CD4 <200 → pneumocystose, toxoplasmose, tuberculose disséminée",
+      "CD4 <100 → CMV, mycoses, mycobactéries atypiques, cryptococcose, aspergillose (immunodépression sévère)"
+     ],
+     "traps": [],
+     "vu": "Vu : Mai 2019 Q24, Mai 2018 Q17"
+    }
+   ]
+  },
+  {
+   "r": 22,
+   "title": "PNEUMOCONIOSES",
+   "meta": "— • ~0.50 Q/examen (7 Q sur 14 sessions)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Silicose (inhalation de silice) — complications",
+     "facts": [
+      "Tuberculose (silico-tuberculose ++) ; insuffisance respiratoire chronique ; infections respiratoires à répétition ; HTP / cœur pulmonaire chronique ; masses pseudo-tumorales (fibrose massive progressive) ; adénopathies calcifiées « en coquille d'œuf »"
+     ],
+     "traps": [
+      "⚠ Lymphome = FAUX (clé Juin 2020 Q39 discutable, cote le lymphome comme vrai — erreur)"
+     ],
+     "vu": "Vu : Juillet 2024 Q49, Mai 2023 Q13, Juin 2020 Q39"
+    },
+    {
+     "h": "Exposition à l'amiante",
+     "facts": [
+      "Asbestose (PID/fibrose) ; cancer bronchique ; mésothéliome pleural ; plaques pleurales ; pleurésie bénigne"
+     ],
+     "traps": [
+      "⚠ Silicose = FAUX (due à la silice, pas à l'amiante)",
+      "⚠ Kyste hydatique = FAUX"
+     ],
+     "vu": "Vu : Juillet 2024 Q50, Mai 2023 Q15, Mai 2022 Q21, Juin 2025 Q39"
+    }
+   ]
+  },
+  {
+   "r": 23,
+   "title": "PNEUMOPATHIE D'HYPERSENSIBILITÉ (AAE)",
+   "meta": "— • ~0.43 Q/examen (6 Q sur 14 sessions)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Maladie du poumon de fermier (PHS)",
+     "facts": [
+      "PHS LA PLUS FRÉQUENTE ; due à l'inhalation d'actinomycètes thermophiles du foin moisi ; granulomatose ; lymphocytose au LBA (formes précoces/aiguës) ; évolue vers la fibrose en cas d'exposition chronique"
+     ],
+     "traps": [
+      "⚠ « due aux déjections d'oiseaux » = FAUX → ça, c'est la maladie des éleveurs d'oiseaux (autre PHS)",
+      "⚠ Clé discutable : Juin 2020 Q28 cote « déjections d'oiseaux » comme vrai pour le poumon de fermier (erreur de clé)"
+     ],
+     "vu": "Vu : Juillet 2024 Q46, Mai 2023 Q1, Juin 2020 Q28"
+    },
+    {
+     "h": "Antigènes responsables & LBA",
+     "facts": [
+      "Exposition aux protéines AVIAIRES → PHS (maladie des éleveurs d'oiseaux)",
+      "Alvéolite LYMPHOCYTAIRE au LBA → PHS, sarcoïdose, connectivite (stade précoce), pneumopathie médicamenteuse"
+     ],
+     "traps": [
+      "⚠ Protéines aviaires → FPI / BPCO = FAUX (→ PHS)"
+     ],
+     "vu": "Vu : Juillet 2024 Q44, Juin 2025 Q28"
+    }
+   ]
+  },
+  {
+   "r": 24,
+   "title": "HYPERTENSION PULMONAIRE (HTP)",
+   "meta": "— • ~0.14 Q/examen (2 Q sur 14 sessions)",
+   "src": "Classification en 5 groupes (ESC/ERS)",
+   "blocks": [
+    {
+     "h": "HTP pré-capillaire",
+     "facts": [
+      "PAPm ≥ 20 mmHg ; PAPO/PCP ≤ 15 mmHg ; résistances vasculaires pulmonaires élevées ; débit cardiaque normal ou diminué ; complique les affections respiratoires chroniques (groupe 3)"
+     ],
+     "traps": [
+      "⚠ PCP > 15 mmHg = post-capillaire (cardiopathie gauche, groupe 2)",
+      "⚠ Clé discutable : Juin 2021 Q41 cote « PCP ≥ 15 » comme vrai pour le pré- capillaire (incohérent — le pré-capillaire a une PCP ≤ 15)"
+     ],
+     "vu": "Vu : Juin 2021 Q41"
+    },
+    {
+     "h": "Causes respiratoires d'HTP (groupe 3)",
+     "facts": [
+      "BPCO, pneumopathies interstitielles diffuses (PID), DDB, SAOS, maladies neuromusculaires / hypoventilation"
+     ],
+     "traps": [
+      "⚠ Clé discutable : Juin 2021 Q42 inclut l'asthme et exclut les PID — or les PID sont une cause classique d'HTP de groupe 3"
+     ],
+     "vu": "Vu : Juin 2021 Q42"
+    }
+   ]
+  }
+ ]
+}

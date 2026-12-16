@@ -1,0 +1,794 @@
+{
+ "slug": "s9-urgence-rea-soins-palliatifs",
+ "pdf": "urgences_soins_plastique_qe_by_claude.ai.pdf",
+ "lessons": [
+  {
+   "r": 1,
+   "title": "CHIRURGIE PLASTIQUE — CICATRISATION, PANSEMENTS, GREFFES & LAMBEAUX, ESCARRES",
+   "meta": "Chirurgie plastique • ~10 Q/examen",
+   "src": "Classification des escarres NPUAP I–IV · Règle des 9 de Wallace · Choix du pansement selon le type de plaie Cicatrisation de 2ᵉ intention — les 3 phases",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "3 phases successives : détersion → bourgeonnement (granulation) → épithélialisation.",
+      "Détersion : élimination des tissus nécrotiques ; d'origine microbienne (flore saprophyte), ACCÉLÉRÉE par l'excision chirurgicale.",
+      "Bourgeonnement : dépend directement de la qualité de la VASCULARISATION du lit de la plaie.",
+      "Maturation / remodelage : réorganisation du collagène par les myofibroblastes, dure des MOIS, et AUGMENTE progressivement la résistance de la cicatrice."
+     ],
+     "traps": [
+      "⚠ FAUX : « la phase de maturation diminue la résistance de la cicatrice » — elle l'AUGMENTE.",
+      "⚠ FAUX : « la détersion est ralentie par l'excision chirurgicale » — l'excision l'ACCÉLÈRE."
+     ],
+     "vu": "Item récurrent ~10× (Jn2019→N2026)."
+    },
+    {
+     "h": "Cicatrisation de 1ʳᵉ intention",
+     "facts": [
+      "Suture directe des plaies linéaires à berges nettes, peu contuses, suturées dans les lignes de Langer.",
+      "Pas de perte de substance ; cicatrice fine."
+     ],
+     "traps": [],
+     "vu": "S2024, J2023, Jn2021."
+    },
+    {
+     "h": "Greffes cutanées",
+     "facts": [
+      "Greffe de peau TOTALE : prélève toute l'épaisseur (épiderme + derme entier) ; site donneur SUTURÉ ; prélèvement au bistouri ; revascularisée par le site receveur.",
+      "Greffe de peau MINCE (dermo-épidermique) : prélevée au dermatome ; site donneur cicatrise SEUL (spontanément).",
+      "Toute greffe est dépourvue de pédicule vasculaire propre (≠ lambeau)."
+     ],
+     "traps": [
+      "⚠ FAUX : « le site donneur d'une greffe totale cicatrise spontanément » — il est SUTURÉ."
+     ],
+     "vu": "Récurrent ~10× (greffe totale)."
+    },
+    {
+     "h": "Lambeaux",
+     "facts": [
+      "Le lambeau CONSERVE son pédicule vasculaire (autonomie vasculaire), parfois rétabli par micro-anastomose (lambeau libre).",
+      "Peut être composite (plusieurs tissus). Distinction clé vs greffe = présence du pédicule."
+     ],
+     "traps": [
+      "⚠ FAUX : « le lambeau est dépourvu de vascularisation propre »."
+     ],
+     "vu": "Jn2024, O2024, J2022."
+    },
+    {
+     "h": "Cicatrices pathologiques — chéloïde vs hypertrophique",
+     "facts": [
+      "Chéloïde : activité fibroblastique EXCESSIVE ; DÉPASSE les berges de la plaie ; NE régresse PAS spontanément ; favorisée par l'âge JEUNE et l'ethnie (peau noire).",
+      "Cicatrice hypertrophique : reste DANS les limites des berges ; régresse souvent (pressothérapie efficace).",
+      "Traitement chéloïde = multimodal (corticoïdes intralésionnels, pressothérapie, etc.)."
+     ],
+     "traps": [
+      "⚠ FAUX : « l'exérèse chirurgicale seule guérit définitivement la chéloïde » — exérèse isolée = RÉCIDIVE quasi constante."
+     ],
+     "vu": "Récurrent (chéloïde vs hypertrophique)."
+    },
+    {
+     "h": "Pansements — indications par type de plaie",
+     "facts": [
+      "Alginates (algues) : hémostatiques ; plaies exsudatives ou hémorragiques.",
+      "Hydrocolloïdes : forment un gel d'aspect « pus-like » ; changer ≤ 1 semaine ; à ÉVITER si plaie infectée ; indiqués escarre stade II.",
+      "Hydrogels : apportent de l'eau → plaies SÈCHES / nécrotiques.",
+      "Films polyuréthane : plaie suturée / superficielle.",
+      "Charbon actif : plaies MALODORANTES (+ pansement secondaire).",
+      "VAC (pression NÉGATIVE) : favorise la circulation locale et la détersion."
+     ],
+     "traps": [
+      "⚠ FAUX : « les corticotulles favorisent le bourgeonnement » — ils l'INHIBENT.",
+      "⚠ FAUX : « les hydrocolloïdes sont indiqués sur une plaie infectée »."
+     ],
+     "vu": "Item pansements ~très récurrent."
+    },
+    {
+     "h": "Escarres — classification NPUAP & prévention",
+     "facts": [
+      "Stade I : érythème qui ne blanchit pas. Stade II : atteinte épiderme ± derme (phlyctène).",
+      "Stade III : atteinte de tout le tissu sous-cutané SANS dépasser le fascia. Stade IV : DÉPASSE le fascia (muscle/tendon/os).",
+      "Facteurs EXTRINSÈQUES : pression + cisaillement + friction + macération. Facteur intrinsèque : immobilisation/dénutrition.",
+      "Prévention = changement de position toutes les 2–3 h + supports + nutrition.",
+      "Stade II → pansement hydrocolloïde."
+     ],
+     "traps": [
+      "⚠ FAUX : « changement de position toutes les 4 h suffit » — toutes les 2–3 h.",
+      "⚠ FAUX : « le stade III dépasse le fascia » — c'est le stade IV."
+     ],
+     "vu": "Récurrent (NPUAP)."
+    },
+    {
+     "h": "Brûlures profondes en plastique",
+     "facts": [
+      "Brûlure du 3ᵉ degré circulaire (membre/thorax) → ESCARROTOMIE en urgence.",
+      "Meilleur traitement d'une brûlure profonde = EXCISION-GREFFE précoce.",
+      "Sulfadiazine argentique (Flammazine) : antimicrobien topique ; CONTRE-INDIQUÉE pendant la grossesse ; indiquée si colonisation/infection locale."
+     ],
+     "traps": [
+      "⚠ FAUX : « la Flammazine est autorisée chez la femme enceinte »."
+     ],
+     "vu": "Jn2023, J2021, Jn2019."
+    },
+    {
+     "h": "Brûlure électrique — vrai/faux classiques",
+     "facts": [
+      "« Flash » électrique = brûlure THERMIQUE (arc) : pas de point d'entrée/sortie, pas de passage de courant transcorporel.",
+      "Brûlure électrique VRAIE = point d'entrée + point de sortie + rhabdomyolyse → hyperkaliémie, ↑CPK, troubles du rythme, IRA."
+     ],
+     "traps": [
+      "⚠ FAUX : « tout accident électrique est une brûlure électrique vraie » — le flash est THERMIQUE.",
+      "⚠ FAUX : « la brûlure électrique vraie n'entraîne pas de rhabdomyolyse »."
+     ],
+     "vu": "« Flash = thermique » récurrent ~10×."
+    },
+    {
+     "h": "Autres notions plastiques à connaître",
+     "facts": [
+      "Expansion cutanée : exploite l'élasticité/plasticité de la peau ; prothèses gonflables siliconées ; ≥ 2–3 temps opératoires.",
+      "Ulcère de Marjolin : carcinome épidermoïde développé sur cicatrice ancienne (dégénérescence maligne)."
+     ],
+     "traps": [],
+     "vu": "O2024, J2023."
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "title": "TRAUMATISME GRAVE & COMA — TCG, POLYTRAUMATISÉ, MORT ENCÉPHALIQUE",
+   "meta": "Réanimation • ~7 Q/examen",
+   "src": "Score de Glasgow (Yeux 4 · Verbal 5 · Moteur 6) · Critères de Vittel 2002 · TCG = GCS < 9 Score de Glasgow",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "GCS = Y (/4) + V (/5) + M (/6), total 3–15.",
+      "Réponse motrice : 6 obéit / 5 LOCALISE la douleur / 4 retrait / 3 flexion (décortication) / 2 extension (décérébration) / 1 nulle.",
+      "Traumatisme crânien GRAVE = GCS < 9 (≤ 8)."
+     ],
+     "traps": [
+      "⚠ FAUX : « M5 = flexion » — M5 = LOCALISE la douleur."
+     ],
+     "vu": "GCS = item le plus répété du module."
+    },
+    {
+     "h": "Lésions cérébrales primaires vs secondaires",
+     "facts": [
+      "Lésions PRIMAIRES : immédiates, NON évitables et NON traitables (incluent les lésions axonales diffuses par accélération-décélération).",
+      "Lésions SECONDAIRES : retardées, évitables → cible de la neuroprotection.",
+      "Plaies du scalp : fréquentes et TRÈS hémorragiques. « Brain swelling » : plutôt chez l'ENFANT.",
+      "Œdème vasogénique : rupture de la BHE + inflammation, pic à 24–48 h."
+     ],
+     "traps": [
+      "⚠ FAUX : « les lésions primaires sont accessibles au traitement »."
+     ],
+     "vu": "Jn2024, J2022, Jn2021."
+    },
+    {
+     "h": "ACSOS (agressions cérébrales secondaires d'origine systémique)",
+     "facts": [
+      "ACSOS : hypotension, hypoxémie, hypercapnie, HYPOcapnie, hyperglycémie, hyperthermie, anémie, dysnatrémie.",
+      "Toute la PEC du TCG vise à les prévenir/corriger."
+     ],
+     "traps": [
+      "⚠ FAUX d'inclure parmi les ACSOS : hypomagnésémie, hyperchlorémie, thrombopénie."
+     ],
+     "vu": "Item ACSOS récurrent."
+    },
+    {
+     "h": "PEC du traumatisé crânien grave",
+     "facts": [
+      "Objectifs : homéostasie + neuroprotection + prévention des ACSOS ; PAM ≥ 90 mmHg ; normocapnie ; tête à 30° en position neutre ; approfondir la sédation.",
+      "Osmothérapie (mannitol ou sérum salé hypertonique) si signes d'engagement."
+     ],
+     "traps": [
+      "⚠ FAUX : « perfuser des solutés hypotoniques/glucosés » — à PROSCRIRE.",
+      "⚠ FAUX : « corticoïdes systématiques » — NON indiqués dans le TCG."
+     ],
+     "vu": "S2024, J2023, J2020."
+    },
+    {
+     "h": "Coma — définition & 1ʳᵉ mesure",
+     "facts": [
+      "Coma = abolition de l'éveil ET de la conscience.",
+      "Devant tout coma : doser la GLYCÉMIE de façon systématique (hypoglycémie = cause la plus rapide à éliminer/traiter)."
+     ],
+     "traps": [],
+     "vu": "Jn2023, J2021."
+    },
+    {
+     "h": "Mort encéphalique",
+     "facts": [
+      "= destruction IRRÉVERSIBLE de l'encéphale, à cœur BATTANT.",
+      "À différencier des comas prolongés et des états végétatifs.",
+      "Détruit la thermorégulation hypothalamique ; entraîne un DIABÈTE INSIPIDE.",
+      "Diagnostic CLINIQUE : abolition de tous les réflexes du tronc + abolition de la toux + apnée.",
+      "Confirmation PARACLINIQUE : 2 EEG nuls OU angioscanner / artériographie (absence de flux)."
+     ],
+     "traps": [
+      "⚠ FAUX : « la mort encéphalique est réversible » / « le cœur est arrêté ».",
+      "⚠ FAUX : « elle s'accompagne d'un SIADH » — c'est un DIABÈTE INSIPIDE."
+     ],
+     "vu": "Mort encéphalique = très récurrent."
+    },
+    {
+     "h": "Épreuve d'apnée (hypercapnie) & réanimation du donneur",
+     "facts": [
+      "Pré-oxygénation FiO₂ 100 % pendant 10–15 min ; épreuve POSITIVE si aucun mouvement respiratoire à PaCO₂ ≥ 60 mmHg ; nécessite l'arrêt de la sédation.",
+      "Réanimation de la mort encéphalique (prélèvement d'organes) : NORADRÉNALINE + remplissage + hématose + traitement du diabète insipide."
+     ],
+     "traps": [],
+     "vu": "Jn2024, O2024."
+    },
+    {
+     "h": "Traumatisé grave — critères & bilan d'imagerie",
+     "facts": [
+      "Critères de Vittel 2002 (5 catégories) : physiologiques (GCS<13, PAS<90, SpO₂<90), cinétique (chute>6 m, éjection), lésions anatomiques, réanimation préhospitalière, terrain.",
+      "Bilan initial au déchocage : Rx thorax + Rx bassin + Rx rachis cervical de profil + écho abdominale (FAST).",
+      "Patient INSTABLE → FAST. Patient STABLE → BODY-SCANNER (bilan secondaire)."
+     ],
+     "traps": [
+      "⚠ FAUX : « le body-scanner est le 1ᵉ examen chez le patient instable » — chez l'instable on fait la FAST."
+     ],
+     "vu": "Bilan initial / FAST récurrent ~8×."
+    },
+    {
+     "h": "Choc du traumatisé & vignette « pneumothorax compressif »",
+     "facts": [
+      "Choc du traumatisé : surtout HÉMORRAGIQUE et OBSTRUCTIF (± médullaire si lésion cervicale).",
+      "Vignette type motard non casqué (emphysème sous-cutané + turgescence jugulaire + collapsus) = PNEUMOTHORAX COMPRESSIF → geste salvateur = EXSUFFLATION/DRAINAGE thoracique ; cause du choc = traumatisme THORACIQUE."
+     ],
+     "traps": [],
+     "vu": "Vignette pneumothorax compressif récurrent ~8×."
+    },
+    {
+     "h": "Antalgie du traumatisé",
+     "facts": [
+      "Morphine en titration IV : diluer pour obtenir 1 mL = 1 mg ; surveiller fréquence respiratoire et conscience."
+     ],
+     "traps": [],
+     "vu": "J2023, Jn2021."
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "title": "TROUBLE DU MILIEU INTÉRIEUR — ÉQUILIBRE ACIDO-BASIQUE, DYSNATRÉMIES, DYSKALIÉMIES, ACIDOCÉTOSE",
+   "meta": "Réanimation • ~6 Q/examen",
+   "src": "Trou anionique = Na⁺ − (Cl⁻ + HCO₃⁻) ≈ 12 mmol/L · Raisonnement de Henderson- Hasselbalch Trou anionique & lecture d'une gazométrie",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "Trou anionique (TA) = Na⁺ − (Cl⁻ + HCO₃⁻) ; normale ≈ 12 mmol/L.",
+      "L'accumulation de lactates (ou cétones) → acidose métabolique à TA ÉLEVÉ.",
+      "Vomissements répétés → alcalose métabolique. BPCO (pH 7,32 / pCO₂ 60) → acidose respiratoire compensée."
+     ],
+     "traps": [],
+     "vu": "Lecture de gaz du sang : item-pilier."
+    },
+    {
+     "h": "Vignettes gazométriques récurrentes",
+     "facts": [
+      "Vignette « Mr S-M » (diarrhée ; pH 7,29 / HCO₃ 14 / Na 128 / Cl 94) → acidose métabolique à TA ÉLEVÉ (TA ≈ 20).",
+      "Vignette « Mr A-J » (pH 7,47 / pCO₂ 20 / HCO₃ 14 / Cl 114) → alcalose respiratoire + acidose métabolique à TA NORMAL (trouble mixte)."
+     ],
+     "traps": [],
+     "vu": "Vignettes répétées ~6–7× (S-M / A-J)."
+    },
+    {
+     "h": "ADH & diabète insipide",
+     "facts": [
+      "ADH : ↑ la perméabilité à l'eau du tube collecteur (réabsorption d'eau).",
+      "Stimulée par : ↓ volémie, ↓ PA, ↑ osmolarité plasmatique (osmorécepteurs).",
+      "Diabète insipide : polyurie > 3 L/j + polydipsie ; le dosage de l'ADH distingue la forme centrale de la forme néphrogénique."
+     ],
+     "traps": [
+      "⚠ FAUX : « l'ADH est stimulée par la sécrétion salivaire / directement par l'angiotensine comme mécanisme principal »."
+     ],
+     "vu": "ADH récurrent."
+    },
+    {
+     "h": "Dysnatrémies",
+     "facts": [
+      "Hyponatrémie : éliminer une fausse hyponatrémie (hyperglycémie = hyperosmolaire) ; la vraie est hypo-osmolaire ; correction LENTE.",
+      "Complication d'une correction trop rapide de l'hyponatrémie = MYÉLINOLYSE CENTROPONTINE (démyélinisation osmotique).",
+      "Hypernatrémie → déshydratation intracellulaire ; risque d'une correction trop rapide = ŒDÈME cérébral."
+     ],
+     "traps": [
+      "⚠ FAUX : « l'hyponatrémie profonde se corrige rapidement »."
+     ],
+     "vu": "Dysnatrémies récurrentes."
+    },
+    {
+     "h": "Dyskaliémies",
+     "facts": [
+      "Hyperkaliémie ET hypokaliémie = urgences (troubles du rythme).",
+      "Hyperkaliémie : ECG = ondes T amples, pointues, symétriques + élargissement du QRS ; traitement = gluconate de calcium + insuline-glucosé + β2-mimétiques (± épuration).",
+      "Hypokaliémie : ECG = ondes U + sous-décalage ST + ondes T aplaties/inversées.",
+      "Insuline et salbutamol → transfert intracellulaire du K⁺ (font BAISSER la kaliémie)."
+     ],
+     "traps": [],
+     "vu": "N2026 (hyperK = item isolé), récurrent."
+    },
+    {
+     "h": "Acidocétose diabétique (ACD)",
+     "facts": [
+      "Triade : hyperglycémie + cétose + acidose métabolique à TA élevé ; dyspnée de Kussmaul ; haleine acétonique.",
+      "2 facteurs déclenchants principaux : écart thérapeutique (arrêt insuline) + INFECTION.",
+      "Traitement : réhydratation par SSI 0,9 % (1ʳᵉ mesure) + insuline rapide IV 0,1 U/kg/h + apport de K⁺ + ATB si infection ; orientation en réanimation/USI.",
+      "Coma hyperosmolaire : DT2 âgé, hyperglycémie majeure SANS cétoacidose."
+     ],
+     "traps": [
+      "⚠ FAUX : « débuter l'insuline avant la réhydratation » et « administrer l'insuline malgré une kaliémie < 3,5 » — corriger d'abord le K⁺."
+     ],
+     "vu": "ACD récurrent (vignette + QCM)."
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "title": "SOINS PALLIATIFS",
+   "meta": "Soins palliatifs • ~6 Q/examen",
+   "src": "Définition OMS des soins palliatifs · Protocole d'annonce SPIKES · Étapes du deuil de Kübler-Ross Définition & caractéristiques OMS",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "Le malade est considéré comme un être VIVANT et la mort comme un processus NATUREL.",
+      "Objectif = qualité de vie : soulager la douleur ET les autres symptômes ; intégrer les dimensions psychologiques et spirituelles ; préserver la dignité.",
+      "Concernent le patient ET ses proches ; reposent sur une approche PLURIDISCIPLINAIRE.",
+      "Ne hâtent ni ne retardent la mort."
+     ],
+     "traps": [
+      "⚠ FAUX : « approche monodisciplinaire ».",
+      "⚠ FAUX : « visent à prolonger la vie / à guérir »."
+     ],
+     "vu": "Définition OMS = item-pilier, très récurrent."
+    },
+    {
+     "h": "Obstacles au développement (OMS) & organisation au Maroc",
+     "facts": [
+      "Obstacles : méconnaissance (politiques & soignants), freins financiers, freins culturels/sociaux, idée fausse « réservés aux cancéreux », opiophobie.",
+      "Maroc : unités fixes (coordonnent les unités mobiles + formation/recherche) ; équipe mobile = soutien, écoute téléphonique, coordination."
+     ],
+     "traps": [
+      "⚠ FAUX : « l'acharnement thérapeutique fait partie des obstacles listés » — il n'y figure généralement pas."
+     ],
+     "vu": "Obstacles OMS récurrent."
+    },
+    {
+     "h": "Objectifs, espoir & éthique",
+     "facts": [
+      "Définition des objectifs : nature/stade de la maladie + options thérapeutiques + désirs du malade (avec famille et équipe).",
+      "Entretenir l'espoir = compétence du médecin + contrôle des symptômes + NON- ABANDON.",
+      "Éthique : bienveillance/non-malfaisance + autonomie + consentement éclairé + droit du patient de douter et de NE PAS savoir."
+     ],
+     "traps": [
+      "⚠ FAUX : « décider seul, en excluant la famille ».",
+      "⚠ FAUX : « informer le patient même s'il ne veut pas savoir » / « écarter la bienveillance »."
+     ],
+     "vu": "Éthique/objectifs récurrent."
+    },
+    {
+     "h": "Démarche de soins & nutrition",
+     "facts": [
+      "Démarche globale : évaluation préalable (interrogatoire + examen) PRIMORDIALE ; rechercher les symptômes gênants AVANT toute thérapeutique ; respecter le droit de refuser.",
+      "Nutrition : adaptée au CONTEXTE ; voie ORALE privilégiée et fractionnée ; hydratation RAISONNABLE et non délétère.",
+      "Évaluation nutritionnelle : clinique + biologique (albumine + préalbumine + CRP) + index pronostique.",
+      "Soins de bouche OBLIGATOIRES ; antifongiques NON systématiques."
+     ],
+     "traps": [
+      "⚠ FAUX : « hydratation massive ».",
+      "⚠ FAUX : « doser les marqueurs tumoraux pour l'évaluation nutritionnelle »."
+     ],
+     "vu": "Nutrition/soins de bouche récurrent."
+    },
+    {
+     "h": "Annonce — protocole SPIKES",
+     "facts": [
+      "S Préparer le cadre → P évaluer la Perception du patient → I obtenir son INVITATION → K donner l'information → E répondre aux Émotions (empathie) → S faire la Synthèse + plan.",
+      "Adapter l'information au rythme et aux souhaits du patient."
+     ],
+     "traps": [
+      "⚠ FAUX : « délivrer l'information sans accord préalable du patient ».",
+      "⚠ FAUX : « ne pas répondre aux émotions »."
+     ],
+     "vu": "SPIKES récurrent."
+    },
+    {
+     "h": "Deuil & étapes de Kübler-Ross",
+     "facts": [
+      "Étapes : choc/déni → colère → marchandage → dépression → acceptation.",
+      "PEC du deuil : prise en charge globale + information honnête + réponse aux besoins de la famille.",
+      "Facteurs de risque CIRCONSTANCIELS de deuil compliqué : mort subite, âge jeune du défunt, corps non récupéré, agonie prolongée."
+     ],
+     "traps": [
+      "⚠ FAUX : « il faut empêcher la famille d'exprimer son deuil »."
+     ],
+     "vu": "Deuil / Kübler-Ross récurrent."
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "title": "RÉANIMATION CARDIO-RESPIRATOIRE — ACR/RCP, ASTHME AIGU GRAVE, IRA, SDRA",
+   "meta": "Réanimation • ~6 Q/examen",
+   "src": "Chaîne de survie · Définition de Berlin du SDRA (P/F ≤ 300, PEP ≥ 5) · Score CURB-65 Arrêt cardio-respiratoire & RCP",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "Chaîne de survie : alerte → RCP de base → défibrillation → RCP spécialisée.",
+      "Rythmes CHOQUABLES : FV + TV sans pouls + torsade de pointes (NON choquables : asystolie + DEM/AESP).",
+      "Adrénaline : 1 mg IV/IO toutes les 3–5 min. Ratio compressions/insufflations = 30:2 ; O₂ 15 L/min dès que possible.",
+      "Amiodarone : FV/TV réfractaire après le 3ᵉ choc (300 mg puis 150 mg).",
+      "Capnographie (EtCO₂) : confirme l'intubation, la qualité du MCE et le retour à une circulation spontanée (RACS). Voie alternative = INTRA-OSSEUSE.",
+      "Causes réversibles (4H/4T) : incluent tamponnade et pneumothorax compressif."
+     ],
+     "traps": [
+      "⚠ FAUX : « atropine systématique dans la DEM » — protocole OBSOLÈTE.",
+      "⚠ FAUX : « la capnographie sert à diagnostiquer l'intoxication au CO »."
+     ],
+     "vu": "ACR/RCP récurrent."
+    },
+    {
+     "h": "ACR chez la femme enceinte",
+     "facts": [
+      "Récliner l'utérus vers la GAUCHE ; placer les mains un peu plus HAUT sur le sternum ; césarienne de sauvetage si pas de RACS > 4–5 min."
+     ],
+     "traps": [
+      "⚠ FAUX : « maintenir le monitorage fœtal pendant la réanimation » — la priorité est la mère."
+     ],
+     "vu": "Jn2024, J2022."
+    },
+    {
+     "h": "Asthme aigu grave (AAG)",
+     "facts": [
+      "Physiopath : bronchoconstriction + œdème de la paroi + hypersécrétion.",
+      "Signes de gravité : FR ≥ 30, DEP < 30 %, NORMOcapnie (PaCO₂ qui se « normalise »), pouls paradoxal, parole impossible.",
+      "Signes d'ALARME (AAG quasi-fatal) : silence auscultatoire + épuisement + troubles de conscience + bradypnée/bradycardie.",
+      "Traitement : O₂ + β2-mimétiques INHALÉS + corticoïdes systémiques (0,5–1 mg/kg) ± anticholinergiques inhalés ± sulfate de Mg."
+     ],
+     "traps": [
+      "⚠ FAUX : « antihistaminiques / ATB systématiques / intubation systématique » dans l'AAG."
+     ],
+     "vu": "AAG récurrent."
+    },
+    {
+     "h": "Insuffisance respiratoire aiguë & VNI",
+     "facts": [
+      "IRA = altération de l'hématose (défaut d'échange, de pompe, ± d'extraction).",
+      "Indications reconnues de la VNI : OAP cardiogénique, décompensation de BPCO, immunodéprimé, post-opératoire."
+     ],
+     "traps": [
+      "⚠ FAUX : « la VNI est indiquée sur un pneumothorax non drainé » — c'est une CONTRE-INDICATION."
+     ],
+     "vu": "VNI récurrent."
+    },
+    {
+     "h": "SDRA — définition de Berlin",
+     "facts": [
+      "Critères : début aigu < 7 j ; opacités BILATÉRALES ; œdème NON cardiogénique (PAPO ≤ 18) ; PaO₂/FiO₂ ≤ 300 avec PEP ≥ 5.",
+      "Sévérité : léger 200–300 / modéré 100–200 / sévère ≤ 100 ; lésion de la membrane alvéolo-capillaire ; gazométrie ARTÉRIELLE.",
+      "Ventilation protectrice : Vt 6 mL/kg de poids idéal + PEP + décubitus VENTRAL dans les formes sévères."
+     ],
+     "traps": [
+      "⚠ FAUX : « le SDRA est d'origine cardiogénique »."
+     ],
+     "vu": "SDRA (Berlin) item rare mais tombé."
+    },
+    {
+     "h": "Pneumonie communautaire — CURB-65",
+     "facts": [
+      "CURB-65 : Confusion + Urée > 7 mmol/L + FR ≥ 30 + PA basse (PAS<90 ou PAD≤60) + âge ≥ 65 ans."
+     ],
+     "traps": [
+      "⚠ FAUX : « le sexe masculin fait partie du score CURB-65 »."
+     ],
+     "vu": "CURB-65, J2023."
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "title": "INTOXICATIONS & ENVENIMATIONS",
+   "meta": "Réanimation • ~5 Q/examen",
+   "src": "Toxidromes (opioïde · anticholinergique · cholinergique · adrénergique) · Classes de gravité de l'envenimation scorpionique I–III Envenimation vipérine (syndrome vipéridé)",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "Douleur importante + TROUBLES DE L'HÉMOSTASE majeurs (coagulopathie) + syndrome de loge/nécrose locale.",
+      "Test de coagulation sur tube sec au lit du malade.",
+      "Sérum antivenimeux : DISPONIBLE au Maroc et efficace = traitement de choix."
+     ],
+     "traps": [
+      "⚠ FAUX : « poser un garrot et scarifier » — à PROSCRIRE."
+     ],
+     "vu": "Vipère récurrent."
+    },
+    {
+     "h": "Envenimation par élapidé (cobra)",
+     "facts": [
+      "Douleur mineure + ptosis + PARÉSIE/paralysie respiratoire (syndrome NEUROTOXIQUE) ; pas de troubles de l'hémostase."
+     ],
+     "traps": [
+      "⚠ FAUX : « le cobra entraîne surtout une coagulopathie »."
+     ],
+     "vu": "S2024, J2022."
+    },
+    {
+     "h": "Envenimation scorpionique",
+     "facts": [
+      "Mortalité la plus élevée chez l'ENFANT ; choc CARDIOGÉNIQUE.",
+      "3 classes : I (signes locaux) / II (signes généraux) / III (défaillance vitale, OAP).",
+      "Traitement de choix de la défaillance = DOBUTAMINE ; classes II–III → hospitalisation."
+     ],
+     "traps": [
+      "⚠ FAUX : « dopamine / remplissage massif en 1ʳᵉ intention ».",
+      "⚠ FAUX : « prise en charge ambulatoire d'une classe II ou III »."
+     ],
+     "vu": "Scorpion (dobutamine) récurrent."
+    },
+    {
+     "h": "Toxidromes",
+     "facts": [
+      "OPIOÏDE : myosis + bradypnée + coma calme (antidote NALOXONE).",
+      "ANTICHOLINERGIQUE : mydriase + bouche sèche + globe urinaire + iléus + tachycardie.",
+      "ADRÉNERGIQUE : mydriase + HTA + tachycardie + sueurs.",
+      "CHOLINERGIQUE / organophosphorés : myosis + hypersécrétions + fasciculations (antidote atropine)."
+     ],
+     "traps": [],
+     "vu": "Toxidromes récurrent."
+    },
+    {
+     "h": "Antidépresseurs tricycliques (ADT)",
+     "facts": [
+      "Tableau : QRS large > 100–120 ms + choc cardiogénique + coma avec HYPERTONIE + syndrome anticholinergique.",
+      "Traitement : charbon activé (± lavage si précoce) + BICARBONATE de Na molaire si QRS large + benzodiazépines si convulsions."
+     ],
+     "traps": [
+      "⚠ FAUX : « administrer du flumazénil » (risque de convulsions) ; « l'hémodialyse est efficace sur les ADT »."
+     ],
+     "vu": "ADT récurrent."
+    },
+    {
+     "h": "Benzodiazépines & autres toxiques fonctionnels",
+     "facts": [
+      "BZD : toxiques FONCTIONNELS, bénins ; coma HYPOTONIQUE ; anticonvulsivants (antidote FLUMAZÉNIL).",
+      "Ecstasy : sympathomimétique → MYDRIASE."
+     ],
+     "traps": [
+      "⚠ FAUX : « antidote des BZD = naloxone » — c'est le FLUMAZÉNIL.",
+      "⚠ FAUX : « l'ecstasy donne un myosis »."
+     ],
+     "vu": "BZD/ecstasy récurrent."
+    },
+    {
+     "h": "Intoxication au paracétamol",
+     "facts": [
+      "Hépatotoxicité RETARDÉE ; antidote = N-ACÉTYLCYSTÉINE le plus tôt possible ; surveiller le TP (< 50 % = gravité).",
+      "Seuil toxique ≈ 200 mg/L à H4 (nomogramme de Rumack) ; traitement = lavage précoce + NAC."
+     ],
+     "traps": [
+      "⚠ FAUX : « épuration extra-rénale / albumine » comme traitement du paracétamol."
+     ],
+     "vu": "Paracétamol récurrent."
+    },
+    {
+     "h": "Intoxication au CO & toxiques dialysables",
+     "facts": [
+      "CO : gaz inodore, incolore, insipide ; affinité pour l'Hb >> O₂ ; SÉQUELLES neurologiques possibles ; GRAVE chez la femme enceinte ; antidote = OXYGÈNE (± oxygénothérapie hyperbare).",
+      "Toxiques DIALYSABLES : méthanol, éthylène glycol, lithium, salicylés."
+     ],
+     "traps": [
+      "⚠ FAUX : « l'oligurie est un signe caractéristique de l'intoxication au CO »."
+     ],
+     "vu": "CO récurrent."
+    }
+   ]
+  },
+  {
+   "r": 7,
+   "title": "ÉTATS DE CHOC",
+   "meta": "Réanimation • ~5 Q/examen",
+   "src": "qSOFA (PAS ≤ 100 · FR ≥ 22 · confusion) · Classification de Ring de l'anaphylaxie I–IV · Profils hémodynamiques des chocs Profils hémodynamiques des chocs",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "HYPOVOLÉMIQUE : ↓ débit cardiaque, ↑ RVS, ↓ pressions de remplissage.",
+      "CARDIOGÉNIQUE : ↓ débit (index cardiaque < 2,2 L/min/m²), ↑ RVS, PAPO > 18.",
+      "DISTRIBUTIF (septique/anaphylactique) : débit normal ou ↑, RVS EFFONDRÉES.",
+      "Lactates ARTÉRIELS = marqueur diagnostique ET pronostique (sévérité + acidose métabolique)."
+     ],
+     "traps": [],
+     "vu": "Profils hémodynamiques récurrent."
+    },
+    {
+     "h": "Choc cardiogénique",
+     "facts": [
+      "Cause la plus fréquente = INFARCTUS du myocarde / SCA.",
+      "Critère hémodynamique = index cardiaque < 2,2 L/min/m² ; traitement inotrope = DOBUTAMINE."
+     ],
+     "traps": [
+      "⚠ Anomalie corrigé officiel N2026 (Q13) : la « cause la plus fréquente » donnée comme « infection du myocarde » est ERRONÉE — la réponse attendue par le cours est l'IDM/SCA. À connaître pour ne pas être déstabilisé."
+     ],
+     "vu": "Cause IDM récurrent ~12× ; anomalie clé N2026."
+    },
+    {
+     "h": "Choc anaphylactique",
+     "facts": [
+      "Traitement de 1ʳᵉ intention = ADRÉNALINE (IM puis titration IV).",
+      "Classification de Ring : grade IV = arrêt cardio-respiratoire.",
+      "Les antihistaminiques ne sont PAS un traitement du choc lui-même."
+     ],
+     "traps": [
+      "⚠ Anomalie corrigé officiel N2026 (Q15) : « noradrénaline en 1ʳᵉ intention » est ERRONÉ — le traitement de 1ʳᵉ intention du choc anaphylactique est l'ADRÉNALINE."
+     ],
+     "vu": "Adrénaline récurrent ~8× ; anomalie clé N2026."
+    },
+    {
+     "h": "Sepsis & choc septique — qSOFA",
+     "facts": [
+      "qSOFA (2/3) : PAS ≤ 100 mmHg + FR ≥ 22/min + confusion (Glasgow < 15).",
+      "SIRS = étape initiale, peut être NON infectieux. Physiopathologie du choc septique : atteinte de l'ENDOTHÉLIUM.",
+      "Corticoïde utilisé = HYDROCORTISONE. Vasopresseur de référence = NORADRÉNALINE."
+     ],
+     "traps": [
+      "⚠ Anomalie corrigé officiel N2026 (Q16) : la combinaison incluant la SpO₂ est ERRONÉE — le qSOFA ne comporte PAS la SpO₂ (critères = PAS, FR, confusion)."
+     ],
+     "vu": "qSOFA récurrent ~9× ; anomalie clé N2026."
+    },
+    {
+     "h": "Choc hémorragique",
+     "facts": [
+      "= choc hypovolémique. Triade létale : coagulopathie + acidose + hypothermie.",
+      "Traitement PRINCIPAL = GESTE D'HÉMOSTASE (le remplissage/transfusion ne fait que temporiser)."
+     ],
+     "traps": [],
+     "vu": "Choc hémorragique récurrent."
+    },
+    {
+     "h": "Monitorage de la volémie",
+     "facts": [
+      "Outils : ÉCHOCARDIOGRAPHIE, cathéter droit, PiCCO (épreuve de remplissage / variations respiratoires)."
+     ],
+     "traps": [],
+     "vu": "O2024, J2022."
+    }
+   ]
+  },
+  {
+   "r": 8,
+   "title": "DOULEUR — ÉVALUATION & PALIERS OMS",
+   "meta": "Soins palliatifs • ~2-3 Q/examen",
+   "src": "Paliers antalgiques OMS (3 niveaux) · Échelles EVA / EN / DN4 Mécanismes & généralités",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "La douleur est une urgence thérapeutique, un motif fréquent, et reste SOUS- estimée.",
+      "Douleur par excès de NOCICEPTION = la plus fréquente ; fibres Aδ (rapides) + fibres C (lentes, amyéliniques).",
+      "Une douleur peut être MIXTE (nociceptive + neuropathique)."
+     ],
+     "traps": [
+      "⚠ Discordance inter-sessions sur le « nombre d'étapes » de la transmission et sur les fibres myélinisées — bien relire l'énoncé exact avant de répondre."
+     ],
+     "vu": "Mécanismes récurrent (avec pièges de formulation)."
+    },
+    {
+     "h": "Évaluation de la douleur",
+     "facts": [
+      "Évaluation INDISPENSABLE avant ET après le traitement, avec la MÊME échelle.",
+      "EVA : réglette avec curseur côté patient / graduation côté soignant (très utilisée) ; réalisable chez le sujet âgé (sinon hétéro-évaluation).",
+      "DN4 = dépistage de la douleur NEUROPATHIQUE."
+     ],
+     "traps": [],
+     "vu": "Évaluation/EVA récurrent."
+    },
+    {
+     "h": "Paliers antalgiques OMS",
+     "facts": [
+      "3 paliers : I non-opioïdes (paracétamol, AINS, néfopam) ; II opioïdes faibles (tramadol, codéine) ; III opioïdes forts (morphine, fentanyl).",
+      "Morphine = opioïde de référence (titration).",
+      "Associations possibles : palier I + II, I + III, I + bloc/co-analgésique."
+     ],
+     "traps": [
+      "⚠ FAUX : « il existe 2 (ou 4) paliers OMS » — il y en a 3.",
+      "⚠ FAUX : « associer un opioïde faible (II) ET un opioïde fort (III) » — association NON recommandée."
+     ],
+     "vu": "Paliers OMS récurrent."
+    }
+   ]
+  },
+  {
+   "r": 9,
+   "title": "BRÛLURES — RÉANIMATION DU BRÛLÉ",
+   "meta": "Réanimation / Plastique • ~1-2 Q/examen",
+   "src": "Formule de Parkland (4 mL × kg × %SCB / 24 h) · Règle des 9 de Wallace · Index de Baux Choc du brûlé & physiopathologie",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "Choc du brûlé = hypovolémique avec HÉMOCONCENTRATION (↑ hématocrite).",
+      "Immunodépression ; hypokaliémie possible dès J3.",
+      "Métabolisme = hypercatabolisme (état catabolique)."
+     ],
+     "traps": [
+      "⚠ FAUX : « le choc du brûlé s'accompagne d'une hémoDILUTION » — c'est une hémoCONCENTRATION (récurrent ~6×).",
+      "⚠ FAUX : « il existe une sécrétion d'hormones anabolisantes »."
+     ],
+     "vu": "Hémoconcentration récurrent ~6×."
+    },
+    {
+     "h": "Réanimation hydrique — formule de Parkland",
+     "facts": [
+      "Parkland : 4 mL × poids(kg) × %SCB sur 24 h ; la MOITIÉ sur les 8 premières heures, l'autre moitié sur les 16 h suivantes (demi-Parkland = 2 mL).",
+      "Surveillance = DIURÈSE + hématocrite.",
+      "Règle des 9 de Wallace pour la surface ; 3ᵉ degré = anesthésie de la zone."
+     ],
+     "traps": [
+      "⚠ FAUX : « albumine en préhospitalier dès la 1ʳᵉ heure ».",
+      "⚠ FAUX : « la diurèse ne fait pas partie de la surveillance ».",
+      "⚠ FAUX : « refroidir avec de l'eau glacée » ; « ATB systématique »."
+     ],
+     "vu": "Parkland/surveillance récurrent."
+    },
+    {
+     "h": "Gravité, brûlure électrique & pronostic",
+     "facts": [
+      "Gravité = surface + profondeur + localisation + lésions associées + terrain.",
+      "Brûlure électrique haut voltage (> 1000 V) : rechercher les lésions viscérales ; lésion cutanée souvent trompeuse ; réanimation hydrique adaptée (rhabdomyolyse).",
+      "Index de Baux (âge + %SCB) = pronostic."
+     ],
+     "traps": [
+      "⚠ FAUX : « une brûlure du 1ᵉ degré peut être qualifiée de grave »."
+     ],
+     "vu": "O2024, J2021."
+    }
+   ]
+  },
+  {
+   "r": 10,
+   "title": "INFECTIONS ASSOCIÉES AUX SOINS (PNAVM ++)",
+   "meta": "Réanimation • ~1 Q/examen",
+   "src": "Définition IAS (délai ≥ 48 h) · Critères diagnostiques de la pneumonie acquise sous ventilation mécanique (PNAVM) Définition & transmission",
+   "blocks": [
+    {
+     "h": "",
+     "facts": [
+      "IAS = infection survenant au décours d'une prise en charge thérapeutique OU palliative ; délai ≥ 48 h après l'admission.",
+      "Transmise surtout par les MAINS ; grave chez le sujet âgé."
+     ],
+     "traps": [],
+     "vu": "Définition IAS récurrent."
+    },
+    {
+     "h": "Pneumonie nosocomiale / PNAVM",
+     "facts": [
+      "Survient après 48 h ; 1ʳᵉ cause d'IAS en réanimation ; germes = BGN.",
+      "Facteurs de risque : ventilation > 6 j + troubles de conscience + traumatisme thoracique + troubles de déglutition + décubitus DORSAL.",
+      "Critère diagnostique MAJEUR : nouvel infiltrat alvéolaire (+ purulence + hyperleucocytose ou leucopénie)."
+     ],
+     "traps": [
+      "⚠ FAUX : « la pneumonie nosocomiale est définie après 24 h » — c'est 48 h.",
+      "⚠ FAUX : « germes = pneumocoque/H. influenzae » — ce sont des germes COMMUNAUTAIRES.",
+      "⚠ FAUX : « le décubitus VENTRAL est un facteur de risque » — il est PROTECTEUR."
+     ],
+     "vu": "PNAVM = item dominant des IAS."
+    },
+    {
+     "h": "Moyens diagnostiques & autres IAS",
+     "facts": [
+      "Seuils : LBA 10⁴, aspiration trachéale 10⁵, brossage protégé (PDP) 10³ (= meilleur) ; sensibilité ≠ 100 %.",
+      "Infection urinaire nosocomiale → sondage prolongé. Infection liée au cathéter (ILC) : 4ᵉ cause ; diagnostic = hémocultures couplées (KT central + périphérique).",
+      "Infection du site opératoire (ISO) : délai 30 j (1 an si implant). La méningite post-périmédullaire est la MOINS fréquente."
+     ],
+     "traps": [],
+     "vu": "Moyens dx récurrent."
+    }
+   ]
+  }
+ ]
+}

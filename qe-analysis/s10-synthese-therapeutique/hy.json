@@ -1,0 +1,1342 @@
+{
+ "slug": "s10-synthese-therapeutique",
+ "pdf": "Therapeutique_QE_by_claude.ai.pdf",
+ "lessons": [
+  {
+   "r": 1,
+   "title": "VACCINATION",
+   "meta": "— • ~4.00 Q/examen (56 Q)",
+   "src": "PNI — Programme National d'Immunisation (Maroc)",
+   "blocks": [
+    {
+     "h": "BCG — un enfant vacciné par le BCG",
+     "facts": [
+      "Protège SURTOUT contre les formes graves (miliaire, méningite tuberculeuse), PAS à 100 %",
+      "Risque d'effets secondaires graves (BCGite généralisée) si IMMUNODÉPRIMÉ",
+      "Vaccin VIVANT atténué, voie intradermique, NE nécessite PAS de contrôle par IDR ni de rappel"
+     ],
+     "traps": [
+      "⚠ FAUX : « 100 % protégé contre la tuberculose »",
+      "⚠ FAUX : « doit être contrôlé par l'IDR à la tuberculine » / « doit avoir une IDR négative »",
+      "⚠ FAUX : « nécessite des rappels »"
+     ],
+     "vu": "Vu 9× : M24Q21, Jn24Q27, Nv24Q21, D24Q27, M23Q30, M22Q8, M20Q9, Jn20Q8, Jn19Q33"
+    },
+    {
+     "h": "Vaccins VIVANTS atténués",
+     "facts": [
+      "BCG + Rougeole (ROR) + Polio ORALE (VPO) = vivants atténués",
+      "Contre-indiqués chez l'immunodéprimé et la femme enceinte"
+     ],
+     "traps": [
+      "⚠ FAUX : Polio INJECTABLE (VPI) = INACTIVÉ, pas vivant",
+      "⚠ FAUX : Hépatite B = INACTIVÉ (sous-unité), pas vivant"
+     ],
+     "vu": "Vu 8× : N25Q26, M24Q23, Nv24Q23, M23Q32, Jn23Q50, M20Q11, Jn20Q7, Jn19Q32"
+    },
+    {
+     "h": "Vaccins INACTIVÉS",
+     "facts": [
+      "Polio INJECTABLE (VPI) + Hépatite B = inactivés",
+      "Le pneumocoque conjugué et l'Haemophilus sont également inactivés"
+     ],
+     "traps": [
+      "⚠ FAUX : classer BCG / rougeole / polio orale parmi les inactivés"
+     ],
+     "vu": "Vu 2× : Jn24Q29, D24Q29"
+    },
+    {
+     "h": "Vaccin contre le ROTAVIRUS",
+     "facts": [
+      "Évite PLUTÔT les formes graves (déshydratation) — n'élimine PAS la maladie diarrhéique",
+      "Inclus au PNI, voie ORALE, fenêtre d'âge précoce (≤ 6 mois, ne se rattrape pas tard)"
+     ],
+     "traps": [
+      "⚠ FAUX : « permet d'éliminer la maladie diarrhéique »",
+      "⚠ FAUX : « peut être donné à tout âge » / « à un enfant de 3 ans »",
+      "⚠ FAUX : « voie injectable »"
+     ],
+     "vu": "Vu 7× : N25Q23, M24Q20, Nv24Q20, M23Q29, M22Q7, M20Q8, Jn19Q30"
+    },
+    {
+     "h": "Vaccins disponibles au PNI marocain",
+     "facts": [
+      "Coqueluche (entier), Rotavirus, Haemophilus, Hépatite B, BCG, Pneumocoque, Polio, ROR",
+      "Vaccin contre la ROUGEOLE = vivant atténué, inclus au PNI"
+     ],
+     "traps": [
+      "⚠ FAUX : Hépatite A — NON inclus au PNI",
+      "⚠ FAUX : Varicelle — NON inclus au PNI",
+      "⚠ FAUX : Oreillons isolé — donné dans le ROR, pas comme valence isolée du PNI"
+     ],
+     "vu": "Vu 9×+ : N25Q25, M24Q22, Nv24Q22, M23Q31, M22Q9, Jn22Q30, M21Q1, M20Q10, M18Q38"
+    },
+    {
+     "h": "Rattrapage vaccinal (nourrisson ayant interrompu)",
+     "facts": [
+      "On REPREND le calendrier là où il s'est arrêté — on ne recommence PAS à zéro",
+      "À 9 mois on peut donner DTC-Polio, rougeole (ROR) et hépatite B"
+     ],
+     "traps": [
+      "⚠ FAUX : « reprendre le programme comme s'il n'a rien reçu »",
+      "⚠ FAUX : redonner le rotavirus en rattrapage tardif (fenêtre dépassée)"
+     ],
+     "vu": "Vu 3× : Jn20Q6, Jn19Q31, M18Q41"
+    },
+    {
+     "h": "Contre-indications du BCG",
+     "facts": [
+      "Granulomatose septique chronique, infection VIH, déficit immunitaire combiné sévère (DICS)"
+     ],
+     "traps": [
+      "⚠ FAUX : hypotrophie et ictère physiologique NE sont PAS des CI"
+     ],
+     "vu": "Vu 3× : Jn22Q32, M21Q3, M18Q39"
+    },
+    {
+     "h": "Vaccin antipneumococcique",
+     "facts": [
+      "Inclus au PNI, peut être administré à l'immunodéprimé, voie injectable",
+      "Ne fait pas disparaître TOUS les cas de méningite à pneumocoque"
+     ],
+     "traps": [
+      "⚠ FAUX : « élimine tous les cas de méningite à pneumocoque »",
+      "⚠ FAUX : « vaccin vivant » (il est conjugué/inactivé)"
+     ],
+     "vu": "Vu : Jn23Q47"
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "title": "PATHOLOGIE THYROÏDIENNE",
+   "meta": "— • ~3.79 Q/examen (53 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Carbimazole (Dimazol®) & Méthimazole (Thyrozol®)",
+     "facts": [
+      "Antithyroïdiens de synthèse (ATS) de la famille des MERCAPTO-IMIDAZOLÉS",
+      "Indiqués pour la phase d'hyperthyroïdie ; utilisés systématiquement avant tout traitement radical (préparation à l'euthyroïdie)"
+     ],
+     "traps": [
+      "⚠ FAUX : « famille des dérivés du thio-uracile » (c'est le PTU/BTU, pas eux)",
+      "⚠ FAUX : « traitement de l'hypothyroïdie »"
+     ],
+     "vu": "Vu 4×+ : N25Q4, Jn24Q4, D24Q4, Jn23Q7"
+    },
+    {
+     "h": "L-Thyroxine (Lévothyrox®) — dose & prise",
+     "facts": [
+      "Dose usuelle post-op chez sujet jeune sans cardiopathie : 1,5 à 2 µg/Kg/jour",
+      "Prise le MATIN, À JEUN, au moins 30 min avant le petit-déjeuner",
+      "Chez coronarien et sujet âgé : dose atteinte par PALIERS progressifs"
+     ],
+     "traps": [
+      "⚠ FAUX : doses en mg/j ou en mg/Kg/j (piège d'unité — c'est µg/Kg/j)",
+      "⚠ FAUX : « prise le soir » / « indépendante des repas »"
+     ],
+     "vu": "Vu 8×+ : N25Q5, Jn24Q6, M24Q7, Nv24Q7, M23Q18, M22Q18, Jn20Q19, M18Q6"
+    },
+    {
+     "h": "Maladie de Basedow — traitement",
+     "facts": [
+      "ATS, posologie initiale d'attaque du Carbimazole = 20 à 40 mg/j, adaptée à l'intensité",
+      "Bêtabloquant (propranolol) souvent associé en attendant l'effet des ATS",
+      "Durée du traitement médical conventionnel : 12 à 18 mois"
+     ],
+     "traps": [
+      "⚠ FAUX : posologie en mg/Kg/j (c'est mg/j)",
+      "⚠ FAUX : « durée ne doit pas dépasser 6 mois »",
+      "⚠ FAUX : « radiothérapie EXTERNE » comme traitement radical"
+     ],
+     "vu": "Vu : N25Q6, Jn24Q7, D24Q7"
+    },
+    {
+     "h": "Traitement RADICAL des hyperthyroïdies",
+     "facts": [
+      "Irathérapie par l'IODE 131 OU thyroïdectomie totale",
+      "L'iode 131 nécessite l'euthyroïdie préalable ; CI en grossesse et orbitopathie sévère"
+     ],
+     "traps": [
+      "⚠ FAUX : « iode 132 » / « Technétium » (piège d'isotope — c'est le 131)",
+      "⚠ FAUX : « radiothérapie externe » / « chimiothérapie »"
+     ],
+     "vu": "Vu : M24Q8, Nv24Q8, M23Q19, M22Q19, Jn19Q11"
+    },
+    {
+     "h": "Goitre multinodulaire toxique (GMNT)",
+     "facts": [
+      "Traitement radical le plus souvent : THYROÏDECTOMIE TOTALE",
+      "Préparation systématique par ATS avant la chirurgie (obtention de l'euthyroïdie)",
+      "Suivi post-thyroïdectomie : Lévothyrox® + dosage de la TSHus seule"
+     ],
+     "traps": [
+      "⚠ FAUX : « irathérapie I131 » comme radical de 1er choix du GMNT (c'est la chirurgie)",
+      "⚠ FAUX : surveillance par LT3/LT4 (c'est la TSHus qui guide)"
+     ],
+     "vu": "Vu 3×+ : Jn24Q5, D24Q5, Jn23Q8 + Jn24Q6/D24Q6/Jn23Q9"
+    },
+    {
+     "h": "Effets secondaires des ATS (mercapto-imidazolés)",
+     "facts": [
+      "Le plus FRÉQUENT : rash urticarien",
+      "Le plus REDOUTÉ / grave : AGRANULOCYTOSE (NFS impérative devant toute fièvre/angine)"
+     ],
+     "traps": [
+      "⚠ Ne pas confondre « fréquent » (rash) et « redouté » (agranulocytose)",
+      "⚠ FAUX : insuffisance rénale aiguë / anémie hémolytique comme effet principal"
+     ],
+     "vu": "Vu : M24Q9, Nv24Q9, M22Q20, M18Q5, M23Q20"
+    },
+    {
+     "h": "Complications de la thyroïdectomie totale",
+     "facts": [
+      "Paralysie récurrentielle (nerf récurrent), HYPOparathyroïdie (hypocalcémie), hématome suffocant"
+     ],
+     "traps": [
+      "⚠ FAUX : « HYPERparathyroïdie » (c'est l'HYPO par exérèse parathyroïdienne)",
+      "⚠ FAUX : « AVC hémorragique » / « lésion des carotides internes »"
+     ],
+     "vu": "Vu : Jn19Q10"
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "title": "MIGRAINE",
+   "meta": "— • ~3.43 Q/examen (48 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Traitement SPÉCIFIQUE de la crise = TRIPTANS",
+     "facts": [
+      "Élétriptan (Relpax®), Rizatriptan, Sumatriptan… = traitement spécifique de la crise",
+      "Pris DÈS le début de la céphalée ; vasoconstricteurs ; dose minimale efficace ; combinables aux AINS"
+     ],
+     "traps": [
+      "⚠ CI : cardiopathie ischémique / coronaropathie, HTA non contrôlée, migraine hémiplégique, migraine du tronc cérébral",
+      "⚠ FAUX : « pris à la FIN de la céphalée » (c'est au début)"
+     ],
+     "vu": "Vu : M24Q15, Nv24Q15, Jn24Q21, D24Q21, M21Q50, M20Q45"
+    },
+    {
+     "h": "Traitement NON spécifique de la crise (antalgiques/AINS)",
+     "facts": [
+      "AINS : Ibuprofène, Naproxène, Diclofénac ; + Aspirine et Paracétamol",
+      "Chez la femme enceinte : PARACÉTAMOL en 1re intention"
+     ],
+     "traps": [
+      "⚠ FAUX : Étoricoxib (coxib) comme traitement non spécifique de la migraine",
+      "⚠ FAUX : Amitriptyline/Topiramate en crise (ce sont des traitements de FOND)"
+     ],
+     "vu": "Vu : N25Q11, M24Q14, Jn24Q23, D24Q23, Nv24Q14"
+    },
+    {
+     "h": "Traitement de FOND / préventif — indications",
+     "facts": [
+      "Migraines fréquentes et handicapantes, échec du traitement de crise, risque d'abus médicamenteux",
+      "Durée 6 à 12 mois, sevrage progressif, réintroduction si récidive"
+     ],
+     "traps": [
+      "⚠ FAUX : « indiqué dans la migraine avec aura » comme critère à lui seul"
+     ],
+     "vu": "Vu : Jn24Q22, D24Q22, Jn23Q20, Jn22Q18"
+    },
+    {
+     "h": "Choix du traitement de FOND selon le terrain",
+     "facts": [
+      "HYPERTENDU → PROPRANOLOL (bêtabloquant) en 1re intention",
+      "DÉPRIMÉ → AMITRIPTYLINE (Laroxyl®)",
+      "Autres : Topiramate, anticorps monoclonaux anti-CGRP",
+      "Propranolol/Topiramate prescrits 3 à 6 mois"
+     ],
+     "traps": [
+      "⚠ FAUX : Carbamazépine / Gabapentine / Lévétiracétam comme traitement de fond de la migraine"
+     ],
+     "vu": "Vu : Jn24Q20, D24Q20, N25Q13, M23Q37"
+    },
+    {
+     "h": "LASMIDITAN (nouvelle molécule de crise)",
+     "facts": [
+      "Efficacité comparable aux triptans, agit sur la voie CGRP, voie orale, bien toléré",
+      "Intérêt : PAS de vasoconstriction → utilisable si pathologie cardiovasculaire"
+     ],
+     "traps": [
+      "⚠ FAUX : « contre-indiqué en cas de pathologie cardiovasculaire » (c'est justement son avantage)"
+     ],
+     "vu": "Vu 4× : M24Q19, Nv24Q19, Jn23Q15, M21Q46"
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "title": "IRABC — INFECTIONS RESPIRATOIRES BASSES COMMUNAUTAIRES",
+   "meta": "— • ~3.43 Q/examen (48 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Bronchite aiguë NON compliquée",
+     "facts": [
+      "Traitement SYMPTOMATIQUE : antipyrétique + vitamine C — PAS d'antibiotique d'emblée",
+      "Antibiotique justifié SEULEMENT si : fièvre > 38,5–39 °C persistante OU OMA purulente associée"
+     ],
+     "traps": [
+      "⚠ FAUX : « antibiothérapie systématique »",
+      "⚠ FAUX : Amoxicilline / Amox-clav d'emblée dans la bronchite simple",
+      "⚠ FAUX : corticoïdes inhalés dans la bronchite aiguë"
+     ],
+     "vu": "Vu : N25Q33/35, M24Q40, Nv24Q40, Jn24Q34/35, D24Q34/35, Jn23Q23/24"
+    },
+    {
+     "h": "Pneumonie à pneumocoque, sujet jeune SANS comorbidité",
+     "facts": [
+      "AMOXICILLINE 1re intention, 3 g/jour (1 g × 3)",
+      "Enfant : Amoxicilline 100 mg/Kg/j en 3 prises"
+     ],
+     "traps": [
+      "⚠ FAUX : Amox-clav / C3G / fluoroquinolone / macrolide en 1re intention chez le jeune sain",
+      "⚠ FAUX : « 2 g/jour » (la cible adulte est 3 g/j)"
+     ],
+     "vu": "Vu 4×+ : M24Q43, Jn24Q38, Nv24Q43, D24Q38, N25Q38, M18Q40"
+    },
+    {
+     "h": "Pneumonie avec COMORBIDITÉS / sujet âgé",
+     "facts": [
+      "AMOXICILLINE + ACIDE CLAVULANIQUE 1re intention (1 g × 3/j)",
+      "Pneumonie atypique suspectée → macrolide (azithromycine) ou fluoroquinolone respiratoire"
+     ],
+     "traps": [
+      "⚠ FAUX : amoxicilline seule chez le patient à comorbidités"
+     ],
+     "vu": "Vu : N25Q37, Jn23Q27, M20Q13, M23Q24"
+    },
+    {
+     "h": "Critères d'HOSPITALISATION d'une pneumonie (CRB-65)",
+     "facts": [
+      "Confusion, FR > 30 cpm, PA basse (PAS<90 / PAD≤60), Âge ≥ 65 ans",
+      "Évaluer aussi conscience, FC, FR, TA, terrain"
+     ],
+     "traps": [
+      "⚠ FAUX : « âge < 65 ans » comme critère de gravité",
+      "⚠ FAUX : la seule opacité radiologique ne décide pas l'hospitalisation"
+     ],
+     "vu": "Vu : N25Q34, Jn23Q26, M20Q12, M18Q11"
+    },
+    {
+     "h": "Exacerbation de BPCO — LÉGÈRE vs SÉVÈRE",
+     "facts": [
+      "LÉGÈRE : bronchodilatateurs ± antibiotique SI expectorations purulentes (Amox- clav, lévofloxacine, moxifloxacine)",
+      "SÉVÈRE : antibiothérapie + bronchodilatateurs + corticothérapie systémique + oxygénothérapie ± ventilation"
+     ],
+     "traps": [
+      "⚠ FAUX : antitussif dans l'exacerbation de BPCO",
+      "⚠ FAUX : amoxicilline seule pour l'exacerbation bactérienne de BPCO"
+     ],
+     "vu": "Vu 4×+ : M24Q41/42, Jn24Q36/37, Nv24Q41/42, D24Q36/37, Jn23Q25, Jn20Q30"
+    },
+    {
+     "h": "Prévention des IRABC",
+     "facts": [
+      "Sevrage tabagique, vaccination (antigrippale + antipneumococcique), lavage des mains, port du masque, correction des comorbidités"
+     ],
+     "traps": [
+      "⚠ FAUX : « antibiothérapie prophylactique chez les BPCO » / « lors des bronchites aiguës »"
+     ],
+     "vu": "Vu : N25Q39, M20Q14"
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "title": "TRANSPLANTATION RÉNALE",
+   "meta": "— • ~3.29 Q/examen (46 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Généralités sur la transplantation rénale",
+     "facts": [
+      "Meilleur traitement de l'IRC terminale, améliore qualité de vie et survie, coût moindre que la dialyse à long terme",
+      "Nécessite un traitement immunosuppresseur À VIE, une évaluation immunologique et un suivi au long cours",
+      "Greffon implanté en FOSSE ILIAQUE ; anastomose veineuse sur la veine iliaque ; sonde JJ urinaire"
+     ],
+     "traps": [
+      "⚠ FAUX : « immunosuppresseur uniquement la 1re année »",
+      "⚠ FAUX : « néphrectomie systématique du rein natif » du receveur",
+      "⚠ FAUX : « aucun suivi après la greffe » / « expose à une surmortalité »"
+     ],
+     "vu": "Vu 4×+ : N25Q47, M24Q1, Nv24Q1, Jn22Q34, M21Q6, Jn20Q20"
+    },
+    {
+     "h": "Traitement immunosuppresseur",
+     "facts": [
+      "Objectif : prévenir le rejet aigu ET la dysfonction chronique du greffon",
+      "Repose sur une ASSOCIATION de plusieurs molécules (pas une monothérapie)",
+      "Comporte une phase d'INDUCTION puis une phase de MAINTENANCE ; équilibre efficacité/toxicité, posologie individualisée"
+     ],
+     "traps": [
+      "⚠ FAUX : « monothérapie » / « corticothérapie seule »",
+      "⚠ FAUX : « posologie standard fixe identique chez tous »",
+      "⚠ FAUX : « uniquement par voie injectable »"
+     ],
+     "vu": "Vu : M24Q4, Nv24Q4, Jn22Q37, M21Q8, M20Q4"
+    },
+    {
+     "h": "Complications fréquentes",
+     "facts": [
+      "Thrombose vasculaire, complications INFECTIEUSES, REJET"
+     ],
+     "traps": [
+      "⚠ FAUX : « perforation d'ulcère » et « complications psychiatriques » parmi les complications fréquentes"
+     ],
+     "vu": "Vu 4× : N25Q49, M24Q3, Nv24Q3, Jn22Q36"
+    },
+    {
+     "h": "Cadre légal & organisation au Maroc",
+     "facts": [
+      "Régulée par un texte de loi, autorisée UNIQUEMENT dans les structures accréditées",
+      "Consentement éclairé du couple donneur–receveur obligatoire ; cross-match NÉGATIF requis avant greffe",
+      "Bons résultats avec bonne survie patients/greffons"
+     ],
+     "traps": [
+      "⚠ FAUX : « peut être réalisée dans toutes les structures »",
+      "⚠ FAUX : « cross-match POSITIF avant la greffe »",
+      "⚠ FAUX : « concerne uniquement le donneur vivant » (le don sur mort encéphalique est prévu)"
+     ],
+     "vu": "Vu : Jn24Q12/13/14, D24Q12/13/14, M21Q7, M20Q1"
+    },
+    {
+     "h": "Contre-indications ABSOLUES",
+     "facts": [
+      "Cancer évolutif, infection mal contrôlée, maladie psychiatrique grave non contrôlée"
+     ],
+     "traps": [
+      "⚠ FAUX : « maladie hypertensive » / « diabète » / « âge 65 ans » comme CI absolues"
+     ],
+     "vu": "Vu : Jn20Q21"
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "title": "DIABÈTE",
+   "meta": "— • ~3.14 Q/examen (44 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "METFORMINE",
+     "facts": [
+      "Corrige l'INSULINORÉSISTANCE (potentialise l'insuline au foie/muscle), n'augmente PAS l'insulinosécrétion",
+      "Dose maximale ≈ 3000 mg/j ; CI si IR sévère (risque d'acidose lactique), prudence > 75 ans"
+     ],
+     "traps": [
+      "⚠ FAUX : « stimule la sécrétion d'insuline »",
+      "⚠ FAUX : « diminue l'absorption intestinale des sucres » (c'est l'acarbose)",
+      "⚠ FAUX : « fuite rénale de glucose » (c'est les iSGLT2) ; FAUX : dose d'initiation 4000 mg/j"
+     ],
+     "vu": "Vu : N25Q1, M24Q11, Nv24Q11"
+    },
+    {
+     "h": "Antidiabétiques INSULINOSÉCRÉTEURS",
+     "facts": [
+      "Sulfamides hypoglycémiants, Glinides, inhibiteurs DPP-4, analogues du GLP-1 → induisent une insulinosécrétion",
+      "Insuline = apport exogène (corrige le manque d'insuline)"
+     ],
+     "traps": [
+      "⚠ FAUX : iSGLT2 = insulinosécréteurs (ils agissent au rein, indépendamment de l'insuline)"
+     ],
+     "vu": "Vu : N25Q2, Jn24Q2, D24Q2, M23Q17, M24Q12, Nv24Q12"
+    },
+    {
+     "h": "GLINIDES",
+     "facts": [
+      "Insulinosécréteurs à DEMI-VIE COURTE, prise conditionnée par le repas",
+      "CI en cas d'insuffisance hépatique sévère"
+     ],
+     "traps": [
+      "⚠ FAUX : « demi-vie longue de 12 h »",
+      "⚠ FAUX : « contre-indiqués dans l'IR modérée » (utilisables, contrairement aux sulfamides)"
+     ],
+     "vu": "Vu : Jn24Q3, D24Q3, M18Q3"
+    },
+    {
+     "h": "iSGLT2 (gliflozines)",
+     "facts": [
+      "Diminuent la réabsorption rénale du glucose → glucosurie (fuite rénale de glucose)",
+      "Risques : infections uro-génitales, hypotension, déshydratation par pollakiurie"
+     ],
+     "traps": [
+      "⚠ FAUX : « stimulent la sécrétion d'insuline »",
+      "⚠ FAUX : « prise de poids importante » (ils font plutôt maigrir) ; FAUX : hypoglycémies sévères (seuls)"
+     ],
+     "vu": "Vu : Jn20Q14, Jn20Q15"
+    },
+    {
+     "h": "Insulinothérapie dans le DT2 — initiation",
+     "facts": [
+      "Indiquée après ÉCHEC du traitement oral",
+      "Débute par UNE injection d'analogue LENT à dose faible (0,1–0,2 UI/Kg/j) en association à metformine ± insulinosécréteur",
+      "Titration : adapter sur la glycémie à jeun, augmentation tous les 3 jours"
+     ],
+     "traps": [
+      "⚠ FAUX : « d'emblée 4 injections/j » / « par pompe d'emblée »",
+      "⚠ FAUX : « dose d'initiation 2 UI/Kg/j »",
+      "⚠ FAUX : « prescrite dès la découverte du DT2 car vitale »"
+     ],
+     "vu": "Vu : M24Q13, Nv24Q13, Jn19Q14, M18Q4"
+    },
+    {
+     "h": "Objectifs glycémiques",
+     "facts": [
+      "DT1 : glycémie préprandiale 0,80–1,20 g/l, HbA1c ≈ 7 %",
+      "DT2 : HbA1c < 7 % ; sujet > 75 ans : HbA1c < 8 % (objectif assoupli)"
+     ],
+     "traps": [
+      "⚠ FAUX : initier l'insuline du DT1 à 3–4 UI/Kg/j (dose basale ≈ 0,3–0,4 UI/Kg/j)",
+      "⚠ FAUX : « HbA1c < 6 % » comme cible standard"
+     ],
+     "vu": "Vu : N25Q3, Jn23Q11, M18Q1, Jn19Q15"
+    }
+   ]
+  },
+  {
+   "r": 7,
+   "title": "CORTICOTHÉRAPIE",
+   "meta": "— • ~3.07 Q/examen (43 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Surveillance clinico-biologique sous corticothérapie",
+     "facts": [
+      "Rechercher : HYPERglycémie, HYPERcholestérolémie, HYPERtriglycéridémie, HTA",
+      "Surveiller aussi le risque infectieux et la kaliémie (risque d'HYPOkaliémie)"
+     ],
+     "traps": [
+      "⚠ FAUX : « HYPERkaliémie » (le corticoïde donne plutôt une HYPOkaliémie)",
+      "⚠ FAUX : « hypotension » / « hypoglycémie »"
+     ],
+     "vu": "Vu : M24Q38, Nv24Q38, M20Q43, M23Q49, M22Q38"
+    },
+    {
+     "h": "Choix de la molécule pour une corticothérapie ORALE au long cours",
+     "facts": [
+      "PREDNISONE (ou prednisolone) = molécule de référence au long cours",
+      "Prise de la TOTALITÉ de la dose le MATIN (respect du cycle physiologique)"
+     ],
+     "traps": [
+      "⚠ FAUX : hydrocortisone / dexaméthasone / bétaméthasone pour le long cours (réservées à d'autres indications)",
+      "⚠ FAUX : « fractionnement en 3 prises » / « prise le soir »"
+     ],
+     "vu": "Vu : M23Q47, M22Q36, M22Q37"
+    },
+    {
+     "h": "MYOPATHIE cortisonique",
+     "facts": [
+      "Atteinte musculaire PROXIMALE, SYMÉTRIQUE, indolore ; CPK normales ou peu élevées",
+      "EMG : tracé myogène sans activité ; récupération lente ; prévention = travail musculaire"
+     ],
+     "traps": [
+      "⚠ FAUX : « déficit DISTAL »",
+      "⚠ FAUX : « atteinte douloureuse » / « atteinte asymétrique »",
+      "⚠ FAUX : « CPK très augmentées »"
+     ],
+     "vu": "Vu : M24Q39, Nv24Q39, M20Q44, Jn19Q45"
+    },
+    {
+     "h": "Mécanisme & effet immunitaire des corticoïdes",
+     "facts": [
+      "Inducteurs de l'APOPTOSE des lymphocytes, diminuent la prolifération des LT, effet anti-inflammatoire et immunosuppresseur"
+     ],
+     "traps": [
+      "⚠ FAUX : « stimulent la prolifération des LB » / « augmentent les immunoglobulines »",
+      "⚠ FAUX : « effet inflammatoire » / « effet allergisant »"
+     ],
+     "vu": "Vu : Jn24Q48, D24Q48, M18Q34"
+    },
+    {
+     "h": "Effets indésirables au long cours",
+     "facts": [
+      "Atrophie surrénalienne, diabète cortico-induit, HTA, OSTÉOPOROSE, hypogammaglobulinémie, infections",
+      "Sevrage de l'hydrocortisone pour prévenir l'insuffisance surrénalienne au sevrage"
+     ],
+     "traps": [
+      "⚠ FAUX : « HYPERcalcémie » (risque plutôt d'ostéoporose/hypocalcémie)",
+      "⚠ FAUX : « hyperthyroïdie »"
+     ],
+     "vu": "Vu : M23Q50, M18Q35, Jn20Q44"
+    },
+    {
+     "h": "Prévention de l'ostéoporose cortisonique",
+     "facts": [
+      "Apport phospho-calcique + vitamine D suffisants, lutte contre la sédentarité, éviction du tabac",
+      "Ostéodensitométrie ; traitement anti-ostéoporotique selon T-score ≤ −2,5 ou FRAX"
+     ],
+     "traps": [
+      "⚠ FAUX : « apport en protéines sans importance »"
+     ],
+     "vu": "Vu : N25Q9/10, M18Q28"
+    }
+   ]
+  },
+  {
+   "r": 8,
+   "title": "ÉPILEPSIE",
+   "meta": "— • ~2.71 Q/examen (38 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Choix de l'antiépileptique selon le SYNDROME",
+     "facts": [
+      "Absence (enfant) → VALPROATE de sodium (éthosuximide aussi)",
+      "Épilepsie myoclonique juvénile → VALPROATE de sodium",
+      "Épilepsie FOCALE symptomatique → CARBAMAZÉPINE (ou lévétiracétam)"
+     ],
+     "traps": [
+      "⚠ FAUX : Carbamazépine dans l'absence / la myoclonie (peut les aggraver)",
+      "⚠ FAUX : Gabapentine / Phénobarbital en 1re intention de ces syndromes"
+     ],
+     "vu": "Vu : N25Q14, M20Q47, M24Q17, Nv24Q17, Jn24Q24, D24Q24"
+    },
+    {
+     "h": "Antiépileptiques pendant la GROSSESSE",
+     "facts": [
+      "LAMOTRIGINE et LÉVÉTIRACÉTAM = les mieux tolérés / privilégiés",
+      "VALPROATE = à proscrire (tératogène : anomalies du tube neural, troubles neurodéveloppementaux)"
+     ],
+     "traps": [
+      "⚠ FAUX : Valproate (surtout à forte dose) chez la femme enceinte",
+      "⚠ Carbamazépine/Phénytoïne : à éviter si alternative possible"
+     ],
+     "vu": "Vu : M24Q18, Nv24Q18, M23Q39, M22Q31"
+    },
+    {
+     "h": "Bilan PRÉ-thérapeutique du VALPROATE",
+     "facts": [
+      "Bilan HÉPATIQUE (hépatotoxicité) + numération plaquettaire ; calcémie",
+      "Surveillance du poids et des transaminases"
+     ],
+     "traps": [
+      "⚠ FAUX : « glycémie / ECBU / kaliémie » comme bilan clé du valproate (c'est le bilan HÉPATIQUE qui prime)"
+     ],
+     "vu": "Vu 3× : N25Q16, Jn20Q28, Jn19Q19"
+    },
+    {
+     "h": "Antiépileptiques CLASSIQUES vs nouveaux",
+     "facts": [
+      "Classiques : Carbamazépine, Valproate, Phénobarbital, Phénytoïne",
+      "Nouveaux : Lévétiracétam, Lamotrigine, Gabapentine, Topiramate"
+     ],
+     "traps": [
+      "⚠ FAUX : classer le Lévétiracétam parmi les « classiques »"
+     ],
+     "vu": "Vu : Jn24Q25, D24Q25"
+    }
+   ]
+  },
+  {
+   "r": 9,
+   "title": "HTA — HYPERTENSION ARTÉRIELLE",
+   "meta": "— • ~2.36 Q/examen (33 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Bithérapie de 1re intention (ISH 2020 / ESC)",
+     "facts": [
+      "Association de base : IEC (ou ARA II) + INHIBITEUR CALCIQUE (ou + diurétique thiazidique)",
+      "HTA grade ≥ 2 ou haut risque CV : bithérapie d'emblée"
+     ],
+     "traps": [
+      "⚠ FAUX : associer IEC + ARA II (double blocage du SRA déconseillé)",
+      "⚠ FAUX : diurétique de l'anse comme antihypertenseur de fond (sauf IR/IC)"
+     ],
+     "vu": "Vu : Jn23Q5, M22Q14, M18Q20"
+    },
+    {
+     "h": "Effets indésirables des IEC",
+     "facts": [
+      "Toux sèche, hyperkaliémie, élévation de la créatininémie (surveiller fonction rénale + kaliémie)",
+      "Devant une dégradation rénale + hypokaliémie sous IEC → évoquer une cause RÉNOVASCULAIRE (sténose des artères rénales)"
+     ],
+     "traps": [
+      "⚠ FAUX : « hypokaliémie » comme effet propre de l'IEC (il donne une HYPERkaliémie)",
+      "⚠ FAUX : « allongement du PR »"
+     ],
+     "vu": "Vu : Jn23Q4, M20Q33"
+    },
+    {
+     "h": "Indications des BÊTABLOQUANTS dans l'HTA",
+     "facts": [
+      "Fibrillation atriale, angor d'effort, post-infarctus, dissection aortique"
+     ],
+     "traps": [
+      "⚠ Prudence/CI relative : asthme non contrôlé, BPCO ; ne pas associer BB + vérapamil/diltiazem"
+     ],
+     "vu": "Vu : Jn23Q6"
+    },
+    {
+     "h": "HTA RÉSISTANTE",
+     "facts": [
+      "Ajout de SPIRONOLACTONE à la dose de 25 mg en 4e ligne (après trithérapie incluant un diurétique)"
+     ],
+     "traps": [
+      "⚠ FAUX : spironolactone « 50 / 75 / 100 mg » d'emblée (la dose de référence ici est 25 mg)"
+     ],
+     "vu": "Vu : M23Q9"
+    },
+    {
+     "h": "Mesures hygiéno-diététiques & objectifs",
+     "facts": [
+      "Sel < 6 g/j, réduction pondérale, activité physique ; cible PAS souvent 130– 139 mmHg (130 si bien toléré)",
+      "Diabétique : cible PA 130/80, HbA1c < 7 %, LDL < 1 g/l ; statine si risque élevé"
+     ],
+     "traps": [
+      "⚠ FAUX : « sel < 4 g/j » comme recommandation standard"
+     ],
+     "vu": "Vu : M21Q33, Jn20Q50"
+    }
+   ]
+  },
+  {
+   "r": 10,
+   "title": "ANTIBACILLAIRES — TUBERCULOSE",
+   "meta": "— • ~2.36 Q/examen (33 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Régimes thérapeutiques (RHZE)",
+     "facts": [
+      "Tuberculose pulmonaire commune ET pleurale : 2RHZE / 4RH (6 mois)",
+      "Tuberculose OSTÉO-ARTICULAIRE et NEUROMÉNINGÉE : 2RHZE / 7RH (9 mois)"
+     ],
+     "traps": [
+      "⚠ FAUX : « 4RHZE/2RH » / « 2RHZ/4RHE » pour la TB commune (l'ordre R-H-Z-E et la durée 2/4 comptent)",
+      "⚠ Piège pleurale : c'est 2RHZE/4RH (6 mois), pas 9 mois"
+     ],
+     "vu": "Vu 4×+ : M24Q47, Jn24Q42, Nv24Q47, D24Q42, N25Q42, Jn23Q30"
+    },
+    {
+     "h": "Posologies des antibacillaires (mg/Kg/j)",
+     "facts": [
+      "Rifampicine 10 mg/Kg/j • Isoniazide 5 mg/Kg/j • Pyrazinamide 25–30 • Éthambutol 15–20",
+      "ERIPK4 (forme combinée) chez un adulte ≈ 55–70 Kg : 4 comprimés/j en 1 prise"
+     ],
+     "traps": [
+      "⚠ FAUX : Rifampicine 5 mg/Kg/j (c'est 10) ou Isoniazide 10 mg/Kg/j (c'est 5)"
+     ],
+     "vu": "Vu 4×+ : M24Q49, Jn24Q44, Nv24Q49, D24Q44, N25Q41/43, Jn23Q31"
+    },
+    {
+     "h": "Modalités de prise",
+     "facts": [
+      "À JEUN, 30 min AVANT le repas, en PRISE UNIQUE quotidienne, dose adaptée au poids",
+      "ASSOCIATION de plusieurs antibacillaires (≥ 4 en phase initiale)"
+     ],
+     "traps": [
+      "⚠ FAUX : « après le repas » / « 2–3 fois par jour »"
+     ],
+     "vu": "Vu 4×+ : M24Q50, Jn24Q45, Nv24Q50, D24Q45, M22Q28"
+    },
+    {
+     "h": "Justification de l'ASSOCIATION (biologie du BK)",
+     "facts": [
+      "Existence de mutants naturellement résistants → association pour prévenir la résistance",
+      "Multiplication LENTE → prise unique quotidienne suffisante ; populations intra/extracellulaires"
+     ],
+     "traps": [
+      "⚠ FAUX : « germe anaérobie » / « purement extracellulaire » / « multiplication rapide »"
+     ],
+     "vu": "Vu : N25Q40, M20Q17"
+    },
+    {
+     "h": "RIFAMPICINE — particularités",
+     "facts": [
+      "INDUCTEUR enzymatique → diminue l'effet des corticoïdes, des œstroprogestatifs et des AVK",
+      "CI : accident immuno-allergique majeur antérieur, obstruction des voies biliaires, porphyrie"
+     ],
+     "traps": [
+      "⚠ FAUX : « augmente l'effet anticoagulant des AVK » (l'induction le DIMINUE)",
+      "⚠ FAUX : « contre-indiquée pendant la grossesse » (elle est utilisable)"
+     ],
+     "vu": "Vu : M18Q9, Jn22Q46"
+    }
+   ]
+  },
+  {
+   "r": 11,
+   "title": "DERMATOLOGIE — DERMOCORTICOÏDES & ANTISEPTIQUES",
+   "meta": "— • ~2.21 Q/examen (31 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Choix du dermocorticoïde selon la localisation/lésion",
+     "facts": [
+      "Visage / nourrisson (eczéma des joues) → corticoïde FAIBLE : Désonide (Locapred®/Locatop®)",
+      "Kératodermie palmo-plantaire psoriasique / lésions épaisses → corticoïde TRÈS FORT : Clobétasol (Dermoval®), Bétaméthasone dipropionate (Diprolène®)"
+     ],
+     "traps": [
+      "⚠ FAUX : clobétasol/Diprolène sur le VISAGE ou chez le NOURRISSON (atrophie cutanée)",
+      "⚠ Règle : puissance adaptée au site (faible sur peau fine, fort sur peau épaisse)"
+     ],
+     "vu": "Vu : M18Q7, M18Q8, Jn19Q35"
+    },
+    {
+     "h": "ANTISEPTIQUES — Bétadine® (povidone iodée)",
+     "facts": [
+      "Povidone iodée ; CI chez la femme ENCEINTE et le NOUVEAU-NÉ (risque thyroïdien)",
+      "Soins de l'ombilic du nouveau-né : éosine, chlorhexidine (PAS d'iode)"
+     ],
+     "traps": [
+      "⚠ FAUX : « utilisable chez la femme allaitante / le nouveau-né »",
+      "⚠ FAUX : « bactériostatique » (la povidone iodée est bactéricide)"
+     ],
+     "vu": "Vu : Jn19Q34, Jn20Q11, Jn19Q36"
+    },
+    {
+     "h": "Intertrigo inter-orteils macéré (mycose)",
+     "facts": [
+      "Antifongique en poudre (asséchant) : nitrate d'isoconazole (Mycoderme® poudre)"
+     ],
+     "traps": [
+      "⚠ FAUX : dermocorticoïde seul / acide fusidique en 1re intention sur un intertrigo mycosique macéré"
+     ],
+     "vu": "Vu : Jn19Q35"
+    }
+   ]
+  },
+  {
+   "r": 12,
+   "title": "ASTHME",
+   "meta": "— • ~2.21 Q/examen (31 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Traitement de fond selon la fréquence des symptômes (GINA)",
+     "facts": [
+      "Symptômes rares (≤ 2×/mois) → CSI-formotérol À LA DEMANDE (palier 1)",
+      "Symptômes ≥ 1×/semaine sans être quotidiens → CSI faible dose en fond (± à la demande)",
+      "Symptômes quasi quotidiens / nocturnes → ASSOCIATION CSI + BDLA (LABA) en fond"
+     ],
+     "traps": [
+      "⚠ FAUX : BDLA (LABA) SEUL en traitement de fond (jamais sans corticoïde inhalé)",
+      "⚠ FAUX : corticothérapie ORALE au long cours comme fond de l'asthme courant"
+     ],
+     "vu": "Vu 4×+ : M24Q44/45, Jn24Q39/40, Nv24Q44/45, D24Q39/40, N25Q44/45"
+    },
+    {
+     "h": "Traitement de la CRISE / exacerbation",
+     "facts": [
+      "Crise SÉVÈRE : β2-mimétique de COURTE durée en NÉBULISATION + corticoïde SYSTÉMIQUE (IV/oral) + oxygénothérapie",
+      "Crise modérée : β2-CDA nébulisé + corticothérapie orale"
+     ],
+     "traps": [
+      "⚠ FAUX : BDLA (LABA) nébulisé dans la crise",
+      "⚠ FAUX : corticoïde INHALÉ comme traitement de la crise sévère (il faut le systémique)"
+     ],
+     "vu": "Vu 4×+ : M24Q46, Jn24Q41, Nv24Q46, D24Q41, N25Q46, Jn22Q45"
+    },
+    {
+     "h": "Principe d'association CSI + LABA",
+     "facts": [
+      "Les β2-mimétiques de longue durée doivent TOUJOURS être associés à un corticoïde inhalé",
+      "CSI faible dose indiqués dès l'asthme persistant léger ; éducation + éviction des facteurs + sevrage tabagique"
+     ],
+     "traps": [
+      "⚠ FAUX : « LABA seul en 1re intention »",
+      "⚠ FAUX : « corticothérapie orale en traitement de fond en 1re intention »"
+     ],
+     "vu": "Vu : M22Q26, M20Q15, Jn23Q33"
+    }
+   ]
+  },
+  {
+   "r": 13,
+   "title": "AINS",
+   "meta": "— • ~2.07 Q/examen (29 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "AINS chez le sujet à HAUT risque (âgé, ATCD CV/AVC, IR, antiagrégant)",
+     "facts": [
+      "Sujet avec ATCD d'AVC/AVCI sous antiagrégant, artériopathie → AINS CONTRE- INDIQUÉS (chercher une alternative)",
+      "Crise de goutte chez patient à comorbidités/IR avec colchicine impossible → AINS souvent CI ; alternative = corticoïde"
+     ],
+     "traps": [
+      "⚠ FAUX : prescrire un coxib/diclofénac « quand même » en arrêtant l'antiagrégant",
+      "⚠ Réponse fréquente du concours : « E — aucune réponse / alternative aux AINS contre-indiqués »"
+     ],
+     "vu": "Vu : N25Q7/8, Jn24Q8, D24Q8, Jn23Q22"
+    },
+    {
+     "h": "Règles de prescription dans un rhumatisme inflammatoire (spondyloarthrite)",
+     "facts": [
+      "AINS lors des POUSSÉES, à la dose minimale efficace, durée la plus courte, réévaluation régulière",
+      "Voie IM courte (≈ 3 jours) puis relais ORAL ; ne pas poursuivre en rémission"
+     ],
+     "traps": [
+      "⚠ FAUX : « AINS à vie / en continu même en rémission pour prévenir l'ankylose »",
+      "⚠ FAUX : « IM pendant toute la poussée / 7 jours »"
+     ],
+     "vu": "Vu : M24Q5, Nv24Q5, M22Q6, Jn23Q21"
+    },
+    {
+     "h": "Facteurs de risque digestif & précautions",
+     "facts": [
+      "FdR : âge > 65 ans, ATCD d'ulcère, infection H. pylori, tabac, co-prescription corticoïdes/anticoagulants/aspirine",
+      "Précautions : IPP associé, dose minimale, durée courte, évaluer fonction rénale et TA, éducation anti-automédication"
+     ],
+     "traps": [
+      "⚠ FAUX : « l'âge JEUNE » comme facteur de risque digestif",
+      "⚠ FAUX : « mêmes précautions que chez le sujet jeune » pour le sujet âgé"
+     ],
+     "vu": "Vu : M24Q6, Nv24Q6, M23Q36, Jn22Q4, Jn19Q40"
+    }
+   ]
+  },
+  {
+   "r": 14,
+   "title": "ANTIBIOTHÉRAPIE — PRINCIPES & ÉCHECS",
+   "meta": "— • ~2.00 Q/examen (28 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Indications d'une ASSOCIATION d'antibiotiques",
+     "facts": [
+      "Tuberculose, sepsis à Pseudomonas aeruginosa, fièvre chez le neutropénique → association obligatoire"
+     ],
+     "traps": [
+      "⚠ FAUX : association systématique pour une cystite ou une pneumonie simple du sujet jeune"
+     ],
+     "vu": "Vu : M24Q31, Nv24Q31"
+    },
+    {
+     "h": "Voie INTRAVEINEUSE d'emblée",
+     "facts": [
+      "Méningite à pneumocoque, sepsis à BGN, endocardite → voie IV",
+      "Démarrer avant la confirmation microbiologique dans le sepsis ; ATB bactéricide"
+     ],
+     "traps": [
+      "⚠ FAUX : voie IV pour une angine streptococcique ou une cystite simple (voie orale)"
+     ],
+     "vu": "Vu : Jn24Q47, D24Q47, M21Q41"
+    },
+    {
+     "h": "Classification de l'ÉCHEC de l'antibiothérapie",
+     "facts": [
+      "VRAI échec lié à : la BACTÉRIE (résistance acquise, erreur d'identification), le TRAITEMENT (posologie/durée insuffisante), le FOYER (collection, corps étranger, lithiase, métastases septiques, abcès), le MALADE (immunodépression/terrain)",
+      "FAUX échec : fièvre d'autre origine (thrombophlébite, veinite, fièvre médicamenteuse) avec régression du syndrome inflammatoire"
+     ],
+     "traps": [
+      "⚠ Une infection à Candida ou une fièvre médicamenteuse N'EST PAS un échec lié au foyer",
+      "⚠ Foyer profond (abcès/empyème) → drainage CHIRURGICAL, pas seulement changer d'ATB"
+     ],
+     "vu": "Vu : N25Q31/32, M23Q45, M21Q43/44, M20Q30, M18Q31"
+    },
+    {
+     "h": "Surveillance & antibiothérapie courte",
+     "facts": [
+      "Réévaluation systématique à 48–72 h (efficacité ET tolérance) ; ARRÊT FRANC, sans dégression",
+      "Antibiothérapie courte : favorise l'observance, préserve l'écologie, peu coûteuse (ex : cystite simple)"
+     ],
+     "traps": [
+      "⚠ FAUX : « arrêt par dégression progressive des posologies »",
+      "⚠ FAUX : antibiothérapie courte pour une arthrite septique (infection profonde = durée longue)"
+     ],
+     "vu": "Vu : Jn23Q43, M23Q46, N25Q31"
+    }
+   ]
+  },
+  {
+   "r": 15,
+   "title": "UGD & HELICOBACTER PYLORI",
+   "meta": "— • ~1.86 Q/examen (26 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Éradication de H. pylori — protocole de 1re intention (sans antibiogramme)",
+     "facts": [
+      "1re intention : QUADRITHÉRAPIE bismuthée (Pylera®) OU quadrithérapie concomitante",
+      "ALLERGIE à la pénicilline → QUADRITHÉRAPIE BISMUTHÉE (sans amoxicilline)"
+     ],
+     "traps": [
+      "⚠ FAUX : trithérapie standard amoxicilline-clarithromycine en 1re intention (résistance clarithromycine élevée)"
+     ],
+     "vu": "Vu : N25Q21, Jn24Q50, M23Q34, M21Q20, M20Q37"
+    },
+    {
+     "h": "Résistances des antibiotiques anti-H. pylori",
+     "facts": [
+      "Cause principale d'échec : RÉSISTANCE à la CLARITHROMYCINE (et non-observance)",
+      "AMOXICILLINE : résistance EXCEPTIONNELLE/rare"
+     ],
+     "traps": [
+      "⚠ FAUX : « résistance fréquente à l'amoxicilline »",
+      "⚠ FAUX : désigner le métronidazole comme l'ATB sans résistance (c'est l'amoxicilline)"
+     ],
+     "vu": "Vu : Jn22Q3, M21Q21, M20Q35"
+    },
+    {
+     "h": "IPP & cytochrome 2C19",
+     "facts": [
+      "ÉSOMÉPRAZOLE et RABÉPRAZOLE : efficacité peu dépendante du polymorphisme du CYP2C19 → à privilégier",
+      "IPP poursuivis 4 semaines après l'éradication dans l'ulcère gastrique ; contrôle d'éradication systématique"
+     ],
+     "traps": [
+      "⚠ FAUX : « IPP pris APRÈS le repas » (les IPP se prennent AVANT le repas)"
+     ],
+     "vu": "Vu : Jn24Q49, D24Q49, M20Q36, M24Q37"
+    },
+    {
+     "h": "Composition de la quadrithérapie bismuthée",
+     "facts": [
+      "Sous-citrate de bismuth + métronidazole + tétracycline (chlorhydrate) + IPP"
+     ],
+     "traps": [
+      "⚠ FAUX : y inclure l'amoxicilline ou la clarithromycine"
+     ],
+     "vu": "Vu : Jn20Q2"
+    }
+   ]
+  },
+  {
+   "r": 16,
+   "title": "OMA — OTITE MOYENNE AIGUË",
+   "meta": "— • ~1.79 Q/examen (25 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Antibiotique de 1re intention",
+     "facts": [
+      "AMOXICILLINE en 1re intention (enfant : 80–90 mg/Kg/j)",
+      "Alternatives : amoxicilline-acide clavulanique, céfuroxime axétil (selon contexte)"
+     ],
+     "traps": [
+      "⚠ FAUX : moxifloxacine / cotrimoxazole / ciprofloxacine en 1re intention de l'OMA"
+     ],
+     "vu": "Vu 5×+ : M20Q19, Jn20Q36, Jn19Q24, M23Q13, M22Q46, Jn23Q35, Jn22Q50"
+    },
+    {
+     "h": "Arsenal thérapeutique global de l'OMA",
+     "facts": [
+      "Antalgiques/antipyrétiques, désinfection rhinopharyngée (sérum physiologique), corticothérapie orale courte, paracentèse, mastoïdectomie (compliquée)"
+     ],
+     "traps": [
+      "⚠ Tous ces moyens peuvent faire partie de la PEC selon la gravité (réponse « A,B,C,D,E » fréquente)"
+     ],
+     "vu": "Vu 6× : M24Q27, Jn24Q33, Nv24Q27, D24Q33, Jn23Q37, M21Q38"
+    },
+    {
+     "h": "Indications de la PARACENTÈSE",
+     "facts": [
+      "Otite COMPLIQUÉE, otite hyperalgique, otite traînante, échec thérapeutique, nourrisson < 3 mois, déficit immunitaire"
+     ],
+     "traps": [
+      "⚠ FAUX : paracentèse devant une otite CONGESTIVE (stade congestif = pas de paracentèse)"
+     ],
+     "vu": "Vu : M23Q15, M22Q48, M20Q21, Jn19Q25"
+    },
+    {
+     "h": "Échec à 72 h (tympan bombant persistant)",
+     "facts": [
+      "Chercher une MAUVAISE OBSERVANCE, puis indiquer une PARACENTÈSE (documentation + drainage)"
+     ],
+     "traps": [
+      "⚠ FAUX : mastoïdectomie ou TDM du rocher d'emblée à 72 h sans complication"
+     ],
+     "vu": "Vu : Jn20Q38"
+    }
+   ]
+  },
+  {
+   "r": 17,
+   "title": "DOULEUR THORACIQUE AIGUË",
+   "meta": "— • ~1.21 Q/examen (17 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Indications de la THROMBOLYSE IV",
+     "facts": [
+      "SCA avec sus-décalage PERSISTANT du segment ST (SCA ST+), jusqu'à H12, si angioplastie non disponible à temps",
+      "Embolie pulmonaire GRAVE avec état de choc / hypotension persistante"
+     ],
+     "traps": [
+      "⚠ FAUX : thrombolyse dans le SCA ST− (même à haut risque) → c'est l'angioplastie",
+      "⚠ FAUX : thrombolyse dans la dissection aortique ou la péricardite (CI absolue)"
+     ],
+     "vu": "Vu : M24Q32, Nv24Q32, N25Q27, Jn24Q16"
+    },
+    {
+     "h": "DISSECTION AORTIQUE — prise en charge",
+     "facts": [
+      "Type A → traitement MÉDICO-CHIRURGICAL (urgence chirurgicale) ; Type B → médical (BB IV, inhibiteur calcique IV)",
+      "Objectifs : PAS < 120 mmHg et FC < 60 bpm ; angioscanner thoracique = examen de référence"
+     ],
+     "traps": [
+      "⚠ FAUX : « traitement de la dissection type A est médical »",
+      "⚠ FAUX : « anticoagulation par énoxaparine/HNF systématique à l'admission » (CI dans la dissection)"
+     ],
+     "vu": "Vu : M24Q33, Nv24Q33, Jn24Q17, D24Q17, Jn22Q7/27, M23Q8"
+    },
+    {
+     "h": "Ténectéplase (Métalyse®) — dose selon le poids",
+     "facts": [
+      "Dose adaptée au poids : 60–69 Kg → 35 mg ; 70–79 Kg → 40 mg ; 80–89 Kg → 45 mg",
+      "Patient 85 Kg → 45 mg ; 65 Kg → 35 mg"
+     ],
+     "traps": [
+      "⚠ Piège récurrent du concours : associer le bon palier de poids à la bonne dose en mg"
+     ],
+     "vu": "Vu : Jn24Q18, D24Q18, N25Q29"
+    },
+    {
+     "h": "RIVAROXABAN dans l'embolie pulmonaire",
+     "facts": [
+      "Inhibiteur du facteur Xa ; schéma 15 mg × 2/j pendant 21 jours, puis 20 mg/j",
+      "CI si DFG < 15 ml/min"
+     ],
+     "traps": [
+      "⚠ FAUX : « inhibe le facteur II » (c'est le Xa)",
+      "⚠ FAUX : « 15 mg × 2/j pendant 7 jours » (c'est 21 jours)"
+     ],
+     "vu": "Vu : N25Q28"
+    }
+   ]
+  },
+  {
+   "r": 18,
+   "title": "ANGINE",
+   "meta": "— • ~1.14 Q/examen (16 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Antibiotique de 1re intention (angine streptococcique)",
+     "facts": [
+      "AMOXICILLINE = traitement court de référence (6 jours)",
+      "Enfant 10 Kg : amoxicilline 50 mg/Kg/j (ex : 500 mg en 2 prises)"
+     ],
+     "traps": [
+      "⚠ FAUX : pénicilline V / amox-clav / céfuroxime / quinolone en 1re intention (c'est l'amoxicilline)"
+     ],
+     "vu": "Vu 5×+ : M24Q25, Jn24Q31, Nv24Q25, D24Q31, M21Q36, M22Q45, M18Q45"
+    },
+    {
+     "h": "Allergie aux bêtalactamines",
+     "facts": [
+      "MACROLIDE en cas d'allergie aux bêtalactamines"
+     ],
+     "traps": [
+      "⚠ FAUX : C3G ou amox-clav chez l'allergique aux bêtalactamines (allergie croisée possible)"
+     ],
+     "vu": "Vu : M23Q12, Jn22Q47"
+    },
+    {
+     "h": "Pourquoi traiter l'angine streptococcique ?",
+     "facts": [
+      "Objectif principal = prévention du RHUMATISME ARTICULAIRE AIGU (RAA) et des complications post-streptococciques"
+     ],
+     "traps": [
+      "⚠ FAUX : « parce que l'origine bactérienne est la plus fréquente » (la majorité des angines sont virales)"
+     ],
+     "vu": "Vu : M18Q36"
+    }
+   ]
+  },
+  {
+   "r": 19,
+   "title": "SCA — SYNDROME CORONARIEN AIGU",
+   "meta": "— • ~1.07 Q/examen (15 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Thrombolyse dans le SCA ST+",
+     "facts": [
+      "Indiquée dans le SCA ST+ jusqu'à H12, d'autant plus efficace qu'elle est précoce",
+      "Associée à une ANTICOAGULATION + double antiagrégation ; dose de charge CLOPIDOGREL = 300 mg PER OS"
+     ],
+     "traps": [
+      "⚠ FAUX : « pas d'anticoagulant associé à la thrombolyse »",
+      "⚠ FAUX : clopidogrel « 300 mg en IV » (la dose de charge est orale)"
+     ],
+     "vu": "Vu : M23Q5, Jn23Q2, D24Q16, M22Q11"
+    },
+    {
+     "h": "Antiagrégants & anticoagulants — classes",
+     "facts": [
+      "Antiagrégants plaquettaires : ASPIRINE + CLOPIDOGREL (et autres inhibiteurs P2Y12)",
+      "AOD (anticoagulant oral direct) : APIXABAN, rivaroxaban (l'énoxaparine est une HBPM, le Sintrom® un AVK)"
+     ],
+     "traps": [
+      "⚠ FAUX : classer héparine / bêtabloquant / digitalique parmi les antiagrégants",
+      "⚠ FAUX : Sintrom® / énoxaparine / aspirine comme « AOD »"
+     ],
+     "vu": "Vu : M23Q6, Jn23Q3"
+    },
+    {
+     "h": "Objectif lipidique après un SCA",
+     "facts": [
+      "Cible LDL-cholestérol < 0,55 g/l (et réduction ≥ 50 %) → statine de forte intensité"
+     ],
+     "traps": [
+      "⚠ FAUX : cibles « < 0,7 g/l » ou « < 1 g/l » après SCA (la cible post-SCA est < 0,55 g/l)"
+     ],
+     "vu": "Vu : Jn22Q9, Jn22Q29"
+    },
+    {
+     "h": "Ténectéplase — dose selon poids (rappel)",
+     "facts": [
+      "85 Kg → 45 mg ; 65 Kg → 35 mg (cf. fiche Douleur thoracique aiguë)"
+     ],
+     "traps": [
+      "⚠ Même piège dose/poids que dans la dissection/IDM"
+     ],
+     "vu": "Vu : M24Q34, Nv24Q34, N25Q29"
+    }
+   ]
+  },
+  {
+   "r": 20,
+   "title": "RGO — REFLUX GASTRO-ŒSOPHAGIEN",
+   "meta": "— • ~1.07 Q/examen (15 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Pyrosis isolé sans signe d'alarme",
+     "facts": [
+      "Sujet JEUNE (< 50 ans) sans signe d'alarme → IPP / antiH2 d'épreuve SANS endoscopie préalable",
+      "Sujet > 50 ans OU signes d'alarme → ENDOSCOPIE (FOGD) en 1re intention"
+     ],
+     "traps": [
+      "⚠ FAUX : endoscopie systématique chez le jeune avec pyrosis isolé sans alarme",
+      "⚠ Attention : si âge ≥ 50 ans → la FOGD devient la bonne réponse"
+     ],
+     "vu": "Vu : Jn19Q47, Jn20Q4"
+    },
+    {
+     "h": "Œsophagite peptique SÉVÈRE",
+     "facts": [
+      "IPP indispensables (cicatrisation muqueuse) + mesures hygiéno-diététiques et posturales",
+      "Traitement d'entretien par IPP si poussées fréquentes/rapprochées"
+     ],
+     "traps": [
+      "⚠ FAUX : antiH2 « efficaces dans l'œsophagite sévère » (insuffisants → IPP)",
+      "⚠ FAUX : alginates/antiacides pour cicatriser la muqueuse (ils ne font que soulager)"
+     ],
+     "vu": "Vu : M23Q33, M22Q15, M24Q36"
+    },
+    {
+     "h": "Endobrachyœsophage (Barrett)",
+     "facts": [
+      "IPP forte dose + SURVEILLANCE endoscopique ; risque d'ADÉNOCARCINOME œsophagien"
+     ],
+     "traps": [
+      "⚠ FAUX : « traitement chirurgical systématique » de l'EBO"
+     ],
+     "vu": "Vu : M21Q23"
+    },
+    {
+     "h": "Alginates & antiH2",
+     "facts": [
+      "Alginates : neutralisation locale des H+, pris APRÈS le repas, soulagent les symptômes intermittents",
+      "AntiH2 : utiles dans les formes à poussées rapprochées, associables aux alginates"
+     ],
+     "traps": [
+      "⚠ FAUX : alginates « permettent la cicatrisation des lésions » (rôle purement symptomatique)"
+     ],
+     "vu": "Vu : M21Q22, M22Q17"
+    }
+   ]
+  },
+  {
+   "r": 21,
+   "title": "SINUSITE & RHINITE",
+   "meta": "— • ~1.00 Q/examen (14 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Sinusite maxillaire aiguë — 1re intention",
+     "facts": [
+      "AMOXICILLINE-ACIDE CLAVULANIQUE en 1re intention"
+     ],
+     "traps": [
+      "⚠ FAUX : moxifloxacine / C1G / sulfamide / macrolide en 1re intention de la sinusite maxillaire"
+     ],
+     "vu": "Vu 5×+ : M24Q24, Jn24Q30, Nv24Q24, D24Q30, M21Q35, M23Q14, M20Q20"
+    },
+    {
+     "h": "Échec ou sinusite frontale → 2e intention",
+     "facts": [
+      "Quinolone de dernière génération (lévofloxacine, moxifloxacine) en cas d'échec de l'amox-clav ou de sinusite frontale"
+     ],
+     "traps": [
+      "⚠ FAUX : céphalosporine de 1re génération / cycline / aminoside en 2e intention"
+     ],
+     "vu": "Vu : Jn22Q48, M18Q43"
+    },
+    {
+     "h": "RHINITE allergique — paliers",
+     "facts": [
+      "Intermittente minime → ANTIHISTAMINIQUE en 1re intention",
+      "Persistante modérée à sévère → corticothérapie NASALE ± générale, immunothérapie spécifique"
+     ],
+     "traps": [
+      "⚠ FAUX : cromones seuls en 1re intention dans les formes modérées/sévères"
+     ],
+     "vu": "Vu : Jn19Q23, M18Q44"
+    }
+   ]
+  },
+  {
+   "r": 22,
+   "title": "IRC & TROUBLES MÉTABOLIQUES",
+   "meta": "— • ~0.71 Q/examen (10 Q)",
+   "src": "",
+   "blocks": [
+    {
+     "h": "Anémie de l'IRC",
+     "facts": [
+      "Agents stimulant l'érythropoïèse (ASE) dès Hb < 10 g/dl + correction du déficit en fer",
+      "Cible Hb modérée (≈ 10–11,5 g/dl), éviter > 13 g/dl"
+     ],
+     "traps": [
+      "⚠ FAUX : « démarrer les ASE quand Hb > 11,5 » / « viser Hb > 13 g/dl »",
+      "⚠ FAUX : « encourager les transfusions » (risque d'allo-immunisation pré- greffe)"
+     ],
+     "vu": "Vu : Jn19Q5"
+    },
+    {
+     "h": "Métabolisme phosphocalcique & dyslipidémie",
+     "facts": [
+      "Contrôle du phosphore (< 50 mg/l), chélateurs du phosphore, 1α-OH-vitamine D3, PTH cible 3–6× la normale",
+      "Dyslipidémie : statine ± ézétimibe, cible LDL-C < 0,70 g/l (70 mg/dl)"
+     ],
+     "traps": [
+      "⚠ FAUX : « éviction des statines » dans l'IRC",
+      "⚠ FAUX : restriction calcique stricte comme mesure principale"
+     ],
+     "vu": "Vu : Jn19Q6, M18Q49"
+    },
+    {
+     "h": "Méthodes d'épuration extra-rénale",
+     "facts": [
+      "Hémodialyse : circulation extracorporelle, membrane (surface d'échange artificielle), abord vasculaire permanent (FAV)",
+      "Dialyse péritonéale : diffusion-osmose, accès péritonéal permanent, ascite artificielle, continue ou intermittente"
+     ],
+     "traps": [
+      "⚠ FAUX : l'EER « corrige les fonctions endocrines » du rein (elle remplace surtout l'épuration)",
+      "⚠ FAUX : hémodialyse « tous les jours » (séances périodiques, ~3×/semaine)"
+     ],
+     "vu": "Vu : Jn19Q7, Jn19Q8, M18Q48"
+    },
+    {
+     "h": "Urgence : HYPERKALIÉMIE",
+     "facts": [
+      "Gluconate de calcium (protection myocardique), sérum bicarbonaté, sérum glucosé + insuline, résines échangeuses de K+"
+     ],
+     "traps": [
+      "⚠ FAUX : « diurétiques thiazidiques » pour traiter l'hyperkaliémie aiguë"
+     ],
+     "vu": "Vu : M18Q47"
+    }
+   ]
+  }
+ ]
+}
