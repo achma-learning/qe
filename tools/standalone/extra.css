@@ -38,14 +38,16 @@
   .sa-lesson { padding: 12px; font-size: 14.5px; }
   .sa-btn { font-size: 13.5px; min-height: 44px; }
 }
-/* simple mode: four tools, only the controls worth their space */
+/* two tools: 📚 Condensé QE, 📖 High-yield — only the controls worth their space */
 #qe-pomo, #qe-cmdk, #qe-help, #qe-settings, #cd-focus, #cd-cours, #cd-hy { display: none !important; }
-.sa-how { margin: 0 0 18px; padding: 10px 14px; background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); font-size: 14px; color: var(--text-dim); }
-.sa-how summary { cursor: pointer; color: var(--text); font-weight: 600; min-height: 28px; display: flex; align-items: center; }
-.sa-how ol { margin: 8px 0 2px; padding-left: 20px; display: grid; gap: 6px; }
-.sa-how b { color: var(--text); margin-right: 4px; }
-.sa-btn { flex-direction: column; gap: 2px; text-align: center; }
-.sa-btn .sa-bt { font-weight: 600; }
+.sa-btn { flex-direction: column; gap: 3px; text-align: center; min-height: 64px; position: relative; overflow: hidden; }
+.sa-btn .sa-bt { font-weight: 700; font-size: 15px; }
 .sa-btn small { font-size: 11.5px; }
-.sa-back { margin: 0 0 8px; } .sa-back a { color: var(--text-dim); text-decoration: none; }
+.sa-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--border); }
+.sa-bar i { display: block; height: 100%; background: var(--accent); }
+.sa-back { margin: 0 0 8px; color: var(--text-faint); } .sa-back a { color: var(--text-dim); text-decoration: none; }
+.sa-search { width: 100%; box-sizing: border-box; font-size: 16px; padding: 11px 14px; margin: 0 0 12px; border-radius: var(--radius); border: 1px solid var(--border); background: var(--panel); color: var(--text); }
+.sa-search:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.sa-none { color: var(--text-dim); }
+.sa-toc button[hidden], .sa-lesson[hidden], .hy-blk[hidden] { display: none !important; }
 .topbar .crumb a { white-space: nowrap; }

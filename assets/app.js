@@ -5614,8 +5614,17 @@
           </div>
         </div>`;
       wire();
+      // Keep the current chip visible inside its own scrolling list only, never by
+      // scrolling the page: on phones and tablets the grid sits under the question,
+      // and scrollIntoView() there made every tap on a proposition jump the page
+      // down past the propositions to the grid.
       const cur = root.querySelector('.q-chip.current');
-      if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: 'nearest' });
+      for (let box = cur && cur.parentElement; box && box !== root; box = box.parentElement) {
+        if (box.scrollHeight <= box.clientHeight + 1 || !/(auto|scroll)/.test(getComputedStyle(box).overflowY)) continue;
+        const a = cur.getBoundingClientRect(), b = box.getBoundingClientRect();
+        if (a.top < b.top || a.bottom > b.bottom) box.scrollTop += a.top - b.top - (b.height - a.height) / 2;
+        break;
+      }
     }
     function focusBtnHtmlCd() {
       const on = document.documentElement.classList.contains('focus-mode');

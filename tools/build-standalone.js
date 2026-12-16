@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 /* Builds one self-contained offline page for a semester: Condensé + high-yield
    (official questions by HY rank, quiz fiche, readable fiches, quiz + corrigé).
-   It is what the achma-learning/s9-qe-condensed repository serves as index.html.
+   It is what the achma-learning/s9-qe-condensed repository serves as index.html:
+   two tools per module, 📚 Condensé QE (fiche HY shown after each correction)
+   and 📖 High-yield (the fiche, searchable).
 
      node tools/build-standalone.js s9 ../s9-qe-condensed/index.html [--date YYYY-MM-DD]
 
@@ -66,7 +68,7 @@ for (const m of MODS) {
 }
 for (const m of MODS) {
   const hy = hasHy[m.slug] && load(`data/${m.slug}.hy.js`).QE_HY;
-  if (hy) blobs.push(['hy-' + m.slug, hy]);
+  if (hy) blobs.push(['hy-' + m.slug, { ...hy, quiz: [] }]); // the page has no quiz
 }
 
 // app.js patches: [what, from, to]. Each must occur exactly once.
@@ -81,6 +83,13 @@ const PATCHES = [
   ['hash on save', "LS.set(LSC, idx); history.replaceState(null, '', '#' + (idx + 1));", 'LS.set(LSC, idx); void 0;'],
   ['hash on show', "      history.replaceState(null, '', '#' + (idx + 1));", '      void 0;'],
   ['service worker', "if ('serviceWorker' in navigator) {", 'if (false) {'],
+  // window.SA_FREQ: the HY trainer as a plain Condensé — frequency order and
+  // tiers, Condensé progress, but with the high-yield fiche after each correction.
+  ['freq: no tabs', '      const common = {\n        top, noFilter: quiz,',
+    "      const common = window.SA_FREQ ? { top: '', sideTitle: mod.name + ' · Condensé' } : {\n        top, noFilter: quiz,"],
+  ['freq: keep order', 'const items = C.items.slice().sort(', 'const items = window.SA_FREQ ? C.items.slice() : C.items.slice().sort('],
+  ['freq: condensed ns', "runner = runCondensed(D, root, { ...common, ns: 'hy', group: li, head: (it) => rankHead(li(it)),",
+    "runner = runCondensed(D, root, { ...common, ...(window.SA_FREQ ? { ns: 'condensed' } : { ns: 'hy', group: li, head: (it) => rankHead(li(it)) }),"],
 ];
 let app = read('assets/app.js');
 for (const [what, from, to] of PATCHES) {
