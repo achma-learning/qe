@@ -1,7 +1,8 @@
 Gyneco-obstétricale
 
-total number of question = 900, between Normal 2026 to Décembre 2017
+total number of question = 950, between Rattrapage 2026 to Décembre 2017
 
+Rattrapage 2026 = 50/50 Questions
 Normal 2026 = 50/50 Questions
 Février 2025 = 50/50 Questions
 Septembre 2025 = 50/50 Questions
@@ -20,6 +21,610 @@ Décembre 2017 = 50/50 Questions
 Septembre 2020 = 50/50 Questions
 Rattrapage Juin 2017 = 50/50 Questions
 Décembre 2016 = 50/50 Questions
+
+---
+
+// Rattrapage 2026 (Correction officielle) : https://drive.google.com/file/d/1H2ksd024VzhnGWTUVa80j9lY5hvqVH7u/view
+
+# Rattrapage 2026 Q1 - endometriose
+
+1. Le syndrome douloureux au cours de l’endométriose externe est classiquement :
+
+A] Une dysménorrhée primaire
+B] Des lombalgies
+C] Une dyspareunie profonde
+D] Des douleurs pelviennes chroniques
+E] Des douleurs à la défécation
+
+Correction officielle - Rattrapage 2026 Q1 = C,D,E
+
+# Rattrapage 2026 Q2 - fibromes uterin
+
+2. Le traitement d’un fibrome utérin de 10 cm nécessite
+
+A] Une abstention thérapeutique avec surveillance
+B] Une hystérectomie quel que soit le cas
+C] Une myomectomie
+D] Une résection hystéroscopique
+E] Un traitement exclusivement médical à base de progestatifs
+
+Correction officielle - Rattrapage 2026 Q2 = C
+
+# Rattrapage 2026 Q3 - fibromes uterin
+
+3. Le traitement médical d’un fibrome utérin comporte en général :
+
+A] L’administration d’œstrogènes.
+B] L’administration d’androgènes.
+C] Une radiothérapie.
+D] L’administration des progestatifs.
+E] Les analogues LH-RH.
+
+Correction officielle - Rattrapage 2026 Q3 = D,E
+
+# Rattrapage 2026 Q4 - cancers de l'endometre
+
+4. Une patiente ménopausée depuis 5 ans présente des métrorragies, de quoi il peut s’agir :
+
+A] Cancer de l’endomètre.
+B] Fibrome sous séreux.
+C] Prise médicamenteuse d’œstrogènes.
+D] Hyperplasie de l’endomètre.
+E] Cancer de l’endocol.
+
+Correction officielle - Rattrapage 2026 Q4 = A,C,D,E
+
+# Rattrapage 2026 Q5 - Contraception
+
+5. L’indice de Pearl permet d’évaluer : (1 seule réponse)
+
+A] La fréquence des effets indésirables d’une contraception
+B] Le nombre de grossesses accidentelles pour 100 années-femmes d’utilisation
+C] Le taux d’observance d’une pilule contraceptive
+D] Le risque de grossesse extra-utérine
+E] La durée maximale d’utilisation d’un dispositif intra-utérin
+
+Correction officielle - Rattrapage 2026 Q5 = B
+
+# Rattrapage 2026 Q6 - Contraception
+
+6. Concernant le mécanisme d’action des contraceptifs oestroprogestatifs combinés, quelle proposition est exacte ? (1 seule réponse)
+
+A] Ils stimulent la décharge ovulatoire de LH
+B] Ils augmentent la perméabilité de la glaire cervicale
+C] Ils bloquent l’ovulation par rétrocontrôle sur l’axe hypothalamo-hypophysaire
+D] Ils n’exercent aucun effet sur l’endomètre
+E] Ils provoquent une destruction irréversible des follicules ovariens
+
+Correction officielle - Rattrapage 2026 Q6 = C
+
+# Rattrapage 2026 Q7 - Contraception
+
+7. Parmi les situations suivantes, laquelle représente une contre-indication majeure à une contraception oestroprogestative combinée ? (1 seule réponse)
+
+A] Dysménorrhée isolée
+B] Acné modérée
+C] Tabagisme important chez une femme âgée de plus de 35 ans
+D] Nulliparité
+E] Antécédent de césarienne
+
+Correction officielle - Rattrapage 2026 Q7 = C
+
+# Rattrapage 2026 Q8 - Contraception
+
+8. Quelle proposition caractérise les contraceptifs microprogestatifs ?
+
+A] Ils doivent être interrompus pendant sept jours chaque mois
+B] Ils doivent être pris en continu et à heure régulière
+C] Ils sont contre-indiqués pendant le post-partum
+D] Ils contiennent systématiquement de l’éthinylestradiol
+E] Leur efficacité repose exclusivement sur l’inhibition constante de l’ovulation
+
+Correction officielle - Rattrapage 2026 Q8 = B
+
+# Rattrapage 2026 Q9 - maladie inflammatoire du pelvis
+
+9. Concernant la maladie inflammatoire pelvienne :
+
+A] Elle peut atteindre les trompes et les organes pelviens
+B] Elle concerne fréquemment les femmes jeunes
+C] Elle peut succéder à une infection génitale basse sexuellement transmissible
+D] Un changement récent de partenaire constitue un facteur de risque
+E] Le port ancien d’un dispositif intra-utérin constitue systématiquement un facteur de risque majeur
+
+Correction officielle - Rattrapage 2026 Q9 = A,B,C,D
+
+# Rattrapage 2026 Q10 - maladie inflammatoire du pelvis
+
+10. Les signes pouvant orienter vers une maladie inflammatoire pelvienne sont :
+
+A] Douleurs pelviennes
+B] Leucorrhées pathologiques
+C] Métrorragies
+D] Douleur à la mobilisation utérine
+E] Douleur annexielle provoquée
+
+Correction officielle - Rattrapage 2026 Q10 = A,B,C,D,E
+
+# Rattrapage 2026 Q11 - maladie inflammatoire du pelvis
+
+11. Devant une suspicion de maladie inflammatoire pelvienne :
+
+A] Un dosage de l’HCG est indiqué afin d’éliminer une grossesse extra-utérine
+B] Une NFS et une CRP peuvent être réalisées
+C] Des prélèvements cervico-vaginaux avec PCR pour Chlamydia et gonocoque sont utiles
+D] Une échographie pelvienne normale élimine formellement le diagnostic
+E] Un bilan d’infections sexuellement transmissibles doit être envisagé
+
+Correction officielle - Rattrapage 2026 Q11 = A,B,C,E
+
+# Rattrapage 2026 Q12 - prolapsus genitale
+
+12. Concernant le prolapsus génital
+
+A] Il correspond à la descente d’un ou plusieurs organes pelviens
+B] Il est favorisé par les efforts de poussée chroniques
+C] La ménopause est un facteur favorisant
+D] Il est toujours associé à une incontinence urinaire
+E] La toux chronique constitue un facteur de risque
+
+Correction officielle - Rattrapage 2026 Q12 = A,B,C,E
+
+# Rattrapage 2026 Q13 - prolapsus genitale
+
+13. Les signes fonctionnels du prolapsus génital peuvent être :
+
+A] Sensation de boule vaginale
+B] Pesanteur pelvienne
+C] Dysurie
+D] Rectorragies
+E] Troubles de la défécation
+
+Correction officielle - Rattrapage 2026 Q13 = A,B,C,E
+
+# Rattrapage 2026 Q14 - prolapsus genitale
+
+14. À propos du traitement du prolapsus :
+
+A] Le pessaire peut être proposé chez certaines patientes
+B] La chirurgie est indiquée en cas de prolapsus symptomatique important
+C] La rééducation périnéale peut être utile dans les formes débutantes
+D] Le traitement dépend de l’âge et des symptômes
+E] Le prolapsus impose toujours une hystérectomie
+
+Correction officielle - Rattrapage 2026 Q14 = A,B,C,D
+
+# Rattrapage 2026 Q15 - les tumeurs de l'ovaire
+
+15. Parmi les caractéristiques suivantes, lesquelles sont en faveur d'un kyste de l'ovaire bénin ?
+
+A] Contenu liquidien pur et anéchogène
+B] Parois fines et régulières
+C] Absence de cloisons
+D] CA-125 effondré
+E] Absence de vascularisation au Doppler
+
+Correction officielle - Rattrapage 2026 Q15 = A,B,C,E
+
+# Rattrapage 2026 Q16 - les tumeurs de l'ovaire
+
+16. Concernant le cancer de l'ovaire, quelles affirmations sont exactes ?
+
+A] Il est souvent diagnostiqué à un stade avancé.
+B] Le type histologique le plus fréquent est le carcinome séreux de haut grade.
+C] Le CA-125 est un marqueur spécifique du cancer ovarien.
+D] La chirurgie de cytoréduction est un pilier du traitement.
+E] La chimiothérapie est indiquée dans les stades avancées.
+
+Correction officielle - Rattrapage 2026 Q16 = A,B,D,E
+
+# Rattrapage 2026 Q17 - tbk genitale chez la femme
+
+17. Concernant la tuberculose génitale féminine :
+
+A] L’atteinte tubaire est fréquente.
+B] Elle constitue une cause importante d’infertilité tubaire.
+C] Elle est toujours symptomatique.
+D] Elle est souvent secondaire à une localisation extra génitale.
+E] Peut entrainer une synéchie utérine.
+
+Correction officielle - Rattrapage 2026 Q17 = A,B,D,E
+
+# Rattrapage 2026 Q18 - tbk genitale chez la femme
+
+18. Dans la tuberculose génitale féminine, quelles affirmations sont exactes ?
+
+A] La contamination est souvent secondaire à partir d'un foyer primaire extra-génital.
+B] L'atteinte tubaire bilatérale est la lésion la plus fréquente.
+C] Elle peut donner un tableau de douleurs pelviennes chroniques.
+D] Elle représente une cause fréquente d'infertilité tubaire.
+E] L'hystérosalpingographie peut montrer une obstruction tubaire.
+
+Correction officielle - Rattrapage 2026 Q18 = A,B,C,D,E
+
+# Rattrapage 2026 Q19 - Rythme cardiaque fœtal et hypoxie fœtale
+
+19. Concernant l’analyse du rythme cardiaque fœtal :
+
+A] Une variabilité normale est rassurante.
+B] Une bradycardie prolongée est un signe de gravité.
+C] Une tachycardie persistante peut être pathologique.
+D] Les décélérations tardives répétées sont préoccupantes.
+E] Un rythme sinusoïdal est toujours physiologique.
+
+Correction officielle - Rattrapage 2026 Q19 = A,B,C,D
+
+# Rattrapage 2026 Q20 - HTA gravidique
+
+20. Les signes cliniques de gravité de la pré-éclampsie sont :
+
+A] Une TA > ou = à 140/90 mm Hg
+B] Des œdèmes des membres inférieurs
+C] Des céphalées
+D] Une douleur abdominale
+E] Une diurèse inférieure à 500 ml/24 heures
+
+Correction officielle - Rattrapage 2026 Q20 = C,D,E
+
+# Rattrapage 2026 Q21 - HTA gravidique
+
+21. Les signes paracliniques de pré-éclampsie sont :
+
+A] Une protéinurie > 3 gr/24 heures
+B] Un hématocrite = 35%
+C] Un taux de plaquettes = 160000 éléments /ml
+D] Une cytolyse hépatique
+E] Une uricémie > 65 mg/l
+
+Correction officielle - Rattrapage 2026 Q21 = A,D,E
+
+# Rattrapage 2026 Q22 - HTA gravidique
+
+22. Les médicaments antihypertenseurs utilisés au cours de la pré-éclampsie sont :
+
+A] L’alpha-methyl-dopa
+B] Les bétabloquants
+C] Les inhibiteurs calciques
+D] Les inhibiteurs de l’enzyme de conversion
+E] Les diurétiques
+
+Correction officielle - Rattrapage 2026 Q22 = A,B,C
+
+# Rattrapage 2026 Q23 - grossesse extra uterine
+
+23. Devant une suspicion de grossesse extra-utérine, que faut-il faire :
+
+A] Faire une cœlioscopie en urgence.
+B] Reconvoquer la patiente une semaine plus tard.
+C] Faire une échographie pelvienne.
+D] Demander le taux de bêta-HCG plasmatique.
+E] Opérer la patiente en urgence.
+
+Correction officielle - Rattrapage 2026 Q23 = C,D
+
+# Rattrapage 2026 Q24 - grossesse extra uterine
+
+24. La grossesse extra-utérine est plus fréquente en cas de :
+
+A] Antécédents de salpingite.
+B] Antécédents d’infertilité.
+C] Age maternel élevé.
+D] Contraception oestro-progestatif minidosée.
+E] Contraception par dispositif intra-autérin (stérilet).
+
+Correction officielle - Rattrapage 2026 Q24 = A,B,C,E
+
+# Rattrapage 2026 Q25 - diabete et grossesse
+
+25. À partir du deuxième trimestre, la grossesse devient progressivement diabétogène principalement en raison : (1 seule réponse)
+
+A] D’une augmentation de la sensibilité à l’insuline
+B] D’une insulinorésistance liée notamment aux hormones placentaires
+C] D’une diminution de la production hépatique de glucose
+D] Du passage transplacentaire massif de l’insuline maternelle
+E] D’une diminution de la sécrétion de cortisol
+
+Correction officielle - Rattrapage 2026 Q25 = B
+
+# Rattrapage 2026 Q26 - diabete et grossesse
+
+26. Concernant les échanges transplacentaires, quelle proposition est exacte ?
+
+A] Le glucose et l’insuline maternelle traversent librement le placenta
+B] Ni le glucose ni l’insuline maternelle ne traversent le placenta
+C] L’insuline traverse le placenta mais pas le glucose
+D] Le glucose traverse le placenta, contrairement à l’insuline maternelle
+E] Seul le glucagon traverse le placenta
+
+Correction officielle - Rattrapage 2026 Q26 = D
+
+# Rattrapage 2026 Q27 - diabete et grossesse
+
+27. Chez une patiente présentant des facteurs de risque de diabète gestationnel et une glycémie initiale normale, l’examen habituellement proposé entre 24 et 28 semaines d’aménorrhée est :
+
+A] Une bandelette urinaire isolée
+B] Une hémoglobine glyquée seule
+C] Une hyperglycémie provoquée par voie orale avec 75 g de glucose
+D] Un test au glucagon
+E] Une glycémie capillaire postprandiale unique
+
+Correction officielle - Rattrapage 2026 Q27 = C
+
+# Rattrapage 2026 Q28 - les elements mecanique d'accouchement
+
+28. Lors de l’accouchement en présentation céphalique :
+
+A] L’engagement précède la descente
+B] La rotation interne est un temps de l’accouchement
+C] Le dégagement suit la descente
+D] La flexion favorise la progression fœtale
+E] L’engagement correspond au passage du plus grand diamètre au détroit inférieure
+
+Correction officielle - Rattrapage 2026 Q28 = A,B,C,D
+
+# Rattrapage 2026 Q29 - le travail normale
+
+29. Les contractions utérines efficaces du travail :
+
+A] Sont involontaires
+B] Entraînent des modifications cervicales
+C] Deviennent régulières au cours du travail
+D] Sont responsables de la progression de la présentation
+E] Disparaissent après rupture des membranes
+
+Correction officielle - Rattrapage 2026 Q29 = A,B,C,D
+
+# Rattrapage 2026 Q30 - le travail normale
+
+30. Au cours du travail, une anomalie de progression doit faire évoquer :
+
+A] Une dystocie dynamique
+B] Une disproportion fœto-pelvienne
+C] Une présentation mal fléchie
+D] Une hypoglycémie maternelle isolée
+E] Une dystocie mécanique
+
+Correction officielle - Rattrapage 2026 Q30 = A,B,C,E
+
+# Rattrapage 2026 Q31 - le travail normale
+
+31. Le score de Bishop tient compte :
+
+A] De la dilatation cervicale
+B] De l’effacement cervical
+C] De la consistance du col
+D] De la position du col
+E] Du score d’Apgar
+
+Correction officielle - Rattrapage 2026 Q31 = A,B,C,D
+
+# Rattrapage 2026 Q32 - la menace prematuré d'accouchement
+
+32. La menace d’accouchement prématuré est définie par :
+
+A] Des contractions utérines régulières
+B] Des modifications cervicales
+C] Une grossesse avant 37 SA
+D] Une présentation engagée obligatoire
+E] Une mort fœtale in utéro
+
+Correction officielle - Rattrapage 2026 Q32 = A,B,C
+
+# Rattrapage 2026 Q33 - la menace prematuré d'accouchement
+
+33. Dans la prise en charge d’une Menace d’accouchement prématuré ( MAP) :
+
+A] La corticothérapie anténatale peut être indiquée
+B] Le repos peut être proposé selon le contexte
+C] Une infection doit être recherchée
+D] Les tocolytiques peuvent être utilisés dans certaines situations
+E] Une césarienne immédiate est systématique
+
+Correction officielle - Rattrapage 2026 Q33 = A,B,C,D
+
+# Rattrapage 2026 Q34 - placenta praevia
+
+34. Concernant le placenta prævia :
+
+A] Il peut provoquer des métrorragies indolores
+B] L’hémorragie est souvent du sang rouge
+C] Le toucher vaginal est contre-indiqué avant localisation placentaire
+D] L’échographie permet le diagnostic
+E] Il expose à un risque hémorragique maternel
+
+Correction officielle - Rattrapage 2026 Q34 = A,B,C,D,E
+
+# Rattrapage 2026 Q35 - rupture prematuré des membranes
+
+35. Concernant la rupture prématurée des membranes :
+
+A] Elle correspond à une rupture avant le début du travail
+B] Elle augmente le risque infectieux materno-fœtal
+C] Elle favorise la prématurité
+D] Elle peut entraîner une procidence du cordon
+E] Elle impose toujours l’extraction immédiate du fœtus
+
+Correction officielle - Rattrapage 2026 Q35 = A,B,C,D
+
+# Rattrapage 2026 Q36 - la menace prematuré d'accouchement
+
+36. Parmi les situations suivantes, laquelle contre-indique une tocolyse ?
+
+A] Grossesse gémellaire
+B] Col à 15 mm
+C] Rupture prématurée des membranes avec chorioamniotite
+D] Antécédent de prématurité
+E] Présentation du siège
+
+Correction officielle - Rattrapage 2026 Q36 = C
+
+# Rattrapage 2026 Q37 - allo immunisation foeto maternelle
+
+37. Concernant l'allo-immunisation Rh(D), quelles propositions sont exactes ?
+
+A] Elle survient dès la première grossesse incompatible.
+B] La prévention repose sur l'injection d'immunoglobulines anti-D.
+C] Les IGG anti-D traversent le placenta et peuvent lyser les hématies fœtales.
+D] Elle peut être provoquée par une amniocentèse.
+E] Le test de Coombs indirect recherche les anticorps maternels libres.
+
+Correction officielle - Rattrapage 2026 Q37 = B,C,D,E
+
+# Rattrapage 2026 Q38 - allo immunisation foeto maternelle
+
+38. À propos du Doppler de l'artère cérébrale moyenne (ACM) dans l'AFM :
+
+A] Un pic systolique > 1,5 MoM signe une anémie sévère.
+B] Il remplace l'amniocentèse dans la surveillance.
+C] Il est réalisé en compression abdominale.
+D] Il reflète indirectement le taux d'anémie fœtale.
+E] Il est fiable après 35 SA.
+
+Correction officielle - Rattrapage 2026 Q38 = A,B,D
+
+# Rattrapage 2026 Q39 - anomalie du liquide amniotique
+
+39. Les causes maternelles d'hydramnios comprennent :
+
+A] Diabète gestationnel
+B] Iso-immunisation Rh
+C] Agénésie rénale bilatérale fœtale
+D] Atrésie de l’œsophage
+E] Syndrome transfuseur-transfusé
+
+Correction officielle - Rattrapage 2026 Q39 = A,B,D,E
+
+# Rattrapage 2026 Q40 - Rythme cardiaque fœtal et hypoxie fœtale
+
+40. Concernant le rythme sinusoïdal au RCF, quelles affirmations sont exactes ?
+
+A] Il témoigne d'une anémie fœtale sévère
+B] Il est physiologique pendant le sommeil fœtal
+C] Il est caractérisé par des oscillations régulières de 2 à 5 cycles/min
+D] Il impose une extraction fœtale en urgence à terme
+E] Il peut être induit par le travail normal
+
+Correction officielle - Rattrapage 2026 Q40 = A,C,D
+
+# Rattrapage 2026 Q41 - presentation du sommet
+
+41. Concernant les variétés antérieures du sommet :
+
+A] Elles sont les plus favorables à l'accouchement eutocique
+B] La rotation se fait vers la symphyse pubienne
+C] Elles nécessitent systématiquement une épisiotomie
+D] Le dégagement se fait en occipito-pubien
+E] Elles représentent la majorité des présentations du sommet
+
+Correction officielle - Rattrapage 2026 Q41 = A,B,D,E
+
+# Rattrapage 2026 Q42 - Rythme cardiaque fœtal et hypoxie fœtale
+
+42. Dans un rythme cardiaque fœtal (RCF) normal
+
+A] Le rythme de base normal se situe entre 90 et 110 bpm.
+B] Une variabilité normale est comprise entre 5 et 25 bpm.
+C] Les accélérations sont absentes.
+D] Les décélérations précoces sont concomitantes aux contractions utérines.
+E] Le RCF doit être interprété en fonction des contractions utérines.
+
+Correction officielle - Rattrapage 2026 Q42 = B,D,E
+
+# Rattrapage 2026 Q43 - ryhtme de suivi de la grossesse
+
+43. L’échographie avant 10 semaines d’aménorrhées
+
+A] Est systématique
+B] Permet de faire une biométrie de l’embryon
+C] Vérifie l’absence d’une pathologie utérine ou ovarienne associée
+D] Ne peut pas confirmer la localisation de la grossesse
+E] Est obligatoire si métrorragies
+
+Correction officielle - Rattrapage 2026 Q43 = B,C,E
+
+# Rattrapage 2026 Q44 - ryhtme de suivi de la grossesse
+
+44. Les objectifs de l’échographie de 11-13 SA sont :
+
+A] Le suivie de la croissance fœtale
+B] La mesure de la clarté nucale pour dépister des anomalies chromosomiques
+C] Faire une biométrie pour préciser la datation de la grossesse
+D] Faire une étude morphologique détaillé du cœur
+E] Faire le diagnostic de la chorionicité et amnionicité pour les grossesses multiples
+
+Correction officielle - Rattrapage 2026 Q44 = B,C,E
+
+# Rattrapage 2026 Q45 - ryhtme de suivi de la grossesse
+
+45. Au cours de la surveillance prénatal de la grossesse
+
+A] Une consultation prénatale devrait se faire une fois tous les trimestres
+B] L’échographie du 2ème trimestre devrait se faire entre 26 et 28 semaines d’aménorrhée
+C] Un examen au speculum est obligatoire au cours de la première consultation
+D] Un groupage sanguin Rhésus et recherche des agglutinines irrégulières devrais se faire au début de la grossesse
+E] Si un cerclage est nécessaire il devrait se faire vers 13 semaines d’aménorrhée
+
+Correction officielle - Rattrapage 2026 Q45 = C,D,E
+
+# Rattrapage 2026 Q46 - Contraception
+
+46. Concernant la contraception du post partum
+
+A] Elle devrait être proposée à la sortie de la maternité
+B] Les oestro-progestatifs sont prescrits à la femme allaitante
+C] La pose du stérilet peut se faire entre 1 mois et 3 mois post accouchement
+D] Les micro-progestatifs devraient être prises de façon continu
+E] Il faut attendre le retour des couches pour commencer la contraception
+
+Correction officielle - Rattrapage 2026 Q46 = A,C,D
+
+# Rattrapage 2026 Q47 - grossesse multiples
+
+47. Au cours de la grossesse gémellaire :
+
+A] L’échographie du premier trimestre est obligatoire
+B] La chorionicité doit être étudiée au troisième trimestre
+C] Le syndrome de transfuseur- transfusé est suspecté si discordance du liquide amniotique entre les deux jumeaux
+D] Les modalités et le lieu de l’accouchement doivent être déterminés précocement
+E] Il n’y a pas de risque supplémentaire d’accouchement prématuré
+
+Correction officielle - Rattrapage 2026 Q47 = A,C,D
+
+# Rattrapage 2026 Q48 - grossesse multiples
+
+48. Concernant la grossesse gémellaire monochoriale monoamniotique on peut avoir :
+
+A] Une présentation irrégulière du premier jumeau
+B] Une mort in utero des jumeaux
+C] Un retard de croissance in utero
+D] La survenu d’une prééclampsie
+E] Une césarienne systématique
+
+Correction officielle - Rattrapage 2026 Q48 = A,B,C,D
+
+# Rattrapage 2026 Q49 - Cardiopathie et grossesse
+
+49. La grossesse chez une patiente porteuse d’une cardiopathie peut se compliquer
+
+A] D’un œdème aigu du poumon
+B] D’un retard de croissance in utero
+C] D’un accouchement prématuré provoqué ou spontané
+D] D’une insuffisance cardiaque
+E] D’une infection urinaire à répétition
+
+Correction officielle - Rattrapage 2026 Q49 = A,B,C,D,E
+
+# Rattrapage 2026 Q50 - grossesse prolongé et depassement de terme
+
+50. Le dépassement de terme :
+
+A] Est défini par une grossesse au delà de 42 Semaines d’aménorrhée
+B] Peut-être favorisé par une hypothyroïdie maternelle
+C] Le diagnostic nécessite une datation précise de grossesse
+D] Peut entrainer un hydramnios
+E] Peut entrainer une mort fœtale in utero
+
+Correction officielle - Rattrapage 2026 Q50 = A,B,C,E
 
 ---
 

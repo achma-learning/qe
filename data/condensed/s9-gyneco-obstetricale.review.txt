@@ -87,3 +87,17 @@ case: Janvier 2022#38, Janvier 2022#39, Janvier 2022#40
 case: Juin 2023#1, Juin 2023#2, Juin 2023#3, Juin 2023#4, Juin 2023#5 | Septembre 2020#38, Septembre 2020#39, Septembre 2020#40, Septembre 2020#41
 case: Septembre 2020#42, Septembre 2020#43
 case: Février 2020#11, Février 2020#12, Février 2020#13
+
+# ---- Rattrapage 2026 (added 2026-12-16, edited by hand in the .json: new key → group of the listed key) ----
+# Rattrapage 2026#1  → Février 2025#48 (endométriose, syndrome douloureux; options primaire/profonde vs secondaire/superficielle stay distinct)
+# Rattrapage 2026#2  → Février 2025#49 (fibrome 10 cm)
+# Rattrapage 2026#17 → Normal 2026#48 (tuberculose génitale)
+# Rattrapage 2026#20 → Juillet 2024#21 (signes cliniques de gravité pré-éclampsie)
+# Rattrapage 2026#22 → Février 2025#27 (antihypertenseurs pré-éclampsie)
+# Rattrapage 2026#23 → Normal 2026#14 (suspicion de GEU)
+# Rattrapage 2026#44 → Normal 2026#40 (échographie 11-13 SA)
+# Rattrapage 2026#47 → Normal 2026#38 (grossesse gémellaire)
+# Rattrapage 2026#49 → Normal 2026#37 (cardiopathie et grossesse)
+# Rattrapage 2026#50 → Normal 2026#33 (dépassement de terme)
+# new group: Rattrapage 2026#31, Normal 2026#5 (score de Bishop)
+# kept apart: #4 ≠ Septembre 2020#16 (other vignette, no key); #21 ≠ Février 2025#26 (paracliniques vs paracliniques de gravité, other thresholds); #18 ≠ #17 (two questions of the same paper)
