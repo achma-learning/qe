@@ -1,5 +1,5 @@
 # qe — MCQ Question Bank — AI Context File
-_Last synced: 2026-12-12 @ 0513d49_
+_Last synced: 2026-12-16 @ 8fe99fb_
 
 ## 1. What This Is (Plain English)
 - **In one sentence:** a website (and Android app) that drills you on ~16,300 real past medical-school exam multiple-choice questions (S5–S10, 330 papers), fully offline, driven from the keyboard.
@@ -113,6 +113,7 @@ _Last synced: 2026-12-12 @ 0513d49_
   1. **Android 1.6 release** — waiting on the owner: `android/dist/qe-bank-debug.apk` on `main` (1.6 / code 7, same key) carries everything through the S10 2026 sessions (all 22 Condensé sets bundled). The owner runs the "Release Android APK" workflow with tag `android-v1.6.0` (this session can't dispatch workflows or create releases). Not yet tried on a phone.
   2. **Condensé review of the S10 2026 keys** — the 300 new questions are standalone Condensé items until their decision files (`data/condensed/<slug>.json`) are reviewed; several 2026 Rattrapage questions repeat the Normal ones (Synthèse ~15, Uro ~6).
 - **Next up** (roadmap in `docs/UX-AUDIT.md`):
+  00. **HY trainer review:** spot-check the ≈ text-matched fiche links (some are wrong, e.g. a bladder case on the testicle block; exact 📋 Vu links cover 1,911 / 6,389) and terse quiz cards; fixes go in `qe-analysis/<slug>/hy.json` (never re-run `extract.py` over a hand-edited file), then `build-hy.js` + `build-hy-pdf.js` + `build-hy.js`.
   0. **Drive, next steps:** S9 Gynéco Rattrapage 2026 (PDF in the same "Poly QCM s10 (2026-2014)/2026" folder), the S6/S8 past-exam folders, and official grids for the 1,512 "probable" answers; 📄 links on curriculum.html.
   1. **R4 — export / import progress** as one JSON of all `qe:*` keys (backup, move devices, survive an app reinstall).
   2. **R1 — bookmark / mark-difficult + review queue** (wire the dormant `.flagged` chip).
