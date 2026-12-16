@@ -42,6 +42,27 @@
   };
   var other = function (vv) { var o = vv === 'cd' ? 'fiche' : 'cd'; return '<a href="#' + o + '-' + esc(m) + '">' + FEAT[o].ico + ' ' + FEAT[o].t + ' ›</a>'; };
 
+  // ---- Drive: course files of a cours, module folders ----
+  var LX = function (slug) { var I = window.QE_LESSONS && window.QE_LESSONS[slug]; return I && I.links ? I : null; };
+  var ext = function (u, t, cls) { return '<a href="' + esc(u) + '" target="_blank" rel="noopener"' + (cls ? ' class="' + cls + '"' : '') + '>' + t + '</a>'; };
+  var folders = function (slug) {
+    var I = LX(slug); if (!I || !(I.links.f || []).length) return '';
+    return '<div class="sa-drive">📁 Drive : ' + I.links.f.map(function (f) { return ext(f[1], (f[2] ? '🎧 ' : '') + esc(f[0])); }).join(' · ') + '</div>';
+  };
+  var coursLine = function (slug, list) {
+    var I = LX(slug); if (!I || !list || !list.length) return '';
+    var out = list.map(function (ci) {
+      var fs = (I.links.l[ci] || []).slice().sort(function (a, b) { return /\.pdf$/i.test(b[0]) - /\.pdf$/i.test(a[0]); });
+      if (!fs.length) return '';
+      var who = fs[0][2] ? ' <small>' + esc(fs[0][2]) + '</small>' : '';
+      return ext(fs[0][1], esc(I.lessons[ci]), 'sa-c') + who + fs.slice(1).map(function (f, k) { return ' ' + ext(f[1], '<small>' + (/\.pdf$/i.test(f[0]) ? 'pdf' : (f[0].split('.').pop() || 'fichier')) + ' ' + (k + 2) + '</small>', 'sa-cx'); }).join('');
+    }).filter(Boolean);
+    return out.length ? '<div class="sa-cours">📄 Cours : ' + out.join(' · ') + '</div>' : '';
+  };
+  var LINKS = '<div class="sa-links">' +
+    ext('https://linktr.ee/fmpmpromo22.23', '🔗 Drives FMPM — promo 22-23', 'sa-link') +
+    ext('https://round-coast-348.notion.site/recensesement-s9-3d128133010d802783b6da14847f4ccb?source=copy_link', '📋 Recensement S9', 'sa-link') + '</div>';
+
   // ---- 📚 Condensé QE ----
   if (v === 'cd' && window.SA_HAS_CD[m]) {
     window.QE_CONDENSED = data('cd-' + m);
@@ -63,13 +84,13 @@
     var ul = function (a, c) { return a.length ? '<ul class="' + c + '">' + a.map(function (x) { return '<li>' + esc(x.replace(/^(⚠\s*)+/, '')) + '</li>'; }).join('') + '</ul>' : ''; };
     root.innerHTML = head + '<div class="sa-page sa-fiche"><p class="sa-back"><a href="#">← Menu</a> · ' + other('fiche') + '</p>' +
       '<h1>📖 ' + esc(mod.name) + ' — High-yield</h1>' +
-      '<p class="sa-sub">' + H.lessons.length + ' leçons, de la plus rentable à la moins rentable (rang = fréquence aux examens). ⚠ en rouge = pièges.</p>' +
+      '<p class="sa-sub">' + H.lessons.length + ' leçons, de la plus rentable à la moins rentable (rang = fréquence aux examens). ⚠ en rouge = pièges. 📄 = le cours (Drive) de la leçon.</p>' + folders(m) +
       '<input type="search" id="sa-q" class="sa-search" placeholder="Rechercher une leçon ou un mot (ex. : tocolyse, CA-125)…" autocomplete="off">' +
       '<nav class="sa-toc">' + H.lessons.map(function (L, i) { return '<button type="button" data-to="L' + i + '"><b>' + L.r + '</b> ' + esc(L.title) + '</button>'; }).join('') + '</nav>' +
       '<p class="sa-none" hidden>Aucun résultat.</p>' +
       H.lessons.map(function (L, i) {
         return '<section class="sa-lesson" id="L' + i + '"><h2><span class="hy-rank-n">RANG ' + L.r + '</span> ' + esc(L.title) + (L.meta ? ' <small>' + esc(L.meta) + '</small>' : '') + '</h2>' +
-          (L.src ? '<div class="hy-src">📖 ' + esc(L.src) + '</div>' : '') +
+          (L.src ? '<div class="hy-src">📖 ' + esc(L.src) + '</div>' : '') + coursLine(m, L.cours) +
           L.blocks.map(function (B) { return '<div class="hy-blk">' + (B.h ? '<div class="hy-blk-h">' + esc(B.h) + '</div>' : '') + ul(B.facts, 'hy-facts') + ul(B.traps, 'hy-traps') + (B.vu ? '<div class="hy-vu">📋 ' + esc(B.vu) + '</div>' : '') + '</div>'; }).join('') + '</section>';
       }).join('') + '</div>';
     root.querySelectorAll('[data-to]').forEach(function (b) { b.onclick = function () { var t = document.getElementById(b.dataset.to); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }; });
@@ -93,7 +114,7 @@
     // ---- menu ----
     root.innerHTML = head + '<div class="sa-page"><h1>' + esc(window.SA_SEM.toUpperCase()) + ' — réviser les QE</h1>' +
       '<p class="sa-sub">Deux outils par module : <b>📚 Condensé QE</b> — les questions d\'examen, les plus posées d\'abord, corrigées avec la fiche high-yield ; <b>📖 High-yield</b> — la fiche à lire. ' +
-      'Données du ' + esc(window.SA_BUILT) + ' · la progression reste dans ce navigateur.</p>' +
+      'Données du ' + esc(window.SA_BUILT) + ' · la progression reste dans ce navigateur.</p>' + LINKS +
       '<div class="sa-mods">' + MODS.map(function (x) {
         var s = IDX[x.slug], e = esc(x.slug), p = LSn('condensed.' + x.slug), pct = p ? Math.round(100 * p[0] / s.items) : 0;
         return '<div class="sa-mod"><div class="sa-mod-t">' + esc(x.name) + '</div>' +
@@ -103,7 +124,7 @@
             (p ? (p[0] >= s.items ? 'terminé' : 'reprendre') + ' · ' + p[0] + '/' + s.items + ' faits · ' + p[1] + '✓' : s.items + ' items') + '</small>' +
             (p ? '<span class="sa-bar"><i style="width:' + pct + '%"></i></span>' : '') + '</a>' : '') +
           (s.lessons ? '<a class="sa-btn" href="#fiche-' + e + '"><span class="sa-bt">📖 High-yield</span><small>' + s.lessons + ' leçons</small></a>' : '') +
-          '</div></div>';
+          '</div>' + folders(x.slug) + '</div>';
       }).join('') + '</div></div>';
   }
   var th = root.querySelector('.sa-theme');
