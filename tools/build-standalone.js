@@ -66,9 +66,34 @@ for (const m of MODS) {
   if (!cd) console.warn(`⚠ ${m.slug}: no Condensé set`);
   if (!hy) console.warn(`⚠ ${m.slug}: no HY data`);
 }
+// Each HY lesson → the curriculum cours of the exam questions linked to it (most
+// frequent first; others kept from 15 % of the lesson's questions, at most 4), so
+// the fiche can link each lesson to its course files on Drive (QE_LESSONS links).
+function hyCours(hy, cd, info) {
+  const at = new Map((info ? info.lessons : []).map((n, i) => [n, i]));
+  const cnt = hy.lessons.map(() => new Map());
+  for (const it of (cd ? cd.items : [])) {
+    const l = hy.link[it.id];
+    if (l && l[0] >= 0 && at.has(it.cours)) cnt[l[0]].set(it.cours, (cnt[l[0]].get(it.cours) || 0) + 1);
+  }
+  // A cours whose name shares a real word with the lesson's title or intro wins;
+  // the others need weight (some ≈ text links put a question on the wrong fiche).
+  const STOP = new Set('trouble troubles les des de du la le et en au aux une un pour par sur avec chez dans cours pathologie pathologies maladie maladies tumeurs tumeur cancer cancers grossesse grossesses prise charge pec etats etat grave graves aigu aigue aigus aigues'.split(' '));
+  const words = (t) => new Set(String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/[^a-z0-9]+/).filter(w => w.length > 2 && !STOP.has(w)).map(w => w.slice(0, 6)));
+  return hy.lessons.map((L, i) => {
+    const lw = words(L.title + ' ' + (L.src || ''));
+    const arr = [...cnt[i]].map(([n, c]) => [n, c, [...words(n)].some(w => lw.has(w))]);
+    const tot = arr.reduce((s, x) => s + x[1], 0);
+    arr.sort((a, b) => b[2] - a[2] || b[1] - a[1]);
+    const named = arr.some(x => x[2]);
+    const keep = arr.filter((x, j) => named ? (x[2] || x[1] >= Math.max(3, tot * 0.25)) : (j === 0 || x[1] >= Math.max(2, tot * 0.15)));
+    return { ...L, cours: keep.slice(0, 4).map(([n]) => at.get(n)) };
+  });
+}
 for (const m of MODS) {
   const hy = hasHy[m.slug] && load(`data/${m.slug}.hy.js`).QE_HY;
-  if (hy) blobs.push(['hy-' + m.slug, { ...hy, quiz: [] }]); // the page has no quiz
+  const cd = hasCd[m.slug] && load(`data/${m.slug}.condensed.js`).QE_CONDENSED;
+  if (hy) blobs.push(['hy-' + m.slug, { ...hy, quiz: [], lessons: hyCours(hy, cd, lessons[m.slug]) }]); // the page has no quiz
 }
 
 // app.js patches: [what, from, to]. Each must occur exactly once.
