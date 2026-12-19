@@ -1,0 +1,708 @@
+{
+ "today": "2026-12-19",
+ "modules": [
+  {
+   "slug": "s9-gyneco-obstetricale",
+   "title": "Gynécologie - Obstétrique",
+   "short": "Gynéco-Obs",
+   "date": "2027-01-04",
+   "color": "#b0306a",
+   "driveFolder": "1DmeLtxTg8gOTBgBMSKuoLl_FniGqnJ64",
+   "qe": "https://achma-learning.github.io/qe/modules/s9-gyneco-obstetricale.html",
+   "exam2026": "https://drive.google.com/file/d/128RIfl0QF45ySffkikYuzadgBHZaC2CL/view",
+   "poly": "https://drive.google.com/file/d/1tDWKidxEWr2Vgef-Z7Ab6yyhP_q2NmLx/view",
+   "format": "50 Q (QCM/QCU), 60 min · 2 éléments : Gynécologie 25 Q + Obstétrique 25 Q",
+   "ruleNote": "Les deux éléments sont éliminatoires séparément : 13/25 dans chacun = 10,4/20 partout.",
+   "override": {
+    "Puberté": {
+     "prof": "Pr Asmouki",
+     "note": "Cours annulé par le professeur (14/12)"
+    },
+    "Présentations céphaliques défléchies": {
+     "prof": "Pr Soummani",
+     "file": {
+      "t": "Présentations céphaliques défléchies - Copie.pptx",
+      "href": "https://drive.google.com/file/d/12dCHqmBXJg8fFdtsJCFxjceH-33yf-AX/view"
+     }
+    },
+    "Cancer du col de l'utérus": {
+     "prof": "Pr Aboulfalah (2024-25)",
+     "note": "Pas de support cette année : ancien support",
+     "file": {
+      "t": "cancer du col utérin 2024 Pr Aboulfalah.pptx",
+      "href": "https://drive.google.com/file/d/1yfd9Kgv2xdWRCG11-f1WeJA0HQiZVfcZ/view"
+     }
+    },
+    "Délivrance normale et pathologique": {
+     "prof": "Pr Bassir (ancien)",
+     "note": "Pas de support cette année : ancien support",
+     "file": {
+      "t": "Délivrance normale et pathologique.pdf",
+      "href": "https://drive.google.com/file/d/1m4YmCmXjIYH0vrNOvUtDraAGhcOpaO9J/view"
+     }
+    },
+    "RCIU": {
+     "prof": "Pr Aboulfalah (2024-25)",
+     "note": "Ancien support",
+     "file": {
+      "t": "asphyxie périnatale et RCIU 2024.pptx",
+      "href": "https://drive.google.com/file/d/1V3eQ61FhbZR56RFTm3c-wGFQp5AGadfu/view"
+     }
+    },
+    "Procidence du cordon": {
+     "prof": "Pr Bassir (2024-25)",
+     "note": "Ancien support",
+     "file": {
+      "t": "procidence du cordon.pptx",
+      "href": "https://drive.google.com/file/d/10ZWEKEDiiXiIa0erzMj8U2HZX9KFqFNa/view"
+     }
+    },
+    "Accouchement sur utérus cicatriciel": {
+     "prof": "Pr Aboulfalah (2024-25)",
+     "note": "Ancien support",
+     "file": {
+      "t": "UTERUS CICATRICIELS COURS 2023.ppt",
+      "href": "https://drive.google.com/file/d/1pbRDRObsyVSNvnorYuBsvXt_UzPm4E-7/view"
+     }
+    },
+    "Grossesse normale": {
+     "note": "Pas de support propre : voir « Suivi de la grossesse » (Pr Fakhir)"
+    },
+    "Les avortements spontanés": {
+     "note": "Aucun support trouvé dans le Drive"
+    }
+   }
+  },
+  {
+   "slug": "s9-sante-mentale",
+   "title": "Santé mentale",
+   "short": "Santé mentale",
+   "date": "2027-01-07",
+   "color": "#5b3fa8",
+   "driveFolder": "1DaGsIQcPlmiDacbs3ABctXX4Bnz3qXiI",
+   "qe": "https://achma-learning.github.io/qe/modules/s9-sante-mentale.html",
+   "exam2026": "https://drive.google.com/file/d/1YMtUKik_PTSizXx3fWSCXvQKlDK29jQX/view",
+   "poly": "https://drive.google.com/file/d/1auQAj1S5BFK6VV0wGyjTAeizqwZo_Dy7/view",
+   "format": "50 Q, 60 min · épreuve unique (psychiatrie clinique + psychopharmacologie, dont 8 QCU du Pr Benali)",
+   "ruleNote": "Épreuve unique notée au barème : 30 bonnes = 10/20 ; 22 bonnes = 7,25/20 (compensable si moyenne de l'année ≥ 10).",
+   "override": {
+    "Histoire de la psychiatrie": {
+     "prof": "Pr Manoudi (ancien)",
+     "note": "Non fait les années précédentes ; ancien support",
+     "file": {
+      "t": "Histoire de la psychiatrie (non fait).pptx",
+      "href": "https://drive.google.com/file/d/133iGDvpbIVu7UxkTkO72C1Fnv28P_14I/view"
+     }
+    },
+    "Delirium tremens": {
+     "prof": "Pr Manoudi",
+     "note": "Voir le cours Alcoolisme"
+    }
+   }
+  },
+  {
+   "slug": "s9-urgence-rea-soins-palliatifs",
+   "title": "Urgences - Réanimation - Soins palliatifs - Chirurgie plastique",
+   "short": "Réanimation",
+   "date": "2027-01-12",
+   "color": "#c0392b",
+   "driveFolder": "1bwiE8Bg5UxzMFieZ_2lqV6g4Jl7yoxcT",
+   "qe": "https://achma-learning.github.io/qe/modules/s9-urgence-rea-soins-palliatifs.html",
+   "exam2026": "https://drive.google.com/file/d/11FRKtZxr5IeeLUAyYBbTkC3eP313BIO7/view",
+   "poly": "https://drive.google.com/file/d/1LJIR-kP-0VMxYIdxyc4EBXXgE0d_vxrN/view",
+   "format": "50 Q, 60 min · 2 éléments : Urgences-Réa + Chirurgie plastique 40 Q, Soins palliatifs 10 Q",
+   "ruleNote": "Soins palliatifs = seulement 10 Q mais éliminatoire : 4 bonnes minimum, 5 pour valider.",
+   "override": {
+    "Intoxications aiguës": {
+     "prof": "Pr Rhezali",
+     "note": "Examen sur tout le cours (non terminé en amphi) · toxidromes",
+     "file": {
+      "t": "Intoxications  5ème année 25.pptx",
+      "href": "https://drive.google.com/file/d/1vLYwqQo27YC5dNY0Il9jEn_joAwk6Uoy/view"
+     }
+    },
+    "Dysnatrémies": {
+     "prof": "Pr Qamouss",
+     "note": "Ancien support du Pr Aissaoui (2024) ; aussi dans « Troubles hydroélectrolytiques »",
+     "file": {
+      "t": "Dysnatrémies Pr Aissaoui 2024.pdf",
+      "href": "https://drive.google.com/file/d/11oyKc1Iu8fPwnha1fRaxTDw7HWMD9x26/view"
+     }
+    },
+    "Prise en charge du coma": {
+     "prof": "Pr Khallouki (2024-25)",
+     "note": "Ancien support",
+     "file": {
+      "t": "Coma non traumatique.pptx",
+      "href": "https://drive.google.com/file/d/1DOppJTYDhhxwdyxANhX0cQHoOGvm4HuQ/view"
+     }
+    },
+    "SDRA": {
+     "note": "Aucun support propre : voir « Insuffisance respiratoire aiguë » (Pr Hachimi)"
+    }
+   }
+  },
+  {
+   "slug": "s9-orl-ophtalmo-maxillo",
+   "title": "ORL - Maxillo-facial - Ophtalmologie",
+   "short": "ORL-Ophtalmo-Maxillo",
+   "date": "2027-01-18",
+   "color": "#1f7a8c",
+   "driveFolder": "1wXmyz9URLSgGXO-rX_GRiJYxsR2D0P4X",
+   "qe": "https://achma-learning.github.io/qe/modules/s9-orl-ophtalmo-maxillo.html",
+   "exam2026": "https://drive.google.com/file/d/1LwIe8uRj69zgM82TwI3rs9Z1R1j1Y5AK/view",
+   "poly": "https://drive.google.com/file/d/14HPbroxX3d5GaE8F0N-ccTqFffullX40/view",
+   "format": "50 Q, 60 min · 3 éléments : ORL ≈ 17–19 Q, Maxillo ≈ 13–15 Q, Ophtalmo ≈ 17–18 Q",
+   "ruleNote": "Trois éléments éliminatoires séparément : n'en sacrifier aucun (Maxillo est le plus court : 5–6 bonnes minimum).",
+   "override": {
+    "Urgences faciales": {
+     "prof": "Pr Abouchadi (partie Pr Mansouri)",
+     "note": "Partie reprise le 18/12 : se baser sur ses anciens QCM"
+    },
+    "Fractures du massif facial": {
+     "prof": "Pr Abouchadi (partie Pr Mansouri)",
+     "file": {
+      "t": "cours fx massif facial.ppt",
+      "href": "https://drive.google.com/file/d/1Q4Psv1wqryhlm_6ymnV_F_-vRBLfbxj4/view"
+     }
+    },
+    "Fracture mandibulaire": {
+     "prof": "Pr Abouchadi (partie Pr Mansouri)",
+     "file": {
+      "t": "cours fractures mandibule 5ème année.ppt",
+      "href": "https://drive.google.com/file/d/1oDF5UkuOQG7CPjNqj65Snv5a5VoSUxVE/view"
+     }
+    },
+    "Rétinoblastome": {
+     "prof": "Pr Moutaouakil",
+     "note": "Enregistré en 2025-26 ; ancien support",
+     "file": {
+      "t": "RETINOBLASTOME SONORISE.pptx (ancien)",
+      "href": "https://drive.google.com/file/d/12Eql68pvzSreAqFXiUAfa9xEvP8FLKM5/view"
+     }
+    },
+    "Rappel anatomique": {
+     "prof": "Pr Moutaouakil"
+    },
+    "Rhinite allergique": {
+     "prof": "Pr Raji (ancien)",
+     "note": "Non fait les années précédentes ; ancien support",
+     "file": {
+      "t": "La rhinite allergique (Non fait) sonorisé.pptx",
+      "href": "https://drive.google.com/file/d/12V1G0pj1DlbUdf-70DdX8auwC9g2_6nP/view"
+     }
+    }
+   }
+  }
+ ],
+ "profAliases": {
+  "Pr Asmouki": [
+   "asmouki",
+   "asmouki hamid"
+  ],
+  "Pr Boukhanni": [
+   "boukhanni",
+   "boukhani",
+   "bouk"
+  ],
+  "Pr Harou": [
+   "harou"
+  ],
+  "Pr Fakhir": [
+   "fakhir"
+  ],
+  "Pr Soummani": [
+   "soummani",
+   "soumani"
+  ],
+  "Pr Aboulfalah": [
+   "aboulfalah",
+   "aboulfallah"
+  ],
+  "Pr Aabassi": [
+   "aabassi",
+   "aabbassi"
+  ],
+  "Pr Adali": [
+   "adali"
+  ],
+  "Pr Benali": [
+   "benali",
+   "banali"
+  ],
+  "Pr Laffinti": [
+   "laffinti",
+   "laffniti"
+  ],
+  "Pr Manoudi": [
+   "manoudi"
+  ],
+  "Pr Aziz": [
+   "aziz",
+   "aziz zakaria"
+  ],
+  "Pr El Bouihi": [
+   "el bouihi",
+   "bouihi"
+  ],
+  "Pr Abouchadi": [
+   "abouchadi"
+  ],
+  "Pr Mansouri": [
+   "mansouri"
+  ],
+  "Pr Moutaouakil": [
+   "moutaouakil"
+  ],
+  "Pr Belghmaidi": [
+   "belghmaidi"
+  ],
+  "Pr Darouassi": [
+   "darouassy",
+   "derouassi",
+   "darouassi"
+  ],
+  "Pr Rochdi": [
+   "rochdi"
+  ],
+  "Pr Raji": [
+   "raji",
+   "rajji"
+  ],
+  "Pr Khallouki": [
+   "khallouki",
+   "khalouki"
+  ],
+  "Pr Aissaoui": [
+   "aissaoui"
+  ],
+  "Pr Hachimi": [
+   "hachimi"
+  ],
+  "Pr Serghini": [
+   "serghini"
+  ],
+  "Pr Mouaffak": [
+   "mouaffak",
+   "mouafaq"
+  ],
+  "Pr Ziadi": [
+   "ziadi"
+  ],
+  "Pr Zarrouki": [
+   "zarouki",
+   "zarrouki"
+  ],
+  "Pr Younous": [
+   "younous"
+  ],
+  "Pr Rhezali": [
+   "rhezali"
+  ],
+  "Pr Sahraoui": [
+   "sahraoui"
+  ],
+  "Pr Qamouss": [
+   "qamous",
+   "qamouss",
+   "quamouss"
+  ],
+  "Pr Elouardi": [
+   "elouardi"
+  ],
+  "Pr Belgadj": [
+   "belgadj"
+  ],
+  "Pr Benchamkha": [
+   "benchamkha"
+  ],
+  "Pr Elatiqi": [
+   "elatiki",
+   "elatiqi"
+  ]
+ },
+ "bluf": [
+  "<b>4 épreuves en 15 jours</b> : Gynéco-Obstétrique <b>lundi 4/01 (J-16)</b> · Santé mentale jeudi 7/01 · Réanimation mardi 12/01 · ORL-Ophtalmo-Maxillo lundi 18/01.",
+  "<b>Piège du calendrier</b> : 2 jours seulement entre Gynéco et Santé mentale. La psychiatrie se commence <b>maintenant</b>, en tâche de fond (1 à 2 h par jour).",
+  "<b>Valider</b> = module ≥ 10/20 <b>et</b> chaque sous-module ≥ 7/20, sinon sous-module éliminé. Gynéco : viser 13/25 en gynéco <i>et</i> 13/25 en obstétrique, jamais moins de 9/25 dans l'un des deux.",
+  "<b>Les anciens QE prédisent l'examen</b> : dans chaque module, environ un cours sur quatre a fourni la moitié des questions. Ces cours « A » passent en premier (p. 4).",
+  "<b>Consignes connues</b> : Benali = 8 QCU (rouge, gras et anciens QE) · Rhezali = tout le cours d'intoxications, surtout les toxidromes · Abouchadi = ses anciens QCM (il reprend la partie de Mansouri) · Asmouki ≈ 10 Q, questions déposées à la fin des cours."
+ ],
+ "links": [
+  {
+   "t": "Linktree promo 22-23",
+   "href": "https://tr.ee/2pZuuCDXp8",
+   "d": "Point d'entrée : planning, drives, recensement"
+  },
+  {
+   "t": "Drive S9 26-27",
+   "href": "https://drive.google.com/drive/folders/1sibo7vHJPgZAKcamPSjhK7W1HwnK4mWo",
+   "d": "Cours de l'année par module puis par professeur, enregistrements, examens 2026"
+  },
+  {
+   "t": "Recensement S9 (Notion)",
+   "href": "https://round-coast-348.notion.site/recensesement-s9-3d128133010d802783b6da14847f4ccb?source=copy_link",
+   "d": "Recensement digital de la promo"
+  },
+  {
+   "t": "Épreuves Normal 2026",
+   "href": "https://drive.google.com/drive/folders/1SZFtGIrWt2wkrKlKLwX8Nv5zw66KxshO",
+   "d": "Les 4 sujets de l'an dernier : examen blanc idéal"
+  },
+  {
+   "t": "Poly d'examens S9 (2015-2025)",
+   "href": "https://drive.google.com/drive/folders/1Um5s7TO32tfjbqFd3SfsTDbk067L1mMZ",
+   "d": "Annales par module, 2020-2025 + 2015-2019"
+  },
+  {
+   "t": "Enregistrements 2026-27",
+   "href": "https://drive.google.com/drive/folders/1xh6FW-0P5Pw9Z-MaV_oFc-_y4dKLfyHM",
+   "d": "Audios des cours de cette année (sono)"
+  },
+  {
+   "t": "Banque QE (entraînement)",
+   "href": "https://achma-learning.github.io/qe/",
+   "d": "Questions passées corrigées, filtrables par cours, mode examen noté /20"
+  },
+  {
+   "t": "Planning FMPM",
+   "href": "http://wd.fmpm.uca.ma/fmpm/planning/med.pdf",
+   "d": "Planning officiel (médecine)"
+  }
+ ],
+ "intel": [
+  {
+   "slug": "s9-gyneco-obstetricale",
+   "prof": "Pr Asmouki",
+   "module": "Gynécologie",
+   "date": "14/12",
+   "rel": "élevée",
+   "points": [
+    "Cours « Puberté » <b>annulé</b>.",
+    "QE pas encore rédigé : format (QCM ou QCU) et nombre de questions <b>non fixés</b>, environ 10 questions.",
+    "À la fin de chaque cours, il a déposé des <b>questions à réviser</b>."
+   ],
+   "action": "Refaire toutes ses questions de fin de cours (dans ses supports 2026), puis ses anciens QE (« paragraphe QE Asmouki » 1 et 2, « révision QCM - Asmouki »). Quatre de ses cours sont parmi les plus tombés du module : Tumeurs du sein (47 Q), Infections et grossesse (44), PID (41), Contraception (36).",
+   "short": "≈ 10 Q, format pas encore fixé ; réviser les questions déposées en fin de cours ; Puberté annulé."
+  },
+  {
+   "slug": "s9-urgence-rea-soins-palliatifs",
+   "prof": "Pr Rhezali",
+   "module": "Réanimation · Intoxications aiguës",
+   "date": "17/12",
+   "rel": "élevée",
+   "points": [
+    "Cours non terminé en amphi, mais <b>l'examen porte sur l'ensemble du cours</b>.",
+    "Questions <b>directes, sans pièges</b>.",
+    "Bien mémoriser la <b>première partie : les toxidromes</b>.",
+    "Disponible pour une <b>séance à distance</b> si la promo le demande."
+   ],
+   "action": "Intoxications aiguës est le 2<sup>e</sup> cours le plus tombé du module (63 Q en 17 épreuves). Apprendre le support entier et demander la séance à distance tôt, avant le 12/01.",
+   "short": "tout le cours d'intoxications (même la partie non faite), toxidromes en priorité, questions directes ; séance à distance possible."
+  },
+  {
+   "slug": "s9-sante-mentale",
+   "prof": "Pr Benali",
+   "module": "Santé mentale · Psychopharmacologie",
+   "date": "19/12",
+   "rel": "élevée",
+   "points": [
+    "<b>8 questions, format QCU</b> (une seule bonne réponse).",
+    "Se baser sur les <b>anciens QE</b> et sur <b>ce qui est en rouge et en gras</b> dans le cours."
+   ],
+   "action": "Antidépresseurs (61 Q, tombés à chacune des 19 épreuves) et antipsychotiques (44 Q) d'abord. Relire seulement le rouge et le gras des 6 supports, plus son « Épreuve Santé Mentale 2025-2026 » (Drive, dossier Pr Benali) et le fichier « Paragraphes QE Ben Ali ».",
+   "short": "8 QCU ; rouge et gras du cours et anciens QE."
+  },
+  {
+   "slug": "s9-orl-ophtalmo-maxillo",
+   "prof": "Pr Abouchadi",
+   "module": "Maxillo-facial",
+   "date": "19/12",
+   "rel": "élevée",
+   "points": [
+    "A repris la partie du <b>Pr Mansouri</b> (urgences faciales, fractures du massif facial, fracture mandibulaire).",
+    "Se baser sur <b>ses anciens QCM</b> pour les cours de sa partie ; il ne va <b>pas piéger</b>."
+   ],
+   "action": "Ses anciens QCM sont regroupés dans « paragraphes Qe Prof Abouchadi » (et « Menssouri » pour la partie reprise) : lien sur la page du module. Fracture mandibulaire (39 Q) et fractures du massif facial (37 Q) sont parmi les cours les plus tombés du module.",
+   "short": "reprend la partie Mansouri ; se baser sur ses anciens QCM, pas de pièges."
+  }
+ ],
+ "resources": [
+  {
+   "t": "Paragraphes QE de chaque professeur",
+   "href": "https://drive.google.com/drive/folders/13CLP_vKvlbRpJIH7J9ZTXDw3e_Et-aJN",
+   "d": "anciens QE regroupés par professeur (compilation d'étudiants) : exactement ce que demandent les Pr Benali et Abouchadi. Lien direct par professeur sur chaque page de module"
+  },
+  {
+   "t": "Épreuve Santé Mentale 2025-2026 — Pr Benali",
+   "href": "https://drive.google.com/file/d/1oWIKMuBIQ1AzTN8t0shDL4F8BMrRU8wt/view",
+   "d": "son épreuve de l'an dernier : le meilleur indice sur ses 8 QCU"
+  },
+  {
+   "t": "Épreuves Normal 2026 (4 modules)",
+   "href": "https://drive.google.com/drive/folders/1SZFtGIrWt2wkrKlKLwX8Nv5zw66KxshO",
+   "d": "à faire en conditions réelles (60 min) à J-2 de chaque épreuve"
+  },
+  {
+   "t": "QE S9 par module (compilations d'étudiants)",
+   "href": "https://drive.google.com/drive/folders/1n3MA-ic_LZSXx4lhDGVK2eKxPDN8DyK7",
+   "d": "QE Maxillo, ORL, Ophtalmo, psychiatrie, réanimation, soins palliatifs, chirurgie plastique"
+  },
+  {
+   "t": "Poly d'examens S9 2020-2025",
+   "href": "https://drive.google.com/drive/folders/1Um5s7TO32tfjbqFd3SfsTDbk067L1mMZ",
+   "d": "annales complètes par module"
+  },
+  {
+   "t": "Ophtalmo : support « révision » du Pr Belghmaidi",
+   "href": "https://drive.google.com/file/d/1Sn9x64zhwcWIPIrWl9iIyto3TqKpof-j/view",
+   "d": "séance de révision 2026-27 (audio dans Enregistrements)"
+  },
+  {
+   "t": "ORL : situations cliniques (PDF + audio)",
+   "href": "https://drive.google.com/file/d/1jxlzgtQv7NPzDTGnshLaKLUBKlTE30UH/view",
+   "d": "cas cliniques présentés en cours"
+  },
+  {
+   "t": "Gynéco : enregistrement « Qcm Boukhanni » (2025-26)",
+   "href": "https://drive.google.com/file/d/1fI33rP_2avDaxKO2NeLFhgizXvFQfCbZ/view",
+   "d": "séance QCM du professeur"
+  },
+  {
+   "t": "Psychiatrie : « Personnalités patho + QE, révision » — Pr Manoudi (2025-26)",
+   "href": "https://drive.google.com/file/d/1iBOe7haJjguIa30-LDW4VIsBLH2feX4o/view",
+   "d": "séance de révision avec QE"
+  },
+  {
+   "t": "Réa : « QCM révision 2025 » — Pr Younous",
+   "href": "https://drive.google.com/file/d/1o5hoRyeCRk2YvEZwpPHcKfH7qV5VAt_R/view",
+   "d": "QCM de révision du professeur"
+  }
+ ],
+ "plan": [
+  {
+   "when": "sam 19/12 → mer 30/12",
+   "main": "<b>Gynéco-Obstétrique</b> : cours A puis B (4 à 5 cours par jour), chaque cours suivi de ses QE.",
+   "side": "Santé mentale : un cours A par soir (dépression, bipolaire, antidépresseurs, trouble panique, TCA, antipsychotiques…)."
+  },
+  {
+   "when": "jeu 31/12 → dim 3/01",
+   "main": "Gynéco : cours C en survol, questions de fin de cours du Pr Asmouki ; <b>épreuve Normal 2026 chronométrée</b> le 2/01, puis revoir chaque erreur.",
+   "side": "Santé mentale : 1 h par jour."
+  },
+  {
+   "when": "lun 4/01",
+   "main": "<b>ÉPREUVE Gynécologie - Obstétrique</b>",
+   "side": "Soir : repos, puis fiche d'erreurs de psychiatrie."
+  },
+  {
+   "when": "mar 5 → mer 6/01",
+   "main": "<b>Santé mentale</b> : cours A et B restants, rouge et gras du Pr Benali, QE par cours ; épreuve 2026 chronométrée le 6/01.",
+   "side": "—"
+  },
+  {
+   "when": "jeu 7/01",
+   "main": "<b>ÉPREUVE Santé mentale</b>",
+   "side": "—"
+  },
+  {
+   "when": "ven 8 → lun 11/01",
+   "main": "<b>Réanimation</b> : cours A (cicatrisation, intoxications, traumatisé grave, brûlures, AAG…) puis soins palliatifs (10 Q, éliminatoire) ; épreuve 2026 le 11/01.",
+   "side": "Séance à distance du Pr Rhezali si elle est organisée."
+  },
+  {
+   "when": "mar 12/01",
+   "main": "<b>ÉPREUVE Urgences - Réanimation - SP - Chir. plastique</b>",
+   "side": "—"
+  },
+  {
+   "when": "mer 13 → dim 17/01",
+   "main": "<b>ORL-Ophtalmo-Maxillo</b> : les trois éléments à niveau (chacun éliminatoire) ; Maxillo = anciens QCM du Pr Abouchadi ; épreuve 2026 le 17/01.",
+   "side": "Ophtalmo : support « révision » du Pr Belghmaidi."
+  },
+  {
+   "when": "lun 18/01",
+   "main": "<b>ÉPREUVE ORL - Maxillo-facial - Ophtalmologie</b>",
+   "side": "Fin de session."
+  }
+ ],
+ "method": [
+  "Faire d'abord les QE du cours, à froid (5 min) : vous savez ce que vous cherchez avant de lire.",
+  "Lire le support du professeur de cette année (lien du tableau) : rouge et gras, tableaux, chiffres, CAT.",
+  "Refaire les QE ; chaque erreur devient une ligne d'une <b>fiche d'erreurs</b> (une par module).",
+  "J-2 : épreuve complète chronométrée (60 min). J-1 : fiche d'erreurs et cours A seulement.",
+  "Pourquoi ça marche : <i>l'effet test</i>. Se tester retient mieux que relire (Roediger et Karpicke, 2006). Relire donne l'illusion de savoir, le QE la dissipe."
+ ],
+ "profQE": {
+  "Pr Asmouki": [
+   [
+    "QE Asmouki",
+    "13FW60g-b1jko7fZ4ItxSMCO8rBDx-qtF"
+   ],
+   [
+    "QE Asmouki 2",
+    "13Km7fe6gsyduAseY3VLABGjYRJON7Cpv"
+   ],
+   [
+    "révision QCM",
+    "13NC8laCohSsi6Qji4hC84q2iRIjBZsQC"
+   ]
+  ],
+  "Pr Fakhir": [
+   [
+    "QE Fakhir",
+    "10APM2HUnZwknWXKUTMqllhfhF1wUxoPH"
+   ]
+  ],
+  "Pr Harou": [
+   [
+    "QE Harou",
+    "14m1q7xb-xyBpKGWPkI3AWZo7gFmNX2qE"
+   ]
+  ],
+  "Pr Soummani": [
+   [
+    "QE Soummani",
+    "10LaGhPvlwEUu-_LqLdjzkoO1ilLDBBhm"
+   ]
+  ],
+  "Pr Adali": [
+   [
+    "QE Adali 1",
+    "160ebaoWD6TsbFqn8SUGmQP-uMahCKeVO"
+   ],
+   [
+    "QE Adali 2",
+    "15kkGXqmUZkyDDfq7zIr84IdM7v34UfoY"
+   ]
+  ],
+  "Pr Benali": [
+   [
+    "QE Benali",
+    "15uIZy-rABD3SpsicK8uVF-YsReH92Ygw"
+   ],
+   [
+    "QE Antidépresseurs",
+    "1qX1FkRIXX-icbt-QSiFlaL7jQ8M18_qN"
+   ],
+   [
+    "Épreuve 2025-26",
+    "1oWIKMuBIQ1AzTN8t0shDL4F8BMrRU8wt"
+   ]
+  ],
+  "Pr Laffinti": [
+   [
+    "QE Laffinti",
+    "15mlLARNWzwKutOo2Yk5I_RWtQVry56zP"
+   ]
+  ],
+  "Pr Manoudi": [
+   [
+    "QE Manoudi 1",
+    "13GC4etg7YbJezrKq1o7pbj1t0naEH2qI"
+   ],
+   [
+    "QE Manoudi 2",
+    "15ocwXjpTcfSD21Lg0jWDIhR3dQKROVGB"
+   ]
+  ],
+  "Pr Hachimi": [
+   [
+    "QE Hachimi",
+    "16-cPGj8Uznf39qQ7g09gPv55m9udXD8W"
+   ]
+  ],
+  "Pr Aissaoui": [
+   [
+    "QE Aissaoui",
+    "15d4d93CfjLtydljyu3RJa3qur9dzdjh3"
+   ]
+  ],
+  "Pr Khallouki": [
+   [
+    "QE Khallouki",
+    "14fZHCGOkzIVHh7CITsbRgtg1ZowhDRA5"
+   ]
+  ],
+  "Pr Mouaffak": [
+   [
+    "QE Mouaffak (Ziadi)",
+    "15UFQ3JQjp6KvJIm_pmteD4yP6QkTk_-M"
+   ]
+  ],
+  "Pr Younous": [
+   [
+    "QE Younous",
+    "19V6sasZRBLrvmd0erSEuuOXck47mAxzl"
+   ],
+   [
+    "QCM révision 2025",
+    "1o5hoRyeCRk2YvEZwpPHcKfH7qV5VAt_R"
+   ]
+  ],
+  "Pr Zarrouki": [
+   [
+    "QE Zarrouki",
+    "15wERnXFjVTiqMe4E0uQTD-ke-udtnP0l"
+   ]
+  ],
+  "Pr Benchamkha": [
+   [
+    "QE chirurgie plastique",
+    "1FuFliuKMHh_ZSHE66L_Fdb61M56g1uV-"
+   ]
+  ],
+  "Pr Ziadi": [
+   [
+    "QE soins palliatifs",
+    "19AB1-Gj2pcapmwfQOqyvW1bU5tW3aq8s"
+   ]
+  ],
+  "Pr Abouchadi": [
+   [
+    "QE Abouchadi",
+    "198lC2Df1V6OWn39Zw5d2IhUDVOxLdHYR"
+   ],
+   [
+    "QE partie Mansouri",
+    "19Kted4KVzhlVo6K07fZgdFAVw5p-1i7c"
+   ]
+  ],
+  "Pr Aziz": [
+   [
+    "QE Aziz",
+    "19Pana7m88BdEkbv7TukVnfj7ms4ptRte"
+   ]
+  ],
+  "Pr El Bouihi": [
+   [
+    "QE El Bouihi",
+    "19NBH_mAYBH_gT9QBHVWPFVg6DRvjAznp"
+   ]
+  ],
+  "Pr Darouassi": [
+   [
+    "QE Darouassi",
+    "198JPI0_yOOYLvEYx3zEZjwKKMoNVYEwY"
+   ]
+  ],
+  "Pr Moutaouakil": [
+   [
+    "QE Moutaouakil",
+    "19YkYD64PfoMMeUA0SIUXUyO_QlIhiVuW"
+   ]
+  ],
+  "Pr Rochdi": [
+   [
+    "QE Rochdi",
+    "19S62-msoq2Y7EtfC4VFnR_JjS2UrPe1_"
+   ]
+  ],
+  "Pr Raji": [
+   [
+    "QE Raji",
+    "14c9ZPLNot0-clqIlr7FKO8JGUo5sT65e"
+   ]
+  ]
+ }
+}
