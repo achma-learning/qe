@@ -1,0 +1,804 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Rapport S9 — examens janvier 2027</title><style>@page { size: A4; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font: 9.2pt/1.42 Inter, "DejaVu Sans", sans-serif; color: #1d2330; margin: 0; }
+a { color: #1d4fa3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1, h2, h3, h4 { margin: 0; line-height: 1.2; }
+.page { page-break-after: always; break-after: page; }
+.page:last-child { page-break-after: auto; }
+.note { font-size: 7.8pt; color: #5b6475; margin: 6px 0; }
+code { font: 7.8pt "DejaVu Sans Mono", monospace; background: #f1f3f7; padding: 0 3px; border-radius: 3px; }
+
+/* couverture */
+.classif { display: inline-block; font: 600 7.5pt Inter, sans-serif; letter-spacing: .12em; color: #fff; background: #1d2330; padding: 3px 9px; border-radius: 3px; }
+.cover h1 { font-size: 21pt; margin: 10px 0 4px; letter-spacing: -.01em; }
+.cover .sub { color: #4a5262; margin: 0 0 12px; max-width: 165mm; }
+.cover h2 { font-size: 11pt; margin: 14px 0 6px; }
+.bluf { border: 1.5px solid #1d2330; border-radius: 6px; padding: 9px 14px 6px; background: #fafbfd; }
+.bluf h2 { margin: 0 0 4px; font-size: 10.5pt; letter-spacing: .04em; text-transform: uppercase; }
+.bluf ol { margin: 0; padding-left: 18px; }
+.bluf li { margin: 0 0 5px; }
+.links { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 14px; }
+.lk { border-left: 3px solid #1d4fa3; padding: 2px 8px; }
+.lk b { display: block; font-size: 9pt; }
+.lk span { font-size: 7.8pt; color: #5b6475; }
+.dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 0; }
+
+/* tableaux */
+.tbl { width: 100%; border-collapse: collapse; font-size: 8.4pt; }
+.tbl th { text-align: left; font-weight: 600; font-size: 7.4pt; text-transform: uppercase; letter-spacing: .04em; color: #5b6475; border-bottom: 1.5px solid #c9cfdb; padding: 3px 5px; }
+.tbl td { border-bottom: 1px solid #e6e9ef; padding: 2.6px 5px; vertical-align: top; }
+.tbl tr { break-inside: avoid; }
+.num { text-align: right; white-space: nowrap; }
+.dd { white-space: nowrap; }
+.cal td { font-size: 9pt; padding: 4px 5px; }
+.tbl.mini { font-size: 8pt; }
+
+/* titres de section */
+h2.h { font-size: 13pt; margin: 2px 0 8px; padding-bottom: 4px; border-bottom: 2px solid #1d2330; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 12px; margin: 8px 0; }
+.box { border: 1px solid #d8dde6; border-radius: 6px; padding: 7px 11px; background: #fbfcfe; break-inside: avoid; }
+.box h4 { font-size: 9.4pt; margin-bottom: 3px; }
+.box ul, .box ol { margin: 0; padding-left: 16px; }
+.box li { margin-bottom: 2.5px; }
+.pareto { margin-top: 8px; }
+.rule-mod { border-left: 4px solid; padding: 3px 0 3px 9px; break-inside: avoid; }
+.rule-mod h4 { font-size: 9.4pt; margin-bottom: 3px; }
+.rule-mod h4 small { color: #5b6475; font-weight: 500; margin-left: 4px; }
+.chip { display: inline-block; padding: 0 6px; border-radius: 9px; font-weight: 600; font-size: 7.8pt; }
+.chip.val { background: #dff3e4; color: #17652f; }
+.chip.comp { background: #fff0d6; color: #8a5a00; }
+
+/* renseignement */
+.intel { border-left: 4px solid; background: #fafbfd; padding: 6px 11px; margin: 0 0 8px; border-radius: 0 6px 6px 0; break-inside: avoid; }
+.intel-h { font-size: 9.6pt; margin-bottom: 2px; }
+.intel .src { float: right; font-size: 7.4pt; color: #5b6475; }
+.intel ul { margin: 2px 0; padding-left: 16px; }
+.act { margin-top: 3px; font-size: 8.6pt; background: #eef3fb; padding: 4px 8px; border-radius: 4px; }
+.res { padding-left: 16px; margin: 0; }
+.res li { margin-bottom: 4px; }
+
+/* plan */
+.plan td { padding: 4px 5px; }
+.plan td:first-child { width: 30mm; }
+
+/* priorités */
+.tier { display: inline-block; min-width: 15px; text-align: center; padding: 0 4px; border-radius: 3px; font-weight: 700; font-size: 7.4pt; }
+.tA { background: #1d2330; color: #fff; }
+.tB { background: #c9cfdb; color: #1d2330; }
+.tC { background: #eef0f4; color: #5b6475; }
+.t0 { background: transparent; color: #98a0ae; font-weight: 500; border: 1px dashed #c9cfdb; }
+
+/* pages module */
+.mod-h { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid var(--c); padding-bottom: 5px; margin-bottom: 6px; }
+.mod-h h2 { font-size: 14.5pt; color: var(--c); }
+.kick { font: 600 7.8pt Inter, sans-serif; text-transform: uppercase; letter-spacing: .08em; color: #5b6475; }
+.mod-l { display: flex; gap: 5px; flex-wrap: wrap; justify-content: flex-end; max-width: 92mm; }
+.mod-l a { font-size: 7.6pt; font-weight: 600; border: 1px solid var(--c); color: var(--c); padding: 1px 7px; border-radius: 10px; white-space: nowrap; }
+.mod-sum { display: grid; grid-template-columns: 1fr; gap: 1px; font-size: 8.4pt; margin-bottom: 5px; }
+.mod-sum b { display: inline-block; width: 24mm; color: #5b6475; font-weight: 600; }
+.mod-intel { font-size: 8.4pt; background: #eef3fb; border-radius: 4px; padding: 4px 8px; margin-bottom: 5px; }
+.top { font-size: 8.4pt; background: #f4f5f8; border-radius: 4px; padding: 4px 8px; margin-bottom: 4px; }
+.top small, .cours small { color: #7a8292; }
+h3.sm { font-size: 10pt; margin: 8px 0 2px; color: var(--c); }
+h3.sm small { color: #7a8292; font-weight: 500; font-size: 7.8pt; }
+.cours td { font-size: 8.1pt; padding: 2px 5px; }
+.cours tr.hot td { background: #f6f7fa; }
+.cours tr.hot td:nth-child(2) { font-weight: 600; }
+.cours .pr { white-space: nowrap; color: #353c4a; }
+.cours .lnk { font-size: 7.5pt; max-width: 60mm; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.cn { font-size: 7.2pt; color: #a2391f; font-weight: 500; }
+.miss { color: #98a0ae; }
+.src-list li { margin-bottom: 5px; }
+
+.pq { font-size: 7.9pt; border: 1px dashed var(--c); border-radius: 4px; padding: 4px 8px; margin-bottom: 4px; line-height: 1.5; }
+.pq-h { color: var(--c); margin-right: 4px; }
+.pq-no { color: #7a8292; }
+</style></head><body>
+
+  <section class="page cover">
+    <div class="classif">RAPPORT DE RENSEIGNEMENT · S9 · FMPM · promo 2022-2023</div>
+    <h1>Examens S9 — session normale de janvier 2027</h1>
+    <p class="sub">Point de situation au samedi 19 décembre 2026. Tout ce qui compte avant l'examen : dates, règles de validation, consignes des professeurs, cours avec leur professeur et leur lien Drive, priorités tirées de 72 épreuves passées.</p>
+
+    <div class="bluf">
+      <h2>L'essentiel (BLUF)</h2>
+      <ol>
+        <li><b>4 épreuves en 15 jours</b> : Gynéco-Obstétrique <b>lundi 4/01 (J-16)</b> · Santé mentale jeudi 7/01 · Réanimation mardi 12/01 · ORL-Ophtalmo-Maxillo lundi 18/01.</li><li><b>Piège du calendrier</b> : 2 jours seulement entre Gynéco et Santé mentale. La psychiatrie se commence <b>maintenant</b>, en tâche de fond (1 à 2 h par jour).</li><li><b>Valider</b> = module ≥ 10/20 <b>et</b> chaque sous-module ≥ 7/20, sinon sous-module éliminé. Gynéco : viser 13/25 en gynéco <i>et</i> 13/25 en obstétrique, jamais moins de 9/25 dans l'un des deux.</li><li><b>Les anciens QE prédisent l'examen</b> : dans chaque module, environ un cours sur quatre a fourni la moitié des questions. Ces cours « A » passent en premier (p. 4).</li><li><b>Consignes connues</b> : Benali = 8 QCU (rouge, gras et anciens QE) · Rhezali = tout le cours d'intoxications, surtout les toxidromes · Abouchadi = ses anciens QCM (il reprend la partie de Mansouri) · Asmouki ≈ 10 Q, questions déposées à la fin des cours.</li>
+      </ol>
+    </div>
+
+    <h2>Calendrier</h2>
+    <table class="tbl cal">
+      <thead><tr><th>Date</th><th>Module</th><th class="num">Reste</th><th class="num">Cours</th><th class="num">Cours A*</th></tr></thead>
+      <tbody><tr><td class="dd"><b>lundi 4 janvier</b></td><td><span class="dot" style="background:#b0306a"></span>Gynécologie - Obstétrique</td>
+      <td class="num"><b>J-16</b></td><td class="num">48</td><td class="num">14</td></tr><tr><td class="dd"><b>jeudi 7 janvier</b></td><td><span class="dot" style="background:#5b3fa8"></span>Santé mentale</td>
+      <td class="num"><b>J-19</b></td><td class="num">36</td><td class="num">8</td></tr><tr><td class="dd"><b>mardi 12 janvier</b></td><td><span class="dot" style="background:#c0392b"></span>Urgences - Réanimation - Soins palliatifs - Chirurgie plastique</td>
+      <td class="num"><b>J-24</b></td><td class="num">34</td><td class="num">10</td></tr><tr><td class="dd"><b>lundi 18 janvier</b></td><td><span class="dot" style="background:#1f7a8c"></span>ORL - Maxillo-facial - Ophtalmologie</td>
+      <td class="num"><b>J-30</b></td><td class="num">36</td><td class="num">9</td></tr></tbody>
+    </table>
+    <p class="note">Jours libres entre deux épreuves : Gynéco-Obs → Santé mentale : <b>2 j</b> · Santé mentale → Réanimation : <b>4 j</b> · Réanimation → ORL-Ophtalmo-Maxillo : <b>5 j</b>. *Cours A = le petit groupe de cours qui a fourni la moitié des questions des épreuves passées (voir p. 4).</p>
+
+    <h2>Liens directs</h2>
+    <div class="links">
+      <div class="lk"><b><a href="https://tr.ee/2pZuuCDXp8">Linktree promo 22-23</a></b><span>Point d'entrée : planning, drives, recensement</span></div><div class="lk"><b><a href="https://drive.google.com/drive/folders/1sibo7vHJPgZAKcamPSjhK7W1HwnK4mWo">Drive S9 26-27</a></b><span>Cours de l'année par module puis par professeur, enregistrements, examens 2026</span></div><div class="lk"><b><a href="https://round-coast-348.notion.site/recensesement-s9-3d128133010d802783b6da14847f4ccb?source=copy_link">Recensement S9 (Notion)</a></b><span>Recensement digital de la promo</span></div><div class="lk"><b><a href="https://drive.google.com/drive/folders/1SZFtGIrWt2wkrKlKLwX8Nv5zw66KxshO">Épreuves Normal 2026</a></b><span>Les 4 sujets de l'an dernier : examen blanc idéal</span></div><div class="lk"><b><a href="https://drive.google.com/drive/folders/1Um5s7TO32tfjbqFd3SfsTDbk067L1mMZ">Poly d'examens S9 (2015-2025)</a></b><span>Annales par module, 2020-2025 + 2015-2019</span></div><div class="lk"><b><a href="https://drive.google.com/drive/folders/1xh6FW-0P5Pw9Z-MaV_oFc-_y4dKLfyHM">Enregistrements 2026-27</a></b><span>Audios des cours de cette année (sono)</span></div><div class="lk"><b><a href="https://achma-learning.github.io/qe/">Banque QE (entraînement)</a></b><span>Questions passées corrigées, filtrables par cours, mode examen noté /20</span></div><div class="lk"><b><a href="http://wd.fmpm.uca.ma/fmpm/planning/med.pdf">Planning FMPM</a></b><span>Planning officiel (médecine)</span></div>
+    </div>
+  </section>
+  <section class="page">
+    <h2 class="h">1 · Combien faut-il pour valider ?</h2>
+    <div class="grid2">
+      <div class="box">
+        <h4>Règle du module</h4>
+        <ul>
+          <li><b>Module acquis</b> = note du module <b>≥ 10/20</b> <i>et</i> chaque élément (sous-module) <b>≥ 7/20</b>.</li>
+          <li>Un élément <b>&lt; 7/20 est éliminatoire</b> : jamais compensé, refait au rattrapage même si le module a 10.</li>
+          <li>Module &lt; 10 : <b>tous</b> ses éléments repassent au rattrapage (même ceux ≥ 10).</li>
+          <li>Pas de compensation entre éléments d'un même module.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h4>Compensation et capitalisation</h4>
+        <ul>
+          <li>Un module se compense s'il a <b>≥ 7/20</b> et si la <b>moyenne de l'année ≥ 10/20</b>.</li>
+          <li><b>2 modules compensés au maximum</b>, décidé à la délibération de fin d'année (jamais au 1<sup>er</sup> partiel).</li>
+          <li>En cas de redoublement : module majeur gardé si <b>≥ 12/20</b>, mineur si ≥ 10/20.</li>
+          <li>TD/TP (si l'enseignant en compte) : 10 à 20 % de la note du module.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Seuils ci-dessous en <b>nombre de bonnes réponses</b>. Élément noté linéairement (bonnes ÷ questions × 20) : valider = ⌈50 %⌉, plancher 7/20 = ⌈35 %⌉. Épreuve unique de 50 Q au barème officiel : 30 = 10,00/20, 22 = 7,25/20. Le nombre de questions par élément varie un peu d'une année à l'autre : comptez sur l'épreuve réelle.</p>
+    <div class="grid2"><div class="rule-mod" style="border-color:#b0306a">
+      <h4>Gynécologie - Obstétrique <small>lundi 4 janvier</small></h4>
+      <table class="tbl mini">
+        <thead><tr><th>Élément</th><th class="num">Q</th><th class="num">Valider</th><th class="num">Plancher</th></tr></thead>
+        <tbody><tr><td>Gynécologie</td><td class="num">25</td><td class="num"><span class="chip val">≥ 13</span></td><td class="num"><span class="chip comp">≥ 9</span></td></tr><tr><td>Obstétrique</td><td class="num">25</td><td class="num"><span class="chip val">≥ 13</span></td><td class="num"><span class="chip comp">≥ 9</span></td></tr></tbody>
+      </table>
+      <p class="note">Les deux éléments sont éliminatoires séparément : 13/25 dans chacun = 10,4/20 partout.</p>
+    </div><div class="rule-mod" style="border-color:#5b3fa8">
+      <h4>Santé mentale <small>jeudi 7 janvier</small></h4>
+      <table class="tbl mini">
+        <thead><tr><th>Épreuve</th><th class="num">Q</th><th class="num">Valider</th><th class="num">Compensable</th></tr></thead>
+        <tbody><tr><td>Épreuve unique (50 Q, barème officiel)</td><td class="num">50</td><td class="num"><span class="chip val">≥ 30</span></td><td class="num"><span class="chip comp">≥ 22</span></td></tr></tbody>
+      </table>
+      <p class="note">Épreuve unique notée au barème : 30 bonnes = 10/20 ; 22 bonnes = 7,25/20 (compensable si moyenne de l'année ≥ 10).</p>
+    </div><div class="rule-mod" style="border-color:#c0392b">
+      <h4>Urgences - Réanimation - Soins palliatifs - Chirurgie plastique <small>mardi 12 janvier</small></h4>
+      <table class="tbl mini">
+        <thead><tr><th>Élément</th><th class="num">Q</th><th class="num">Valider</th><th class="num">Plancher</th></tr></thead>
+        <tbody><tr><td>Urgences Réa + Chir plastique</td><td class="num">40</td><td class="num"><span class="chip val">≥ 20</span></td><td class="num"><span class="chip comp">≥ 14</span></td></tr><tr><td>Soins palliatifs</td><td class="num">10</td><td class="num"><span class="chip val">≥ 5</span></td><td class="num"><span class="chip comp">≥ 4</span></td></tr></tbody>
+      </table>
+      <p class="note">Soins palliatifs = seulement 10 Q mais éliminatoire : 4 bonnes minimum, 5 pour valider.</p>
+    </div><div class="rule-mod" style="border-color:#1f7a8c">
+      <h4>ORL - Maxillo-facial - Ophtalmologie <small>lundi 18 janvier</small></h4>
+      <table class="tbl mini">
+        <thead><tr><th>Élément</th><th class="num">Q</th><th class="num">Valider</th><th class="num">Plancher</th></tr></thead>
+        <tbody><tr><td>ORL</td><td class="num">17–19</td><td class="num"><span class="chip val">≥ 9–10</span></td><td class="num"><span class="chip comp">≥ 6–7</span></td></tr><tr><td>Maxillo</td><td class="num">13–15</td><td class="num"><span class="chip val">≥ 7–8</span></td><td class="num"><span class="chip comp">≥ 5–6</span></td></tr><tr><td>Ophtalmo</td><td class="num">17–18</td><td class="num"><span class="chip val">≥ 9</span></td><td class="num"><span class="chip comp">≥ 6–7</span></td></tr></tbody>
+      </table>
+      <p class="note">Trois éléments éliminatoires séparément : n'en sacrifier aucun (Maxillo est le plus court : 5–6 bonnes minimum).</p>
+    </div></div>
+    <p class="note">Source : règles FMPM (« Modalités de validation », barème de correction) telles qu'appliquées par le mode Examen de la banque QE. L'affichage officiel de la faculté fait foi.</p>
+  </section>
+  <section class="page">
+    <h2 class="h">2 · Consignes des professeurs (renseignement terrain)</h2>
+    <p class="note">Messages transmis au groupe de la promo. « Fiabilité élevée » = propos rapportés directement après le cours. Le reste du module : aucune consigne connue → base = anciens QE.</p>
+    
+    <div class="intel" style="border-color:#b0306a">
+      <div class="intel-h"><b>Pr Asmouki</b> · Gynécologie <span class="src">14/12 · fiabilité élevée</span></div>
+      <ul><li>Cours « Puberté » <b>annulé</b>.</li><li>QE pas encore rédigé : format (QCM ou QCU) et nombre de questions <b>non fixés</b>, environ 10 questions.</li><li>À la fin de chaque cours, il a déposé des <b>questions à réviser</b>.</li></ul>
+      <div class="act">→ Refaire toutes ses questions de fin de cours (dans ses supports 2026), puis ses anciens QE (« paragraphe QE Asmouki » 1 et 2, « révision QCM - Asmouki »). Quatre de ses cours sont parmi les plus tombés du module : Tumeurs du sein (47 Q), Infections et grossesse (44), PID (41), Contraception (36).</div>
+    </div>
+    <div class="intel" style="border-color:#c0392b">
+      <div class="intel-h"><b>Pr Rhezali</b> · Réanimation · Intoxications aiguës <span class="src">17/12 · fiabilité élevée</span></div>
+      <ul><li>Cours non terminé en amphi, mais <b>l'examen porte sur l'ensemble du cours</b>.</li><li>Questions <b>directes, sans pièges</b>.</li><li>Bien mémoriser la <b>première partie : les toxidromes</b>.</li><li>Disponible pour une <b>séance à distance</b> si la promo le demande.</li></ul>
+      <div class="act">→ Intoxications aiguës est le 2<sup>e</sup> cours le plus tombé du module (63 Q en 17 épreuves). Apprendre le support entier et demander la séance à distance tôt, avant le 12/01.</div>
+    </div>
+    <div class="intel" style="border-color:#5b3fa8">
+      <div class="intel-h"><b>Pr Benali</b> · Santé mentale · Psychopharmacologie <span class="src">19/12 · fiabilité élevée</span></div>
+      <ul><li><b>8 questions, format QCU</b> (une seule bonne réponse).</li><li>Se baser sur les <b>anciens QE</b> et sur <b>ce qui est en rouge et en gras</b> dans le cours.</li></ul>
+      <div class="act">→ Antidépresseurs (61 Q, tombés à chacune des 19 épreuves) et antipsychotiques (44 Q) d'abord. Relire seulement le rouge et le gras des 6 supports, plus son « Épreuve Santé Mentale 2025-2026 » (Drive, dossier Pr Benali) et le fichier « Paragraphes QE Ben Ali ».</div>
+    </div>
+    <div class="intel" style="border-color:#1f7a8c">
+      <div class="intel-h"><b>Pr Abouchadi</b> · Maxillo-facial <span class="src">19/12 · fiabilité élevée</span></div>
+      <ul><li>A repris la partie du <b>Pr Mansouri</b> (urgences faciales, fractures du massif facial, fracture mandibulaire).</li><li>Se baser sur <b>ses anciens QCM</b> pour les cours de sa partie ; il ne va <b>pas piéger</b>.</li></ul>
+      <div class="act">→ Ses anciens QCM sont regroupés dans « paragraphes Qe Prof Abouchadi » (et « Menssouri » pour la partie reprise) : lien sur la page du module. Fracture mandibulaire (39 Q) et fractures du massif facial (37 Q) sont parmi les cours les plus tombés du module.</div>
+    </div>
+    <h2 class="h">3 · Documents « or » à ouvrir en premier</h2>
+    <ul class="res"><li><a href="https://drive.google.com/drive/folders/13CLP_vKvlbRpJIH7J9ZTXDw3e_Et-aJN">Paragraphes QE de chaque professeur</a> — anciens QE regroupés par professeur (compilation d'étudiants) : exactement ce que demandent les Pr Benali et Abouchadi. Lien direct par professeur sur chaque page de module</li><li><a href="https://drive.google.com/file/d/1oWIKMuBIQ1AzTN8t0shDL4F8BMrRU8wt/view">Épreuve Santé Mentale 2025-2026 — Pr Benali</a> — son épreuve de l'an dernier : le meilleur indice sur ses 8 QCU</li><li><a href="https://drive.google.com/drive/folders/1SZFtGIrWt2wkrKlKLwX8Nv5zw66KxshO">Épreuves Normal 2026 (4 modules)</a> — à faire en conditions réelles (60 min) à J-2 de chaque épreuve</li><li><a href="https://drive.google.com/drive/folders/1n3MA-ic_LZSXx4lhDGVK2eKxPDN8DyK7">QE S9 par module (compilations d'étudiants)</a> — QE Maxillo, ORL, Ophtalmo, psychiatrie, réanimation, soins palliatifs, chirurgie plastique</li><li><a href="https://drive.google.com/drive/folders/1Um5s7TO32tfjbqFd3SfsTDbk067L1mMZ">Poly d'examens S9 2020-2025</a> — annales complètes par module</li><li><a href="https://drive.google.com/file/d/1Sn9x64zhwcWIPIrWl9iIyto3TqKpof-j/view">Ophtalmo : support « révision » du Pr Belghmaidi</a> — séance de révision 2026-27 (audio dans Enregistrements)</li><li><a href="https://drive.google.com/file/d/1jxlzgtQv7NPzDTGnshLaKLUBKlTE30UH/view">ORL : situations cliniques (PDF + audio)</a> — cas cliniques présentés en cours</li><li><a href="https://drive.google.com/file/d/1fI33rP_2avDaxKO2NeLFhgizXvFQfCbZ/view">Gynéco : enregistrement « Qcm Boukhanni » (2025-26)</a> — séance QCM du professeur</li><li><a href="https://drive.google.com/file/d/1iBOe7haJjguIa30-LDW4VIsBLH2feX4o/view">Psychiatrie : « Personnalités patho + QE, révision » — Pr Manoudi (2025-26)</a> — séance de révision avec QE</li><li><a href="https://drive.google.com/file/d/1o5hoRyeCRk2YvEZwpPHcKfH7qV5VAt_R/view">Réa : « QCM révision 2025 » — Pr Younous</a> — QCM de révision du professeur</li></ul>
+  </section>
+  <section class="page">
+    <h2 class="h">4 · Plan de bataille (samedi 19 décembre → lundi 18 janvier)</h2>
+    <table class="tbl plan">
+      <thead><tr><th>Période</th><th>Objectif principal</th><th>En parallèle</th></tr></thead>
+      <tbody><tr><td class="dd"><b>sam 19/12 → mer 30/12</b></td><td><b>Gynéco-Obstétrique</b> : cours A puis B (4 à 5 cours par jour), chaque cours suivi de ses QE.</td><td>Santé mentale : un cours A par soir (dépression, bipolaire, antidépresseurs, trouble panique, TCA, antipsychotiques…).</td></tr><tr><td class="dd"><b>jeu 31/12 → dim 3/01</b></td><td>Gynéco : cours C en survol, questions de fin de cours du Pr Asmouki ; <b>épreuve Normal 2026 chronométrée</b> le 2/01, puis revoir chaque erreur.</td><td>Santé mentale : 1 h par jour.</td></tr><tr><td class="dd"><b>lun 4/01</b></td><td><b>ÉPREUVE Gynécologie - Obstétrique</b></td><td>Soir : repos, puis fiche d'erreurs de psychiatrie.</td></tr><tr><td class="dd"><b>mar 5 → mer 6/01</b></td><td><b>Santé mentale</b> : cours A et B restants, rouge et gras du Pr Benali, QE par cours ; épreuve 2026 chronométrée le 6/01.</td><td>—</td></tr><tr><td class="dd"><b>jeu 7/01</b></td><td><b>ÉPREUVE Santé mentale</b></td><td>—</td></tr><tr><td class="dd"><b>ven 8 → lun 11/01</b></td><td><b>Réanimation</b> : cours A (cicatrisation, intoxications, traumatisé grave, brûlures, AAG…) puis soins palliatifs (10 Q, éliminatoire) ; épreuve 2026 le 11/01.</td><td>Séance à distance du Pr Rhezali si elle est organisée.</td></tr><tr><td class="dd"><b>mar 12/01</b></td><td><b>ÉPREUVE Urgences - Réanimation - SP - Chir. plastique</b></td><td>—</td></tr><tr><td class="dd"><b>mer 13 → dim 17/01</b></td><td><b>ORL-Ophtalmo-Maxillo</b> : les trois éléments à niveau (chacun éliminatoire) ; Maxillo = anciens QCM du Pr Abouchadi ; épreuve 2026 le 17/01.</td><td>Ophtalmo : support « révision » du Pr Belghmaidi.</td></tr><tr><td class="dd"><b>lun 18/01</b></td><td><b>ÉPREUVE ORL - Maxillo-facial - Ophtalmologie</b></td><td>Fin de session.</td></tr></tbody>
+    </table>
+    <div class="grid2">
+      <div class="box"><h4>Méthode pour chaque cours</h4><ol><li>Faire d'abord les QE du cours, à froid (5 min) : vous savez ce que vous cherchez avant de lire.</li><li>Lire le support du professeur de cette année (lien du tableau) : rouge et gras, tableaux, chiffres, CAT.</li><li>Refaire les QE ; chaque erreur devient une ligne d'une <b>fiche d'erreurs</b> (une par module).</li><li>J-2 : épreuve complète chronométrée (60 min). J-1 : fiche d'erreurs et cours A seulement.</li><li>Pourquoi ça marche : <i>l'effet test</i>. Se tester retient mieux que relire (Roediger et Karpicke, 2006). Relire donne l'illusion de savoir, le QE la dissipe.</li></ol></div>
+      <div class="box"><h4>Lire les priorités</h4><ul>
+        <li><span class="tier tA">A</span> les cours qui, ensemble, ont donné <b>50 %</b> des questions passées — à maîtriser absolument.</li>
+        <li><span class="tier tB">B</span> les suivants, jusqu'à <b>80 %</b> des questions.</li>
+        <li><span class="tier tC">C</span> les 20 % restants : survol + QE.</li>
+        <li><span class="tier t0">jamais</span> aucune question connue : lecture rapide (un professeur peut quand même le poser, surtout un cours nouveau).</li>
+        <li>« QE » = questions passées classées sur ce cours · nombre d'épreuves où il est tombé.</li>
+      </ul></div>
+    </div>
+    <div class="box pareto"><h4>Loi de Pareto, chiffrée</h4><ul><li><b>Gynéco-Obs</b> : 14 cours sur 48 (29 %) ont fourni la moitié des 954 questions de 19 épreuves.</li><li><b>Santé mentale</b> : 8 cours sur 36 (22 %) ont fourni la moitié des 941 questions de 19 épreuves.</li><li><b>Réanimation</b> : 10 cours sur 34 (29 %) ont fourni la moitié des 798 questions de 17 épreuves.</li><li><b>ORL-Ophtalmo-Maxillo</b> : 9 cours sur 36 (25 %) ont fourni la moitié des 880 questions de 17 épreuves.</li></ul></div>
+  </section>
+  <section class="page mod" style="--c:#b0306a">
+    <div class="mod-h">
+      <div><div class="kick">lundi 4 janvier 2027 · J-16</div><h2>Gynécologie - Obstétrique</h2></div>
+      <div class="mod-l"><a href="https://drive.google.com/drive/folders/1DmeLtxTg8gOTBgBMSKuoLl_FniGqnJ64">Cours 2026-27</a><a href="https://achma-learning.github.io/qe/modules/s9-gyneco-obstetricale.html">S'entraîner (QE)</a><a href="https://drive.google.com/file/d/128RIfl0QF45ySffkikYuzadgBHZaC2CL/view">Épreuve 2026</a><a href="https://drive.google.com/file/d/1tDWKidxEWr2Vgef-Z7Ab6yyhP_q2NmLx/view">Poly 2020-2025</a></div>
+    </div>
+    <div class="mod-sum">
+      <div><b>Format</b> 50 Q (QCM/QCU), 60 min · 2 éléments : Gynécologie 25 Q + Obstétrique 25 Q</div>
+      <div><b>Pour valider</b> Gynécologie ≥ 13/25 · Obstétrique ≥ 13/25</div>
+      <div><b>Historique</b> 954 questions classées sur 19 épreuves (2016 → 2026)</div>
+    </div>
+    <div class="mod-intel"><b>Pr Asmouki</b> : ≈ 10 Q, format pas encore fixé ; réviser les questions déposées en fin de cours ; Puberté annulé.</div>
+    <div class="top"><b>Cours A (la moitié des questions) :</b> HTA gravidique <small>(51)</small> · Tumeurs du sein <small>(47)</small> · Infections et grossesse <small>(44)</small> · Maladies inflammatoires du pelvis <small>(41)</small> · Allo-immunisation fœto-maternelle <small>(40)</small> · Contraception <small>(36)</small> · Grossesse extra-utérine (GEU) <small>(34)</small> · Hématome rétro-placentaire (HRP) <small>(33)</small> · Placenta praevia <small>(29)</small> · Cancer du col de l'utérus <small>(26)</small> · Anomalies du liquide amniotique <small>(26)</small> · Suites de couches normales et pathologiques <small>(26)</small> · Diabète et grossesse <small>(25)</small> · Cardiopathies et grossesse <small>(25)</small></div>
+    <div class="pq"><b class="pq-h">Anciens QE par professeur</b> <b>Pr Asmouki</b> <a href="https://drive.google.com/file/d/13FW60g-b1jko7fZ4ItxSMCO8rBDx-qtF/view">QE Asmouki</a>, <a href="https://drive.google.com/file/d/13Km7fe6gsyduAseY3VLABGjYRJON7Cpv/view">QE Asmouki 2</a>, <a href="https://drive.google.com/file/d/13NC8laCohSsi6Qji4hC84q2iRIjBZsQC/view">révision QCM</a> · <b>Pr Soummani</b> <a href="https://drive.google.com/file/d/10LaGhPvlwEUu-_LqLdjzkoO1ilLDBBhm/view">QE Soummani</a> · <b>Pr Harou</b> <a href="https://drive.google.com/file/d/14m1q7xb-xyBpKGWPkI3AWZo7gFmNX2qE/view">QE Harou</a> · <b>Pr Fakhir</b> <a href="https://drive.google.com/file/d/10APM2HUnZwknWXKUTMqllhfhF1wUxoPH/view">QE Fakhir</a><span class="pq-no"> · pas de compilation : Pr Aboulfalah, Pr Boukhanni, Pr Bassir</span></div>
+    <h3 class="sm">Gynécologie <small>18 cours</small></h3>
+    <table class="tbl cours">
+      <thead><tr><th class="num">#</th><th>Cours</th><th>Professeur</th><th class="num">QE</th><th class="num">Prio.</th><th>Support (Drive)</th></tr></thead>
+      <tbody><tr class="">
+        <td class="num">1</td><td>Cycle menstruel</td><td class="pr">Pr Asmouki</td>
+        <td class="num">13<small> · 5</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1pMgZXSdLeccvx7VWI7AFi1BPaj8cj7vb/view">1Cycle_menstruel5e_annee_2026.pdf</a></td></tr><tr class="">
+        <td class="num">2</td><td>Puberté<div class="cn">Cours annulé par le professeur (14/12)</div></td><td class="pr">Pr Asmouki</td>
+        <td class="num">2<small> · 1</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><span class="miss">pas de fichier → <a href="https://drive.google.com/drive/folders/1DmeLtxTg8gOTBgBMSKuoLl_FniGqnJ64">dossier du module</a></span></td></tr><tr class="">
+        <td class="num">3</td><td>Aménorrhée</td><td class="pr">Pr Asmouki</td>
+        <td class="num">15<small> · 9</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/16QGT0phOa1xGr5GYId8aiCFI4HKtv5iA/view">Amenorrhees_5e_annee 26.pptx</a></td></tr><tr class="hot">
+        <td class="num">4</td><td>Contraception</td><td class="pr">Pr Asmouki</td>
+        <td class="num">36<small> · 15</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1xlo7vNR685GGKgr_mioG0QVOeBnCG6N8/view">2Contraception_5e_annee_2026.pdf</a></td></tr><tr class="">
+        <td class="num">5</td><td>Ménopause</td><td class="pr">Pr Asmouki</td>
+        <td class="num">9<small> · 5</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1IJ990AqDvSt2H1giA_HS30dJenLk1GPN/view">Menopause_5e_annee2026 fin.pptx</a></td></tr><tr class="hot">
+        <td class="num">6</td><td>Maladies inflammatoires du pelvis</td><td class="pr">Pr Asmouki</td>
+        <td class="num">41<small> · 17</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1XzkB6gS2O8tIAwplgojwfkXl_ViuyiSx/view">pid 26.pptx</a></td></tr><tr class="">
+        <td class="num">7</td><td>Infections urinaires</td><td class="pr">Pr Asmouki</td>
+        <td class="num">—</td><td class="num"><span class="tier t0">jamais</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1o42qIIJWNd2WnqJBamckX9jJb39XLGmZ/view">Infections_urinaires_grossesse_Marrakech2…</a></td></tr><tr class="hot">
+        <td class="num">8</td><td>Tumeurs du sein</td><td class="pr">Pr Asmouki</td>
+        <td class="num">47<small> · 11</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1YaNjRj8ccJo_ISY3mcDDO3dwGMZPj_8a/view">Les tumeurs mammaires – Cours 5e année.pp…</a></td></tr><tr class="">
+        <td class="num">9</td><td>Fibromes utérins</td><td class="pr">Pr Soummani</td>
+        <td class="num">24<small> · 16</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1qPXKfjC_Ut61Q4uGiVaP-0Vg8VGx9JvL/view">fibromes.pptx</a></td></tr><tr class="">
+        <td class="num">10</td><td>Les endométrioses</td><td class="pr">Pr Soummani</td>
+        <td class="num">21<small> · 15</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1_wNhkgrkOAA1XbdFYRbjiaLl0CzEGLCl/view">Les endométrioses.pptx</a></td></tr><tr class="">
+        <td class="num">11</td><td>Tumeurs de l'ovaire</td><td class="pr">Pr Harou</td>
+        <td class="num">16<small> · 10</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1WAR0ZISvZGTq_F1ORtWLJf-NadjPcLNs/view">Tumeurs_ovariennes_cours_5e_annee.pdf</a></td></tr><tr class="">
+        <td class="num">12</td><td>Cancer de l'endomètre</td><td class="pr">Pr Soummani</td>
+        <td class="num">22<small> · 15</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1YMt9pHZeP6OXYLaR_IS6muN3m79PeS6K/view">Cancers de l’endomètre (2).pptx</a></td></tr><tr class="hot">
+        <td class="num">13</td><td>Cancer du col de l'utérus<div class="cn">Pas de support cette année : ancien support</div></td><td class="pr">Pr Aboulfalah (2024-25)</td>
+        <td class="num">26<small> · 13</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1yfd9Kgv2xdWRCG11-f1WeJA0HQiZVfcZ/view">cancer du col utérin 2024 Pr Aboulfalah.p…</a></td></tr><tr class="">
+        <td class="num">14</td><td>Cancer de la vulve</td><td class="pr">Pr Soummani</td>
+        <td class="num">11<small> · 9</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1QSjxj1x83FiKqUQCEKEK3oiI7XP2JTH7/view">Cancers de la vulve..ppt</a></td></tr><tr class="">
+        <td class="num">15</td><td>Maladie trophoblastique gestationnelle</td><td class="pr">Pr Soummani</td>
+        <td class="num">12<small> · 8</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1fvd9ohY2V-_S_hPXXxJAaC4e_D4_x0WO/view">Maladie trophoblastique gestationnelle2 (…</a></td></tr><tr class="hot">
+        <td class="num">16</td><td>Grossesse extra-utérine (GEU)</td><td class="pr">Pr Soummani</td>
+        <td class="num">34<small> · 15</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1hi468pVTa_Djeu2HPcUbw-mx0YcyhlC3/view">Grossesse extra-utérine_.pptx</a></td></tr><tr class="">
+        <td class="num">17</td><td>Prolapsus génitaux</td><td class="pr">Pr Boukhanni</td>
+        <td class="num">20<small> · 11</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1_5m_qMtkErKzqN71fC_HhYqVFCdvM_R9/view">le prolapsus génétal 2026.pdf</a></td></tr><tr class="">
+        <td class="num">18</td><td>Tuberculose génitale</td><td class="pr">Pr Harou</td>
+        <td class="num">11<small> · 10</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1mCnw6Hty-3MSWpaO1pVk1sBoZnkFC89j/view">tubeculose génitale de la femme.pdf</a></td></tr></tbody>
+    </table><h3 class="sm">Obstétrique <small>30 cours</small></h3>
+    <table class="tbl cours">
+      <thead><tr><th class="num">#</th><th>Cours</th><th>Professeur</th><th class="num">QE</th><th class="num">Prio.</th><th>Support (Drive)</th></tr></thead>
+      <tbody><tr class="">
+        <td class="num">1</td><td>Suivi de la grossesse et consultations prénatales</td><td class="pr">Pr Fakhir</td>
+        <td class="num">22<small> · 13</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1nDlW3DQtpHix8jXQdEjo9ijTwzGYMNtq/view">Rythme de suivie CPN.pptx</a></td></tr><tr class="">
+        <td class="num">2</td><td>Grossesse normale<div class="cn">Pas de support propre : voir « Suivi de la grossesse » (Pr Fakhir)</div></td><td class="pr">—</td>
+        <td class="num">12<small> · 12</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><span class="miss">pas de fichier → <a href="https://drive.google.com/drive/folders/1DmeLtxTg8gOTBgBMSKuoLl_FniGqnJ64">dossier du module</a></span></td></tr><tr class="">
+        <td class="num">3</td><td>Travail normal</td><td class="pr">Pr Boukhanni</td>
+        <td class="num">16<small> · 9</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1tBrbuWeW_JuTjeeXVhG7nSPdEWkVgahh/view">Travail normal 2026 Pr Boukhanni.pdf</a></td></tr><tr class="">
+        <td class="num">4</td><td>Les éléments mécaniques de l'accouchement</td><td class="pr">Pr Boukhanni</td>
+        <td class="num">16<small> · 15</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1QBLS-HT6lLUmQbV2ecCCnP1UbP9N6Ycd/view">les élements mecanique d'accouchement.pdf</a></td></tr><tr class="">
+        <td class="num">5</td><td>Délivrance normale et pathologique<div class="cn">Pas de support cette année : ancien support</div></td><td class="pr">Pr Bassir (ancien)</td>
+        <td class="num">24<small> · 11</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1m4YmCmXjIYH0vrNOvUtDraAGhcOpaO9J/view">Délivrance normale et pathologique.pdf</a></td></tr><tr class="">
+        <td class="num">6</td><td>Les avortements spontanés<div class="cn">Aucun support trouvé dans le Drive</div></td><td class="pr">—</td>
+        <td class="num">16<small> · 9</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><span class="miss">pas de fichier → <a href="https://drive.google.com/drive/folders/1DmeLtxTg8gOTBgBMSKuoLl_FniGqnJ64">dossier du module</a></span></td></tr><tr class="">
+        <td class="num">7</td><td>Menace d'accouchement prématuré (MAP)</td><td class="pr">Pr Boukhanni</td>
+        <td class="num">23<small> · 15</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1RTxxBqxq9EFnd1eQBTgsVwx3iC6k_eF3/view">LA MENACE D_ACCOUCHEMENT PRÉMATURÉ.pdf</a></td></tr><tr class="">
+        <td class="num">8</td><td>Rupture prématurée des membranes</td><td class="pr">Pr Boukhanni</td>
+        <td class="num">12<small> · 12</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1RLFXuRop9w8fa3OMbX4_12pfhAt1Jv5F/view">Rupture prématurée des membranes bouk.pptx</a></td></tr><tr class="hot">
+        <td class="num">9</td><td>Placenta praevia</td><td class="pr">Pr Boukhanni</td>
+        <td class="num">29<small> · 14</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1NRn3l9W2C8B4veJ9tAtkFih34GjCQdTj/view">PLACENTA PRAEVIA.pdf</a></td></tr><tr class="hot">
+        <td class="num">10</td><td>Hématome rétro-placentaire (HRP)</td><td class="pr">Pr Fakhir / Pr Boukhanni</td>
+        <td class="num">33<small> · 15</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1gY7zlFGMkpNOpNdopg6WWJZ4SIrDi-9f/view">Hématome rétroplacentaire .pptx</a></td></tr><tr class="hot">
+        <td class="num">11</td><td>Infections et grossesse</td><td class="pr">Pr Asmouki</td>
+        <td class="num">44<small> · 16</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1o42qIIJWNd2WnqJBamckX9jJb39XLGmZ/view">Infections_urinaires_grossesse_Marrakech2…</a></td></tr><tr class="hot">
+        <td class="num">12</td><td>Diabète et grossesse</td><td class="pr">Pr Asmouki</td>
+        <td class="num">25<small> · 12</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1nf4-zoGpyD3HmDY5JUlHLNfj_YU9S6uH/view">diabete et grossesse26.pptx</a></td></tr><tr class="hot">
+        <td class="num">13</td><td>Cardiopathies et grossesse</td><td class="pr">Pr Fakhir</td>
+        <td class="num">25<small> · 17</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1EdL9PZw0NWlTvQMIXkWSJNBFzOFA5Q4I/view">CARDIOPATHIES ET GROSSESSE .pptx</a></td></tr><tr class="hot">
+        <td class="num">14</td><td>HTA gravidique</td><td class="pr">Pr Soummani</td>
+        <td class="num">51<small> · 19</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1GQY4XaY-17_f7NdYeX1CvVxyvK45lV8h/view">Hypertensions artérielles gravidique 2007…</a></td></tr><tr class="">
+        <td class="num">15</td><td>Grossesses multiples</td><td class="pr">Pr Fakhir</td>
+        <td class="num">18<small> · 12</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1OFNyyZfGBSJSH1SawJ5wEIZ8dw_Qf7NV/view">Grossesses multiples .pptx</a></td></tr><tr class="">
+        <td class="num">16</td><td>Grossesses prolongées et dépassement de terme</td><td class="pr">Pr Fakhir</td>
+        <td class="num">19<small> · 17</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1wecIlV8Ac7ueVc8PN08WScQz_sF9WnFH/view">Grossesse prolongée .pptx</a></td></tr><tr class="hot">
+        <td class="num">17</td><td>Anomalies du liquide amniotique</td><td class="pr">Pr Harou</td>
+        <td class="num">26<small> · 14</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1d9Mb3BBKm2iyTPqqL7NKT1SRKJgblnz4/view">Anomalies_liquide_amniotique_5e_annee.pdf</a></td></tr><tr class="hot">
+        <td class="num">18</td><td>Allo-immunisation fœto-maternelle</td><td class="pr">Pr Harou</td>
+        <td class="num">40<small> · 15</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1fShgBfARpRSDaTpGNVzoNXrz85Y54cdJ/view">Allo-immunisation_foeto-maternelle_5e_ann…</a></td></tr><tr class="">
+        <td class="num">19</td><td>Rythme cardiaque fœtal et hypoxie fœtale</td><td class="pr">Pr Harou</td>
+        <td class="num">16<small> · 14</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1Z1VbHlFyMv3hl6LTHjh4t8WUI6r8m9OI/view">Asphyxie_Foetale_2025 copie.pdf</a></td></tr><tr class="">
+        <td class="num">20</td><td>Asphyxie périnatale</td><td class="pr">Pr Harou</td>
+        <td class="num">3<small> · 3</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1Z1VbHlFyMv3hl6LTHjh4t8WUI6r8m9OI/view">Asphyxie_Foetale_2025 copie.pdf</a></td></tr><tr class="">
+        <td class="num">21</td><td>RCIU<div class="cn">Ancien support</div></td><td class="pr">Pr Aboulfalah (2024-25)</td>
+        <td class="num">6<small> · 3</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1V3eQ61FhbZR56RFTm3c-wGFQp5AGadfu/view">asphyxie périnatale et RCIU 2024.pptx</a></td></tr><tr class="">
+        <td class="num">22</td><td>Mort fœtale intra-utérine (MFIU)</td><td class="pr">Pr Boukhanni</td>
+        <td class="num">10<small> · 10</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1lZB7k34VPd1Syw93Q933jWuevZI0KD-A/view">MFIU.pdf</a></td></tr><tr class="">
+        <td class="num">23</td><td>Procidence du cordon<div class="cn">Ancien support</div></td><td class="pr">Pr Bassir (2024-25)</td>
+        <td class="num">10<small> · 7</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/10ZWEKEDiiXiIa0erzMj8U2HZX9KFqFNa/view">procidence du cordon.pptx</a></td></tr><tr class="">
+        <td class="num">24</td><td>Accouchement sur utérus cicatriciel<div class="cn">Ancien support</div></td><td class="pr">Pr Aboulfalah (2024-25)</td>
+        <td class="num">9<small> · 9</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1pbRDRObsyVSNvnorYuBsvXt_UzPm4E-7/view">UTERUS CICATRICIELS COURS 2023.ppt</a></td></tr><tr class="">
+        <td class="num">25</td><td>Mort maternelle</td><td class="pr">Pr Fakhir</td>
+        <td class="num">4<small> · 4</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1v9ldfHWdmBSJrBWVj03L4ptJqFekeLzj/view">Mortalité maternelle .pptx</a></td></tr><tr class="hot">
+        <td class="num">26</td><td>Suites de couches normales et pathologiques</td><td class="pr">Pr Fakhir</td>
+        <td class="num">26<small> · 16</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1_gds5JKtjxnFy2tyN-hEkWTs2tjfSem2/view">Suites de couches normales et pathologiqu…</a></td></tr><tr class="">
+        <td class="num">27</td><td>Présentation du sommet</td><td class="pr">Pr Harou</td>
+        <td class="num">16<small> · 10</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1W-bUY0zqb0JTw-zTdqskaVDoexg1Z_gA/view">Présentation du sommet Pr Harou copie 2.p…</a></td></tr><tr class="">
+        <td class="num">28</td><td>Présentations céphaliques défléchies</td><td class="pr">Pr Soummani</td>
+        <td class="num">15<small> · 12</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/12dCHqmBXJg8fFdtsJCFxjceH-33yf-AX/view">Présentations céphaliques défléchies - Co…</a></td></tr><tr class="">
+        <td class="num">29</td><td>Présentation de siège</td><td class="pr">Pr Soummani</td>
+        <td class="num">24<small> · 14</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1yJL0H58PDUpmD1wDGReozupy66vEXXjK/view">Présentation de siège - Copie.ppt</a></td></tr><tr class="">
+        <td class="num">30</td><td>Présentation transverse (de l'épaule)</td><td class="pr">Pr Harou</td>
+        <td class="num">4<small> · 4</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/13pskxER3e24OXNWSIs2EJNUxFnsDZtpB/view">LA PRÉSENTATION DE L’ÉPAULE bouk.pdf</a></td></tr></tbody>
+    </table>
+    <p class="note">Dossiers des professeurs 2026-27 : <a href="https://drive.google.com/drive/folders/14bSQX2BwyfAb5Hv5Q2pnqpa9VGKmncOs">Pr Asmouki</a> · <a href="https://drive.google.com/drive/folders/1Cxp9XnFWSzNOqehi8xOnlaXum3OYhIy7">Pr Boukhanni</a> · <a href="https://drive.google.com/drive/folders/1ZkE3ram4MYc5eNISgnt2TGvxV3bUftZL">Pr Harou</a> · <a href="https://drive.google.com/drive/folders/1s4D5mgNVfWMeALI5OhZelL2rgEPFHdxQ">Pr Fakhir</a> · <a href="https://drive.google.com/drive/folders/17lQMHWH2lcYdnZ0g5mlNHOnsBMXWdGNy">Pr Soummani</a>.</p>
+  </section>
+  <section class="page mod" style="--c:#5b3fa8">
+    <div class="mod-h">
+      <div><div class="kick">jeudi 7 janvier 2027 · J-19</div><h2>Santé mentale</h2></div>
+      <div class="mod-l"><a href="https://drive.google.com/drive/folders/1DaGsIQcPlmiDacbs3ABctXX4Bnz3qXiI">Cours 2026-27</a><a href="https://achma-learning.github.io/qe/modules/s9-sante-mentale.html">S'entraîner (QE)</a><a href="https://drive.google.com/file/d/1YMtUKik_PTSizXx3fWSCXvQKlDK29jQX/view">Épreuve 2026</a><a href="https://drive.google.com/file/d/1auQAj1S5BFK6VV0wGyjTAeizqwZo_Dy7/view">Poly 2020-2025</a></div>
+    </div>
+    <div class="mod-sum">
+      <div><b>Format</b> 50 Q, 60 min · épreuve unique (psychiatrie clinique + psychopharmacologie, dont 8 QCU du Pr Benali)</div>
+      <div><b>Pour valider</b> Épreuve unique ≥ 30/50</div>
+      <div><b>Historique</b> 941 questions classées sur 19 épreuves (2016 → 2026)</div>
+    </div>
+    <div class="mod-intel"><b>Pr Benali</b> : 8 QCU ; rouge et gras du cours et anciens QE.</div>
+    <div class="top"><b>Cours A (la moitié des questions) :</b> Les états dépressifs <small>(113)</small> · Les troubles bipolaires <small>(86)</small> · Les antidépresseurs <small>(61)</small> · Trouble panique <small>(50)</small> · Troubles des conduites alimentaires (TCA) <small>(44)</small> · Les antipsychotiques <small>(44)</small> · Les schizophrénies <small>(38)</small> · Les troubles psychologiques de la grossesse et du post-partum <small>(38)</small></div>
+    <div class="pq"><b class="pq-h">Anciens QE par professeur</b> <b>Pr Manoudi</b> <a href="https://drive.google.com/file/d/13GC4etg7YbJezrKq1o7pbj1t0naEH2qI/view">QE Manoudi 1</a>, <a href="https://drive.google.com/file/d/15ocwXjpTcfSD21Lg0jWDIhR3dQKROVGB/view">QE Manoudi 2</a> · <b>Pr Adali</b> <a href="https://drive.google.com/file/d/160ebaoWD6TsbFqn8SUGmQP-uMahCKeVO/view">QE Adali 1</a>, <a href="https://drive.google.com/file/d/15kkGXqmUZkyDDfq7zIr84IdM7v34UfoY/view">QE Adali 2</a> · <b>Pr Laffinti</b> <a href="https://drive.google.com/file/d/15mlLARNWzwKutOo2Yk5I_RWtQVry56zP/view">QE Laffinti</a> · <b>Pr Benali</b> <a href="https://drive.google.com/file/d/15uIZy-rABD3SpsicK8uVF-YsReH92Ygw/view">QE Benali</a>, <a href="https://drive.google.com/file/d/1qX1FkRIXX-icbt-QSiFlaL7jQ8M18_qN/view">QE Antidépresseurs</a>, <a href="https://drive.google.com/file/d/1oWIKMuBIQ1AzTN8t0shDL4F8BMrRU8wt/view">Épreuve 2025-26</a><span class="pq-no"> · pas de compilation : Pr Aabassi</span></div>
+    <h3 class="sm">Psychiatrie clinique <small>30 cours</small></h3>
+    <table class="tbl cours">
+      <thead><tr><th class="num">#</th><th>Cours</th><th>Professeur</th><th class="num">QE</th><th class="num">Prio.</th><th>Support (Drive)</th></tr></thead>
+      <tbody><tr class="">
+        <td class="num">1</td><td>Histoire de la psychiatrie<div class="cn">Non fait les années précédentes ; ancien support</div></td><td class="pr">Pr Manoudi (ancien)</td>
+        <td class="num">—</td><td class="num"><span class="tier t0">jamais</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/133iGDvpbIVu7UxkTkO72C1Fnv28P_14I/view">Histoire de la psychiatrie (non fait).pptx</a></td></tr><tr class="hot">
+        <td class="num">2</td><td>Les états dépressifs</td><td class="pr">Pr Manoudi</td>
+        <td class="num">113<small> · 19</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1uLwmLOg9V40EFNwR6Tm8qYXpddzLYl6V/view">les états dépressifs 27.pptx</a></td></tr><tr class="hot">
+        <td class="num">3</td><td>Les troubles bipolaires</td><td class="pr">Pr Manoudi</td>
+        <td class="num">86<small> · 19</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1RsI-lo-ISLTBX1OapRS08UFM6ouo4jxH/view">TB NON AUDIO23.ppt</a></td></tr><tr class="hot">
+        <td class="num">4</td><td>Les schizophrénies</td><td class="pr">Pr Adali</td>
+        <td class="num">38<small> · 19</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/13GTf59ruJO3wdA488dMg4tpnsnFYE5Kh/view">cours schizophrénie 2018.pptx</a></td></tr><tr class="">
+        <td class="num">5</td><td>Les délires chroniques non dissociatifs</td><td class="pr">Pr Adali</td>
+        <td class="num">25<small> · 17</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1z0RzRx8BU5kJvCOuA4RGOSpVrYRgUYUC/view">Délires non dissociatifs cours final  201…</a></td></tr><tr class="">
+        <td class="num">6</td><td>Accès psychotique aigu</td><td class="pr">Pr Adali</td>
+        <td class="num">37<small> · 17</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1WiLvFb3CDx55qxDIM71O_HwOSx-Ifkfq/view">APA cours final 2016.pptx</a></td></tr><tr class="">
+        <td class="num">7</td><td>Troubles anxieux : généralités</td><td class="pr">Pr Laffinti</td>
+        <td class="num">1<small> · 1</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1q9yxXMWbMU7epWlKNFGx9SdC6vV_oH6F/view">Troubles Anxieux généralités.pptx</a></td></tr><tr class="">
+        <td class="num">8</td><td>Trouble anxieux généralisé (TAG)</td><td class="pr">Pr Laffinti</td>
+        <td class="num">24<small> · 15</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1tu69Bdt0x2CNNQvYZjoxGpQHDITKoGit/view">Trouble Anxieux Généralisé 2026.pptx</a></td></tr><tr class="hot">
+        <td class="num">9</td><td>Trouble panique</td><td class="pr">Pr Laffinti</td>
+        <td class="num">50<small> · 19</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1-KfopsDXrj_TRoUEjzlQdUEPuxUM0FLU/view">Le Trouble Panique 2026.pptx</a></td></tr><tr class="">
+        <td class="num">10</td><td>Troubles phobiques</td><td class="pr">Pr Laffinti</td>
+        <td class="num">26<small> · 11</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1rPO2MY9c2ZdS2fpNtCnGRStaJhO7mcmq/view">Les Troubles Phobiques 2026.pptx</a></td></tr><tr class="">
+        <td class="num">11</td><td>Trouble obsessionnel compulsif (TOC)</td><td class="pr">Pr Laffinti</td>
+        <td class="num">30<small> · 14</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1AZaLj7rHpW1vY1TT4N7ahYIZ9OjmcZIJ/view">Trouble Obsessionnel Compulsif 2026.pptx</a></td></tr><tr class="">
+        <td class="num">12</td><td>Trouble de stress post-traumatique (PTSD)</td><td class="pr">Pr Laffinti</td>
+        <td class="num">38<small> · 15</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1r5f1uoNs5eYFFNsn4u4tRv03tYKWvc8K/view">Trouble stress post traumatique 2026.pptx</a></td></tr><tr class="">
+        <td class="num">13</td><td>Les addictions aux produits</td><td class="pr">Pr Manoudi</td>
+        <td class="num">33<small> · 18</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1LsuocTTbQUY6igsVHYM9qug-VKvW18FP/view">Addiction aux produits 23.pptx</a></td></tr><tr class="">
+        <td class="num">14</td><td>Alcoolisme</td><td class="pr">Pr Manoudi</td>
+        <td class="num">12<small> · 11</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/11Hn3EaVq2vngYKIwsAnyC2GQFwZGWZd2/view">Alcoolisme 23.pptx</a></td></tr><tr class="">
+        <td class="num">15</td><td>Delirium tremens<div class="cn">Voir le cours Alcoolisme</div></td><td class="pr">Pr Manoudi</td>
+        <td class="num">11<small> · 9</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><span class="miss">pas de fichier → <a href="https://drive.google.com/drive/folders/1DaGsIQcPlmiDacbs3ABctXX4Bnz3qXiI">dossier du module</a></span></td></tr><tr class="">
+        <td class="num">16</td><td>Risques et conduites suicidaires</td><td class="pr">Pr Manoudi</td>
+        <td class="num">4<small> · 4</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1_eWLWmc_wiHSGfIjPDlR-FWPjoG-WOHR/view">risque et conduites suicidaires 27.pptx</a></td></tr><tr class="">
+        <td class="num">17</td><td>Troubles de la personnalité</td><td class="pr">Pr Manoudi</td>
+        <td class="num">2<small> · 2</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1REPUO7iioztXH4Y3B-JJa7shnuRFB8vr/view">personnalités pathologiques.ppt</a></td></tr><tr class="">
+        <td class="num">18</td><td>Hystérie</td><td class="pr">Pr Adali</td>
+        <td class="num">29<small> · 18</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1gw2RyrpnW-twLiRUIH4-yWhSP_-rrYET/view">hystérie cours 2016 final.pptx</a></td></tr><tr class="hot">
+        <td class="num">19</td><td>Troubles des conduites alimentaires (TCA)</td><td class="pr">Pr Adali</td>
+        <td class="num">44<small> · 19</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1G5h7FQBRKnroonEARmca69O2SE7RvuPo/view">Cours TCA.pptx</a></td></tr><tr class="">
+        <td class="num">20</td><td>Les troubles psychosomatiques</td><td class="pr">Pr Adali</td>
+        <td class="num">5<small> · 4</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1uTSYtZAX6wHvWyJS0URCv3t9uqYzJt4N/view">Troubles psychoma modifié.pptx</a></td></tr><tr class="hot">
+        <td class="num">21</td><td>Les troubles psychologiques de la grossesse et du post-partum</td><td class="pr">Pr Adali</td>
+        <td class="num">38<small> · 18</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1Ysmat2joKdlpqVYl340P0m3PE1BjQZXU/view">cours tb psy grossesse 2018.pptx</a></td></tr><tr class="">
+        <td class="num">22</td><td>Les troubles des conduites sexuelles</td><td class="pr">Pr Adali</td>
+        <td class="num">22<small> · 15</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/11QGnOM5RgWt3zm-zVpI5HAqHNwoex8rc/view">cours troubes sexuels 2018.pptx</a></td></tr><tr class="">
+        <td class="num">23</td><td>Manifestations psychiatriques de l'épilepsie</td><td class="pr">Pr Adali</td>
+        <td class="num">8<small> · 8</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1yvbjdO1a6eKn7spDcxwi_yL8XUCkgokE/view">LES TROUBLES PSYCHIQUES DE L’EPILEPSIE mo…</a></td></tr><tr class="">
+        <td class="num">24</td><td>Manifestations psychiatriques de la neurosyphilis</td><td class="pr">Pr Adali</td>
+        <td class="num">4<small> · 4</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1oVzQMANm1ZKeAZ4_wZ3X6DkHDWwehYMO/view">NEUROSYPHILIS modifi_.pptx</a></td></tr><tr class="">
+        <td class="num">25</td><td>Psychothérapie</td><td class="pr">Pr Manoudi</td>
+        <td class="num">5<small> · 5</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1g0iJnMKc3h-otencgfA1-YJVAwajF70i/view">présentation psycothérapie et médecin pra…</a></td></tr><tr class="">
+        <td class="num">26</td><td>Trouble du spectre de l'autisme (TSA)</td><td class="pr">Pr Aabassi</td>
+        <td class="num">32<small> · 18</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1r6C0nq7W4rL6yD7bWcePSm0U4hMRpK4c/view">Cours TSA-pdf 2025.pdf</a></td></tr><tr class="">
+        <td class="num">27</td><td>Dépression de l'enfant et de l'adolescent</td><td class="pr">Pr Aabassi</td>
+        <td class="num">20<small> · 12</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1biohWGZJHAyIMOh7911IhtW4S7pCit6A/view">Cours Dépression-pdf 2025.pdf</a></td></tr><tr class="">
+        <td class="num">28</td><td>Maltraitance et sévices</td><td class="pr">Pr Aabassi</td>
+        <td class="num">14<small> · 12</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/15INwe58bZuIKK30XO-fV4D1WNSMALvuW/view">Cours Maltraitance pdf 2025.pdf</a></td></tr><tr class="">
+        <td class="num">29</td><td>TDAH</td><td class="pr">Pr Aabassi</td>
+        <td class="num">17<small> · 15</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1NcV9YP7JagW4k-hvXExOELWMMBJ0WThy/view">Cours TDAH-pdf 2025 .pdf</a></td></tr><tr class="">
+        <td class="num">30</td><td>L'échec scolaire (difficultés scolaires)</td><td class="pr">Pr Aabassi</td>
+        <td class="num">11<small> · 10</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1biPeXI4-tczT5ZJFJkzQgOfqOy6verL4/view">Cours difficultés scolaires- pdf 2025.pdf</a></td></tr></tbody>
+    </table><h3 class="sm">Psychopharmacologie <small>6 cours</small></h3>
+    <table class="tbl cours">
+      <thead><tr><th class="num">#</th><th>Cours</th><th>Professeur</th><th class="num">QE</th><th class="num">Prio.</th><th>Support (Drive)</th></tr></thead>
+      <tbody><tr class="hot">
+        <td class="num">1</td><td>Les antidépresseurs</td><td class="pr">Pr Benali</td>
+        <td class="num">61<small> · 19</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1ADur1khmYk6WmxZx0-qmR5ROYYqv4kGt/view">ATD Cours 5ème année (2025-2026).pptx</a></td></tr><tr class="hot">
+        <td class="num">2</td><td>Les antipsychotiques</td><td class="pr">Pr Benali</td>
+        <td class="num">44<small> · 18</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/15b9_g8j90tVWr_T-ewsE9Laf_iNuV4iR/view">Neuroleptiques et ATP Cours 5ème année  .…</a></td></tr><tr class="">
+        <td class="num">3</td><td>Les anxiolytiques</td><td class="pr">Pr Benali</td>
+        <td class="num">19<small> · 16</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1Vezmg4n3ToDK8loImElzVaxDJGAqKZsW/view">AXL Cours  5ème année (2020-2021).pptx</a></td></tr><tr class="">
+        <td class="num">4</td><td>Les hypnotiques</td><td class="pr">Pr Benali</td>
+        <td class="num">22<small> · 9</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1yMgFPrL3Rbeqv1_Sg_Z_iSs7r2tt1RCV/view">Hypnotiques Cours 5ème année .pptx</a></td></tr><tr class="">
+        <td class="num">5</td><td>Les thymorégulateurs</td><td class="pr">Pr Benali</td>
+        <td class="num">9<small> · 8</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1FYd7tq0vwB-nKZ2eUEGEUlXtJUmh15cA/view">Thymorégulateurs  Cours 5ème année .pptx</a></td></tr><tr class="">
+        <td class="num">6</td><td>Sismothérapie et stimulation magnétique transcrânienne (SMT)</td><td class="pr">Pr Benali</td>
+        <td class="num">7<small> · 5</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1_CgwcmUoVPO4lDB7xNDKlJTZRG6pcIlW/view">Sismothérapie &amp; SMTC Cours 5ème année .pp…</a></td></tr></tbody>
+    </table>
+    <p class="note">Dossiers des professeurs 2026-27 : <a href="https://drive.google.com/drive/folders/1VX1UJRSTZKRqcrNoOnahh52cyPZjxkCf">Pr Aabassi</a> · <a href="https://drive.google.com/drive/folders/1q0qgCpOt6mtYq5XnOFxGwZ_8VcHtAx-o">Pr Adali</a> · <a href="https://drive.google.com/drive/folders/1qbtICsw0MtONVVMRHqUeEVOCjS6eTIox">Pr Benali</a> · <a href="https://drive.google.com/drive/folders/1nuipB1R4Q1svXIrtQOKAXdh7-EwWijJQ">Pr Laffinti</a> · <a href="https://drive.google.com/drive/folders/1DyCbbMp75TZztQCB9nIug4HHzFLF1nP4">Pr Manoudi</a>.</p>
+  </section>
+  <section class="page mod" style="--c:#c0392b">
+    <div class="mod-h">
+      <div><div class="kick">mardi 12 janvier 2027 · J-24</div><h2>Urgences - Réanimation - Soins palliatifs - Chirurgie plastique</h2></div>
+      <div class="mod-l"><a href="https://drive.google.com/drive/folders/1bwiE8Bg5UxzMFieZ_2lqV6g4Jl7yoxcT">Cours 2026-27</a><a href="https://achma-learning.github.io/qe/modules/s9-urgence-rea-soins-palliatifs.html">S'entraîner (QE)</a><a href="https://drive.google.com/file/d/11FRKtZxr5IeeLUAyYBbTkC3eP313BIO7/view">Épreuve 2026</a><a href="https://drive.google.com/file/d/1LJIR-kP-0VMxYIdxyc4EBXXgE0d_vxrN/view">Poly 2020-2025</a></div>
+    </div>
+    <div class="mod-sum">
+      <div><b>Format</b> 50 Q, 60 min · 2 éléments : Urgences-Réa + Chirurgie plastique 40 Q, Soins palliatifs 10 Q</div>
+      <div><b>Pour valider</b> Urgences Réa + Chir plastique ≥ 20/40 · Soins palliatifs ≥ 5/10</div>
+      <div><b>Historique</b> 798 questions classées sur 17 épreuves (2016 → 2026)</div>
+    </div>
+    <div class="mod-intel"><b>Pr Rhezali</b> : tout le cours d'intoxications (même la partie non faite), toxidromes en priorité, questions directes ; séance à distance possible.</div>
+    <div class="top"><b>Cours A (la moitié des questions) :</b> La cicatrisation cutanée <small>(66)</small> · Intoxications aiguës <small>(63)</small> · Prise en charge d'un traumatisme grave <small>(54)</small> · PEC locale des brûlures à la phase aiguë <small>(44)</small> · Asthme aigu grave <small>(39)</small> · Les pansements <small>(31)</small> · Les complications métaboliques aiguës du diabète (urgences hyperglycémiques) <small>(30)</small> · Traumatismes crâniens graves (phase précoce) <small>(29)</small> · Communication, soutien psychologique et éthique en soins palliatifs <small>(29)</small> · Dysnatrémies <small>(25)</small></div>
+    <div class="pq"><b class="pq-h">Anciens QE par professeur</b> <b>Pr Khallouki</b> <a href="https://drive.google.com/file/d/14fZHCGOkzIVHh7CITsbRgtg1ZowhDRA5/view">QE Khallouki</a> · <b>Pr Aissaoui</b> <a href="https://drive.google.com/file/d/15d4d93CfjLtydljyu3RJa3qur9dzdjh3/view">QE Aissaoui</a> · <b>Pr Hachimi</b> <a href="https://drive.google.com/file/d/16-cPGj8Uznf39qQ7g09gPv55m9udXD8W/view">QE Hachimi</a> · <b>Pr Mouaffak</b> <a href="https://drive.google.com/file/d/15UFQ3JQjp6KvJIm_pmteD4yP6QkTk_-M/view">QE Mouaffak (Ziadi)</a> · <b>Pr Ziadi</b> <a href="https://drive.google.com/file/d/19AB1-Gj2pcapmwfQOqyvW1bU5tW3aq8s/view">QE soins palliatifs</a> · <b>Pr Zarrouki</b> <a href="https://drive.google.com/file/d/15wERnXFjVTiqMe4E0uQTD-ke-udtnP0l/view">QE Zarrouki</a> · <b>Pr Younous</b> <a href="https://drive.google.com/file/d/19V6sasZRBLrvmd0erSEuuOXck47mAxzl/view">QE Younous</a>, <a href="https://drive.google.com/file/d/1o5hoRyeCRk2YvEZwpPHcKfH7qV5VAt_R/view">QCM révision 2025</a> · <b>Pr Benchamkha</b> <a href="https://drive.google.com/file/d/1FuFliuKMHh_ZSHE66L_Fdb61M56g1uV-/view">QE chirurgie plastique</a><span class="pq-no"> · pas de compilation : Pr Serghini, Pr Rhezali, Pr Sahraoui, Pr Qamouss, Pr Elouardi, Pr Belgadj, Pr Elatiqi</span></div>
+    <h3 class="sm">Urgences - Réanimation <small>24 cours</small></h3>
+    <table class="tbl cours">
+      <thead><tr><th class="num">#</th><th>Cours</th><th>Professeur</th><th class="num">QE</th><th class="num">Prio.</th><th>Support (Drive)</th></tr></thead>
+      <tbody><tr class="">
+        <td class="num">1</td><td>États de choc : généralités</td><td class="pr">Pr Khallouki</td>
+        <td class="num">19<small> · 7</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1qT1FmM3oGDQcFTrt9UzIkLLltyOFSv7I/view">Etats de choc-généralités (2).pptx</a></td></tr><tr class="">
+        <td class="num">2</td><td>Choc hypovolémique</td><td class="pr">Pr Khallouki</td>
+        <td class="num">11<small> · 8</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/12qiu68JKqip1FDQs1m58eRqHz70oTa0X/view">Etat de choc hypovolémique (2).pptx</a></td></tr><tr class="">
+        <td class="num">3</td><td>Choc anaphylactique</td><td class="pr">Pr Khallouki / Pr Aissaoui</td>
+        <td class="num">17<small> · 13</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/10CyWmPiuMcfKBrPGzhlk3D8Qnm-dyHBj/view">Etat de choc anaphylactique.pptx</a></td></tr><tr class="">
+        <td class="num">4</td><td>Choc septique</td><td class="pr">Pr Aissaoui / Pr Khallouki</td>
+        <td class="num">20<small> · 15</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1SrpZAVClJIUEHGWj5qf_-YhctgJAo6oe/view">Sepsis et choc septique 5e Pr Aissaoui 20…</a></td></tr><tr class="">
+        <td class="num">5</td><td>Choc cardiogénique</td><td class="pr">Pr Aissaoui / Pr Khallouki</td>
+        <td class="num">22<small> · 15</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1wQJ4OKzhoRjhcX9ZC62Sngv2vIJpLHZY/view">Choc cardiogénique 5éa 2026_261204_155124…</a></td></tr><tr class="">
+        <td class="num">6</td><td>Insuffisance respiratoire aiguë (détresse respiratoire aiguë)</td><td class="pr">Pr Hachimi</td>
+        <td class="num">18<small> · 8</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/16or4Lqw2RVeELUVC3dwSsfR07MNAyVZZ/view">Insuffisance respiratoire_FMPM_Pr Hachimi…</a></td></tr><tr class="hot">
+        <td class="num">7</td><td>Asthme aigu grave</td><td class="pr">Pr Hachimi</td>
+        <td class="num">39<small> · 13</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1HWrXN-ELWQFGy9zglBvT5ChcnWcdRyln/view">Asthme aigu grave_FMPM_Pr Hachimi(1).pdf</a></td></tr><tr class="">
+        <td class="num">8</td><td>SDRA<div class="cn">Aucun support propre : voir « Insuffisance respiratoire aiguë » (Pr Hachimi)</div></td><td class="pr">—</td>
+        <td class="num">23<small> · 13</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><span class="miss">pas de fichier → <a href="https://drive.google.com/drive/folders/1bwiE8Bg5UxzMFieZ_2lqV6g4Jl7yoxcT">dossier du module</a></span></td></tr><tr class="">
+        <td class="num">9</td><td>Monitorage</td><td class="pr">—</td>
+        <td class="num">1<small> · 1</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><span class="miss">pas de fichier → <a href="https://drive.google.com/drive/folders/1bwiE8Bg5UxzMFieZ_2lqV6g4Jl7yoxcT">dossier du module</a></span></td></tr><tr class="">
+        <td class="num">10</td><td>Arrêt cardiaque (ACR)</td><td class="pr">Pr Serghini</td>
+        <td class="num">25<small> · 9</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1xeGwEfjC1wP2esGeu11uCauwHfB2OFWS/view">Arret cardio respiratoire.pptx</a></td></tr><tr class="hot">
+        <td class="num">11</td><td>Prise en charge d'un traumatisme grave</td><td class="pr">Pr Serghini</td>
+        <td class="num">54<small> · 16</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/199lLtIJddhYflH3wYsaeHgCYt47IkhfW/view">Traumatisme severe ..pptx</a></td></tr><tr class="hot">
+        <td class="num">12</td><td>Traumatismes crâniens graves (phase précoce)</td><td class="pr">Pr Mouaffak</td>
+        <td class="num">29<small> · 14</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/13Jo11tfml3hyM4-DktqUvWkkyUIGpt94/view">TCG cours 2026.pdf</a></td></tr><tr class="">
+        <td class="num">13</td><td>PEC d'un patient en état de mort encéphalique</td><td class="pr">Pr Ziadi / Pr Mouaffak</td>
+        <td class="num">24<small> · 12</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1KHSHzq_8pPmbM6bmbShVmOEbamk8Rui6/view">mort encephalique nouveau 26.ppt</a></td></tr><tr class="">
+        <td class="num">14</td><td>Brûlés graves : prise en charge</td><td class="pr">Pr Zarrouki / Pr Younous</td>
+        <td class="num">22<small> · 15</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1UxsWDdEZrgAFy3H0w212UbA5oief5noy/view">Brulures_graves_etudiants 2026.pptx</a></td></tr><tr class="hot">
+        <td class="num">15</td><td>Intoxications aiguës<div class="cn">Examen sur tout le cours (non terminé en amphi) · toxidromes</div></td><td class="pr">Pr Rhezali</td>
+        <td class="num">63<small> · 17</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1vLYwqQo27YC5dNY0Il9jEn_joAwk6Uoy/view">Intoxications  5ème année 25.pptx</a></td></tr><tr class="">
+        <td class="num">16</td><td>Envenimation par morsure de serpent</td><td class="pr">Pr Sahraoui / Pr Younous</td>
+        <td class="num">19<small> · 16</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1ThfEiH_8kc1lD7BJDAW8ve2LKtynR0K5/view">envenimations fmpm.pptx</a></td></tr><tr class="">
+        <td class="num">17</td><td>Envenimation par piqûre de scorpion</td><td class="pr">Pr Younous</td>
+        <td class="num">12<small> · 11</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/16j4amDStrC7AKqJVB0S6lNLj-Px1vXzC/view">Envenimations scorpion 5ème année 25(2).p…</a></td></tr><tr class="hot">
+        <td class="num">18</td><td>Les complications métaboliques aiguës du diabète (urgences hyperglycémiques)</td><td class="pr">Pr Serghini</td>
+        <td class="num">30<small> · 12</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1QnZ8g_Sn0mHeVIvesBt1bHFa35_WRu6L/view">Les complications métaboliques aigues du …</a></td></tr><tr class="">
+        <td class="num">19</td><td>Prise en charge du coma<div class="cn">Ancien support</div></td><td class="pr">Pr Khallouki (2024-25)</td>
+        <td class="num">9<small> · 6</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1DOppJTYDhhxwdyxANhX0cQHoOGvm4HuQ/view">Coma non traumatique.pptx</a></td></tr><tr class="">
+        <td class="num">20</td><td>Troubles hydroélectrolytiques</td><td class="pr">Pr Qamouss</td>
+        <td class="num">12<small> · 8</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1DMKUbgLNZya__cBkId3KpNzIO-pgD6wh/view">déséquilibre hydro-électrolytiques.ppt</a></td></tr><tr class="hot">
+        <td class="num">21</td><td>Dysnatrémies<div class="cn">Ancien support du Pr Aissaoui (2024) ; aussi dans « Troubles hydroélectrolytiques »</div></td><td class="pr">Pr Qamouss</td>
+        <td class="num">25<small> · 11</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/11oyKc1Iu8fPwnha1fRaxTDw7HWMD9x26/view">Dysnatrémies Pr Aissaoui 2024.pdf</a></td></tr><tr class="">
+        <td class="num">22</td><td>Dyskaliémies</td><td class="pr">Pr Qamouss</td>
+        <td class="num">17<small> · 14</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1b3c8K6zHjRYrs53D5djVqqKWzbC_4mt5/view">LES  DYSKALIEMIES.ppt</a></td></tr><tr class="">
+        <td class="num">23</td><td>Les troubles acido-basiques</td><td class="pr">Pr Zarrouki</td>
+        <td class="num">21<small> · 11</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/11cphzhNd5VY4t4cdCI0-R2sOvmo-hUkg/view">1 Troubles de l'équilibre acide base 2026…</a></td></tr><tr class="">
+        <td class="num">24</td><td>Les infections associées aux soins</td><td class="pr">Pr Elouardi / Pr Belgadj</td>
+        <td class="num">20<small> · 8</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/12bciRbaKSqG2wZBiejGHCU5aq_Bh0tM5/view">Infections liées aux soins pneumonie IUAS…</a></td></tr></tbody>
+    </table><h3 class="sm">Soins palliatifs <small>6 cours</small></h3>
+    <table class="tbl cours">
+      <thead><tr><th class="num">#</th><th>Cours</th><th>Professeur</th><th class="num">QE</th><th class="num">Prio.</th><th>Support (Drive)</th></tr></thead>
+      <tbody><tr class="">
+        <td class="num">1</td><td>Approche palliative de la douleur</td><td class="pr">Pr Hachimi</td>
+        <td class="num">—</td><td class="num"><span class="tier t0">jamais</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1nRgiM46q05e2XvrcB2DbGRHCsiyoZVQn/view">1Approche palliative_FMPM_Pr-Hachimi_VF.p…</a></td></tr><tr class="">
+        <td class="num">2</td><td>Douleur : physiopathologie et évaluation</td><td class="pr">Pr Ziadi</td>
+        <td class="num">22<small> · 12</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1eIxCiJP-1sar81I9Xxx27tuh4ieDn5qQ/view">douleur physiopathologie et evaluation 20…</a></td></tr><tr class="">
+        <td class="num">3</td><td>Prise en charge de la douleur aiguë</td><td class="pr">Pr Ziadi</td>
+        <td class="num">22<small> · 16</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1bZuthMqLWgSuMyBeZnV3Am-rkoClD1V_/view">Prise en charge de la douleur aigue.ppt</a></td></tr><tr class="">
+        <td class="num">4</td><td>PEC des symptômes et complications en soins palliatifs</td><td class="pr">Pr Hachimi</td>
+        <td class="num">2<small> · 2</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1gzyQZ3-L_PHcr9PKGbDq92nEbit2UTbY/view">3PEC des symptomes et complications en SP…</a></td></tr><tr class="hot">
+        <td class="num">5</td><td>Communication, soutien psychologique et éthique en soins palliatifs</td><td class="pr">Pr Hachimi</td>
+        <td class="num">29<small> · 13</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/113vy1gEih81VF9O46P1zLrvhj18S0n80/view">2Communication, soutien psychologique et …</a></td></tr><tr class="">
+        <td class="num">6</td><td>Alimentation et hydratation en soins palliatifs</td><td class="pr">Pr Ziadi</td>
+        <td class="num">23<small> · 12</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1YnDFGOfJcKBaL3dm415pjaGJLZK2_b9m/view">alimentation en soins palliatifs2025.ppt</a></td></tr></tbody>
+    </table><h3 class="sm">Chirurgie plastique <small>4 cours</small></h3>
+    <table class="tbl cours">
+      <thead><tr><th class="num">#</th><th>Cours</th><th>Professeur</th><th class="num">QE</th><th class="num">Prio.</th><th>Support (Drive)</th></tr></thead>
+      <tbody><tr class="hot">
+        <td class="num">1</td><td>La cicatrisation cutanée</td><td class="pr">Pr Benchamkha</td>
+        <td class="num">66<small> · 17</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1_fCZUW7dJwqOevmJQOxE4sNBeDxM5xWh/view">LA CICATRISATION CUTANÉE 2022 UPM - (1).p…</a></td></tr><tr class="hot">
+        <td class="num">2</td><td>Les pansements</td><td class="pr">Pr Benchamkha</td>
+        <td class="num">31<small> · 17</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1_ZX12itoVm2wTxRtMTiAjR_M-Y51QTD4/view">COURS LES PANSEMENTS .pdf</a></td></tr><tr class="hot">
+        <td class="num">3</td><td>PEC locale des brûlures à la phase aiguë</td><td class="pr">Pr Benchamkha</td>
+        <td class="num">44<small> · 16</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1ecasQVEd6KWWpkQvufTIgMnAeqU-yNWz/view">TRAITEMENT LOCAL DES BRULURES À LA PHASE …</a></td></tr><tr class="">
+        <td class="num">4</td><td>Les escarres</td><td class="pr">Pr Elatiqi</td>
+        <td class="num">7<small> · 5</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1LRrR3sjwMjBcBzHKGrbDx53xdDS1BYIp/view">les escarres [Enregistré automatiquement]…</a></td></tr></tbody>
+    </table>
+    <p class="note">Dossiers des professeurs 2026-27 : <a href="https://drive.google.com/drive/folders/1KzUvsCyYXcGW8o3WkWZR_1jpbLw2zAZA">Pr Benchamkha</a> · <a href="https://drive.google.com/drive/folders/1zGoHBej-rQPseVhf_QjvJNYmNSnUKSmI">Pr Elatiqi</a> · <a href="https://drive.google.com/drive/folders/1qYDTzBQ42pPrts3_4sDPZZrinxw_uKSH">Pr Hachimi</a> · <a href="https://drive.google.com/drive/folders/1-LgKcT1XJia_Se1S4fbeiz3Wm6ELU3nd">Pr Ziadi</a> · <a href="https://drive.google.com/drive/folders/1d5VETl0tnMnxrNHNMEpYeN-GFbOWCvAZ">Pr Belgadj</a> · <a href="https://drive.google.com/drive/folders/1M1XgLWL64A4N2to0PQ9LPd3TscmTu2BL">Pr Aissaoui</a> · <a href="https://drive.google.com/drive/folders/1-8bf0H9a_P-EB6GODU6phM41ouSfd3Cp">Pr Elouardi</a> · <a href="https://drive.google.com/drive/folders/1KokPMwp2WyNMCWw-5IipLsET36du78cy">Pr Khallouki</a> · <a href="https://drive.google.com/drive/folders/1VQ-FxN_izXun7YwW4b4SQoYtcm0FhFZv">Pr Qamouss</a> · <a href="https://drive.google.com/drive/folders/1q8-uILLN7B1YgqWBec86jZY2u3g7p7lD">Pr Rhezali</a> · <a href="https://drive.google.com/drive/folders/179gN_ieuVh5XUqa5uL54HbHTYxrthZkJ">Pr Sahraoui</a> · <a href="https://drive.google.com/drive/folders/1WkeT6A8fym2uhHmK_vwFFdcObicXudjW">Pr Serghini</a> · <a href="https://drive.google.com/drive/folders/1MXUpFSzEot3uOv4fXZng4sLomVtxGW5K">Pr Zarrouki</a> · <a href="https://drive.google.com/drive/folders/1kJK4MCosvZ7Z9AFpb20aTv1MLmBRCrcI">Pr Mouaffak</a>.</p>
+  </section>
+  <section class="page mod" style="--c:#1f7a8c">
+    <div class="mod-h">
+      <div><div class="kick">lundi 18 janvier 2027 · J-30</div><h2>ORL - Maxillo-facial - Ophtalmologie</h2></div>
+      <div class="mod-l"><a href="https://drive.google.com/drive/folders/1wXmyz9URLSgGXO-rX_GRiJYxsR2D0P4X">Cours 2026-27</a><a href="https://achma-learning.github.io/qe/modules/s9-orl-ophtalmo-maxillo.html">S'entraîner (QE)</a><a href="https://drive.google.com/file/d/1LwIe8uRj69zgM82TwI3rs9Z1R1j1Y5AK/view">Épreuve 2026</a><a href="https://drive.google.com/file/d/14HPbroxX3d5GaE8F0N-ccTqFffullX40/view">Poly 2020-2025</a></div>
+    </div>
+    <div class="mod-sum">
+      <div><b>Format</b> 50 Q, 60 min · 3 éléments : ORL ≈ 17–19 Q, Maxillo ≈ 13–15 Q, Ophtalmo ≈ 17–18 Q</div>
+      <div><b>Pour valider</b> ORL ≥ 9–10/17–19 · Maxillo ≥ 7–8/13–15 · Ophtalmo ≥ 9/17–18</div>
+      <div><b>Historique</b> 880 questions classées sur 17 épreuves (2016 → 2026)</div>
+    </div>
+    <div class="mod-intel"><b>Pr Abouchadi</b> : reprend la partie Mansouri ; se baser sur ses anciens QCM, pas de pièges.</div>
+    <div class="top"><b>Cours A (la moitié des questions) :</b> Les glaucomes <small>(71)</small> · Les traumatismes du globe oculaire <small>(67)</small> · Œil rouge <small>(61)</small> · Paralysie faciale périphérique <small>(52)</small> · Les cataractes <small>(50)</small> · Fracture mandibulaire <small>(39)</small> · Fractures du massif facial <small>(37)</small> · Cancer du larynx <small>(32)</small> · Brûlures oculaires <small>(32)</small></div>
+    <div class="pq"><b class="pq-h">Anciens QE par professeur</b> <b>Pr El Bouihi</b> <a href="https://drive.google.com/file/d/19NBH_mAYBH_gT9QBHVWPFVg6DRvjAznp/view">QE El Bouihi</a> · <b>Pr Abouchadi</b> <a href="https://drive.google.com/file/d/198lC2Df1V6OWn39Zw5d2IhUDVOxLdHYR/view">QE Abouchadi</a>, <a href="https://drive.google.com/file/d/19Kted4KVzhlVo6K07fZgdFAVw5p-1i7c/view">QE partie Mansouri</a> · <b>Pr Aziz</b> <a href="https://drive.google.com/file/d/19Pana7m88BdEkbv7TukVnfj7ms4ptRte/view">QE Aziz</a> · <b>Pr Raji</b> <a href="https://drive.google.com/file/d/14c9ZPLNot0-clqIlr7FKO8JGUo5sT65e/view">QE Raji</a> · <b>Pr Darouassi</b> <a href="https://drive.google.com/file/d/198JPI0_yOOYLvEYx3zEZjwKKMoNVYEwY/view">QE Darouassi</a> · <b>Pr Rochdi</b> <a href="https://drive.google.com/file/d/19S62-msoq2Y7EtfC4VFnR_JjS2UrPe1_/view">QE Rochdi</a> · <b>Pr Moutaouakil</b> <a href="https://drive.google.com/file/d/19YkYD64PfoMMeUA0SIUXUyO_QlIhiVuW/view">QE Moutaouakil</a><span class="pq-no"> · pas de compilation : Pr Belghmaidi</span></div>
+    <h3 class="sm">Maxillo-facial <small>11 cours</small></h3>
+    <table class="tbl cours">
+      <thead><tr><th class="num">#</th><th>Cours</th><th>Professeur</th><th class="num">QE</th><th class="num">Prio.</th><th>Support (Drive)</th></tr></thead>
+      <tbody><tr class="">
+        <td class="num">1</td><td>Les cellulites cervico-faciales d'origine dentaire</td><td class="pr">Pr El Bouihi</td>
+        <td class="num">24<small> · 15</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1ZIBge4hBUGQI9V3IKzP1VRpQ11gDE327/view">les cellulites cervico faciales d'origine…</a></td></tr><tr class="">
+        <td class="num">2</td><td>Les tumeurs bénignes des maxillaires</td><td class="pr">Pr El Bouihi</td>
+        <td class="num">10<small> · 9</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1T4qtmvRa98r3DQBzlX-k30MWM2ooUoy3/view">Les tumeurs bénignes des maxillaires sono…</a></td></tr><tr class="">
+        <td class="num">3</td><td>Les tumeurs malignes des maxillaires</td><td class="pr">Pr El Bouihi</td>
+        <td class="num">12<small> · 10</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1ZYLwFZ8D-IxQBGmfHF3JvvZ040QfSJL2/view">Les tumeurs  malignes des maxillaires .pp…</a></td></tr><tr class="">
+        <td class="num">4</td><td>La pathologie des glandes salivaires</td><td class="pr">Pr Abouchadi</td>
+        <td class="num">27<small> · 15</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1K8GZZZD6wj1HwAir0pq7VpY09tei-6oY/view">PATH GLANDE SALIVAIRE 2026.pdf</a></td></tr><tr class="">
+        <td class="num">5</td><td>Limitation de l'ouverture buccale</td><td class="pr">Pr Abouchadi</td>
+        <td class="num">13<small> · 13</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1tQp55_YWWX2pFZdeJuNNzA4Yvo9TKvdt/view">Limitation de lOB.pdf</a></td></tr><tr class="">
+        <td class="num">6</td><td>Ankylose temporo-mandibulaire</td><td class="pr">Pr Abouchadi</td>
+        <td class="num">12<small> · 12</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/152cWPGRdbPLYOvZ5DhctFUNfVtkAuNFG/view">ANKYLOSE TEMPMANDIBULAIRE.pptx</a></td></tr><tr class="">
+        <td class="num">7</td><td>Cancers de la cavité buccale</td><td class="pr">Pr Aziz</td>
+        <td class="num">20<small> · 12</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1rQLL1Pl8OBNVZx2kfbjex25hODDmsC5V/view">Cancer de la cavité buccale etudiants.pptx</a></td></tr><tr class="">
+        <td class="num">8</td><td>Urgences faciales<div class="cn">Partie reprise le 18/12 : se baser sur ses anciens QCM</div></td><td class="pr">Pr Abouchadi (partie Pr Mansouri)</td>
+        <td class="num">1<small> · 1</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1LAp28EHgBq_2QZzuUO2d8d0F-eYRmn78/view">cours urgence faciale 5ème année bis.ppt</a></td></tr><tr class="hot">
+        <td class="num">9</td><td>Fractures du massif facial</td><td class="pr">Pr Abouchadi (partie Pr Mansouri)</td>
+        <td class="num">37<small> · 15</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1Q4Psv1wqryhlm_6ymnV_F_-vRBLfbxj4/view">cours fx massif facial.ppt</a></td></tr><tr class="hot">
+        <td class="num">10</td><td>Fracture mandibulaire</td><td class="pr">Pr Abouchadi (partie Pr Mansouri)</td>
+        <td class="num">39<small> · 13</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1oDF5UkuOQG7CPjNqj65Snv5a5VoSUxVE/view">cours fractures mandibule 5ème année.ppt</a></td></tr><tr class="">
+        <td class="num">11</td><td>Plaies de la face</td><td class="pr">Pr Aziz</td>
+        <td class="num">19<small> · 12</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1kd-12CvQ2oJK0_NmNsSdvt1cKYPQvYQZ/view">Les plaies de la face final.pptx</a></td></tr></tbody>
+    </table><h3 class="sm">ORL <small>14 cours</small></h3>
+    <table class="tbl cours">
+      <thead><tr><th class="num">#</th><th>Cours</th><th>Professeur</th><th class="num">QE</th><th class="num">Prio.</th><th>Support (Drive)</th></tr></thead>
+      <tbody><tr class="">
+        <td class="num">1</td><td>Otite moyenne aiguë</td><td class="pr">Pr Raji</td>
+        <td class="num">15<small> · 11</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1XLppweFoRfVF6NCkKzovdij9g1zbpuUD/view">Otite moyenne aigue 20.pptx</a></td></tr><tr class="">
+        <td class="num">2</td><td>Otites moyennes chroniques simples</td><td class="pr">Pr Raji</td>
+        <td class="num">27<small> · 14</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1oP4erWKsqRw1lTSpTPmMhnJnMhE2fLCW/view">Les otites moyennes chroniques simples 20…</a></td></tr><tr class="">
+        <td class="num">3</td><td>Otites moyennes chroniques dangereuses</td><td class="pr">Pr Raji</td>
+        <td class="num">13<small> · 13</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1IiuRHXVWKRCJ96IqYZE8ykzWfKUwW9xb/view">LES OMC dangereuses.ppt</a></td></tr><tr class="">
+        <td class="num">4</td><td>Otospongiose</td><td class="pr">Pr Raji</td>
+        <td class="num">21<small> · 14</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1VJnQZqAc2X7hkmITV3lsH-9ZHj7TYizL/view">otospongiose 20.pptx</a></td></tr><tr class="hot">
+        <td class="num">5</td><td>Paralysie faciale périphérique</td><td class="pr">Pr Raji</td>
+        <td class="num">52<small> · 15</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1EIJO4tRbcZOYtFRPJytCXMLtMdCeWxOb/view">Paralysie faciale periphérique 20.pptx</a></td></tr><tr class="">
+        <td class="num">6</td><td>Les angines</td><td class="pr">Pr Raji</td>
+        <td class="num">14<small> · 14</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1uclFKllu7ftEPP1tWA29dCb3M_Oi-pP5/view">Angines aigues sonorisée.pptx</a></td></tr><tr class="">
+        <td class="num">7</td><td>Rhinite allergique<div class="cn">Non fait les années précédentes ; ancien support</div></td><td class="pr">Pr Raji (ancien)</td>
+        <td class="num">8<small> · 5</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/12V1G0pj1DlbUdf-70DdX8auwC9g2_6nP/view">La rhinite allergique (Non fait) sonorisé…</a></td></tr><tr class="">
+        <td class="num">8</td><td>CAT devant un nodule thyroïdien</td><td class="pr">Pr Darouassi</td>
+        <td class="num">28<small> · 14</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1iukxBfKtpnDuBTXHUegXbhH9xAk3OhA4/view">Conduite a tenir devant un nodule thyroid…</a></td></tr><tr class="">
+        <td class="num">9</td><td>CAT devant une adénopathie cervicale</td><td class="pr">Pr Darouassi</td>
+        <td class="num">23<small> · 14</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1mehgTdh-pvmFPnoVzisZJHUZJSK6KGgl/view">Conduite à tenir devant une adénopathie c…</a></td></tr><tr class="hot">
+        <td class="num">10</td><td>Cancer du larynx</td><td class="pr">Pr Rochdi</td>
+        <td class="num">32<small> · 15</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1irNDZFiatMGciJCSDa5-SPMjePmSWamm/view">Cancer du larynx audio.pptx</a></td></tr><tr class="">
+        <td class="num">11</td><td>Cancer du cavum</td><td class="pr">Pr Rochdi</td>
+        <td class="num">20<small> · 14</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1-NFL3OfuJrRthNaAyw3MUdiHEU1Ec-zQ/view">kc cavum 2026.pptx</a></td></tr><tr class="">
+        <td class="num">12</td><td>Cancer de la langue</td><td class="pr">Pr Rochdi</td>
+        <td class="num">6<small> · 5</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/15xYwKT6rcwQJ0Up7ZuIMvWkhr0osv42B/view">Le cancer de la langue 2026.pptx</a></td></tr><tr class="">
+        <td class="num">13</td><td>Rhinopharyngite de l'enfant</td><td class="pr">Pr Rochdi</td>
+        <td class="num">9<small> · 9</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1IcVaCsQCvlLIPPipvvfEg7tb0u69t_qA/view">Rhinopharyngites enfant 2026.pptx</a></td></tr><tr class="">
+        <td class="num">14</td><td>Les rhinosinusites</td><td class="pr">Pr Rochdi</td>
+        <td class="num">17<small> · 13</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/12-1oTDHGYdFnFg6Yk9YmmMQbtCsLxq74/view">LES RHINOSINUSITES aigues.pptx</a></td></tr></tbody>
+    </table><h3 class="sm">Ophtalmologie <small>11 cours</small></h3>
+    <table class="tbl cours">
+      <thead><tr><th class="num">#</th><th>Cours</th><th>Professeur</th><th class="num">QE</th><th class="num">Prio.</th><th>Support (Drive)</th></tr></thead>
+      <tbody><tr class="">
+        <td class="num">1</td><td>Rappel anatomique</td><td class="pr">Pr Moutaouakil</td>
+        <td class="num">1<small> · 1</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><span class="miss">pas de fichier → <a href="https://drive.google.com/drive/folders/1wXmyz9URLSgGXO-rX_GRiJYxsR2D0P4X">dossier du module</a></span></td></tr><tr class="hot">
+        <td class="num">2</td><td>Les cataractes</td><td class="pr">Pr Moutaouakil</td>
+        <td class="num">50<small> · 13</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1gJMdwP98B5bAbFWGVsYQaAZLuoyBNLpy/view">les cataractes.pptx</a></td></tr><tr class="">
+        <td class="num">3</td><td>Les troubles de réfraction</td><td class="pr">Pr Moutaouakil</td>
+        <td class="num">9<small> · 5</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1evVS9VVUHMNHZDFU85Xb8Ra5NxF1Y_OU/view">les troubles de la réfraction.pptx</a></td></tr><tr class="hot">
+        <td class="num">4</td><td>Les glaucomes</td><td class="pr">Pr Moutaouakil</td>
+        <td class="num">71<small> · 15</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1_aYfxz__YXod7nzqfQfvSwxEUuEd9ft5/view">les glaucomes.pptx</a></td></tr><tr class="hot">
+        <td class="num">5</td><td>Œil rouge</td><td class="pr">Pr Belghmaidi</td>
+        <td class="num">61<small> · 16</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1IqPoe2Hz9shiN-uW3PPD2CvTDRD7nNzN/view">oeil rouge etud 2.pptx</a></td></tr><tr class="">
+        <td class="num">6</td><td>Greffe de cornée et don d'organes</td><td class="pr">Pr Moutaouakil</td>
+        <td class="num">14<small> · 10</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1hfSk0QQ0YWWRPuQjMYlJX_A_9rusdW3L/view">Greffe de cornée et don d'organe.pptx</a></td></tr><tr class="">
+        <td class="num">7</td><td>Rétinoblastome<div class="cn">Enregistré en 2025-26 ; ancien support</div></td><td class="pr">Pr Moutaouakil</td>
+        <td class="num">13<small> · 6</small></td><td class="num"><span class="tier tC">C</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/12Eql68pvzSreAqFXiUAfa9xEvP8FLKM5/view">RETINOBLASTOME SONORISE.pptx (ancien)</a></td></tr><tr class="">
+        <td class="num">8</td><td>Rétinopathie diabétique</td><td class="pr">Pr Moutaouakil</td>
+        <td class="num">31<small> · 13</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1sZ5PVAcPrD5y7nrNN64GHEcILLZjRzr6/view">rétinopathie diabetique_.pdf</a></td></tr><tr class="hot">
+        <td class="num">9</td><td>Les traumatismes du globe oculaire</td><td class="pr">Pr Belghmaidi</td>
+        <td class="num">67<small> · 15</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1fq3n_i0UiCBifzqgctTMKF1EJ1Q11i9e/view">traumatologie oculaire .pptx</a></td></tr><tr class="">
+        <td class="num">10</td><td>Contusion oculaire</td><td class="pr">Pr Belghmaidi</td>
+        <td class="num">32<small> · 6</small></td><td class="num"><span class="tier tB">B</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1BQmT63DLw3DMfCjwJaNhHRgf84ogm8BS/view">contusion oculaire .pptx</a></td></tr><tr class="hot">
+        <td class="num">11</td><td>Brûlures oculaires</td><td class="pr">Pr Belghmaidi</td>
+        <td class="num">32<small> · 11</small></td><td class="num"><span class="tier tA">A</span></td>
+        <td class="lnk"><a href="https://drive.google.com/file/d/1L-x_5oX6cPreKV4Kf5Ocge8PBpqXRWu2/view">les burulures oculaires .pptx</a></td></tr></tbody>
+    </table>
+    <p class="note">Dossiers des professeurs 2026-27 : <a href="https://drive.google.com/drive/folders/1Q25SEdcT2JXLqhw4_8_yTcArNRLlaAjA">Pr Aziz</a> · <a href="https://drive.google.com/drive/folders/17gevjkODN65FqRZPYauTDBncSw79yjUG">Pr El Bouihi</a> · <a href="https://drive.google.com/drive/folders/1-aoDjoNwDSjbKkuFmIVZVcLhIe3h6GEp">Pr Abouchadi</a> · <a href="https://drive.google.com/drive/folders/1_SjDs2UdgZA3POPZ6Pej0rEZKYccuy2E">Pr Moutaouakil</a> · <a href="https://drive.google.com/drive/folders/13SKDTxypRhB9MvmiXvjWZJPDU44eONo2">Pr Belghmaidi</a> · <a href="https://drive.google.com/drive/folders/1ODgrXQmxPw7OD77JdPpT33O_f-U6ll6B">Pr Darouassi</a> · <a href="https://drive.google.com/drive/folders/1kWegirNEWyToaPXYPaonPsH4uy4XpJ1H">Pr Rochdi</a> · <a href="https://drive.google.com/drive/folders/1qbUf72excYao78Bh5u3aAnPZkQdDIntD">Pr Raji</a>.</p>
+  </section>
+  <section class="page">
+    <h2 class="h">5 · Sources, méthode et limites</h2>
+    <ul class="src-list">
+      <li><b>Cours, professeurs, liens</b> : Drive « S9 26-27 » de la promo (relevé le samedi 19 décembre 2026) et rattachement cours ↔ fichier relu à la main dans la banque QE. Le professeur indiqué est celui dont le support est dans le dossier de l'année ; deux noms = deux supports (ou changement d'enseignant).</li>
+      <li><b>Priorités</b> : 3573 questions des épreuves 2016-2026 (normales, rattrapages, exceptionnelles) classées une par une sur le cours qu'elles testent. Une fréquence passée n'est pas une promesse : un nouveau professeur, ou un cours nouveau, peut changer la donne.</li>
+      <li><b>Dates</b> : répartition finale des modules annoncée au groupe de la promo le 27/11. <b>Consignes</b> : messages du groupe des 14, 17 et 19/12.</li>
+      <li><b>Validation</b> : règles FMPM (modalités de validation, barème de correction) ; l'affichage officiel de la faculté fait foi.</li>
+      <li><b>Non lu</b> : la page Notion « Recensement S9 » ne s'ouvre qu'avec un navigateur (contenu chargé en JavaScript) ; elle n'a pas pu être intégrée — ouvrez-la via le lien de la page 1.</li>
+    </ul>
+    <p class="note">Mettre à jour : modifier <code>tools/rapport-s9/infos.json</code> (dates, consignes, liens) puis <code>node tools/rapport-s9/build.js</code>.</p>
+  </section>
+</body></html>
