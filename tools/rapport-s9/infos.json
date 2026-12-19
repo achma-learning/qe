@@ -1,5 +1,4 @@
 {
- "today": "2026-12-19",
  "modules": [
   {
    "slug": "s9-gyneco-obstetricale",
@@ -8,7 +7,7 @@
    "date": "2027-01-04",
    "color": "#b0306a",
    "driveFolder": "1DmeLtxTg8gOTBgBMSKuoLl_FniGqnJ64",
-   "qe": "https://achma-learning.github.io/qe/modules/s9-gyneco-obstetricale.html",
+   "qe": "https://drive.google.com/file/d/1J9Qxk3pczpN4CtKnob3VQ429Rne1Bh1X/view",
    "exam2026": "https://drive.google.com/file/d/128RIfl0QF45ySffkikYuzadgBHZaC2CL/view",
    "poly": "https://drive.google.com/file/d/1tDWKidxEWr2Vgef-Z7Ab6yyhP_q2NmLx/view",
    "format": "50 Q (QCM/QCU), 60 min · 2 éléments : Gynécologie 25 Q + Obstétrique 25 Q",
@@ -71,7 +70,8 @@
     "Les avortements spontanés": {
      "note": "Aucun support trouvé dans le Drive"
     }
-   }
+   },
+   "file": "gynecologie-obstetrique"
   },
   {
    "slug": "s9-sante-mentale",
@@ -80,7 +80,7 @@
    "date": "2027-01-07",
    "color": "#5b3fa8",
    "driveFolder": "1DaGsIQcPlmiDacbs3ABctXX4Bnz3qXiI",
-   "qe": "https://achma-learning.github.io/qe/modules/s9-sante-mentale.html",
+   "qe": "https://drive.google.com/file/d/1Yvgl1Po4czYDgprff8B2CJFpLAFuHf3t/view",
    "exam2026": "https://drive.google.com/file/d/1YMtUKik_PTSizXx3fWSCXvQKlDK29jQX/view",
    "poly": "https://drive.google.com/file/d/1auQAj1S5BFK6VV0wGyjTAeizqwZo_Dy7/view",
    "format": "50 Q, 60 min · épreuve unique (psychiatrie clinique + psychopharmacologie, dont 8 QCU du Pr Benali)",
@@ -98,7 +98,8 @@
      "prof": "Pr Manoudi",
      "note": "Voir le cours Alcoolisme"
     }
-   }
+   },
+   "file": "sante-mentale"
   },
   {
    "slug": "s9-urgence-rea-soins-palliatifs",
@@ -107,7 +108,7 @@
    "date": "2027-01-12",
    "color": "#c0392b",
    "driveFolder": "1bwiE8Bg5UxzMFieZ_2lqV6g4Jl7yoxcT",
-   "qe": "https://achma-learning.github.io/qe/modules/s9-urgence-rea-soins-palliatifs.html",
+   "qe": "https://drive.google.com/file/d/1LK3dRRMfQf4DfytXYvch72QA3OGV-mgx/view",
    "exam2026": "https://drive.google.com/file/d/11FRKtZxr5IeeLUAyYBbTkC3eP313BIO7/view",
    "poly": "https://drive.google.com/file/d/1LJIR-kP-0VMxYIdxyc4EBXXgE0d_vxrN/view",
    "format": "50 Q, 60 min · 2 éléments : Urgences-Réa + Chirurgie plastique 40 Q, Soins palliatifs 10 Q",
@@ -140,7 +141,8 @@
     "SDRA": {
      "note": "Aucun support propre : voir « Insuffisance respiratoire aiguë » (Pr Hachimi)"
     }
-   }
+   },
+   "file": "urgences-reanimation-soins-palliatifs-chir-plastique"
   },
   {
    "slug": "s9-orl-ophtalmo-maxillo",
@@ -149,40 +151,45 @@
    "date": "2027-01-18",
    "color": "#1f7a8c",
    "driveFolder": "1wXmyz9URLSgGXO-rX_GRiJYxsR2D0P4X",
-   "qe": "https://achma-learning.github.io/qe/modules/s9-orl-ophtalmo-maxillo.html",
+   "qe": "https://drive.google.com/file/d/1_WRGpEaZvZIGr7VJJZN4DlWNHTXKtrLa/view",
    "exam2026": "https://drive.google.com/file/d/1LwIe8uRj69zgM82TwI3rs9Z1R1j1Y5AK/view",
    "poly": "https://drive.google.com/file/d/14HPbroxX3d5GaE8F0N-ccTqFffullX40/view",
    "format": "50 Q, 60 min · 3 éléments : ORL ≈ 17–19 Q, Maxillo ≈ 13–15 Q, Ophtalmo ≈ 17–18 Q",
    "ruleNote": "Trois éléments éliminatoires séparément : n'en sacrifier aucun (Maxillo est le plus court : 5–6 bonnes minimum).",
    "override": {
     "Urgences faciales": {
-     "prof": "Pr Abouchadi (partie Pr Mansouri)",
-     "note": "Partie reprise le 18/12 : se baser sur ses anciens QCM"
+     "prof": "Pr Abouchadi",
+     "note": "Partie autrefois du Pr Mansouri : se baser sur les anciens QCM du Pr Abouchadi"
     },
     "Fractures du massif facial": {
-     "prof": "Pr Abouchadi (partie Pr Mansouri)",
+     "prof": "Pr Abouchadi",
      "file": {
       "t": "cours fx massif facial.ppt",
       "href": "https://drive.google.com/file/d/1Q4Psv1wqryhlm_6ymnV_F_-vRBLfbxj4/view"
      }
     },
     "Fracture mandibulaire": {
-     "prof": "Pr Abouchadi (partie Pr Mansouri)",
+     "prof": "Pr Abouchadi",
      "file": {
       "t": "cours fractures mandibule 5ème année.ppt",
       "href": "https://drive.google.com/file/d/1oDF5UkuOQG7CPjNqj65Snv5a5VoSUxVE/view"
      }
     },
     "Rétinoblastome": {
-     "prof": "Pr Moutaouakil",
-     "note": "Enregistré en 2025-26 ; ancien support",
+     "prof": "Pr Belghmaidi",
+     "note": "Enseigné dans « Ophtalmologie pédiatrique »",
      "file": {
-      "t": "RETINOBLASTOME SONORISE.pptx (ancien)",
-      "href": "https://drive.google.com/file/d/12Eql68pvzSreAqFXiUAfa9xEvP8FLKM5/view"
+      "t": "ophtalmo ped 2.pptx",
+      "href": "https://drive.google.com/file/d/1y4eGs_OxeN5PnAs4jpft37PbsM_xs_Xz/view"
      }
     },
     "Rappel anatomique": {
-     "prof": "Pr Moutaouakil"
+     "prof": "Pr Moutaouakil",
+     "note": "« Rappel anatomique et sémiologique »",
+     "file": {
+      "t": "semio 2025.pptx",
+      "href": "https://drive.google.com/file/d/16DfuZzcxyWt_pyMhv6gYPa4DCH6lW8B8/view"
+     }
     },
     "Rhinite allergique": {
      "prof": "Pr Raji (ancien)",
@@ -191,8 +198,16 @@
       "t": "La rhinite allergique (Non fait) sonorisé.pptx",
       "href": "https://drive.google.com/file/d/12V1G0pj1DlbUdf-70DdX8auwC9g2_6nP/view"
      }
+    },
+    "Les troubles de réfraction": {
+     "prof": "Pr Belghmaidi",
+     "file": {
+      "t": "tb refraction 2.pptx",
+      "href": "https://drive.google.com/file/d/1Fz1fdoK8EP5x_pDNtEKumC4G3pywmDaS/view"
+     }
     }
-   }
+   },
+   "file": "orl-maxillo-ophtalmo"
   }
  ],
  "profAliases": {
@@ -322,10 +337,10 @@
   ]
  },
  "bluf": [
-  "<b>4 épreuves en 15 jours</b> : Gynéco-Obstétrique <b>lundi 4/01 (J-16)</b> · Santé mentale jeudi 7/01 · Réanimation mardi 12/01 · ORL-Ophtalmo-Maxillo lundi 18/01.",
-  "<b>Piège du calendrier</b> : 2 jours seulement entre Gynéco et Santé mentale. La psychiatrie se commence <b>maintenant</b>, en tâche de fond (1 à 2 h par jour).",
+  "<b>4 épreuves en 15 jours</b> : Gynéco-Obstétrique lundi 4/01 · Santé mentale jeudi 7/01 · Réanimation mardi 12/01 · ORL-Ophtalmo-Maxillo lundi 18/01.",
+  "<b>Piège du calendrier</b> : 2 jours seulement entre Gynéco et Santé mentale. La psychiatrie se révise <b>en parallèle</b> de la gynéco, pas après.",
   "<b>Valider</b> = module ≥ 10/20 <b>et</b> chaque sous-module ≥ 7/20, sinon sous-module éliminé. Gynéco : viser 13/25 en gynéco <i>et</i> 13/25 en obstétrique, jamais moins de 9/25 dans l'un des deux.",
-  "<b>Les anciens QE prédisent l'examen</b> : dans chaque module, environ un cours sur quatre a fourni la moitié des questions. Ces cours « A » passent en premier (p. 4).",
+  "<b>Les anciens QE prédisent l'examen</b> : dans chaque module, environ un cours sur quatre a fourni la moitié des questions. Ces cours « A » passent en premier.",
   "<b>Consignes connues</b> : Benali = 8 QCU (rouge, gras et anciens QE) · Rhezali = tout le cours d'intoxications, surtout les toxidromes · Abouchadi = ses anciens QCM (il reprend la partie de Mansouri) · Asmouki ≈ 10 Q, questions déposées à la fin des cours."
  ],
  "links": [
@@ -355,14 +370,14 @@
    "d": "Annales par module, 2020-2025 + 2015-2019"
   },
   {
+   "t": "QE S9 compilés",
+   "href": "https://drive.google.com/drive/folders/1n3MA-ic_LZSXx4lhDGVK2eKxPDN8DyK7",
+   "d": "QE par module et par professeur (compilations d'étudiants)"
+  },
+  {
    "t": "Enregistrements 2026-27",
    "href": "https://drive.google.com/drive/folders/1xh6FW-0P5Pw9Z-MaV_oFc-_y4dKLfyHM",
    "d": "Audios des cours de cette année (sono)"
-  },
-  {
-   "t": "Banque QE (entraînement)",
-   "href": "https://achma-learning.github.io/qe/",
-   "d": "Questions passées corrigées, filtrables par cours, mode examen noté /20"
   },
   {
    "t": "Planning FMPM",
@@ -397,7 +412,7 @@
     "Bien mémoriser la <b>première partie : les toxidromes</b>.",
     "Disponible pour une <b>séance à distance</b> si la promo le demande."
    ],
-   "action": "Intoxications aiguës est le 2<sup>e</sup> cours le plus tombé du module (63 Q en 17 épreuves). Apprendre le support entier et demander la séance à distance tôt, avant le 12/01.",
+   "action": "Intoxications aiguës est le 2<sup>e</sup> cours le plus tombé du module (63 Q en 17 épreuves). Apprendre le support entier et demander la séance à distance tôt (bien avant l'épreuve).",
    "short": "tout le cours d'intoxications (même la partie non faite), toxidromes en priorité, questions directes ; séance à distance possible."
   },
   {
@@ -436,7 +451,8 @@
   {
    "t": "Épreuve Santé Mentale 2025-2026 — Pr Benali",
    "href": "https://drive.google.com/file/d/1oWIKMuBIQ1AzTN8t0shDL4F8BMrRU8wt/view",
-   "d": "son épreuve de l'an dernier : le meilleur indice sur ses 8 QCU"
+   "d": "son épreuve de l'an dernier : le meilleur indice sur ses 8 QCU",
+   "slug": "s9-sante-mentale"
   },
   {
    "t": "Épreuves Normal 2026 (4 modules)",
@@ -456,74 +472,32 @@
   {
    "t": "Ophtalmo : support « révision » du Pr Belghmaidi",
    "href": "https://drive.google.com/file/d/1Sn9x64zhwcWIPIrWl9iIyto3TqKpof-j/view",
-   "d": "séance de révision 2026-27 (audio dans Enregistrements)"
+   "d": "séance de révision 2026-27 (audio dans Enregistrements)",
+   "slug": "s9-orl-ophtalmo-maxillo"
   },
   {
    "t": "ORL : situations cliniques (PDF + audio)",
    "href": "https://drive.google.com/file/d/1jxlzgtQv7NPzDTGnshLaKLUBKlTE30UH/view",
-   "d": "cas cliniques présentés en cours"
+   "d": "cas cliniques présentés en cours",
+   "slug": "s9-orl-ophtalmo-maxillo"
   },
   {
    "t": "Gynéco : enregistrement « Qcm Boukhanni » (2025-26)",
    "href": "https://drive.google.com/file/d/1fI33rP_2avDaxKO2NeLFhgizXvFQfCbZ/view",
-   "d": "séance QCM du professeur"
+   "d": "séance QCM du professeur",
+   "slug": "s9-gyneco-obstetricale"
   },
   {
    "t": "Psychiatrie : « Personnalités patho + QE, révision » — Pr Manoudi (2025-26)",
    "href": "https://drive.google.com/file/d/1iBOe7haJjguIa30-LDW4VIsBLH2feX4o/view",
-   "d": "séance de révision avec QE"
+   "d": "séance de révision avec QE",
+   "slug": "s9-sante-mentale"
   },
   {
    "t": "Réa : « QCM révision 2025 » — Pr Younous",
    "href": "https://drive.google.com/file/d/1o5hoRyeCRk2YvEZwpPHcKfH7qV5VAt_R/view",
-   "d": "QCM de révision du professeur"
-  }
- ],
- "plan": [
-  {
-   "when": "sam 19/12 → mer 30/12",
-   "main": "<b>Gynéco-Obstétrique</b> : cours A puis B (4 à 5 cours par jour), chaque cours suivi de ses QE.",
-   "side": "Santé mentale : un cours A par soir (dépression, bipolaire, antidépresseurs, trouble panique, TCA, antipsychotiques…)."
-  },
-  {
-   "when": "jeu 31/12 → dim 3/01",
-   "main": "Gynéco : cours C en survol, questions de fin de cours du Pr Asmouki ; <b>épreuve Normal 2026 chronométrée</b> le 2/01, puis revoir chaque erreur.",
-   "side": "Santé mentale : 1 h par jour."
-  },
-  {
-   "when": "lun 4/01",
-   "main": "<b>ÉPREUVE Gynécologie - Obstétrique</b>",
-   "side": "Soir : repos, puis fiche d'erreurs de psychiatrie."
-  },
-  {
-   "when": "mar 5 → mer 6/01",
-   "main": "<b>Santé mentale</b> : cours A et B restants, rouge et gras du Pr Benali, QE par cours ; épreuve 2026 chronométrée le 6/01.",
-   "side": "—"
-  },
-  {
-   "when": "jeu 7/01",
-   "main": "<b>ÉPREUVE Santé mentale</b>",
-   "side": "—"
-  },
-  {
-   "when": "ven 8 → lun 11/01",
-   "main": "<b>Réanimation</b> : cours A (cicatrisation, intoxications, traumatisé grave, brûlures, AAG…) puis soins palliatifs (10 Q, éliminatoire) ; épreuve 2026 le 11/01.",
-   "side": "Séance à distance du Pr Rhezali si elle est organisée."
-  },
-  {
-   "when": "mar 12/01",
-   "main": "<b>ÉPREUVE Urgences - Réanimation - SP - Chir. plastique</b>",
-   "side": "—"
-  },
-  {
-   "when": "mer 13 → dim 17/01",
-   "main": "<b>ORL-Ophtalmo-Maxillo</b> : les trois éléments à niveau (chacun éliminatoire) ; Maxillo = anciens QCM du Pr Abouchadi ; épreuve 2026 le 17/01.",
-   "side": "Ophtalmo : support « révision » du Pr Belghmaidi."
-  },
-  {
-   "when": "lun 18/01",
-   "main": "<b>ÉPREUVE ORL - Maxillo-facial - Ophtalmologie</b>",
-   "side": "Fin de session."
+   "d": "QCM de révision du professeur",
+   "slug": "s9-urgence-rea-soins-palliatifs"
   }
  ],
  "method": [
@@ -704,5 +678,6 @@
     "14c9ZPLNot0-clqIlr7FKO8JGUo5sT65e"
    ]
   ]
- }
+ },
+ "snapshot": "décembre 2026"
 }
