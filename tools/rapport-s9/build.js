@@ -215,39 +215,70 @@ function moduleExtra(d) {
 }
 
 function tldr() {
-  const rows = order.map(d => {
-    const top = d.rows.filter(r => r.tier === 'A').sort((a, b) => b.q - a.q);
+  const cfold = (raw) => profName(raw);
+  const blocks = order.map(d => {
     const th = thresholds(d);
     const intel = INFO.intel.filter(x => x.slug === d.cfg.slug);
-    return `<div class="tl-mod" style="--c:${d.cfg.color}">
+    const folders = {};
+    for (const p of profFolders[d.cfg.slug] || []) { const n = cfold(p.t); if (!folders[n]) folders[n] = p.id; }
+    const groups = [...new Set(d.rows.map(r => r.g))].map(g => {
+      const byProf = new Map();
+      for (const r of d.rows.filter(r => r.g === g)) {
+        const raw = r.prof.split(' / ')[0];
+        const pr = r.prof === '—' ? 'Prof non identifié' : raw.replace(/\s*\(.*\)$/, '');
+        r.old = /\((\d{4}-\d{2}|ancien)\)/.test(raw);
+        if (!byProf.has(pr)) byProf.set(pr, []);
+        byProf.get(pr).push(r);
+      }
+      const lines = [...byProf].map(([pr, rs]) => {
+        const lk = [folders[pr] ? link(folderUrl(folders[pr]), 'cours') : '', ...(INFO.profQE[pr] || []).slice(0, 1).map(([, id]) => link(`https://drive.google.com/file/d/${id}/view`, 'QE'))].filter(Boolean).join(' ');
+        const cs = rs.map(r => {
+          const name = r.file ? link(r.file.href, r.n) : esc(r.n);
+          const tag = /annulé/i.test(r.note) ? '<em class="old"> (annulé)</em>' : '';
+          return `<span class="c c${r.tier}">${name}${r.tier === 'A' ? `<small> ${r.q}</small>` : ''}${tag}</span>`;
+        }).join('<span class="sep"> · </span>');
+        const allOld = rs.every(r => r.old);
+        return `<div class="pl"><div class="pn">${esc(pr)}${allOld ? '<span class="old"> ancien support</span>' : ''}${lk ? `<span class="plk">${lk}</span>` : ''}</div><div class="pc">${cs}</div></div>`;
+      }).join('');
+      return `<div class="sg"><div class="sgh">${esc(g)}</div>${lines}</div>`;
+    });
+    return `<div class="tl-mod" style="--c:${d.cfg.color}"><div class="tl-top">
       <div class="tl-h"><b>${esc(dateFr(d.cfg.date, false))}</b> · <span>${esc(d.cfg.title)}</span>
-        <span class="tl-l">${link(folderUrl(d.cfg.driveFolder), 'Cours')}${link(d.cfg.qe, 'QE')}${d.cfg.exam2026 ? link(d.cfg.exam2026, 'Épreuve 2026') : ''}</span></div>
-      <div class="tl-row"><b>Format</b> ${esc(d.cfg.format)}</div>
-      <div class="tl-row"><b>Valider</b> ${th.map(t => `${esc(t.name.split(' (')[0])} ≥ ${esc(t.val)}/${esc(t.nq)} (plancher ${esc(t.comp)})`).join(' · ')}</div>
-      <div class="tl-row"><b>Cours A</b> ${d.nA}/${d.rows.length} cours = 50 % des questions : ${top.map(r => esc(r.n)).join(' · ')}</div>
-      ${intel.map(x => `<div class="tl-row tl-i"><b>${esc(x.prof)}</b> ${x.short}</div>`).join('')}
+        <span class="tl-l">${link(folderUrl(d.cfg.driveFolder), 'Cours')}${link(d.cfg.qe, 'QE')}${d.cfg.exam2026 ? link(d.cfg.exam2026, 'Épreuve 2026') : ''}${d.cfg.poly ? link(d.cfg.poly, 'Annales') : ''}</span></div>
+      <div class="tl-row"><b class="lb">Format</b> ${esc(d.cfg.format)}</div>
+      <div class="tl-row"><b class="lb">Valider</b> ${th.map(t => `${esc(t.name.split(' (')[0])} <b class="v">≥ ${esc(t.val)}/${esc(t.nq)}</b> <span class="pf">(jamais &lt; ${esc(t.comp)})</span>`).join(' · ')}</div>
+      ${intel.map(x => `<div class="tl-row tl-i"><b>⚑ ${esc(x.prof)}</b> ${x.short}</div>`).join('')}
+      ${groups[0]}</div>
+      ${groups.slice(1).join('')}
     </div>`;
   }).join('');
   const gaps = order.slice(1).map((d, k) => `${order[k].cfg.short} → ${d.cfg.short} : <b>${daysBetween(order[k].cfg.date, d.cfg.date) - 1} j</b>`).join(' · ');
+  const cal = order.map(d => `<div class="cal-c" style="--c:${d.cfg.color}"><b>${esc(dateFr(d.cfg.date, false))}</b><span>${esc(d.cfg.short)}</span></div>`).join('');
   return `
   <section class="tldr">
     <div class="classif">TL;DR · S9 · FMPM · promo 2022-2023</div>
-    <h1>Examens S9 — session de janvier 2027</h1>
-    <div class="bluf"><ol>${INFO.bluf.slice(1, 4).map(b => `<li>${b}</li>`).join('')}</ol></div>
-    <h2 class="h">Les 4 épreuves</h2>
-    ${rows}
-    <p class="note">Jours libres entre deux épreuves : ${gaps}.</p>
-    <div class="tl-grid">
-      <div><h2 class="h">Valider</h2>
-        <ul class="rules-short"><li>Module ≥ 10/20 <b>et</b> chaque élément ≥ 7/20 ; un élément &lt; 7 est éliminé.</li><li>Module &lt; 10 : tout le module au rattrapage.</li><li>Compensation : module ≥ 7, moyenne de l'année ≥ 10, 2 modules max.</li></ul>
-        <h2 class="h">Méthode</h2>
-        <ul class="rules-short"><li>QE du cours à froid → support du prof (rouge, gras) → refaire les QE.</li><li>Une fiche d'erreurs par module.</li><li>J-2 : épreuve 2026 chronométrée. J-1 : fiche d'erreurs + cours A.</li></ul>
-      </div>
-      <div><h2 class="h">Liens</h2>
-        <ul class="tl-links">${INFO.links.map(l => `<li>${link(l.href, l.t)}</li>`).join('')}</ul>
-      </div>
+    <h1>Examens S9 — l'essentiel en un seul fichier</h1>
+    <div class="cal-strip">${cal}</div>
+    <p class="note">Jours libres entre deux épreuves : ${gaps}. Le piège : Gynéco → Santé mentale, la psychiatrie se révise en parallèle de la gynéco.</p>
+    <div class="tl-grid3">
+      <div class="box"><h4>Valider un module</h4><ul class="rules-short">
+        <li>Module <b>≥ 10/20</b> <b>et</b> chaque élément <b>≥ 7/20</b>.</li>
+        <li>Élément &lt; 7/20 = <b>éliminé</b>, jamais compensé.</li>
+        <li>Module &lt; 10 : tout le module au rattrapage.</li>
+        <li>Compensation : module ≥ 7 et moyenne de l'année ≥ 10, <b>2 modules max</b>.</li></ul></div>
+      <div class="box"><h4>Lire ce document</h4><ul class="rules-short">
+        <li><span class="c cA"><b>Cours en gras</b> <small>51</small></span> = cours A : avec quelques autres, il a donné <b>50 %</b> des questions passées (nombre de questions en petit).</li>
+        <li>Normal = cours B (jusqu'à 80 %) ; <span class="c cC">gris</span> = peu ou jamais tombé.</li>
+        <li>Un nom de cours = lien vers son support. « QE » = anciens QE du prof.</li></ul></div>
+      <div class="box"><h4>Méthode</h4><ul class="rules-short">
+        <li>Cours A d'abord.</li>
+        <li>QE du cours à froid → support (rouge, gras) → refaire les QE.</li>
+        <li>Une fiche d'erreurs par module.</li>
+        <li>J-2 : épreuve 2026 chronométrée. J-1 : fiche d'erreurs.</li></ul></div>
     </div>
-    <p class="note">Détail de chaque cours (professeur, lien Drive, fréquence, priorité A/B/C) : un fichier par module.</p>
+    ${blocks}
+    <div class="tl-foot"><b>Liens :</b> ${INFO.links.map(l => link(l.href, l.t)).join(' · ')}</div>
+    <p class="note">Sources : Drive « S9 26-27 » (relevé en ${esc(INFO.snapshot)}), recensement S9, messages de la promo, ${DATA.reduce((a, d) => a + d.total, 0)} questions 2016-2026 classées par cours. Détail cours par cours : un fichier par module.</p>
   </section>`;
 }
 
