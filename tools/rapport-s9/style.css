@@ -150,3 +150,5 @@ h3.sm small { color: #7a8292; font-weight: 500; font-size: 7.8pt; }
 
 .tl-top { break-inside: avoid; }
 .pn .old { display: block; }
+
+.cours tr.tsep td { background: transparent; border-bottom: 1px solid #c9cfdb; padding: 5px 5px 2px; font: 600 7.4pt Inter, sans-serif; color: #5b6475; text-transform: uppercase; letter-spacing: .04em; }
