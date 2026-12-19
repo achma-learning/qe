@@ -117,11 +117,14 @@ const order = DATA.slice().sort((a, b) => a.cfg.date.localeCompare(b.cfg.date));
 function modulePage(d) {
   const groups = [...new Set(d.rows.map(r => r.g))];
   const tables = groups.map(g => {
-    const rows = d.rows.filter(r => r.g === g);
-    return `<h3 class="sm">${esc(g)} <small>${rows.length} cours</small></h3>
+    const rows = d.rows.filter(r => r.g === g).sort((a, b) => b.q - a.q || b.s - a.s);
+    const TIER = { A: 'A — la moitié des questions passées', B: 'B — jusqu\'à 80 % des questions', C: 'C — peu tombés', '0': 'Jamais tombés' };
+    let prevTier = null;
+    const sep = (r) => { if (r.tier === prevTier) return ''; prevTier = r.tier; return `<tr class="tsep"><td colspan="6">${tierChip(r.tier)} ${esc(TIER[r.tier])}</td></tr>`; };
+    return `<h3 class="sm">${esc(g)} <small>${rows.length} cours · du plus tombé au moins tombé</small></h3>
     <table class="tbl cours">
-      <thead><tr><th class="num">#</th><th>Cours</th><th>Professeur</th><th class="num">QE</th><th class="num">Prio.</th><th>Support (Drive)</th></tr></thead>
-      <tbody>${rows.map((r, k) => `<tr class="${r.tier === 'A' ? 'hot' : ''}">
+      <thead><tr><th class="num">Rang</th><th>Cours</th><th>Professeur</th><th class="num">QE</th><th class="num">Prio.</th><th>Support (Drive)</th></tr></thead>
+      <tbody>${rows.map((r, k) => `${sep(r)}<tr class="${r.tier === 'A' ? 'hot' : ''}">
         <td class="num">${k + 1}</td><td>${esc(r.n)}${r.note ? `<div class="cn">${esc(r.note)}</div>` : ''}</td><td class="pr">${esc(r.prof)}</td>
         <td class="num">${r.q ? `${r.q}<small> · ${r.s}</small>` : '—'}</td><td class="num">${tierChip(r.tier)}</td>
         <td class="lnk">${r.file ? link(r.file.href, short(r.file.t)) : `<span class="miss">pas de fichier → ${link(folderUrl(d.cfg.driveFolder), 'dossier du module')}</span>`}</td></tr>`).join('')}</tbody>
