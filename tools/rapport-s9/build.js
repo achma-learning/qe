@@ -102,8 +102,7 @@ function thresholds(d) {
 }
 
 // ---- Dates
-const TODAY = new Date(INFO.today + 'T00:00:00');
-const daysTo = (iso) => Math.round((new Date(iso + 'T00:00:00') - TODAY) / 864e5);
+const daysBetween = (a, b) => Math.round((new Date(b + 'T00:00:00') - new Date(a + 'T00:00:00')) / 864e5);
 const JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 const dateFr = (iso, withYear = true) => { const d = new Date(iso + 'T00:00:00'); return `${JOURS[d.getDay()]} ${d.getDate()} ${MOIS[d.getMonth()]}${withYear ? ' ' + d.getFullYear() : ''}`; };
@@ -117,16 +116,15 @@ const order = DATA.slice().sort((a, b) => a.cfg.date.localeCompare(b.cfg.date));
 
 function cover() {
   const rows = order.map(d => {
-    const j = daysTo(d.cfg.date);
     return `<tr><td class="dd"><b>${esc(dateFr(d.cfg.date, false))}</b></td><td><span class="dot" style="background:${d.cfg.color}"></span>${esc(d.cfg.title)}</td>
-      <td class="num"><b>J-${j}</b></td><td class="num">${d.rows.length}</td><td class="num">${d.nA}</td></tr>`;
+      <td class="num">${d.rows.length}</td><td class="num">${d.nA}</td></tr>`;
   }).join('');
-  const gaps = order.slice(1).map((d, k) => `${order[k].cfg.short} → ${d.cfg.short} : <b>${daysTo(d.cfg.date) - daysTo(order[k].cfg.date) - 1} j</b>`).join(' · ');
+  const gaps = order.slice(1).map((d, k) => `${order[k].cfg.short} → ${d.cfg.short} : <b>${daysBetween(order[k].cfg.date, d.cfg.date) - 1} j</b>`).join(' · ');
   return `
   <section class="page cover">
     <div class="classif">RAPPORT DE RENSEIGNEMENT · S9 · FMPM · promo 2022-2023</div>
     <h1>Examens S9 — session normale de janvier 2027</h1>
-    <p class="sub">Point de situation au ${esc(dateFr(INFO.today))}. Tout ce qui compte avant l'examen : dates, règles de validation, consignes des professeurs, cours avec leur professeur et leur lien Drive, priorités tirées de ${DATA.reduce((a, d) => a + d.sessions, 0)} épreuves passées.</p>
+    <p class="sub">Tout ce qui compte avant l'examen : dates, règles de validation, consignes des professeurs, cours avec leur professeur et leur lien Drive, priorités tirées de ${DATA.reduce((a, d) => a + d.sessions, 0)} épreuves passées.</p>
 
     <div class="bluf">
       <h2>L'essentiel (BLUF)</h2>
@@ -137,7 +135,7 @@ function cover() {
 
     <h2>Calendrier</h2>
     <table class="tbl cal">
-      <thead><tr><th>Date</th><th>Module</th><th class="num">Reste</th><th class="num">Cours</th><th class="num">Cours A*</th></tr></thead>
+      <thead><tr><th>Date</th><th>Module</th><th class="num">Cours</th><th class="num">Cours A*</th></tr></thead>
       <tbody>${rows}</tbody>
     </table>
     <p class="note">Jours libres entre deux épreuves : ${gaps}. *Cours A = le petit groupe de cours qui a fourni la moitié des questions des épreuves passées (voir p. 4).</p>
@@ -186,7 +184,7 @@ function rules() {
     </div>
     <p class="note">Seuils ci-dessous en <b>nombre de bonnes réponses</b>. Élément noté linéairement (bonnes ÷ questions × 20) : valider = ⌈50 %⌉, plancher 7/20 = ⌈35 %⌉. Épreuve unique de 50 Q au barème officiel : 30 = 10,00/20, 22 = 7,25/20. Le nombre de questions par élément varie un peu d'une année à l'autre : comptez sur l'épreuve réelle.</p>
     <div class="grid2">${blocks}</div>
-    <p class="note">Source : règles FMPM (« Modalités de validation », barème de correction) telles qu'appliquées par le mode Examen de la banque QE. L'affichage officiel de la faculté fait foi.</p>
+    <p class="note">Source : règles FMPM (« Modalités de validation », barème de correction) L'affichage officiel de la faculté fait foi.</p>
   </section>`;
 }
 
@@ -211,11 +209,7 @@ function intel() {
 function plan() {
   return `
   <section class="page">
-    <h2 class="h">4 · Plan de bataille (${esc(dateFr(INFO.today, false))} → ${esc(dateFr(order[order.length - 1].cfg.date, false))})</h2>
-    <table class="tbl plan">
-      <thead><tr><th>Période</th><th>Objectif principal</th><th>En parallèle</th></tr></thead>
-      <tbody>${INFO.plan.map(p => `<tr><td class="dd"><b>${esc(p.when)}</b></td><td>${p.main}</td><td>${p.side}</td></tr>`).join('')}</tbody>
-    </table>
+    <h2 class="h">4 · Méthode et priorités</h2>
     <div class="grid2">
       <div class="box"><h4>Méthode pour chaque cours</h4><ol>${INFO.method.map(m => `<li>${m}</li>`).join('')}</ol></div>
       <div class="box"><h4>Lire les priorités</h4><ul>
@@ -258,8 +252,8 @@ function modulePage(d) {
   return `
   <section class="page mod" style="--c:${d.cfg.color}">
     <div class="mod-h">
-      <div><div class="kick">${esc(dateFr(d.cfg.date))} · J-${daysTo(d.cfg.date)}</div><h2>${esc(d.cfg.title)}</h2></div>
-      <div class="mod-l">${link(folderUrl(d.cfg.driveFolder), 'Cours 2026-27')}${link(d.cfg.qe, 'S\'entraîner (QE)')}${d.cfg.exam2026 ? link(d.cfg.exam2026, 'Épreuve 2026') : ''}${d.cfg.poly ? link(d.cfg.poly, 'Poly 2020-2025') : ''}</div>
+      <div><div class="kick">${esc(dateFr(d.cfg.date))}</div><h2>${esc(d.cfg.title)}</h2></div>
+      <div class="mod-l">${link(folderUrl(d.cfg.driveFolder), 'Cours 2026-27')}${link(d.cfg.qe, 'QE compilés')}${d.cfg.exam2026 ? link(d.cfg.exam2026, 'Épreuve 2026') : ''}${d.cfg.poly ? link(d.cfg.poly, 'Poly 2020-2025') : ''}</div>
     </div>
     <div class="mod-sum">
       <div><b>Format</b> ${esc(d.cfg.format)}</div>
@@ -279,13 +273,12 @@ function sources() {
   <section class="page">
     <h2 class="h">5 · Sources, méthode et limites</h2>
     <ul class="src-list">
-      <li><b>Cours, professeurs, liens</b> : Drive « S9 26-27 » de la promo (relevé le ${esc(dateFr(INFO.today))}) et rattachement cours ↔ fichier relu à la main dans la banque QE. Le professeur indiqué est celui dont le support est dans le dossier de l'année ; deux noms = deux supports (ou changement d'enseignant).</li>
+      <li><b>Cours, professeurs, liens</b> : Drive « S9 26-27 » de la promo (relevé en ${esc(INFO.snapshot)}), recensement S9 de la promo, et rattachement cours ↔ fichier relu à la main. Le professeur indiqué est celui dont le support est dans le dossier de l'année ; deux noms = deux supports (ou changement d'enseignant).</li>
       <li><b>Priorités</b> : ${DATA.reduce((a, d) => a + d.total, 0)} questions des épreuves 2016-2026 (normales, rattrapages, exceptionnelles) classées une par une sur le cours qu'elles testent. Une fréquence passée n'est pas une promesse : un nouveau professeur, ou un cours nouveau, peut changer la donne.</li>
       <li><b>Dates</b> : répartition finale des modules annoncée au groupe de la promo le 27/11. <b>Consignes</b> : messages du groupe des 14, 17 et 19/12.</li>
       <li><b>Validation</b> : règles FMPM (modalités de validation, barème de correction) ; l'affichage officiel de la faculté fait foi.</li>
-      <li><b>Non lu</b> : la page Notion « Recensement S9 » ne s'ouvre qu'avec un navigateur (contenu chargé en JavaScript) ; elle n'a pas pu être intégrée — ouvrez-la via le lien de la page 1.</li>
+      
     </ul>
-    <p class="note">Mettre à jour : modifier <code>tools/rapport-s9/infos.json</code> (dates, consignes, liens) puis <code>node tools/rapport-s9/build.js</code>.</p>
   </section>`;
 }
 
@@ -306,7 +299,7 @@ console.log('HTML →', path.join(OUT, 'rapport-s9.html'));
     path: path.join(OUT, 'rapport-s9.pdf'), format: 'A4', printBackground: true,
     margin: { top: '12mm', bottom: '14mm', left: '11mm', right: '11mm' },
     displayHeaderFooter: true, headerTemplate: '<span></span>',
-    footerTemplate: '<div style="font:7.5px Inter,sans-serif;color:#888;width:100%;padding:0 11mm;display:flex;justify-content:space-between"><span>Rapport S9 · janvier 2027 · usage personnel de la promo</span><span><span class="pageNumber"></span>/<span class="totalPages"></span></span></div>',
+    footerTemplate: '<div style="font:7.5px Inter,sans-serif;color:#888;width:100%;padding:0 11mm;display:flex;justify-content:space-between"><span>Rapport S9 · session de janvier 2027</span><span><span class="pageNumber"></span>/<span class="totalPages"></span></span></div>',
   });
   await b.close();
   console.log('PDF  →', path.join(OUT, 'rapport-s9.pdf'));
