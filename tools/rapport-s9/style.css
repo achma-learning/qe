@@ -95,3 +95,24 @@ h3.sm small { color: #7a8292; font-weight: 500; font-size: 7.8pt; }
 .pq { font-size: 7.9pt; border: 1px dashed var(--c); border-radius: 4px; padding: 4px 8px; margin-bottom: 4px; line-height: 1.5; }
 .pq-h { color: var(--c); margin-right: 4px; }
 .pq-no { color: #7a8292; }
+
+.rules-short { margin: 4px 0 6px; padding-left: 16px; font-size: 8.6pt; }
+.rules-short li { margin-bottom: 2px; }
+.tldr h1 { font-size: 17pt; margin: 7px 0 6px; }
+.tldr .bluf { padding: 6px 12px 3px; }
+.tldr .bluf li { margin-bottom: 3px; font-size: 8.8pt; }
+.tldr h2.h { font-size: 11pt; margin: 9px 0 5px; }
+.tl-mod { border-left: 4px solid var(--c); padding: 2px 0 2px 9px; margin-bottom: 6px; break-inside: avoid; }
+.tl-h { font-size: 9.6pt; margin-bottom: 1px; }
+.tl-h span { color: var(--c); font-weight: 700; }
+.tl-l { float: right; display: inline-flex; gap: 4px; }
+.tl-l a { font-size: 7.4pt; font-weight: 600; border: 1px solid var(--c); color: var(--c); padding: 0 6px; border-radius: 9px; }
+.tl-row { font-size: 8.3pt; }
+.tl-row > b { display: inline-block; width: 15mm; color: #5b6475; }
+.tl-i { color: #8a3a1f; }
+.tl-i > b { width: auto; color: #8a3a1f; margin-right: 4px; }
+
+.tl-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 0 14px; }
+.tl-links { margin: 4px 0; padding-left: 14px; font-size: 8.4pt; columns: 1; }
+.tl-links li { margin-bottom: 1px; }
+.tldr .tl-mod { margin-bottom: 5px; }

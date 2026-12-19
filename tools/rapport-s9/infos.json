@@ -70,7 +70,8 @@
     "Les avortements spontanés": {
      "note": "Aucun support trouvé dans le Drive"
     }
-   }
+   },
+   "file": "gynecologie-obstetrique"
   },
   {
    "slug": "s9-sante-mentale",
@@ -97,7 +98,8 @@
      "prof": "Pr Manoudi",
      "note": "Voir le cours Alcoolisme"
     }
-   }
+   },
+   "file": "sante-mentale"
   },
   {
    "slug": "s9-urgence-rea-soins-palliatifs",
@@ -139,7 +141,8 @@
     "SDRA": {
      "note": "Aucun support propre : voir « Insuffisance respiratoire aiguë » (Pr Hachimi)"
     }
-   }
+   },
+   "file": "urgences-reanimation-soins-palliatifs-chir-plastique"
   },
   {
    "slug": "s9-orl-ophtalmo-maxillo",
@@ -203,7 +206,8 @@
       "href": "https://drive.google.com/file/d/1Fz1fdoK8EP5x_pDNtEKumC4G3pywmDaS/view"
      }
     }
-   }
+   },
+   "file": "orl-maxillo-ophtalmo"
   }
  ],
  "profAliases": {
@@ -447,7 +451,8 @@
   {
    "t": "Épreuve Santé Mentale 2025-2026 — Pr Benali",
    "href": "https://drive.google.com/file/d/1oWIKMuBIQ1AzTN8t0shDL4F8BMrRU8wt/view",
-   "d": "son épreuve de l'an dernier : le meilleur indice sur ses 8 QCU"
+   "d": "son épreuve de l'an dernier : le meilleur indice sur ses 8 QCU",
+   "slug": "s9-sante-mentale"
   },
   {
    "t": "Épreuves Normal 2026 (4 modules)",
@@ -467,27 +472,32 @@
   {
    "t": "Ophtalmo : support « révision » du Pr Belghmaidi",
    "href": "https://drive.google.com/file/d/1Sn9x64zhwcWIPIrWl9iIyto3TqKpof-j/view",
-   "d": "séance de révision 2026-27 (audio dans Enregistrements)"
+   "d": "séance de révision 2026-27 (audio dans Enregistrements)",
+   "slug": "s9-orl-ophtalmo-maxillo"
   },
   {
    "t": "ORL : situations cliniques (PDF + audio)",
    "href": "https://drive.google.com/file/d/1jxlzgtQv7NPzDTGnshLaKLUBKlTE30UH/view",
-   "d": "cas cliniques présentés en cours"
+   "d": "cas cliniques présentés en cours",
+   "slug": "s9-orl-ophtalmo-maxillo"
   },
   {
    "t": "Gynéco : enregistrement « Qcm Boukhanni » (2025-26)",
    "href": "https://drive.google.com/file/d/1fI33rP_2avDaxKO2NeLFhgizXvFQfCbZ/view",
-   "d": "séance QCM du professeur"
+   "d": "séance QCM du professeur",
+   "slug": "s9-gyneco-obstetricale"
   },
   {
    "t": "Psychiatrie : « Personnalités patho + QE, révision » — Pr Manoudi (2025-26)",
    "href": "https://drive.google.com/file/d/1iBOe7haJjguIa30-LDW4VIsBLH2feX4o/view",
-   "d": "séance de révision avec QE"
+   "d": "séance de révision avec QE",
+   "slug": "s9-sante-mentale"
   },
   {
    "t": "Réa : « QCM révision 2025 » — Pr Younous",
    "href": "https://drive.google.com/file/d/1o5hoRyeCRk2YvEZwpPHcKfH7qV5VAt_R/view",
-   "d": "QCM de révision du professeur"
+   "d": "QCM de révision du professeur",
+   "slug": "s9-urgence-rea-soins-palliatifs"
   }
  ],
  "method": [
