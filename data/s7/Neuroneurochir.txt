@@ -27,7 +27,7 @@ Ratt 2017 = 50/50 Questions
 
 1. Une lésion de la région sellaire peut être suspecter devant :
 
-A] Des signes d'hypersecrétion hormonale
+A] Des signes d'hypersécrétion hormonale
 B] Un syndrome alterne
 C] Un syndrome cérébelleux
 D] Des signes de compression du chiasma optique
@@ -145,7 +145,7 @@ Correction officielle - Normal 2026 Q10 = A,E
 
 11. Concernant les hydrocéphalies du nourrisson :
 
-A] La sténose de l'acqueduc de Sylvius est une cause fréquente
+A] La sténose de l'aqueduc de Sylvius est une cause fréquente
 B] Un papillome du plexus choroïde est une étiologie par surproduction de LCR
 C] Le regard en coucher de soleil est un signe clinique de gravité
 D] La dérivation ventriculo-péritonéale est le seul traitement efficace
@@ -301,7 +301,7 @@ Correction officielle - Normal 2026 Q23 = A,B,C,D
 
 24. Quelles complications doit-on craindre chez un opéré du crâne ?
 
-A] Une hydrocéphalie aigue
+A] Une hydrocéphalie aiguë
 B] Un hématome postopératoire
 C] Une méningite
 D] Une ischémie cérébrale
@@ -526,7 +526,7 @@ Chez ce patient, pour confirmer votre diagnostic, vous demanderiez quel examen p
 A] Bilan immunologique
 B] Sérologie TPHA-VDRL dans le sang et le LCR
 C] Dosage de la vitamine B1
-D] Electroencéphalogramme
+D] Électroencéphalogramme
 E] Aucune proposition
 
 Correction officielle - Normal 2026 Q40 = B
@@ -589,10 +589,10 @@ Correction officielle - Normal 2026 Q44 = A,E
 
 Quel diagnostic évoqueriez-vous en premier ?
 
-A] Myélite aigue
-B] Encéphalite aigue
+A] Myélite aiguë
+B] Encéphalite aiguë
 C] Polymyosite
-D] Polyradiculonévrite aigue
+D] Polyradiculonévrite aiguë
 E] Polyneuropathie
 
 Correction officielle - Normal 2026 Q45 = D
@@ -607,7 +607,7 @@ A] Un scanner cérébral
 B] Une IRM médullaire
 C] Une électroneuromyographie
 D] Une IRM musculaire
-E] Etude du LCR
+E] Étude du LCR
 
 Correction officielle - Normal 2026 Q46 = C,E
 
@@ -780,7 +780,7 @@ Correction officielle - Normal 2025 Q9 = B,E
 A] Une tuméfaction au niveau pariétal est la plus fréquente
 B] Un risque élevé de retard mental
 C] Le traitement préventif repose sur l'acide folique
-D] Les antiépileptiques sont une cause connue de la myéloméningoceleméningocèle
+D] Les antiépileptiques sont une cause connue de la myéloméningocèle
 E] Le risque élevé de paraplégie et de troubles sphinctériens
 
 Correction officielle - Normal 2025 Q10 = C,D
@@ -1029,17 +1029,17 @@ Correction officielle - Normal 2025 Q30 = A
 
 31. Quel bilan demanderiez vous chez ce patient?
 
-A] Une éléctroneuromyographie
+A] Une électroneuromyographie
 B] Un scanner cérébral
 C] Une IRM médullaire
 D] Une IRM musculaire
-E] Etude du LCR
+E] Étude du LCR
 
 Correction officielle - Normal 2025 Q31 = A,E
 
 # Normal 2025 Q32 - Pathologies neurologiques périphériques
 
-32. Etude d u LCR montrait une protéinorachie à 0,9 g/L, cellules à 1 éléments, quel(s)traitement (s) proposeriez-vous ?
+32. Étude d u LCR montrait une protéinorachie à 0,9 g/L, cellules à 1 éléments, quel(s)traitement (s) proposeriez-vous ?
 
 A] Hospitalisation dans une unité de soins intensifs
 B] Cure d'Immunoglobulines ou séances de plasmaphérèse
@@ -1147,7 +1147,7 @@ Correction officielle - Normal 2025 Q40 = A,B,D
 
 # Normal 2025 Q41 - Les démences
 
-41. Patient âgé 66 ans, se plaint depuis 10 mois de troubles de la marche, hallucinations visuelles et troubles de la mémoire. l'examen retrouve un syndrôme parkinsonien et une démence . Le diagnostic le plus probable :
+41. Patient âgé 66 ans, se plaint depuis 10 mois de troubles de la marche, hallucinations visuelles et troubles de la mémoire. l'examen retrouve un syndrome parkinsonien et une démence . Le diagnostic le plus probable :
 
 A] Démence fronto-temporale
 B] Maladie de Parkinson à un stade avancé
@@ -1298,7 +1298,7 @@ Correction officielle - Normal 2024 Q2 = B,C,D
 3. L'accident vasculaire cérébral ischémique (AVCI) peut :
 
 A] Toucher aussi bien l'artère que la veine
-B] Etre massif et engager le pronostic vital
+B] Être massif et engager le pronostic vital
 C] Être transitoire et durer moins de 1 heure
 D] Justifier un bilan étiologique plus chez le sujet âgé
 E] Être traité et bilanté en ambulatoire
@@ -1573,7 +1573,7 @@ Correction officielle - Normal 2024 Q25 = E
 
 26. Les facteurs favorisant l'atteinte tuberculeuse du Système nerveux central SNC sont :
 
-A] L'immunodepression
+A] L'immunodépression
 B] Le contage tuberculeux
 C] La grossesse
 D] Le tabagisme
@@ -1891,7 +1891,7 @@ Correction officielle - Ratt 2024 Q1 = [pending]
 
 A] Les épilepsies temporales, débutant à l'âge de 30 ans
 B] L'épilepsie myoclonique juvénile
-C] Les absences infantiles avec à l'EFG des bouffées généralisées à 3 cycles/seconde
+C] Les absences infantiles avec à l'EEG des bouffées généralisées à 3 cycles/seconde
 D] Toutes les épilepsies partielles de l'enfant
 E] Les épilepsies à paroxysmes rolandiques
 
@@ -1961,7 +1961,7 @@ Correction officielle - Ratt 2024 Q7 = A
 
 8. Le ou les traitements suivants peuvent être prescrits chez un enfant de 6 ans, admis pour épilepsie myoclonique avec absences
 
-A] Phenytoine (Dihydan*)
+A] Phénytoïne (Dihydan*)
 B] Carbamazepine (Tegertol*)
 C] Valproate de sodium
 D] Diazépam (Valium*)
@@ -2686,7 +2686,7 @@ Correction probable - Octobre 2024 Q17 = A
 18. La ou les complications majeure (s) à craindre devant une hémorragie méningée par rupture d'anévrisme est (sont):
 
 A] Resaignement
-B] Epilepsie
+B] Épilepsie
 C] Ischémie cérébrale
 D] Hydrocéphalie
 E] Démence
@@ -2868,7 +2868,7 @@ Correction probable - Octobre 2024 Q32 = A,B,C
 A] IRM encéphalique
 B] IRM médullaire
 C] Electroneuromyographie
-D] Etude du liquide cérébro spinale LCR,
+D] Étude du liquide cérébro spinale LCR,
 E] Biopsie musculaire
 
 Correction probable - Octobre 2024 Q33 = A,B,C
@@ -3472,7 +3472,7 @@ Correction officielle - Novembre 2024 Q32 = A,B,C
 A] IRM encéphalique
 B] IRM médullaire
 C] Electroneuromyographie
-D] Etude du liquide cérébro spinale
+D] Étude du liquide cérébro spinale
 E] Biopsie musculaire
 
 Correction officielle - Novembre 2024 Q33 = A,B,C,D
@@ -3591,7 +3591,7 @@ Correction officielle - Novembre 2024 Q42 = A,B,E
 
 A] Un EEG
 B] Une biopsie des glandes salivaires
-C] Une radiographie de cráne
+C] Une radiographie de crâne
 D] Une IRM encéphalique
 E] Des Ac anti DNA natifs et anti SSA, SSB
 
@@ -3673,7 +3673,7 @@ Correction officielle - Novembre 2024 Q49 = A,B,D,E
 
 50. Le ou les traitements suivants peuvent être prescrits chez un enfant de 6 ans, admis pour épilepsie myoclonique avec absences
 
-A] Levetiracetam (Keppra*)
+A] Lévétiracétam (Keppra*)
 B] Carbamazepine (Tegertol*)
 C] Valproate de sodium
 D] Diazépam (Valium*)
@@ -3705,7 +3705,7 @@ A] Un EEG
 B] Une biopsie des glandes salivaires
 C] Une radiographie de crâne
 D] Une IRM encéphalique
-E] Des Ac anti DNA natifs et anti SSA, SSB Sel gengust
+E] Des Ac anti DNA natifs et anti SSA, SSB
 
 Correction officielle - Normal 2023 Q2 = B,D,E
 
@@ -3761,7 +3761,7 @@ Correction officielle - Normal 2023 Q6 = A,C,E
 
 7. Le ou Les syndromes épileptiques suivants, sont idiopathiques :
 
-A] Un syndrome de West Kanye
+A] Un syndrome de West
 B] Les épilepsies temporales, débutant à l'âge de 30 ans ?
 C] L'épilepsie myoclonique juvénile
 D] Les absences infantiles avec à l'EEG des bouffées généralisées à 3 cycles/seconde
@@ -3785,7 +3785,7 @@ Correction officielle - Normal 2023 Q8 = A,B,D,E
 
 9. Le ou les traitements suivants peuvent être prescrits chez un enfant de 6 ans, admis pour épilepsie myoclonique avec absences
 
-A] Levetiracetam (Keppra*)
+A] Lévétiracétam (Keppra*)
 B] Carbamazepine (Tegertol*)
 C] Valproate de sodium
 D] Diazépam (Valium*)
@@ -3896,7 +3896,7 @@ Correction officielle - Normal 2023 Q17 = A,B,C,D
 A] Encéphalite auto-immune
 B] Encéphalite syphilitique
 C] Maladie à prion
-D] Encephalite sur déficit en Vitamine B1
+D] Encéphalite sur déficit en Vitamine B1
 E] Aucune proposition
 
 Correction officielle - Normal 2023 Q18 = B
@@ -3905,7 +3905,7 @@ Correction officielle - Normal 2023 Q18 = B
 
 19. Chez ce patient, pour confirmer votre diagnostic, vous demandez quel examen paraclinique?
 
-A] Electroencephalogramme
+A] Électroencéphalogramme
 B] cytochimie et TPHA, VDRL dans le LCR
 C] Dosage de la vitamine B1
 D] Bilan immunologique
@@ -4097,7 +4097,7 @@ Correction officielle - Normal 2023 Q34 = B,D,E
 
 35. La tuberculose du système nerveux centrale est secondaire à l'infection par:
 
-A] staphyloccoque dorée
+A] staphylocoque dorée
 B] Mycobacterium tuberculosis
 C] Escherichia coli
 D] Echinococcus granulosus
@@ -4194,7 +4194,7 @@ Correction officielle - Normal 2023 Q42 = A
 43. la ou les complications majeure (s) à craindre devant une hémorragie méningée par rupture d'anévrysme est (sont):
 
 A] Resaignement
-B] Epilepsie
+B] Épilepsie
 C] Ischémie cérébrale
 D] Hydrocéphalie
 E] Démence
@@ -4281,7 +4281,7 @@ A] Le syndrome de Dandy-Walker
 B] La malformation d'Arnold-Chiari
 C] La dislocation C1-C2 (Atlas-Axis)
 D] La syringobulbie
-E] La moëlle basse attachée
+E] La moelle basse attachée
 
 Correction officielle - Normal 2023 Q50 = A,B,D
 
@@ -4390,7 +4390,7 @@ Correction officielle - Normal 2022 Q8 = C,E
 9. Quelles sont les étiologies des atteintes cérébelleuses chroniques ?
 
 A] Hématome du cervelet
-B] Maladie de Freidriech
+B] Maladie de Friedreich
 C] Malformation de la charnière occipito-cervicale
 D] Infarctus du territoire vertébro-basilaire
 E] Poussée de Sclérose en Plaques (SEP)
@@ -4498,7 +4498,7 @@ Correction officielle - Normal 2022 Q17 = A
 18. Quel(s) examen paraclinique(s) demanderiez-vous en cas de suspicion de myopathie :
 
 A] Electroneuromyographie
-B] Biopsie musculaire avec étud e immunohistochimique
+B] Biopsie musculaire avec étude immunohistochimique
 C] Étude génétique
 D] Radiographie du bassin
 E] Dosage de créatine kinase
@@ -4511,7 +4511,7 @@ Correction officielle - Normal 2022 Q18 = A,B,C,E
 
 A] Un déficit moteur proximo-distal symétrique
 B] Une Tétraplégie flasque ascendante
-C] Des Réflexes oestéotendineux abolis
+C] Des Réflexes ostéotendineux abolis
 D] Un niveau d'anesthésie D6
 E] Un Babinski bilatéral
 
@@ -4609,7 +4609,7 @@ A] Est secondaire à l'Échinococcose granulosus
 B] Est fréquente dans les pays en voie de développement
 C] La localisation cérébrale est souvent unique
 D] La localisation vertébro-médullaire est souvent multiple
-E] L'Hydatidose vertébro-médullaire peut se manifester par un tableau de compression  médullaire
+E] L'Hydatidose vertébro-médullaire peut se manifester par un tableau de compression médullaire
 
 Correction officielle - Normal 2022 Q27 = A,B,C,D,E
 
@@ -4633,7 +4633,7 @@ A] Un traitement médicale à base d'antibiotique est toujours indiqué
 B] L'antibiothérapie peut-être probabiliste en cas d'absence d'isolement du germe
 C] L'antibiothérapie n'a pas de place si un geste chirurgicale est indiqué
 D] Le traitement chirurgical a pour but l'évacuation et la confirmation diagnostic
-E] L'évacuation chirurgicale d' une suppuration intracrânienne constitue une urgence si  présence d'un syndrome d'hypertension intracrânien.
+E] L'évacuation chirurgicale d' une suppuration intracrânienne constitue une urgence si présence d'un syndrome d'hypertension intracrânien.
 
 Correction officielle - Normal 2022 Q29 = A,B,E
 
@@ -4656,7 +4656,7 @@ Correction officielle - Normal 2022 Q30 = A,C
 A] Sont toujours associées à une malformation de Dandy Walker
 B] peuvent être dues à une tumeur du plexus choroïde
 C] Provoquent la dépression des fontanelles
-D] La dérivation ventriculo-péritonéale et la ventriculocisternostomie sont des techniques  chirurgicales les plus utilisées
+D] La dérivation ventriculo-péritonéale et la ventriculocisternostomie sont des techniques chirurgicales les plus utilisées
 E] L'échographie transfontanellaire permet de poser le diagnostic
 
 Correction officielle - Normal 2022 Q31 = B,D,E
@@ -4872,7 +4872,7 @@ Correction officielle - Normal 2022 Q48 = D
 A] L'œdème cérébral
 B] L'hématome postopératoire
 C] Une paralysie des nerfs crâniens
-D] Lafistule du LCR
+D] La fistule du LCR
 E] L' infection
 
 Correction officielle - Normal 2022 Q49 = A,B,C,D,E
@@ -4960,7 +4960,7 @@ Correction officielle - Normal 2021 Q5 = B
 A] Un tracé pauvre
 B] Un allongement des latences
 C] Une conduction nerveuse normale
-D] Des Potentiels d'unité motr.ice de faible amplitude
+D] Des Potentiels d'unité motrice de faible amplitude
 E] Un tracé riche à un effort minime
 
 Correction officielle - Normal 2021 Q6 = C,D,E
@@ -4979,7 +4979,7 @@ Correction officielle - Normal 2021 Q7 = B,C,E
 
 # Normal 2021 Q8 - Ataxies cérébelleuses
 
-8. Quelles sont les étiologies des atteintes cérébelleuses aigues?
+8. Quelles sont les étiologies des atteintes cérébelleuses aiguës?
 
 A] Tumeur du cervelet
 B] Hématome du cervelet
@@ -5008,7 +5008,7 @@ Correction officielle - Normal 2021 Q9 = C
 A] Une IRM médullaire
 B] Une electroneuromyographie
 C] Une IRM musculaire
-D] Etude du LCR
+D] Étude du LCR
 E] Un scanner cérébral
 
 Correction officielle - Normal 2021 Q10 = B,D
@@ -5093,7 +5093,7 @@ A] Les épilepsies temporales, sur sclérose de l'hippocampe
 B] L'épilepsie myoclonique juvénile
 C] Les absences infantiles
 D] Toutes les épilepsies partielles de l' enfant
-E] Les épilepsies à paroxysmes rolandique
+E] Les épilepsies à paroxysmes rolandiques
 
 Correction officielle - Normal 2021 Q17 = A
 
@@ -5163,7 +5163,7 @@ Correction officielle - Normal 2021 Q22 = B
 
 A] Une narcolepsie
 B] Un syndrome d'apnée de sommeil
-C] Etat de long donneur
+C] État de long donneur
 D] Une épilepsie frontale
 E] Des cauchemars.
 
@@ -5780,8 +5780,8 @@ Correction officielle - Normal 2020 Q23 = A,B,C,D
 A] Est secondaire à l'Echinococcus granulosus
 B] Est fréquente dans les pays développés
 C] L'atteinte cérébrale est souvent multiple
-D] La localisation vértébrornédullaire a un grand risque de récidive
-E] L'hydatidose vértébromédulliare peut se manifester par un tableau de compression médullaire
+D] La localisation vertébromédullaire a un grand risque de récidive
+E] L'hydatidose vertébromédullaire peut se manifester par un tableau de compression médullaire
 
 Correction officielle - Normal 2020 Q24 = A,D,E
 
@@ -5803,7 +5803,7 @@ Correction officielle - Normal 2020 Q25 = B,C,E
 
 A] Une prise de neuroleptiques
 B] Une sclérose en plaque évoluée
-C] Une maladie de Willson
+C] Une maladie de Wilson
 D] Une intoxication par le Manganèse
 E] Une dépression grave
 
@@ -5877,7 +5877,7 @@ A] Phénobarbital (Gardénal*)
 B] Carbamazépine (Tegretol* ou générique)
 C] Valproate de sodium (Dépakine* ou générique)
 D] Phénytoïne (Dihydan*)
-E] Levetiracetam (Keppra*)
+E] Lévétiracétam (Keppra*)
 
 Correction officielle - Normal 2020 Q32 = A,B,C,D
 
@@ -6027,7 +6027,7 @@ Correction officielle - Normal 2020 Q44 = B,C,E
 
 # Normal 2020 Q45 - Ataxies cérébelleuses
 
-45. Quelle (s) est (sont) les étiologies des atteintes cérébelleuses aigues?
+45. Quelle (s) est (sont) les étiologies des atteintes cérébelleuses aiguës?
 
 A] Tumeur du cervelet
 B] Hématome du cervelet
@@ -6175,7 +6175,7 @@ Correction officielle - Normal 2019 Q6 = A,B,D,E
 
 # Normal 2019 Q7 - Pathologies tumorales du système nerveux central
 
-7. Parmi tes tumeurs suivantes, la ou lesquelles se développe (ent) surtout chez l'enfant ?
+7. Parmi les tumeurs suivantes, la ou lesquelles se développe (ent) surtout chez l'enfant ?
 
 A] Le méningiome
 B] Le glioblastome
@@ -6369,7 +6369,7 @@ Correction officielle - Normal 2019 Q22 = B,C,D
 
 23. L'hydatidose du système nerveux central :
 
-A] Est due au développement dans l'orga nisme de la forme larvaire de l'Echinococcus granulosus
+A] Est due au développement dans l'organisme de la forme larvaire de l'Echinococcus granulosus
 B] N'est pas une parasitose
 C] Le tableau clinique est spécifique
 D] L' exérèse partielle est source de récidive
@@ -6383,7 +6383,7 @@ Correction officielle - Normal 2019 Q23 = A,D,E
 
 A] Est fréquente dans les pays développés
 B] Les tuberculomes et les méningites tuberculeuses sont les manifestations cliniques les plus fréquentes
-C] L'atteinte du système nerveux central survient essentiellement par disséminationhématogène à partir d'un foyer primaire pulmonaire
+C] L'atteinte du système nerveux central survient essentiellement par dissémination hématogène à partir d'un foyer primaire pulmonaire
 D] Le traitement de la tuberculose du système nerveux central est toujours chirurgical
 E] Le traitement médical repose sur les anti bacillaires et le traitement symptomatique
 
@@ -6427,7 +6427,7 @@ Correction officielle - Normal 2019 Q27 = C,E
 
 # Normal 2019 Q28 - Neuro-behçet
 
-28. Parmi les signes IRM solvants, lequel ou lesquels sont évocateurs de Neurobehçet ?
+28. Parmi les signes IRM suivants, lequel ou lesquels sont évocateurs de Neurobehçet ?
 
 A] Hypersignaux non confluents
 B] Atteinte diencéphalique et mésencéphalique
@@ -6469,7 +6469,7 @@ A] Lamotrigine (lamictal* ou Synnax*)
 B] Carbamazépine (Tegretol*)
 C] Valproate de sodium (Dépakine* ou générique)
 D] Phénytoïne (Dihydan*)
-E] Levetiracetam (Keppra*)
+E] Lévétiracétam (Keppra*)
 
 Correction officielle - Normal 2019 Q31 = B,C,D
 
@@ -6551,7 +6551,7 @@ Correction officielle - Normal 2019 Q37 = A,B
 
 A] Myélopathie compressive
 B] Polyneuropathie
-C] Polyradiculoneuropathie aigue
+C] Polyradiculoneuropathie aiguë
 D] Myopathie
 E] Myélite
 
@@ -6938,7 +6938,7 @@ Correction officielle - Ratt 2019 Q19 = A,D,E
 20. Concernant les Spina Bifida :
 
 A] Les méningocèles sont de bon pronostic neurologique.
-B] Elles découlent d'une malformation du tube neural au cours du premier trimestre de la  grossesse
+B] Elles découlent d'une malformation du tube neural au cours du premier trimestre de la grossesse
 C] Le diagnostic positif ne peut être fait avant la naissance
 D] Peuvent être accompagnées d'une hydrocéphalie
 E] Les Spina bifida sont toujours symptomatiques
@@ -7115,7 +7115,7 @@ Correction officielle - Ratt 2019 Q34 = B,C,E
 
 # Ratt 2019 Q35 - Ataxies cérébelleuses
 
-35. Quelles sont les étiologies des atteintes cérébelleuses aigues ?
+35. Quelles sont les étiologies des atteintes cérébelleuses aiguës ?
 
 A] Hématome du cervelet
 B] Maladie de Friedreich
@@ -7131,7 +7131,7 @@ Correction officielle - Ratt 2019 Q35 = A,D
 
 A] Le patient souffre de bradykinésie
 B] L'étude anatomo-pathologique met en évidence des corps de Lewy
-C] Les symptômes moteurs déma1Tent de façon bilatérale d'emblée
+C] Les symptômes moteurs démarrent de façon bilatérale d'emblée
 D] Aucun traitement curatif n'est disponible
 E] La non réponse à la L-dopa est typique
 
@@ -7179,7 +7179,7 @@ Correction officielle - Ratt 2019 Q39 = A,C,E
 
 A] Peut associer une anti-coagulation et une corticothérapie
 B] Peut nécessiter seulement une corticothérapie en bolus
-C] Les antiépileptiques peuvent être panni l'arsenal thérapeutique
+C] Les antiépileptiques peuvent être parmi l'arsenal thérapeutique
 D] Les immunosuppresseurs sont indiqués systématiquement
 E] La colchicine est contre-indiquée.
 
@@ -7273,7 +7273,7 @@ Correction officielle - Ratt 2019 Q47 = A,C,D,E
 
 48. Le ou les traitements suivants peuvent être prescrits chez un enfant de 12 ans, admis pour épilepsie myoclonique avec absences :
 
-A] Levetiracetam (Keppra*)
+A] Lévétiracétam (Keppra*)
 B] Valproate de sodium (Dépakine* ou un générique*)
 C] Carbamazépine (Tegertol* ou un générique*)
 D] Phénytoïne (Dihydan*)
@@ -7329,7 +7329,7 @@ A] Est moins fréquente que la névrite optique rétrobulbaire
 B] peut se limiter à un syndrome pyramidal sans déficit moteur
 C] Peut toucher un seul membre
 D] Devra faire indiquer une ponction lombaire d'emblée
-E] Associée à une atteinte cordonale postérieure, donne un syndrome de sclérose combinée de la  moelle
+E] Associée à une atteinte cordonale postérieure, donne un syndrome de sclérose combinée de la moelle
 
 Correction officielle - Normal 2018 Q2 = B,C,E
 
@@ -7376,7 +7376,7 @@ Correction officielle - Normal 2018 Q5 = A,B,C,E
 A] Troubles d'attention et de concentration depuis 1 an
 B] Troubles praxiques isolés depuis 7 mois
 C] Troubles mnésiques gênants l'activité du patient depuis 1 an
-D] Troubles praxiques et mnésiques de fu:atfon gênant le patient dans son travail depuis 10 mois
+D] Troubles praxiques et mnésiques de fixation gênant le patient dans son travail depuis 10 mois
 E] Isolement du patient, refus de répondre aux questions et idées noires depuis 7 mois
 
 Correction officielle - Normal 2018 Q6 = C,D
@@ -7461,7 +7461,7 @@ A] Phénobarbital (Gardénal*)
 B] Carbamazépine (Tegretol* ou générique)
 C] Valproate de sodium (Dépakine* ou générique)
 D] Phénytoïne (Dihydan*)
-E] Levetiracetam (Keppra*)
+E] Lévétiracétam (Keppra*)
 
 Correction officielle - Normal 2018 Q13 = A,B,C,D
 
@@ -7505,7 +7505,7 @@ Correction officielle - Normal 2018 Q16 = C,D,E
 
 17. Le ou les traitements suivants peut (vent) être prescrit(s) chez un enfant de 12 ans, admis pour une épilepsie myoclonique avec absences :
 
-A] Levetiracetam (Keppra*)
+A] Lévétiracétam (Keppra*)
 B] Valproate de sodium (Dépakine* ou un générique*)
 C] Carbamazépine (Tegertol* ou un générique*)
 D] Phénytoïne (Dihydan*)
@@ -7625,7 +7625,7 @@ Correction officielle - Normal 2018 Q26 = E
 
 27. Un patient est admis en urgence pour un traumatisme crânien suite à un AVP, il réagit en décérébration, ne communique pas et n'ouvre pas les yeux malgré la stimulation nociceptive. Son score de Glasgow est de :
 
-A] 3/15­
+A] 3/15
 B] 4/15
 C] 5/15
 D] 6/15
@@ -7638,7 +7638,7 @@ Correction officielle - Normal 2018 Q27 = B
 28. Parmi les lésions suivantes, la ou lesquelles nécessite (ent) un traitement chirurgical ?
 
 A] Une contusion du tronc cérébral
-B] Un hématome sous durai chronique
+B] Un hématome sous dural chronique
 C] Une fracture du rocher sans paralysie faciale
 D] Une lame d'hématome sous dural aigu sans œdème cérébral
 E] Une plaie crânio-cérébrale
@@ -7815,7 +7815,7 @@ Correction officielle - Normal 2018 Q42 = A
 
 # Normal 2018 Q43 - Sciatique par hernie discale
 
-43. Chez un patient souffrant d'une sciatique par hernie discale, letraitement chirurgical est indiqué devant :
+43. Chez un patient souffrant d'une sciatique par hernie discale, le traitement chirurgical est indiqué devant :
 
 A] L'apparition d'un steppage
 B] Un signe de Lasègue à 30°
@@ -7830,7 +7830,7 @@ Correction officielle - Normal 2018 Q43 = A
 44. la ou les complications majeure (s) à craindre devant une hémorragie méningée par rupture d'anévrisme est (sont) :
 
 A] Resaignement
-B] Epilepsie
+B] Épilepsie
 C] Ischémie cérébrale
 D] Hydrocéphalie
 E] Démence
@@ -7920,7 +7920,7 @@ Correction officielle - Normal 2018 Q50 = B
 A] Une métastase.
 B] Un neurinome rachidien.
 C] Une myélopathie cervico-arthrosique.
-D] Urie SLA (sclérose latérale amyotrophique )
+D] Une SLA (sclérose latérale amyotrophique )
 E] Un astrocytome.
 
 Correction probable - Ratt 2018 Q1 = A,B
@@ -7967,7 +7967,7 @@ Correction probable - Ratt 2018 Q4 = B,C,E
 
 A] des réflexes ostéotendineux vifs.
 B] Un niveau d'anesthésie xiphoïdien.
-C] Une anesthésie anale et des organes  génitaux externes.
+C] Une anesthésie anale et des organes génitaux externes.
 D] Des fasciculations linguales.
 E] Un clonus rotulien
 
@@ -8269,7 +8269,7 @@ A] Agoniste dopaminergique
 B] Neuroleptique à la moindre excitation
 C] L-Dopa
 D] Artane 5 mg en absence de contre indication
-E] Une abstention thrétapeutique
+E] Une abstention thérapeutique
 
 Correction probable - Ratt 2018 Q30 = A,C
 
@@ -8337,7 +8337,7 @@ Correction probable - Ratt 2018 Q35 = B,C,D,E
 
 36. Parmi les étiologies des neuropathies périphériques on trouve :
 
-A] Le syndrome de Gougerot Sjogren
+A] Le syndrome de Gougerot Sjögren
 B] La sclérose en Plaques
 C] L'alcoolisme
 D] L' insuffisance rénale chronique
@@ -8397,7 +8397,7 @@ Correction probable - Ratt 2018 Q40 = A,D
 
 41. Les crises dans l'épilepsie absence idiopathiques :
 
-A] Touchent uniquefrietlt l 'enfant
+A] Touchent uniquement l'enfant
 B] Durent entre 2 et 5 minutes
 C] Peuvent être provoquées en consultation par des épreuves faciles
 D] Sont très sensibles à la Carbamazépine
@@ -8413,7 +8413,7 @@ A] Le Phénobarbital (Gardenal*)
 B] Carbamazépine (Tegretol* ou générique)
 C] Valproate de sodium (Dépakine* ou générique)
 D] Lamotrigine (lamictal* ou Synnax*)
-E] Levetiracetam (Keppra*)
+E] Lévétiracétam (Keppra*)
 
 Correction probable - Ratt 2018 Q42 = D,E
 
@@ -8506,7 +8506,7 @@ Correction probable - Ratt 2018 Q49 = B
 50. Parmi les affections cérébelleuses suivantes, laquelle ou lesquelles sont de mauvais pronostic ?
 
 A] Une dégénérescence spino-cérébelleuse
-B] Une cérébellite syphi litique diagnostiquée 3 mois après le début des troubles
+B] Une cérébellite syphilitique diagnostiquée 3 mois après le début des troubles
 C] Une atrophie post alcoolique
 D] Un accident vasculaire transitoire du cervelet
 E] Une cérébellite paranéoplasique
@@ -8543,10 +8543,10 @@ Correction officielle - Normal 2017 Q2 = C
 
 # Normal 2017 Q3 - Ataxies cérébelleuses
 
-3. Quelles sont les étiologies des atteintes cérébelleuses aigues ?
+3. Quelles sont les étiologies des atteintes cérébelleuses aiguës ?
 
 A] Maladie de Friedreich.
-B] Infarctus du territoire vértébro-basilaire.
+B] Infarctus du territoire vertébro-basilaire.
 C] Hématome du cervelet.
 D] Poussée d'une SEP.
 E] Malformation de la charnière cervico-occipitale.
@@ -8608,7 +8608,7 @@ Correction officielle - Normal 2017 Q7 = A,B,C,D,E
 A] L' atteinte méningée est secondaire à une dissémination par voie salivaire.
 B] L' atteinte classique et principale est le tableau méningo encéphalitique.
 C] La méningite de la base est rare.
-D] Les Diagnostics différentiels de la méningite tuberculeuse sont les méningites à polynucléaires  neutrophiles.
+D] Les Diagnostics différentiels de la méningite tuberculeuse sont les méningites à polynucléaires neutrophiles.
 E] L' installation du syndrome méningé est souvent subaiguë.
 
 Correction officielle - Normal 2017 Q8 = B,E
@@ -8620,7 +8620,7 @@ Correction officielle - Normal 2017 Q8 = B,E
 A] Permet d'évoquer le diagnostic de la méningite tuberculeuse.
 B] Est en faveur d'une méningite à liquide clair.
 C] la protéinorachie est souvent très élevée (> 1 g/l).
-D] La glucorrachie est normale.
+D] La glucorachie est normale.
 E] La Cytorachie est de cellularité mixte (lymphocytaires et polynucléaires neutrophiles).
 
 Correction officielle - Normal 2017 Q9 = A,B,C
@@ -8633,7 +8633,7 @@ A] l'atteinte neurologique est l' apanage des stades II et III.
 B] La méningite syphilitique est rare dans la syphilis secondaire.
 C] la paralysie générale survient 2 à 3 ans après la contamination.
 D] la striatite syphilitique est responsable du syndrome extrapyramidal.
-E] Le syndrome de sclérose latérale amyotrophique peut être le seul tableau clinique d'une  neurosyphilis.
+E] Le syndrome de sclérose latérale amyotrophique peut être le seul tableau clinique d'une neurosyphilis.
 
 Correction officielle - Normal 2017 Q10 = A,D
 
@@ -8663,7 +8663,7 @@ Correction officielle - Normal 2017 Q12 = B,C
 
 # Normal 2017 Q13 - Neuro-behçet
 
-13. Dans la prise en charge thérapeutique d'un neurobehcet :
+13. Dans la prise en charge thérapeutique d'un neurobehçet :
 
 A] On peut associer un anticoagulant et une corticothérapie.
 B] Elle peut nécessiter seulement une corticothérapie en bolus.
@@ -8711,7 +8711,7 @@ Correction officielle - Normal 2017 Q16 = A,B,C
 
 # Normal 2017 Q17 - Neuro-behçet
 
-17. Parmi les signes IRM suivants, lequel oulesquels sont évocateurs de Neurobehçet ?
+17. Parmi les signes IRM suivants, lequel ou lesquels sont évocateurs de Neurobehçet ?
 
 A] Hypersignaux non confluents.
 B] Atteinte diencéphalique et mésencéphalique.
@@ -8725,7 +8725,7 @@ Correction officielle - Normal 2017 Q17 = A,B,D
 
 18. Le ou les traitements suivants peuvent être prescrits chez un enfant de 12 ans, admis pour épilepsie myoclonique avec absences :
 
-A] Levetiracetam (Keppra*).
+A] Lévétiracétam (Keppra*).
 B] Valproate de sodium (Dépakine* ou un générique*).
 C] Carbamazépine (Tegertol* ou un générique*) .
 D] Phénytoïne (Dihydan*).
@@ -8763,7 +8763,7 @@ Correction officielle - Normal 2017 Q20 = B,C,D,E
 
 A] Cadre avec une narcolepsie.
 B] Concerne le sommeil profond.
-C] Devrait bénéficierd'un traitement à base de Modafinil (Modiodal*).
+C] Devrait bénéficier d'un traitement à base de Modafinil (Modiodal*).
 D] Nécessite une hospitalisation en neurologie.
 E] Pourra constituer un grand danger si on cherche à le forcer.
 
@@ -8811,9 +8811,9 @@ Correction officielle - Normal 2017 Q24 = C,D
 
 A] Lamotrigine (lamictal* ou Synnax*).
 B] Carbamazépine (Tegretol*)
-C] Valproate de sodium (Dépakine* ou géétrique ).
+C] Valproate de sodium (Dépakine* ou générique ).
 D] Phénytoïne (Dihydan*).
-E] Levetiracetam (Keppra*).
+E] Lévétiracétam (Keppra*).
 
 Correction officielle - Normal 2017 Q25 = B,C,D
 
@@ -8835,7 +8835,7 @@ Correction officielle - Normal 2017 Q26 = A,C
 
 A] Une tomodensitométrie cérébrale.
 B] Un EEG.
-C] Urie artériographie cérébrale.
+C] Une artériographie cérébrale.
 D] Une ponction lombaire.
 E] Des potentiels évoqués du tronc cérébral.
 
@@ -8857,7 +8857,7 @@ Correction officielle - Normal 2017 Q28 = B,C,E
 
 29. Une patiente âgée de 40 ans, consulte pour une paraplégie, quel est ou quels le ou les signes clinique (s) évoquant une compression médullaire ?
 
-A] des réflexes ostéotendineux vifs et hypercénetiques.
+A] des réflexes ostéotendineux vifs et hypercinétiques.
 B] Un niveau d'anesthésie atteignant l'ombilic.
 C] Des crises d'épilepsie.
 D] Des fasciculations.
@@ -8879,7 +8879,7 @@ Correction officielle - Normal 2017 Q30 = B,C,E
 
 # Normal 2017 Q31 - Pathologies traumatiques
 
-31. Un patient est admis en urgence pour un traumatisme crânien. Il n'ouvre les yeux qu'à la stimulation douloureuse, répond aux questions de manière inappropriée et réagit de manière non adaptée. Son score de glasegow est de :
+31. Un patient est admis en urgence pour un traumatisme crânien. Il n'ouvre les yeux qu'à la stimulation douloureuse, répond aux questions de manière inappropriée et réagit de manière non adaptée. Son score de Glasgow est de :
 
 A] 5/15
 B] 6/15
@@ -8957,7 +8957,7 @@ A] Une méningite.
 B] Une péritonite.
 C] Un abcès cérébral.
 D] Une obstruction de la valve.
-E] Un hématome sous durai chronique.
+E] Un hématome sous dural chronique.
 
 Correction officielle - Normal 2017 Q37 = A,B,C,D,E
 
@@ -8987,7 +8987,7 @@ Correction officielle - Normal 2017 Q39 = D,E
 
 # Normal 2017 Q40 - Malformations congénitales du système nerveux central
 
-40. Une malformation de la charnière crâno-rachidienne peut être révélée par :
+40. Une malformation de la charnière crânio-rachidienne peut être révélée par :
 
 A] Une épilepsie.
 B] Une cyphose cervicale.
@@ -9150,7 +9150,7 @@ Correction officielle - Ratt 2017 Q2 = A
 3. Parmi les lésions suivantes, la ou lesquelles nécessite (ent) un traitement chirurgical ?
 
 A] Une lame d'hématome extradural
-B] Un hématome sous durai chronique
+B] Un hématome sous dural chronique
 C] Une fracture de l'étage antérieure de la base du crâne avec rhinorrhée
 D] Une lame d'hématome sous dural aigu sans œdème cérébral
 E] Une Plaie crânio cérébrale
@@ -9474,7 +9474,7 @@ Correction officielle - Ratt 2017 Q29 = B
 30. Parmi les signes cliniques suivants, lequel (ou lesquels) évoquant (s) une polyradiculoneuropathie :
 
 A] Une Tétraplégie flasque ascendante
-B] Des Réflexes oestéotendineux abolis
+B] Des Réflexes ostéotendineux abolis
 C] Un niveau d'anesthésie D10
 D] Un Babinski bilatéral
 E] Un déficit moteur proximo-distal symétrique
@@ -9531,7 +9531,7 @@ Correction officielle - Ratt 2017 Q34 = B,C,E
 
 # Ratt 2017 Q35 - Ataxies cérébelleuses
 
-35. Quelles sont les étiologies des atteintes cérébelleuses aigues?
+35. Quelles sont les étiologies des atteintes cérébelleuses aiguës?
 
 A] Infarctus du territoire vertébro-basilaire
 B] Maladie de Friedreich
@@ -9714,9 +9714,9 @@ Correction officielle - Ratt 2017 Q49 = C
 50. parmi les données du LCR suivantes, laquelle ou lesquelles est (sont) évocatrice(s) d'une méningite syphilitique ?
 
 A] Une pression élevée du LCR
-B] Une protéinorrachie supérieure à 2 g/l
-C] Une cytorrachie à majorité lymphocytaire
-D] Une glucorrachie basse
+B] Une protéinorachie supérieure à 2 g/l
+C] Une cytorachie à majorité lymphocytaire
+D] Une glucorachie basse
 E] Un aspect trouble du liquide cérébrospinal
 
 Correction officielle - Ratt 2017 Q50 = C

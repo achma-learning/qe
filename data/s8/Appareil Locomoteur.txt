@@ -35,7 +35,7 @@ Correction officielle - normal 2025 Q1 = [pending]
 
 # normal 2025 Q2 - Les traumatismes de l’épaule
 
-2. Une patiente âgée de 60 ans, diabétique de type 2, consulte pour une douleur de l'epaule droite. La patiente est apyrétique. L'examen de l'épaule montre une limitation douloureuse des mouvements actifs et passifs. Quel diagnostic faut- il évoquer ?
+2. Une patiente âgée de 60 ans, diabétique de type 2, consulte pour une douleur de l'épaule droite. La patiente est apyrétique. L'examen de l'épaule montre une limitation douloureuse des mouvements actifs et passifs. Quel diagnostic faut- il évoquer ?
 
 A] Arthrite septique de l'épaule
 B] Métastases osseuses
@@ -49,7 +49,7 @@ Correction officielle - normal 2025 Q2 = E
 
 3. Parmi les étiologies des coxites chroniques, on retient :
 
-A] La synovite villo-nodullaire.
+A] La synovite villo-nodulaire.
 B] L'algodystrophie de la hanche.
 C] La spondylarthrite.
 D] La coxarthrose.
@@ -61,7 +61,7 @@ Correction officielle - normal 2025 Q3 = C
 
 4. Parmi les signes radiologiques suivants, lequel est pathognomonique de l'ostéomalacie carentielle :
 
-A] Stries de Looser Milkmann
+A] Stries de Looser Milkman
 B] Hypertransparence osseuse diffuse
 C] Lyse de la corticale
 D] Fractures pathologiques
@@ -160,7 +160,7 @@ Correction officielle - normal 2025 Q11 = A,C,D,E
 A] L'allopurinol doit être arrêté dès la disparition de la crise
 B] La colchicine est utilisée à visée prophylactique lors de l'instauration d'un traitement hypo-uricémiant
 C] Les AINS sont contre-indiqués dans tous les cas de crise goutteuse
-D] Le traitement hypo-uricémiant vise à maintenir l'uricémie en dessous de 360 umol/L
+D] Le traitement hypo-uricémiant vise à maintenir l'uricémie en dessous de 360 µmol/L
 E] Le traitement hypo-uricémiant doit être instauré uniquement après plusieurs crises
 
 Correction officielle - normal 2025 Q12 = B,D
@@ -304,14 +304,14 @@ Correction officielle - normal 2025 Q23 = A,B,C,D,E
 A] Le goniomètre évalue les déficiences musculaires
 B] L'échelle d'Ashworth modifiée évalue les déficiences articulaires
 C] Échelle spécifique évalue une fonction d'une maladie
-D] Echelle générique évalue une fonction indépendamment de la maladie
+D] Échelle générique évalue une fonction indépendamment de la maladie
 E] L'évaluation écologique des fonctions se fait en milieu réel
 
 Correction officielle - normal 2025 Q24 = C,D,E
 
 # normal 2025 Q25 - Réadaptation fonctionnelle
 
-25. Le syndrome de Guillain-Barré est une polyradiculonévrite aigue. Lesquelles des propositions suivantes sont les cibles thérapeutiques en rééducation :
+25. Le syndrome de Guillain-Barré est une polyradiculonévrite aiguë. Lesquelles des propositions suivantes sont les cibles thérapeutiques en rééducation :
 
 A] Douleurs
 B] Complications cutanées et respiratoires
@@ -352,7 +352,7 @@ Correction officielle - normal 2025 Q27 = A,B,C,E
 A] Échelle visuelle analogique
 B] Échelle verbale simple
 C] Goniomètre
-D] Échelle d'Asworth
+D] Échelle d'Ashworth
 E] Échelle numérique
 
 Correction officielle - normal 2025 Q28 = A,B,E
@@ -383,7 +383,7 @@ Correction officielle - normal 2025 Q30 = B,C
 
 # normal 2025 Q31 - Fracture humérale
 
-31. Concernant les fractures Supracondylienne de l'enfant:
+31. Concernant les fractures supracondyliennes de l'enfant:
 
 A] Risque de se compliquer de syndrome de loge.
 B] le traitement est chirurgical si la fracture est déplacée.
@@ -577,7 +577,7 @@ Correction officielle - normal 2025 Q46 = B,C,E
 
 47. L'ostéosarcome :
 
-A] Se caractérise par la production de substance ostéoide
+A] Se caractérise par la production de substance ostéoïde
 B] Est la tumeur osseuse la plus fréquente chez l'enfant
 C] La radiographie se caractérise, par une image mixte ostéocondensante et ostéolytique
 D] L'IRM doit rechercher des skips métastases
@@ -663,7 +663,7 @@ Correction officielle - Mai 2024 Q3 = D
 
 # Mai 2024 Q4 - Fracture de la jambe
 
-4. L’apparition de phlycènes en cas de fracture du plateau tibial:
+4. L’apparition de phlyctènes en cas de fracture du plateau tibial:
 
 A] Autorise l’ostéosynthèse par plaque vissée
 B] Contre indique l’abord chirurgical
@@ -704,14 +704,14 @@ Correction officielle - Mai 2024 Q6 = B,D,E
 A] Une fracture de Hoffa
 B] Une luxation du genou
 C] Une rupture du tendon patellaire
-D] Une fracture de Trellat
+D] Une fracture de Trélat
 E] Une patella tripartita
 
 Correction officielle - Mai 2024 Q7 = C,E
 
 # Mai 2024 Q8 - Fracture humérale
 
-8. Les fracture de la diaphyse humérale se complique souvent de (UNE REPONSE)
+8. Les fracture de la diaphyse humérale se complique souvent de (UNE RÉPONSE)
 
 A] Lésion du nerf ulnaire
 B] Lésion du nerf médian
@@ -891,7 +891,7 @@ Correction officielle - Mai 2024 Q22 = A,B,C,D,E
 
 # Mai 2024 Q23 - Arthrose
 
-23. Une patiente âgée de 60 ans, consulte pour une douleur aigue du genou gauche avec épanchement articulaire. L’analyse du liquide synovial montre un taux de leucocytes à 220/mm3, sans cristaux ni germes. Quel est le diagnostic le plus probable ?
+23. Une patiente âgée de 60 ans, consulte pour une douleur aiguë du genou gauche avec épanchement articulaire. L’analyse du liquide synovial montre un taux de leucocytes à 220/mm3, sans cristaux ni germes. Quel est le diagnostic le plus probable ?
 
 A] Poussée congestive d'arthrose
 B] Arthrite septique
@@ -939,7 +939,7 @@ Correction officielle - Mai 2024 Q26 = C
 
 # Mai 2024 Q27 - Hanche douloureuse
 
-27. Parmi les étologies des coxites chroniques, on retient :
+27. Parmi les étiologies des coxites chroniques, on retient :
 
 A] La synovite villo-nodulaire.
 B] L’algodystrophie de la hanche.
@@ -977,7 +977,7 @@ Correction officielle - Mai 2024 Q29 = A,B,E
 
 30. La lésion le plus souvent trouvée à l’origine de l’hyperparathyroïdie primaire est :
 
-A] Un cancer parathyroidien
+A] Un cancer parathyroïdien
 B] Un adénome bénin
 C] Une hyperplasie des parathyroïdes
 D] Une tumeur hypophysaire bénigne
@@ -999,7 +999,7 @@ Correction officielle - Mai 2024 Q31 = A,D,E
 
 # Mai 2024 Q32 - Ostéoporose
 
-32. La définition ostéodenstiométrique de l’ostéoporose est :
+32. La définition ostéodensitométrique de l’ostéoporose est :
 
 A] Un T score > 3,5.
 B] Un T score < 2,5.
@@ -1013,7 +1013,7 @@ Correction officielle - Mai 2024 Q32 = B
 
 33. Au cours des lombalgies :
 
-A] La forme aigue dure moins de 1 mois.
+A] La forme aiguë dure moins de 1 mois.
 B] La forme symptomatique est la plus fréquente.
 C] La réalisation d’une radiographie rachidienne doit être systématique.
 D] La douleur peut révéler un ulcère gastrique.
@@ -1309,13 +1309,13 @@ A] La prothèse
 B] Les vis
 C] La plaque vissée
 D] L’enclouage
-E] le matériel a appui epiphysaire
+E] le matériel a appui épiphysaire
 
 Correction officielle - Juin 2024 Q7 = E
 
 # Juin 2024 Q8 - Fracture humérale
 
-8. Les fractures de la diaphyse humérale se compliquent souvent de (UNE REPONSE) :
+8. Les fractures de la diaphyse humérale se compliquent souvent de (UNE RÉPONSE) :
 
 A] Lésion du nerf ulnaire
 B] Lésion du nerf médian
@@ -1428,7 +1428,7 @@ Correction officielle - Juin 2024 Q16 = A,B,C,D,E
 A] Elles sont fréquentes
 B] L'ouverture cutanée est rare
 C] Le mécanisme direct entraîne un trait transversal du tibia
-D] Le stade Illb de Gustilo correspond à une ouverture de plus de 10cm nécessitant un lambeau de couverture.
+D] Le stade IIIb de Gustilo correspond à une ouverture de plus de 10cm nécessitant un lambeau de couverture.
 E] Un syndrome de loge peut survenir même si la fracture est ouverte
 
 Correction officielle - Juin 2024 Q17 = A,C,D,E
@@ -1464,8 +1464,8 @@ Correction officielle - Juin 2024 Q19 = C,D
 A] un déficit d'extension des doigts
 B] un déficit d'abduction du pouce
 C] une atteinte de l'artère radiale
-D] un deficit de sensibilité de la face palmaire de l'index
-E] un deficit de flexion du poignet
+D] un déficit de sensibilité de la face palmaire de l'index
+E] un déficit de flexion du poignet
 
 Correction officielle - Juin 2024 Q20 = C,D,E
 
@@ -1543,7 +1543,7 @@ Correction officielle - Juin 2024 Q26 = C
 
 # Juin 2024 Q27 - Hanche douloureuse
 
-27. Parmi les étiologies des coxites aigues, on retient :
+27. Parmi les étiologies des coxites aiguës, on retient :
 
 A] La synovite villo-nodulaire.
 B] L'arthrite septique à pyogène.
@@ -1572,7 +1572,7 @@ Correction officielle - Juin 2024 Q28 = A,B,E
 A] Une manoeuvre Thompson positive
 B] Une manoeuvre de Tinel positive
 C] Une hypoesthésie du pouce et de l'index
-D] Une manoeuvre de Fallen positive
+D] Une manoeuvre de Phalen positive
 E] Un phénomène de Raynaud
 
 Correction officielle - Juin 2024 Q29 = B,C,D
@@ -1595,7 +1595,7 @@ Correction officielle - Juin 2024 Q30 = B
 
 A] L'IRM.
 B] Le scanner.
-C] L'ostéodensitometrie.
+C] L'ostéodensitométrie.
 D] Les radiographies standard.
 E] La scintigraphie osseuse.
 
@@ -1979,7 +1979,7 @@ Correction officielle - Novembre 2024 Q12 = B,C,E
 
 # Novembre 2024 Q13 - Fracture humérale
 
-13. Concernant les fractures Supracondyliennes de l'enfant:
+13. Concernant les fractures supracondyliennes de l'enfant:
 
 A] Risque de se compliquer de syndrome de loge
 B] le traitement est chirurgical si la fracture est déplacée
@@ -2528,7 +2528,7 @@ Correction officielle - Décembre 2024 Q7 = C,E
 A] L'atteinte du nerf Médian
 B] L'atteinte du nerf Ulnaire
 C] L'atteinte du nerf Radial
-D] L'atteinte de l'arène Humérale
+D] L'atteinte de l'artère Humérale
 E] L'atteinte du Plexus brachial
 
 Correction officielle - Décembre 2024 Q8 = C
@@ -2539,7 +2539,7 @@ Correction officielle - Décembre 2024 Q8 = C
 
 A] Résultant de se compliquer de syndrome de loge
 B] Le traitement est chirurgical si la fracture est non déplacée
-C] Le traitement est orthopedique si la fracture est non déplacée
+C] Le traitement est orthopédique si la fracture est non déplacée
 D] Le traitement est chirurgical si la fracture est déplacée
 E] Le traitement est orthopédique si la fracture est déplacée
 
@@ -2563,7 +2563,7 @@ Correction officielle - Décembre 2024 Q10 = B,C,E
 
 A] Une Antibiothérapie seule
 B] Une Antibiothérapie Associée à une incision
-C] Une anthiothérapie associée à une excision
+C] Une antibiothérapie associée à une excision
 D] Des soins locaux biquotidien seuls
 E] Une amputation
 
@@ -2574,7 +2574,7 @@ Correction officielle - Décembre 2024 Q11 = C
 12. Les fractures des deux os de l'avant-bras peuvent se compliquer de :
 
 A] Pseudarthrose
-B] Synostose  des deux os
+B] Synostose des deux os
 C] une ostéonécrose aseptique
 D] Un syndrome de loge
 E] Un allongement du membre
@@ -2588,8 +2588,8 @@ Correction officielle - Décembre 2024 Q12 = A,B,D
 A] Un traitement chirurgical
 B] Un traitement fonctionnel
 C] Une écharpe
-D] Un bandage  coude au corps
-E] Un platre
+D] Un bandage coude au corps
+E] Un plâtre
 
 Correction officielle - Décembre 2024 Q13 = A
 
@@ -2612,7 +2612,7 @@ Correction officielle - Décembre 2024 Q14 = B,C,E
 A] Elles nécessitent un traumatisme à haute énergie
 B] Leur diagnostic est difficile
 C] Elles peuvent mettre en jeu le pronostic vital.
-D] Le fragment distal de la fracture se déplace en flexion par l'action du muscle ille-psoas.
+D] Le fragment distal de la fracture se déplace en flexion par l'action du muscle ilio-psoas.
 E] L'enclouage centro-médullaire constitue le traitement de choix.
 
 Correction officielle - Décembre 2024 Q15 = A,C,E
@@ -2655,7 +2655,7 @@ Correction officielle - Décembre 2024 Q18 = A,B,C,D,E
 
 # Décembre 2024 Q19 - Les traumatismes de l’épaule
 
-19. Quels sont les signes cliniques et radiologiques à rechercher devant une luxation traumaine postérieure de l'épaule ?
+19. Quels sont les signes cliniques et radiologiques à rechercher devant une luxation traumatique postérieure de l'épaule ?
 
 A] Attitude du bras en adduction et rotation interne
 B] Impossibilité de faire la rotation interne de l'épaule
@@ -2811,7 +2811,7 @@ Correction officielle - Décembre 2024 Q31 = A,B,D
 
 # Décembre 2024 Q32 - Ostéoporose
 
-32. La définition ostéodenstiometrique de l'ostéoporose post ménopausique est :
+32. La définition ostéodensitométrique de l'ostéoporose post ménopausique est :
 
 A] Un T score > 2,5.
 B] Un T score ≤ 2,5.
@@ -2838,7 +2838,7 @@ Correction officielle - Décembre 2024 Q33 = A,B,C,D,E
 34. Au cours de la tuberculose ostéo-articulaire :
 
 A] L'altération de l'état général est inconstante.
-B] Elle peut être responsable d'ostérie.
+B] Elle peut être responsable d'ostéite.
 C] Elle peut être responsable de mono arthrite subaiguë ou chronique.
 D] L'arthrite est non destructrice.
 E] L'atteinte vertébrale est la plus fréquente.
@@ -2931,7 +2931,7 @@ Correction officielle - Décembre 2024 Q41 = A,B,D,E
 
 # Décembre 2024 Q42 - La goutte
 
-42. Quelle(s) est (sont) lois proposito(nés) just(e)s ? :
+42. Quelle(s) est (sont) la (les) proposition(s) juste(s) :
 
 A] La goutte est secondaire à des cristaux d'urate de sodium
 B] Le liquide articulaire au cours de la goutte est mécanique
@@ -3073,7 +3073,7 @@ Correction officielle - Mai 2023 Q2 = A,B
 A] Une fracture de Hoffa
 B] Une luxation du genou
 C] Une rupture du tendon patellaire
-D] Une fracture de Trellat
+D] Une fracture de Trélat
 E] Une patella tripartita
 
 Correction officielle - Mai 2023 Q3 = C,E
@@ -3200,7 +3200,7 @@ Correction officielle - Mai 2023 Q13 = C
 
 # Mai 2023 Q14 - Les infections en traumatologie
 
-14. Parmis les phlegmon suivant deux sont de mauvais pronostique:
+14. Parmi les phlegmon suivant deux sont de mauvais pronostique:
 
 A] le phlegmon du pouce
 B] Le phlegmon du deuxième doigt
@@ -3241,7 +3241,7 @@ Correction officielle - Mai 2023 Q16 = C,E
 A] Un trait fracturaire au même niveau du tibia et de la fibula témoigne d'un mécanisme indirect de la fracture
 B] Un traumatisme à basse énergie peut entrainer un trait spiroïde du tibia et un trait à un niveau différent de la fibula
 C] Une fracture de la malléole postérieure est souvent associée à une fracture du tiers distal du tibia
-D] Dans les fractures ouvertes, le stade Ille de Gustilo correspond à une ouverture de plus de 10cm nécessitant une réparation vasculaire
+D] Dans les fractures ouvertes, le stade IIIc de Gustilo correspond à une ouverture de plus de 10cm nécessitant une réparation vasculaire
 E] L'enclouage centro médullaire est le gold standard dans le traitement chirurgical de ces fractures
 
 Correction officielle - Mai 2023 Q17 = B,C,E
@@ -3408,7 +3408,7 @@ Correction officielle - Mai 2023 Q30 = B,E
 
 A] L'épicondylite latérale
 B] L'épicondylite médiale
-C] La ténosynovite de De Quervain
+C] La ténosynovite de Quervain
 D] La tendinopathie du moyen fessier
 E] La tendinopathie de la patte d'oie
 
@@ -3724,7 +3724,7 @@ Correction officielle - Juin 2023 Q6 = B,C
 
 A] Est toujours pure
 B] Peut être traitée par des antalgiques et réduite en différé
-C] Est une luxation qui peut être réduite sans anésthésie
+C] Est une luxation qui peut être réduite sans anesthésie
 D] Peut être iliaque ou ischiatique
 E] Peut être pubienne ou obturatrice
 
@@ -3732,7 +3732,7 @@ Correction officielle - Juin 2023 Q7 = D
 
 # Juin 2023 Q8 - Fracture humérale
 
-8. Les fracture de la diaphyse humérale se complique souvent de (UNE REPONSE):
+8. Les fracture de la diaphyse humérale se complique souvent de (UNE RÉPONSE):
 
 A] Lésion du nerf ulnaire
 B] Lésion du nerf médian
@@ -4059,7 +4059,7 @@ Correction officielle - Juin 2023 Q34 = B
 35. Parmi les biothérapies suivantes, lesquelles sont indiqués dans le traitement des spondyloarthrites?
 
 A] Infliximab
-B] Sekicunimab
+B] Secukinumab
 C] Rituximab
 D] Certolizumab
 E] Adalimumab
@@ -4074,7 +4074,7 @@ A] Sa fréquence chez le sujet jeune
 B] Son association au groupe HLA B27
 C] Une atteinte pelvi-rachidienne
 D] Une facteur rhumatoïde positif
-E] Des érosions de la tête du 5ème metatarsien
+E] Des érosions de la tête du 5ème métatarsien
 
 Correction officielle - Juin 2023 Q36 = A,B,C
 
@@ -4229,7 +4229,7 @@ Correction officielle - Juin 2023 Q48 = A,B,E
 A] A un certain moment les deux pieds sont décollés en même temps
 B] Elle est acquise à partir de 18 mois de vie
 C] Elle est automatique
-D] Elle est reflexe
+D] Elle est réflexe
 E] Elle volontaire
 
 Correction officielle - Juin 2023 Q49 = C,D,E
@@ -4600,7 +4600,7 @@ Correction officielle - Mai 2022 Q29 = A,B,D
 
 # Mai 2022 Q30 - Hypercalcémie
 
-30. A l'origine d'une hypercalcémie égale ou supérieure à 3 mmoles/1, les cancers occupent:
+30. A l'origine d'une hypercalcémie égale ou supérieure à 3 mmoles/l, les cancers occupent:
 
 A] La première place.
 B] La deuxième place.
@@ -4660,7 +4660,7 @@ Correction officielle - Mai 2022 Q34 = B
 
 # Mai 2022 Q35 - Polyarthrite rhumatoïde
 
-35. Une femme de 52 ans consulte pour des douleurs aux poignets et aux pieds évoluant depuis 4 mois avec une aggravation progressive provoquant 3 à 4 réveils nocturnes, un dérouillage matinal d'environ 1 heure. Ces douleurs sont peu calmées par du Diclofenac et du Paracetamol. A l'examen physique, vous notez des articulations métacarpophalangiennes et interphalangiennes proximales gonflées de façon bilatérale, et les 3e et 4e doigts présentent un aspect dit de doigt «<en fuseau». Une douleur vive est provoquée à la pression latérale au niveau des métatarsophalangiennes des 2 pieds. L'auscultation cardio-pulmonaire est normale. L'examen cutané ne montre pas d'anomalie. La patiente vous apporte les résultats biologiques suivants : Hb= 12,0 g/dl ; Plaquettes = 450 000/mm3; VS = 48 mm; CRP = 40; GB=8000/mm3.Parmi les examens suivants, lequel est indispensable pour confirmer votre diagnostic ? (une seule réponse juste):
+35. Une femme de 52 ans consulte pour des douleurs aux poignets et aux pieds évoluant depuis 4 mois avec une aggravation progressive provoquant 3 à 4 réveils nocturnes, un dérouillage matinal d'environ 1 heure. Ces douleurs sont peu calmées par du Diclofenac et du Paracétamol. A l'examen physique, vous notez des articulations métacarpophalangiennes et interphalangiennes proximales gonflées de façon bilatérale, et les 3e et 4e doigts présentent un aspect dit de doigt «<en fuseau». Une douleur vive est provoquée à la pression latérale au niveau des métatarsophalangiennes des 2 pieds. L'auscultation cardio-pulmonaire est normale. L'examen cutané ne montre pas d'anomalie. La patiente vous apporte les résultats biologiques suivants : Hb= 12,0 g/dl ; Plaquettes = 450 000/mm3; VS = 48 mm; CRP = 40; GB=8000/mm3.Parmi les examens suivants, lequel est indispensable pour confirmer votre diagnostic ? (une seule réponse juste):
 
 A] Anticorps anti-nucléaires.
 B] Anticorps anti-peptides cycliques citrullinés (anti-CCP).
@@ -4708,7 +4708,7 @@ Correction officielle - Mai 2022 Q38 = A,B,C
 
 # Mai 2022 Q39 - Spondyloarthrite
 
-39. Quels sont les signes radiographiques rencontrées au rachis dans la spondyloarthrite:
+39. Quels sont les signes radiographiques rencontrés au rachis dans la spondyloarthrite:
 
 A] Stries de Looser-Milkman
 B] Syndesmophytes
@@ -4808,7 +4808,7 @@ Correction officielle - Mai 2022 Q46 = C
 
 A] Amélioration de la communication
 B] Amélioration de la fonction.
-C] Education à l'hygiène de vie.
+C] Éducation à l'hygiène de vie.
 D] Lutte contre la douleur.
 E] Lutte contre les contractures musculaires.
 
@@ -4897,7 +4897,7 @@ Correction officielle - Juin 2022 Q3 = D
 A] Éviter la pseudarthrose
 B] Sauver la vitalité de tête du fémur
 C] Sauver la fonction de la hanche
-D] Sauver la la vie du patient
+D] Sauver la vie du patient
 E] Éviter le cal vicieux
 
 Correction officielle - Juin 2022 Q4 = D
@@ -4945,7 +4945,7 @@ Correction officielle - Juin 2022 Q7 = B,C
 A] Une fracture de Pouteau Colles
 B] Une fracture du scaphoïde carpien
 C] Une fracture de Gérard Marchand
-D] Une fracture de l'extrémité inferieure du radius
+D] Une fracture de l'extrémité inférieure du radius
 E] Une fracture de goyrand-Smith
 
 Correction officielle - Juin 2022 Q8 = A,C,D
@@ -5716,7 +5716,7 @@ Correction officielle - Mai 2021 Q21 = A,B,C,D,E
 
 A] Le cal vicieux rotatoire entrainant une clinodactylie
 B] L'hyperlaxité ligamentaire
-C] La fermeture de la première commissure encas de fracture de Bennett
+C] La fermeture de la première commissure en cas de fracture de Bennett
 D] La raideur articulaire
 E] Une rhizarthrose en cas de fracture de Rolando
 
@@ -5894,7 +5894,7 @@ Correction officielle - Mai 2021 Q36 = A,B,C,D,E
 
 37. Parmi les éléments biologiques suivants, lequel est le plus spécifique de spondyloarthrite axiale?
 
-A] Elévation de la CRP
+A] Élévation de la CRP
 B] Hyperleucocytose
 C] Absence d'anticorps antinucléaires
 D] HLA-B27
@@ -6172,11 +6172,11 @@ Correction officielle - Juin 2021 Q9 = B,C,E
 
 # Juin 2021 Q10 - Les infections en traumatologie
 
-10. La patiente est examinée par l'interne de garde qui conclue après une radiographie normale à une contusion et prescrit un antalgique et un AINS et renvoie la patiente chez elle. 48h après, la patiente est réadmise pour malaise et aggravation de la douleur qui prend tout le membre. L'examen clinique retrouve une patiente à l'état général altéré, avec un état de choc. L'examen local du membre trouve des placards echymo nécrotiques avec une peau insensible dans certaines zonesLe diagnostic de Fasciite nécrosante a été retenu. Quels sont les éléments en faveur de ce diagnostic.
+10. La patiente est examinée par l'interne de garde qui conclue après une radiographie normale à une contusion et prescrit un antalgique et un AINS et renvoie la patiente chez elle. 48h après, la patiente est réadmise pour malaise et aggravation de la douleur qui prend tout le membre. L'examen clinique retrouve une patiente à l'état général altéré, avec un état de choc. L'examen local du membre trouve des placards ecchymo nécrotiques avec une peau insensible dans certaines zones. Le diagnostic de Fasciite nécrosante a été retenu. Quels sont les éléments en faveur de ce diagnostic.
 
 A] L'âge
 B] Le diabète
-C] Le placard echymo nécrotique
+C] Le placard ecchymo nécrotique
 D] L'état de choc
 E] L'aggravation rapide
 
@@ -6226,7 +6226,7 @@ A] La forme aiguë se caractérise par la réversibilité des lésions
 B] Le crush syndrome est une forme clinique engageant le pronostic vital
 C] L'augmentation de la pression dans la loge musculaire est au cœur de la physiopathologie du syndrome des loges
 D] La mesure de la pression de la loge musculaire est nécessaire pour le diagnostic
-E] Engage la responsabilité medico légale du médecin lors de la confection d'un plâtre circulaire
+E] Engage la responsabilité médico légale du médecin lors de la confection d'un plâtre circulaire
 
 Correction officielle - Juin 2021 Q14 = B,C,E
 
@@ -6304,7 +6304,7 @@ Correction officielle - Juin 2021 Q20 = D
 
 # Juin 2021 Q21 - Arthrose
 
-21. Une patiente âgée de 50 ans, consulte pour une douleur aigue du genou gauche. L'examen trouve un épanchement articulaire. L'analyse du liquide synovial montre un taux de leucocytes à 220/mm3, sans cristaux ni germes. Quel est le diagnostic le plus probable?
+21. Une patiente âgée de 50 ans, consulte pour une douleur aiguë du genou gauche. L'examen trouve un épanchement articulaire. L'analyse du liquide synovial montre un taux de leucocytes à 220/mm3, sans cristaux ni germes. Quel est le diagnostic le plus probable?
 
 A] Poussé d'arthrose
 B] Arthrite septique
@@ -6536,7 +6536,7 @@ Correction officielle - Juin 2021 Q39 = A,D,E
 
 A] Une atteinte mono-articulaire dans 90%
 B] Une atteinte plurifocale chez le sujet immunodéprimé
-C] Une atteinte des membres supérieurs préférentielles
+C] Une atteinte des membres supérieurs préférentielle
 D] Une faible charge bacillaire
 E] Une dissémination hématogène du BK à partir d'un foyer viscéral primitif
 
@@ -6792,7 +6792,7 @@ Correction officielle - Juin 2020 Q10 = D
 
 A] Verticaliser rapidement le patient.
 B] Sauver la vie du patient.
-C] Eviter les complications de ces fractures.
+C] Éviter les complications de ces fractures.
 D] Préconiser un alitement prolongé du patient.
 E] Aucune réponse juste.
 
@@ -7126,7 +7126,7 @@ Correction officielle - Juin 2020 Q38 = A
 
 39. La lésion le plus souvent trouvée à l'origine de l'hyperparathyroïdie primaire est :
 
-A] Un cancer parathyroidien
+A] Un cancer parathyroïdien
 B] Un adénome bénin
 C] Une hyperplasie des parathyroïdes
 D] Une tumeur hypophysaire bénigne
@@ -7325,7 +7325,7 @@ Correction officielle - Mai 2018 Q4 = A
 A] Un steppage.
 B] Une douleur du mollet.
 C] Une radiculalgie qui se termine sur la face postérieure de la cuisse.
-D] Une abolition du reflexe rotulien.
+D] Une abolition du réflexe rotulien.
 E] Une hypoesthésie du cinquième orteil.
 
 Correction officielle - Mai 2018 Q5 = D
@@ -7338,7 +7338,7 @@ A] Une lombalgie inflammatoire.
 B] Une radiculalgie inflammatoire.
 C] Une radiculalgie qui se termine au niveau du gros orteil.
 D] Une altération de l'état général.
-E] Un syndrome febrile.
+E] Un syndrome fébrile.
 
 Correction officielle - Mai 2018 Q6 = C
 
@@ -7356,7 +7356,7 @@ Correction officielle - Mai 2018 Q7 = B
 
 # Mai 2018 Q8 - Ostéoporose
 
-8. La définition ostéodensitometrique de l'ostéoporose est :
+8. La définition ostéodensitométrique de l'ostéoporose est :
 
 A] Un T score > 3,5.
 B] Un T score ≤ 2,5.
@@ -7371,7 +7371,7 @@ Correction officielle - Mai 2018 Q8 = B
 9. Une patiente consulte pour des douleurs osseuses et une faiblesse musculaire. L'état général est conservé. Le bilan biologique montre une hypocalcémie, une hypophosphorémie, des phosphatases alcalines augmentées et une hypovitaminose D. Ce tableau est faveur du diagnostic de:
 
 A] Ostéoporose post-ménopausique.
-B] Hyperparathyroidie.
+B] Hyperparathyroïdie.
 C] Ostéomalacie.
 D] Maladie de Kahler.
 E] Métastases osseuses.
@@ -7443,7 +7443,7 @@ Correction officielle - Mai 2018 Q14 = A,B,C,D
 15. Les signes cliniques devant faire évoquer une polyarthrite rhumatoïdes sont les suivants sauf un lequel?
 
 A] présence de 3 articulations gonflées
-B] Un squeez test positif
+B] Un squeeze test positif
 C] Une raideur matinale > 30 min
 D] Une femme jeune
 E] La fièvre
@@ -7464,7 +7464,7 @@ Correction officielle - Mai 2018 Q16 = C
 
 # Mai 2018 Q17 - Polyarthrite rhumatoïde
 
-17. Dans le bilan immunologique de la polvarthrite rhumatoide (PR)
+17. Dans le bilan immunologique de la polyarthrite rhumatoïde (PR)
 
 A] Les anti CCP sont spécifiques de la PR
 B] Les anti CCP sont présents au début de la PR
@@ -7493,7 +7493,7 @@ Correction officielle - Mai 2018 Q18 = A,B,C,D,E
 A] Le cal vicieux est source d'arthrose
 B] C'est la fracture la plus fréquente des os du carpe
 C] La pseudarthrose est une complication très rare
-D] Dans 70 % des cas le siège du trait de fracture est peace au niveau du col
+D] Dans 70 % des cas le siège du trait de fracture est placé au niveau du col
 E] S'accompagne d'une douleur dans la tabatière anatomique
 
 Correction officielle - Mai 2018 Q19 = A,B,D,E
@@ -7506,7 +7506,7 @@ A] Une orthèse immobilisatrice de l'articulation radio carpienne est un moyen t
 B] La durée d'immobilisation est de 90 jours
 C] Un Appareil de Sarmiento est utilise comme moyen de traitement
 D] Un plâtre de Verdan est la méthode de choix
-E] Un plâtre brachio antebrachio palmaire sans immobilisation de la trapezo métacarpienne du pouce
+E] Un plâtre brachio antebrachio palmaire sans immobilisation de la trapézo métacarpienne du pouce
 
 Correction officielle - Mai 2018 Q20 = B,D
 
@@ -7518,7 +7518,7 @@ A] La forme chronique est une urgence diagnostique et thérapeutique
 B] Le crush syndrome est une forme clinique engageant la vie du traumatisé
 C] L'augmentation de la pression dans la loge musculaire est au cœur de sa physiopathologie
 D] La mesure de la pression de la loge musculaire se fait selon la technique de whiteside,
-E] Engage la responsabilité medico légale du médecin lors de la confection d'un plâtre circulaire.
+E] Engage la responsabilité médico légale du médecin lors de la confection d'un plâtre circulaire.
 
 Correction officielle - Mai 2018 Q21 = B,C,D,E
 
@@ -7551,10 +7551,10 @@ Correction officielle - Mai 2018 Q23 = C
 24. Cochez la ou les réponses exactes concernant les traumatismes du poignet :
 
 A] L'examen clinique doit rechercher les repères du poignet que sont les styloïdes ulnaire et radiale
-B] La fracture du triquetrum est plus frequente que la fracture du scaphoïde
-C] La luxation ante lunaire du carpe est plus frequente que la luxation retro lunaire du carpe
-D] Lors de la fracture de pouteau colles déplacée la ligne bi styloïdienne devient retroversee
-E] L'ostéoporose est un terrain favorisant des fractures de l'extrémité inferieure du radius
+B] La fracture du triquetrum est plus fréquente que la fracture du scaphoïde
+C] La luxation ante lunaire du carpe est plus fréquente que la luxation retro lunaire du carpe
+D] Lors de la fracture de pouteau colles déplacée la ligne bi styloïdienne devient rétroversée
+E] L'ostéoporose est un terrain favorisant des fractures de l'extrémité inférieure du radius
 
 Correction officielle - Mai 2018 Q24 = A,E
 
@@ -7572,12 +7572,12 @@ Correction officielle - Mai 2018 Q25 = A,B,D,E
 
 # Mai 2018 Q26 - Fracture humérale
 
-26. Quelles sont les propositions justes concernant les fractures de l'extrémité inferieure de l'humérus?
+26. Quelles sont les propositions justes concernant les fractures de l'extrémité inférieure de l'humérus?
 
 A] La fracture supra condylienne est une fracture articulaire
 B] La fracture sus et inter condylienne est une fracture extra articulaire
 C] Les repères cliniques du coude sont conservés
-D] La méthode de Blount est un traitement orthopedique chez l'enfant
+D] La méthode de Blount est un traitement orthopédique chez l'enfant
 E] Exposent aux troubles de croissance dans la forme clinique de l'enfant
 
 Correction officielle - Mai 2018 Q26 = C,D,E
@@ -7588,9 +7588,9 @@ Correction officielle - Mai 2018 Q26 = C,D,E
 
 A] La luxation du coude invétérée est une luxation ancienne de 3 semaines
 B] La luxation du coude est la première luxation du squelette
-C] L'interposition de l'epitrochlée est une complication possible
-D] La fracture de l'olecrane est la première fracture du coude
-E] La raideur de la pronosupination est une complication des fractures de la tete radiale
+C] L'interposition de l'épitrochlée est une complication possible
+D] La fracture de l'olécrane est la première fracture du coude
+E] La raideur de la pronosupination est une complication des fractures de la tête radiale
 
 Correction officielle - Mai 2018 Q27 = A,C,D,E
 
@@ -7644,10 +7644,10 @@ Correction officielle - Mai 2018 Q31 = A
 
 # Mai 2018 Q32 - Les traumatismes de la hanche
 
-32. Les fractures du massif trochanterien engagent le pronostic vital du patient de par:
+32. Les fractures du massif trochantérien engagent le pronostic vital du patient de par:
 
-A] le caractére douloureux de ces fractures
-B] le caractére fréquemment ouvert de ces traumatismes
+A] le caractère douloureux de ces fractures
+B] le caractère fréquemment ouvert de ces traumatismes
 C] le caractère très hémorragique de ces fractures
 D] les complications de décubitus
 E] aucune réponse juste
@@ -7685,7 +7685,7 @@ Correction officielle - Mai 2018 Q34 = B
 A] le cal vicieux
 B] le débricolage de matériel
 C] la pseudarthrose septique
-D] la nécrose de la tete fémorale
+D] la nécrose de la tête fémorale
 E] aucune réponse juste
 
 Correction officielle - Mai 2018 Q35 = D
@@ -7696,7 +7696,7 @@ Correction officielle - Mai 2018 Q35 = D
 
 A] Ligament poplité
 B] Ligament latéral interne
-C] Ligament croisé antero latéral
+C] Ligament croisé antéro latéral
 D] Ligament croisé postéro médial
 E] Aucune réponse juste
 
@@ -7707,7 +7707,7 @@ Correction officielle - Mai 2018 Q36 = C
 37. Parmi ces examens paracliniques, lequel est le plus sensible pour poser le diagnostic d'une fracture de fatigue:
 
 A] Radiographie standard
-B] Echographie
+B] Échographie
 C] IRM
 D] Arthrographie
 E] Tomographie
@@ -7793,7 +7793,7 @@ Correction officielle - Mai 2018 Q43 = A,E
 A] Est clinique
 B] Ne nécessite pas d'exploration chirurgicale
 C] Nécessite un EMG
-D] Nécessite une Echographie
+D] Nécessite une Échographie
 E] Nécessité une IRM
 
 Correction officielle - Mai 2018 Q44 = A
@@ -7862,7 +7862,7 @@ Correction officielle - Mai 2018 Q49 = A,B,C
 
 50. Les mécanismes directs des traumatismes du bassin sont :
 
-A] Une compression antero-postérieure
+A] Une compression antéro-postérieure
 B] Une compression latérale
 C] Par Arrachement apophysaire
 D] Par Cisaillement
@@ -7928,7 +7928,7 @@ Correction officielle - Mai 2017 Q4 = B,C,E
 
 A] Un excès de tissu ostéoïde.
 B] Une défaut de minéralisation osseuse.
-C] Une baisse de la densité minérale osseuse à l'ostéodensitometrie.
+C] Une baisse de la densité minérale osseuse à l'ostéodensitométrie.
 D] Une carence d'apport de vitamine D.
 E] Une hypocalcémie.
 
@@ -7996,7 +7996,7 @@ Correction officielle - Mai 2017 Q10 = A,D
 
 # Mai 2017 Q11 - Arthrose
 
-11. Mme B. 72 ans, consulte pour une gonalgie droite qui rend difficile la marche, la montée et la descente d'escaliers. La douleur est calrnée par le repos. A l'examen clinique : genu varum bilatéral. Il existe un choc rotulien à droite, une limitation douloureuse des amplitudes de flexion et extension. L'examen neurologique est normal. Elle pèse 70 kg pour 1m55. Quel est le diagnostic le plus probable ?
+11. Mme B. 72 ans, consulte pour une gonalgie droite qui rend difficile la marche, la montée et la descente d'escaliers. La douleur est calmée par le repos. A l'examen clinique : genu varum bilatéral. Il existe un choc rotulien à droite, une limitation douloureuse des amplitudes de flexion et extension. L'examen neurologique est normal. Elle pèse 70 kg pour 1m55. Quel est le diagnostic le plus probable ?
 
 A] Rhumatisme inflammatoire débutant
 B] Gonarthrose
@@ -8035,8 +8035,8 @@ Correction officielle - Mai 2017 Q13 = A,B,D,E
 14. Quels sont les signes radiographiques de l'arthrose? Toutes sont justes sauf une:
 
 A] Pincement de l'interligne articulaire
-B] Osteophytose marginale
-C] Osteocondensation sous chondrale
+B] Ostéophytose marginale
+C] Ostéocondensation sous chondrale
 D] Géodes sous chondrales
 E] Déminéralisation diffuse
 
@@ -8058,11 +8058,11 @@ Correction officielle - Mai 2017 Q15 = B
 
 16. Dans la spondylarthrite ankylosante les indications de la biothérapie sont:
 
-A] Echec d'au moins 3 AINS pendant 3 mois
-B] Echec des infiltrations de corticoïdes
-C] Echec du méthotrexate
-D] Echec de la salazopyrine
-E] Echec de la corticothérapie systémique
+A] Échec d'au moins 3 AINS pendant 3 mois
+B] Échec des infiltrations de corticoïdes
+C] Échec du méthotrexate
+D] Échec de la salazopyrine
+E] Échec de la corticothérapie systémique
 
 Correction officielle - Mai 2017 Q16 = A,B,C,D
 
@@ -8071,10 +8071,10 @@ Correction officielle - Mai 2017 Q16 = A,B,C,D
 17. Cochez le ou les réponses exactes concernant les traumatismes du coude :
 
 A] L'examen clinique doit rechercher les repères du coude qui forment un rectangle à l'état normal
-B] La luxation du coude est la plus frequente des luxations
+B] La luxation du coude est la plus fréquente des luxations
 C] La luxation récidivante du coude est rare
 D] Lors de la luxation du coude les repères anatomiques du coude sont perturbés
-E] La fracture de l'olecrane est toujours articulaire
+E] La fracture de l'olécrane est toujours articulaire
 
 Correction officielle - Mai 2017 Q17 = C,D
 
@@ -8140,25 +8140,25 @@ Correction officielle - Mai 2017 Q22 = A,B,C,D,E
 
 # Mai 2017 Q23 - fracture de l'avant-bras
 
-23. Quelles sont les propositions justes concernant les fractures de l'extrémité inferieure du radius ?
+23. Quelles sont les propositions justes concernant les fractures de l'extrémité inférieure du radius ?
 
 A] La fracture de pouteau colles est une fracture articulaire du radius à déplacement postérieur
 B] La fracture de Goyrand-smith est une fracture extra articulaire du radius à déplacement antérieur
 C] C'est une fracture touchant essentiellement la femme ménopausée
-D] Le décollement epiphysaire type 2 de Salter et Harris est le type le plus fréquent chez l'enfant
+D] Le décollement épiphysaire type 2 de Salter et Harris est le type le plus fréquent chez l'enfant
 E] La fracture en motte de beurre est une forme clinique de l'enfant
 
 Correction officielle - Mai 2017 Q23 = B,C,D,E
 
 # Mai 2017 Q24 - Fractures et Luxations de la main
 
-24. Cochez la ou les réponses justes relatives aux luxations perilunarienne
+24. Cochez la ou les réponses justes relatives aux luxations périlunarienne
 
 A] Se définissent par une perte de contact totale entre le lunatum et le reste du massif carpien
-B] La forme antérieure est la plus frequente
+B] La forme antérieure est la plus fréquente
 C] Souvent non diagnostiquée en urgence a la 1ère consultation
 D] Le patient se présente avec une main plombée
-E] Les lignes de Gillula ne sont plus parallèles sur une radiographie du poignet de face
+E] Les lignes de Gilula ne sont plus parallèles sur une radiographie du poignet de face
 
 Correction officielle - Mai 2017 Q24 = A,C,D,E
 
@@ -8170,7 +8170,7 @@ A] La forme chronique se caractérise par la réversibilité des lésions
 B] Le crush syndrome est une forme clinique engageant le pronostic vital
 C] L'augmentation de la pression dans la loge musculaire est au cœur de la physiopathologie du syndrome des loges.
 D] La mesure de la pression de la loge musculaire est nécessaire pour le diagnostic.
-E] Engage la responsabilité medico légale du médecin lors de la confection d'un plâtre circulaire.
+E] Engage la responsabilité médico légale du médecin lors de la confection d'un plâtre circulaire.
 
 Correction officielle - Mai 2017 Q25 = A,B,C,E
 
@@ -8350,7 +8350,7 @@ A] la plaie peut être suturée sans tension
 B] c'est une plaie avec une perte de substance cutanée
 C] elle peut être accompagnée avec une lésion artérielle.
 D] le risque infectieux est majoré
-E] l'osteosynthése nécessite un fixateur externe
+E] l'ostéosynthèse nécessite un fixateur externe
 
 Correction officielle - Mai 2017 Q40 = B,C,D,E
 
@@ -8360,7 +8360,7 @@ Correction officielle - Mai 2017 Q40 = B,C,D,E
 
 A] la raideur articulaire
 B] la douleur
-C] la paleur
+C] la pâleur
 D] la paralysie
 E] les pouls distaux sont présents
 
@@ -8396,7 +8396,7 @@ Correction officielle - Mai 2017 Q43 = C
 
 A] Les type A sont des fractures instables
 B] Le type B représente une instabilité vertical
-C] L'uretre prostatique est souvent lésé
+C] L'urètre prostatique est souvent lésé
 D] Le sondage urinaire doit être réalisé en urgence
 E] Le toucher rectal doit être systématique
 
@@ -8418,7 +8418,7 @@ Correction officielle - Mai 2017 Q45 = D,E
 
 46. Le signe clinique pathognomonique d'une luxation postérieure de l'épaule est:
 
-A] L'abduction exagéréé
+A] L'abduction exagérée
 B] La rotation interne exagérée
 C] La rotation externe fixée
 D] La rotation externe impossible
@@ -8457,7 +8457,7 @@ Correction officielle - Mai 2017 Q48 = E
 A] Un électromyogramme en urgence à la recherche du niveau lésionnel
 B] Une radiographie standard cervicale et thoracique
 C] Une Tomodensitométrie de l'épaule à la recherche de fracture articulaire
-D] Une IRM ou myeloscanner à la recherche d'arrachement radiculaire
+D] Une IRM ou myéloscanner à la recherche d'arrachement radiculaire
 E] Des clichés dynamiques du rachis cervical
 
 Correction officielle - Mai 2017 Q49 = B,D

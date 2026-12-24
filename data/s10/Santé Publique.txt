@@ -95,7 +95,7 @@ Correction officielle - Normal 2026 Q6 = B,D,E
 
 7. Quels sont les objectifs de la prévention tertiaire ?
 
-A] Eviter les traitements inutiles
+A] Éviter les traitements inutiles
 B] Réduire l'incidence des maladies
 C] Limiter les complications et les séquelles
 D] Détecter les maladies à un stade précoce
@@ -105,7 +105,7 @@ Correction officielle - Normal 2026 Q7 = A,C
 
 # Normal 2026 Q8 - Prévention et promotion de santé
 
-8. Etude de cas 1: À Marrakech, une faculté de médecine observe une augmentation du stress, de la sédentarité et des troubles du sommeil chez les étudiants. Une enquête interne montre que : • 65% des étudiants déclarent un stress élevé • 40% pratiquent moins de 1 activité physique par semaine • 55% ont un sommeil insuffisant L'administration souhaite mettre en place une intervention de promotion de la santé visant à améliorer le bien-être des étudiants sur une période de 12 mois en partenariat avec des acteurs du secteurs du sport et des sciences humaines. Quelles actions relèvent d’une approche de promotion de la santé ?
+8. Étude de cas 1: À Marrakech, une faculté de médecine observe une augmentation du stress, de la sédentarité et des troubles du sommeil chez les étudiants. Une enquête interne montre que : • 65% des étudiants déclarent un stress élevé • 40% pratiquent moins de 1 activité physique par semaine • 55% ont un sommeil insuffisant L'administration souhaite mettre en place une intervention de promotion de la santé visant à améliorer le bien-être des étudiants sur une période de 12 mois en partenariat avec des acteurs du secteurs du sport et des sciences humaines. Quelles actions relèvent d’une approche de promotion de la santé ?
 
 A] Prescrire des anxiolytiques aux étudiants stressés
 B] Mettre en place un dépistage systématique des troubles psychiatriques
@@ -153,7 +153,7 @@ Correction officielle - Normal 2026 Q11 = A,C,E
 
 # Normal 2026 Q12 - Sécurité de soins
 
-12. Etude de cas 2 Dans un service, une patiente de 68 ans est hospitalisée pour une infection respiratoire. Elle est diabétique et hypertendue. Lors de son hospitalisation, une dose d'insuline rapide est administrée au lieu d’une insuline lente, entraînant une hypoglycémie sévère. L'analyse de l'incident met en évidence : • Une prescription manuscrite peu lisible • Une surcharge de travail dans le service • L'absence de protocole standardisé Cet incident peut être classé comme :
+12. Étude de cas 2 Dans un service, une patiente de 68 ans est hospitalisée pour une infection respiratoire. Elle est diabétique et hypertendue. Lors de son hospitalisation, une dose d'insuline rapide est administrée au lieu d’une insuline lente, entraînant une hypoglycémie sévère. L'analyse de l'incident met en évidence : • Une prescription manuscrite peu lisible • Une surcharge de travail dans le service • L'absence de protocole standardisé Cet incident peut être classé comme :
 
 A] Un événement indésirable associé aux soins
 B] Une complication inévitable de la maladie
@@ -407,10 +407,10 @@ Correction officielle - Normal 2026 Q32 = A,B,D
 
 33. Les études étiologiques incluent:
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Normal 2026 Q33 = A,C
@@ -454,7 +454,7 @@ Correction officielle - Normal 2026 Q36 = A
 A] Décrire des syndromes nouveaux
 B] Établir la fréquence d’une maladie
 C] Tester des hypothèses
-D] Evaluer l'efficacité d’une intervention
+D] Évaluer l'efficacité d’une intervention
 E] Toutes les réponses sont fausses
 
 Correction officielle - Normal 2026 Q37 = C
@@ -489,7 +489,7 @@ Correction officielle - Normal 2026 Q39 = B,C,D,E
 
 A] Mesurer une prévalence.
 B] Mesurer une incidence.
-C] Etablir une association.
+C] Établir une association.
 D] Tester l'efficacité d’un traitement.
 E] Mettre en évidence une relation causale.
 
@@ -547,10 +547,10 @@ Correction officielle - Normal 2026 Q44 = A,B,C,D
 
 45. De quel type d'étude s'agit-il ?
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Normal 2026 Q45 = A
@@ -560,7 +560,7 @@ Correction officielle - Normal 2026 Q45 = A
 46. Il s’agit d’une étude :
 
 A] Descriptive
-B] Etiologique
+B] Étiologique
 C] Prospective
 D] Rétrospective
 E] Transversale
@@ -699,7 +699,7 @@ A] Conduire une étude transversale descriptive
 B] Comparer avec un contexte similaire avec même intervention
 C] Conduire une évaluation normative de l'intervention
 D] Comparer avec une période similaire avec intervention
-E] Evaluer l'efficacité théorique et réelle de l'intervention
+E] Évaluer l'efficacité théorique et réelle de l'intervention
 
 Correction officielle - Normal 2025 Q7 = C,E
 
@@ -863,7 +863,7 @@ Correction officielle - Normal 2025 Q20 = D
 
 21. Par rapport au cancer du poumon, l'intervention « a » intervient dans la phase :
 
-A] Etiologique
+A] Étiologique
 B] Préclinique
 C] Clinique
 D] Post-clinique
@@ -990,9 +990,9 @@ Correction officielle - Normal 2025 Q32 = D
 33. Les études étiologiques incluent:
 
 A] Essai clinique randomisé
-B] Etude de cohorte
-C] Etude cas-témoins
-D] Etude transversale
+B] Étude de cohorte
+C] Étude cas-témoins
+D] Étude transversale
 E] Toutes les réponses sont fausses
 
 Correction officielle - Normal 2025 Q33 = B,C
@@ -1002,7 +1002,7 @@ Correction officielle - Normal 2025 Q33 = B,C
 34. Une série de cas permet de:
 
 A] Confirmer des hypothèses
-B] Etablir la fréquence d'une maladie
+B] Établir la fréquence d'une maladie
 C] Décrire des syndromes nouveaux
 D] Tester une intervention
 E] Toutes les réponses sont fausses
@@ -1013,10 +1013,10 @@ Correction officielle - Normal 2025 Q34 = C
 
 35. Afin de prouver la relation entre le mésothéliome et deux facteurs d'exposition: l'amiante et le tabagisme, des chercheurs ont mené une étude auprès de 200 patients atteints de mésothéliome. Ils ont recruté également 200 sujets de la population générale indemnes de mésothéliome. Ils ont posé des questions à tous les participants par rapport à leur exposition antérieure à l'amiante (oui/non) et par rapport à leurs habitudes tabagiques. De quel type d'étude s'agit-il ?
 
-A] Etude cas-témoins
-B] Etude de cohorte
+A] Étude cas-témoins
+B] Étude de cohorte
 C] Essai clinique randomisé
-D] Etude transversale
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Normal 2025 Q35 = A
@@ -1027,7 +1027,7 @@ Correction officielle - Normal 2025 Q35 = A
 
 A] Observationnelle
 B] Descriptive
-C] Etiologique
+C] Étiologique
 D] Interventionnelle
 E] A+D
 
@@ -1155,10 +1155,10 @@ Correction officielle - Normal 2025 Q47 = C
 
 48. Pour tester l'efficacité d'un nouveau protocole de chimiothérapie pour le traitement du manière aléatoire, le premier groupe recevra le nouveau protocole, alors que le deuxième groupe recevra le mésothéliome, les chercheurs planifient de répartir les 200 patients atteints de mésothéliome en 2 groupes de protocole standard. Ni les malades ni les médecins qui font le suivi ne sauront quel traitement est pris par chaque malade. De quel type d'étude s'agit-il ?
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Normal 2025 Q48 = B
@@ -1179,7 +1179,7 @@ Correction officielle - Normal 2025 Q49 = A,B
 50. Il s'agit d'une étude :
 
 A. Interventionnelle
-B. Etiologique
+B. Étiologique
 C. Observationnelle
 D. Descriptive
 
@@ -1349,7 +1349,7 @@ Correction officielle - juin 2024 Q13 = B,C,D
 
 14. La notion de santé comme « capacité d'adaptation » correspond au modèle:
 
-A] Ecologique
+A] Écologique
 B] Biomédical
 C] Holistique
 D] Bio-psycho-social
@@ -1433,7 +1433,7 @@ Correction officielle - juin 2024 Q20 = D
 
 21. Par rapport à l'évolution de la carie dentaire, l'intervention 1 intervient lors de la phase:
 
-A] Etiologique
+A] Étiologique
 B] Préclinique
 C] Clinique
 D] Post-clinique
@@ -1457,7 +1457,7 @@ Correction officielle - juin 2024 Q22 = A
 
 23. Par rapport à l'évolution de la carie dentaire, l'intervention 2 intervient lors de la phase:
 
-A] Etiologique
+A] Étiologique
 B] Préclinique
 C] Clinique
 D] Post-clinique
@@ -1548,9 +1548,9 @@ Correction officielle - juin 2024 Q30 = A
 31. Les études étiologiques incluent:
 
 A] Essai clinique randomisé
-B] Etude de cohorte
-C] Etude cas-témoins
-D] Etude transversale
+B] Étude de cohorte
+C] Étude cas-témoins
+D] Étude transversale
 E] Toutes les réponses sont fausses
 
 Correction officielle - juin 2024 Q31 = B,C
@@ -1560,7 +1560,7 @@ Correction officielle - juin 2024 Q31 = B,C
 32. Une série de cas permet de:
 
 A] Confirmer des hypothèses
-B] Etablir la fréquence d'une maladie
+B] Établir la fréquence d'une maladie
 C] Décrire des syndromes nouveaux
 D] A+B
 E] Toutes les réponses sont fausses
@@ -1571,10 +1571,10 @@ Correction officielle - juin 2024 Q32 = C
 
 33. Afin de prouver la relation entre le mésothéliome et deux facteurs d'exposition : l'amiante et le tabagisme, des chercheurs ont mené une étude auprès de 200 patients atteints de mésothéliome. Ils ont recruté également 200 sujets de la population générale indemnes de mésothéliome. Ils ont posé des questions à tous les participants par rapport à leur exposition antérieure à l'amiante (oui/non) et par rapport à leurs habitudes tabagiques. De quel type d'étude s'agit-il ?
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - juin 2024 Q33 = C
@@ -1584,7 +1584,7 @@ Correction officielle - juin 2024 Q33 = C
 34. Il s'agit d'une étude :
 
 A] Descriptive
-B] Etiologique
+B] Étiologique
 C] Interventionnelle
 D] Observationnelle
 E] A+C
@@ -1596,7 +1596,7 @@ Correction officielle - juin 2024 Q34 = B,D
 35. En considérant la séquence temporelle exposition-maladie, il s'agit d'une étude :
 
 A] Prospective
-B] Retrospective
+B] Rétrospective
 C] Transversale
 D] A+C
 E] A+B
@@ -1637,10 +1637,10 @@ Correction officielle - juin 2024 Q38 = B
 
 39. Pour tester l'efficacité d'un nouveau protocole de chimiothérapie pour le traitement du mésothéliome, les chercheurs planifient de répartir les 200 patients atteints de mésothéliome en 2 groupes de manière aléatoire, le premier groupe recevra le nouveau protocole, alors que le deuxième groupe recevra le protocole standard. Ni les malades ni les médecins qui font le suivi ne sauront quel traitement est pris par chaque malade. De quel type d'étude s'agit-il ?
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - juin 2024 Q39 = B
@@ -1660,7 +1660,7 @@ Correction officielle - juin 2024 Q40 = A
 41. Il s'agit d'une étude :
 
 A] Evaluative
-B] Etiologique
+B] Étiologique
 C] Descriptive
 
 Correction officielle - juin 2024 Q41 = A
@@ -1829,7 +1829,7 @@ Correction probable - Novembre 2024 Q5 = B,D,E
 A] Planification
 B] Diagnostic
 C] Mise en œuvre
-D] Evaluation
+D] Évaluation
 E] Ajustement
 
 Correction probable - Novembre 2024 Q6 = C
@@ -2139,10 +2139,10 @@ Correction probable - Novembre 2024 Q32 = A
 
 33. Les études interventionnelles incluent:
 
-A] Etude de cohorte
-B] Etude cas-témoins
+A] Étude de cohorte
+B] Étude cas-témoins
 C] Essai clinique randomisé
-D] Etude transversale
+D] Étude transversale
 E] Série de cas
 
 Correction probable - Novembre 2024 Q33 = C
@@ -2206,9 +2206,9 @@ Correction probable - Novembre 2024 Q38 = A,B
 
 39. Pour estimer l'ampleur du diabète chez la population de la ville de Marrakech, les chercheurs recrutent un échantillon de 500 personnes consultant dans les centres de santé de la ville de Marrakech au cours du mois de mai 2024. Tous les patients âgés de 40 et plus sont invités à participer. Les chercheurs leur ont posé la question s'ils étaient suivis pour diabète ou pas. Le nombre de personnes suivies pour diabète était de 110. De quel type d'étude s'agit-il ?
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
+C] Étude cas-témoins
 D] Série de cas
 E] Toutes les réponses sont fausses
 
@@ -2259,10 +2259,10 @@ Correction probable - Novembre 2024 Q43 = B
 
 44. On cherche à évaluer la relation entre le tabagisme et le syndrome métabolique. Deux groupes ont été constitués : le premier (groupe des cas) est constitué de 100 patients suivis pour syndrome métabolique, le deuxième est un groupe témoin constitué également de 100 témoins indemnes de syndrome métabolique. Les deux échantillons sont constitués de volontaires. Nous avons recherché un antécédent de tabagisme d'au moins 10 paquets années. Le nombre de tabagiques ayant fumé 10 paquets années ou plus, était de 45 dans le groupe des cas et de 15 dans le groupe des témoins. De quel type d'étude s'agit-il ?
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction probable - Novembre 2024 Q44 = C
@@ -2747,10 +2747,10 @@ Correction officielle - Mai 2023 Q35 = A
 
 36. Les études interventionnelles incluent:
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Mai 2023 Q36 = B
@@ -2828,10 +2828,10 @@ Correction officielle - Mai 2023 Q42 = C
 
 43. Pour vérifier la relation entre le tabagisme et le cancer du poumon, une équipe de recherche a mené une étude où ils ont recruté un groupe de 100 patients atteints de cancer et un autre groupe de 100 personnes indemnes de la maladie. De quel type d'étude s'agit-il ?
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Mai 2023 Q43 = C
@@ -2885,10 +2885,10 @@ Correction officielle - Mai 2023 Q47 = A
 
 48. Afin d'obtenir cette mesure, ils doivent réaliser :
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Mai 2023 Q48 = D
@@ -3113,10 +3113,10 @@ Correction officielle - Mai 2022 Q16 = A
 
 17. Les études étiologiques incluent:
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Mai 2022 Q17 = A,C
@@ -3431,7 +3431,7 @@ Correction officielle - Mai 2022 Q44 = A,B,E
 
 45. Mme F.N a été diagnostiquée porteuse du cancer du sein gauche suite à la campagne mise en place dans l'étude du cas 4. Elle a été hospitalisée pour une intervention chirurgicale au niveau du service de gynécologie de l'hôpital régional. Un bilan sanguin préopératoire a été réalisé à J1 de son hospitalisation mais n'a pas été retrouvé la veille de son intervention. Le séjour de Mme H.F a été prolongé de 6 jours. Le retard d'intervention chirurgicale peut répondre à la définition de:
 
-A] Evénement indésirable (El) puisqu'il est défavorable à la patiente
+A] Événement indésirable (El) puisqu'il est défavorable à la patiente
 B] Erreur médicale si le caractère évitable est identifié
 C] Résultat indésirable lié à l'évolution naturelle du cancer
 D] El associé aux soins puisqu'il est lié aux activités de soins.
@@ -3639,7 +3639,7 @@ Correction officielle - Mai 2021 Q11 = E
 A] Planification
 B] Diagnostic
 C] Mise en œuvre
-D] Evaluation
+D] Évaluation
 E] Ajustement
 
 Correction officielle - Mai 2021 Q12 = A
@@ -3672,11 +3672,11 @@ Correction officielle - Mai 2021 Q14 = A,B
 
 15. L'évaluation du programme de vaccination pourrait être réalisée par plusieurs méthodes. Quelles sont les propositions justes ?
 
-A] Evaluation normative de l'atteinte de l'objectif opérationnel en fin du programme de vaccination
-B] Evaluation de recherche par la réalisation d'études pharmaco-épidémiologiques de la vaccination
-C] Evaluation pragmatique au milieu du programme portant sur la conformité du processus
-D] Evaluation de l'efficacité théorique intermédiaire du programme par rapport à l'objectif final
-E] Evaluation normative de la mobilisation des ressources humaines et financières prédéfinies
+A] Évaluation normative de l'atteinte de l'objectif opérationnel en fin du programme de vaccination
+B] Évaluation de recherche par la réalisation d'études pharmaco-épidémiologiques de la vaccination
+C] Évaluation pragmatique au milieu du programme portant sur la conformité du processus
+D] Évaluation de l'efficacité théorique intermédiaire du programme par rapport à l'objectif final
+E] Évaluation normative de la mobilisation des ressources humaines et financières prédéfinies
 
 Correction officielle - Mai 2021 Q15 = A,C,E
 
@@ -4089,7 +4089,7 @@ Correction officielle - Mai 2021 Q50 = B
 1. La transition épidémiologique est un défi pour le système de soins au Maroc. Sa principale caractéristique est :
 
 A] La fréquence élevée des facteurs de risque comportementaux
-B] L'incidence élevée des maladies aigues transmissibles
+B] L'incidence élevée des maladies aiguës transmissibles
 C] La prévalence élevée des maladies chroniques transmissibles
 D] L'incidence décroissance des maladies chroniques
 E] Aucune des réponses précédentes n'est juste
@@ -4140,7 +4140,7 @@ A] Le financement des soins est assuré dans plus de 50% directement par les mé
 B] Le système de protection sociale est basé sur l'affiliation professionnelle de la population
 C] La couverture médicale universelle signifie le renforcement de l'assurance maladie obligatoire
 D] Le régime d'assistance médicale est financé par l'état, les collectivités et les cotisations
-E] le système de protection sociale au Maroc vise l'un des principes du système Bévéridgien
+E] le système de protection sociale au Maroc vise l'un des principes du système Beveridgien
 
 Correction officielle - Mai 2020 Q5 = A,D,E
 
@@ -4241,7 +4241,7 @@ Correction officielle - Mai 2020 Q13 = A,C,D,E
 A] Planification
 B] Diagnostic
 C] Mise en œuvre
-D] Evaluation
+D] Évaluation
 E] Ajustement
 
 Correction officielle - Mai 2020 Q14 = A
@@ -4262,11 +4262,11 @@ Correction officielle - Mai 2020 Q15 = A,E
 
 16. Pour évaluer l'atteinte de l'objectif du projet, le type (ou les types) d'évaluation adapté (s) est (ou sont):
 
-A] Evaluation de recherche des résultats
-B] Evaluation normative des résultats
-C] Evaluation De recherche de l'impact
-D] Evaluation de l'efficacité réelle du projet
-E] Evaluation de l'efficacité théorique du projet
+A] Évaluation de recherche des résultats
+B] Évaluation normative des résultats
+C] Évaluation De recherche de l'impact
+D] Évaluation de l'efficacité réelle du projet
+E] Évaluation de l'efficacité théorique du projet
 
 Correction officielle - Mai 2020 Q16 = B,D
 
@@ -4550,11 +4550,11 @@ Correction officielle - Mai 2020 Q40 = B
 
 41. L'étude décrite dans l'exemple est de type:
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
+C] Étude cas-témoins
 D] Étude transversale
-E] Etude exposés - non exposés
+E] Étude exposés - non exposés
 
 Correction officielle - Mai 2020 Q41 = C
 
@@ -4704,7 +4704,7 @@ Correction officielle - Mai 2019 Q3 = D
 
 # Mai 2019 Q4 - Concept de base en santé publique
 
-4. Le système de protection sociale de type bismarkien:
+4. Le système de protection sociale de type bismarckien:
 
 A] Est un système universel
 B] Est financé par l'impôt
@@ -4802,11 +4802,11 @@ Correction officielle - Mai 2019 Q11 = C
 
 12. Quelle intervention (1 seule réponse) serait la plus pertinente pour gérer les conséquences de cet accident?
 
-A] Etude expérimentale chez la souri pour comprendre le mécanisme d'action
+A] Étude expérimentale chez la souri pour comprendre le mécanisme d'action
 B] Mesure de la dose d'exposition
 C] Prise en charge médicale des personnes exposées
 D] Travaux de réparation du réacteur nucléaire
-E] Evacuation de la population de la zone polluée
+E] Évacuation de la population de la zone polluée
 
 Correction officielle - Mai 2019 Q12 = E
 
@@ -4874,11 +4874,11 @@ Correction officielle - Mai 2019 Q17 = D
 
 18. Pour évaluer l'effet de cette intervention, la réponse juste est de conduire une:
 
-A] Evaluation de recherche
-B] Evaluation de processus
-C] Evaluation normative
-D] Evaluation intermédiaire
-E] Evaluation avant après
+A] Évaluation de recherche
+B] Évaluation de processus
+C] Évaluation normative
+D] Évaluation intermédiaire
+E] Évaluation avant après
 
 Correction officielle - Mai 2019 Q18 = A
 
@@ -4945,7 +4945,7 @@ Correction officielle - Mai 2019 Q23 = D
 
 A] Confirmer une hypothèse
 B] Décrire un syndrome nouveau
-C] Etablir la fréquence d'une maladie
+C] Établir la fréquence d'une maladie
 D] Généraliser des résultats à la population
 E] Stimuler la recherche
 
@@ -4964,10 +4964,10 @@ Correction officielle - Mai 2019 Q25 = B
 
 26. Les études étiologiques incluent:
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Mai 2019 Q26 = A,C
@@ -5048,10 +5048,10 @@ Correction officielle - Mai 2019 Q32 = E
 
 33. Afin d'obtenir cette mesure, quelle étude doivent-ils réaliser ?
 
-A] Etude transversale
-B] Etude de cohorte
+A] Étude transversale
+B] Étude de cohorte
 C] Essai clinique randomisé
-D] Etude cas-témoins
+D] Étude cas-témoins
 E] Série de cas
 
 Correction officielle - Mai 2019 Q33 = A
@@ -5072,10 +5072,10 @@ Correction officielle - Mai 2019 Q34 = A
 
 35. Des chercheurs veulent vérifier le lien de causalité entre la consommation d'alcool et le cancer du poumon. Ils ont constitué deux groupes de 5000 sujets jeunes chacun. Le premier groupe est constitué de personnes qui consomment régulièrement l'alcool et le deuxième groupe est constitué de personnes qui n'en consomment pas. Après un suivi de 20 ans, les chercheurs ont recensé le nombre de nouveaux cas de cancers de poumon dans les deux groupes. Ils ont trouvé 9 cas dans le premier groupe et 4 cas dans le deuxième. De quel type d'étude s'agit-il ?
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Mai 2019 Q35 = A
@@ -5085,7 +5085,7 @@ Correction officielle - Mai 2019 Q35 = A
 36. Il s'agit d'une étude :
 
 A] Descriptive
-B] Etiologique
+B] Étiologique
 C] Prospective
 D] Rétrospective
 E] Transversale
@@ -5150,7 +5150,7 @@ Correction officielle - Mai 2019 Q41 = A
 42. Quels sont les 4 principaux groupes de déterminants de la santé ?
 
 A] Environnement
-B] Conditions socio-economiques
+B] Conditions socio-économiques
 C] La couverture médicale universelle
 D] La génétique/Biologie
 E] Organisation du système de soins
@@ -5185,7 +5185,7 @@ Correction officielle - Mai 2019 Q44 = A,C,D
 
 45. A part les femmes enceintes, les personnes âgées de 65 ans et plus ainsi que les enfants de 6 mois à 5 ans, quelles sont les autres cibles de la vaccination antigrippale préconisées par l'OMS?
 
-A] Les personnes souffrant d'une infection aigue
+A] Les personnes souffrant d'une infection aiguë
 B] Les agents d'autorité
 C] Les professionnels de santé
 D] Les personnes souffrant de maladie chronique
@@ -5393,11 +5393,11 @@ Correction officielle - Juin 2019 Q11 = C
 
 12. Quelle intervention (1 seule réponse) serait la plus pertinente pour gérer les conséquences de cet accident?
 
-A] Etude expérimentale chez la souri pour comprendre le mécanisme d'action
+A] Étude expérimentale chez la souri pour comprendre le mécanisme d'action
 B] Mesure de la dose d'exposition
 C] Prise en charge médicale des personnes exposées
 D] Travaux de réparation du réacteur nucléaire
-E] Evacuation de la population de la zone polluée
+E] Évacuation de la population de la zone polluée
 
 Correction officielle - Juin 2019 Q12 = E
 
@@ -5555,10 +5555,10 @@ Correction officielle - Juin 2019 Q25 = B
 
 26. Les études étiologiques incluent:
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Juin 2019 Q26 = A,C
@@ -5639,10 +5639,10 @@ Correction officielle - Juin 2019 Q32 = E
 
 33. Afin d'obtenir cette mesure, quelle étude doivent-ils réaliser ?
 
-A] Etude transversale
-B] Etude de cohorte
+A] Étude transversale
+B] Étude de cohorte
 C] Essai clinique randomisé
-D] Etude cas-témoins
+D] Étude cas-témoins
 E] Série de cas
 
 Correction officielle - Juin 2019 Q33 = A
@@ -5663,10 +5663,10 @@ Correction officielle - Juin 2019 Q34 = A
 
 35. Des chercheurs veulent vérifier le lien de causalité entre la consommation d'alcool et le cancer du poumon. Ils ont constitué deux groupes de 5000 sujets jeunes chacun. Le premier groupe est constitué de personnes qui consomment régulièrement l'alcool et le deuxième groupe est constitué de personnes qui n'en consomment pas. Après un suivi de 20 ans, les chercheurs ont recensé le nombre de nouveaux cas de cancers de poumon dans les deux groupes. Ils ont trouvé 9 cas dans le premier groupe et 4 cas dans le deuxième. De quel type d'étude s'agit-il ?
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Juin 2019 Q35 = A
@@ -5921,7 +5921,7 @@ Correction officielle - Mai 2018 Q6 = C
 
 7. Par rapport à l'évolution du diabète, l'intervention 1 intervient lors de la phase:
 
-A] Etiologique
+A] Étiologique
 B] Préclinique
 C] Clinique
 D] Post-clinique
@@ -6075,8 +6075,8 @@ Correction officielle - Mai 2018 Q19 = A
 
 20. Le modèle d'intervention en santé environnementale vise à:
 
-A] Eviter la mortalité due à la maladie
-B] Eviter la survenue de la maladie
+A] Éviter la mortalité due à la maladie
+B] Éviter la survenue de la maladie
 C] Réduire l'impact de l'environnement sur la santé de l'homme
 D] Réduire l'impact de l'homme sur l'environnement
 E] Minimiser le rôle de l'environnement dans le développement de la maladie chez l'homme
@@ -6088,8 +6088,8 @@ Correction officielle - Mai 2018 Q20 = D
 21. Identifier la situation dans laquelle le sondage aléatoire ne peut pas être réalisé :
 
 A] Taille de la population très grande
-B] Echantillon de taille faible
-C] Echantillon de grande taille
+B] Échantillon de taille faible
+C] Échantillon de grande taille
 D] Absence de listes de l'ensemble de la population
 E] Absence de listes de l'ensemble de l'échantillon
 
@@ -6135,10 +6135,10 @@ Correction officielle - Mai 2018 Q24 = A
 
 25. Les études étiologiques incluent:
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Mai 2018 Q25 = A,C
@@ -6182,7 +6182,7 @@ Correction officielle - Mai 2018 Q28 = B
 
 A] Confirmer des hypothèses
 B] Décrire des syndromes nouveaux
-C] Etablir la fréquence d'une maladie
+C] Établir la fréquence d'une maladie
 D] Généraliser des résultats à la population
 E] Stimuler la recherche
 
@@ -6247,10 +6247,10 @@ Correction officielle - Mai 2018 Q34 = C
 
 35. Afin d'obtenir cette mesure, quelle étude doivent-ils réaliser ?
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Mai 2018 Q35 = D
@@ -6259,10 +6259,10 @@ Correction officielle - Mai 2018 Q35 = D
 
 36. Un institut de recherche mène une étude pour identifier le lien entre l'instruction des femmes et leur recours à la mammographie pour le dépistage du cancer du sein. Deux groupes ont été constitués : le premier (groupe des cas) est constitué de 100 femmes ayant effectué le dépistage dans un centre de référence, le deuxième est un groupe témoin constitué également de 100 femmes n'ayant pas fait ce dépistage. Le nombre de femmes instruites était de 60 dans le groupe des cas et de 30 dans le groupe des témoins. De quel type d'étude s'agit-il ?
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Mai 2018 Q36 = C
@@ -6272,7 +6272,7 @@ Correction officielle - Mai 2018 Q36 = C
 37. Il s'agit d'une étude :
 
 A] Descriptive
-B] Etiologique
+B] Étiologique
 C] Prospective
 D] Rétrospective
 E] Transversale
@@ -6328,9 +6328,9 @@ Correction officielle - Mai 2018 Q41 = A
 
 A] Démographique
 B] Sociale
-C] Economique
+C] Économique
 D] Environnementale
-E] Epidémiologique
+E] Épidémiologique
 
 Correction officielle - Mai 2018 Q42 = A,E
 
@@ -6410,8 +6410,8 @@ Correction officielle - Mai 2018 Q48 = B,C,D
 
 49. Dans les déterminants du risque lors d'un voyage en zone tropicale, il y a l'état de santé du voyageur. Une femme enceinte à 10 semaines d'aménorrhée doit-elle
 
-A] Eviter du voyage en avion dans son état actuel
-B] Eviter tout vaccin quel que soit sa destination
+A] Éviter du voyage en avion dans son état actuel
+B] Éviter tout vaccin quel que soit sa destination
 C] Prendre une chimioprophylaxie antipaludienne si elle voyage dans un pays en zone II
 D] Prendre le vaccin contre la fièvre jaune si elle voyage en zone d'endémie
 E] Ne pas prendre de vaccin contre la méningite communautaire si elle se rend en zone d'endémie
@@ -6422,7 +6422,7 @@ Correction officielle - Mai 2018 Q49 = A
 
 50. Quelle est la ou les stratégie(s) de chimioprophylaxie antipaludienne pour un voyage d'un homme de plus de 50KG, se rendant dans un pays du groupe II selon l'OMS
 
-A] 1cp de Mefloquine/j la veille du départ, le séjour et 4 semaines après le retour
+A] 1cp de Méfloquine/j la veille du départ, le séjour et 4 semaines après le retour
 B] 2 cp de proguanil 100mg et un cp de chloroquine 100mg la veille du départ, le séjour et 4 semaines après le retour
 C] 2 cp de chloroquine 100mg la veille du départ, le séjour et 4 semaines après le retour
 D] 1 cp de chloroquine-proguanil la veille du départ, le séjour et 4 semaines après le retour
@@ -6572,7 +6572,7 @@ Correction officielle - Mai 2017 Q11 = A,D
 
 A] Dépistage chez les personnes à risque
 B] Diagnostic précoce de la maladie
-C] Elaborer des politiques publiques saines
+C] Élaborer des politiques publiques saines
 D] Renforcement de l'action communautaire
 E] Réorientation des services de soins
 
@@ -6643,9 +6643,9 @@ Correction officielle - Mai 2017 Q17 = C
 18. Quelle Intervention (1 seule réponse) serait la plus pertinente pour gérer les conséquences de cet accident?
 
 A] Mesure de la concentration de l'agent toxique dans l'environnement
-B] Etude toxicologique chez la souri pour comprendre le mécanisme d'action
+B] Étude toxicologique chez la souri pour comprendre le mécanisme d'action
 C] Prise en charge médicale des personnes affectées
-D] Evacuation de la population de la zone polluée
+D] Évacuation de la population de la zone polluée
 E] Travaux de réparation du réservoir de l'usine
 
 Correction officielle - Mai 2017 Q18 = D
@@ -6654,10 +6654,10 @@ Correction officielle - Mai 2017 Q18 = D
 
 19. Les études expérimentales incluent:
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Mai 2017 Q19 = B
@@ -6725,7 +6725,7 @@ Correction officielle - Mai 2017 Q24 = C
 
 A] Confirmer des hypothèses étiologiques
 B] Décrire des syndromes nouveaux
-C] Etablir la fréquence d'une maladie
+C] Établir la fréquence d'une maladie
 D] Généraliser des résultats à la population
 E] Stimuler la recherche
 
@@ -6758,7 +6758,7 @@ Correction officielle - Mai 2017 Q27 = C
 
 A] Descriptive
 B] Expérimentale
-C] Etiologique
+C] Étiologique
 D] Observationnelle
 E] Interventionnelle
 
@@ -6768,10 +6768,10 @@ Correction officielle - Mai 2017 Q28 = A,D
 
 29. De manière plus spécifique, quel type d'études est adapté à cet objectif?
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Mai 2017 Q29 = D
@@ -6816,10 +6816,10 @@ Correction officielle - Mai 2017 Q32 = B
 
 33. Un chercheur souhaite explorer la relation entre la consommation de fast-food et la surcharge pondérale. Il recrute un groupe de 50 personnes ayant une surcharge pondérale et un groupe de 100 personnes ayant un poids normal. Il réalise une enquête alimentaire concernant la fréquence de consommation de fast-food au cours des deux dernières années. Il considère que la consommation de fast-food était importante lorsqu'elle dépasse 3 fois par semaine. Dans chacun des 2 groupes, 20 personnes ont rapporté une consommation importante de fast-food (>3 fois par semaine). De quel type d'étude s'agit-il ?
 
-A] Etude de cohorte
+A] Étude de cohorte
 B] Essai clinique randomisé
-C] Etude cas-témoins
-D] Etude transversale
+C] Étude cas-témoins
+D] Étude transversale
 E] Série de cas
 
 Correction officielle - Mai 2017 Q33 = C
@@ -6829,7 +6829,7 @@ Correction officielle - Mai 2017 Q33 = C
 34. Il s'agit d'une étude :
 
 A] Descriptive
-B] Etiologique
+B] Étiologique
 C] Prospective
 D] Rétrospective
 E] Transversale

@@ -505,7 +505,7 @@ Correction officielle - Normal 2026 Q40 = A,B,E
 
 41. Parmi les propositions suivantes, lesquelles font partie des principes généraux de la prévention ?
 
-A] Eviter les risques lorsque cela est possible
+A] Éviter les risques lorsque cela est possible
 B] Évaluer les risques qui ne peuvent pas être évités
 C] Adapter l’homme au travail
 D] Donner la priorité aux mesures de protection individuelles
@@ -678,7 +678,7 @@ Correction officielle - Rattrapage 2025 Q4 = A,B,C
 5. Est contraire à la déontologie médicale :
 
 A] Indiquer les formations faites sur la plaque du cabinet
-B] Participer à des compagnes d'information sanitaire
+B] Participer à des campagnes d'information sanitaire
 C] Certifier ce qu'il n'a pas personnellement vérifié
 D] Utiliser les réseaux sociaux pour la publicité
 E] Utiliser des titres autres que le nom du médecin
@@ -975,7 +975,7 @@ Correction officielle - Rattrapage 2025 Q29 = C
 
 # Rattrapage 2025 Q30 - Surdité professionnelle
 
-30. La surdité professionnelle lie au bruit est une :
+30. La surdité professionnelle liée au bruit est une :
 
 A] Surdité de perception
 B] Surdité de transmission
@@ -1206,7 +1206,7 @@ Correction officielle - Rattrapage 2025 Q48 = A,D,E
 49. Les contusions :
 
 A] Peuvent être occasionnées par des armes blanches
-B] Peuvent être occasionnées par des objets contendants
+B] Peuvent être occasionnées par des objets contondants
 C] Les ecchymoses sont les contusions du premier degré
 D] Les ecchymoses sont des lésions vitales
 E] Peuvent intéresser les organes internes
@@ -1440,7 +1440,7 @@ Correction officielle - Normal 2025 Q17 = B
 A] Cherche à obtenir une égalité effective
 B] Nécessite l'égalité de traitement
 C] Prend en considération les différences entre les personnes
-D] Peut impliquer une difference de traitement des individus
+D] Peut impliquer une différence de traitement des individus
 E] Toutes les réponses sont fausses
 
 Correction officielle - Normal 2025 Q18 = A,C,D
@@ -1593,10 +1593,10 @@ Correction officielle - Normal 2025 Q30 = A,B,C,D
 
 31. Le rôle du médecin réfèrent en cas d'accident d'exposition du sang est :
 
-A] Evaluer le risque de contamination de la victime
+A] Évaluer le risque de contamination de la victime
 B] Déclarer l'AES comme accident du travail
 C] Mettre en place des actions de prévention
-D] Evaluer l'incapacité physique permanente
+D] Évaluer l'incapacité physique permanente
 E] Ne rien faire
 
 Correction officielle - Normal 2025 Q31 = A
@@ -4543,7 +4543,7 @@ Correction officielle - Mai 2022 Q24 = D
 
 A] Demander des examens complémentaires si nécessaire
 B] Émettre un avis d'aptitude au poste
-C] Emettre un avis d'inaptitude au poste
+C] Émettre un avis d'inaptitude au poste
 D] Adapter le salarie au poste du travail en général
 E] Adapter le poste du travail au salarie
 
@@ -4872,7 +4872,7 @@ Correction officielle - Mai 2021 Q1 = A,B,D
 A] Thérapeutique
 B] Humaine
 C] Socio-épidémiologique
-D] Economique
+D] Économique
 E] Judiciaire
 
 Correction officielle - Mai 2021 Q2 = A,B,C,E

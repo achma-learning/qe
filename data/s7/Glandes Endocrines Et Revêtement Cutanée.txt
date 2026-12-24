@@ -106,7 +106,7 @@ Correction officielle - normal 2026 Q7 = B,C,D
 
 8. Une femme de 78 ans présente un prurit intense évoluant depuis plusieurs mois, avec apparition secondaire de bulles tendues sur peau érythémateuse depuis deux mois. Le signe de Nikolsky est négatif. Quel diagnostic évoquez-vous en premier ?
 
-A] Erythème pigmenté fixe bulleux
+A] Érythème pigmenté fixe bulleux
 B] Lupus cutané bulleux
 C] Pemphigoïde bulleuse
 D] Pemphigus vulgaire
@@ -216,7 +216,7 @@ Correction officielle - normal 2026 Q16 = A,C,E
 
 A] Nécrolyse épidermique toxique
 B] Syndrome d'hypersensibilité médicamenteuse (DRESS)
-C] Pustulose exanthématique aigue généralisée
+C] Pustulose exanthématique aiguë généralisée
 D] Érythème polymorphe mineur
 E] Photosensibilité
 
@@ -314,7 +314,7 @@ A] Contagieuse
 B] Due au HPV
 C] Bénigne chez l'enfant
 D] Sévère chez l'adulte
-E] Qui se complique de syndrome de Rye
+E] Qui se complique de syndrome de Reye
 
 Correction officielle - normal 2026 Q25 = A,C,D,E
 
@@ -372,7 +372,7 @@ Correction officielle - normal 2026 Q29 = B,C,E
 
 A] Est liée à un adénome corticotrope
 B] Relève d'une chirurgie transsphénoïdale
-C] Relève d'une chirurgie par voie transcranienne
+C] Relève d'une chirurgie par voie transcrânienne
 D] Est en rapport avec un adénome cortisolique
 E] L'ACTH dans ce cas est normal à élevé
 
@@ -587,7 +587,7 @@ Correction officielle - normal 2026 Q47 = D,E
 48. Cochez les étiologies de diabètes secondaires :
 
 A] Les pancréatites
-B] Une maladie d'Adisson
+B] Une maladie d'Addison
 C] Le phéochromocytome
 D] Un adénome corticotrope
 E] La maladie de cushing
@@ -626,11 +626,11 @@ Correction officielle - normal 2026 Q50 = B
 
 1. Le signe de Nikolsky est positif dans :
 
-A] La pemphigoide bulleuse
+A] La pemphigoïde bulleuse
 B] Le pemphigus
 C] La dermatite herpétiforme
 D] La dermatose bulleuse à Ig A linéaire
-E] La pemphigoide gravidique
+E] La pemphigoïde gravidique
 
 Correction officielle - normal 2025 Q1 = B
 
@@ -639,7 +639,7 @@ Correction officielle - normal 2025 Q1 = B
 2. Mme K âgée de 75 ans présente des bulles tendues prurigineuses siégeant sur une peau érythémateuse évoluant depuis 6 mois sans atteinte de la muqueuse génitale ni buccale. Le diagnostic le plus probable est :
 
 A] Pemphigus
-B] Psoriasis éryhrodermique
+B] Psoriasis érythrodermique
 C] Dermatite herpétiforme
 D] Pemphigoïde bulleuse
 E] Syndrome de Lyell
@@ -699,9 +699,9 @@ Correction officielle - normal 2025 Q6 = C
 7. Un patient de 50 ans au stade SIDA maladie, présente une ulcération périanale évoluant depuis plusieurs semaines. Les diagnostics possibles sont:
 
 A] Herpès
-B] Carcinome épidermoide
+B] Carcinome épidermoïde
 C] Zona
-D] Ulceration Cytomegalovirus
+D] Ulcération Cytomégalovirus
 E] Molluscum contagiosum
 
 Correction officielle - normal 2025 Q7 = A,B,D
@@ -725,7 +725,7 @@ Correction officielle - normal 2025 Q8 = A
 A] Ciprofloxacine 500mg en une seule prise
 B] Azithromycine 1 g Per os
 C] Ceftriaxone 250 mg IM dose unique
-D] Tetracycline 2g par jour pendant 1 mois
+D] Tétracycline 2g par jour pendant 1 mois
 E] Amoxicilline 3 g/j pendant 10 j
 
 Correction officielle - normal 2025 Q9 = A,B,C
@@ -734,11 +734,11 @@ Correction officielle - normal 2025 Q9 = A,B,C
 
 10. Un patient de 25 ans, célibataire consulte pour un écoulement urétral minime clair. L'interrogatoire notait la notion d'un rapport sexuel non protégé 15 jours avant l'apparition de l'écoulement. Le diagnostic le plus probable est :
 
-A] L'uretrite gonococcique
+A] L'urétrite gonococcique
 B] L'urétrite à mycoplasme
-C] L'infection urinaire à germes pyogenes
-D] L'uretrite à trichomonas
-E] L'uretrite candidosique
+C] L'infection urinaire à germes pyogènes
+D] L'urétrite à trichomonas
+E] L'urétrite candidosique
 
 Correction officielle - normal 2025 Q10 = B
 
@@ -818,7 +818,7 @@ Correction officielle - normal 2025 Q16 = C
 
 17. Le traitement symptomatique du prurit chronique se base sur
 
-A] Les antihistaminque per os
+A] Les antihistaminiques per os
 B] Hydrocortisone injectable
 C] Adrénaline en sous cutanée
 D] Photothérapie
@@ -900,7 +900,7 @@ Correction officielle - normal 2025 Q23 = B
 
 # normal 2025 Q24 - Mycoses
 
-24. Mme Laila, âgée de 60 ans, diabétique sous métformine, consulte pour une éruption prurigineuse du dos du pied droit (Figure 4). Quel est votre diagnostic
+24. Mme Laila, âgée de 60 ans, diabétique sous metformine, consulte pour une éruption prurigineuse du dos du pied droit (Figure 4). Quel est votre diagnostic
 
 A] Pemphigus
 B] Gale
@@ -917,7 +917,7 @@ Correction officielle - normal 2025 Q24 = E
 A] Est due à un dermatophyte zoophile
 B] Peut se localiser en dehors du cuir chevelu
 C] Peut s'accompagner de fièvre
-D] Est traitée par griseofulvine 20 mg/kg/j pendant 8 semaines
+D] Est traitée par griséofulvine 20 mg/kg/j pendant 8 semaines
 E] Ne guérit pas à la puberté
 
 Correction officielle - normal 2025 Q25 = A,B,C,D
@@ -951,8 +951,8 @@ Correction officielle - normal 2025 Q27 = E
 28. Dans le cadre des hyperthyroïdies périphériques :
 
 A] La maladie de Basedow est plus fréquente chez les enfants
-B] Le diagnostic positif de la maladie de Basedow repose sur le dosage des anticorps anti-TPO et les antocorps anti-thyroglobuline
-C] Un aspect d'une « Thyroïd Inferno » à l'échographie est en faveur d'un nodule chaud toxique
+B] Le diagnostic positif de la maladie de Basedow repose sur le dosage des anticorps anti-TPO et les anticorps anti-thyroglobuline
+C] Un aspect d'une « Thyroid Inferno » à l'échographie est en faveur d'un nodule chaud toxique
 D] La présence d'un nodule à l'échographie nécessite la réalisation systématique d'une scintigraphie thyroïdienne
 E] Un nodule chaud toxique se manifeste à la scintigraphie à l'iode 123 par une fixation hétérogène et diffuse sans extinction du reste du parenchyme
 
@@ -996,13 +996,13 @@ Correction officielle - normal 2025 Q31 = B
 
 # normal 2025 Q32 - Adénome hypophysaire
 
-32. Un patient de 33 ans consulte pour gynécomastie unilatérale associée à une hyperprolactinémie à 500ng/ml, I'IRM met en évidence un adénome de 22x 20 mm, le diagnostic le plus probable est :
+32. Un patient de 33 ans consulte pour gynécomastie unilatérale associée à une hyperprolactinémie à 500ng/ml, l'IRM met en évidence un adénome de 22x 20 mm, le diagnostic le plus probable est :
 
-A] Un macroadenome somatotrope
+A] Un macroadénome somatotrope
 B] Un macroprolactinome
 C] Un macroadénome non fonctionnel
-D] Un macroadenome corticotrope
-E] Un macroadenome somatoprolactinique
+D] Un macroadénome corticotrope
+E] Un macroadénome somatoprolactinique
 
 Correction officielle - normal 2025 Q32 = B
 
@@ -1014,7 +1014,7 @@ A] D'un effondrement de la selle turcique
 B] D'un développement postérieur de l'adénome
 C] D'un envahissement du sinus caverneux
 D] D'une atteinte des sinus pétreux
-E] D'une atteinte du sinus sphenoidal
+E] D'une atteinte du sinus sphénoïdal
 
 Correction officielle - normal 2025 Q33 = C
 
@@ -1022,7 +1022,7 @@ Correction officielle - normal 2025 Q33 = C
 
 34. Le patient se plaint également de céphalées rétro-orbitaires intenses, ceci témoigne :
 
-A] D'un syndrome d'hypertension intra-cranienne
+A] D'un syndrome d'hypertension intra-crânienne
 B] D'une compression haute vers le diaphragme sellaire
 C] De la malignité de la tumeur
 D] D'une extension vers la fosse cérébrale postérieure
@@ -1278,11 +1278,11 @@ Correction officielle - Normal 2024 Q4 = A,E
 
 5. Quel traitement prescrire chez un enfant de 9 ans qui a une teigne inflammatoire (Poids : 25 Kg)?
 
-A] Griseofulvine 250 mg x 2 /jour pendant 6 semaines
+A] Griséofulvine 250 mg x 2 /jour pendant 6 semaines
 B] Antimycosique local pendant 6 semaines et Pénicilline M pendant 7 jours
-C] Griseofulvine 250 mg x 2 /jour pendant 6 semaines et la Pénicilline M pendant 7 jours
+C] Griséofulvine 250 mg x 2 /jour pendant 6 semaines et la Pénicilline M pendant 7 jours
 D] Griséofulvine 5000 mg x 2 /jour pendant 6 semaines
-E] Griseofulvine 500 mg x 3 /jour pendant 6 semaines
+E] Griséofulvine 500 mg x 3 /jour pendant 6 semaines
 
 Correction officielle - Normal 2024 Q5 = A
 
@@ -1348,7 +1348,7 @@ Correction officielle - Normal 2024 Q10 = B
 
 # Normal 2024 Q11 - Dermatose bacteriénne
 
-11. Lina est une fillette de de 10 ans qui se plaint depuis quelques jours de douleurs au moment de la selle, l'examen clinique trouve un aspect d'une anite érosive avec un érythème péri anal bien limité. Vous expliquez aux parents que :
+11. Lina est une fillette de 10 ans qui se plaint depuis quelques jours de douleurs au moment de la selle, l'examen clinique trouve un aspect d'une anite érosive avec un érythème péri anal bien limité. Vous expliquez aux parents que :
 
 A] L'agent le plus fréquemment en cause est le Streptocoque B hémolytique.
 B] C'est une infection sexuellement transmissible
@@ -1390,7 +1390,7 @@ A] Pemphigus profond
 B] Pemphigus superficiel
 C] Dermatite herpétiforme
 D] Pemphigoïde bulleuse
-E] Epidermolyse bulleuse acquise
+E] Épidermolyse bulleuse acquise
 
 Correction officielle - Normal 2024 Q14 = B
 
@@ -1422,7 +1422,7 @@ Correction officielle - Normal 2024 Q16 = D
 
 17. Le bilan d 'extension à réaliser chez ce patient :
 
-A] Echographie abdominal
+A] Échographie abdominal
 B] Radio du thorax
 C] IRM cérébrale
 D] Scintigraphie osseuse
@@ -1556,7 +1556,7 @@ Correction officielle - Normal 2024 Q27 = D,E
 
 A] La maladie de Basedow est plus fréquente chez les sujets âgés
 B] Le diagnostic positif de la maladie de Basedow repose sur le dosage des anticorps anti-TPO et les anticorps anti-thyroglobuline
-C] Un aspect d'une << Thyroïd Inferno >> à l'échographie est en faveur d'une maladie de Basedow
+C] Un aspect d'une << Thyroid Inferno >> à l'échographie est en faveur d'une maladie de Basedow
 D] La présence d'un nodule à l'échographie nécessite la réalisation systématique d'une scintigraphie thyroïdienne
 E] Un nodule chaud toxique se manifeste à la scintigraphie à l'iode 123 par une fixation hétérogène et diffuse sans extinction du reste du parenchyme
 
@@ -1602,10 +1602,10 @@ Correction officielle - Normal 2024 Q31 = B,D,E
 
 32. Parmi les critères du diagnostic des états prédiabétiques on retrouve:
 
-A] Une glycémie à jeun veineuse entre 0,70 et 1,10 g/1
+A] Une glycémie à jeun veineuse entre 0,70 et 1,10 g/l
 B] HbA1C à partir de 6,5%
 C] Une glycémie postprandiale comprise entre 1,40 g/l et 1,99 g/l après 75g de glucose.
-D] Une glycémie post prandiale supérieure ou égale à 2g/1.
+D] Une glycémie post prandiale supérieure ou égale à 2g/l.
 E] Une cétonurie isolée aux bandelettes urinaires
 
 Correction officielle - Normal 2024 Q32 = B,D
@@ -1810,7 +1810,7 @@ A] Maladie de Cushing
 B] Macroprolactinome
 C] Microprolactinome
 D] Acromégalie
-E] Microadenome non sécrétant ni compressif
+E] Microadénome non sécrétant ni compressif
 
 Correction officielle - Normal 2024 Q49 = A,D
 
@@ -1838,7 +1838,7 @@ A] Pemphigus profond
 B] Pemphigus superficiel
 C] Dermatite herpétiforme
 D] Pemphigoïde bulleuse
-E] Epidermolyse bulleuse acquise
+E] Épidermolyse bulleuse acquise
 
 Correction officielle - Ratt 2024 Q1 = D
 
@@ -1970,7 +1970,7 @@ A] Chancre syphilitique
 B] Chancre mou
 C] Herpès génital
 D] Chancre scabieux
-E] Aphte génitale
+E] Aphte génital
 
 Correction officielle - Ratt 2024 Q12 = A
 
@@ -2137,7 +2137,7 @@ Correction officielle - Ratt 2024 Q25 = A,B,C
 A] L'utilisation du score EU-TIRADS est obligatoire
 B] Les nodules classés EU-TIRADS 2 ont un risque très élevé de malignité
 C] La cytoponction échoguidée à l'aiguille fine est recommandée pour tout nodule classé EU-TIRADS 4 de plus de 15 mm de grand axe
-D] La chirurgie est indiquée systématiquement devant tout nodule mesurant plus de 5 cm de grand axe, que que soit le score EU-TIRADS et quel que soit le bilan thyroïdien
+D] La chirurgie est indiquée systématiquement devant tout nodule mesurant plus de 5 cm de grand axe, quel que soit le score EU-TIRADS et quel que soit le bilan thyroïdien
 E] Le dosage des Ac anti peroxydase (Ac anti TPO) est systématique avant toute chirurgie
 
 Correction officielle - Ratt 2024 Q26 = A,B,C
@@ -2442,7 +2442,7 @@ A] Pemphigus profond
 B] Pemphigus superficiel
 C] Dermatite herpétiforme
 D] Pemphigoïde bulleuse
-E] Epidermolyse bulleuse acquise
+E] Épidermolyse bulleuse acquise
 
 Correction officielle - Novembre 2024 Q1 = D
 
@@ -2573,7 +2573,7 @@ Correction officielle - Novembre 2024 Q11 = A,B
 A] Chancre syphilitique
 B] Chancre mou
 C] herpès génital
-D] Erythème pigmenté fixe bulleux
+D] Érythème pigmenté fixe bulleux
 E] Aphtose génitale
 
 Correction officielle - Novembre 2024 Q12 = E
@@ -2772,7 +2772,7 @@ Correction officielle - Novembre 2024 Q28 = A,B,E
 
 # Novembre 2024 Q29 - Diabète
 
-29. Dans Le diabète de type1, les anticorps responsables du processus auto immun sont :
+29. Dans Le diabète de type 1, les anticorps responsables du processus auto immun sont :
 
 A] Les AC anti-insuline
 B] Les AC muscles lisses
@@ -3246,11 +3246,11 @@ Correction officielle - normal 2022 Q17 = A,B,C
 
 18. Parmi les critères du diagnostic positif du diabète on retrouve :
 
-A] Une HbAlC supérieure ou égale à 6,5 %
+A] Une HbA1c supérieure ou égale à 6,5 %
 B] Une cétonurie isolée aux bandelettes urinaire
 C] Une_ glycémie- à jeun veineuse supérieure ou égale à 0,92 g/l
 D] Une glycémie à jeun veineuse entre 1 et 1,26 g/l
-E] Une glycémie post prandiale supérieure ou égale à 2g/I.
+E] Une glycémie post prandiale supérieure ou égale à 2g/l.
 
 Correction officielle - normal 2022 Q18 = A,E
 
@@ -3280,7 +3280,7 @@ Correction officielle - normal 2022 Q20 = A,E
 
 # normal 2022 Q21 - Diabète
 
-21. Le bilan réalisé 36 heures après chez ce patient a montré une glycémie à jeun à 1,05 g/1, uneglycémie post-prandiale à 1,69 g/l et une HbAlC à 6,2% sans aucun traitement antidiabétique. De quel type de dysglycémie s'agit-il ?
+21. Le bilan réalisé 36 heures après chez ce patient a montré une glycémie à jeun à 1,05 g/l, une glycémie post-prandiale à 1,69 g/l et une HbA1c à 6,2% sans aucun traitement antidiabétique. De quel type de dysglycémie s'agit-il ?
 
 A] Une hyperglycémie modérée à jeun
 B] Un diabète de type 2
@@ -3295,7 +3295,7 @@ Correction officielle - normal 2022 Q21 = C,E
 22. Dans l'hypoglycémie organique, la triade de Whipple regroupe :
 
 A] Une cétose de jeûne aux bandelettes urinaire
-B] Une hypoglycémie inférieure à 0,45 g/1
+B] Une hypoglycémie inférieure à 0,45 g/l
 C] Une hypoglycémie inférieure à 0,60 g/l
 D] La présence de manifestations neuroglycopéniques
 E] La sédation des manifestations cliniques après la prise de sucre
@@ -3424,7 +3424,7 @@ Correction officielle - normal 2022 Q32 = A,C,E
 
 # normal 2022 Q33 - Eczéma
 
-33. Mme Sarnia, 33 ans, se plaint de lésions cutanées des mains avec une pulpite sèche des doigts, compatible avec un eczéma de contact. Quel métal est le plus souvent responsable de cette maladie ?
+33. Mme Samia, 33 ans, se plaint de lésions cutanées des mains avec une pulpite sèche des doigts, compatible avec un eczéma de contact. Quel métal est le plus souvent responsable de cette maladie ?
 
 A] Le fer
 B] L'or
@@ -3436,9 +3436,9 @@ Correction officielle - normal 2022 Q33 = E
 
 # normal 2022 Q34 - Eczéma
 
-34. Vous expliquez à Mme Sarnia que l'eczéma de contact est lié à un mécanisme mettant en cause :
+34. Vous expliquez à Mme Samia que l'eczéma de contact est lié à un mécanisme mettant en cause :
 
-A] Une allergie réaginique lgE de type 1
+A] Une allergie réaginique IgE de type 1
 B] Une maladie par dépôts d’immuns complexes circulants
 C] Une action toxique directe
 D] Un phénomène d'hypersensibilité de type IV
@@ -3502,7 +3502,7 @@ A] Pemphigus profond
 B] Pemphigus superficiel
 C] Dermatite herpétiforme
 D] Pemphigoïde bulleuse
-E] Epidermolyse bulleuse acquise
+E] Épidermolyse bulleuse acquise
 
 Correction officielle - normal 2022 Q39 = E
 
@@ -3514,7 +3514,7 @@ A] Pemphigoïde bulleuse
 B] Pemphigus
 C] Dermatite herpétiforme
 D] Impétigo staphylococcique
-E] Epidermolyse bulleuse acquise
+E] Épidermolyse bulleuse acquise
 
 Correction officielle - normal 2022 Q40 = C
 
@@ -3616,7 +3616,7 @@ Correction officielle - normal 2022 Q48 = E
 
 # normal 2022 Q49 - Érythème noueux
 
-49. Un jeune patient se présente aux urgences avec des noures inflammatoires douloureuses apparues depuis 10 jours et des arthralgies. La radio pulmonaire a montré un aspect évocateur d'adénopathies médiastinales. Le diagnostic le plus probable est :
+49. Un jeune patient se présente aux urgences avec des nouures inflammatoires douloureuses apparues depuis 10 jours et des arthralgies. La radio pulmonaire a montré un aspect évocateur d'adénopathies médiastinales. Le diagnostic le plus probable est :
 
 A] Le syndrome de Löfgren
 B] L'érythème noueux post streptococcique
@@ -3634,7 +3634,7 @@ A] Chancre syphilitique
 B] Chancre mou
 C] herpès génital
 D] Chancre scabieux
-E] Aphte génitale
+E] Aphte génital
 
 Correction officielle - normal 2022 Q50 = B
 
@@ -3668,7 +3668,7 @@ Correction officielle - normal 2021 Q2 = A,B,C
 
 # normal 2021 Q3 - Dermatose bacteriénne
 
-3. Malika; âgée de 26 ans, connue allergique aux bétalactamines , se présente aux urgences pour une plaie post traumatique (vélo) de la cheville droite. Quelques jours après, un placard érythémateux du 1/3 inférieur de la jambe droite est apparu, vous pensez à un érysipèle de la jambe droite, que cherchez-vous à l'examen clinique en faveur de ce diagnostic ?
+3. Malika; âgée de 26 ans, connue allergique aux bêtalactamines , se présente aux urgences pour une plaie post traumatique (vélo) de la cheville droite. Quelques jours après, un placard érythémateux du 1/3 inférieur de la jambe droite est apparu, vous pensez à un érysipèle de la jambe droite, que cherchez-vous à l'examen clinique en faveur de ce diagnostic ?
 
 A] La fièvre entre 38° - 40°C
 B] Les bulles à contenu hémorragique
@@ -3684,7 +3684,7 @@ Correction officielle - normal 2021 Q3 = A,B,E
 
 A] Pénicilline G : 12- 20 millions en perfusion intraveineuse jusqu'à l'apyrexie.
 B] Amoxicilline : 3 - 4,5 g/j en per os pendant 15 jours.
-C] Erythromycine : 1 - 3 g/j pendant 10 à 15 jours
+C] Érythromycine : 1 - 3 g/j pendant 10 à 15 jours
 D] Les Anti-inflammatoires non stéroïdiens pendant 15 jours
 E] Un aminoside associé au métronidazole pendant 10 jours
 
@@ -3742,7 +3742,7 @@ Correction officielle - normal 2021 Q8 = A,C,D
 
 9. Brahim, 36 ans, tabagique à 8 paquet année , consulte pour des lésions charnues, rouge vif, à surface hérissée de petites verrucosités siégeant sur le sillon balano préputial. Qu'évoquez-vous en premier ?
 
-A] Condylome accuminé
+A] Condylome acuminé
 B] Chancre syphilitique
 C] Carcinome épidermoïde verruqueux
 D] Tuberculose verruqueuse génitale
@@ -3776,7 +3776,7 @@ Correction officielle - normal 2021 Q11 = B,D
 
 # normal 2021 Q12 - les IST
 
-12. Patiente agée de 32ans qui se présente pour douleurs importantes périnéales, dysurie, une fièvre à 39°C, une altération de l'état général et des leucorrhées. L'examen retrouve une muqueuse vulvaire érythémateuse, des vésicules étendues, confluentes en bouquet, les lésions siègent également sur le vagin, le col utérin, le périnée, et la racine des cuisses. Le diagnostic que vous retenez est une primo-infection herpétique, vous préconisez chez cette patiente :
+12. Patiente âgée de 32ans qui se présente pour douleurs importantes périnéales, dysurie, une fièvre à 39°C, une altération de l'état général et des leucorrhées. L'examen retrouve une muqueuse vulvaire érythémateuse, des vésicules étendues, confluentes en bouquet, les lésions siègent également sur le vagin, le col utérin, le périnée, et la racine des cuisses. Le diagnostic que vous retenez est une primo-infection herpétique, vous préconisez chez cette patiente :
 
 A] L'Aciclovir 1 g/j jusqu'à l'accouchement
 B] Un lavage du linge et des draps à 60°c
@@ -3806,7 +3806,7 @@ A] Pemphigus profond
 B] Pemphigus superficiel
 C] Dermatite herpétiforme
 D] Pemphigoïde bulleuse
-E] Epidermolyse bulleuse acquise
+E] Épidermolyse bulleuse acquise
 
 Correction officielle - normal 2021 Q14 = A
 
@@ -3838,7 +3838,7 @@ Correction officielle - normal 2021 Q16 = A
 
 17. Le bilan d 'extension à réaliser chez ce patient :
 
-A] Echographie abdominal
+A] Échographie abdominal
 B] Radio du thorax
 C] IRM cérébrale
 D] Scintigraphie osseuse
@@ -3973,7 +3973,7 @@ Correction officielle - normal 2021 Q27 = B,E
 A] Une intolérance au glucose
 B] Un diabète de type 2
 C] Un diabète de type 1
-D] Un état prêdiabétique
+D] Un état prédiabétique
 E] Une hyperglycémie de stress
 
 Correction officielle - normal 2021 Q28 = B
@@ -4028,11 +4028,11 @@ Correction officielle - normal 2021 Q32 = B,C,D
 
 # normal 2021 Q33 - Diabète
 
-33. Le suivi d'un diabéte :
+33. Le suivi d'un diabète :
 
 A] Consiste en la réalisation d'une microalbuminurie de 24h a la découverte du diabète puis annuellement
 B] Consiste en la réalisation d'un fond de l'œil annuellement après la 5ème année d'évolution de la maladie
-C] Doit inclure un Echo-doppler artériel des troncs supra-aortiques
+C] Doit inclure un Écho-doppler artériel des troncs supra-aortiques
 D] Consiste en la réalisation d' une HbA1C tous les trois ans
 E] Consiste en la réalisation d'une HbA1C trimestriellement
 
@@ -4311,7 +4311,7 @@ Correction officielle - ratt 2021 Q5 = B,C,D,E
 6. Les autres manifestations cliniques possibles dans le cadre de cette acromégalie sont :
 
 A] Un diabète
-B] Un goître
+B] Un goitre
 C] Une HTA
 D] Un myxœdème
 E] Une hypoglycémie
@@ -4548,7 +4548,7 @@ Correction officielle - ratt 2021 Q25 = C
 
 # ratt 2021 Q26 - Dermatose bacteriénne
 
-26. Brahim est un patient âgé de 34 ans, dabétique sous insuline depuis l' âge de 15 ans, mal suivi, il présentait depuis une semaine un agglomérat de furoncles sur la nuque associé à une température chiffrée à 40°C, frissons, anorexie. L'examen clinique trouvait une plaque inflammatoire recouverte de plusieurs pustules certaines rompues, laissaient sourdre du pus. Le diagnostic que vous évoquez en premier est :
+26. Brahim est un patient âgé de 34 ans, diabétique sous insuline depuis l' âge de 15 ans, mal suivi, il présentait depuis une semaine un agglomérat de furoncles sur la nuque associé à une température chiffrée à 40°C, frissons, anorexie. L'examen clinique trouvait une plaque inflammatoire recouverte de plusieurs pustules certaines rompues, laissaient sourdre du pus. Le diagnostic que vous évoquez en premier est :
 
 A] Une furonculose
 B] Une staphylococcie maligne de la nuque
@@ -4650,7 +4650,7 @@ A] Est localisée au dos et aux épaules chez l'adulte d'âge moyen.
 B] Se manifeste par des papules et pustules folliculaires
 C] Est située sur la région céphalique chez le nouveau né
 D] Est traitée par des antibiotiques locaux
-E] Est localisée aux jambes chez la femme j eune
+E] Est localisée aux jambes chez la femme jeune
 
 Correction officielle - ratt 2021 Q34 = B,C
 
@@ -4697,7 +4697,7 @@ Correction officielle - ratt 2021 Q37 = A,B,D,E
 A] Il est indispensable pour confirmer le diagnostic d'une dermatophytie cutanée.
 B] Il doit être fait avant toute prescription d' antifongiques.
 C] Il doit être fait après fenêtre thérapeutique de quatre semaines en cas d' application d'antifongiques locaux
-D] Il doit être fait après une fenêtre thérapeùtique de 3 mois pour la terbinafine
+D] Il doit être fait après une fenêtre thérapeutique de 3 mois pour la terbinafine
 E] Pour l'atteinte de la peau glabre, il faut prélever les squames du centre de la lésion.
 
 Correction officielle - ratt 2021 Q38 = A,B,C,D
@@ -4710,7 +4710,7 @@ A] Pemphigus profond
 B] Pemphigus superficiel
 C] Dermatite herpétiforme
 D] Pemphigoïde bulleuse
-E] Epidermolyse bulleuse acquise
+E] Épidermolyse bulleuse acquise
 
 Correction officielle - ratt 2021 Q39 = D
 
@@ -4757,7 +4757,7 @@ Correction officielle - ratt 2021 Q42 = B,C,E
 A] Chancre syphilitique
 B] Chancre mou
 C] Herpès génital
-D] Taxidermie médicamenteuse
+D] Toxidermie médicamenteuse
 E] Aphtes génitales
 
 Correction officielle - ratt 2021 Q43 = C,D,E
@@ -4769,7 +4769,7 @@ Correction officielle - ratt 2021 Q43 = C,D,E
 A] Carcinome épidermoïde
 B] Mélanome achromique
 C] Maladie de Kaposi
-D] Carcinome basa-cellulaire
+D] Carcinome baso-cellulaire
 E] Mélanose de Dubreuil
 
 Correction officielle - ratt 2021 Q44 = A
@@ -4818,7 +4818,7 @@ A] Primo infection herpétique
 B] Pemphigoïde
 C] Dermatite atopique
 D] Dermatite herpétiforme
-E] Epidermolyse bulleuse acquise
+E] Épidermolyse bulleuse acquise
 
 Correction officielle - ratt 2021 Q48 = D
 
@@ -4854,9 +4854,9 @@ Correction officielle - ratt 2021 Q50 = A,B,C
 
 1. Parmi les critères du diagnostic des états prédiabétiques on retrouve :
 
-A] Une glycémie postprandiale comprise entre 1,40 g/l et 1,99 g/l après 75g de  glucose
-B] Une glycémie à jeun veineuse entre 1 et 1,25 g/1
-C] Une glycémie à jeun veineuse supérieure ou égale à 1,26 g/1
+A] Une glycémie postprandiale comprise entre 1,40 g/l et 1,99 g/l après 75g de glucose
+B] Une glycémie à jeun veineuse entre 1 et 1,25 g/l
+C] Une glycémie à jeun veineuse supérieure ou égale à 1,26 g/l
 D] HbA1C entre· 5,7 et 6,4%
 E] Une glycémie postprandiale supérieure ou égale à 2 g/l
 
@@ -4866,7 +4866,7 @@ Correction officielle - normal 2020 Q1 = B,D
 
 2. Parmi les critères du diagnostic positif du diabète on retrouve :
 
-A] Une glycémie à jeûn veineuse entre 1 et 1 ,25 g/l
+A] Une glycémie à jeun veineuse entre 1 et 1 ,25 g/l
 B] Une HbA1C supérieure ou égale à 5,7 %
 C] Une HbA1C supérieure ou égale à 6,5 %
 D] Une glycémie à jeun veineuse supérieure ou égale à 1,26 g/l
@@ -4880,7 +4880,7 @@ Correction officielle - normal 2020 Q2 = C,D,E
 
 A] Atteint 0,6% de la population marocaine
 B] Est secondaire à une hypersécrétion des hormones de la corticosurrénale
-C] Est secondaire à une atteinte autoinmune du pancréas endocrine
+C] Est secondaire à une atteinte autoimmune du pancréas endocrine
 D] Est associé à une insulinorésistance et une diminution de l'effet incrétine
 E] Est souvent déclaré sur un mode aigu
 
@@ -4892,9 +4892,9 @@ Correction officielle - normal 2020 Q3 = A,D
 
 A] La perte de sensibilité se caractérise par une anesthésie thermo-algique
 B] L' atteinte motrice est responsable de troubles de la statique et déformations du pied
-C] L'electromylégrogramme est son principal outil de dépistage
+C] L'électromyogramme est son principal outil de dépistage
 D] L'écho doppler de poche des membres inférieurs est son principal outil de dépistage
-E] Le test au monofilament est sonprincipal outil de dépistage
+E] Le test au monofilament est son principal outil de dépistage
 
 Correction officielle - normal 2020 Q4 = A,B,E
 
@@ -4942,7 +4942,7 @@ A] la thyroïdite de Hashimoto
 B] la thyroïdite du post-partum
 C] la maladie de Basedow
 D] la thyroïdite de Riedel
-E] la thyroïdite de De Quervain
+E] la thyroïdite de Quervain
 
 Correction officielle - normal 2020 Q8 = A
 
@@ -4954,7 +4954,7 @@ A] la TSH est élevée et la LT4 est élevée
 B] la TSH est normale et la LT3 est élevée
 C] la TSH est élevée
 D] la TSH est basse et la LT3 est élevée
-E] la TSH est basse, la LT4 et la TL3 sont normales
+E] la TSH est basse, la LT4 et la LT3 sont normales
 
 Correction officielle - normal 2020 Q9 = E
 
@@ -4977,7 +4977,7 @@ Correction officielle - normal 2020 Q10 = A,B,C
 A] les apports caloriques de ces trois repas sont de 3640 Kcal
 B] les apports caloriques de ces trois repas sont de 1920 Kcal
 C] ces trois repas ont une faible densité nutritionnelle
-D] ces trois repas ont une faible densité énèfgétiqûê
+D] ces trois repas ont une faible densité énergétique
 E] ces trois repas ont une grande densité nutritionnelle
 
 Correction officielle - normal 2020 Q11 = B,C,E
@@ -4987,7 +4987,7 @@ Correction officielle - normal 2020 Q11 = B,C,E
 12. Les nutriments sont :
 
 A] composés seulement de micronutriments
-B] appelés « macronutriments » quand ils contiennent des glucides, des lipides et des  protéines
+B] appelés « macronutriments » quand ils contiennent des glucides, des lipides et des protéines
 C] dits énergétiques quand ils sont composés de vitamines et d' oligo-éléments
 D] dits énergétiques quand ils sont composés de lipides, de glucides et de protéines
 E] sont appelés « macronutriments » car le corps en a besoin en petites quantités
@@ -5020,7 +5020,7 @@ Correction officielle - normal 2020 Q14 = B,D,E
 
 # normal 2020 Q15 - Adénome hypophysaire
 
-15. Une jeune fmme de 30 ans consulte pour une aménorrhée secondaire après arrêt de la pilule contraceptive, son médecin demande un dosage de prolactinémie qui est de 76 ng/ml , ce dosage doit se faire :
+15. Une jeune femme de 30 ans consulte pour une aménorrhée secondaire après arrêt de la pilule contraceptive, son médecin demande un dosage de prolactinémie qui est de 76 ng/ml , ce dosage doit se faire :
 
 A] Après une période de jeûne de 12h
 B] En phase folliculaire obligatoirement
@@ -5170,7 +5170,7 @@ A] Pemphigus profond
 B] Pemphigus superficiel
 C] Impétigo bulleux
 D] Pemphigoïde bulleuse
-E] Epidermolyse bulleuse acquise
+E] Épidermolyse bulleuse acquise
 
 Correction officielle - normal 2020 Q27 = A,E
 
@@ -5202,7 +5202,7 @@ Correction officielle - normal 2020 Q29 = A,C,D,E
 
 30. Un adulte de sexe masculin âgé de 27 ans, sans antécédents particuliers, consulte pour une éruption évoluant depuis 4 jours au niveau des membres supérieurs et inférieurs. L' examen de la peau retrouve des vésicules entourées de deux anneaux, le premier fait de macules érythémateuses et le deuxième fait de papules. Il n'a pas d'atteinte muqueuse. Ce regroupement correspond au :
 
-A] Regroupement carciné
+A] Regroupement circiné
 B] Regroupement en cible
 C] Regroupement métamérique
 D] Regroupement en rosette
@@ -5290,7 +5290,7 @@ A] Les verrues planes
 B] La varicelle
 C] La gale
 D] L'eczéma atopique
-E] Le Molluscum contagiusum
+E] Le Molluscum contagiosum
 
 Correction officielle - normal 2020 Q37 = B
 
@@ -5300,7 +5300,7 @@ Correction officielle - normal 2020 Q37 = B
 
 A] Dosage de créatinine sanguine
 B] Vitesse de sédimentation
-C] Electrophorèse des hémoglobines
+C] Électrophorèse des hémoglobines
 D] Échographie cutanée
 E] Prélèvement mycologique des ongles
 
@@ -5337,7 +5337,7 @@ Correction officielle - normal 2020 Q40 = A,B,D,E
 A] Pédiculose
 B] Folliculite
 C] Dermite séborrhéique
-D] Etat pityriasique
+D] État pityriasique
 E] Irritation
 
 Correction officielle - normal 2020 Q41 = A,B,C,D,E
@@ -5472,8 +5472,8 @@ Correction officielle - normal 2019 Q1 = A,E
 
 A] Est un index validé de la surveillance glycémique et de l 'évaluation de l'efficacité du traitement antidiabétique
 B] Reflète la moyenne des glycémies sur les 2 à 3 derniers mois
-C] Est basée sur le principe  de glycation des protéines et de l’hémoglobine .
-D] Plus les chiffres sont élevés, plus les glycémies ont été hautes sur la période sur les 2 à 3 derniers mois  précédant le dosage ·
+C] Est basée sur le principe de glycation des protéines et de l’hémoglobine .
+D] Plus les chiffres sont élevés, plus les glycémies ont été hautes sur la période sur les 2 à 3 derniers mois précédant le dosage ·
 E] Est un chiffre exprimé en gramme par litre (g/1)
 
 Correction officielle - normal 2019 Q2 = A,B,C,D
@@ -5484,7 +5484,7 @@ Correction officielle - normal 2019 Q2 = A,B,C,D
 
 A] Représente 2% des diabètes.
 B] Sa survenue dépend de la posologie et la durée de la corticothérapie
-C] La surcharge pondérale et les antécédents familiaux de diabète sont des facteurs de risque de  prédisposition à ce diabète.
+C] La surcharge pondérale et les antécédents familiaux de diabète sont des facteurs de risque de prédisposition à ce diabète.
 D] L'HbA1C est suffisante à elle seule pour son dépistage.
 E] Est dépisté par la réalisation d'un cycle de glycémies capillaires (8h - 12h - 14h ou 16h - 20h)
 
@@ -5518,7 +5518,7 @@ Correction officielle - normal 2019 Q5 = A,B,C,D
 
 6. Le diabète gestationnel :
 
-A] Est dépisté par l'HGPO (Hyperglycémie Provoquée Orale) à 75 g de glucose entre la 24ème et la 28ème  semaine d'aménorrhée.
+A] Est dépisté par l'HGPO (Hyperglycémie Provoquée Orale) à 75 g de glucose entre la 24ème et la 28ème semaine d'aménorrhée.
 B] L'âge supérieur à 35 ans et les antécédents personnels de diabète gestationnel sont des facteurs de risque de prédisposition à ce diabète.
 C] Prédispose le fœtus au risque de macrosomie
 D] Prédispose les patientes au risque de diabète de type 2 après l'accouchement
@@ -5603,7 +5603,7 @@ Correction officielle - normal 2019 Q12 = C,E
 13. Le traitement médical des hyperthyroïdies :
 
 A] Dépend de l'étiologie
-B] Repose sur les antit-hyroïdiens de synthèse
+B] Repose sur les anti-thyroïdiens de synthèse
 C] Repose sur les-B bloquants
 D] Ne doit pas dépasser 12 mois en cas de maladie de Basedow
 E] Toutes les réponses sont justes
@@ -5638,7 +5638,7 @@ Correction officielle - normal 2019 Q15 = D
 
 16. Les trois repas quotidiens d'une jeune femme sédentaire et qui pèse 65 kg sont constitués de 150 g de glucides, 80 g de protides et de 100 g de lipides :
 
-A] Les apports ca!oriques de ces trois repas sont de 3640 Kcal
+A] Les apports caloriques de ces trois repas sont de 3640 Kcal
 B] Les apports caloriques de ces trois repas sont de 1820 Kcal
 C] Les apports caloriques de ces trois repas dépassent largement les besoins énergétiques quotidiens de cette jeune femme
 D] Les apports caloriques de ces trois repas permettent de couvrir les besoins énergétiques quotidiens de cette jeune femme
@@ -5660,7 +5660,7 @@ Correction officielle - normal 2019 Q17 = A,B,C,E
 
 # normal 2019 Q18 - Sd de cushing et insuff surrénalienne
 
-18. Mme Halima, 47 aris se présente dans un tableau franc d'hypercorticisme, un dosage du cortisol de minuit est réalisé à visée diagnostique, il :
+18. Mme Halima, 47 ans se présente dans un tableau franc d'hypercorticisme, un dosage du cortisol de minuit est réalisé à visée diagnostique, il :
 
 A] Peut-être salivaire
 B] Peut-être plasmatique
@@ -5737,7 +5737,7 @@ Correction officielle - normal 2019 Q23 = C
 A] L'hydrocortisone seul
 B] La fludrocortisone seule
 C] L’association hydrocortisone/fludrocortisone
-D] La prédnisolone
+D] La prednisolone
 E] La Dexaméthasone
 
 Correction officielle - normal 2019 Q24 = C
@@ -5772,7 +5772,7 @@ Correction officielle - normal 2019 Q26 = D
 
 A] Une toxidermie grave
 B] Caractérisé par une surface cutanée < 10 % du revêtement cutané
-C] Caractérisé par un signe de nickolsky positif
+C] Caractérisé par un signe de Nikolsky positif
 D] Photodistribué
 E] Caractérisé par des érosions des muqueuses et des bulles cutanées
 
@@ -5894,7 +5894,7 @@ A] Pemphigus vulgaire
 B] Pemphigus superficiel
 C] Pemphigoïde bulleuse
 D] Dermatite herpétiforme
-E] Epidermolyse bulleuse acquise
+E] Épidermolyse bulleuse acquise
 
 Correction officielle - normal 2019 Q37 = A,E
 
@@ -5906,7 +5906,7 @@ A] Pemphigus vulgaire
 B] Pemphigus superficiel
 C] Pemphigoïde bulleuse
 D] Dermatite herpétiforme
-E] Epidermolyse bulleuse acquise
+E] Épidermolyse bulleuse acquise
 
 Correction officielle - normal 2019 Q38 = A
 
@@ -6110,7 +6110,7 @@ Correction officielle - ratt 2019 Q4 = B,C,D,E
 
 5. Une patiente de 62 ans, suivie pour lupus, traitée au long court par corticothérapie, présente une nycturie. Son médecin traitant pense à un diabète et demande une glycémie à jeun qui est à un 1,62 g/l. Cette hyperglycémie peut être en rapport avec :
 
-A] Un diabète de type2
+A] Un diabète de type 2
 B] Une intolérance au glucose
 C] Un diabète de type 1
 D] Un diabète corticoinduit
@@ -6124,7 +6124,7 @@ Correction officielle - ratt 2019 Q5 = A,D
 
 A] Un CLU (cortisol libre urinaire de 24 heures)
 B] Une cortisolémie de 8 heure
-C] Un dosage des anticorps anti-lA2
+C] Un dosage des anticorps anti-IA2
 D] Un dosage des anticorps anti-GAD
 E] Une HbA1C
 
@@ -6132,9 +6132,9 @@ Correction officielle - ratt 2019 Q6 = E
 
 # ratt 2019 Q7 - Diabète
 
-7. Son médecin décide d'arrêter les corticoïdes et lui administre des immunosuppresseurs. Le bilan glycémique réalisé un mois après a montré une glycémie à jeun à 1,15 g/l et une et une HbAlC à 5,8% sans aucun traitement antidiabétique. De quel type de dysglycémie s'agit-il ?
+7. Son médecin décide d'arrêter les corticoïdes et lui administre des immunosuppresseurs. Le bilan glycémique réalisé un mois après a montré une glycémie à jeun à 1,15 g/l et une et une HbA1c à 5,8% sans aucun traitement antidiabétique. De quel type de dysglycémie s'agit-il ?
 
-A] Un diabète de type2
+A] Un diabète de type 2
 B] Une intolérance au glucose
 C] Un diabète de type 1
 D] Un diabète corticoinduit
@@ -6208,8 +6208,8 @@ Correction officielle - ratt 2019 Q12 = E
 
 A] les apports caloriques de ces trois repas sont de 3640 Kcal
 B] les apports caloriques de ces trois repas sont de 1820 Kcal
-C] les apports caloriques de ces trois repas ne couvrent pas les besoins énergétiques quotidiens  de cette jeune femme
-D] les apports caloriques de ces trois repas permettent de couvrir les besoins énergétiques  quotidiens de cette jeune femme
+C] les apports caloriques de ces trois repas ne couvrent pas les besoins énergétiques quotidiens de cette jeune femme
+D] les apports caloriques de ces trois repas permettent de couvrir les besoins énergétiques quotidiens de cette jeune femme
 E] les apports lipidiques de ces trois repas sont supérieurs aux apports nutritionnels conseillés
 
 Correction officielle - ratt 2019 Q13 = B,D,E
@@ -6305,7 +6305,7 @@ Correction officielle - ratt 2019 Q20 = C
 A] L'hydrocortisone seul
 B] La fludrocortisone seule
 C] L'association hydrocortisone/ fludrocortisone
-D] La prédnisolone
+D] La prednisolone
 E] La Dexaméthasone
 
 Correction officielle - ratt 2019 Q21 = C
@@ -6354,7 +6354,7 @@ A] 80 cm
 B] 86 cm
 C] 90 cm
 D] 88 cm
-E] 94 cm Epreuve de Dermatologie
+E] 94 cm Épreuve de Dermatologie
 
 Correction officielle - ratt 2019 Q25 = A
 
@@ -6366,7 +6366,7 @@ A] Impétigo bulleux
 B] Pemphigus profond
 C] Pemphigoïde bulleuse
 D] Syndrome de Lyell
-E] Dermatose à lgA linéaire
+E] Dermatose à IgA linéaire
 
 Correction officielle - ratt 2019 Q26 = A,B,D
 
@@ -6377,7 +6377,7 @@ Correction officielle - ratt 2019 Q26 = A,B,D
 A] Pemphigus vulgaire
 B] Pemphigoïde bulleuse
 C] Dermatite herpétiforme
-D] Epidermolyse bulleuse acquise
+D] Épidermolyse bulleuse acquise
 E] Impétigo bulleux
 
 Correction officielle - ratt 2019 Q27 = C
@@ -6399,10 +6399,10 @@ Correction officielle - ratt 2019 Q28 = B,D,E
 29. Parmi les réponses suivantes, lesquelles correspondent à votre diagnostic ?
 
 A] Vésicule sous épidermique à la biopsie cutanée
-B] Présence de cellules acantolytiques au cytodiagnostic de Tzanck
+B] Présence de cellules acantholytiques au cytodiagnostic de Tzanck
 C] Hyperneutrophilie à la numération formule sanguine
-D] Dépôt granuleux d' lgA sur la membrane basale à I'immunofluorescence directe
-E] Présence d' anticorps anti membrane basale à I'immunofluorescence indirecte
+D] Dépôt granuleux d' IgA sur la membrane basale à l'immunofluorescence directe
+E] Présence d' anticorps anti membrane basale à l'immunofluorescence indirecte
 
 Correction officielle - ratt 2019 Q29 = A,D
 
@@ -6422,7 +6422,7 @@ Correction officielle - ratt 2019 Q30 = E
 
 31. Quel (s) traitement (s) prescrire ?
 
-A] Dermocoricoides
+A] Dermocorticoïdes
 B] Vitamine D locale
 C] Acide fusidique
 D] Ciclopiroxolamine
@@ -6432,7 +6432,7 @@ Correction officielle - ratt 2019 Q31 = C,D,E
 
 # ratt 2019 Q32 - Dermatose bacteriénne
 
-32. Une femme age de 34 ans, sans antécédents particuliers et sans notion de prise médicamenteuse précessive. consulte pour une éruption peu prurigineuse des deux jambes évoluant depuis 5 jours sans signes généraux. l'examen a retrouvé des lésions à contenue liquidien jaunâtre de 2 mm , centrées par un poil et entourées par une macule érythémateuse . Quel diagnostic évoquer ?
+32. Une femme age de 34 ans, sans antécédents particuliers et sans notion de prise médicamenteuse précédente, consulte pour une éruption peu prurigineuse des deux jambes évoluant depuis 5 jours sans signes généraux. l'examen a retrouvé des lésions à contenue liquidien jaunâtre de 2 mm , centrées par un poil et entourées par une macule érythémateuse . Quel diagnostic évoquer ?
 
 A] Folliculite superficielle staphylococcique
 B] Folliculite profonde non nécrosante staphylococcique
@@ -6483,7 +6483,7 @@ Correction officielle - ratt 2019 Q35 = D
 36. Le traitement du sycosis à staphylocoque de la barbe est :
 
 A] Pénicilline M 2g par jour pendant 10 jours
-B] Erythromycine 500 mg par jour pendant 10 jours
+B] Érythromycine 500 mg par jour pendant 10 jours
 C] Roxithromycine 300 m par jour pendant 10 jours
 D] Griséofulvine lg par jour pendant 1 mois
 E] Griséofulvine lg par jour pendant 3 mois
@@ -6532,7 +6532,7 @@ Correction officielle - ratt 2019 Q39 = C
 
 A] Est une bactérie gram négatif
 B] Peut être responsable d'une infection sexuellement transmissible
-C] Fait partie de la famille des herpes virus
+C] Fait partie de la famille des herpès virus
 D] Est I agent responsable des urétrites non gonococciques
 E] Est responsable de la gale.
 
@@ -6570,7 +6570,7 @@ A] Les verrues planes
 B] La varicelle
 C] La gale
 D] L'eczéma atopique
-E] Le molliscum contagisum
+E] Le molluscum contagiosum
 
 Correction officielle - ratt 2019 Q43 = E
 
@@ -6600,7 +6600,7 @@ Correction officielle - ratt 2019 Q45 = B
 
 # ratt 2019 Q46 - les IST
 
-46. La primeririfection hêrpétique génitale est :
+46. La primo-infection herpétique génitale est :
 
 A] Non contagieuse
 B] Due au HSV2
@@ -6630,7 +6630,7 @@ A] Dosage des igM anti VZV
 B] Hémogramme
 C] Radiographie thoracique
 D] Sérologie HIV
-E] Echographie abdominale
+E] Échographie abdominale
 
 Correction officielle - ratt 2019 Q48 = D
 
@@ -6640,7 +6640,7 @@ Correction officielle - ratt 2019 Q48 = D
 
 A] Dosage de l'acide urique
 B] Vitesse de sédimentation
-C] Electrophorèse des hémoglobines
+C] Électrophorèse des hémoglobines
 D] Échographie cutanée
 E] Prélèvement mycologique des ongles
 

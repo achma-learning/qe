@@ -642,7 +642,7 @@ Correction officielle - Janvier 2025 Q1 = B
 
 A] Des amibes hématophages dans les selles
 B] Des larves d'Anguillule dans les selles
-C] Des trophozoites de Giardia.sp dans les selles
+C] Des trophozoïtes de Giardia.sp dans les selles
 D] Des levures et pseudo-filaments dans les selles
 E] Des œufs et anneaux de Taenia.sp dans les selles
 
@@ -666,7 +666,7 @@ Correction officielle - Janvier 2025 Q3 = D
 
 A] Laver soigneusement légumes et fruits avant leur consommation
 B] Se laver les mains avant chaque repas
-C] Eviter les piqures d'insecte
+C] Éviter les piqures d'insecte
 D] Protéger les sources d'eau potable
 E] Traiter les chiens de compagnie par des vermifuges
 
@@ -676,7 +676,7 @@ Correction officielle - Janvier 2025 Q4 = A,B,D
 
 5. La Giardiose à Giardia duodenalis peut causer :
 
-A] Une steatorrhée
+A] Une stéatorrhée
 B] Une carence en vitamine liposoluble
 C] Un crachat rectal glairo-sanglant
 D] Une leuco-neutropénie
@@ -698,7 +698,7 @@ Correction officielle - Janvier 2025 Q6 = A,B,C
 
 # Janvier 2025 Q7 - Toxoplasmoses
 
-7. Concernant la toxoplasmose matérno-fœtale :
+7. Concernant la toxoplasmose materno-fœtale :
 
 A] Elle concerne les femmes séronégatives pour la toxoplasmose avant la grossesse
 B] Elle concerne les femmes immunisées contre la toxoplasmose avant la grossesse
@@ -716,7 +716,7 @@ A] Des adénopathies cervicales
 B] Alternance d'insomnies et de somnolences et disparition du rythme circadien
 C] Une anémie hémolytique
 D] Des troubles neurosensoriels
-E] Un auguet
+E] Un muguet
 
 Correction officielle - Janvier 2025 Q8 = A,B,D
 
@@ -773,7 +773,7 @@ Correction officielle - Janvier 2025 Q12 = A,C
 13. Cocher la ou les propositions exactes:
 
 A] La contamination humaine par Trichuris trichiura est liée au péril fécal.
-B] Le diagnostic de la Trichocéphalose se fait par recherche des ceufs dans les selles.
+B] Le diagnostic de la Trichocéphalose se fait par recherche des œufs dans les selles.
 C] Le flubendazole (Fluvermal) est utilisé pour le traitement de la Trichocéphalose humaine.
 D] Trichuris trichiura pénètre chez l'Homme par voie transcutanée.
 E] Trichuris trichiura migre dans les voies lymphatiques.
@@ -896,7 +896,7 @@ A] C'est un champignon dimorphique
 B] C'est une levure capsulée, opportuniste
 C] En absence de traitement, la cryptococcose neuro-méningée évolue vers le coma et le décès
 D] Le diagnostic biologique vise à mettre en évidence la levure dans le LCR par la coloration à l'encre de Chine
-E] La recherche de l'antigène capsulaire polysaccaridique de Cryptococcus dans le LCR est utile au diagnostic
+E] La recherche de l'antigène capsulaire polysaccharidique de Cryptococcus dans le LCR est utile au diagnostic
 
 Correction officielle - Janvier 2025 Q23 = B,C,D,E
 
@@ -979,7 +979,7 @@ Correction officielle - Janvier 2025 Q29 = B,C,D
 A] Des douleurs abdominales sévères
 B] Des vomissements bilieux
 C] La présence de signes neurologiques
-D] Une déshydratation aigue
+D] Une déshydratation aiguë
 E] Une fièvre à 39,5°.
 
 Correction officielle - Janvier 2025 Q30 = A,C,D
@@ -992,13 +992,13 @@ A] Prescrire de la ciprofloxacine et du lopéramide (anti-diarrhéique oral)
 B] Prescrire du métronidazole injectable
 C] Prescrire du métronidazole oral
 D] Prescrire un traitement symptomatique et de la ciprofloxacine
-E] Prescrire un traitement symptomatique oral avec réévaluation après 24heures
+E] Prescrire un traitement symptomatique oral avec réévaluation après 24 heures
 
 Correction officielle - Janvier 2025 Q31 = D
 
 # Janvier 2025 Q32 - Le paludisme infectieuse
 
-32. De retour du Mali, un chauffeur routier de 34 ans consulte pour une fièvre aigue, apparue 5 jours après son retour. Avec les données cliniques suivantes, peut-on exclure le diagnostic de paludisme ?
+32. De retour du Mali, un chauffeur routier de 34 ans consulte pour une fièvre aiguë, apparue 5 jours après son retour. Avec les données cliniques suivantes, peut-on exclure le diagnostic de paludisme ?
 
 A] Aucun élément clinique ne permet d'exclure le paludisme
 B] Notion de chimioprophylaxie par de la doxycycline bien conduite
@@ -1016,7 +1016,7 @@ A] Des vomissements
 B] Une fièvre à 41°C
 C] Une somnolence
 D] Une splénomégalie
-E] Une thrombopénie à 65000/mm3 CS CamScanner
+E] Une thrombopénie à 65000/mm3 
 
 Correction officielle - Janvier 2025 Q33 = C
 
@@ -1024,11 +1024,11 @@ Correction officielle - Janvier 2025 Q33 = C
 
 34. Concernant la méningo-encéphalite herpétique, quel est le tableau clinique le plus évocateur de la maladie ?
 
-A] Des céphalées aigues fébriles
+A] Des céphalées aiguës fébriles
 B] Un syndrome méningé sans troubles de la conscience
 C] Un trouble du comportement évoluant depuis un mois
-D] Une confusion aigue fébrile chez un sujet jeune
-E] Une hémiplégie aigue fébrile
+D] Une confusion aiguë fébrile chez un sujet jeune
+E] Une hémiplégie aiguë fébrile
 
 Correction officielle - Janvier 2025 Q34 = D
 
@@ -1120,7 +1120,7 @@ Correction officielle - Janvier 2025 Q41 = D
 
 42. Cette lésion est pathognomonique de :
 
-A] La fièvre typhoide
+A] La fièvre typhoïde
 B] Un purpura fulminans
 C] Une infection VIH
 D] Une fièvre boutonneuse méditerranéenne
@@ -1132,7 +1132,7 @@ Correction officielle - Janvier 2025 Q42 = D
 
 43. Le traitement antibiotique que vous allez prescrire à ce patient est :
 
-A] La céftriaxone
+A] La ceftriaxone
 B] La rifampicine
 C] L'amoxicilline
 D] La doxycycline
@@ -1266,7 +1266,7 @@ Correction officielle - 2024 N Q3 = D
 
 # 2024 N Q4 - La méningo-encéphalite herpétique
 
-4. Un patient de 45 ans, sans antécédent particulier, est admis aux urgences dans un tableau de troubles du comportement dans un contexte fébrile. Une ponction lombaire (PL) retrouve un liquide céphalo- rachidien (LCR) faiblement hémorragique, avec une cellularité à 150 éléments/mm3 à prédominance lymphocytaire. L'examen bactériologique direct est négatif. La protéinorachie est à 0,9g/1, avec une glycorachie à 0,8g/l. Parmi les examens sanguins suivants, lequel est obligatoire pour interpréter cette PL?
+4. Un patient de 45 ans, sans antécédent particulier, est admis aux urgences dans un tableau de troubles du comportement dans un contexte fébrile. Une ponction lombaire (PL) retrouve un liquide céphalo- rachidien (LCR) faiblement hémorragique, avec une cellularité à 150 éléments/mm3 à prédominance lymphocytaire. L'examen bactériologique direct est négatif. La protéinorachie est à 0,9g/l, avec une glycorachie à 0,8g/l. Parmi les examens sanguins suivants, lequel est obligatoire pour interpréter cette PL?
 
 A] L'urée et la créatinine
 B] La CRP
@@ -1545,7 +1545,7 @@ Correction officielle - 2024 N Q26 = B
 
 # 2024 N Q27 - Amibes et amibiases
 
-27. Préciser quelle (quelles) recherche (s) permet (tent) de confirmer le diagnostic de l'amibiase intestinale aigüe :
+27. Préciser quelle (quelles) recherche (s) permet (tent) de confirmer le diagnostic de l'amibiase intestinale aiguë :
 
 A] Les œufs dans les selles
 B] Les trophozoïtes hématophages dans selles
@@ -1596,9 +1596,9 @@ Correction officielle - 2024 N Q30 = B,C,E
 31. Afin d'éviter l'infection toxoplasmique pergravidique, la femme enceinte séronégative doit :
 
 A] S'éloigner des chats
-B] Eviter la consommation de la viande peu cuite
+B] Éviter la consommation de la viande peu cuite
 C] S'interdire la consommation du poisson fumé
-D] Eviter de consommer les légumes frais
+D] Éviter de consommer les légumes frais
 E] Être mise sous Spiramycine à titre prophylactique
 
 Correction officielle - 2024 N Q31 = A,B
@@ -1657,7 +1657,7 @@ Correction officielle - 2024 N Q35 = A,B,D
 
 A] Se transmet par piqûre indolore de l'Anophèle femelle
 B] Se reproduit par schizogonie érythrocytaire
-C] Se transforme en gametocyte dans les leucocytes
+C] Se transforme en gamétocyte dans les leucocytes
 D] Donne des hypnozoïtes dans le foie
 E] Passe dans le LCR en phase finale du cycle
 
@@ -1737,7 +1737,7 @@ Correction officielle - 2024 N Q42 = E
 
 # 2024 N Q43 - Taeniasis et cysticercose
 
-43. Par quelle(s) ingestion(s) un patient porteur d'un Tænia saginata adulte a-t-il pu se contaminer?
+43. Par quelle(s) ingestion(s) un patient porteur d'un Taenia saginata adulte a-t-il pu se contaminer?
 
 A] D'œufs libérés des anneaux.
 B] D'une viande de porc peu cuite.
@@ -2034,7 +2034,7 @@ Correction officielle - 2024 R Q16 = B,C,D,E
 A] Splénomégalie
 B] Le pouls augmente parallèlement à la température
 C] Fièvre à 40° C
-D] Epistaxis.
+D] Épistaxis.
 E] Somnolence
 
 Correction officielle - 2024 R Q17 = B
@@ -2059,7 +2059,7 @@ A] Les mains doivent être propres
 B] Il faut désinfecter les dos des deux mains
 C] Il faut désinfecter les espaces interdigitaux
 D] Il faut désinfecter les deux pouces
-E] ll faut désinfecter les avants bras
+E] Il faut désinfecter les avants bras
 
 Correction officielle - 2024 R Q19 = E
 
@@ -2113,7 +2113,7 @@ Correction officielle - 2024 R Q23 = B,C,D,E
 
 # 2024 R Q24 - La méningo-encéphalite herpétique
 
-24. Un homme de 49ans est ramené aux urgences par la police, dans les suites d'une violente dispute famillale, dans laquelle il a accusé sa femme d'Infidélité. La famille décrit des troubles du comportement avec des propos incohérents, d'apparition soudaine, depuis 2 jours. L'examen clinique retrouve une fièvre à 40", sans autres anomalies somatiques. Quel est le 1er diagnostic à évoquer ?
+24. Un homme de 49ans est ramené aux urgences par la police, dans les suites d'une violente dispute familiale, dans laquelle il a accusé sa femme d'Infidélité. La famille décrit des troubles du comportement avec des propos incohérents, d'apparition soudaine, depuis 2 jours. L'examen clinique retrouve une fièvre à 40", sans autres anomalies somatiques. Quel est le 1er diagnostic à évoquer ?
 
 A] Une endocardite infectieuse compliquée d'un abcès cérébral
 B] Une leptospirose
@@ -2149,7 +2149,7 @@ Correction officielle - 2024 R Q26 = B
 
 # 2024 R Q27 - Flagelloses digestives et urogénitales
 
-27. Préciser quelle recherche permet de confirmer le diagnostic de la Giardiose aigüe :
+27. Préciser quelle recherche permet de confirmer le diagnostic de la Giardiose aiguë :
 
 A] Les œufs dans les selles
 B] Les trophozoïtes dans selles
@@ -2200,9 +2200,9 @@ Correction officielle - 2024 R Q30 = E
 31. Afin d'éviter l'infection toxoplasmique pergravidique, la femme enceinte séronégative doit :
 
 A] Être à l'abri des piqûres de moustiques
-B] Eviter la consommation de la viande peu cuite
+B] Éviter la consommation de la viande peu cuite
 C] S'interdire la consommation du poisson fumé
-D] Eviter de consommer les légumes frais
+D] Éviter de consommer les légumes frais
 E] Être mise sous Spiramycine à titre prophylactique
 
 Correction officielle - 2024 R Q31 = B
@@ -2261,7 +2261,7 @@ Correction officielle - 2024 R Q35 = A,C
 
 A] Se transmet par piqûre indolore de l'Anophèle femelle
 B] Se reproduit par schizogonie érythrocytaire
-C] Se transforme en gametocyte dans les leucocytes
+C] Se transforme en gamétocyte dans les leucocytes
 D] Donne des hypnozoïtes dans le foie
 E] Passe dans le LCR en phase finale du cycle
 
@@ -2441,7 +2441,7 @@ Correction officielle - 2024 R Q50 = E
 
 # 2024 Exceptionnel Q1 - La méningo-encéphalite herpétique
 
-1. Un patient de 40 ans, sans antécédent particulier, est admis aux urgences dans un tableau de troubles du comportement dans un contexte fébrile. Une ponction lombaire (PL) retrouve un liquide céphalo- rachidien (LCR) faiblement hémorragique, avec une cellularité à 145 éléments/mm3 à prédominance lymphocytaire. L'examen bactériologique direct est négatif. La protéinorachie est à 0,9g/1, avec une glycorachie à 0,8g/1. Parmi les examens sanguins suivants lequel est obligatoire pour interpréter cette PL?
+1. Un patient de 40 ans, sans antécédent particulier, est admis aux urgences dans un tableau de troubles du comportement dans un contexte fébrile. Une ponction lombaire (PL) retrouve un liquide céphalo- rachidien (LCR) faiblement hémorragique, avec une cellularité à 145 éléments/mm3 à prédominance lymphocytaire. L'examen bactériologique direct est négatif. La protéinorachie est à 0,9g/l, avec une glycorachie à 0,8g/l. Parmi les examens sanguins suivants lequel est obligatoire pour interpréter cette PL?
 
 A] L'urée et la créatinine
 B] La CRP
@@ -2465,7 +2465,7 @@ Correction probable - 2024 Exceptionnel Q2 = A,B,C
 
 # 2024 Exceptionnel Q3 - Le Choléra
 
-3. Un ressortissant Allemand de 26 ans en provenance de l'inde est admis aux urgences dans un tableau de gastroentérite aigue apyrétique, avec diarrhées liquidiennes à début brutal. Il s'est compliqué d'une déshydratation aigue sévère en quelques heures seulement. Quel est le diagnostic le plus probable:
+3. Un ressortissant Allemand de 26 ans en provenance de l'inde est admis aux urgences dans un tableau de gastroentérite aiguë apyrétique, avec diarrhées liquidiennes à début brutal. Il s'est compliqué d'une déshydratation aiguë sévère en quelques heures seulement. Quel est le diagnostic le plus probable:
 
 A] Un choléra
 B] Une gastroentérite à Escherichia coli
@@ -2530,7 +2530,7 @@ Correction probable - 2024 Exceptionnel Q7 = B,C,D,E
 A] Splénomégalie
 B] Le pouls augmente parallèlement à la température
 C] Fièvre à 40° C
-D] Epistaxis
+D] Épistaxis
 E] Somnolence
 
 Correction probable - 2024 Exceptionnel Q8 = B
@@ -2669,7 +2669,7 @@ Correction probable - 2024 Exceptionnel Q19 = D,E
 
 # 2024 Exceptionnel Q20 - Les méningites infectieuses de l'adulte
 
-20. Un patient de 65 ans présente un syndrome méningé depuis 3 semaines. L'étude du LCR retrouve : 250 GB/mm3 dont 80% sont des lymphocytes. La glycorachie: 1g/l pour une glycémie à 3g/1. Albuminorachie : 4g/l. La CRP était à 50 mg/l. NFS: GB à 6000/mm3 dont PNN à 4000/mm3 et Lymphocytes à 500/mm3. Les anomalies retrouvées dans le LCR et dans le sang chez ce patient sont :
+20. Un patient de 65 ans présente un syndrome méningé depuis 3 semaines. L'étude du LCR retrouve : 250 GB/mm3 dont 80% sont des lymphocytes. La glycorachie: 1g/l pour une glycémie à 3g/l. Albuminorachie : 4g/l. La CRP était à 50 mg/l. NFS: GB à 6000/mm3 dont PNN à 4000/mm3 et Lymphocytes à 500/mm3. Les anomalies retrouvées dans le LCR et dans le sang chez ce patient sont :
 
 A] Une hyperleucocytose
 B] Une lymphopénie
@@ -2777,7 +2777,7 @@ Correction probable - 2024 Exceptionnel Q28 = B
 
 # 2024 Exceptionnel Q29 - Flagelloses digestives et urogénitales
 
-29. Préciser quelle recherche permet de confirmer le diagnostic de la Giardiose aigüe :
+29. Préciser quelle recherche permet de confirmer le diagnostic de la Giardiose aiguë :
 
 A] Les œufs dans les selles
 B] Les trophozoïtes dans selles
@@ -2804,9 +2804,9 @@ Correction probable - 2024 Exceptionnel Q30 = B
 31. Afin d'éviter l'infection toxoplasmique pergravidique, la femme enceinte séronégative doit :
 
 A] Être à l'abri des piqûres de moustiques
-B] Eviter la consommation de la viande peu cuite
+B] Éviter la consommation de la viande peu cuite
 C] S'interdire la consommation du poisson fumé
-D] Eviter de consommer les légumes frais
+D] Éviter de consommer les légumes frais
 E] Être mise sous Spiramycine à titre prophylactique
 
 Correction probable - 2024 Exceptionnel Q31 = B,D,E
@@ -2865,7 +2865,7 @@ Correction probable - 2024 Exceptionnel Q35 = A,C
 
 A] Se transmet par piqûre indolore de l'Anophèle femelle
 B] Se reproduit par schizogonie érythrocytaire
-C] Se transforme en gametocyte dans les leucocytes
+C] Se transforme en gamétocyte dans les leucocytes
 D] Donne des hypnozoïtes dans le foie
 E] Passe dans le LCR en phase finale du cycle.
 
@@ -2995,8 +2995,8 @@ Correction probable - 2024 Exceptionnel Q46 = C
 
 47. Pour éviter les récidives de l'Hydatidose, il faut :
 
-A] Eviter de consommer la viande du mouton peu cuite.
-B] Eviter de consommer la viande du porc insuffisamment cuite.
+A] Éviter de consommer la viande du mouton peu cuite.
+B] Éviter de consommer la viande du porc insuffisamment cuite.
 C] Éviter le contact avec le mouton.
 D] Nettoyer correctement les vêtements et la laiterie.
 E] Traiter les chiens de compagnie par des vermifuges.
@@ -3369,11 +3369,11 @@ Correction officielle - 2023 N Q27 = B
 
 # 2023 N Q28 - Amibes et amibiases
 
-28. Les résultats communiqués par le biologiste ont permis de confirmer le diagnostic de la dysentérie amibienne. A votre avis, l'amibe mise en évidence était une souche d'Entamoeba histolytica sous forme de:
+28. Les résultats communiqués par le biologiste ont permis de confirmer le diagnostic de la dysenterie amibienne. A votre avis, l'amibe mise en évidence était une souche d'Entamoeba histolytica sous forme de:
 
 A] kyste
-B] Trophozoite type minuta
-C] Trophozoite hématophage
+B] Trophozoïte type minuta
+C] Trophozoïte hématophage
 D] Larve rhabditoïde mobile
 E] Oocyste
 
@@ -3386,7 +3386,7 @@ Correction officielle - 2023 N Q28 = C
 A] Ne plus consommer des légumes et fruits crus
 B] Se laver les mains avant de faire ses besoins
 C] Manger de la viande bien cuite
-D] Eviter le contact avec le sol et la terre
+D] Éviter le contact avec le sol et la terre
 E] Ne plus avoir des chats à l'intérieur du domicile
 
 Correction officielle - 2023 N Q29 = B
@@ -3421,7 +3421,7 @@ Correction officielle - 2023 N Q31 = B,C
 
 A] être mise sous traitement prophylactique à base de Spiramycine
 B] s'interdire la consommation du poisson fumé
-C] Eviter de consommer les légumes frais
+C] Éviter de consommer les légumes frais
 D] éviter la consommation de la viande peu cuite
 E] S'éloigner des chats
 
@@ -3453,7 +3453,7 @@ Correction officielle - 2023 N Q34 = B,C,E
 
 # 2023 N Q35 - Les Trypanosomiases : Maladie du sommeil et maladie de Chagas
 
-35. Le signe de Romania caractérisé par l'oedème bi palpébrale unilatéral est pathognomonique de :
+35. Le signe de Romaña caractérisé par l'oedème bi palpébrale unilatéral est pathognomonique de :
 
 A] La Leishmaniose cutanée de l'immunodéprimé
 B] La Cysticercose à Cysticercus cellulosae
@@ -3702,7 +3702,7 @@ Correction officielle - 2022 N Q4 = A,B,C
 A] Isospora belli
 B] Cryptosporidium parvum
 C] Cryptosporidium hominis
-D] Ascaris lombricoides
+D] Ascaris lumbricoides
 E] Enterobius vermicularis
 
 Correction officielle - 2022 N Q5 = A,B,C
@@ -3793,7 +3793,7 @@ Correction officielle - 2022 N Q12 = A,B
 
 # 2022 N Q13 - Taeniasis et cysticercose
 
-13. Le téniasis à Tænia saginata :
+13. Le téniasis à Taenia saginata :
 
 A] est dû à la consommation de viande du bœuf mal cuite
 B] peut se compliquer d'une cysticercose
@@ -4797,7 +4797,7 @@ Correction officielle - 2021 N Q45 = D,E
 
 A] Les oocystes de Cryptosporidium parvum sont mis en évidence dans les selles
 B] Les adultes de Schistosoma mansoni sont retrouvés dans les urines
-C] Les œufs d'Echinococcus granulosus sont recherchés dans les settes
+C] Les œufs d'Echinococcus granulosus sont recherchés dans les selles
 D] Les promastigotes de Leishmania tropica sont recherchés dans le sanguin veineux
 E] Les gamétocytes de Plasmodium falciparum sont recherchés dans la goutte épaisse
 
@@ -4809,7 +4809,7 @@ Correction officielle - 2021 N Q46 = A,E
 
 A] Cryptosporidium parvum
 B] Entamoeba histolytica
-C] Leishmania tropica wince.
+C] Leishmania tropica
 D] Plasmodium falciparum
 E] Taenia solium
 
@@ -4943,7 +4943,7 @@ Correction officielle - 2021 R Q7 = A
 
 8. Toutes ces situations sont des accidents d'exposition au sang (AES) sauf une, laquelle ?
 
-A] Projection du sang sur une plate
+A] Projection du sang sur une plaie
 B] Piqûre par une aiguille creuse abandonnée sur la table de nuit du patient
 C] Projection du liquide amniotique dans les yeux lors d'un accouchement
 D] Morsure profonde par un malade
@@ -4993,7 +4993,7 @@ Correction officielle - 2021 R Q11 = D
 
 A] Rickettsia conorii
 B] Rickettsia typhi
-C] Rickettsia prowazikii
+C] Rickettsia prowazekii
 D] Rickettsia Rickettsii
 E] Coxiella Burnetii
 
@@ -5055,7 +5055,7 @@ A] La Covid 19
 B] Un herpès labial
 C] Une diarrhée aiguë
 D] La maladie de Kaposi
-E] Une meningite à meningocoque
+E] Une méningite à méningocoque
 
 Correction officielle - 2021 R Q17 = D
 
@@ -5065,7 +5065,7 @@ Correction officielle - 2021 R Q17 = D
 
 A] Homosexuel
 B] Hétérosexuel
-C] Perinatal
+C] Périnatal
 D] La transfusion sanguine
 E] Les accidents d'exposition au sang
 
@@ -5193,7 +5193,7 @@ Correction officielle - 2021 R Q28 = C,E
 
 # 2021 R Q29 - Le diagnostique des parasites
 
-29. Dans votre démarche diagnostique des parasitoses, vous demandriez la recherche des :
+29. Dans votre démarche diagnostique des parasitoses, vous demanderiez la recherche des :
 
 A] œufs d'Ascaris lumbricoides dans les selles
 B] anticorps IgG anti-Toxoplasma gondii dans le sang
@@ -5205,11 +5205,11 @@ Correction officielle - 2021 R Q29 = A,B,C
 
 # 2021 R Q30 - Toxoplasmoses
 
-30. Afin d'éviter l'infection toxoplasmique pergravidique, la femme enceinte seronegative doit :
+30. Afin d'éviter l'infection toxoplasmique pergravidique, la femme enceinte séronégative doit :
 
 A] S'éloigner des chats
 B] S'interdire la consommation du poisson fumé
-C] Eviter de consommer les légumes frais
+C] Éviter de consommer les légumes frais
 D] éviter la consommation des pâtes peu cuites
 E] être mise sous traitement durant la grossesse
 
@@ -5221,7 +5221,7 @@ Correction officielle - 2021 R Q30 = A
 
 A] se transmet par piqûre indolore du phlébotome femelle
 B] se reproduit par schizogonie érythrocytaire
-C] se transforme en gametocyte dans les leucocytes
+C] se transforme en gamétocyte dans les leucocytes
 D] est éliminé dans les selles
 E] passe dans le LCR en phase finale du cycle
 
@@ -5245,7 +5245,7 @@ Correction officielle - 2021 R Q32 = B,D
 
 A] Est transmis par passage transcutané de la larve infestante
 B] Résiste dans le milieu extérieur sous forme kystique
-C] Envahit le système reticulo endothelial
+C] Envahit le système réticulo endothélial
 D] engendre une thrombopénie
 E] est mis en évidence au niveau de la moelle osseuse
 
@@ -5509,7 +5509,7 @@ Correction officielle - 2020 N Q4 = A,B,D,E
 
 # 2020 N Q5 - Fièvres typhoïdes
 
-5. On aréalisé les examens biologiques suivants: Hémocultures en cours, la VS= 40 rnm la 1ère Heure, NFS: GB= 3000/mm3; Hb= 14 g/dl; Pq= 113000/mrn 3; lym= 1700/rnm3; PNN= 900/mrn3, Urée= 0,40 g/l; créatinine= 13 mg/l, ASAT= 43 UI/L; ALAT= 30 UI/L En faveur aussi de la fièvre typhoïde chez ce patient vous retenez les résultats suivants :
+5. On a réalisé les examens biologiques suivants: Hémocultures en cours, la VS= 40 mm la 1ère Heure, NFS: GB= 3000/mm3; Hb= 14 g/dl; Pq= 113000/mm3; lym= 1700/mm3; PNN= 900/mm3, Urée= 0,40 g/l; créatinine= 13 mg/l, ASAT= 43 UI/L; ALAT= 30 UI/L En faveur aussi de la fièvre typhoïde chez ce patient vous retenez les résultats suivants :
 
 A] Le taux normal des transaminases
 B] La leucopénie
@@ -5623,7 +5623,7 @@ A] Dépister aussi le mari
 B] Ne pas dépister l'enfant car il est en bonne santé
 C] Démarrer les antirétroviraux quel que soit le taux des CD4
 D] Démarrer les antirétroviraux en associant seulement deux molécules
-E] Prévenir la pneumocystose si le taux de CD4 à 100 cellules/mrn3
+E] Prévenir la pneumocystose si le taux de CD4 à 100 cellules/mm3
 
 Correction officielle - 2020 N Q14 = A,C,E
 
@@ -5729,9 +5729,9 @@ Correction officielle - 2020 N Q22 = E
 
 A] Une anémie avec un taux d'hémoglobine à 8 g/dl
 B] Une parasitémie à 2%
-C] Une créatininémie à 10 mg/1
-D] Une glycémie à 0,4 g/1
-E] Une diurèse à S00ml/jour
+C] Une créatininémie à 10 mg/l
+D] Une glycémie à 0,4 g/l
+E] Une diurèse à 500ml/jour
 
 Correction officielle - 2020 N Q23 = D
 
@@ -5752,7 +5752,7 @@ Correction officielle - 2020 N Q24 = E
 25. Lors d'une infection à staphylocoque, les propositions suivantes sont justes:
 
 A] L'infection peut être communautaire
-B] L' infection peut compliquer la rnise en place d'une prothèse
+B] L' infection peut compliquer la mise en place d'une prothèse
 C] La porte d'entrée est digestive
 D] Une endocardite doit toujours être recherchée en cas de bactériémie
 E] En cas de staphylococcie maligne de la face l’antibiothérapie est administrée par voie orale Une ou deux propositions sont justes
@@ -5977,7 +5977,7 @@ Correction officielle - 2020 N Q43 = B,D
 
 # 2020 N Q44 - Levures et levuroses
 
-44. La pneufnocystose à Pneumocystis iirovecii :
+44. La pneumocystose à Pneumocystis jirovecii :
 
 A] est une mycose des zones tropicales et subtropicales
 B] cause une pneumopathie interstitielle bilatérale
@@ -6027,10 +6027,10 @@ Correction officielle - 2020 N Q47 = C
 
 48. Lors d'une étude mycologique d'une lésion cutanée circinée du pli inguinal, l'agent pathogène identifié peut être :
 
-A] Cryptococcus neoformàns
+A] Cryptococcus neoformans
 B] Candida albicans
 C] Trichophyton rubrum
-D] Epidermophyton floco sum
+D] Epidermophyton floccosum
 E] Aspergillus fumigatus
 
 Correction officielle - 2020 N Q48 = C,D
@@ -6093,7 +6093,7 @@ Correction officielle - 2020 R Q2 = C,E
 
 A] Malassezia furfur
 B] Aspergillus fumigatus
-C] Epidermophyton flocasum
+C] Epidermophyton floccosum
 D] Microsporum canis
 E] Cryptococcus neoformans
 
@@ -6128,7 +6128,7 @@ Correction officielle - 2020 R Q5 = D
 6. Le cycle évolutif du Plasmodium falciparum:
 
 A] dure 48 heures dans la schizogonie érythrocytaire
-B] comprend une phase p/mphocytaire
+B] comprend une phase lymphocytaire
 C] aboutit à la formation des hypnozoïtes
 D] donne des gamétocytes chez l'hôte intermédiaire
 E] Exige une phase aquatique pour la multiplication de son vecteur
@@ -6211,7 +6211,7 @@ Correction officielle - 2020 R Q12 = A,D
 
 13. Parmi celles citées quelles sont les mesures prophylactiques de lutte contre la toxoplasmose :
 
-A] Eviter l' adoption de chat
+A] Éviter l' adoption de chat
 B] Le lavage soigneux des légumes et fruits
 C] La consommation de poisson bien cuit
 D] Laver les mains après le jardinage
@@ -6331,7 +6331,7 @@ Correction officielle - 2020 R Q22 = A
 
 23. Lors d'une étude mycologique d'une lésion cutanée circinée de la peau glabre l'agent pathogène identifié peut être :
 
-A] Epidermophyton flocosum
+A] Epidermophyton floccosum
 B] Cryptococcus neoformans
 C] Candida albicans
 D] Aspergillus fumigatus
@@ -6365,7 +6365,7 @@ Correction officielle - 2020 R Q25 = B
 
 # 2020 R Q26 - Leptospiroses
 
-26. Mr Abdelkader, âgé de 40 ans, égoutier, de profession sans antécédent pathologique particulier. Il se présente aux urgences pour une symptomatologie clinique évoluant depuis 6 jours faite d’ictère généralisé, myalgies, arthralgies, hyperhémie conjonctivale bilatérale et un épisode d’épistaxis . L'examen clinique : patient conscient, fébrile à 39"C, tachycarde à 100 battements/min, normotendu à 13/6 cmhg, ictère cutanéo-muqueux généralisé, urines foncés avec oligurie. Le bilan demandé chez ce patient montre : Echographie abdominale normale, urée à 0,6 g/I; créatinine: 70 mg/l, natrémie : 135 mmol/I, kaliémie : 4 mmol/I, NFS: HB: 14,5 g/dl; GB: 17000/mm3; PNN: 14000/mm3, Ly:1600/mm3, Pq:80 000/mm3, ASAT: 130 Ul/l; ALAT: 100 Ul/l, BT: 50;BC: 30; BL: 22, CPK: 600, LDH : 500, CRP:l00mg Quel est le diagnostic le plus probable :
+26. Mr Abdelkader, âgé de 40 ans, égoutier, de profession sans antécédent pathologique particulier. Il se présente aux urgences pour une symptomatologie clinique évoluant depuis 6 jours faite d’ictère généralisé, myalgies, arthralgies, hyperhémie conjonctivale bilatérale et un épisode d’épistaxis . L'examen clinique : patient conscient, fébrile à 39"C, tachycarde à 100 battements/min, normotendu à 13/6 cmhg, ictère cutanéo-muqueux généralisé, urines foncés avec oligurie. Le bilan demandé chez ce patient montre : Échographie abdominale normale, urée à 0,6 g/l; créatinine: 70 mg/l, natrémie : 135 mmol/l, kaliémie : 4 mmol/l, NFS: HB: 14,5 g/dl; GB: 17000/mm3; PNN: 14000/mm3, Ly:1600/mm3, Pq:80 000/mm3, ASAT: 130 Ul/l; ALAT: 100 Ul/l, BT: 50;BC: 30; BL: 22, CPK: 600, LDH : 500, CRP:100mg Quel est le diagnostic le plus probable :
 
 A] L'hépatite virale B
 B] Paludisme
@@ -6401,7 +6401,7 @@ Correction officielle - 2020 R Q28 = C
 
 # 2020 R Q29 - Les méningites infectieuses de l'adulte
 
-29. Au cours de votre garde, vous recevez Mr Hicham, 35ans, célibataire, commercant de profession, ayant un antécédent de traumatisme crânien il y a 3 ans, présente depuis hier soir des céphalés intenses avec photophobie, vomissements et fièvre . L'examen clinique: température: 38,5° ; pouls: 100 battements/min ; FR : 19/min, TA: l3/8 cmhg, score Glasgow= 15/15, raideur de la nuque, Signe de brudzinski négatif, signe de kernig positif Tous ces signes sont en faveur du syndrome méningée sauf :
+29. Au cours de votre garde, vous recevez Mr Hicham, 35ans, célibataire, commerçant de profession, ayant un antécédent de traumatisme crânien il y a 3 ans, présente depuis hier soir des céphalés intenses avec photophobie, vomissements et fièvre . L'examen clinique: température: 38,5° ; pouls: 100 battements/min ; FR : 19/min, TA: l3/8 cmhg, score Glasgow= 15/15, raideur de la nuque, Signe de brudzinski négatif, signe de kernig positif Tous ces signes sont en faveur du syndrome méningée sauf :
 
 A] La raideur de la nuque
 B] La photophobie
@@ -6430,8 +6430,8 @@ Correction officielle - 2020 R Q30 = D
 A] Ponction lombaire
 B] TDM cérébrale
 C] IRM cérébrale
-D] Etude cytobactériologique des expectorations
-E] Electroencéphalogramme
+D] Étude cytobactériologique des expectorations
+E] Électroencéphalogramme
 
 Correction officielle - 2020 R Q31 = A
 
@@ -6439,8 +6439,8 @@ Correction officielle - 2020 R Q31 = A
 
 32. Le bilan fait montre : NFS: GB : 18000/mm3 PNN:15000/mm3, HB: 13g/dl, Pq:150000/mm3, CRP: 200 mg, ASAT: 30 UI/L, ALAT: 25 UI/L, glycémie : 1 g/l, hémocultures : en cours, l'étude cytobactériologique du LCR : 500 éléments/mm3, examen direct : Cocci gram positif, culture en cours, chimie : albuminorachie: 0,60 g/l, glycorachie: 0,3g/l . Quel est votre diagnostic?
 
-A] Méningite à Listéria monocytogène
-B] Méningite à Hoemophilus influenzae
+A] Méningite à Listéria monocytogenes
+B] Méningite à Haemophilus influenzae
 C] Méningite à méningocoque B
 D] Méningite à méningocoque A
 E] Méningite à pneumocoque
@@ -6473,7 +6473,7 @@ Correction officielle - 2020 R Q34 = C
 
 # 2020 R Q35 - Les méningites infectieuses de l'adulte
 
-35. La méningite à Listéria monocytogène est suspectée devant :
+35. La méningite à Listéria monocytogenes est suspectée devant :
 
 A] La présence de Cocci gram positif au niveau du LCR
 B] La présence d'une sinusite
@@ -6490,8 +6490,8 @@ Correction officielle - 2020 R Q35 = E
 A] L'installation aiguë
 B] La paralysie des nerfs oculo-moteurs
 C] La prédominance des polynucléaires dans le LCR
-D] Une albuminorachie à 0,4 g/I .
-E] Une glucorachie à 0,5 g/1 pour une glycémie concomitante à 0,8 g/l
+D] Une albuminorachie à 0,4 g/l .
+E] Une glucorachie à 0,5 g/l pour une glycémie concomitante à 0,8 g/l
 
 Correction officielle - 2020 R Q36 = B
 
@@ -6509,7 +6509,7 @@ Correction officielle - 2020 R Q37 = C
 
 # 2020 R Q38 - Le paludisme infectieuse
 
-38. un bilan a été déjà demandé aux urgences : NFS: GB: 6000/mm3; Hb: 9 g/dl; Pq: 80000/mm3; lym: 1700/mm3; PNN: 4000/mm3, Urée: 0,7 g/l: créatinine: 35mg/1, ASAT: 70UI/L; ALAT: 100 UI/L, CRP: 90 mg/l . Quel est l'examen que vous allez demander pour confirmer votre diagnostic:
+38. un bilan a été déjà demandé aux urgences : NFS: GB: 6000/mm3; Hb: 9 g/dl; Pq: 80000/mm3; lym: 1700/mm3; PNN: 4000/mm3, Urée: 0,7 g/l: créatinine: 35mg/l, ASAT: 70UI/L; ALAT: 100 UI/L, CRP: 90 mg/l . Quel est l'examen que vous allez demander pour confirmer votre diagnostic:
 
 A] Sérologie de Widal et Félix
 B] Hémocultures
@@ -6527,7 +6527,7 @@ A] L'association céfotaxime-gentamicine
 B] La ciprofloxacine
 C] Artemeter-Lumefantrine : Coartem®
 D] Tamiflu® (antigrippal)
-E] L'amoxicjtfine
+E] L'amoxicilline
 
 Correction officielle - 2020 R Q39 = C
 
@@ -6733,7 +6733,7 @@ Correction officielle - 2019 N Q5 = A,D
 
 A] Le cotrimoxazole
 B] La pénicilline A
-C] Ladoxycycline
+C] La doxycycline
 D] La rifampicine
 E] La ceftriaxone
 
@@ -6781,7 +6781,7 @@ Correction officielle - 2019 N Q9 = C
 
 A] Anémie avec un taux d'hémoglobine à 8 g/dl
 B] Parasitémie à 2%
-C] Créatininémie à 40 mg/1
+C] Créatininémie à 40 mg/l
 D] Hyperlactatémie
 E] Hyperglycémie
 
@@ -6912,7 +6912,7 @@ Correction officielle - 2019 N Q20 = A,B,C,D
 21. Dans une septicémie à staphylocoque, les propositions suivantes sont justes :
 
 A] L'infection peut être communautaire
-B] L'infection peut êtr e liée aux soins
+B] L'infection peut être liée aux soins
 C] Une seule hémoculture positive à Staphylocoque aureus permet de retenir le diagnostic
 D] Une endocardite doit toujours être recherchée
 E] Le traitement se fait en ambulatoire
@@ -7055,7 +7055,7 @@ Correction officielle - 2019 N Q32 = A,D,E
 
 33. Giardia intestinalis agent de la giardiose se transmet à l'Homme par:
 
-A] Les aliments souillés par les trophozoites
+A] Les aliments souillés par les trophozoïtes
 B] l'eau contaminée par les kystes
 C] des transfusions de culot globulaire
 D] voie transplacentaire
@@ -7093,7 +7093,7 @@ Correction officielle - 2019 N Q35 = A,B,C,D
 
 A] La consommation du poisson mal cuit
 B] A partir des déjections du chat de compagnie
-C] A partir des excréments des chiens de cornragnie
+C] A partir des excréments des chiens de compagnie
 D] Lors de la transplantation d e moelle osseuse
 E] Entre le s homosexuels
 
@@ -7140,7 +7140,7 @@ Correction officielle - 2019 N Q39 = B,E
 40. Dans I' Ascaridiose, Ascaris lumbricoides:
 
 A] est transmis à l'enfant par des kystes infestants
-B] génère le syndrôme de Loeffler
+B] génère le syndrome de Loeffler
 C] donne une irritabilité et une insomnie
 D] est mis en évidence dans les selles à l'état adulte
 E] est mis en évidence dans les crachats à l'état kystique
@@ -7262,7 +7262,7 @@ Correction officielle - 2019 N Q49 = E
 A] Malassezia furfur
 B] Candida albicans
 C] Aspergillus fumigatus
-D] Pneumocystis jiroveci
+D] Pneumocystis jirovecii
 E] Cryptococcus neoformans
 
 Correction officielle - 2019 N Q50 = B
@@ -7277,7 +7277,7 @@ Correction officielle - 2019 N Q50 = B
 
 A] Projection du sang sur une plaie
 B] Piqûre par une aiguille creuse déjà utilisée sur un malade
-C] Coupure par bisturi lors d'un acte chirurgical
+C] Coupure par bistouri lors d'un acte chirurgical
 D] Projection du sang dans les yeux
 E] Piqûre profonde par une aiguille stérile
 
@@ -7518,7 +7518,7 @@ Correction officielle - 2019 R Q20 = E
 A] La vancomycine
 B] La doxycycline
 C] L'amoxicilline
-D] La céftriaxone
+D] La ceftriaxone
 E] La pénicilline G
 
 Correction officielle - 2019 R Q21 = A
@@ -7530,7 +7530,7 @@ Correction officielle - 2019 R Q21 = A
 A] L'ictère
 B] La toux productive
 C] Une protéinurie
-D] Les troubl es de repolarisation à I'ECG
+D] Les troubles de repolarisation à l'ECG
 E] L'injection conjonctivale
 
 Correction officielle - 2019 R Q22 = D
@@ -7697,8 +7697,8 @@ Correction officielle - 2019 R Q35 = A
 
 A] S'éloigner des chiens
 B] S'interdire la consommation du poisson fumé
-C] Eviter de consommer les légumes frais
-D] Eviter la consommation de la viande peu cuite
+C] Éviter de consommer les légumes frais
+D] Éviter la consommation de la viande peu cuite
 E] Être mise sous traitement prophylactique à base de Spiramycine
 
 Correction officielle - 2019 R Q36 = D
@@ -7861,7 +7861,7 @@ Correction officielle - 2019 R Q49 = D
 
 # 2019 R Q50 - Paludisme ou Malaria
 
-50. Dans votre démarche diagnostique, vous demandriez la recherche de :
+50. Dans votre démarche diagnostique, vous demanderiez la recherche de :
 
 A] Œufs d 'Ascaris lumbricoides dans les sel les
 B] Anticorps igM anti-Toxoplasma gondii
