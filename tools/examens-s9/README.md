@@ -4,6 +4,7 @@ Construit les 4 PDF de `docs/examens-s9/` (non déployés), un par module : les 
 session**, avec leur fiche de correction. À ne pas confondre avec `docs/annales-s9/` (QCM classés par cours).
 
 - `sessions.py` — ordre des sessions, pages de chaque scan, origine du corrigé.
+- `entetes.py` — édition texte : examen de la banque, en-tête relevé sur chaque scan, figures, coquilles corrigées à la mise en page.
 - `scans.py` — nettoyage pour l'impression N&B (fond blanc, bords noirs, filigrane). La page d'origine reste entière :
   ni recadrage, ni déplacement.
 - `build.py` — sommaire cliquable d'une page, sujets et grilles recomposés à la mise en page de la faculté, signets,
@@ -15,7 +16,10 @@ session**, avec leur fiche de correction. À ne pas confondre avec `docs/annales
 
 Un sujet ou une grille recomposés le disent toujours sur la page : ce ne sont pas des originaux.
 
-    python3 build.py <travail> [orl gyn psy urg]   # Python 3 + pymupdf, pillow, numpy, scipy ; Node + Playwright
+Deux éditions : `S9_Examens_<module>.pdf` (scans d'origine) et `S9_Examens_<module>_Texte.pdf` (`--texte` : 70 sessions
+composées depuis le texte de la banque, 32 encore en scan ou retranscrites). Même sommaire, mêmes corrigés.
+
+    python3 build.py <travail> [orl gyn psy urg] [--texte]   # Python 3 + pymupdf, pillow, numpy, scipy ; Node + Playwright
     python3 verifie.py <travail>
 
 `<travail>` contient `src/<nom>.pdf` (scans : `orlN orlO gynN gynO gynR26 psyN psyO urgN urgO`, N = récents, O = anciens)

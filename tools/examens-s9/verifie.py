@@ -7,8 +7,11 @@ def test(c, *m):
     global ko
     if not c: ko += 1; print('  ÉCHEC', *m)
 BR = bruts()
-for mod, M in MODULES.items():
-    d = pymupdf.open(RAC/'docs/examens-s9'/M['fichier']); n = len(d); Q = banque(M['cle']); T = d.get_toc()
+for ed, mod, M in [(t, *x) for t in (0, 1) for x in MODULES.items()]:
+    if ed:
+        for s in M['sessions']:
+            if s['titre'] in ENTETES[mod]: s.update(orig=ENTETES[mod][s['titre']][0], src=None)
+    d = pymupdf.open(RAC/'docs/examens-s9'/(M['fichier'].replace('.pdf', '_Texte.pdf') if ed else M['fichier'])); n = len(d); Q = banque(M['cle']); T = d.get_toc()
     ss = {}; cur = None
     for lv, t, p in T[1:]:
         if lv == 1: cur = ss.setdefault(t, {})
@@ -31,9 +34,14 @@ for mod, M in MODULES.items():
             fin = v.get('C', n+1); tx = '\n'.join(d[p].get_text() for p in range(v['S']-1, fin-1)); N = 42 if s['note'] == 'F' else 50
             a = STY[mod][0].format('X')[-1]; nums = [int(x) for x in re.findall(rf'^\s*(\d+)\*?{re.escape(a)}', tx, re.M)]
             manq = [k for k in range(1, N+1) if k not in nums]; test(not manq, s['titre'], 'questions absentes', manq)
+            if s.get('orig'):   # chaque proposition de la banque est imprimée
+                pl = re.sub(r'\W', '', tx)
+                for q in Q:
+                    if q['exam'] == s['orig'] and (mod, s['titre'], q['qn']) not in {**FIGURES, **TABLEAUX}:
+                        for o in q['options']: test(re.sub(r'\W', '', net(o['text']))[:40] in pl, 'texte perdu', s['titre'], q['qn'], o['text'][:50])
         if s['banque'] and s['corr'] == 'banque':  # croix dessinées dans la grille = banque
             nb += 1; g = grille(mod, s, Q, BR)
             for q in Q:
                 if q['exam'] == s['banque'] and g[q['qn']][1] != 'ann': test(g[q['qn']][0] == ''.join(q['correct']), 'grille', s['titre'], q['qn'])
-    print(f'{mod} : {n} pages, {len(ss)} sessions, {len(som)} boutons, {nb} grilles banque, {len(d[0].get_images())} image(s) p.1')
+    print(f'{mod}{" texte" if ed else ""} : {n} pages, {len(ss)} sessions, {len(som)} boutons, {nb} grilles banque, {len(d[0].get_images())} image(s) p.1')
 print('OK' if not ko else f'{ko} échec(s)'); sys.exit(bool(ko))
