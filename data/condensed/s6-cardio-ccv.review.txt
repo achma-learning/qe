@@ -184,3 +184,88 @@ case: Mai 2022#20, Mai 2022#21 | Juin 2023#17, Juin 2023#18
 case: Mai 2020#6, Mai 2020#7
 case: Juin 2023#27, Juin 2023#28
 case: Décembre 2024#34, Décembre 2024#35, Décembre 2024#36
+
+# --- sessions ajoutées après coup (décembre 2026), relues à la main dans la décision JSON ---
+# split: Ratt 2025#20
+# split: Décembre 2024#20
+# join Mai 2024#1 Exceptionnelle Décembre 2024#1
+# join Juin 19#28 Exceptionnelle Décembre 2024#2
+# join Juin 2024#4 Exceptionnelle Décembre 2024#4
+# join Décembre 2024#5 Exceptionnelle Décembre 2024#5
+# join Juin 19#33 Exceptionnelle Décembre 2024#6
+# join Juin 2024#6 Exceptionnelle Décembre 2024#7
+# join Juin 19#35 Exceptionnelle Décembre 2024#8
+# join Mai 2022#10 Exceptionnelle Décembre 2024#9
+# join Mai 2022#12 Exceptionnelle Décembre 2024#10
+# join Décembre 2024#11 Exceptionnelle Décembre 2024#12
+# join Juin 19#37 Exceptionnelle Décembre 2024#13
+# join Juin 19#36 Exceptionnelle Décembre 2024#14
+# join Décembre 2024#15 Exceptionnelle Décembre 2024#15
+# join Décembre 2024#16 Exceptionnelle Décembre 2024#16
+# join Novembre 2024#17 Exceptionnelle Décembre 2024#17
+# join Décembre 2024#18 Exceptionnelle Décembre 2024#18
+# join Juin 2024#20 Exceptionnelle Décembre 2024#19
+# join Décembre 2024#20 Exceptionnelle Décembre 2024#20
+# join Novembre 2024#21 Exceptionnelle Décembre 2024#21
+# join Décembre 2024#22 Exceptionnelle Décembre 2024#22
+# join Mai 2024#23 Exceptionnelle Décembre 2024#23
+# join Mai 2024#26 Exceptionnelle Décembre 2024#26
+# join Juin 2025#31 Exceptionnelle Décembre 2024#31
+# join Novembre 2024#32 Exceptionnelle Décembre 2024#32
+# join Juin 2024#33 Exceptionnelle Décembre 2024#33
+# join Novembre 2024#34 Exceptionnelle Décembre 2024#34
+# join Mai 2020#13 Exceptionnelle Décembre 2024#35
+# join Novembre 2024#36 Exceptionnelle Décembre 2024#36
+# join Mai 2024#38 Exceptionnelle Décembre 2024#37
+# join Juin 2025#38 Exceptionnelle Décembre 2024#38
+# join Juin 2025#40 Exceptionnelle Décembre 2024#40
+# join Mai 2022#42 Exceptionnelle Décembre 2024#41
+# join Mai 2022#43 Exceptionnelle Décembre 2024#42
+# join Mai 2022#44 Exceptionnelle Décembre 2024#43
+# join Mai 2022#45 Exceptionnelle Décembre 2024#44
+# join Juin 2023#47 Exceptionnelle Décembre 2024#45
+# join Juin 2023#48 Exceptionnelle Décembre 2024#46
+# join Juin 2024#49 Exceptionnelle Décembre 2024#47
+# join Juin 2024#46 Exceptionnelle Décembre 2024#48
+# join Juin 2024#47 Exceptionnelle Décembre 2024#49
+# join Décembre 2024#1 Juin 2022#2
+# join Ratt 2025#4 Juin 2022#3
+# join Juin 19#31 Juin 2022#4
+# join Mai 19#33 Juin 2022#5
+# join Mai 2023#6 Juin 2022#6
+# join Décembre 2024#5 Juin 2022#7
+# join Décembre 2024#7 Juin 2022#8
+# join Mai 2022#9 Juin 2022#9
+# join Décembre 2024#9 Juin 2022#10
+# join Décembre 2024#10 Juin 2022#11
+# join Décembre 2024#11 Juin 2022#13
+# join Mai 2020#36 Juin 2022#14
+# join Ratt 2025#14 Juin 2022#15
+# join Juin 2020#38 Juin 2022#16
+# join Mai 19#6 Juin 2022#28
+# join Mai 2024#27 Juin 2022#29
+# join Mai 2024#28 Juin 2022#30
+# join Mai 2022#31 Juin 2022#31
+# join Mai 2024#30 Juin 2022#32
+# join Mai 2024#31 Juin 2022#33
+# join Mai 2024#32 Juin 2022#34
+# join Mai 2024#33 Juin 2022#35
+# join Mai 2024#34 Juin 2022#36
+# join Mai 2024#35 Juin 2022#37
+# join Mai 2024#36 Juin 2022#38
+# join Ratt 2025#37 Juin 2022#39
+# join Novembre 2024#38 Juin 2022#40
+# join Juin 2024#41 Juin 2022#41
+# join Juin 2024#42 Juin 2022#42
+# join Juin 2024#43 Juin 2022#43
+# join Ratt 2025#43 Juin 2022#44
+# join Juin 2024#44 Juin 2022#45
+# join Juin 2024#45 Juin 2022#46
+# join Novembre 2024#48 Juin 2022#48
+# join Juin 2025#45 Juin 2022#50
+# case (répétition de Mai 2024#24): Exceptionnelle Décembre 2024#24, Exceptionnelle Décembre 2024#25
+# case: Juin 2022#17, Juin 2022#18, Juin 2022#19
+# case: Juin 2022#20, Juin 2022#21
+# case: Juin 2022#22, Juin 2022#23, Juin 2022#24
+# case: Juin 2022#25, Juin 2022#26, Juin 2022#27
+# invert: Exceptionnelle Décembre 2024#43, Juin 2022#41, Juin 2022#43

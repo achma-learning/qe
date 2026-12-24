@@ -5,8 +5,9 @@ option --texte : édition texte (*_Texte.pdf), sujets recomposés depuis la banq
 Le dossier de travail contient src/<nom>.pdf (scans) et ocr/<nom>-PPP.pdf (calque texte Tesseract)."""
 import io, sys, re, json, html, base64, subprocess, pathlib
 from concurrent.futures import ProcessPoolExecutor
-import pymupdf
+import numpy as np, pymupdf
 from PIL import Image
+from scipy import ndimage as nd
 import scans
 SEM, W = sys.argv[1], pathlib.Path(sys.argv[2]).resolve()
 ICI = pathlib.Path(__file__).resolve().parent; RAC = ICI.parent.parent; DOC = RAC/f'docs/examens-{SEM}'
@@ -169,7 +170,12 @@ def figure(mod, s, q):
         g = pymupdf.open(W/f'src/{f}.pdf')[p-1]; r = g.rect
         px = g.get_pixmap(dpi=250, colorspace='gray', clip=pymupdf.Rect(a*r.width, b*r.height, c*r.width, d*r.height))
         if SEM == 's9': o += f'<img class=fig src="data:image/png;base64,{base64.b64encode(px.tobytes()).decode()}">'; continue
-        im = Image.frombytes('L', (px.width, px.height), px.samples).point(lambda v: max(0, min(255, (v-45)*255//155)))     # fond blanc, traits noirs
+        im = Image.frombytes('L', (px.width, px.height), px.samples)
+        if (f, p) in FORT:       # photo sombre : l'encre est mesurée par rapport au papier qui l'entoure
+            z = np.asarray(im, np.float32); bg = nd.gaussian_filter(nd.percentile_filter(z[::4, ::4], 80, size=31), 9)
+            bg = nd.zoom(bg, (z.shape[0]/bg.shape[0], z.shape[1]/bg.shape[1]), order=1)
+            im = Image.fromarray((np.clip((z/np.maximum(bg, 40)-.62)/.30, 0, 1)*255).astype(np.uint8))
+        else: im = im.point(lambda v: max(0, min(255, (v-45)*255//155)))     # fond blanc, traits noirs
         bf = io.BytesIO(); im.save(bf, 'PNG', optimize=True)
         o += f'<img class="fig2{" lg2" if im.width > 2.3*im.height else ""}" src="data:image/png;base64,{base64.b64encode(bf.getvalue()).decode()}">'+(f'<div class=leg>{esc(lg[0])}</div>' if lg else '')
     return o

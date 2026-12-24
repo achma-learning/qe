@@ -7,8 +7,8 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s6/S6_Examens_Pathologie-Cardiovasculaire_Texte.pdf",
-     "pages": 227,
-     "mo": 15.9
+     "pages": 231,
+     "mo": 13.1
     },
     "original": {
      "file": "docs/examens-s6/S6_Examens_Pathologie-Cardiovasculaire.pdf",
@@ -48,7 +48,7 @@ window.QE_POLY = {
     "texte": {
      "file": "docs/examens-s6/S6_Examens_Pathologie-Respiratoire_Texte.pdf",
      "pages": 172,
-     "mo": 24.0
+     "mo": 22.6
     },
     "original": {
      "file": "docs/examens-s6/S6_Examens_Pathologie-Respiratoire.pdf",

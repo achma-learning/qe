@@ -4,6 +4,7 @@
  "note": "Edit by re-running tools/condense-apply.js, or by hand: groups = merged questions, cases = clinical cases (show = displayed as-is, rep = same case in other sessions), invert = negative-stem questions whose key is flipped before voting.",
  "groups": [
   [
+   "Exceptionnelle Décembre 2024#44",
    "Décembre 2024#44",
    "Mai 2024#50",
    "Juin 2023#43",
@@ -11,11 +12,13 @@
    "Mai 2022#45"
   ],
   [
+   "Juin 2022#46",
    "Novembre 2024#44",
    "Juin 2024#45",
    "Juin 2023#46"
   ],
   [
+   "Juin 2022#45",
    "Novembre 2024#43",
    "Juin 2024#44"
   ],
@@ -32,12 +35,14 @@
    "Juin 19#47"
   ],
   [
+   "Exceptionnelle Décembre 2024#16",
    "Juin 2025#16",
    "Décembre 2024#16",
    "Novembre 2024#16",
    "Juin 2024#15"
   ],
   [
+   "Exceptionnelle Décembre 2024#15",
    "Décembre 2024#15",
    "Novembre 2024#15",
    "Mai 2024#15"
@@ -47,6 +52,8 @@
    "Mai 2024#16"
   ],
   [
+   "Juin 2022#43",
+   "Exceptionnelle Décembre 2024#42",
    "Ratt 2025#46",
    "Décembre 2024#41",
    "Juin 2024#43",
@@ -56,6 +63,9 @@
    "Mai 2022#43"
   ],
   [
+   "Juin 2022#50",
+   "Juin 2022#42",
+   "Exceptionnelle Décembre 2024#41",
    "Mai 2024#47",
    "Juin 2023#41",
    "Mai 2023#41",
@@ -79,6 +89,8 @@
    "Juin 2021#49"
   ],
   [
+   "Juin 2022#33",
+   "Juin 2022#32",
    "Décembre 2024#31",
    "Novembre 2024#31",
    "Juin 2024#31",
@@ -92,6 +104,8 @@
    "Mai 2024#30"
   ],
   [
+   "Juin 2022#35",
+   "Exceptionnelle Décembre 2024#32",
    "Juin 2025#32",
    "Décembre 2024#32",
    "Novembre 2024#32",
@@ -106,6 +120,7 @@
    "Mai 2021#35"
   ],
   [
+   "Exceptionnelle Décembre 2024#31",
    "Mai 2021#5",
    "Juin 2020#23",
    "Juin 19#17",
@@ -126,6 +141,7 @@
    "Juin 19#46"
   ],
   [
+   "Exceptionnelle Décembre 2024#49",
    "Ratt 2025#47",
    "Juin 2025#48",
    "Mai 2024#45",
@@ -133,12 +149,15 @@
    "Juin 2021#42"
   ],
   [
+   "Juin 2022#48",
+   "Exceptionnelle Décembre 2024#48",
    "Juin 2024#46",
    "Novembre 2024#48",
    "Décembre 2024#48",
    "Mai 2021#43"
   ],
   [
+   "Exceptionnelle Décembre 2024#46",
    "Mai 2022#50",
    "Juin 2023#48",
    "Juin 2021#45"
@@ -155,6 +174,7 @@
    "Mai 2022#47"
   ],
   [
+   "Juin 2022#28",
    "Mai 2021#10",
    "Juin 19#19",
    "Mai 19#6"
@@ -176,6 +196,7 @@
    "Mai 19#7"
   ],
   [
+   "Exceptionnelle Décembre 2024#26",
    "Juin 2025#26",
    "Juin 2024#26",
    "Mai 2024#26"
@@ -192,6 +213,7 @@
    "Ratt 2025#29"
   ],
   [
+   "Juin 2022#31",
    "Novembre 2024#29",
    "Juin 2024#29",
    "Mai 2024#29",
@@ -213,6 +235,7 @@
    "Mai 2020#5"
   ],
   [
+   "Exceptionnelle Décembre 2024#33",
    "Juin 2025#33",
    "Décembre 2024#33",
    "Novembre 2024#33",
@@ -224,10 +247,12 @@
    "Juin 2023#33"
   ],
   [
+   "Juin 2022#29",
    "Mai 2023#33",
    "Mai 2024#27"
   ],
   [
+   "Juin 2022#30",
    "Novembre 2024#28",
    "Juin 2024#28",
    "Mai 2024#28",
@@ -267,17 +292,21 @@
    "Juin 2024#35"
   ],
   [
+   "Juin 2022#37",
+   "Exceptionnelle Décembre 2024#40",
    "Juin 2025#40",
    "Juin 19#8",
    "Mai 2024#35",
    "Mai 2022#37"
   ],
   [
+   "Exceptionnelle Décembre 2024#36",
    "Juin 2025#36",
    "Novembre 2024#36",
    "Juin 2024#36"
   ],
   [
+   "Juin 2022#38",
    "Ratt 2025#36",
    "Mai 2023#37",
    "Mai 2022#38",
@@ -294,6 +323,8 @@
    "Mai 2021#37"
   ],
   [
+   "Juin 2022#36",
+   "Exceptionnelle Décembre 2024#34",
    "Novembre 2024#34",
    "Juin 2024#34",
    "Mai 2024#34"
@@ -340,6 +371,7 @@
    "Mai 19#35"
   ],
   [
+   "Juin 2022#8",
    "Décembre 2024#7",
    "Novembre 2024#6",
    "Mai 2024#5",
@@ -347,6 +379,7 @@
    "Ratt 2025#7"
   ],
   [
+   "Exceptionnelle Décembre 2024#6",
    "Décembre 2024#8",
    "Juin 19#33"
   ],
@@ -357,6 +390,7 @@
    "Juin 2020#29"
   ],
   [
+   "Juin 2022#6",
    "Mai 2023#6",
    "Juin 2021#23"
   ],
@@ -387,6 +421,7 @@
    "Mai 2020#35"
   ],
   [
+   "Juin 2022#10",
    "Juin 2025#9",
    "Décembre 2024#9",
    "Juin 2020#35"
@@ -396,6 +431,7 @@
    "Mai 2024#9"
   ],
   [
+   "Exceptionnelle Décembre 2024#9",
    "Mai 2022#10",
    "Mai 2021#18",
    "Ratt 2025#9",
@@ -412,6 +448,8 @@
    "Juin 2021#18"
   ],
   [
+   "Juin 2022#15",
+   "Exceptionnelle Décembre 2024#14",
    "Juin 2025#14",
    "Ratt 2025#14",
    "Décembre 2024#14",
@@ -428,6 +466,8 @@
    "Mai 19#37"
   ],
   [
+   "Juin 2022#13",
+   "Exceptionnelle Décembre 2024#12",
    "Juin 2025#11",
    "Décembre 2024#11",
    "Juin 2024#11",
@@ -496,6 +536,7 @@
    "Mai 2024#4"
   ],
   [
+   "Exceptionnelle Décembre 2024#4",
    "Novembre 2024#4",
    "Juin 2024#4"
   ],
@@ -518,6 +559,7 @@
    "Juin 2020#28"
   ],
   [
+   "Exceptionnelle Décembre 2024#45",
    "Juin 2023#47",
    "Mai 2022#49",
    "Juin 2021#41",
@@ -545,6 +587,7 @@
    "Mai 2022#48"
   ],
   [
+   "Exceptionnelle Décembre 2024#47",
    "Juin 2025#50",
    "Juin 2024#49"
   ],
@@ -604,6 +647,9 @@
    "Mai 2020#26"
   ],
   [
+   "Juin 2022#40",
+   "Exceptionnelle Décembre 2024#38",
+   "Exceptionnelle Décembre 2024#37",
    "Juin 2025#38",
    "Décembre 2024#38",
    "Novembre 2024#38",
@@ -612,6 +658,7 @@
    "Mai 2022#40"
   ],
   [
+   "Juin 2022#39",
    "Ratt 2025#37",
    "Décembre 2024#37",
    "Novembre 2024#37",
@@ -621,6 +668,7 @@
    "Ratt 2025#40"
   ],
   [
+   "Juin 2022#34",
    "Mai 2024#39",
    "Juin 2023#32",
    "Mai 2023#32",
@@ -651,6 +699,8 @@
    "Mai 2021#23"
   ],
   [
+   "Juin 2022#7",
+   "Exceptionnelle Décembre 2024#5",
    "Juin 2025#6",
    "Décembre 2024#5",
    "Juin 2023#5",
@@ -670,6 +720,7 @@
    "Ratt 2025#19"
   ],
   [
+   "Exceptionnelle Décembre 2024#19",
    "Décembre 2024#19",
    "Juin 2024#20"
   ],
@@ -678,15 +729,12 @@
    "Novembre 2024#19"
   ],
   [
-   "Ratt 2025#20",
-   "Décembre 2024#20"
-  ],
-  [
    "Novembre 2024#20",
    "Juin 2024#21",
    "Mai 2024#19"
   ],
   [
+   "Exceptionnelle Décembre 2024#21",
    "Décembre 2024#21",
    "Novembre 2024#21",
    "Mai 2024#20",
@@ -704,6 +752,7 @@
    "Juin 2023#19"
   ],
   [
+   "Exceptionnelle Décembre 2024#17",
    "Décembre 2024#17",
    "Novembre 2024#17",
    "Juin 2024#18",
@@ -719,6 +768,7 @@
    "Juin 2024#23"
   ],
   [
+   "Exceptionnelle Décembre 2024#23",
    "Novembre 2024#23",
    "Mai 2024#23"
   ],
@@ -735,6 +785,8 @@
    "Juin 2025#41"
   ],
   [
+   "Juin 2022#41",
+   "Exceptionnelle Décembre 2024#43",
    "Mai 2024#49",
    "Mai 2022#44",
    "Novembre 2024#42",
@@ -751,6 +803,82 @@
   [
    "Mai 2021#45",
    "Mai 19#45"
+  ],
+  [
+   "Exceptionnelle Décembre 2024#1",
+   "Mai 2024#1"
+  ],
+  [
+   "Exceptionnelle Décembre 2024#2",
+   "Juin 19#28"
+  ],
+  [
+   "Exceptionnelle Décembre 2024#7",
+   "Juin 2024#6"
+  ],
+  [
+   "Exceptionnelle Décembre 2024#8",
+   "Juin 19#35"
+  ],
+  [
+   "Exceptionnelle Décembre 2024#10",
+   "Mai 2022#12"
+  ],
+  [
+   "Exceptionnelle Décembre 2024#13",
+   "Juin 19#37"
+  ],
+  [
+   "Exceptionnelle Décembre 2024#18",
+   "Décembre 2024#18"
+  ],
+  [
+   "Exceptionnelle Décembre 2024#20",
+   "Décembre 2024#20"
+  ],
+  [
+   "Exceptionnelle Décembre 2024#22",
+   "Décembre 2024#22"
+  ],
+  [
+   "Exceptionnelle Décembre 2024#35",
+   "Mai 2020#13"
+  ],
+  [
+   "Juin 2022#2",
+   "Décembre 2024#1"
+  ],
+  [
+   "Juin 2022#3",
+   "Ratt 2025#4"
+  ],
+  [
+   "Juin 2022#4",
+   "Juin 19#31"
+  ],
+  [
+   "Juin 2022#5",
+   "Mai 19#33"
+  ],
+  [
+   "Juin 2022#9",
+   "Mai 2022#9"
+  ],
+  [
+   "Juin 2022#11",
+   "Décembre 2024#10"
+  ],
+  [
+   "Juin 2022#14",
+   "Mai 2020#36"
+  ],
+  [
+   "Juin 2022#16",
+   "Juin 2020#38"
+  ],
+  [
+   "Juin 2022#44",
+   "Ratt 2025#43"
   ]
  ],
  "cases": [
@@ -895,7 +1023,9 @@
    ],
    "rep": [
     "Novembre 2024#24",
-    "Novembre 2024#25"
+    "Novembre 2024#25",
+    "Exceptionnelle Décembre 2024#24",
+    "Exceptionnelle Décembre 2024#25"
    ]
   },
   {
@@ -1003,6 +1133,37 @@
     "Décembre 2024#36"
    ],
    "rep": []
+  },
+  {
+   "show": [
+    "Juin 2022#17",
+    "Juin 2022#18",
+    "Juin 2022#19"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Juin 2022#20",
+    "Juin 2022#21"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Juin 2022#22",
+    "Juin 2022#23",
+    "Juin 2022#24"
+   ],
+   "rep": []
+  },
+  {
+   "show": [
+    "Juin 2022#25",
+    "Juin 2022#26",
+    "Juin 2022#27"
+   ],
+   "rep": []
   }
  ],
  "invert": [
@@ -1021,6 +1182,9 @@
   "Juin 2023#21",
   "Mai 2024#49",
   "Mai 2022#44",
-  "Juin 2024#41"
+  "Juin 2024#41",
+  "Exceptionnelle Décembre 2024#43",
+  "Juin 2022#41",
+  "Juin 2022#43"
  ]
 }
