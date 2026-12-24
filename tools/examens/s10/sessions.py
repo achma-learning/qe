@@ -114,3 +114,13 @@ MODULES = {
 TAMPONS = {}
 # photos froissées et photocopies très grises (> 10 % de gris après le nettoyage normal)
 FORT = {('syn', p) for p in [*r(38,43), 97, 105, *r(116,123), *r(150,156), 157]} | {('pub', 123), ('leg', 70), ('leg', 130), ('leg', 131), ('leg', 133), ('leg', 165)}
+# précisions imprimées sous la fiche officielle (elle reste intacte)
+_DE = " : la fiche coche D et E, ce qui se contredit (E = « Aucune réponse n’est juste »). Réponse retenue : C et D, comme sur la fiche officielle de juin 2024 pour la même question."
+NOTES = {
+ ('leg', 'Juillet 2020'): 'Q43'+_DE,
+ ('leg', 'Mai 2021'): 'Q42'+_DE,
+ ('leg', 'Janvier 2018, médecine légale et du travail'): 'Q11 : aucune case n’est cochée sur la fiche et aucune proposition n’est exacte telle qu’imprimée. Réponse probable : E, si « manche » est mis pour « lame ».',
+ ('pub', 'Janvier 2021'): 'Q50 : le sujet d’origine imprime « C. Vrai » et « D. Faux ». La case D cochée veut donc dire Faux.',
+ ('syn', 'Septembre 2020'): 'Q45 : la question demande la réponse fausse, et la fiche coche les propositions vraies (A, B, C, E). La réponse fausse est D.',
+ ('syn', 'Juin 2026 (2e session)'): 'Q27 : aucune case n’est cochée sur la fiche. Réponse probable : A et D (méningite tuberculeuse : corticoïdes ; 40 kg : 3 comprimés d’ERPK4 par jour).',
+}

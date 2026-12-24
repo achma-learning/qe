@@ -13,6 +13,7 @@ ICI = pathlib.Path(__file__).resolve().parent; RAC = ICI.parent.parent; DOC = RA
 sys.path.insert(0, str(ICI/SEM))
 import sessions
 from sessions import MODULES, TAMPONS
+NOTES = getattr(sessions, 'NOTES', {})
 import entetes
 from entetes import ENTETES, TABLEAUX, FIGURES, ARTEFACTS, STY, STYLE
 FORT = getattr(sessions, 'FORT', set())       # pages très grises : nettoyage renforcé
@@ -263,8 +264,14 @@ def bouton(pg, x1, txt, cible, plein=False):
     w = fb.text_length(txt, 7.6)+14; r = pymupdf.Rect(x1-w, 13, x1, 28)
     pg.draw_rect(r, color=0, fill=.89 if plein else None, width=.8, radius=.3)
     pg.insert_text((r.x0+7, 23.2), txt, fontsize=7.6, fontname='ib', fontfile=FB, color=0)
-    pg.insert_link({'kind': pymupdf.LINK_GOTO, 'from': r, 'page': cible-1, 'to': pymupdf.Point(0, 0)}); return r.x0-6
-def habille(pg, M, titre, partie, num, total, autre):
+    pg.insert_link({'kind': pymupdf.LINK_GOTO, 'from': r+(-3, -10, 3, 6), 'page': cible-1, 'to': pymupdf.Point(0, 0)}); return r.x0-6   # zone plus haute que le bouton : visée au doigt
+def liens_uniques(d):
+    """Un objet lien par page. Sans cela, l'enregistrement fusionne les boutons identiques en un seul objet partagé par
+    toutes les pages : interdit par la norme (ISO 32000, 12.5.2), et beaucoup de lecteurs ne l'activent que sur la première."""
+    for pg in d:
+        for k, x in enumerate(re.findall(r'(\d+) 0 R', d.xref_get_key(pg.xref, 'Annots')[1])):   # get_links() oublie la page encore ouverte
+            d.xref_set_key(int(x), 'P', f'{pg.xref} 0 R'); d.xref_set_key(int(x), 'NM', f'(p{pg.number+1}-{k})')
+def habille(pg, M, titre, partie, num, total, autre, note=''):
     for f, ff in (('ir', FR), ('ib', FB)): pg.insert_font(fontname=f, fontfile=ff)
     x = bouton(pg, 565, 'Sommaire', 1, True)
     if autre: x = bouton(pg, x, *autre)
@@ -272,6 +279,9 @@ def habille(pg, M, titre, partie, num, total, autre):
     pg.insert_text((30+fb.text_length(titre, 9.4)+7, 23.2), partie, fontsize=8, fontname='ir', fontfile=FR)
     pg.draw_line((30, 33), (565, 33), color=0, width=.6)
     pg.insert_text((30, 833), f'{SEM.upper()} · {M["court"]}', fontsize=7.4, fontname='ir', fontfile=FR)
+    if note:   # précision ajoutée quand la fiche officielle est vide, se contredit ou demande une lecture
+        r = pymupdf.Rect(30, 802.5, 565, 823.5); pg.draw_rect(r, color=0, fill=1, width=.6, radius=.12)
+        assert pg.insert_textbox(r+(6, 1.2, -6, 1), 'Note QE (non officielle). '+note, fontsize=7, fontname='ir', fontfile=FR) >= 0, titre
     t = f'{num} / {total}'; pg.insert_text((565-fb.text_length(t, 8), 833), t, fontsize=8, fontname='ib', fontfile=FB)
 def construit(mod, pool, tx=False):
     M = MODULES[mod]; Q = banque(M['cle']); BR = bruts(); d = W/f'html-{mod}{"-t" if tx else ""}'; jobs = {}
@@ -323,14 +333,14 @@ def construit(mod, pool, tx=False):
             o = pymupdf.open(W/(f'ocr/{x[0]}-{x[1]:03d}.pdf' if not x[2] else f'ocr/{x[0]}-{x[1]:03d}r.pdf')); R = o[0].rect
             pg.show_pdf_page(r, o, 0, clip=pymupdf.Rect(b[0]*R.width/w, b[1]*R.height/h, b[2]*R.width/w, b[3]*R.height/h), keep_proportion=False)
             pg.insert_image(r, stream=im)
-        habille(pg, M, s['titre'], ('Sujet' + (f' · {k+1}/{nb}' if nb > 1 else '')) if t == 'S' else 'Corrigé recopié par des étudiants, non officiel' if s.get('recopie') else 'Corrigé', no, total, (('Corrigé', pc) if pc else None) if t == 'S' else ('Sujet', ps))
+        habille(pg, M, s['titre'], ('Sujet' + (f' · {k+1}/{nb}' if nb > 1 else '')) if t == 'S' else 'Corrigé recopié par des étudiants, non officiel' if s.get('recopie') else 'Corrigé', no, total, (('Corrigé', pc) if pc else None) if t == 'S' else ('Sujet', ps), NOTES.get((mod, s['titre']), '') if t == 'C' else '')
     toc = [[1, 'Sommaire', 1]]
     for e in L:
         toc.append([1, e['titre'], e['ps']]); toc.append([2, 'Sujet', e['ps']])
         if e['pc']: toc.append([2, e['lc'], e['pc']])
     out.set_toc(toc, collapse=1); out.set_metadata({'title': f'Examens {SEM.upper()} – {M["court"]}', 'subject': 'Recueil des examens et corrigés, 5e année, FMPM', 'keywords': f'{SEM.upper()}, FMPM, examens, corrigés'})
     out.set_pagemode('UseOutlines'); c = DOC/(M['fichier'].replace('.pdf', '_Texte.pdf') if tx else M['fichier']); c.parent.mkdir(exist_ok=True)
-    out.subset_fonts(); out.save(c, garbage=4, deflate=True, use_objstms=1); print(mod, total, 'p.', round(c.stat().st_size/1e6, 1), 'Mo')
+    out.subset_fonts(); liens_uniques(out); out.save(c, garbage=4, deflate=True, use_objstms=1); print(mod, total, 'p.', round(c.stat().st_size/1e6, 1), 'Mo')
 if __name__ == '__main__':
     tx = '--texte' in sys.argv
     with ProcessPoolExecutor(4) as pool:

@@ -1,17 +1,33 @@
 #!/usr/bin/env python3
 """Contrôle des 4 recueils : python3 verifie.py <s9|s10> <travail>"""
-import sys, re
+import sys, re, pypdfium2, pypdfium2.raw as pdfium
 from build import *
 ko = 0
 def test(c, *m):
     global ko
     if not c: ko += 1; print('  ÉCHEC', *m)
+def clics(chemin, d):
+    """Chaque bouton, sur chaque page : objet lien propre à la page, puis clic au centre avec un second moteur (PDFium)."""
+    vus = set(); p2 = pypdfium2.PdfDocument(chemin); nb = 0
+    for pg in d:
+        t, v = d.xref_get_key(pg.xref, 'Annots'); v = d.xref_object(int(v.split()[0])) if t == 'xref' else v
+        ids = {int(x) for x in re.findall(r'(\d+) 0 R', v)}; test(not ids & vus, 'lien partagé entre pages', pg.number+1); vus |= ids
+        for x in ids: test(d.xref_get_key(x, 'P')[1] == f'{pg.xref} 0 R', 'lien sans page', pg.number+1)
+        b = {w[4]: w for w in pg.get_text('words', clip=(400, 0, 595, 33))} if pg.number else {}; q = p2[pg.number]; h = q.get_height()
+        if pg.number: test('Sommaire' in b, 'bouton Sommaire absent', pg.number+1)
+        for l in pg.get_links():
+            r = l['from']; k = pdfium.FPDFLink_GetLinkAtPoint(q, (r.x0+r.x1)/2, h-(r.y0+r.y1)/2); test(k, 'clic sans effet', pg.number+1)
+            if k: nb += 1; test(pdfium.FPDFDest_GetDestPageIndex(p2, pdfium.FPDFLink_GetDest(p2, k)) == l['page'], 'mauvaise page', pg.number+1)
+        if 'Sommaire' in b:
+            w = b['Sommaire']; k = pdfium.FPDFLink_GetLinkAtPoint(q, (w[0]+w[2])/2, h-(w[1]+w[3])/2)
+            test(k and pdfium.FPDFDest_GetDestPageIndex(p2, pdfium.FPDFLink_GetDest(p2, k)) == 0, 'Sommaire inactif', pg.number+1)
+    return nb
 BR = bruts()
 for ed, mod, M in [(t, *x) for t in (0, 1) for x in MODULES.items()]:
     if ed:
         for s in M['sessions']:
             if s['titre'] in ENTETES[mod]: s.update(orig=ENTETES[mod][s['titre']][0], src=None)
-    d = pymupdf.open(DOC/(M['fichier'].replace('.pdf', '_Texte.pdf') if ed else M['fichier'])); n = len(d); Q = banque(M['cle']); T = d.get_toc()
+    f = DOC/(M['fichier'].replace('.pdf', '_Texte.pdf') if ed else M['fichier']); d = pymupdf.open(f); n = len(d); nc = clics(f, d); Q = banque(M['cle']); T = d.get_toc()
     ss = {}; cur = None
     for lv, t, p in T[1:]:
         if lv == 1: cur = ss.setdefault(t, {})
@@ -47,5 +63,5 @@ for ed, mod, M in [(t, *x) for t in (0, 1) for x in MODULES.items()]:
             nb += 1; g = grille(mod, s, Q, BR)
             for q in Q:
                 if q['exam'] == s['banque'] and g[q['qn']][1] != 'ann': test(g[q['qn']][0] == ''.join(q['correct']), 'grille', s['titre'], q['qn'])
-    print(f'{mod}{" texte" if ed else ""} : {n} pages, {len(ss)} sessions, {len(som)} boutons, {nb} grilles banque, {prop} propositions relues, {len(d[0].get_images())} image(s) p.1')
+    print(f'{mod}{" texte" if ed else ""} : {n} pages, {len(ss)} sessions, {len(som)} boutons, {nb} grilles banque, {prop} propositions relues, {nc} clics testés, {len(d[0].get_images())} image(s) p.1')
 print('OK' if not ko else f'{ko} échec(s)'); sys.exit(bool(ko))
