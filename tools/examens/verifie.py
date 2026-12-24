@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Contrôle des 4 recueils : python3 verifie.py <s9|s10> <travail>"""
+"""Contrôle des recueils d'un semestre : python3 verifie.py <s6|s9|s10> <travail> [modules]"""
 import sys, re, pypdfium2, pypdfium2.raw as pdfium
 from build import *
 ko = 0
@@ -13,7 +13,7 @@ def clics(chemin, d):
         t, v = d.xref_get_key(pg.xref, 'Annots'); v = d.xref_object(int(v.split()[0])) if t == 'xref' else v
         ids = {int(x) for x in re.findall(r'(\d+) 0 R', v)}; test(not ids & vus, 'lien partagé entre pages', pg.number+1); vus |= ids
         for x in ids: test(d.xref_get_key(x, 'P')[1] == f'{pg.xref} 0 R', 'lien sans page', pg.number+1)
-        b = {w[4]: w for w in pg.get_text('words', clip=(400, 0, 595, 33))} if pg.number else {}; q = p2[pg.number]; h = q.get_height()
+        b = {w[4]: w for w in pg.get_text('words', clip=(0, 0, 200, 33))} if pg.number else {}; q = p2[pg.number]; h = q.get_height()
         if pg.number: test('Sommaire' in b, 'bouton Sommaire absent', pg.number+1)
         for l in pg.get_links():
             r = l['from']; k = pdfium.FPDFLink_GetLinkAtPoint(q, (r.x0+r.x1)/2, h-(r.y0+r.y1)/2); test(k, 'clic sans effet', pg.number+1)
@@ -23,25 +23,29 @@ def clics(chemin, d):
             test(k and pdfium.FPDFDest_GetDestPageIndex(p2, pdfium.FPDFLink_GetDest(p2, k)) == 0, 'Sommaire inactif', pg.number+1)
     return nb
 BR = bruts()
-for ed, mod, M in [(t, *x) for t in (0, 1) for x in MODULES.items()]:
+for ed, mod, M in [(t, *x) for t in (0, 1) for x in MODULES.items() if len(sys.argv) < 4 or x[0] in sys.argv[3:]]:
     if ed:
         for s in M['sessions']:
             if s['titre'] in ENTETES[mod]: s.update(orig=ENTETES[mod][s['titre']][0], src=None)
     f = DOC/(M['fichier'].replace('.pdf', '_Texte.pdf') if ed else M['fichier']); d = pymupdf.open(f); n = len(d); nc = clics(f, d); Q = banque(M['cle']); T = d.get_toc()
     ss = {}; cur = None
-    for lv, t, p in T[1:]:
+    test(T[1] == [1, 'Programme du module', COURS], 'signet du programme')
+    for lv, t, p in T[2:]:
         if lv == 1: cur = ss.setdefault(t, {})
         else: cur['S' if t == 'Sujet' else 'C'] = p
     test(list(ss) == [s['titre'] for s in M['sessions']], 'ordre des sessions')
-    att = sorted(p for v in ss.values() for p in v.values()); som = sorted(l['page']+1 for l in d[0].get_links())
+    att = sorted([COURS]+[p for v in ss.values() for p in v.values()]); som = sorted(l['page']+1 for l in d[0].get_links())
     test(att == som, 'boutons du sommaire', set(att) ^ set(som))
     for l in d[0].get_links():   # le numéro imprimé dans le bouton = la page visée
         test(re.findall(r'\d+', d[0].get_textbox(l['from']))[-1:] == [str(l['page']+1)], 'bouton', d[0].get_textbox(l['from']))
     deb = sorted((v['S'], t) for t, v in ss.items())
-    for p in range(2, n+1):
-        t = [b for a, b in deb if a <= p][-1]; v = ss[t]; tx = d[p-1].get_text(clip=(0, 0, 400, 32))
+    P = d[COURS-1]; tx = re.sub(r'\W', '', P.get_text()); LC = lecons(M['cle'])['lessons']   # page « Programme du module »
+    test('Programme du module' in P.get_text(clip=(200, 0, 595, 32)) and {l['page'] for l in P.get_links()} == {0}, 'page programme')
+    for l in LC: test(re.sub(r'\W', '', l) in tx, 'cours absent du programme', l)
+    for p in range(COURS+1, n+1):
+        t = [b for a, b in deb if a <= p][-1]; v = ss[t]; tx = d[p-1].get_text(clip=(200, 0, 595, 32)); bt = d[p-1].get_text(clip=(0, 0, 200, 32))
         test(t in tx, 'bandeau', p, repr(tx)); lk = {l['page']+1 for l in d[p-1].get_links()}
-        c = v.get('C') == p; test(('Corrigé' if c else 'Sujet') in tx, 'partie', p)
+        c = v.get('C') == p; test(('Corrigé' if c else 'Sujet') in tx, 'partie', p); test('C' not in v or ('Sujet' if c else 'Corrigé') in bt, 'bouton de l’autre partie', p)
         test(lk == {1, v['S'] if c else v.get('C', 1)}, 'liens', p, lk); test(f'{p} / {n}' in d[p-1].get_text(), 'folio', p)
     nb = 0; prop = 0
     for s in M['sessions']:
@@ -63,5 +67,5 @@ for ed, mod, M in [(t, *x) for t in (0, 1) for x in MODULES.items()]:
             nb += 1; g = grille(mod, s, Q, BR)
             for q in Q:
                 if q['exam'] == s['banque'] and g[q['qn']][1] != 'ann': test(g[q['qn']][0] == ''.join(q['correct']), 'grille', s['titre'], q['qn'])
-    print(f'{mod}{" texte" if ed else ""} : {n} pages, {len(ss)} sessions, {len(som)} boutons, {nb} grilles banque, {prop} propositions relues, {nc} clics testés, {len(d[0].get_images())} image(s) p.1')
+    print(f'{mod}{" texte" if ed else ""} : {n} pages, {len(ss)} sessions, {len(som)} boutons, {nb} grilles banque, {prop} propositions relues, {len(LC)} cours, {nc} clics testés, {len(d[0].get_images())} image(s) p.1')
 print('OK' if not ko else f'{ko} échec(s)'); sys.exit(bool(ko))
