@@ -813,7 +813,7 @@ A] Le rapport de Belmont
 B] La charte d’Ottawa
 C] Le code de Nuremberg
 D] La déclaration d’Helsinki
-E] La déclaration d’Alma-ata
+E] La déclaration d’Alma-Ata
 
 Correction officielle - Rattrapage 2025 Q16 = C
 
@@ -1233,7 +1233,7 @@ Correction officielle - Rattrapage 2025 Q50 = B
 
 1. Devant un patient ayant une pathologie incurable à un stade terminale, le médecin devrait :
 
-A] S'acharher pour prolonger la vie du patient
+A] S'acharner pour prolonger la vie du patient
 B] Accompagner le patient en assurant une bonne qualité de vie
 C] Donner des traitements curatifs même en l'absence de résultats significatifs
 D] Prodiguer des soins palliatifs
@@ -1332,7 +1332,7 @@ Correction officielle - Normal 2025 Q8 = A
 A] Le début de la vie est non précisé par un consensus
 B] Le début de la vie commence après la naissance
 C] Le fœtus et l'embryon sont des êtres humains
-D] Le fotus et l'embryon sont des personnes
+D] Le fœtus et l'embryon sont des personnes
 E] Le fœtus et l'embryon sont des potentiels êtres humains
 
 Correction officielle - Normal 2025 Q9 = A,E
@@ -1773,7 +1773,7 @@ Correction officielle - Normal 2025 Q45 = C,E
 
 46. Le contrat médical :
 
-A] Est un conträt personnel
+A] Est un contrat personnel
 B] Est un contrat synallagmatique
 C] Est un contrat de subordination
 D] Intéresse le médecin fonctionnaire
@@ -2315,7 +2315,7 @@ Correction officielle - Juin 2024 Q40 = A,B,C
 
 # Juin 2024 Q41 - Éthique et recherche
 
-41. Dans le cadre de l'évaluation éthique de la recherche biomédicale, le principe de « la validité scientifique implique de:
+41. Dans le cadre de l'évaluation éthique de la recherche biomédicale, le principe de « la validité scientifique » implique de:
 
 A] Assurer le partenariat avec la communauté
 B] Assurer une sélection équitable des sujets
@@ -2911,15 +2911,15 @@ Correction officielle - Juillet 2024 Q39 = A,C,E
 
 A] Le conflit entre la protection de la vie et la protection du choix de la femme
 B] Le début de la vie biologique humaine n'est pas déterminé
-C] L'embryon et le fatus sont des potentiels êtres humains
-D] La certitude que le fartus devient une personne dès la formation du système nerveux
-E] Le fatus ne devient une personne qu'une fois en dehors de l'utérus
+C] L'embryon et le fœtus sont des potentiels êtres humains
+D] La certitude que le fœtus devient une personne dès la formation du système nerveux
+E] Le fœtus ne devient une personne qu'une fois en dehors de l'utérus
 
 Correction officielle - Juillet 2024 Q40 = A,B,C
 
 # Juillet 2024 Q41 - Éthique et recherche
 
-41. Dans le cadre de l'évaluation éthique de la recherche biomédicale, le principe de « la validité scientifique implique de:
+41. Dans le cadre de l'évaluation éthique de la recherche biomédicale, le principe de « la validité scientifique » implique de:
 
 A] Assurer le partenariat avec la communauté
 B] Assurer une sélection équitable des sujets
@@ -3295,7 +3295,7 @@ Correction probable - Novembre 2024 Q21 = B
 
 # Novembre 2024 Q22 - Troubles MSC
 
-22. Cochez la bonne réponse concernant « les troubles musculo-squelettiques >>:
+22. Cochez la bonne réponse concernant « les troubles musculo-squelettiques »:
 
 A] Ils constituent un motif rare de consultation
 B] Ils sont rares en milieu de travail
@@ -3307,7 +3307,7 @@ Correction probable - Novembre 2024 Q22 = D
 
 # Novembre 2024 Q23 - Rôles et mission médecin travail
 
-23. Cochez la bonne réponse concernant « la médecine du travail au Maroc >> :
+23. Cochez la bonne réponse concernant « la médecine du travail au Maroc » :
 
 A] Elle ne s'intéresse pas aux risques professionnels
 B] Elle s'intéresse uniquement à la santé mentale des travailleurs
@@ -3379,7 +3379,7 @@ Correction probable - Novembre 2024 Q28 = B
 
 # Novembre 2024 Q29 - Risque professionnelle en milieu de soins
 
-29. Cochez la bonne réponse concernant «< les troubles psychosociaux liés au travail >> :
+29. Cochez la bonne réponse concernant « les troubles psychosociaux liés au travail » :
 
 A] Diminution des accidents de travail
 B] Dégradation de la productivité
@@ -3477,7 +3477,7 @@ Correction probable - Novembre 2024 Q36 = B
 
 37. Une personne en état de mort cérébrale : (Une seule proposition est juste)
 
-A] Peut avoir le réflexe oculo-cardíaque présent
+A] Peut avoir le réflexe oculo-cardiaque présent
 B] A une respiration spontanée
 C] Peut avoir le réflexe achilléen présent
 D] Est systématiquement prélevé de ses organes
@@ -4007,7 +4007,7 @@ Correction officielle - Mai 2023 Q30 = B,C
 
 # Mai 2023 Q31 - Éthique et recherche
 
-31. Dans le cadre de la conduite responsable de la recherche, le respect des règles de << l'authorship >> implique de (1 seule réponse):
+31. Dans le cadre de la conduite responsable de la recherche, le respect des règles de « l'authorship » implique de (1 seule réponse):
 
 A] Accorder le mérite approprié aux chercheurs
 B] Assurer l'évaluation de la recherche par les pairs
@@ -4115,7 +4115,7 @@ Correction officielle - Mai 2023 Q39 = A,D
 
 # Mai 2023 Q40 - Éthique et recherche
 
-40. Les personnes vulnérables du point de vue «< éthique de la recherche >> :
+40. Les personnes vulnérables du point de vue « éthique de la recherche » :
 
 A] Ne peuvent pas fournir un consentement valide
 B] Ne sont pas concernées par la recherche scientifique
@@ -4374,7 +4374,7 @@ Correction officielle - Mai 2022 Q10 = C
 11. Une femme de 26 ans victime d'agression sexuelle sur la voie publique par trois personnes inconnues.Votre conduite comporte les attitudes suivantes sauf une laquelle :
 
 A] Recevoir la victime dans un cadre calme en dehors d'un service des urgences
-B] Faire un signalement immédiatement au procureur généralmalgré le refus de la victime
+B] Faire un signalement immédiatement au procureur général malgré le refus de la victime
 C] Rassurer la victime et éliminer une détresse vitale
 D] Expliquer à la victime le déroulement de l'examen
 E] E-Réaliser les prélèvements médico-légaux
@@ -4419,7 +4419,7 @@ Correction officielle - Mai 2022 Q14 = E
 
 # Mai 2022 Q15 - Responsabilité medical
 
-15. Pour épargner les poursuites judiciaires, le médecin dolt :
+15. Pour épargner les poursuites judiciaires, le médecin doit :
 
 A] Suivre les recommandations des sociétés savantes
 B] N'informer que partiellement leur patient
@@ -4743,7 +4743,7 @@ Correction officielle - Mai 2022 Q41 = A
 
 # Mai 2022 Q42 - Éthique et recherche
 
-42. Dans le cadre de l'évaluation éthique de la recherche biomédicale, le principe de «< la validité scientifique >> implique de :
+42. Dans le cadre de l'évaluation éthique de la recherche biomédicale, le principe de « la validité scientifique » implique de :
 
 A] Assurer le partenariat avec la communauté
 B] Assurer une sélection équitable des sujets
@@ -4767,7 +4767,7 @@ Correction officielle - Mai 2022 Q43 = A,B,C
 
 # Mai 2022 Q44 - Éthique et recherche
 
-44. Dans le cadre de la conduite responsable de la recherche, le respect des règles de «< l'authorship >> implique de
+44. Dans le cadre de la conduite responsable de la recherche, le respect des règles de « l'authorship » implique de
 
 A] Prévenir les conflits d'intérêts des chercheurs
 B] Accorder le mérite approprié aux chercheurs
@@ -5209,7 +5209,7 @@ A] Arrêter le geste de soins en cours
 B] Mettre en sécurité le soignant
 C] Faire des prélèvements du patient source
 D] Nettoyer la lésion avec de l'eau et du savon
-E] Déclarer l'ÁES en tant qu'accident du travail
+E] Déclarer l'AES en tant qu'accident du travail
 
 Correction officielle - Mai 2021 Q30 = A,D
 
@@ -5395,7 +5395,7 @@ Correction officielle - Mai 2021 Q45 = B
 
 # Mai 2021 Q46 - Éthique et recherche
 
-46. Dans le cadre de l'évaluation éthique de la recherche biomédicale, le principe de «< la valeur sociale de la recherche » implique de :
+46. Dans le cadre de l'évaluation éthique de la recherche biomédicale, le principe de « la valeur sociale de la recherche » implique de :
 
 A] Assurer une sélection équitable des sujets
 B] Assurer un rapport bénéfices/risques favorable
@@ -5748,7 +5748,7 @@ Correction officielle - Mai 2020 Q24 = E
 
 25. Les asphyxies mécaniques:
 
-A] Ont-le-même mécanisme et la même physiopathologic
+A] Ont-le-même mécanisme et la même physiopathologie
 B] Sont caractérisées toujours par la présence d'un syndrome asphyxique
 C] La levée du corps est une étape importante pour le diagnostic
 D] La strangulation est toujours criminelle-
@@ -5998,7 +5998,7 @@ Correction officielle - Mai 2020 Q45 = B,C,D
 
 # Mai 2020 Q46 - Éthique et recherche
 
-46. Dans l'exemple du consentement obtenu de Antonio Benino dans l'étude sur la fièvre jaune, le participant perd ses avantages matériels « indemnisation >> s'il décide de se retirer de l'étude. Quel principe est violé ?
+46. Dans l'exemple du consentement obtenu de Antonio Benino dans l'étude sur la fièvre jaune, le participant perd ses avantages matériels « indemnisation » s'il décide de se retirer de l'étude. Quel principe est violé ?
 
 A] Le volontariat
 B] La compréhension de l'information
@@ -6450,7 +6450,7 @@ Correction officielle - Mai 2018 Q7 = C
 
 # Mai 2018 Q8 - Forme médico-légale de la mort : Certificat de décès
 
-8. Vous entourez la mention << mort naturelle » dans le bulletin de décès en cas de :
+8. Vous entourez la mention « mort naturelle » dans le bulletin de décès en cas de :
 
 A] Décès par méningite nosocomiale chez un patient hospitalisé pour traumatisme crânien
 B] Mort par toxi-infection alimentaire collective.
@@ -6940,7 +6940,7 @@ A] Une maladie de Behçet
 B] Un carcinome baso-cellulaire localisé
 C] Une hypertension artérielle sévère
 D] Un diabète non insulinodépendant
-E] Une psychose maniacodépressive
+E] Une psychose maniaco-dépressive
 
 Correction officielle - Mai 2017 Q23 = B
 
@@ -6950,7 +6950,7 @@ Correction officielle - Mai 2017 Q23 = B
 
 A] Le Conseil Régional de l'Ordre des Médecins
 B] Le tribunal administratif
-C] La chambre criminelle de lère Instance
+C] La chambre criminelle de 1ère Instance
 D] L'institution du médiateur
 E] La direction régionale de la santé
 

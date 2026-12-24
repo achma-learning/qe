@@ -30,7 +30,7 @@ Mai 2018 = 50/50 Questions
 A] Peut être traité initialement par une alginate
 B] Doit être traité initialement par un inhibiteur de la pompe à protons
 C] Nécessite une exploration endoscopique d'abord
-D] La pH-mètrie est systématique
+D] La pH-métrie est systématique
 E] Peut se compliquer d'une sténose œsophagienne
 
 Correction officielle - Rattrapage 2026 Q1 = C
@@ -52,7 +52,7 @@ Correction officielle - Rattrapage 2026 Q2 = B
 3. La dose usuelle de L-thyroxine en cas d’hypothyroïdie post opératoire chez un sujet jeune sans cardiopathie sous-jacente est de :
 
 A] 150 à 200 ug/Kg/j
-B] 1.5 à 2 mg)
+B] 1.5 à 2 mg/j
 C] 1.5 à 2 ug/kg/j
 D] 1.5 à 2 ug/j
 E] 15 à 20 mg/kg/j
@@ -1013,7 +1013,7 @@ Correction officielle - Normal 2026 Q32 = A,B,C,D,E
 
 # Normal 2026 Q33 - UGD
 
-33. La dose de l’esoméprazole dans le protocole de l'éradication de l’helicobater Pylori est :
+33. La dose de l’esoméprazole dans le protocole de l'éradication de l’helicobacter Pylori est :
 
 A] 20 mg en 2 prises par jour (avant le repas matin et soir)
 B] 20 mg 2 fois par jour (avant le repas matin et soir)
@@ -1025,13 +1025,13 @@ Correction officielle - Normal 2026 Q33 = E
 
 # Normal 2026 Q34 - UGD
 
-34. Parmi ces antibiotiques quels sont utilisés dans la quadrithérapie bismuthé dans l'éradication de l’helicobater Pylori :
+34. Parmi ces antibiotiques quels sont utilisés dans la quadrithérapie bismuthé dans l'éradication de l’helicobacter Pylori :
 
 A] Le métronidazole
 B] La clarithromycine
 C] Les cyclines
 D] La lévofloxacine
-E] L’amoxiciline
+E] L’amoxicilline
 
 Correction officielle - Normal 2026 Q34 = A,C
 
@@ -1261,7 +1261,7 @@ Correction officielle - Normal 2025 Q2 = A,B,C,E
 
 A] La dose d'insuline basale est généralement de 0,3 à 0,4 UI/Kg/l
 B] Les doses d'insuline rapide sont indépendantes des apports alimentaires et de l'activité physique
-C] Nécessite une éducation et une auto surveilance glycémique
+C] Nécessite une éducation et une auto surveillance glycémique
 D] L'approche de l'insulinothérapie fonctionnelle permet une plus grande liberté alimentaire des diabétiques de type 1.
 E] Les lipodystrophies sont secondaires aux injections d'insuline au niveau du même site .
 
@@ -1271,7 +1271,7 @@ Correction officielle - Normal 2025 Q3 = A,C,D,E
 
 4. Le Carbimazole (Dymazol) et le Méthimazole (Thyrozl) sont :
 
-A] Des antithyroïdiens de synthèse de la famille des dérivés du mercapto-imadazole
+A] Des antithyroïdiens de synthèse de la famille des dérivés du mercapto-imidazole
 B] Des antithyroïdiens de synthèse de la famille des dérivés du thio-uracile
 C] Des traitement en cas d'hypothyroïdie
 D] Des traitement de la phase d'hyperthyroïdie secondaire à des thyroïdites auto immunes
@@ -1371,7 +1371,7 @@ A] Carbamazépine 400 mg /i
 B] Ibuprofène 250 à 500 mg au début de la céphalée
 C] Elétriptan(Relpax) per os à la/fin de la céphalée
 D] Propanolol pendant 3 à 6 mois
-E] Paracétamol 500 mg au début de la céphaléee
+E] Paracétamol 500 mg au début de la céphalée
 
 Correction officielle - Normal 2025 Q12 = E
 
@@ -1466,7 +1466,7 @@ Correction officielle - Normal 2025 Q19 = C,D,E
 A] L'oméprazol
 B] -les anticoagulants oraux,
 C] les benzodiazépines,
-D] les ß-bloquants,
+D] les β-bloquants,
 E] la théophylline
 
 Correction officielle - Normal 2025 Q20 = B,C,D,E
@@ -1487,7 +1487,7 @@ Correction officielle - Normal 2025 Q21 = A,B,E
 
 22. dans le traitement de l'ulcère gastrique à Hélicobacter Pylori négatif on peut utiliser les anti sécrétoires gastriques :
 
-A] Rabeprzole
+A] Rabeprazole
 B] Ranitidine
 C] Antiacide
 D] Les alginates
@@ -1513,7 +1513,7 @@ Correction officielle - Normal 2025 Q23 = B,D
 
 A] Est 100% protégé contre la tuberculose
 B] Est surtout protégé contre les formes graves
-C] Doit contrâter son BCG par l'intradermoréaction à la tuberculine
+C] Doit contrôler son BCG par l'intradermoréaction à la tuberculine
 D] Doit avoir une intradermoréaction à la tuberculine négative
 E] Risque des effets secondaires graves s'il est immunodéprimé.
 
@@ -1547,7 +1547,7 @@ Correction officielle - Normal 2025 Q26 = A,B,C
 
 27. La thrombolyse intraveineuse est indiquée en cas :
 
-A] Péricaraite aigue
+A] Péricardite aigue
 B] Tamponnade péricardique avec état de choc cardiogénique
 C] Syndrome coronaire aigu sans sus décalage persistant du segment ST
 D] Embolie pulmonaire avec état de choc
@@ -1583,8 +1583,8 @@ Correction officielle - Normal 2025 Q29 = C
 
 30. M Ahmed âgée de 47ans, diabétique type 2, obèse IMC à 37 Kg/m'; lors de son suivi on découvre une TA à 160/ 95 mmhg; quelle est votre attitude thérapeutique :
 
-A] Commencer par une Bithérapie à base lEC+ alpha- bloquant
-B] Commencer par une bithérapie à base lEC+ IC à faible dose
+A] Commencer par une Bithérapie à base IEC+ alpha- bloquant
+B] Commencer par une bithérapie à base IEC+ IC à faible dose
 C] Commencer par une trithérapie à base IEC+ IC+ HCTZ à faible dose
 D] Commencer par une bithérapie à base ARA Il + B.Bloquant
 E] Prescrire uniquement des mesures hygiéno-diététiques et contrôle tensionnel dans 01mois
@@ -1609,7 +1609,7 @@ Correction officielle - Normal 2025 Q31 = A,B,E
 
 A] Une thrombose sous-jacente
 B] L'existence d'une infection mycosique
-C] Une infection polypricrobienne
+C] Une infection polymicrobienne
 D] L'existence de métastases infectieux
 E] Une posologie insuffisante de l'antibiotique
 
@@ -1644,7 +1644,7 @@ Correction officielle - Normal 2025 Q34 = A,B,D
 35. Place de l'antibiothérapie devant une bronchite aigue:
 
 A] L'âge superieur à 65 ans
-B] Des experctorartions verdâtres
+B] Des expectorations verdâtres
 C] Une fièvre à 39°C
 D] la persistance de la toux
 E] la présence d'une otite moyenne aigue
@@ -1665,19 +1665,19 @@ Correction officielle - Normal 2025 Q36 = B
 
 # Normal 2025 Q37 - IRABC
 
-37. Une pneumonie aigue chez un patient avec comorbidités est traitée en amulatoire en première intension par :
+37. Une pneumonie aigue chez un patient avec comorbidités est traitée en ambulatoire en première intention par :
 
 A] Amoxicilline 1g x 3 par jour
-B] Amoxxiilline plus Acide-clavulanique 1g x 2 par jour
+B] Amoxicilline plus Acide-clavulanique 1g x 2 par jour
 C] Amoxicilline plus Acide-clavulanique 1g x 3 par jour
 D] Céphalosporine de 2ême génération 200 mg par jour
-E] Azythromycine 250 mg par jour
+E] Azithromycine 250 mg par jour
 
 Correction officielle - Normal 2025 Q37 = C
 
 # Normal 2025 Q38 - IRABC
 
-38. La pneumonie à pneumocoque chez le sujet jeune sans comorbidités est traitée en première intension par:
+38. La pneumonie à pneumocoque chez le sujet jeune sans comorbidités est traitée en première intention par:
 
 A] Amoxicilline
 B] Amoxicilline plus Acide-clavulanique
@@ -1777,7 +1777,7 @@ Correction officielle - Normal 2025 Q45 = A
 
 A] Bêta2mimétique de courte durée d'action en nébulisation
 B] Bêta2mimétique de longue durée d'action en nébulisation
-C] Corticithérapie inhalée en chambre d'inhalation
+C] Corticothérapie inhalée en chambre d'inhalation
 D] Corticotherapie par voie orale
 E] Ventilation mécanique
 
@@ -1829,7 +1829,7 @@ A] pour objectif de prévenir le rejet aigu et chronique
 B] Repose sur une monothérapie
 C] Comporte une phase d'induction et une phase de maintenance
 D] Se fait uniquement par voie injectable
-E] Nécessite de trouver un juste milieu entre efficacité et toxiciLe régime thérapeutique indiqué chez cette patiente est:
+E] Nécessite de trouver un juste milieu entre efficacité et toxicité
 
 Correction officielle - Normal 2025 Q50 = [pending]
 
@@ -2163,7 +2163,7 @@ Correction officielle - Mai 2024 Q27 = A,B,C,D,E
 
 # Mai 2024 Q28 - Dermato
 
-28. Nourrisson de 8 mois présente des lésions érythèmo-vésiculeuses des deux joues et au niveau du front évoluant depuis 1 mois avec un prurit. Le diagnostic le plus probable est:
+28. Nourrisson de 8 mois présente des lésions érythémato-vésiculeuses des deux joues et au niveau du front évoluant depuis 1 mois avec un prurit. Le diagnostic le plus probable est:
 
 A] Impétigo
 B] La gale
@@ -2331,7 +2331,7 @@ Correction officielle - Mai 2024 Q41 = B,C
 
 # Mai 2024 Q42 - IRABC
 
-42. Une exacerbation de BPCO d'origine bactérienne est traitée par quel (s) antiobiotique(s):
+42. Une exacerbation de BPCO d'origine bactérienne est traitée par quel (s) antibiotique(s):
 
 A] Amoxicilline
 B] Amoxicilline Acide clavulanique
@@ -2406,7 +2406,7 @@ Correction officielle - Mai 2024 Q47 = B
 48. Le régime thérapeutique d'une tuberculose ostéo-articulaire est:
 
 A] 2RHZE/4RH
-B] 4RHZE/SRH
+B] 4RHZE/5RH
 C] 7RHZE/2RH
 D] 2RHZE/7RH
 E] 2RHZ/7RHE
@@ -2841,7 +2841,7 @@ Correction officielle - Juin 2024 Q33 = A,B,C,D,E
 
 34. Le traitement de la bronchite aigue non compliquée repose sur:
 
-A] Amoxcilline
+A] Amoxicilline
 B] Amoxicilline plus Acide Clavulanique
 C] Antipyrétique
 D] Corticoïde inhalé
@@ -3371,7 +3371,7 @@ Correction officielle - Novembre 2024 Q27 = A,B,C,D,E
 
 # Novembre 2024 Q28 - Dermato
 
-28. Nourrisson de 8 mois présente des lésions érythèmo-vésiculeuses des deux joues et au niveau du front évoluant depuis 1 mois avec un prurit. Le diagnostic le plus probable est:
+28. Nourrisson de 8 mois présente des lésions érythémato-vésiculeuses des deux joues et au niveau du front évoluant depuis 1 mois avec un prurit. Le diagnostic le plus probable est:
 
 A] Impétigo
 B] La gale
@@ -3539,7 +3539,7 @@ Correction officielle - Novembre 2024 Q41 = B,C
 
 # Novembre 2024 Q42 - IRABC
 
-42. Une exacerbation de BPCO d'origine bactérienne est traitée par quel (s) antiobiotique(s):
+42. Une exacerbation de BPCO d'origine bactérienne est traitée par quel (s) antibiotique(s):
 
 A] Amoxicilline
 B] Amoxicilline Acide clavulanique
@@ -3614,7 +3614,7 @@ Correction officielle - Novembre 2024 Q47 = B
 48. Le régime thérapeutique d'une tuberculose ostéo-articulaire est:
 
 A] 2RHZE/4RH
-B] 4RHZE/SRH
+B] 4RHZE/5RH
 C] 7RHZE/2RH
 D] 2RHZE/7RH
 E] 2RHZ/7RHE
@@ -4049,7 +4049,7 @@ Correction officielle - Décembre 2024 Q33 = A,B,C,D,E
 
 34. Le traitement de la bronchite aigue non compliquée repose sur:
 
-A] Amoxcilline
+A] Amoxicilline
 B] Amoxicilline plus Acide Clavulanique
 C] Antipyrétique
 D] Corticoïde inhalé
@@ -4272,7 +4272,7 @@ Correction officielle - Mai 2023 Q1 = A,C
 A] Pour objectif de prévenir le rejet aigu et chronique
 B] Repose sur la corticothérapie seule
 C] Comporte une association de plusieurs molécules
-D] pour objectif de traiter un redige
+D] pour objectif de traiter un rejet aigu
 E] Est inchangé durant toute la période de la transplantation
 
 Correction officielle - Mai 2023 Q2 = A,C,D
@@ -4365,10 +4365,10 @@ Correction officielle - Mai 2023 Q9 = D
 
 10. Ahmed patient âgé de 45 ans, suivi pour psoriasis. Il présente actuellement une kératodermie plantaire. Vous pouvez prescrire les produits suivants :
 
-A] DiprosalicR pommade (dipropionate de bétaméthasone)
-B] Ketoderm® créme (Ketoconazole)
-C] Diproléne pommade (Bétaméthassone)
-D] HydracortR crème (hydrocortisone) sous occlusion
+A] Diprosalic® pommade (dipropionate de bétaméthasone)
+B] Ketoderm® crème (Ketoconazole)
+C] Diprolène pommade (Bétaméthasone)
+D] Hydracort® crème (hydrocortisone) sous occlusion
 E] Différine crème (Adapalène)
 
 Correction officielle - Mai 2023 Q10 = A,C
@@ -4387,9 +4387,9 @@ Correction officielle - Mai 2023 Q11 = B,C,E
 
 # Mai 2023 Q12 - Angine
 
-12. Quel est l'antibiotique à préscrire chez un patient allergique aux bétalactamines en cas d'angine aigue streptococcique:
+12. Quel est l'antibiotique à prescrire chez un patient allergique aux bétalactamines en cas d'angine aigue streptococcique:
 
-A] Une Amoxicilline-acide clanvulanique
+A] Une Amoxicilline-acide clavulanique
 B] Une céphalosporine de 3 ème génération
 C] Une amoxicilline
 D] Un macrolide
@@ -4403,7 +4403,7 @@ Correction officielle - Mai 2023 Q12 = D
 
 A] La moxifloxacine
 B] L'amoxicilline
-C] Le céfuroximeaxétil
+C] Le céfuroxime axétil
 D] Cotrimoxazole
 E] La ciprofloxacine
 
@@ -4413,7 +4413,7 @@ Correction officielle - Mai 2023 Q13 = B
 
 14. Quel est l'antibiotique à prescrire en première intention devant une sinusite maxillaire aigue de l'adulte :
 
-A] Une Amoxicilline-acide clanvulanique
+A] Une Amoxicilline-acide clavulanique
 B] Une céphalosporine de 1 ère génération
 C] Une céphalosporine de 3 ème génération
 D] Un macrolide
@@ -4459,7 +4459,7 @@ Correction officielle - Mai 2023 Q17 = B,C,D,E
 
 # Mai 2023 Q18 - Pathologique thyroïdienne
 
-18. La dose usuelle de la L-Thyroxine en cas d'hypothyroïdie post opératoire chez un sujet jeune sans cardiopathic sous-jacente est de:
+18. La dose usuelle de la L-Thyroxine en cas d'hypothyroïdie post opératoire chez un sujet jeune sans cardiopathie sous-jacente est de:
 
 A] 150 à 200 μg/Kg/j
 B] 1,5 à 2 μg/j
@@ -4473,7 +4473,7 @@ Correction officielle - Mai 2023 Q18 = C
 
 19. Le traitement radical des hyperthyroïdies, quel que soit l'étiologie, fait appel:
 
-A] À la lobectomieunilatérale
+A] À la lobectomie unilatérale
 B] À la radiothérapie externe
 C] À l'irathérapie par de l'iode 132
 D] À l'irathérapie par de l'iode 131
@@ -4498,16 +4498,16 @@ Correction officielle - Mai 2023 Q20 = C
 21. Concernant les anti-thyroïdiens de synthèse:
 
 A] Le Propyl-thio-uracile est disponible au Maroc
-B] Le DimazolR(Carbimazole) est disponible au Maroc
-C] Le ThyrozolR (Méthimazole) est disponible au Maroc
+B] Le Dimazol®(Carbimazole) est disponible au Maroc
+C] Le Thyrozol® (Méthimazole) est disponible au Maroc
 D] Le Benzyl-thio-uracile est disponible au Maroc
-E] Le DimazolR(Carbimazole) est non disponible au Maroc
+E] Le Dimazol®(Carbimazole) est non disponible au Maroc
 
 Correction officielle - Mai 2023 Q21 = B,C
 
 # Mai 2023 Q22 - IRABC
 
-22. L'antibiothérapie de première intension dans la bronchite aigue surinfectée est:
+22. L'antibiothérapie de première intention dans la bronchite aigue surinfectée est:
 
 A] Amoxicilline
 B] Amoxicilline acide clavulanique
@@ -4663,7 +4663,7 @@ Correction officielle - Mai 2023 Q34 = A
 
 # Mai 2023 Q35 - Ains
 
-35. Un patient âgé de 45 ans, tabagique à raison de 30 P/A, obèse avec un IMC à 30, un diabète mal équilibréet une goutte depuis 2 ans ayant arrêté la colchicine pour des diarrhées intenses, se présente aux urgences pour une mono arthrite de la 1èremétatarso-phalangienne aigue après un repas copieux, une crise de goutte est fortement suspectée . Le traitement médical consiste en :
+35. Un patient âgé de 45 ans, tabagique à raison de 30 P/A, obèse avec un IMC à 30, un diabète mal équilibré et une goutte depuis 2 ans ayant arrêté la colchicine pour des diarrhées intenses, se présente aux urgences pour une mono arthrite de la 1èremétatarso-phalangienne aigue après un repas copieux, une crise de goutte est fortement suspectée . Le traitement médical consiste en :
 
 A] Etoricoxib À raison de 120 mg/j associé à un IPP (inhibiteur de la pompe à proton) pendant une courte durée.
 B] Colchicine associé avec un IPP.
@@ -4834,7 +4834,7 @@ Correction officielle - Mai 2023 Q48 = A,B,C,D,E
 49. Le contrôle clinico- biologique après la mise en œuvre de cette corticothérapie vise la recherche d'une:
 
 A] Hyperglycémie
-B] Hypekaliémie
+B] Hyperkaliémie
 C] Hypercholesterolemie
 D] Hypertriglyceridemie
 E] Hypotension artérielle
@@ -4849,7 +4849,7 @@ A] D'atrophie surrénalienne
 B] D'hypogammaglobulinémie
 C] D'hyperthyroïdie
 D] D'hypercalcémie
-E] D'apoptose des lypmhocytes
+E] D'apoptose des lymphocytes
 
 Correction officielle - Mai 2023 Q50 = A,B,E
 
@@ -5183,7 +5183,7 @@ Correction officielle - Juin 2023 Q27 = B
 
 # Juin 2023 Q28 - IRABC
 
-28. La pneumonie à pneumocoque chez le sujet jeune sans comorbidités est traitée en première intension par:
+28. La pneumonie à pneumocoque chez le sujet jeune sans comorbidités est traitée en première intention par:
 
 A] Amoxicilline
 B] Amoxicilline plus Acide-clavulanique
@@ -5212,7 +5212,7 @@ Correction officielle - Juin 2023 Q29 = B
 A] 2RHZE/2RH
 B] 2RHZE/4RH
 C] 4RHZE/2RH
-D] 3RHZE/SRH
+D] 3RHZE/5RH
 E] 2RHZE/6RH
 
 Correction officielle - Juin 2023 Q30 = B
@@ -5765,11 +5765,11 @@ Correction officielle - Mai 2022 Q25 = B,C,D,E
 
 26. Concernant le traitement de l'asthme, quelles sont les propositions correctes:
 
-A] Les bêta-2-mimétiques de courte durée d'action sont indiqués seuls en première intension
-B] Les bêta-2-mimétiques de longue durée d'action sont indiqués seuls-en première intension
+A] Les bêta-2-mimétiques de courte durée d'action sont indiqués seuls en première intention
+B] Les bêta-2-mimétiques de longue durée d'action sont indiqués seuls-en première intention
 C] Les bêta-2-mimétiques de longue durée d'action doivent être associés à la corticothérapie inhalée
-D] La corticothérapie inhalée peut être démarrée seule en première intension
-E] La corticothérapie orale est indiquée dans le traitement de fond en première intension
+D] La corticothérapie inhalée peut être démarrée seule en première intention
+E] La corticothérapie orale est indiquée dans le traitement de fond en première intention
 
 Correction officielle - Mai 2022 Q26 = C,D
 
@@ -5969,9 +5969,9 @@ Correction officielle - Mai 2022 Q42 = A,D,E
 
 43. Parmi ces traitements antidiabétiques; lesquels induisent une insulinosécretion?
 
-A] Les inhibiteurs des SGLT2 chiminut reabsorpt revale
+A] Les inhibiteurs des SGLT2
 B] Les sulfamides hypoglycémiants
-C] Lesglinides
+C] Les glinides
 D] Les inhibiteurs de DPP4
 E] Les analogues du GLP-1
 
@@ -6007,7 +6007,7 @@ Correction officielle - Mai 2022 Q45 = C
 
 A] La moxifloxacine
 B] L'amoxicilline
-C] Le céfuroximeaxétil
+C] Le céfuroxime axétil
 D] Cotrimoxazole
 E] La ciprofloxacine
 
@@ -6017,7 +6017,7 @@ Correction officielle - Mai 2022 Q46 = B
 
 47. Quel est l'antibiotique à prescrire en première intention devant une sinusite maxillaire aigue de l'adulte :
 
-A] Une Amoxicilline-acide clanvulanique
+A] Une Amoxicilline-acide clavulanique
 B] Une céphalosporine de 1 ère génération
 C] Une céphalosporine de 3 ème génération
 D] Un macrolide
@@ -6039,7 +6039,7 @@ Correction officielle - Mai 2022 Q48 = E
 
 # Mai 2022 Q49 - Antibiotiques
 
-49. Un patient de 25 ans a été traité pour une infection respiratoire par de l'amoxicilline à raison de 3g/j pendant une semaine sans amélioration. La recherche du Mycobacteriumtuberculosisdans les expectorations s'est révélée positive au GeneXpert. De même un dépistage du VIH s'est révélé positif. La non amélioration de la pneumopathie:
+49. Un patient de 25 ans a été traité pour une infection respiratoire par de l'amoxicilline à raison de 3g/j pendant une semaine sans amélioration. La recherche du Mycobacterium tuberculosis dans les expectorations s'est révélée positive au GeneXpert. De même un dépistage du VIH s'est révélé positif. La non amélioration de la pneumopathie:
 
 A] Est due à la bactérie
 B] Est due au foyer infectieux
@@ -6079,13 +6079,13 @@ Correction officielle - Juin 2022 Q1 = E
 
 # Juin 2022 Q2 - UGD
 
-2. Parmi ces antibiotiques quels sont utilisés dans la quadrithérapie bismuthé dans l'éradication de l'helicobater Pylori :
+2. Parmi ces antibiotiques quels sont utilisés dans la quadrithérapie bismuthé dans l'éradication de l'helicobacter Pylori :
 
 A] Le métronidazole
 B] La clarithromycine
 C] Les cyclines
 D] La lévofloxacine
-E] L'amoxiciline
+E] L'amoxicilline
 
 Correction officielle - Juin 2022 Q2 = A,C
 
@@ -6097,7 +6097,7 @@ A] La non observance du traitement
 B] Le régime alimentaire.
 C] La résistance à la clarithromycine
 D] La résistance à l'amoxicilline
-E] La resistance au métronidazole de l'éradication de l'helicobater Pylori
+E] La resistance au métronidazole de l'éradication de l'helicobacter Pylori
 
 Correction officielle - Juin 2022 Q3 = C
 
@@ -6261,7 +6261,7 @@ Correction officielle - Juin 2022 Q16 = A,C,D
 
 17. Les triptants sont contre indiqués dans les situations suivantes :
 
-A] HTA mal contôlée
+A] HTA mal contrôlée
 B] Cardiopathie ischémique
 C] Migraine hémiplégique
 D] Coronaropathie
@@ -6619,7 +6619,7 @@ Correction officielle - Juin 2022 Q46 = A,C,D
 
 # Juin 2022 Q47 - Angine
 
-47. Chez un enfant allergique aux bétalactamines, quel est l'antibiotique à préscrire en cas d'angine aigue streptococcique:
+47. Chez un enfant allergique aux bétalactamines, quel est l'antibiotique à prescrire en cas d'angine aigue streptococcique:
 
 A] Une Amoxicilline-acide clavulanique
 B] Une céphalosporine de 3 ème génération
@@ -6887,7 +6887,7 @@ Correction officielle - Mai 2021 Q18 = B,C,D
 
 # Mai 2021 Q19 - Diabète
 
-19. Chez un patient de 59 ans mutualiste, obèse à haut risque cadiovasculaire avec un diabète de type 2 découvert depuis 9 mois sous Métformine, avec une HBA1C à 8%; quel antidiabétique devrait-on associer à la Métformine (1 seule réponse est juste):
+19. Chez un patient de 59 ans mutualiste, obèse à haut risque cardiovasculaire avec un diabète de type 2 découvert depuis 9 mois sous Métformine, avec une HBA1C à 8%; quel antidiabétique devrait-on associer à la Métformine (1 seule réponse est juste):
 
 A] Un Sulfamide
 B] L'Acarbose
@@ -7323,9 +7323,9 @@ Correction officielle - Mai 2020 Q4 = A,B,C,E
 
 A] Clobetasol propionate Dermoval® Crème,
 B] Bétaméthasone dipropionate Diprolène® Crème,
-C] Hydrocortisone HydracortRcrème
+C] Hydrocortisone Hydracort® crème
 D] Bétaméthasone valérate Betneval® Crème,
-E] Bétaméthasone diproprionate Diprosone® Crème,
+E] Bétaméthasone dipropionate Diprosone® Crème,
 
 Correction officielle - Mai 2020 Q5 = C
 
@@ -7345,7 +7345,7 @@ Correction officielle - Mai 2020 Q6 = B,C,D,E
 
 7. Un muguet buccal chez un sujet immuno-compétent peut être traité par (un seul choix ):
 
-A] Miconazole: Daktarin gel buccal 2 các x4/j pendant 4 semaines
+A] Miconazole: Daktarin gel buccal 2 càc x4/j pendant 4 semaines
 B] Terbinafine lotion en bain de bouche deux fois par jour pendant 4 semaines
 C] Ciclopiroxolamine solution en bain de bouche deux fois par jour pendant 4 semaines
 D] Prednisolone en bain de bouche 20mg par jour pendant 4 semaines
@@ -7541,7 +7541,7 @@ A] Aux antithyroïdiens de synthèse
 B] À la thyroïdectomie totale
 C] À l'irathérapie par l'iode 123
 D] À l'irathérapie par l'iode 131
-E] Aux ẞ bloquants
+E] Aux β bloquants
 
 Correction officielle - Mai 2020 Q23 = B,C
 
@@ -8057,7 +8057,7 @@ Correction officielle - Juin 2020 Q15 = B,C,D
 
 16. Le traitement médical des hyperthyroïdies périphériques, quelle que soit l'étiologie, repose sur:
 
-A] Les ẞ bloquants
+A] Les β bloquants
 B] la L-thyroxine
 C] le Carbimazole ou le Méthimazole
 D] les antihistaminiques
@@ -8479,7 +8479,7 @@ Correction officielle - Juin 2020 Q50 = A,C,D
 
 # Juin 2019 Q1 - HTA
 
-1. Rachida, 65ans, obèse, hypertendue sous Losartan 100 mg, coronarienne sous Aspirine 100 mg et bisoprolol 2,5 mg et atorvastatine 10 mg. On lui a découvert un diabète type 2 il y a 2 ans mise sous metformine 1g/j. elle consulte pour des palpitations fréquentes. A l'examen: on retrouve un rythme irrégulier sans souffle cardiaque ni signes d'insuffisance cardiaque. A l'ECG: ACFA à 100 bpm. Selon le score CHADS2-VASCn Le risque thromboembolique chez cette patiente est élevé car:
+1. Rachida, 65ans, obèse, hypertendue sous Losartan 100 mg, coronarienne sous Aspirine 100 mg et bisoprolol 2,5 mg et atorvastatine 10 mg. On lui a découvert un diabète type 2 il y a 2 ans mise sous metformine 1g/j. elle consulte pour des palpitations fréquentes. A l'examen: on retrouve un rythme irrégulier sans souffle cardiaque ni signes d'insuffisance cardiaque. A l'ECG: ACFA à 100 bpm. Selon le score CHADS2-VASC Le risque thromboembolique chez cette patiente est élevé car:
 
 A] ACFA récente
 B] présence d'HTA
@@ -9025,7 +9025,7 @@ A] Dépendent de la dose et de la durée de prise de la corticothérapie
 B] Ont une sémiologie riche
 C] Leur prévention passe par le dépistage des foyers infectieux avant et pendant la corticothérapie
 D] Leur prévention passe par la recherche de la dose minimale efficace
-E] Peuvent être liées à l'apoptose des lypmhocytes
+E] Peuvent être liées à l'apoptose des lymphocytes
 
 Correction officielle - Juin 2019 Q46 = A,C,D,E
 
@@ -9169,10 +9169,10 @@ Correction officielle - Mai 2018 Q7 = B,C
 
 8. Un nourrisson de 6 mois présente une dermatite atopique avec des lésions d'eczéma sur les deux joues. Parmi les dermocorticoïdes suivants vous choisissez en premier lieu : (un seul choix)
 
-A] Désonide LocapredR
-B] Clobetasol proprionate DermovalR Crème,
-C] Bétaméthasone diproprionate Diprolène® pommade
-D] Bétaméthasone diproprionate Diprosone® Crème
+A] Désonide Locapred®
+B] Clobetasol propionate Dermoval® Crème,
+C] Bétaméthasone dipropionate Diprolène® pommade
+D] Bétaméthasone dipropionate Diprosone® Crème
 E] Désonide Locatop® Crème
 
 Correction officielle - Mai 2018 Q8 = A
@@ -9287,7 +9287,7 @@ Correction officielle - Mai 2018 Q17 = C,D
 
 # Mai 2018 Q18 - HTA
 
-18. Un homme de 60 ans, est hypertendu sous amlodopine 5 mg depuis 2 ans. Il est asymtomatique. Il a une IMC à 30kg/m2. Sa PA est à 160/90 mmHg au moment du diagnostic. Il a une maladie rénale chronique stade III. Il a des varices avec discret oedèmes des membres inférieurs. La protéinurie est à 500mg/j. A l'ECG: il a un rythme sinusal avec hypertrophie ventriculaire gauche. Les objectifs du traitement de ce patient doivent inclure:
+18. Un homme de 60 ans, est hypertendu sous amlodipine 5 mg depuis 2 ans. Il est asymptomatique. Il a une IMC à 30kg/m2. Sa PA est à 160/90 mmHg au moment du diagnostic. Il a une maladie rénale chronique stade III. Il a des varices avec discret oedèmes des membres inférieurs. La protéinurie est à 500mg/j. A l'ECG: il a un rythme sinusal avec hypertrophie ventriculaire gauche. Les objectifs du traitement de ce patient doivent inclure:
 
 A] un régime désodé strict
 B] une bithérapie d'emblée en vue du risque cardiovasculaire très élevé
@@ -9398,7 +9398,7 @@ Correction officielle - Mai 2018 Q26 = A,B,D,E
 27. Le traitement de l'accès de goutte peut faire appel à:
 
 A] La colchicine qui est donnée à visée diagnostique et thérapeutique.
-B] L'anti-interleukine 1 en lère intention.
+B] L'anti-interleukine 1 en 1ère intention.
 C] Des infiltrations cortisoniques.
 D] Du repos et des vessies de glace.
 E] Des règles hygiéno-diététiques.
