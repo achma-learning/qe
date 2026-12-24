@@ -31,7 +31,7 @@ C] La manœuvre de Jobe.
 D] La manœuvre de Yokum.
 E] La manœuvre de Thompson.
 
-Correction officielle - normal 2025 Q1 = [pending]
+Correction officielle - normal 2025 Q1 = A,D
 
 # normal 2025 Q2 - Les traumatismes de l’épaule
 
@@ -73,7 +73,7 @@ Correction officielle - normal 2025 Q4 = A
 
 5. En cas d'ostéomalacie par carence en vitamine D :
 
-A] La calcémie e s t basse.
+A] La calcémie est basse.
 B] La calciurie est élevée.
 C] La phosphorémie est élevée.
 D] La phosphorémie est basse.
@@ -607,7 +607,7 @@ C] Le nerf ischiatique
 D] Le nerf musculocutané
 E] Le nerf grand sciatique
 
-Correction officielle - normal 2025 Q49 = [pending]
+Correction officielle - normal 2025 Q49 = Annulée
 
 # normal 2025 Q50 - Fractures et Luxations de la main
 
@@ -1227,7 +1227,7 @@ Correction officielle - Mai 2024 Q50 = A,B,C,E
 
 ---
 
-// Juin 2024 (Correction officielle) : https://www.e-qe.online/exam/9cbaa99c-d239-4ebb-9fa6-37b10e824b65
+// Juin 2024 (Correction collective) : https://www.e-qe.online/exam/9cbaa99c-d239-4ebb-9fa6-37b10e824b65
 
 # Juin 2024 Q1 - Fracture du fémur
 
@@ -1239,7 +1239,7 @@ C] Les fractures supracondyliennes sont les plus fréquentes
 D] Peuvent s’accompagner d’une lésion du pédicule poplité
 E] Relèvent souvent d’un traitement orthopédique
 
-Correction officielle - Juin 2024 Q1 = C,D
+Correction probable - Juin 2024 Q1 = C,D
 
 # Juin 2024 Q2 - Traumatismes du genou
 
@@ -1251,7 +1251,7 @@ C] Peuvent être associées à une lésion du LCP
 D] Consolident en 3 mois
 E] peuvent faire suite à une contraction violente du quadriceps
 
-Correction officielle - Juin 2024 Q2 = C,E
+Correction probable - Juin 2024 Q2 = C,E
 
 # Juin 2024 Q3 - Les traumatismes du bassin
 
@@ -1263,7 +1263,7 @@ C] Font suite à une chute d’un lieu élevé sur un seul pied
 D] Sont des lésions instables
 E] Peuvent être traitées en différé
 
-Correction officielle - Juin 2024 Q3 = D
+Correction probable - Juin 2024 Q3 = D
 
 # Juin 2024 Q4 - Les traumatismes de la hanche
 
@@ -1275,7 +1275,7 @@ C] Se compliquent rarement de pseudarthrose
 D] Nécessitent un traumatisme violent chez le sujet jeune
 E] Sont graves
 
-Correction officielle - Juin 2024 Q4 = C,D,E
+Correction probable - Juin 2024 Q4 = C,D,E
 
 # Juin 2024 Q5 - Les traumatismes de la hanche
 
@@ -1287,7 +1287,7 @@ C] Une traction au lit
 D] Une prothèse cervico-céphalique
 E] Un plâtre pelvi-pédieux
 
-Correction officielle - Juin 2024 Q5 = B
+Correction probable - Juin 2024 Q5 = B
 
 # Juin 2024 Q6 - Fracture de la jambe
 
@@ -1299,7 +1299,7 @@ C] L’apparition de phlyctènes
 D] Le syndrome de loge
 E] L’atteinte du pivot central
 
-Correction officielle - Juin 2024 Q6 = C,D,E
+Correction probable - Juin 2024 Q6 = C,D,E
 
 # Juin 2024 Q7 - Les traumatismes de la hanche
 
@@ -1311,7 +1311,7 @@ C] La plaque vissée
 D] L’enclouage
 E] le matériel a appui épiphysaire
 
-Correction officielle - Juin 2024 Q7 = E
+Correction probable - Juin 2024 Q7 = E
 
 # Juin 2024 Q8 - Fracture humérale
 
@@ -1323,7 +1323,7 @@ C] Lésion du nerf musculocutané
 D] Lésion du nerf radial
 E] Lésion du nerf circonflexe
 
-Correction officielle - Juin 2024 Q8 = D
+Correction probable - Juin 2024 Q8 = D
 
 # Juin 2024 Q9 - Traumatisme du coude
 
@@ -1335,7 +1335,7 @@ C] La forme postéro-latérale
 D] La forme postéro-médiale
 E] La forme inférieure
 
-Correction officielle - Juin 2024 Q9 = C
+Correction probable - Juin 2024 Q9 = C
 
 # Juin 2024 Q10 - Traumatisme du coude
 
@@ -1347,7 +1347,7 @@ C] Une fracture de l’ulna associée à une luxation de la tête radiale
 D] Une fracture de l’ulna associée à une luxation de la tête ulnaire
 E] Une fracture du radius associée à une fracture de la tête ulnaire
 
-Correction officielle - Juin 2024 Q10 = C
+Correction probable - Juin 2024 Q10 = C
 
 # Juin 2024 Q11 - Fracture humérale
 
@@ -1359,7 +1359,7 @@ C] Une écharpe
 D] Un bandage coude au corps
 E] Un plâtre
 
-Correction officielle - Juin 2024 Q11 = A
+Correction probable - Juin 2024 Q11 = A
 
 # Juin 2024 Q12 - Fractures et Luxations de la main
 
@@ -1371,7 +1371,7 @@ C] Raideur de l’épaule
 D] Thrombophlébite du membre supérieur
 E] ostéite du carpe
 
-Correction officielle - Juin 2024 Q12 = A,B
+Correction probable - Juin 2024 Q12 = A,B
 
 # Juin 2024 Q13 - Les infections en traumatologie
 
@@ -1383,7 +1383,7 @@ C] Une amputation
 D] Un traitement chirurgical + antibiothérapie
 E] Une surveillance seule
 
-Correction officielle - Juin 2024 Q13 = D
+Correction probable - Juin 2024 Q13 = D
 
 # Juin 2024 Q14 - Les infections en traumatologie
 
@@ -1395,7 +1395,7 @@ C] Le phlegmon du troisième doigt
 D] Le phlegmon du quatrième doigt
 E] Le phlegmon du cinquième doigt
 
-Correction officielle - Juin 2024 Q14 = A,E
+Correction probable - Juin 2024 Q14 = A,E
 
 # Juin 2024 Q15 - Traumatismes de la cheville
 
@@ -1407,7 +1407,7 @@ C] Le mécanisme le plus fréquent est une inversion forcée.
 D] La fracture de la base du 5°métatarsien fait partie des diagnostics d'élimination.
 E] Toutes les réponses sont justes.
 
-Correction officielle - Juin 2024 Q15 = B,C,D
+Correction probable - Juin 2024 Q15 = B,C,D
 
 # Juin 2024 Q16 - Fracture du fémur
 
@@ -1419,7 +1419,7 @@ C] Elles peuvent engager le pronostic vital
 D] Une fracture du col fémoral peut être associée
 E] Leur traitement est souvent chirurgical
 
-Correction officielle - Juin 2024 Q16 = A,B,C,D,E
+Correction probable - Juin 2024 Q16 = A,B,C,D,E
 
 # Juin 2024 Q17 - Fracture de la jambe
 
@@ -1431,7 +1431,7 @@ C] Le mécanisme direct entraîne un trait transversal du tibia
 D] Le stade IIIb de Gustilo correspond à une ouverture de plus de 10cm nécessitant un lambeau de couverture.
 E] Un syndrome de loge peut survenir même si la fracture est ouverte
 
-Correction officielle - Juin 2024 Q17 = A,C,D,E
+Correction probable - Juin 2024 Q17 = A,C,D,E
 
 # Juin 2024 Q18 - Traumatismes de la cheville
 
@@ -1443,7 +1443,7 @@ C] Dans les entorses de la cheville, la rééducation fonctionnelle joue un rôl
 D] Le mécanisme d'une entorse de la cheville est une eversion forcée
 E] Parmi les signes cliniques d'une rupture du tendon calcanéen est l'impossibilité de se mettre sur la pointe du pied
 
-Correction officielle - Juin 2024 Q18 = B,C,E
+Correction probable - Juin 2024 Q18 = B,C,E
 
 # Juin 2024 Q19 - Les traumatismes de l’épaule
 
@@ -1455,7 +1455,7 @@ C] Un signe de l'épaulette
 D] Une atteinte du ligament gléno-huméral inférieur
 E] Une vacuité du sillon delto-pectoral
 
-Correction officielle - Juin 2024 Q19 = C,D
+Correction probable - Juin 2024 Q19 = C,D
 
 # Juin 2024 Q20 - Les plaies de la main
 
@@ -1467,7 +1467,7 @@ C] une atteinte de l'artère radiale
 D] un déficit de sensibilité de la face palmaire de l'index
 E] un déficit de flexion du poignet
 
-Correction officielle - Juin 2024 Q20 = C,D,E
+Correction probable - Juin 2024 Q20 = C,D,E
 
 # Juin 2024 Q21 - Tumeurs des parties molles
 
@@ -1479,7 +1479,7 @@ C] Une scintigraphie osseuse
 D] Une radiographie du bras de face et profil
 E] Une échographie de la masse
 
-Correction officielle - Juin 2024 Q21 = E
+Correction probable - Juin 2024 Q21 = E
 
 # Juin 2024 Q22 - Traumatismes des nerfs périphériques
 
@@ -1491,7 +1491,7 @@ C] une marche avec steppage
 D] une perte de la sensibilité de la face plantaire du pied
 E] une Plaie de la face externe du genou
 
-Correction officielle - Juin 2024 Q22 = A,B,C,E
+Correction probable - Juin 2024 Q22 = A,B,C,E
 
 # Juin 2024 Q23 - Monoarthrite
 
@@ -1503,7 +1503,7 @@ C] Le pneumocoque
 D] Les bacilles gram négatif
 E] Le streptocoque
 
-Correction officielle - Juin 2024 Q23 = B
+Correction probable - Juin 2024 Q23 = B
 
 # Juin 2024 Q24 - Epaule douloureuse
 
@@ -1515,7 +1515,7 @@ C] La manœuvre de Jobe
 D] La manœuvre de Hawkins
 E] La manœuvre de Pulm-up test
 
-Correction officielle - Juin 2024 Q24 = A,D
+Correction probable - Juin 2024 Q24 = A,D
 
 # Juin 2024 Q25 - Ab-articulaire
 
@@ -1527,7 +1527,7 @@ C] Les micro-traumatismes répétitifs.
 D] Certains médicaments.
 E] Les ténosynovites à corps étranger.
 
-Correction officielle - Juin 2024 Q25 = C
+Correction probable - Juin 2024 Q25 = C
 
 # Juin 2024 Q26 - Epaule douloureuse
 
@@ -1539,7 +1539,7 @@ C] Une épaule douloureuse pseudo-paralytique
 D] Une épaule douloureuse hyperalgique
 E] Une épaule douloureuse instable
 
-Correction officielle - Juin 2024 Q26 = C
+Correction probable - Juin 2024 Q26 = C
 
 # Juin 2024 Q27 - Hanche douloureuse
 
@@ -1551,7 +1551,7 @@ C] L'algodystrophie de la hanche.
 D] La coxarthrose.
 E] L'ostéonécrose aseptique de la tête fémorale.
 
-Correction officielle - Juin 2024 Q27 = B
+Correction probable - Juin 2024 Q27 = B
 
 # Juin 2024 Q28 - Canal carpien
 
@@ -1563,7 +1563,7 @@ C] Est due à une compression du nerf cubital au canal de Guyon.
 D] Correspond à un spasme des artères digitales.
 E] Peut révéler une polyarthrite rhumatoïde.
 
-Correction officielle - Juin 2024 Q28 = A,B,E
+Correction probable - Juin 2024 Q28 = A,B,E
 
 # Juin 2024 Q29 - Canal carpien
 
@@ -1575,7 +1575,7 @@ C] Une hypoesthésie du pouce et de l'index
 D] Une manoeuvre de Phalen positive
 E] Un phénomène de Raynaud
 
-Correction officielle - Juin 2024 Q29 = B,C,D
+Correction probable - Juin 2024 Q29 = B,C,D
 
 # Juin 2024 Q30 - Hypercalcémie
 
@@ -1587,7 +1587,7 @@ C] Une hyperplasie des parathyroïdes.
 D] Une tumeur hypophysaire bénigne.
 E] Aucune des propositions.
 
-Correction officielle - Juin 2024 Q30 = B
+Correction probable - Juin 2024 Q30 = B
 
 # Juin 2024 Q31 - Ostéoporose
 
@@ -1599,7 +1599,7 @@ C] L'ostéodensitométrie.
 D] Les radiographies standard.
 E] La scintigraphie osseuse.
 
-Correction officielle - Juin 2024 Q31 = C
+Correction probable - Juin 2024 Q31 = C
 
 # Juin 2024 Q32 - Hypercalcémie
 
@@ -1611,7 +1611,7 @@ C] Cancer métastatique.
 D] Ostéomalacie.
 E] Hypovitaminose D.
 
-Correction officielle - Juin 2024 Q32 = A,B,C
+Correction probable - Juin 2024 Q32 = A,B,C
 
 # Juin 2024 Q33 - La goutte
 
@@ -1623,7 +1623,7 @@ C] est contre indiqué en cas de cardiopathie sévère.
 D] doit être débuté à dose progressive.
 E] vise à obtenir une uricémie <60 mg/l.
 
-Correction officielle - Juin 2024 Q33 = A,B,D,E
+Correction probable - Juin 2024 Q33 = A,B,D,E
 
 # Juin 2024 Q34 - La goutte
 
@@ -1635,7 +1635,7 @@ C] Contient un liquide crayeux.
 D] Apparaît au cours de la première année d'évolution de la goutte.
 E] Régresse voire disparaît sous traitement de fond.
 
-Correction officielle - Juin 2024 Q34 = A,B,C,E
+Correction probable - Juin 2024 Q34 = A,B,C,E
 
 # Juin 2024 Q35 - Arthrose
 
@@ -1647,7 +1647,7 @@ C] Les géodes osseuses sous-chondrales
 D] Les syndesmophytes
 E] Les érosions osseuses aux points d'insertion de al synoviale
 
-Correction officielle - Juin 2024 Q35 = A,C
+Correction probable - Juin 2024 Q35 = A,C
 
 # Juin 2024 Q36 - Les lombalgies
 
@@ -1659,7 +1659,7 @@ C] Corticothérapie prolongée
 D] Une douleur mécanique
 E] Âge > 55 ans
 
-Correction officielle - Juin 2024 Q36 = A,B,C,E
+Correction probable - Juin 2024 Q36 = A,B,C,E
 
 # Juin 2024 Q37 - Les radiculalgies
 
@@ -1671,7 +1671,7 @@ C] Talalgies
 D] Âge supérieur à 50 ans
 E] Insensibilité aux AINS
 
-Correction officielle - Juin 2024 Q37 = A,B,C
+Correction probable - Juin 2024 Q37 = A,B,C
 
 # Juin 2024 Q38 - Spondyloarthrite
 
@@ -1683,7 +1683,7 @@ C] L’arthrite sacro-iliaque
 D] La fissure de Looser-Milkman
 E] L’ossification des ligaments inter-épineux
 
-Correction officielle - Juin 2024 Q38 = A,B,C,E
+Correction probable - Juin 2024 Q38 = A,B,C,E
 
 # Juin 2024 Q39 - Polyarthrite rhumatoïde
 
@@ -1695,7 +1695,7 @@ C] Les doigts prennent un aspect en fuseau
 D] Les nodules rhumatoïdes sont rares
 E] Le facteur rhumatoïde n’est pas spécifique
 
-Correction officielle - Juin 2024 Q39 = C,D,E
+Correction probable - Juin 2024 Q39 = C,D,E
 
 # Juin 2024 Q40 - Polyarthrite rhumatoïde
 
@@ -1707,7 +1707,7 @@ C] La Salazopyrine
 D] Le Zyloric
 E] Les corticoïdes
 
-Correction officielle - Juin 2024 Q40 = A,B,C
+Correction probable - Juin 2024 Q40 = A,B,C
 
 # Juin 2024 Q41 - rhumatisme inflammatoire
 
@@ -1719,7 +1719,7 @@ C] La ponction articulaire est systématique en présence d’un épanchement ar
 D] La présence d’aphtes buccaux et/ou génitaux est en faveur de la maladie de Behçet
 E] La prise en charge initiale de l’arthrite septique se fait obligatoirement en milieu hospitalier
 
-Correction officielle - Juin 2024 Q41 = A,B,C,D,E
+Correction probable - Juin 2024 Q41 = A,B,C,D,E
 
 # Juin 2024 Q42 - Tuberculose ostéoarticulaire
 
@@ -1731,7 +1731,7 @@ C] Une atteinte des membres supérieurs préférentielle
 D] Une faible charge bacillaire
 E] Une dissémination hématogène du BK à partir d’un foyer viscéral primitif
 
-Correction officielle - Juin 2024 Q42 = A,B,D,E
+Correction probable - Juin 2024 Q42 = A,B,D,E
 
 # Juin 2024 Q43 - Réadaptation fonctionnelle
 
@@ -1743,7 +1743,7 @@ C] La douleur
 D] La limitation articulaire
 E] Le flessum
 
-Correction officielle - Juin 2024 Q43 = C,D,E
+Correction probable - Juin 2024 Q43 = C,D,E
 
 # Juin 2024 Q44 - Réadaptation fonctionnelle
 
@@ -1755,7 +1755,7 @@ C] La difficulté à aller à la mosquée
 D] La difficulté à faire ses courses
 E] L’épanchement articulaire
 
-Correction officielle - Juin 2024 Q44 = A
+Correction probable - Juin 2024 Q44 = A
 
 # Juin 2024 Q45 - Réadaptation fonctionnelle
 
@@ -1767,7 +1767,7 @@ C] La difficulté à garder la position debout
 D] Le craquement articulaire
 E] La limitation articulaire
 
-Correction officielle - Juin 2024 Q45 = B
+Correction probable - Juin 2024 Q45 = B
 
 # Juin 2024 Q46 - Réadaptation fonctionnelle
 
@@ -1779,7 +1779,7 @@ C] L’orthophoniste
 D] Le podologue
 E] L’orthoprothésiste
 
-Correction officielle - Juin 2024 Q46 = A
+Correction probable - Juin 2024 Q46 = A
 
 # Juin 2024 Q47 - Réadaptation fonctionnelle
 
@@ -1791,7 +1791,7 @@ C] Ischio-jambiers
 D] Quadriceps
 E] Gastrocnémiens
 
-Correction officielle - Juin 2024 Q47 = C,D,E
+Correction probable - Juin 2024 Q47 = C,D,E
 
 # Juin 2024 Q48 - Réadaptation fonctionnelle
 
@@ -1803,7 +1803,7 @@ C] L’hématome
 D] L’œdème
 E] Les ecchymoses
 
-Correction officielle - Juin 2024 Q48 = A
+Correction probable - Juin 2024 Q48 = A
 
 # Juin 2024 Q49 - Réadaptation fonctionnelle
 
@@ -1815,7 +1815,7 @@ C] Peuvent être internes ou externes.
 D] Sont fabriquées par les podologues.
 E] Sujettes à une prescription spécialisée.
 
-Correction officielle - Juin 2024 Q49 = A,B,C,E
+Correction probable - Juin 2024 Q49 = A,B,C,E
 
 # Juin 2024 Q50 - Réadaptation fonctionnelle
 
@@ -1827,7 +1827,7 @@ C] Le podologue
 D] La psychomotricienne
 E] L’orthoprothésiste
 
-Correction officielle - Juin 2024 Q50 = E
+Correction probable - Juin 2024 Q50 = E
 
 ---
 
@@ -2447,7 +2447,7 @@ C] Les fractures supra condylienne sont les plus fréquentes
 D] Peuvent s'accompagner d'une lésion du pédicule poplité
 E] Relevant souvent d'un traitement orthopédique
 
-Correction officielle - Décembre 2024 Q1 = [pending]
+Correction officielle - Décembre 2024 Q1 = C,D
 
 # Décembre 2024 Q2 - Les traumatismes du bassin
 
@@ -4320,7 +4320,7 @@ C] Le type 4 désigne la fracture en coxa vara
 D] Le type 2 désigne la fracture non déplacée
 E] Intervient dans l'indication thérapeutique
 
-Correction officielle - Mai 2022 Q6 = C
+Correction officielle - Mai 2022 Q6 = B,D,E
 
 # Mai 2022 Q7 - Les traumatismes du bassin
 
@@ -4656,7 +4656,7 @@ C] Elle peut être responsable de mono arthrite subaiguë ou chronique.
 D] L'arthrite est non destructrice.
 E] L'atteinte vertébrale est la plus fréquente.
 
-Correction officielle - Mai 2022 Q34 = B
+Correction officielle - Mai 2022 Q34 = A,B,C,E
 
 # Mai 2022 Q35 - Polyarthrite rhumatoïde
 

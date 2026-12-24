@@ -115,7 +115,7 @@ C] Un dysgerminome
 D] Un cystadénome séreux
 E] Un cystadénome mucineux
 
-Correction officielle - Normal 2025 Q8 = A
+Correction officielle - Normal 2025 Q8 = A (Annulée)
 
 # Normal 2025 Q9 - tumeur colo-rectale
 
@@ -223,7 +223,7 @@ C] Les structures vasculaires ne donnent pas de tumeurs primitives hépatiques
 D] Il peut exister des tumeurs mixtes
 E] Il peut exister des tumeurs d'origine embryonnaire
 
-Correction officielle - Normal 2025 Q17 = B,D,E
+Correction officielle - Normal 2025 Q17 = A,B,D,E (Rectifiée — grille : B,D,E)
 
 # Normal 2025 Q18 - Tumeurs hépatiques
 
@@ -295,7 +295,7 @@ C] Se caractérise par les cellules lacunaires
 D] Se caractérise par les cellules dites en « pop-corn >>
 E] Est toujours associée à l'EBV
 
-Correction officielle - Normal 2025 Q23 = D
+Correction officielle - Normal 2025 Q23 = B,D (Rectifiée — grille : D)
 
 # Normal 2025 Q24 - Lymphome de hodgkin
 
@@ -343,7 +343,7 @@ C] Il peut dériver d'une néoplasie malpighienne intra-épithéliale
 D] Il se présente comme une tumeur à différenciation glandulaire
 E] Leurs cellules tumorales expriment la P40 à l'immunohistochimie
 
-Correction officielle - Normal 2025 Q27 = A,C,E
+Correction officielle - Normal 2025 Q27 = C,E (Rectifiée — grille : A,C,E)
 
 # Normal 2025 Q28 - Pathologie de l’oesophage
 
@@ -1671,7 +1671,7 @@ C] Groupe grade 3
 D] Groupe grade 4
 E] Groupe grade 5
 
-Correction probable - ratt 2024 Q37 = E
+Correction probable - ratt 2024 Q37 = D
 
 # ratt 2024 Q38 - Tumeur rénale
 
@@ -2107,7 +2107,7 @@ C] La taille tumorale
 D] Le budding
 E] L’envahissement ganglionnaire
 
-Correction probable - Exceptionnelle 2024 Q23 = D
+Correction probable - Exceptionnelle 2024 Q23 = A,D
 
 # Exceptionnelle 2024 Q24 - tumeurs pulmonaires
 
@@ -2335,7 +2335,7 @@ C] Groupe grade 3
 D] Groupe grade 4
 E] Groupe grade 5
 
-Correction probable - Exceptionnelle 2024 Q42 = E
+Correction probable - Exceptionnelle 2024 Q42 = D
 
 # Exceptionnelle 2024 Q43 - Tumeur du testicule
 
@@ -2663,7 +2663,7 @@ C] La composante villeuse
 D] La taille >1cm
 E] Le siège rectal
 
-Correction officielle - Extraordinaire 2024 Q19 = A,B,C,D,E
+Correction officielle - Extraordinaire 2024 Q19 = A,B,D,E
 
 # Extraordinaire 2024 Q20 - tumeur colo-rectale
 
@@ -2723,7 +2723,7 @@ C] La taille tumorale
 D] Le budding
 E] L'envahissement ganglionnaire
 
-Correction officielle - Extraordinaire 2024 Q24 = A,D
+Correction officielle - Extraordinaire 2024 Q24 = A,B,D
 
 # Extraordinaire 2024 Q25 - tumeurs pulmonaires
 
@@ -5139,7 +5139,7 @@ C] Une lésion papillaire intra-canalaire
 D] Une vérification d'une limite de résection chirurgicale
 E] Une lésion d'hyperplasie épithéliale
 
-Correction officielle - Normal 2021 Q24 = [pending]
+Correction officielle - Normal 2021 Q24 = Annulée
 
 # Normal 2021 Q25 - tumeurs mammaires
 
@@ -5923,7 +5923,7 @@ C] De faire une biopsie partielle
 D] De faire une biopsie exérèse
 E] De fournir des renseignements cliniques complets
 
-Correction officielle - Normal 2020 Q39 = E
+Correction officielle - Normal 2020 Q39 = B,D,E
 
 # Normal 2020 Q40 - Méthodes d’étude et de prélèvement des organes lymphoïdes
 
@@ -6203,7 +6203,7 @@ C] Est une lésion en relief sur la muqueuse digestive
 D] Possède toujours un risque d'évolution vers un cancer
 E] Seul l'examen histologique permet d'en préciser le type
 
-Correction officielle - Normal 2019 Q12 = A,B,C,D,E
+Correction officielle - Normal 2019 Q12 = A,C,E
 
 # Normal 2019 Q13 - tumeur colo-rectale
 
@@ -6263,7 +6263,7 @@ C] Est la tumeur hépatique primitive la plus fréquente
 D] Se caractérise par une fibrose lamellaire
 E] Est de meilleur pronostic que le carcinome hépatocellulaire classique
 
-Correction officielle - Normal 2019 Q17 = A,B,D,E
+Correction officielle - Normal 2019 Q17 = B,D,E
 
 # Normal 2019 Q18 - Tumeurs hépatiques
 
@@ -7155,7 +7155,7 @@ C] La nature du parenchyme hépatique adjacent à la tumeur est importante
 D] Peuvent être au dépend des éléments vasculaires du foie
 E] Peuvent être au dépend des voies biliaires intra-hépatiques
 
-Correction officielle - Ratt 2019 Q41 = A,B,C,D,E
+Correction officielle - Ratt 2019 Q41 = B,C,D,E
 
 # Ratt 2019 Q42 - Tumeurs hépatiques
 

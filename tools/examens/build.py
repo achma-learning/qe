@@ -22,7 +22,7 @@ FORT = getattr(sessions, 'FORT', set())       # pages très grises : nettoyage r
 SUITE = getattr(entetes, 'SUITE', {})     # parties rédactionnelles après les QCM
 LEGER = getattr(sessions, 'LEGER', False)  # scans en noir et blanc franc (sauf les pages avec photo) : fichiers 4 à 5 fois plus légers
 PHOTOS = {}                               # semestres « légers » : figures à garder en niveaux de gris sur la page scannée
-for L_ in FIGURES.values() if LEGER else ():
+for L_ in FIGURES.values() if LEGER and not getattr(entetes, 'DESSINS', False) else ():
     for f_, p_, *r_ in L_: PHOTOS.setdefault((f_, p_), []).append(r_[:4])
 FICHES = {(c.split(':')[0], int(c.split(':')[1])) for M_ in MODULES.values() for s_ in M_['sessions'] for c in [s_['corr']] if c and ':' in c}   # corrigés scannés : toujours en niveaux de gris
 PARTIES = getattr(entetes, 'PARTIES', {}) # intertitres du sujet : [(première question, texte)]
@@ -362,7 +362,7 @@ def construit(mod, pool, tx=False):
         N = nbq(s); k = sum(v[1] != 'na' for v in s['g'].values()) if s['g'] else N; assert k, s['titre']
         prob = s['g'] and {v[1] for v in s['g'].values()} == {'prob'}
         lc = 'Corrigé proposé' if s.get('recopie') == 'propose' else 'Corrigé recopié' if s.get('recopie') else 'Corrigé' if k == N and not prob else 'Corrigé probable' if prob else f'Partiel {k}/{N}'
-        rem = {'T': 'sujet recomposé', 'R': 'sujet recomposé', 'R1': 'sujet recomposé', 'F': 'fragments recomposés', 'M1': 'questions 1 à 12 manquantes', 'M2': 'questions 26 à 34 manquantes', 'Q': 'rédactionnel'}.get(s['note'], '')
+        rem = {'T': 'sujet recomposé', 'R': 'sujet recomposé', 'R1': 'sujet recomposé', 'F': 'fragments recomposés', 'M1': 'questions 1 à 12 manquantes', 'M2': 'questions 26 à 34 manquantes', 'M3': 'questions 38 à 50 manquantes', 'Q': 'rédactionnel'}.get(s['note'], '')
         if s.get('recopie'): rem = 'corrigé d’étudiants' if s['recopie'] == 'propose' else 'corrigé recopié, non officiel'
         if s['src'] and any(isinstance(p, str) for p in s['pages']): rem = 'une page recomposée'
         if s['g'] and s['corr'] != 'texte' and (s['src'] or s.get('scan')): rem = 'grille recomposée'

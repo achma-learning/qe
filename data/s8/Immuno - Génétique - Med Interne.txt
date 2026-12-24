@@ -189,7 +189,7 @@ C] Bilan lipidique
 D] Bilan immunologique
 E] Angioscanner des troncs supra-aortiques
 
-Correction officielle - normal 2025 Q14 = A,B,E
+Correction officielle - normal 2025 Q14 = A,B,D,E (Rectifiée — grille : A,B,E)
 
 # normal 2025 Q15 - Introduction aux vascularites systémiques et horton
 
@@ -549,7 +549,7 @@ C] 46,XX,del(5)(p15)
 D] 46,XY,del(5)(p 15)
 E] 46,XX,del(6)(p21p23)
 
-Correction officielle - normal 2025 Q44 = B
+Correction officielle - normal 2025 Q44 = D (Rectifiée — grille : B)
 
 # normal 2025 Q45 - Généralités en génétique
 
@@ -585,7 +585,7 @@ C] Isochromosome
 D] Inversion péricentrique
 E] Translocation réciproque
 
-Correction officielle - normal 2025 Q47 = A,B,C,E
+Correction officielle - normal 2025 Q47 = A,B,C,D (Rectifiée — grille : A,B,C,E)
 
 # normal 2025 Q48 - Pathologie chromosomique
 
@@ -637,7 +637,7 @@ C] Maladie de Takayasu
 D] Maladie de Kawasaki
 E] Vascularite cryoglobulinémique
 
-Correction officielle - Mai 2024 Q1 = B
+Correction officielle - Mai 2024 Q1 = C
 
 # Mai 2024 Q2 - Maladie de BEHÇET
 
@@ -1069,7 +1069,7 @@ C] Mitochondrial
 D] Multifactoriel
 E] Récessif lié à l'X
 
-Correction officielle - Mai 2024 Q37 = [pending]
+Correction officielle - Mai 2024 Q37 = Annulée
 
 # Mai 2024 Q38 - Modes de transmission des maladies héréditaires
 
@@ -1081,7 +1081,7 @@ C] Mitochondrial
 D] Multifactoriel
 E] Récessif lié à l'X
 
-Correction officielle - Mai 2024 Q38 = [pending]
+Correction officielle - Mai 2024 Q38 = Annulée
 
 # Mai 2024 Q39 - Modes de transmission des maladies héréditaires
 
@@ -1289,7 +1289,7 @@ C] Les anti-scl 70 sont corrélés à la crise rénale
 D] Les anti-ARN polymérase sont corrélés à la fibrose pulmonaire
 E] Se complique d'une atteinte rénale glomérulaire
 
-Correction probable - Septembre 2024 Q5 = A,B,C,D
+Correction probable - Septembre 2024 Q5 = A,B
 
 # Septembre 2024 Q6 - Sclérodermie
 
@@ -1301,7 +1301,7 @@ C] De la colchicine
 D] Du Mycophénolate Mofétil
 E] De l'Imurel
 
-Correction probable - Septembre 2024 Q6 = A,D
+Correction probable - Septembre 2024 Q6 = A,D,E
 
 # Septembre 2024 Q7 - Sclérodermie
 
@@ -1601,7 +1601,7 @@ C] Un vaccin plutôt vivant atténué
 D] Un vaccin plutôt vectoriel
 E] Un vaccin plutôt inactivé
 
-Correction probable - Septembre 2024 Q32 = A,B
+Correction probable - Septembre 2024 Q32 = B,E
 
 # Septembre 2024 Q33 - Immuno-intervention
 
@@ -1613,7 +1613,7 @@ C] Endoxan
 D] Méthotrexate
 E] Mycophénolate
 
-Correction probable - Septembre 2024 Q33 = A,D,E
+Correction probable - Septembre 2024 Q33 = A,D
 
 # Septembre 2024 Q34 - Immuno-intervention
 
@@ -1637,7 +1637,7 @@ C] Les allèles à l'état hétérozygote composite portés par des autosomes
 D] Les gènes portés par le chromosome X chez le sexe féminin.
 E] Les gènes portés par le chromosome X chez le sexe masculin.
 
-Correction probable - Septembre 2024 Q35 = B,E
+Correction probable - Septembre 2024 Q35 = E
 
 # Septembre 2024 Q36 - Modes de transmission des maladies héréditaires
 
@@ -1661,7 +1661,7 @@ C] Mitochondrial
 D] Multifactoriel
 E] Récessif lié à l'X
 
-Correction probable - Septembre 2024 Q37 = E
+Correction probable - Septembre 2024 Q37 = C
 
 # Septembre 2024 Q38 - Modes de transmission des maladies héréditaires
 
@@ -1685,7 +1685,7 @@ C] Toutes les filles sont conductrices
 D] Tous les garçons sont atteints.
 E] Tous les garçons sont sains.
 
-Correction probable - Septembre 2024 Q39 = C
+Correction probable - Septembre 2024 Q39 = C,E
 
 # Septembre 2024 Q40 - Modes de transmission des maladies héréditaires
 
@@ -1721,7 +1721,7 @@ C] Un excès de la peau au niveau de la nuque.
 D] Une fente labio-palatine.
 E] Un pli palmaire transverse unique.
 
-Correction probable - Septembre 2024 Q42 = B,C,E
+Correction probable - Septembre 2024 Q42 = A,B,C,E
 
 # Septembre 2024 Q43 - Pathologie chromosomique
 
@@ -1793,7 +1793,7 @@ C] 15
 D] 13
 E] 11
 
-Correction probable - Septembre 2024 Q48 = C,D
+Correction probable - Septembre 2024 Q48 = A,C,D
 
 # Septembre 2024 Q49 - Diagnostic anténatal et Caryotype
 
@@ -1881,7 +1881,7 @@ C] Les anti-scl 70 sont corrélés à la crise rénale
 D] Les anti-ARN polymérase sont corrélés à la fibrose pulmonaire
 E] Se complique d'une atteinte rénale glomérulaire
 
-Correction probable - Novembre 2024 Q5 = A,B,C,D
+Correction probable - Novembre 2024 Q5 = A,B
 
 # Novembre 2024 Q6 - Sclérodermie
 
@@ -1893,7 +1893,7 @@ C] De la colchicine
 D] Du Mycophénolate Mofétil
 E] De l'Imurel
 
-Correction probable - Novembre 2024 Q6 = A,D
+Correction probable - Novembre 2024 Q6 = A,D,E
 
 # Novembre 2024 Q7 - Sclérodermie
 
@@ -2253,7 +2253,7 @@ C] Mitochondrial
 D] Multifactoriel
 E] Récessif lié à l'X
 
-Correction probable - Novembre 2024 Q37 = E
+Correction probable - Novembre 2024 Q37 = C
 
 # Novembre 2024 Q38 - Modes de transmission des maladies héréditaires
 
@@ -2277,7 +2277,7 @@ C] Toutes les filles sont conductrices
 D] Tous les garçons sont atteints.
 E] Tous les garçons sont sains.
 
-Correction probable - Novembre 2024 Q39 = C
+Correction probable - Novembre 2024 Q39 = C,E
 
 # Novembre 2024 Q40 - Modes de transmission des maladies héréditaires
 
@@ -2313,7 +2313,7 @@ C] Un excès de la peau au niveau de la nuque.
 D] Une fente labio-palatine.
 E] Un pli palmaire transverse unique.
 
-Correction probable - Novembre 2024 Q42 = B,C,E
+Correction probable - Novembre 2024 Q42 = A,B,C,E
 
 # Novembre 2024 Q43 - Pathologie chromosomique
 
@@ -2373,7 +2373,7 @@ C] Hypogonadisme d'origine haute.
 D] Ménopause précoce.
 E] Parents et familles d'enfants porteurs d'une anomalie chromosomique.
 
-Correction probable - Novembre 2024 Q47 = A,B,C,D
+Correction probable - Novembre 2024 Q47 = A,B,D,E
 
 # Novembre 2024 Q48 - Diagnostic anténatal et Caryotype
 
@@ -2869,7 +2869,7 @@ C] 1/4
 D] 1/2
 E] 100%
 
-Correction probable - Décembre 2024 Q38 = C
+Correction probable - Décembre 2024 Q38 = D
 
 # Décembre 2024 Q39 - Modes de transmission des maladies héréditaires
 
@@ -2989,7 +2989,7 @@ C] Maladies Chromosomiques
 D] Maladies à transmission autosomique dominante
 E] Maladies Multifactorielles
 
-Correction probable - Décembre 2024 Q48 = A
+Correction probable - Décembre 2024 Q48 = A,E
 
 # Décembre 2024 Q49 - Le conseil génétique
 
@@ -3013,7 +3013,7 @@ C] La non disjonction méiotique 1
 D] La dispermie
 E] La diplospermie
 
-Correction probable - Décembre 2024 Q50 = B,C,D
+Correction probable - Décembre 2024 Q50 = B,D,E
 
 ---
 
@@ -3401,7 +3401,7 @@ C] Consiste en l'expansion de lymphocytes T autologues spécifiques des cellules
 D] Se base sur des lymphocytes T dont le TCR a été génétiquement modifié
 E] Utilise des anticorps monoclonaux anti-checkpoints
 
-Correction officielle - Mai 2023 Q32 = D
+Correction officielle - Mai 2023 Q32 = C,D
 
 # Mai 2023 Q33 - Immuno-intervention
 
@@ -3581,7 +3581,7 @@ C] Les filles d'un homme hémophile
 D] Les sœurs d'un sujet hémophile
 E] Les mères de 2 enfants hémophiles
 
-Correction officielle - Mai 2023 Q47 = B
+Correction officielle - Mai 2023 Q47 = B,C,E
 
 # Mai 2023 Q48 - Modes de transmission des maladies héréditaires
 
@@ -4174,7 +4174,7 @@ C] 45,X
 D] mos 45,X/46,XX
 E] Anomalies chromosomiques secondaires à un remaniement parental
 
-Correction officielle - Normal 2022 Q46 = B,C,D
+Correction officielle - Normal 2022 Q46 = A,B,C,D
 
 # Normal 2022 Q47 - Le conseil génétique
 
@@ -4670,7 +4670,7 @@ C] 2/25
 D] 1/100
 E] 1/200
 
-Correction officielle - Ratt 2022 Q37 = [pending]
+Correction probable - Ratt 2022 Q37 = C
 
 # Ratt 2022 Q38 - Pathologie chromosomique
 
@@ -4790,7 +4790,7 @@ C] Le syndrome de Patau
 D] Le syndrome de Wolf-Hirschhorn
 E] Le syndrome de cri de chat
 
-Correction officielle - Ratt 2022 Q47 = B,D
+Correction officielle - Ratt 2022 Q47 = B
 
 # Ratt 2022 Q48 - Le conseil génétique
 
@@ -5226,7 +5226,7 @@ C] Peuvent être d'origine animale ou humaine.
 D] Ont une action exclusivement immunosuppressive
 E] Ont une action immunomodulatrice sur des maladies inflammatoires
 
-Correction officielle - Normal 2021 Q33 = A,B
+Correction officielle - Normal 2021 Q33 = A,C,E
 
 # Normal 2021 Q34 - Généralités en génétique
 
@@ -6482,11 +6482,11 @@ C] Maladies chromosomiques
 D] Maladies à transmission autosomique dominante
 E] Maladies multifactorielles
 
-Correction officielle - Normal 2020 Q37 = A,D
+Correction officielle - Normal 2020 Q37 = A,E
 
 ---
 
-// Ratt 2020 (Correction collective) : https://www.e-qe.online/exam/a3c9a927-63a8-4fca-9da5-69dc624cb3dd
+// Ratt 2020 (Correction officielle) : https://www.e-qe.online/exam/a3c9a927-63a8-4fca-9da5-69dc624cb3dd
 
 # Ratt 2020 Q1 - Granulomatose de WEGENER
 
@@ -6498,7 +6498,7 @@ C] Un syndrome de Goodpasture
 D] Un syndrome hémolytique et urémique
 E] Une vascularite à ANCA
 
-Correction probable - Ratt 2020 Q1 = E
+Correction officielle - Ratt 2020 Q1 = E
 
 # Ratt 2020 Q2 - Granulomatose de WEGENER
 
@@ -6510,7 +6510,7 @@ C] Un myélogramme
 D] Des anticorps anti-cardiolipines
 E] Des CPK
 
-Correction probable - Ratt 2020 Q2 = A
+Correction officielle - Ratt 2020 Q2 = A
 
 # Ratt 2020 Q3 - Granulomatose de WEGENER
 
@@ -6522,7 +6522,7 @@ C] ORL
 D] Rénal
 E] Hépatique
 
-Correction probable - Ratt 2020 Q3 = A,C,D
+Correction officielle - Ratt 2020 Q3 = A,C,D
 
 # Ratt 2020 Q4 - Granulomatose de WEGENER
 
@@ -6534,7 +6534,7 @@ C] La corticothérapie
 D] L’Endoxan
 E] L'aspirine
 
-Correction probable - Ratt 2020 Q4 = C,D
+Correction officielle - Ratt 2020 Q4 = C,D
 
 # Ratt 2020 Q5 - Phénomène de Raynaud
 
@@ -6546,7 +6546,7 @@ C] Les anti-scl 70 sont corrélés à la crise rénale
 D] Les anti-ARN polymérase sont corrélés à la fibrose pulmonaire
 E] Peut induire des ischémies digitales
 
-Correction probable - Ratt 2020 Q5 = A,B,C,D
+Correction officielle - Ratt 2020 Q5 = A,B,E
 
 # Ratt 2020 Q6 - Phénomène de Raynaud
 
@@ -6558,7 +6558,7 @@ C] Se manifeste par des signes caractéristiques à l'examen clinique
 D] Est dépistée par l'échographie cardiaque
 E] Le cathétérisme cardiaque droit est nécessaire pour confirmer l'HTAP
 
-Correction probable - Ratt 2020 Q6 = B,D,E
+Correction officielle - Ratt 2020 Q6 = B,D,E
 
 # Ratt 2020 Q7 - Phénomène de Raynaud
 
@@ -6570,7 +6570,7 @@ C] De la prostacycline
 D] Du cyclophosphamide
 E] Des inhibiteurs des récepteurs de l'endothéline
 
-Correction probable - Ratt 2020 Q7 = C,E
+Correction officielle - Ratt 2020 Q7 = C,E
 
 # Ratt 2020 Q8 - Phénomène de Raynaud
 
@@ -6582,7 +6582,7 @@ C] Peut être responsable d'une cytopénie
 D] Peut induire un lupus
 E] Peut être responsable d'une cécité
 
-Correction probable - Ratt 2020 Q8 = C,D
+Correction officielle - Ratt 2020 Q8 = B,C,D
 
 # Ratt 2020 Q9 - Phénomène de Raynaud
 
@@ -6594,7 +6594,7 @@ C] Tubulo Interstitielle
 D] Peut entraîner une insuffisance rénale terminale
 E] Le captopril améliore la survie
 
-Correction probable - Ratt 2020 Q9 = A,D,E
+Correction officielle - Ratt 2020 Q9 = A,D,E
 
 # Ratt 2020 Q10 - Phénomène de Raynaud
 
@@ -6606,7 +6606,7 @@ C] Des engelures
 D] Une acrorhigose
 E] Un phénomène de Raynaud
 
-Correction probable - Ratt 2020 Q10 = E
+Correction officielle - Ratt 2020 Q10 = E
 
 # Ratt 2020 Q11 - Phénomène de Raynaud
 
@@ -6618,7 +6618,7 @@ C] Une Sclérodermie systémique
 D] Une dermatomyosite
 E] Une cryoglobulinémie
 
-Correction probable - Ratt 2020 Q11 = A,B,C,E
+Correction officielle - Ratt 2020 Q11 = C,D,E
 
 # Ratt 2020 Q12 - Phénomène de Raynaud
 
@@ -6630,7 +6630,7 @@ C] TSHus
 D] Une cryoglobulinémie
 E] Une vitesse de sédimentation globulaire
 
-Correction probable - Ratt 2020 Q12 = A,B,C,D,E
+Correction officielle - Ratt 2020 Q12 = A,B,C,D,E
 
 # Ratt 2020 Q13 - Phénomène de Raynaud
 
@@ -6642,7 +6642,7 @@ C] Une gangrène digitale
 D] Des surinfections d'ulcères
 E] Une hyperhidrose
 
-Correction probable - Ratt 2020 Q13 = B,C,D
+Correction officielle - Ratt 2020 Q13 = B,C,D
 
 # Ratt 2020 Q14 - Phénomène de Raynaud
 
@@ -6654,7 +6654,7 @@ C] La prescription des inhibiteurs calciques
 D] La prescription des bêtabloquants
 E] La corticothérapie
 
-Correction probable - Ratt 2020 Q14 = B,C
+Correction officielle - Ratt 2020 Q14 = A,B,C
 
 # Ratt 2020 Q15 - Myopathie Inflammatoire
 
@@ -6666,7 +6666,7 @@ C] Une atteinte du muscle cardiaque responsable de trouble de la conduction
 D] Un tracé neurogène à l'électromyogramme
 E] Un œdème lilacé des paupières
 
-Correction probable - Ratt 2020 Q15 = A,B,C,D
+Correction officielle - Ratt 2020 Q15 = B,C
 
 # Ratt 2020 Q16 - SAPL
 
@@ -6678,7 +6678,7 @@ C] La corticothérapie à forte dose
 D] Les immunosuppresseurs
 E] La surveillance échographique mensuelle
 
-Correction probable - Ratt 2020 Q16 = B
+Correction officielle - Ratt 2020 Q16 = B,E
 
 # Ratt 2020 Q17 - SAPL
 
@@ -6690,7 +6690,7 @@ C] La confirmation histologique de la microangiopathie
 D] La présence d'un anticoagulant circulant de type lupique
 E] La présence d'anticorps d'anti-cytoplasme des polynucléaires neutrophiles (ANCA)
 
-Correction probable - Ratt 2020 Q17 = A,B,C
+Correction officielle - Ratt 2020 Q17 = A,B,C,D
 
 # Ratt 2020 Q18 - Auto-immunité et maladie auto-immune
 
@@ -6702,7 +6702,7 @@ C] Ignorance immunologique
 D] Suppression par des lymphocytes T reg
 E] Apoptose par AICD (Activation Induced Cell Death)
 
-Correction probable - Ratt 2020 Q18 = B,E
+Correction officielle - Ratt 2020 Q18 = B
 
 # Ratt 2020 Q19 - Auto-immunité et maladie auto-immune
 
@@ -6714,7 +6714,7 @@ C] L'anémie hémolytique auto-immune
 D] La thrombopénie auto-immune
 E] Le Syndrome de Goodpasture
 
-Correction probable - Ratt 2020 Q19 = C,D
+Correction officielle - Ratt 2020 Q19 = C,D
 
 # Ratt 2020 Q20 - Lupus érythémateux systémique
 
@@ -6726,7 +6726,7 @@ C] Dosage des fractions C3 et C4 du complément
 D] Test de Coombs indirect
 E] Confrontation clinico-biologique
 
-Correction probable - Ratt 2020 Q20 = D
+Correction officielle - Ratt 2020 Q20 = D
 
 # Ratt 2020 Q21 - LES DÉFICITS IMMUNITAIRES
 
@@ -6738,7 +6738,7 @@ C] Un déficit immunitaire cellulaire fonctionnel
 D] Un déficit du système du complément
 E] Un déficit des phagocytes
 
-Correction probable - Ratt 2020 Q21 = A
+Correction officielle - Ratt 2020 Q21 = A
 
 # Ratt 2020 Q22 - LES DÉFICITS IMMUNITAIRES
 
@@ -6750,7 +6750,7 @@ C] Une neutropénie profonde
 D] Une thrombopénie avec microplaquettes
 E] Une hypocomplémentémie
 
-Correction probable - Ratt 2020 Q22 = A,B,C,E
+Correction officielle - Ratt 2020 Q22 = A,B,C,D
 
 # Ratt 2020 Q23 - Les hypersensibilités
 
@@ -6762,7 +6762,7 @@ C] Le type de manifestations cliniques.
 D] La nature de l'effecteur (s)
 E] L'âge du patient
 
-Correction probable - Ratt 2020 Q23 = A,B,C,D
+Correction officielle - Ratt 2020 Q23 = A,B,C,D
 
 # Ratt 2020 Q24 - Les hypersensibilités
 
@@ -6774,7 +6774,7 @@ C] La dermatite atopique
 D] Le Syndrome Hyper IgE
 E] La polysensibilisation allergique
 
-Correction probable - Ratt 2020 Q24 = A,B,C,D,E
+Correction officielle - Ratt 2020 Q24 = A,B,C,D,E
 
 # Ratt 2020 Q25 - Les hypersensibilités
 
@@ -6786,7 +6786,7 @@ C] Alvéolite allergique extrinsèque
 D] Eczéma de contact
 E] Maladie sérique
 
-Correction probable - Ratt 2020 Q25 = D
+Correction officielle - Ratt 2020 Q25 = D
 
 # Ratt 2020 Q26 - Les hypersensibilités
 
@@ -6798,7 +6798,7 @@ C] Thrombopénie auto-immune
 D] Syndrome de Goodpasture
 E] Maladies à complexes immuns
 
-Correction probable - Ratt 2020 Q26 = A,E
+Correction officielle - Ratt 2020 Q26 = A,E
 
 # Ratt 2020 Q27 - Les hypersensibilités
 
@@ -6810,7 +6810,7 @@ C] Permet d'éliminer une tuberculose latente
 D] Est systématique avant la mise sous anti-TNFα
 E] Peut être négatif en cas de déficit immunitaire
 
-Correction probable - Ratt 2020 Q27 = A,D,E
+Correction officielle - Ratt 2020 Q27 = C,D,E
 
 # Ratt 2020 Q28 - IMMUNITE ANTI-INFECTIEUSE
 
@@ -6822,7 +6822,7 @@ C] Camouflage
 D] Leurres antigéniques
 E] Inhibition du système du complément
 
-Correction probable - Ratt 2020 Q28 = B,C,D,E
+Correction officielle - Ratt 2020 Q28 = B,C,D
 
 # Ratt 2020 Q29 - IMMUNITE ANTI-INFECTIEUSE
 
@@ -6834,7 +6834,7 @@ C] IL-5
 D] IL-10
 E] TNF-α
 
-Correction probable - Ratt 2020 Q29 = B
+Correction officielle - Ratt 2020 Q29 = B
 
 # Ratt 2020 Q30 - IMMUNITE ANTI-INFECTIEUSE
 
@@ -6846,7 +6846,7 @@ C] La recherche et le titrage d'anticorps spécifiques de l'agent pathogène
 D] L'étude des réactions immunitaires de l'hôte
 E] L'étude de la résistance microbienne aux antibiotiques
 
-Correction probable - Ratt 2020 Q30 = C,D
+Correction officielle - Ratt 2020 Q30 = A,C,D
 
 # Ratt 2020 Q31 - IMMUNITE ANTI-TUMORALE
 
@@ -6858,7 +6858,7 @@ C] Les cellules NK
 D] Les lymphocytes T régulateurs
 E] Les lymphocytes T Cytotoxiques
 
-Correction probable - Ratt 2020 Q31 = C,E
+Correction officielle - Ratt 2020 Q31 = C,E
 
 # Ratt 2020 Q32 - Immuno-intervention
 
@@ -6870,7 +6870,7 @@ C] Consiste à activer les cellules NK
 D] Consiste à lever l'inhibition des lymphocytes T cytotoxiques
 E] Est dite anti-Checkpoints
 
-Correction probable - Ratt 2020 Q32 = A,D,E
+Correction officielle - Ratt 2020 Q32 = A,D,E
 
 # Ratt 2020 Q33 - Immuno-intervention
 
@@ -6882,7 +6882,7 @@ C] Exercent une action immunosuppressive exclusive
 D] Sont utilisés en cancérologie et en auto-immunité
 E] Sont contre-indiqués dans les maladies inflammatoires
 
-Correction probable - Ratt 2020 Q33 = D
+Correction officielle - Ratt 2020 Q33 = D
 
 # Ratt 2020 Q34 - Généralités en génétique
 
@@ -6894,7 +6894,7 @@ C] Génome.
 D] Allèle.
 E] Locus.
 
-Correction probable - Ratt 2020 Q34 = A
+Correction officielle - Ratt 2020 Q34 = A
 
 # Ratt 2020 Q35 - Pathologie chromosomique
 
@@ -6906,7 +6906,7 @@ C] 69,XXY
 D] 92,XXYY
 E] 23,X
 
-Correction probable - Ratt 2020 Q35 = D
+Correction officielle - Ratt 2020 Q35 = D
 
 # Ratt 2020 Q36 - Pathologie chromosomique
 
@@ -6918,7 +6918,7 @@ C] maladies chromosomiques
 D] maladies à transmission autosomique récessive
 E] maladies mitochondriales
 
-Correction probable - Ratt 2020 Q36 = A
+Correction officielle - Ratt 2020 Q36 = A
 
 # Ratt 2020 Q37 - Modes de transmission des maladies héréditaires
 
@@ -6930,7 +6930,7 @@ C] 1/2
 D] 1/8
 E] 0%
 
-Correction probable - Ratt 2020 Q37 = C
+Correction officielle - Ratt 2020 Q37 = C
 
 # Ratt 2020 Q38 - Modes de transmission des maladies héréditaires
 
@@ -6942,7 +6942,7 @@ C] La maladie apparaît en fonction de la quantité des mitochondries mutées.
 D] Elle est caractérisée par une transmission père fils.
 E] On parle d'homoplasmie quand il y'a un mélange d'ADN mitochondrial muté et sain dans la même mitochondrie.
 
-Correction probable - Ratt 2020 Q38 = A,C
+Correction officielle - Ratt 2020 Q38 = A,C
 
 # Ratt 2020 Q39 - Pathologie chromosomique
 
@@ -6954,7 +6954,7 @@ C] mos45,X/46,XX
 D] 46,X,r(X)
 E] mos47,XXX/46,XX
 
-Correction probable - Ratt 2020 Q39 = B,C,D
+Correction officielle - Ratt 2020 Q39 = B,C,D
 
 # Ratt 2020 Q40 - Pathologie chromosomique
 
@@ -6966,7 +6966,7 @@ C] Le syndrome de Patau
 D] Le syndrome de Wolf-Hirschhorn
 E] Le syndrome de cri de chat
 
-Correction probable - Ratt 2020 Q40 = C
+Correction officielle - Ratt 2020 Q40 = C
 
 # Ratt 2020 Q41 - Modes de transmission des maladies héréditaires
 
@@ -6978,7 +6978,7 @@ C] 1/4
 D] 1/100 x1/100 x1/2
 E] 1/100 x1/100 x1/4
 
-Correction probable - Ratt 2020 Q41 = E
+Correction officielle - Ratt 2020 Q41 = E
 
 # Ratt 2020 Q42 - Pathologie chromosomique
 
@@ -6990,7 +6990,7 @@ C] Syndrome de Wolf-Hirschhorn
 D] Syndrome d'Edwards
 E] Syndrome de Klinefelter
 
-Correction probable - Ratt 2020 Q42 = C
+Correction officielle - Ratt 2020 Q42 = C
 
 # Ratt 2020 Q43 - Pathologie chromosomique
 
@@ -7002,7 +7002,7 @@ C] Le tableau clinique inclut un retard mental, une dysmorphie faciale et une ma
 D] Le site fragile (Xq27) n'est pas toujours visible sur le caryotype
 E] C'est une maladie due à une expansion du triplet CGG au niveau du gène FMR1
 
-Correction probable - Ratt 2020 Q43 = C,D,E
+Correction officielle - Ratt 2020 Q43 = C,D,E
 
 # Ratt 2020 Q44 - Le conseil génétique
 
@@ -7014,7 +7014,7 @@ C] La prise de décision dépend du risque estimé et de la gravité de la malad
 D] Le conseil génétique a pour but de préciser le diagnostic.
 E] Le conseil génétique a pour but de préciser le mode de transmission et le pronostic.
 
-Correction probable - Ratt 2020 Q44 = A,C,D,E
+Correction officielle - Ratt 2020 Q44 = C,D,E
 
 # Ratt 2020 Q45 - Diagnostic anténatal et Caryotype
 
@@ -7026,7 +7026,7 @@ C] Un impubérisme
 D] Un syndrome dysmorphique
 E] Une aménorrhée primaire
 
-Correction probable - Ratt 2020 Q45 = A,D
+Correction officielle - Ratt 2020 Q45 = A,D
 
 # Ratt 2020 Q46 - Modes de transmission des maladies héréditaires
 
@@ -7038,7 +7038,7 @@ C] Ne pas tenir compte du conseil génétique
 D] Adopter un enfant
 E] Avoir un enfant avec un autre conjoint
 
-Correction probable - Ratt 2020 Q46 = B,D,E
+Correction officielle - Ratt 2020 Q46 = B,C,D,E
 
 # Ratt 2020 Q47 - Modes de transmission des maladies héréditaires
 
@@ -7050,7 +7050,7 @@ C] 50%
 D] 75%
 E] 100%
 
-Correction probable - Ratt 2020 Q47 = B
+Correction officielle - Ratt 2020 Q47 = B
 
 # Ratt 2020 Q48 - Pathologie chromosomique
 
@@ -7062,7 +7062,7 @@ C] Isochromosome
 D] Chromosome en anneau
 E] inversion péricentrique
 
-Correction probable - Ratt 2020 Q48 = A,C,D,E
+Correction officielle - Ratt 2020 Q48 = A,C,D,E
 
 # Ratt 2020 Q49 - Pathologie chromosomique
 
@@ -7074,7 +7074,7 @@ C] Une aménorrhée primaire ou secondaire
 D] Une malformation rénale
 E] Des organes génitaux de type infantile
 
-Correction probable - Ratt 2020 Q49 = A,B,C,D,E
+Correction officielle - Ratt 2020 Q49 = A,B,C,D,E
 
 # Ratt 2020 Q50 - Modes de transmission des maladies héréditaires
 
@@ -7090,7 +7090,7 @@ E] Autosomique dominant
 
 // Normal 2019 (Correction collective) : https://www.e-qe.online/exam/a7389ab1-275e-41e3-9221-d3e10687d435
 
-Correction probable - Ratt 2020 Q50 = C
+Correction officielle - Ratt 2020 Q50 = D
 
 # Normal 2019 Q1 - Maladie de BEHÇET
 
@@ -7534,7 +7534,7 @@ C] 50%
 D] 75%
 E] 100%
 
-Correction probable - Normal 2019 Q37 = A
+Correction probable - Normal 2019 Q37 = C
 
 # Normal 2019 Q38 - Pathologie chromosomique
 
@@ -7582,7 +7582,7 @@ C] Récessif lié à l'x
 D] Dominant lié à l'x
 E] Autosomique récessif
 
-Correction probable - Normal 2019 Q41 = E
+Correction probable - Normal 2019 Q41 = C
 
 # Normal 2019 Q42 - Pathologie chromosomique
 
@@ -7594,7 +7594,7 @@ C] L'individu porteur de cette anomalie a un risque de 10% d'avoir un enfant tri
 D] Ce caryotype correspond à une translocation robertsonienne équilibrée entre les deux chromosomes 21.
 E] L'individu porteur de cette anomalie a une chance de 50% d'avoir un enfant normal
 
-Correction probable - Normal 2019 Q42 = A,E
+Correction probable - Normal 2019 Q42 = D
 
 # Normal 2019 Q43 - Pathologie chromosomique
 
@@ -7642,7 +7642,7 @@ C] 46,XY,(9;17)
 D] 46,XY,del(7)(p13p13)
 E] 46,X,r(X)(p22.2q26)
 
-Correction probable - Normal 2019 Q46 = B,E
+Correction probable - Normal 2019 Q46 = B
 
 # Normal 2019 Q47 - Pathologie chromosomique
 

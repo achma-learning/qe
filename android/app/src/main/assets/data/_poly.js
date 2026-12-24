@@ -144,6 +144,68 @@ window.QE_POLY = {
    "corriges": 20
   }
  ],
+ "s8": [
+  {
+   "slug": "s8-anapath-2",
+   "nom": "Anatomie pathologique spéciale",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s8/S8_Examens_Anatomie-Pathologique_Texte.pdf",
+     "pages": 189,
+     "mo": 8.9
+    },
+    "original": {
+     "file": "docs/examens-s8/S8_Examens_Anatomie-Pathologique.pdf",
+     "pages": 170,
+     "mo": 12.2
+    }
+   },
+   "sessions": 27,
+   "de": 2015,
+   "a": 2025,
+   "corriges": 23
+  },
+  {
+   "slug": "s8-appareil-locomoteur",
+   "nom": "Pathologie de l’appareil locomoteur",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s8/S8_Examens_Appareil-Locomoteur_Texte.pdf",
+     "pages": 184,
+     "mo": 8.3
+    },
+    "original": {
+     "file": "docs/examens-s8/S8_Examens_Appareil-Locomoteur.pdf",
+     "pages": 183,
+     "mo": 12.2
+    }
+   },
+   "sessions": 22,
+   "de": 2015,
+   "a": 2025,
+   "corriges": 19
+  },
+  {
+   "slug": "s8-immuno-genetique-med-interne",
+   "nom": "Immunopathologie, génétique et maladies de système",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s8/S8_Examens_Immunopathologie-Genetique_Texte.pdf",
+     "pages": 273,
+     "mo": 14.0
+    },
+    "original": {
+     "file": "docs/examens-s8/S8_Examens_Immunopathologie-Genetique.pdf",
+     "pages": 265,
+     "mo": 17.0
+    }
+   },
+   "sessions": 32,
+   "de": 2015,
+   "a": 2025,
+   "corriges": 28
+  }
+ ],
  "s9": [
   {
    "slug": "s9-orl-ophtalmo-maxillo",
