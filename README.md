@@ -56,7 +56,7 @@ The one shortcut worth memorising: **`Ctrl`/`Cmd` + `K`** opens a command palett
 
 Two ways to study: **Training** (correction after every question) and **Exam** (answer a full paper, then get a /20 grade on the real FMPM scale plus a list of what you missed). Questions with no official answer key show a best estimate, clearly badged **≈ probable**.
 
-Also in the top bar: **Report** (turns your mistakes into one prompt for an AI tutor), **High-Yield** (analysis documents per module), **Curriculum** (the S1–S10 program), **Planner** (activity heatmap + daily plan), **Playlist**, **Data** (links to courses and archives) and **Poly d'exam** (every past exam of a module with its corrections in one printable PDF: S6, S9 and S10 for now; these need a connection).
+Also in the top bar: **Report** (turns your mistakes into one prompt for an AI tutor), **High-Yield** (analysis documents per module), **Curriculum** (the S1–S10 program), **Planner** (activity heatmap + daily plan), **Playlist**, **Data** (links to courses and archives) and **Poly d'exam** (every past exam of a module with its corrections in one printable PDF: S6, S7, S9 and S10 for now; these need a connection).
 
 ## Adding your own exams
 

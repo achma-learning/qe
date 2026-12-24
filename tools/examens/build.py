@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Construit les recueils d'examens d'un semestre (docs/examens-<sem>/*.pdf).
-usage : python3 build.py <s6|s9|s10> <dossier de travail> [modules]
+usage : python3 build.py <s5|s6|s7|s8|s9|s10> <dossier de travail> [modules]
 option --texte : édition texte (*_Texte.pdf), sujets recomposés depuis la banque, scans seulement là où elle n'a rien.
 Le dossier de travail contient src/<nom>.pdf (scans) et ocr/<nom>-PPP.pdf (calque texte Tesseract)."""
 import io, sys, re, json, html, base64, subprocess, pathlib
@@ -20,8 +20,14 @@ from entetes import ENTETES, TABLEAUX, FIGURES, ARTEFACTS, STY, STYLE
 CADRES = getattr(sessions, 'CADRES', {})     # photos de fiches : (x0, y0, x1, y1[, angle]) à garder, en fractions
 FORT = getattr(sessions, 'FORT', set())       # pages très grises : nettoyage renforcé
 SUITE = getattr(entetes, 'SUITE', {})     # parties rédactionnelles après les QCM
+LEGER = getattr(sessions, 'LEGER', False)  # scans en noir et blanc franc (sauf les pages avec photo) : fichiers 4 à 5 fois plus légers
+PHOTOS = {}                               # semestres « légers » : figures à garder en niveaux de gris sur la page scannée
+for L_ in FIGURES.values() if LEGER else ():
+    for f_, p_, *r_ in L_: PHOTOS.setdefault((f_, p_), []).append(r_[:4])
+FICHES = {(c.split(':')[0], int(c.split(':')[1])) for M_ in MODULES.values() for s_ in M_['sessions'] for c in [s_['corr']] if c and ':' in c}   # corrigés scannés : toujours en niveaux de gris
 PARTIES = getattr(entetes, 'PARTIES', {}) # intertitres du sujet : [(première question, texte)]
 NIV = getattr(sessions, 'NIVEAU', 5)      # année d'études
+LEGENDES = getattr(entetes, 'LEGENDES', {})   # {(module, titre, question): note sous l'énoncé}, ex. figure absente du scan
 COURS = 2                                 # page « Programme du module », juste après le sommaire
 nbq = lambda s: 42 if s['note'] == 'F' else s.get('n', 50)
 A4 = (595.28, 841.89); ECH = .925; HAUT = 40   # page d'origine entière, réduite à 92,5 % pour laisser les bandeaux
@@ -159,25 +165,28 @@ def h_entete(mod, s):
            'A': '<div class="lg dx" style="margin-bottom:8pt">'+logo(0, .335, 62)+logo(.40, 1, 62)+f'</div><div class=ent><div>Année universitaire {an}</div><div>{NIV}<sup>ème</sup> année</div></div>',
            'K': '<div class="lg dx" style="border-bottom:1.2pt solid #000;padding-bottom:4pt;margin-bottom:12pt">'+logo(0, .335, 50)+logo(.40, 1, 50)+'</div>',
            'B': '<div class=cad><div>'+''.join(f'<p>{x(l)}</p>' for l in t.split('|'))+'</div><div class=lg>'+logo(0, 1, 62)+'</div></div>',
+           'E': '<div class="lg" style="justify-content:space-between;align-items:center;margin:0 0 5pt">'+logo(0, .335, 50)+'<div style="flex:1;text-align:center;font-weight:bold;font-size:10.6pt;line-height:1.3">'+'<br>'.join(x(l) for l in t.split('¦')[0].split('|'))+'</div>'+logo(.40, 1, 50)+'</div><div style="border:solid #000;border-width:1.3pt 0;margin:0 0 12pt;padding:3pt 0;font-weight:bold;font-size:8.6pt;line-height:1.3">'+x(t.partition('¦')[2]).replace('|', '<br>')+'</div>',
            'P': '<div class=ent style="margin-bottom:12pt"><div>Université Cadi Ayyad<br>Faculté de médecine et de Pharmacie</div><div class=lg>'+logo(0, 1, 34)+'</div></div>'}[st]
     if st == 'B': return ent.replace('¦', '<br>'), ''
+    if st == 'E': return ent, ''
     return ent, '<br>'.join(f'<u>{x(l[1:])}</u>' if l[0] == '_' else f'<span class=nn>{x(l[1:])}</span>' if l[0] == '~' else x(l) for l in t.split('|'))
 def figure(mod, s, q):
     k = (mod, s['titre'], q['qn'])
     if k in TABLEAUX: return '<table class=tb>'+''.join('<tr>'+''.join(f'<td>{esc(c)}</td>' for c in l)+'</tr>' for l in TABLEAUX[k])+'</table>'
-    f = FIGURES.get(k); o = ''
+    f = FIGURES.get(k); o = f'<div class=leg>{esc(LEGENDES[k])}</div>' if k in LEGENDES else ''
     for f, p, a, b, c, d, *lg in f if isinstance(f, list) else [f] if f else []:
         g = pymupdf.open(W/f'src/{f}.pdf')[p-1]; r = g.rect
         px = g.get_pixmap(dpi=250, colorspace='gray', clip=pymupdf.Rect(a*r.width, b*r.height, c*r.width, d*r.height))
         if SEM == 's9': o += f'<img class=fig src="data:image/png;base64,{base64.b64encode(px.tobytes()).decode()}">'; continue
-        im = Image.frombytes('L', (px.width, px.height), px.samples)
-        if (f, p) in FORT:       # photo sombre : l'encre est mesurée par rapport au papier qui l'entoure
+        im = Image.frombytes('L', (px.width, px.height), px.samples); bf = io.BytesIO(); fmt = 'png'
+        if scans.photo(np.asarray(im, np.float32), 2.5): im.save(bf, 'JPEG', quality=80, optimize=True); fmt = 'jpeg'     # photo : gris conservés
+        elif (f, p) in FORT:       # photo sombre : l'encre est mesurée par rapport au papier qui l'entoure
             z = np.asarray(im, np.float32); bg = nd.gaussian_filter(nd.percentile_filter(z[::4, ::4], 80, size=31), 9)
             bg = nd.zoom(bg, (z.shape[0]/bg.shape[0], z.shape[1]/bg.shape[1]), order=1)
             im = Image.fromarray((np.clip((z/np.maximum(bg, 40)-.62)/.30, 0, 1)*255).astype(np.uint8))
         else: im = im.point(lambda v: max(0, min(255, (v-45)*255//155)))     # fond blanc, traits noirs
-        bf = io.BytesIO(); im.save(bf, 'PNG', optimize=True)
-        o += f'<img class="fig2{" lg2" if im.width > 2.3*im.height else ""}" src="data:image/png;base64,{base64.b64encode(bf.getvalue()).decode()}">'+(f'<div class=leg>{esc(lg[0])}</div>' if lg else '')
+        if fmt == 'png': im.save(bf, 'PNG', optimize=True)
+        o += f'<img class="fig2{" lg2" if im.width > 2.3*im.height else ""}" src="data:image/{fmt};base64,{base64.b64encode(bf.getvalue()).decode()}">'+(f'<div class=leg>{esc(lg[0])}</div>' if lg else '')
     return o
 def h_questions(mod, s, qs):
     c = ''; I = dict(PARTIES.get((mod, s['titre']), ()))
@@ -193,7 +202,7 @@ def h_page(mod, ref, Q):
 SANS = lambda mod, s: 'scan' in s and not s['scan'] and not s['texte']      # session qui n'existe que dans la banque
 def h_sujet(mod, s, Q):
     VU.clear()
-    an = annee(s['titre']); ses = {'Session normale 2026': 'SESSION NORMALE 2026', 'Rattrapage 2025': 'SESSION DE RATTRAPAGE 2025'}.get(s['titre'])
+    an = annee(s['titre']); ses = {'Session normale 2026': 'SESSION NORMALE 2026', 'Rattrapage 2025': 'SESSION DE RATTRAPAGE 2025'}.get(s['titre']) if SEM == 's9' else None
     ent = f'<div class=ent><div>UNIVERSITE CADI AYYAD<br>FACULTE DE MEDECINE ET DE PHARMACIE<br>MARRAKECH</div><div>Année universitaire {an}<br>{NIV}<sup>ème</sup> Année</div></div>'
     if s['texte']:
         ent = '<div class="lg dx">'+logo(0, .335, 62)+logo(.40, 1, 62)+'</div>'
@@ -218,7 +227,7 @@ def h_sujet(mod, s, Q):
         if (mod, s['titre']) in SUITE:
             t, i, l = SUITE[mod, s['titre']]; c += f'<div class=redac><div class=tit>{br(t)}</div>'+(f'<p>{br(i)}</p>' if i else '')+''.join(f'<p>{k}. &nbsp;{br(x)}</p>' for k, x in enumerate(l, 1))+'</div>'
         src = 'Sujet recomposé à partir de la banque QE (scan non fourni) : ce n’est pas l’original de la faculté.' if not s.get('orig') or SANS(mod, s) else 'Texte de la banque QE, mis en page d’après l’original.'
-    return f'<body class={STYLE[mod]}>{ent}<div class=tit>{tit}</div><div class=note>{src}</div>{c}'
+    return f'<body class={STYLE[mod]}>{ent}'+(f'<div class=tit>{tit}</div>' if tit else '')+f'<div class=note{"" if tit else " style=margin-top:0"}>{src}</div>{c}'
 CROIX = '<svg viewBox="0 0 10 10"><path d="M.6 .6L9.4 9.4M9.4 .6L.6 9.4" stroke="#000" stroke-width="1.7"/></svg>'
 LEG = {'off': '', 'prob': '≈ réponse probable (banque QE, non officielle)', 'jum': 'id. = réponse officielle d’une question identique d’une autre session', 'jprob': 'id. ≈ = question identique, réponse seulement probable', 'lu': '~ case peu lisible sur la fiche d’origine', 'na': 'cases grises = pas de réponse disponible'}
 def h_grille(mod, s, g, Q):
@@ -275,11 +284,11 @@ def h_programme(mod, Q):
         L_ = [j for j in range(N) if lg[j] == i]
         if not L_: continue
         c += f'<h2>{esc(g)}<span>{len(L_)} cours</span></h2><ol class="{"d" if len(L_) > 9 else ""}" start={k+1}>'+''.join(f'<li value={k+1+z}><i></i><em>{k+1+z}</em><b>{esc(P["lessons"][j])}</b><u>{nb.get(j, 0) or "–"}</u></li>' for z, j in enumerate(L_))+'</ol>'; k += len(L_)
-    t = 9.4 if N < 34 else 8.6
+    t, e = (9.4, 4.2) if N < 34 else (8.6, 3.4) if N < 56 else (8.2, 2.3)
     css = f'''@page{{size:A4;margin:0}}.p{{width:595pt;height:841pt;padding:52pt 40pt 34pt;font-family:Inter,sans-serif;display:flex;flex-direction:column;overflow:hidden}}
 h1{{font:700 15pt/1.25 Inter;margin:0 0 2pt;text-align:center;letter-spacing:-.2pt}}.s{{text-align:center;font-size:8.4pt;margin:0 0 6pt;padding-bottom:8pt;border-bottom:1.2pt solid #000}}
 h2{{font:700 11pt Inter;margin:11pt 0 5pt;padding:4pt 8pt;background:#e4e4e4;border-radius:4pt;display:flex;justify-content:space-between}}h2 span{{font-weight:500;font-size:8.4pt}}
-ol{{list-style:none;margin:0;padding:0}}ol.d{{columns:2;column-gap:20pt}}li{{display:flex;align-items:flex-start;gap:5pt;font-size:{t}pt;line-height:1.28;padding:{4.2 if N < 34 else 3.4}pt 2pt;border-bottom:.4pt solid #bbb;break-inside:avoid}}
+ol{{list-style:none;margin:0;padding:0}}ol.d{{columns:2;column-gap:20pt}}li{{display:flex;align-items:flex-start;gap:5pt;font-size:{t}pt;line-height:1.28;padding:{e}pt 2pt;border-bottom:.4pt solid #bbb;break-inside:avoid}}
 li i{{flex:none;width:8.5pt;height:8.5pt;border:.8pt solid #000;border-radius:1.6pt;margin-top:1.2pt}}li em{{flex:none;width:14pt;font-style:normal;font-size:.86em;text-align:right;padding-top:.6pt}}li b{{flex:1;font-weight:600}}li u{{flex:none;text-decoration:none;font-size:.86em;padding-top:.6pt;min-width:18pt;text-align:right}}
 .ft{{margin-top:auto;border-top:.6pt solid #000;padding-top:5pt;font-size:7.2pt;line-height:1.5}}'''
     return css, f'''<div class=p><h1>Programme du module</h1><div class=s>{esc(M["nom"])} &nbsp;·&nbsp; {NIV}<sup>e</sup> année, semestre {SEM[1:]} &nbsp;·&nbsp; {N} cours</div>{c}
@@ -302,7 +311,7 @@ def _nettoie(t):
     fil = [] if rot else scans.filigranes(o, pg.rect.width, pg.rect.height, pg)
     w, h = pg.rect.width, pg.rect.height
     fil = fil+[(a*w, b*h, c*w, e*h) for a, b, c, e in TAMPONS.get((nom, p), [])]
-    return scans.clean(doc, p, rot, masques=fil, fort=(nom, p) in FORT, cadre=CADRES.get((nom, p)))
+    return scans.clean(doc, p, rot, masques=fil, fort=(nom, p) in FORT, cadre=CADRES.get((nom, p)), leger=LEGER, photos=PHOTOS.get((nom, p), ()), fiche=(nom, p) in FICHES)
 def bouton(pg, x0, txt, cible, plein=False):
     w = fb.text_length(txt, 7.6)+14; r = pymupdf.Rect(x0, 13, x0+w, 28)
     pg.draw_rect(r, color=0, fill=.89 if plein else None, width=.8, radius=.3)
@@ -352,9 +361,9 @@ def construit(mod, pool, tx=False):
         scanl += [x for x in su+co if x[0] != 'PDF']
         N = nbq(s); k = sum(v[1] != 'na' for v in s['g'].values()) if s['g'] else N; assert k, s['titre']
         prob = s['g'] and {v[1] for v in s['g'].values()} == {'prob'}
-        lc = 'Corrigé recopié' if s.get('recopie') else 'Corrigé' if k == N and not prob else 'Corrigé probable' if prob else f'Partiel {k}/{N}'
+        lc = 'Corrigé proposé' if s.get('recopie') == 'propose' else 'Corrigé recopié' if s.get('recopie') else 'Corrigé' if k == N and not prob else 'Corrigé probable' if prob else f'Partiel {k}/{N}'
         rem = {'T': 'sujet recomposé', 'R': 'sujet recomposé', 'R1': 'sujet recomposé', 'F': 'fragments recomposés', 'M1': 'questions 1 à 12 manquantes', 'M2': 'questions 26 à 34 manquantes', 'Q': 'rédactionnel'}.get(s['note'], '')
-        if s.get('recopie'): rem = 'corrigé recopié, non officiel'
+        if s.get('recopie'): rem = 'corrigé d’étudiants' if s['recopie'] == 'propose' else 'corrigé recopié, non officiel'
         if s['src'] and any(isinstance(p, str) for p in s['pages']): rem = 'une page recomposée'
         if s['g'] and s['corr'] != 'texte' and (s['src'] or s.get('scan')): rem = 'grille recomposée'
         if tx and s['src']: rem = 'scan' + (' · '+rem if rem else '')
@@ -379,7 +388,7 @@ def construit(mod, pool, tx=False):
               o = pymupdf.open(W/(f'ocr/{x[0]}-{x[1]:03d}.pdf' if not x[2] else f'ocr/{x[0]}-{x[1]:03d}r.pdf')); R = o[0].rect
               pg.show_pdf_page(r, o, 0, clip=pymupdf.Rect(b[0]*R.width/w, b[1]*R.height/h, b[2]*R.width/w, b[3]*R.height/h), keep_proportion=False)
             pg.insert_image(r, stream=im)
-        habille(pg, M, s['titre'], ('Sujet' + (f' · {k+1}/{nb}' if nb > 1 else '')) if t == 'S' else 'Corrigé recopié par des étudiants, non officiel' if s.get('recopie') else 'Corrigé', no, total, (('Corrigé', pc) if pc else None) if t == 'S' else ('Sujet', ps), NOTES.get((mod, s['titre']), '') if t == 'C' else '')
+        habille(pg, M, s['titre'], ('Sujet' + (f' · {k+1}/{nb}' if nb > 1 else '')) if t == 'S' else 'Corrigé proposé par des étudiants, non officiel' if s.get('recopie') == 'propose' else 'Corrigé recopié par des étudiants, non officiel' if s.get('recopie') else 'Corrigé', no, total, (('Corrigé', pc) if pc else None) if t == 'S' else ('Sujet', ps), NOTES.get((mod, s['titre']), '') if t == 'C' else '')
     toc = [[1, 'Sommaire', 1], [1, 'Programme du module', COURS]]
     for e in L:
         toc.append([1, e['titre'], e['ps']]); toc.append([2, 'Sujet', e['ps']])

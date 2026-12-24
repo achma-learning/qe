@@ -683,7 +683,7 @@ C] Tachycardie
 D] Fréquence respiratoire supérieure à 60 cycles par minutes
 E] Toutes les réponses sont justes
 
-Correction officielle - normal 2025 Q5 = [pending]
+Correction officielle - normal 2025 Q5 = A,B,C,D,E (Annulée)
 
 # normal 2025 Q6 - Gastroentérologie pédiatrique
 
@@ -1299,7 +1299,7 @@ C] La ceftriaxone 4 g par jour
 D] La ceftriaxone en deux prise par jour
 E] La ceftriaxone en une prise par jour.
 
-Correction officielle - normal 2024 Q6 = [pending]
+Correction officielle - normal 2024 Q6 = Annulée
 
 # normal 2024 Q7 - Déficit immunitaire
 
@@ -2287,7 +2287,7 @@ C] Vous réalisez une Trans illumination.
 D] Vous pensez à une torsion du cordon spermatique.
 E] Vous demandez une scintigraphie scrotale.
 
-Correction officielle - Ratt 2024 Q38 = A,C,D
+Correction officielle - Ratt 2024 Q38 = C,D
 
 # Ratt 2024 Q39 - Chirurgie digestive et abdominale pédiatrique
 
@@ -2459,7 +2459,7 @@ C] Le Klebsiella pneumoniae
 D] Le streptocoque B
 E] L'Escherichia Coli
 
-Correction probable - Octobre 2024 Q2 = D,E
+Correction probable - Octobre 2024 Q2 = B,C,D,E
 
 # Octobre 2024 Q3 - Réanimation et soins immédiats du nouveau-né
 
@@ -2471,7 +2471,7 @@ C] L'EEG d'amplitude
 D] L'EEG standard.
 E] La gazométrie sanguine.
 
-Correction probable - Octobre 2024 Q3 = B,E
+Correction probable - Octobre 2024 Q3 = C,E
 
 # Octobre 2024 Q4 - Réanimation et soins immédiats du nouveau-né
 
@@ -2483,7 +2483,7 @@ C] Des bruits hydro-aériques à gauche
 D] Un souffle amphorique à droite.
 E] Diminution des murmures vésiculaires à droite.
 
-Correction probable - Octobre 2024 Q4 = A,C,E
+Correction probable - Octobre 2024 Q4 = A,C
 
 # Octobre 2024 Q5 - Pathologies infectieuses et métaboliques du nouveau-né
 
@@ -2495,7 +2495,7 @@ C] L'hypothyroïdie.
 D] Déficit en G6PD.
 E] Déficit en alpha 1 antitrypsine.
 
-Correction probable - Octobre 2024 Q5 = A,B,D
+Correction probable - Octobre 2024 Q5 = A,D
 
 # Octobre 2024 Q6 - Les convulsions néonatales
 
@@ -2543,7 +2543,7 @@ C] Un bilan biologique
 D] Une échographie cardiaque
 E] Une échographie transfontanellaire
 
-Correction probable - Octobre 2024 Q9 = D
+Correction probable - Octobre 2024 Q9 = B
 
 # Octobre 2024 Q10 - Cardiologie néonatale et du nourrisson
 
@@ -2891,7 +2891,7 @@ C] Un flessum extra articulaire de la hanche
 D] Une radiographie du rachis lombaire standard souvent normale
 E] Une hypofixation à la scintigraphie osseuse
 
-Correction probable - Octobre 2024 Q38 = A,B,D
+Correction probable - Octobre 2024 Q38 = A,B,C
 
 # Octobre 2024 Q39 - Orthopédie pédiatrique
 
@@ -3679,7 +3679,7 @@ C] L'absence du contaminateur intra-familial
 D] La fréquence des formes extra-pulmonaires
 E] La rareté des formes ganglionnaires
 
-Correction officielle - Normal 2023 Q3 = A
+Correction officielle - Normal 2023 Q3 = A,D
 
 # Normal 2023 Q4 - La fièvre
 
@@ -5091,7 +5091,7 @@ C] Le pronostic dépend de la précocité de l'antibiothérapie
 D] Le traitement se base seulement sur l'antibiothérapie
 E] Risque de se compliquer de surdité.
 
-Correction officielle - Normal 2021 Q20 = B,C
+Correction officielle - Normal 2021 Q20 = B,C,E
 
 # Normal 2021 Q21 - Déficit immunitaire
 

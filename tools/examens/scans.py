@@ -1,8 +1,10 @@
 """Nettoyage d'une page scannée pour l'impression N&B.
 page(doc,p,rot) -> (octets image, cadre en pt (page entière), (L,H) page)"""
 import io, numpy as np, pymupdf
-from PIL import Image
+from PIL import Image, ImageFilter
 from scipy import ndimage as nd
+
+PALE = .02      # au-delà, la page reste en niveaux de gris
 
 def bilevel(doc, p):
     im = doc[p-1].get_images()
@@ -28,12 +30,30 @@ def renforce(a, k):
         e[nd.binary_dilation(kill[lab], iterations=2) & ~nd.binary_dilation(big, iterations=2)] = 0
     return (255*(1-e)).astype(np.float32)
 
-def clean(doc, p, rot=0, dpi=None, masques=(), fort=False, cadre=None):
+def photo(a, k):
+    """la page contient-elle une vraie photo (grande plage de gris moyens) ?"""
+    q = int(1.6*k) or 1; t = a[::q, ::q]; g = ((t > 35) & (t < 205)).astype(np.float32)
+    return nd.binary_opening(nd.uniform_filter(g, 7) > .75, iterations=3).mean() > .004
+
+def pale(a, seuil=158):
+    """part de l'encre pâle qui disparaîtrait en noir et blanc franc (taches grises sans aucun point noir voisin)"""
+    e = a < 215; v = nd.binary_dilation(a < seuil, iterations=3)
+    return (e & ~v).sum()/max(e.sum(), 1)
+
+def trait(a, dpi, d2=300, seuil=158):
+    """texte gris -> noir et blanc franc à 300 dpi (CCITT G4) : 5 à 6 fois plus léger que le JPEG, et plus net à l'impression"""
+    im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)); im = im.resize((round(im.width*d2/dpi), round(im.height*d2/dpi)), Image.LANCZOS)
+    im = im.filter(ImageFilter.UnsharpMask(2, 80, 0)).point(lambda v: 255 if v > seuil else 0); f = io.BytesIO()
+    im.convert('1', dither=0).save(f, 'TIFF', compression='group4', dpi=(d2, d2)); return f.getvalue()
+
+def clean(doc, p, rot=0, dpi=None, masques=(), fort=False, cadre=None, leger=False, photos=(), fiche=False):
     bw = not fort and bilevel(doc, p); dpi = dpi or (300 if bw else 200)
     x = doc[p-1].get_pixmap(dpi=dpi, colorspace='gray', alpha=False)
     a = np.frombuffer(x.samples, np.uint8).reshape(x.height, x.stride)[:, :x.width].astype(np.float32)
     if rot: a = np.rot90(a, -rot//90)
-    k = dpi/100
+    k = dpi/100; H0, W0 = a.shape; garde = []      # photos cliniques : mises de côté, puis remises telles quelles
+    for x0, y0, x1, y1 in photos:
+        z = (slice(int(y0*H0), int(y1*H0)), slice(int(x0*W0), int(x1*W0))); garde.append((z, a[z].copy())); a = a.copy() if not a.flags.writeable else a; a[z] = 255
     if fort: a = renforce(a, dpi/200)
     elif not bw:                                 # fond gris/ombres -> blanc
         s = a[::4, ::4]
@@ -78,6 +98,7 @@ def clean(doc, p, rot=0, dpi=None, masques=(), fort=False, cadre=None):
         lab[~ink] = 0
         sz = np.bincount(lab.ravel()); lim = 3.2*k if bw else 1.5*k
         a[(sz < lim)[lab] & ink] = 255; ink = a < 128
+    for z, v in garde: a[z] = v
     if cadre:                                    # photo d'une fiche : redressée, puis recadrée (fractions de la page redressée)
         x0, y0, x1, y1, *t = cadre
         if t: a = nd.rotate(np.clip(a, 0, 255), t[0], reshape=True, order=1, cval=255)
@@ -86,6 +107,7 @@ def clean(doc, p, rot=0, dpi=None, masques=(), fort=False, cadre=None):
     c = a[b[1]:b[3], b[0]:b[2]].astype(np.uint8)
     im = Image.fromarray(c); f = io.BytesIO()
     if bw: im.convert('1', dither=0).save(f, 'TIFF', compression='group4', dpi=(dpi, dpi))
+    elif leger and not garde and not fiche and pale(a) < PALE: f = io.BytesIO(trait(c, dpi))
     else: im.save(f, 'JPEG', quality=62, optimize=True)
     u = 72/dpi
     return f.getvalue(), tuple(v*u for v in b), (a.shape[1]*u, a.shape[0]*u)

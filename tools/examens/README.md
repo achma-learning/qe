@@ -1,12 +1,12 @@
-# Recueils d'examens imprimables (S6, S9, S10)
+# Recueils d'examens imprimables (S6, S7, S9, S10)
 
 Construit les PDF de `docs/examens-<sem>/`, proposés par la page `poly.html` : un par module et par version, les
 sujets **complets, session par session**, avec leur fiche de correction. À ne pas confondre avec `docs/annales-s9/`
 (QCM classés par cours).
 
 Commun aux semestres : `build.py`, `scans.py`, `verifie.py`, `index.py`, `commun/` (logos N&B).
-Propre à un semestre : `s6/`, `s9/`, `s10/` avec `sessions.py`, `entetes.py` et `data/`. Pour un nouveau semestre,
-créer son dossier sur le modèle de `s6/` (`NIVEAU` = année d'études, 5 par défaut).
+Propre à un semestre : `s6/`, `s7/`, `s9/`, `s10/` avec `sessions.py`, `entetes.py` et `data/`. Pour un nouveau semestre,
+créer son dossier sur le modèle de `s7/` (`NIVEAU` = année d'études, 5 par défaut).
 
 - `sessions.py` — ordre des sessions, pages de chaque scan, origine du corrigé.
 - `entetes.py` — édition texte : examen de la banque, en-tête relevé sur chaque scan, figures, retouches de mise en page.
@@ -19,6 +19,10 @@ créer son dossier sur le modèle de `s6/` (`NIVEAU` = année d'études, 5 par d
   signets, calque OCR invisible. Bandeau de chaque page : boutons Sommaire / Sujet / Corrigé à gauche, session à droite
   (sur téléphone la barre de défilement est à droite) ; le sommaire n'a pas de bandeau.
 - `PARTIES` (dans `entetes.py`, facultatif) : intertitres du sujet (« Questions 1 à 14 : choix unique »), sans nom d'enseignant.
+- `LEGER = True` (dans `sessions.py`, S7 et suivants) : pages de questions en noir et blanc pur 300 dpi (CCITT G4), cinq fois plus
+  légères et plus nettes à l'impression. Restent en gris : fiches de correction, pages à l'encre pâle, photos (`FIGURES`).
+- `LEGENDES` (dans `entetes.py`, facultatif) : précision sous un énoncé, par exemple une photo absente du scan.
+- `recopie='propose'` (dans `sessions.py`) : corrigé proposé par des étudiants, la faculté n'en a pas publié ; la page le dit.
 - `NOTES` (dans `sessions.py`, facultatif) : précision « Note QE » imprimée sous une fiche officielle vide ou contradictoire.
 - `verifie.py` — contrôle des PDF produits : un objet lien par page (un lien partagé entre pages ne marche que sur la
   première dans beaucoup de lecteurs), clic sur chaque bouton avec PDFium, liens, folios, toutes les questions, chaque proposition et chaque mot
@@ -31,14 +35,14 @@ créer son dossier sur le modèle de `s6/` (`NIVEAU` = année d'études, 5 par d
 Un sujet ou une grille recomposés le disent toujours sur la page : ce ne sont pas des originaux.
 
 Deux éditions : `*.pdf` (scans d'origine) et `*_Texte.pdf` (`--texte`, sujets composés depuis le texte de la banque :
-45 sessions sur 73 en S6, 70 sur 102 en S9, 56 sur 95 en S10, le reste en scan ou retranscrit). Même sommaire, mêmes corrigés.
+48 sessions sur 73 en S6, 54 sur 70 en S7, 70 sur 102 en S9, 56 sur 95 en S10, le reste en scan ou retranscrit). Même sommaire, mêmes corrigés.
 Prévue : `*_Par-cours.pdf`, texte seul, questions groupées par leçon.
 
-    python3 build.py <s6|s9|s10> <travail> [modules] [--texte]   # Python 3 + pymupdf, pypdfium2, pillow, numpy, scipy ; Node + Playwright
-    python3 verifie.py <s6|s9|s10> <travail> [modules]
+    python3 build.py <s6|s7|s9|s10> <travail> [modules] [--texte]   # Python 3 + pymupdf, pypdfium2, pillow, numpy, scipy ; Node + Playwright
+    python3 verifie.py <s6|s7|s9|s10> <travail> [modules]
     python3 index.py
 
-`<travail>` contient `src/<nom>.pdf` (scans ; S6 : `car car22r carN gas gasN pne pneN cor` ; S9 : `orlN orlO gynN gynO gynR26 psyN psyO urgN urgO` ; S10 : `leg leg20 legN nep
+`<travail>` contient `src/<nom>.pdf` (scans ; S6 : `car car22r carN gas gasN pne pneN cor` ; S7 : `der hem enf neu` ; S9 : `orlN orlO gynN gynO gynR26 psyN psyO urgN urgO` ; S10 : `leg leg20 legN nep
 nepN26 nepR26 pub pubN26 syn synN26 synR26`)
 et `ocr/<nom>-PPP.pdf` (Tesseract `-l fra -c textonly_pdf=1`, 170 dpi ; suffixe `r` pour les pages tournées). Les scans
 ne sont pas dans le dépôt.

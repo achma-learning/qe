@@ -62,6 +62,88 @@ window.QE_POLY = {
    "corriges": 22
   }
  ],
+ "s7": [
+  {
+   "slug": "s7-glandes-endocrines-revetement",
+   "nom": "Glandes endocrines et revêtement cutané",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s7/S7_Examens_Dermatologie-Endocrinologie_Texte.pdf",
+     "pages": 137,
+     "mo": 5.1
+    },
+    "original": {
+     "file": "docs/examens-s7/S7_Examens_Dermatologie-Endocrinologie.pdf",
+     "pages": 131,
+     "mo": 8.2
+    }
+   },
+   "sessions": 15,
+   "de": 2019,
+   "a": 2026,
+   "corriges": 14
+  },
+  {
+   "slug": "s7-hematologie-oncologie",
+   "nom": "Hématologie – Oncologie",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s7/S7_Examens_Hematologie-Oncologie_Texte.pdf",
+     "pages": 134,
+     "mo": 5.0
+    },
+    "original": {
+     "file": "docs/examens-s7/S7_Examens_Hematologie-Oncologie.pdf",
+     "pages": 127,
+     "mo": 7.6
+    }
+   },
+   "sessions": 16,
+   "de": 2019,
+   "a": 2026,
+   "corriges": 15
+  },
+  {
+   "slug": "s7-maladie-enfant",
+   "nom": "Maladies de l’enfant",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s7/S7_Examens_Maladies-Enfant_Texte.pdf",
+     "pages": 157,
+     "mo": 5.6
+    },
+    "original": {
+     "file": "docs/examens-s7/S7_Examens_Maladies-Enfant.pdf",
+     "pages": 154,
+     "mo": 8.2
+    }
+   },
+   "sessions": 18,
+   "de": 2017,
+   "a": 2026,
+   "corriges": 17
+  },
+  {
+   "slug": "s7-neuro-neurochir",
+   "nom": "Neurologie – Neurochirurgie",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s7/S7_Examens_Neurologie-Neurochirurgie_Texte.pdf",
+     "pages": 180,
+     "mo": 6.1
+    },
+    "original": {
+     "file": "docs/examens-s7/S7_Examens_Neurologie-Neurochirurgie.pdf",
+     "pages": 178,
+     "mo": 8.4
+    }
+   },
+   "sessions": 21,
+   "de": 2017,
+   "a": 2026,
+   "corriges": 20
+  }
+ ],
  "s9": [
   {
    "slug": "s9-orl-ophtalmo-maxillo",

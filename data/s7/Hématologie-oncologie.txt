@@ -1252,7 +1252,7 @@ C] 5 poches
 D] 6 poches
 E] 7 poches
 
-Correction officielle - normal 2024 Q6 = C
+Correction officielle - normal 2024 Q6 = D
 
 # normal 2024 Q7 - L'hémophilie
 
@@ -2448,7 +2448,7 @@ C] le TP est allongé
 D] un plâtre circulaire est indiqué si présence d'une hémarthrose
 E] les corticoïdes ont un effet antalgique
 
-Correction probable - Octobre 2024 Q5 = A
+Correction probable - Octobre 2024 Q5 = A,E
 
 # Octobre 2024 Q6 - Les leucémies
 
@@ -2532,7 +2532,7 @@ C] ostéocondensation osseuse
 D] tassement vertébral
 E] aucune réponse n'est juste
 
-Correction probable - Octobre 2024 Q12 = B
+Correction probable - Octobre 2024 Q12 = E
 
 # Octobre 2024 Q13 - Myélomes multiples
 
@@ -2700,7 +2700,7 @@ C] phénotype
 D] irradié
 E] d'aphérèse
 
-Correction probable - Octobre 2024 Q26 = A,B,E
+Correction probable - Octobre 2024 Q26 = A,B
 
 # Octobre 2024 Q27 - CIVD
 
@@ -2820,7 +2820,7 @@ C] La nécrose cartilagineuse du nez
 D] La déchirure vaginale
 E] La perforation utérine
 
-Correction probable - Octobre 2024 Q36 = D,E
+Correction probable - Octobre 2024 Q36 = B,D,E
 
 # Octobre 2024 Q37 - chimiothérapie
 
@@ -2952,7 +2952,7 @@ C] Peut être d'origine iatrogène
 D] Est diagnostiquée après usage du questionnaire DN4
 E] Est traitée souvent par des antalgiques de palier 3
 
-Correction probable - Octobre 2024 Q47 = A,C,D,E
+Correction probable - Octobre 2024 Q47 = A,C,D
 
 # Octobre 2024 Q48 - Douleur et Cancer
 
@@ -2964,7 +2964,7 @@ C] Nécessite l'implication du patient et de son entourage
 D] Est une approche dynamique qui impose une évaluation régulière
 E] Peut faire appel à une association de molécules de palier 2 & 3
 
-Correction probable - Octobre 2024 Q48 = C,D,E
+Correction probable - Octobre 2024 Q48 = C,D
 
 # Octobre 2024 Q49 - Hormonothérapie
 
@@ -4740,7 +4740,7 @@ C] Contrôler les symptômes
 D] Améliorer la qualité de vie
 E] Obtenir la guérison de la maladie
 
-Correction officielle - normal 2022 Q45 = A,B,C,D
+Correction officielle - normal 2022 Q45 = A,C,D
 
 # normal 2022 Q46 - chimiothérapie
 
@@ -5238,7 +5238,7 @@ E] La douleur osseuse est de type neuropathique
 
 Correction officielle - ratt 2022 Q36 = B,D
 
-# Ratt 2022 Q37 - Douleur et Cancer
+# ratt 2022 Q37 - Douleur et Cancer
 
 37. Quelles sont les réponses correctes
 
@@ -5248,9 +5248,9 @@ C] L'évaluation de l'intensité de la douleur peut se faire par une échelle d'
 D] Le choix de l'échelle d'évaluation dépend du palier antalgique utilisé  
 E] Toutes les réponses sont correctes  
 
-Correction officielle - Ratt 2022 Q37 = A,B
+Correction officielle - ratt 2022 Q37 = A,B
 
-# Ratt 2022 Q38 - Douleur et Cancer
+# ratt 2022 Q38 - Douleur et Cancer
 
 38. Quelles sont les réponses correctes
 
@@ -5260,7 +5260,7 @@ C] Les médicaments de palier 1 peuvent être associés à un palier 2
 D] La forme rapide d'un médicament de palier 3 est administrée 2 fois par jour soit toutes les 12 heures  
 E] La forme à libération prolongée peut être administrée toutes les 4 à 6 heures  
 
-Correction officielle - Ratt 2022 Q38 = B,C
+Correction officielle - ratt 2022 Q38 = B,C
 
 # ratt 2022 Q39 - Douleur et Cancer
 
@@ -7074,7 +7074,7 @@ E] Ont toutes le même mécanisme d'action
 
 Correction officielle - normal 2019 Q38 = A,B,C,D
 
-# Normal 2019 Q39 - Chimiothérapie
+# normal 2019 Q39 - Chimiothérapie
 
 39. La chimiothérapie :
 
@@ -7084,7 +7084,7 @@ C] Ne peut pas être administrée en concomitance avec la radiothérapie
 D] Peut être administrée avant la chirurgie  
 E] Peut être administrée après la chirurgie  
 
-Correction officielle - Normal 2019 Q39 = B,D,E
+Correction officielle - normal 2019 Q39 = B,D,E
 
 # normal 2019 Q40 - chimiothérapie
 

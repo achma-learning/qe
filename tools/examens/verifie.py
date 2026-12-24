@@ -42,6 +42,7 @@ for ed, mod, M in [(t, *x) for t in (0, 1) for x in MODULES.items() if len(sys.a
     P = d[COURS-1]; tx = re.sub(r'\W', '', P.get_text()); LC = lecons(M['cle'])['lessons']   # page « Programme du module »
     test('Programme du module' in P.get_text(clip=(200, 0, 595, 32)) and {l['page'] for l in P.get_links()} == {0}, 'page programme')
     for l in LC: test(re.sub(r'\W', '', l) in tx, 'cours absent du programme', l)
+    bas = [w for w in P.get_text('words') if w[3] > 810]; test(len({round(w[3]) for w in bas}) == 1 and not re.search('sessions|classement', ' '.join(w[4] for w in bas)), 'liste des cours trop longue pour la page')
     for p in range(COURS+1, n+1):
         t = [b for a, b in deb if a <= p][-1]; v = ss[t]; tx = d[p-1].get_text(clip=(200, 0, 595, 32)); bt = d[p-1].get_text(clip=(0, 0, 200, 32))
         test(t in tx, 'bandeau', p, repr(tx)); lk = {l['page']+1 for l in d[p-1].get_links()}

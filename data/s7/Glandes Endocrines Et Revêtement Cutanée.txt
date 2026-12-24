@@ -3988,7 +3988,7 @@ C] Est due à une atteinte virale du pancréas endocrine
 D] Est due à une anomalie de l'effet incrétine
 E] Est aggravé par l'augmentation de la réabsorption rénale du glucose
 
-Correction officielle - normal 2021 Q29 = A,D
+Correction officielle - normal 2021 Q29 = A,D,E
 
 # normal 2021 Q30 - Diabète
 
@@ -4652,7 +4652,7 @@ C] Est située sur la région céphalique chez le nouveau né
 D] Est traitée par des antibiotiques locaux
 E] Est localisée aux jambes chez la femme jeune
 
-Correction officielle - ratt 2021 Q34 = B,C
+Correction officielle - ratt 2021 Q34 = A,B,C
 
 # ratt 2021 Q35 - Mycoses
 
@@ -4932,7 +4932,7 @@ C] la réalisation systématique d'une échographie cervicale
 D] la classification de ce nodule selon le système BIRADS
 E] le recours à une cytoponction échoguidée systématique
 
-Correction officielle - normal 2020 Q7 = C
+Correction probable - normal 2020 Q7 = C
 
 # normal 2020 Q8 - Pathologie thyroïdienne
 
