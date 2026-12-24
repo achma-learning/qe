@@ -1,15 +1,23 @@
 #!/usr/bin/env python3
-"""Construit les 4 recueils d'examens S9 (docs/examens-s9/*.pdf).
-usage : python3 build.py <dossier de travail> [orl gyn psy urg]
+"""Construit les 4 recueils d'examens d'un semestre (docs/examens-<sem>/*.pdf).
+usage : python3 build.py <s9|s10> <dossier de travail> [modules]
 option --texte : édition texte (*_Texte.pdf), sujets recomposés depuis la banque, scans seulement là où elle n'a rien.
 Le dossier de travail contient src/<nom>.pdf (scans) et ocr/<nom>-PPP.pdf (calque texte Tesseract)."""
-import sys, re, json, html, base64, subprocess, pathlib
+import io, sys, re, json, html, base64, subprocess, pathlib
 from concurrent.futures import ProcessPoolExecutor
 import pymupdf
+from PIL import Image
 import scans
+SEM, W = sys.argv[1], pathlib.Path(sys.argv[2]).resolve()
+ICI = pathlib.Path(__file__).resolve().parent; RAC = ICI.parent.parent; DOC = RAC/f'docs/examens-{SEM}'
+sys.path.insert(0, str(ICI/SEM))
+import sessions
 from sessions import MODULES, TAMPONS
-from entetes import ENTETES, TABLEAUX, FIGURES, ARTEFACTS
-ICI = pathlib.Path(__file__).parent; RAC = ICI.parent.parent; W = pathlib.Path(sys.argv[1]).resolve()
+import entetes
+from entetes import ENTETES, TABLEAUX, FIGURES, ARTEFACTS, STY, STYLE
+FORT = getattr(sessions, 'FORT', set())       # pages très grises : nettoyage renforcé
+SUITE = getattr(entetes, 'SUITE', {})     # parties rédactionnelles après les QCM
+nbq = lambda s: 42 if s['note'] == 'F' else s.get('n', 50)
 A4 = (595.28, 841.89); ECH = .925; HAUT = 40   # page d'origine entière, réduite à 92,5 % pour laisser les bandeaux
 F = '/usr/share/fonts/opentype/inter/'; FR, FB = F+'Inter-Medium.otf', F+'Inter-Bold.otf'
 fr, fb = pymupdf.Font(fontfile=FR), pymupdf.Font(fontfile=FB)
@@ -24,13 +32,13 @@ def banque(cle):
 def bruts():
     """réponses particulières de la banque brute : annulées et doubles grilles"""
     o = {}
-    for f in (RAC/'data/s9').glob('*.txt'):
-        m = {'G': 'gyn', 'O': 'orl', 'S': 'psy', 'U': 'urg'}[f.name[0]]
+    for m, M in MODULES.items():
+        f = RAC/f'data/{SEM}'/M['banque']
         for l in f.read_text().splitlines():
             a = re.match(r'Correction officielle - (.+?) Q(\d+) = (.*)', l)
             if a and ('Annul' in a[3] or '|' in a[3]): o[m, a[1], int(a[2])] = a[3]
     return o
-G = json.loads((ICI/'data/grilles.json').read_text()); J = json.loads((ICI/'data/jumelles.json').read_text())
+G = json.loads((ICI/SEM/'data/grilles.json').read_text()); J = json.loads((ICI/SEM/'data/jumelles.json').read_text())
 def net(t):
     t = re.sub(r'\s*Grille de correction officielle\s*:.*$', '', t.strip(), flags=re.S)
     for a, b in ARTEFACTS: t = re.sub(a, b, t)
@@ -39,7 +47,7 @@ def net(t):
 def texte(nom):
     """papier transcrit -> liste ('titre',t) ('cas',t) ('q',n,flag,stem,[opts],renvoi,rep)"""
     o = []
-    for l in (ICI/'data'/nom).read_text().splitlines():
+    for l in (ICI/SEM/'data'/nom).read_text().splitlines():
         if not l.strip(): continue
         if l[0] == '@': o.append(('titre', l[1:]))
         elif l[0] == '#': o.append(('cas', l[1:]))
@@ -50,7 +58,7 @@ def texte(nom):
     return o
 def grille(mod, s, Q, BR):
     """{n: (lettres, statut, source)} ; statuts off prob jum lu ann na"""
-    g = {n: ('', 'na', '') for n in range(1, 51)}
+    g = {n: ('', 'na', '') for n in range(1, nbq(s)+1)}
     def bk(ex):
         for q in Q:
             if q['exam'] != ex or not q['correct']: continue
@@ -69,14 +77,14 @@ def grille(mod, s, Q, BR):
         n, a = it.split(); n = int(n)
         if a == '?': continue
         g[n] = ('', 'ann', '') if a == 'X' else (a.strip('~'), 'lu' if '~' in a else 'off', '')
+    for n in s.get('trous', ()): g[n] = ('', 'ann', 'absente du sujet')
     if s['corr'] == 'texte':
         for x in texte(s['texte']):
             if x[0] == 'q' and x[6]: g[x[1]] = (x[6], 'jum', x[5])
-        g = {n: v for n, v in g.items() if n <= 42}
     return g
 
 # ---------- HTML ----------
-def svg(n): return 'data:image/svg+xml;base64,'+base64.b64encode((ICI/'data'/n).read_bytes()).decode()
+def svg(n): return 'data:image/svg+xml;base64,'+base64.b64encode((ICI/'commun'/n).read_bytes()).decode()
 FM, UC = svg('fmpm-nouveau-logo-nb.svg'), svg('uca-universite-cadi-ayyad-nb.svg')
 CSS0 = "*{box-sizing:border-box}body{margin:0;-webkit-print-color-adjust:exact}"
 CSS = """@page{size:A4;margin:46pt 56pt 48pt 62pt}*{box-sizing:border-box}body{margin:0;font:11.2pt/1.3 "Liberation Serif",serif;color:#000;-webkit-print-color-adjust:exact}
@@ -84,11 +92,11 @@ body.gyn{font:10.8pt/1.34 Carlito,sans-serif}sup{font-size:.62em;line-height:0}
 .ent{display:flex;justify-content:space-between;font-weight:bold;font-size:11.4pt;line-height:1.25;margin-bottom:20pt}.ent div:last-child{text-align:center}
 .lg{display:flex;align-items:center}.lg .c{overflow:hidden;position:relative}.lg img{position:absolute;top:0}
 .lg.dx{justify-content:space-between;margin:0 14pt 24pt 0}.lg.ce{justify-content:center;gap:42pt;border-bottom:1.4pt solid #000;padding-bottom:5pt;margin:0 -14pt 14pt}
-.tit{text-align:center;font-weight:bold;font-size:12.2pt;line-height:1.35;margin:0 0 16pt}.tit.n{font-weight:normal}
+.tit{text-align:center;font-weight:bold;font-size:12.2pt;line-height:1.35;margin:0 0 16pt}.tit.n{font-weight:normal}.tit .nn{font-weight:normal;font-size:.9em}
 .note{font:7.4pt/1.35 Inter,sans-serif;text-align:center;margin:-9pt 0 12pt;color:#000}
 .q{break-inside:avoid;margin:0 0 1.5pt}.urg .q{margin-bottom:9pt}.q .s{font-weight:bold;padding-left:20pt;text-indent:-20pt}.q .s i{font-style:normal;display:inline-block;width:20pt;text-indent:0}.psy .q{margin-left:0}
 .q .o{padding-left:42pt;text-indent:-18pt}.q .o i{font-style:normal;display:inline-block;width:18pt;text-indent:0}.psy .q .o i{font-weight:bold}.urg .q .o1{margin-top:5pt}
-.ti{font-weight:bold;text-decoration:underline;font-size:12pt;margin:9pt 0 5pt;break-after:avoid}.cas{font-weight:bold;text-align:justify;margin:5pt 0 3pt;break-after:avoid;break-inside:avoid}.tb{border-collapse:collapse;margin:3pt 0 4pt 24pt;font-size:.95em}.tb td{border:.7pt solid #000;padding:1.5pt 8pt;text-align:center}.tb tr:first-child td{font-weight:bold}.fig{display:block;width:215pt;margin:3pt 0 5pt 24pt}.lg.gr{justify-content:center;gap:34pt;margin:0 0 12pt}.rv{font:7.2pt Inter,sans-serif;padding-left:24pt;margin:1pt 0 3pt}
+.ti{font-weight:bold;text-decoration:underline;font-size:12pt;margin:9pt 0 5pt;break-after:avoid}.cas{font-weight:bold;text-align:justify;margin:5pt 0 3pt;break-after:avoid;break-inside:avoid}.tb{border-collapse:collapse;margin:3pt 0 4pt 24pt;font-size:.95em}.tb td{border:.7pt solid #000;padding:1.5pt 8pt;text-align:center}.tb tr:first-child td{font-weight:bold}.redac{margin:16pt 0 0;break-inside:avoid}.redac .tit{margin-bottom:7pt}.redac p{margin:0 0 7pt;padding-left:20pt;text-indent:-20pt}.leg{text-align:center;font-size:.88em;margin:-3pt 0 6pt}.fig2{display:block;max-width:330pt;max-height:190pt;margin:5pt auto 7pt}.fig2.lg2{max-width:440pt}.fig{display:block;width:215pt;margin:3pt 0 5pt 24pt}.lg.gr{justify-content:center;gap:34pt;margin:0 0 12pt}.rv{font:7.2pt Inter,sans-serif;padding-left:24pt;margin:1pt 0 3pt}
 .f{font-family:"Liberation Sans",Arial,sans-serif;height:738pt;position:relative}
 .f .l{position:absolute;left:0;font-size:9.6pt;line-height:1.15}.f .cs{position:absolute;left:46pt;display:flex;border:.8pt solid #000;border-right:0}.f .cs i{width:15.3pt;height:19pt;border-right:.8pt solid #000}
 .f .rq{position:absolute;left:322pt;top:12pt;width:192pt;height:116pt;border:1pt solid #000;padding:2pt 4pt;font:bold 8.6pt/1.35 "Liberation Sans"}.f .st{position:absolute;left:104pt;top:46pt;font-size:37pt;letter-spacing:.5pt;transform:rotate(-13deg);white-space:nowrap}
@@ -100,9 +108,23 @@ body.gyn{font:10.8pt/1.34 Carlito,sans-serif}sup{font-size:.62em;line-height:0}
 def logo(x0, x1, h):
     """partie [x0,x1] (fraction de largeur) du logo FMPM, hauteur h pt"""
     L_ = h*2400/969; return f'<div class=c style="width:{(x1-x0)*L_:.1f}pt;height:{h}pt"><img src="{FM}" style="height:{h}pt;left:{-x0*L_:.1f}pt"></div>'
-def br(t): return re.sub(r' ([:;?!])', '\u00a0\\1', esc(t)).replace('\n', '<br>')
-STY = {'orl': ('{}-', '{}-'), 'gyn': ('{}.', '{}-'), 'psy': ('{}.', '{}.'), 'urg': ('{}.', '{}.')}
+def br(t): return re.sub(r' ([:;?!]|points?\))', '\u00a0\\1', esc(t)).replace('\n', '<br>')
 VU = {}
+def enumere(t):
+    """« 1- … 2- … 3- … » : une affirmation par ligne, comme sur l'original"""
+    if not getattr(entetes, 'ENUMERE', False): return t
+    k, P = 1, []
+    for m in re.finditer(r'(?:(?<=\s)|^)([1-9]) ?(?:\.-|[-–:*).]) ?(?=[^\W\d]|[«(])', t):
+        if int(m[1]) == k: P.append(m.start()); k += 1
+    if len(P) < 3: return t
+    m = re.search(r"\s(?=(?:Quel(?:le)?s? (?:est|sont)|Choix d|(?:L['’]association|La (?:bonne|combinaison)|Les? (?:association|réponse|bonne)|Coche|Indique|Parmi|Votre réponse)[^.]{0,60}$))", t[P[-1]+3:])
+    if m: P.append(P[-1]+3+m.end())
+    for i in reversed(P): t = t[:i].rstrip()+'\n'+t[i:]
+    return t.lstrip('\n')
+def coupe(t):
+    """(mise en situation, question) d'une question à figure"""
+    m = re.match(r'(.{60,}?[.:?!])\s+((?:(?<=[.:?!] )|(?<=\n))[A-ZÀÉ][^.]*?)$', t, re.S)
+    return (m[1], m[2]) if m else ('', t)
 def vignette(t):
     """(cas clinique, question) : la banque colle le cas à la première question"""
     m = re.match(r'(Cas clinique.{40,}?) — (.+)$', t, re.S)
@@ -111,28 +133,48 @@ def vignette(t):
         if len(a) > 110 and not b.startswith('•'): return a, b
         m = re.match(r'(.{100,}[.:)?])\s+((?:Quel|Que |Parmi|Comment|Votre)[^.]{5,220})$', t, re.S)
     return (m[1], m[2]) if m else ('', t)
-def h_q(mod, n, stem, opts, lettres='ABCDE', rv=''):
+def h_q(mod, n, stem, opts, lettres='ABCDE', rv='', fig=''):
     a, b = STY[mod]
-    cas, stem = vignette(stem)
+    cas, stem = coupe(stem) if fig and opts else vignette(stem); stem = enumere(stem)
     if cas and cas == VU.get('cas'): cas = ''                 # cas répété par la banque : imprimé une fois, comme l'original
     elif cas: VU['cas'] = cas; cas = f'<div class=cas>{br(cas)}</div>'
-    return f'<div class=q>{cas}<div class=s><i>{a.format(n)}</i>{br(stem)}</div>'+''.join(f'<div class="o{"" if k else " o1"}"><i>{b.format(l)}</i>{br(o)}</div>' for k, (l, o) in enumerate(zip(lettres, opts)))+(f'<div class=rv>→ question voisine : {esc(rv)}</div>' if rv else '')+'</div>'
+    if fig and (m := re.match(r'(Figure ?\d ?:.*?)\s+(?=(?:De|Quel)\w* )', stem)): fig += f'<div class=leg>{br(m[1])}</div>'; stem = stem[m.end():]
+    av, ap = (fig, '') if cas or not opts else ('', fig)     # figure entre le cas et la question, sinon sous l'énoncé
+    if not opts: av, ap = '', fig
+    return f'<div class=q>{cas}{av}<div class=s><i>{a.format(n)}</i>{br(stem)}</div>{ap}'+''.join(f'<div class="o{"" if k else " o1"}"><i>{b.format(l)}</i>{br(o)}</div>' for k, (l, o) in enumerate(zip(lettres, opts)))+(f'<div class=rv>→ question voisine : {esc(rv)}</div>' if rv else '')+'</div>'
 def annee(t):
     y = int(re.search(r'20\d\d', t)[0]); m = t.lower()
     return f'{y}-{y+1}' if re.search('décembre 2016|décembre 2017', m) else f'{y-1}-{y}'
 def h_entete(mod, s):
-    _, st, an, t = ENTETES[mod][s['titre']]; x = lambda z: re.sub(r'\^(\w+)', r'<sup>\1</sup>', esc(z))
+    _, st, an, t = ENTETES[mod][s['titre']]; x = lambda z: re.sub(r'\^(ème|ère|er|ER)', r'<sup>\1</sup>', esc(z))
     ent = {'T': f'<div class=ent><div>UNIVERSITE CADI AYYAD<br>FACULTE DE MEDECINE ET DE PHARMACIE<br>MARRAKECH</div><div>{"Année universitaire "+an if an else ""}<br>{"5<sup>ème</sup> Année" if an else ""}</div></div>',
            'C': '<div class="lg ce">'+logo(0, .335, 60)+logo(.40, 1, 60)+'</div>', 'G': '<div class="lg gr">'+logo(0, .335, 78)+logo(.40, 1, 78)+'</div>',
-           'D': '<div class="lg dx">'+logo(0, .335, 62)+logo(.40, 1, 62)+'</div>', 'N': ''}[st]
-    return ent, '<br>'.join(f'<u>{x(l[1:])}</u>' if l[0] == '_' else x(l) for l in t.split('|'))
+           'D': '<div class="lg dx">'+logo(0, .335, 62)+logo(.40, 1, 62)+'</div>', 'N': '',
+           'A': '<div class="lg dx" style="margin-bottom:8pt">'+logo(0, .335, 62)+logo(.40, 1, 62)+f'</div><div class=ent><div>Année universitaire {an}</div><div>5<sup>ème</sup> année</div></div>',
+           'P': '<div class=ent style="margin-bottom:12pt"><div>Université Cadi Ayyad<br>Faculté de médecine et de Pharmacie</div><div class=lg>'+logo(0, 1, 34)+'</div></div>'}[st]
+    return ent, '<br>'.join(f'<u>{x(l[1:])}</u>' if l[0] == '_' else f'<span class=nn>{x(l[1:])}</span>' if l[0] == '~' else x(l) for l in t.split('|'))
 def figure(mod, s, q):
     k = (mod, s['titre'], q['qn'])
     if k in TABLEAUX: return '<table class=tb>'+''.join('<tr>'+''.join(f'<td>{esc(c)}</td>' for c in l)+'</tr>' for l in TABLEAUX[k])+'</table>'
-    if k in FIGURES:
-        f, p, a, b, c, d = FIGURES[k]; g = pymupdf.open(W/f'src/{f}.pdf')[p-1]; r = g.rect
+    f = FIGURES.get(k); o = ''
+    for f, p, a, b, c, d in f if isinstance(f, list) else [f] if f else []:
+        g = pymupdf.open(W/f'src/{f}.pdf')[p-1]; r = g.rect
         px = g.get_pixmap(dpi=250, colorspace='gray', clip=pymupdf.Rect(a*r.width, b*r.height, c*r.width, d*r.height))
-        return f'<img class=fig src="data:image/png;base64,{base64.b64encode(px.tobytes()).decode()}">'
+        if SEM == 's9': o += f'<img class=fig src="data:image/png;base64,{base64.b64encode(px.tobytes()).decode()}">'; continue
+        im = Image.frombytes('L', (px.width, px.height), px.samples).point(lambda v: max(0, min(255, (v-45)*255//155)))     # fond blanc, traits noirs
+        bf = io.BytesIO(); im.save(bf, 'PNG', optimize=True)
+        o += f'<img class="fig2{" lg2" if im.width > 2.3*im.height else ""}" src="data:image/png;base64,{base64.b64encode(bf.getvalue()).decode()}">'
+    return o
+def h_questions(mod, s, qs):
+    c = ''
+    for q in qs:
+        f = figure(mod, s, q)      # S9 : la figure contient les propositions ; ensuite elles restent imprimées
+        c += h_q(mod, q['qn'], net(q['text']), [] if f and SEM == 's9' else [net(o['text']) for o in q['options']], [o['letter'] for o in q['options']], fig=f)
+    return c
+def h_page(mod, ref, Q):
+    """page manquante d'un scan, recomposée : 'examen:a-b'"""
+    ex, ab = ref.split(':'); a, b = map(int, ab.split('-')); VU.clear()
+    return f'<body class={STYLE[mod]}><div class=note style="margin:0 0 12pt">Page recomposée à partir de la banque QE (questions {a} à {b}) : elle manque dans le scan.</div>'+h_questions(mod, {'titre': ''}, sorted((q for q in Q if q['exam'] == ex and a <= q['qn'] <= b), key=lambda q: q['qn']))
 def h_sujet(mod, s, Q):
     VU.clear()
     an = annee(s['titre']); ses = {'Session normale 2026': 'SESSION NORMALE 2026', 'Rattrapage 2025': 'SESSION DE RATTRAPAGE 2025'}.get(s['titre'])
@@ -155,13 +197,12 @@ def h_sujet(mod, s, Q):
                'R': 'Sujet recomposé : le scan d’origine est presque noir. * = question complétée grâce à une question identique d’une autre session ; [illisible] = passage perdu. L’année (2019) est peu lisible sur l’original.',
                'F': 'Fragments recomposés : le scan d’origine est presque entièrement noir. 42 questions identifiables, numérotées dans l’ordre de lecture (numéros d’origine illisibles). [texte entre crochets] = déduit ; […] ou [illisible] = perdu.'}[s['note']]
     else:
-        qs = sorted((q for q in Q if q['exam'] == (s.get('orig') or s['banque'])), key=lambda q: q['qn']); assert len(qs) == 50, (s['titre'], len(qs))
-        c = ''
-        for q in qs:
-            f = figure(mod, s, q); h = h_q(mod, q['qn'], net(q['text']), [] if f else [net(o['text']) for o in q['options']], [o['letter'] for o in q['options']])
-            c += h if not f else h[:-6]+f+'</div>'
+        qs = sorted((q for q in Q if q['exam'] == (s.get('orig') or s['banque'])), key=lambda q: q['qn']); assert len(qs) == nbq(s)-len(s.get('trous', ())), (s['titre'], len(qs))
+        c = h_questions(mod, s, qs)
+        if (mod, s['titre']) in SUITE:
+            t, i, l = SUITE[mod, s['titre']]; c += f'<div class=redac><div class=tit>{br(t)}</div>'+(f'<p>{br(i)}</p>' if i else '')+''.join(f'<p>{k}. &nbsp;{br(x)}</p>' for k, x in enumerate(l, 1))+'</div>'
         src = 'Sujet recomposé à partir de la banque QE (scan non fourni) : ce n’est pas l’original de la faculté.' if not s.get('orig') else 'Texte de la banque QE, mis en page d’après l’original.'
-    return f'<body class={mod}>{ent}<div class=tit>{tit}</div><div class=note>{src}</div>{c}'
+    return f'<body class={STYLE[mod]}>{ent}<div class=tit>{tit}</div><div class=note>{src}</div>{c}'
 CROIX = '<svg viewBox="0 0 10 10"><path d="M.6 .6L9.4 9.4M9.4 .6L.6 9.4" stroke="#000" stroke-width="1.7"/></svg>'
 LEG = {'off': '', 'prob': '≈ réponse probable (banque QE, non officielle)', 'jum': 'id. = réponse officielle d’une question identique d’une autre session', 'jprob': 'id. ≈ = question identique, réponse seulement probable', 'lu': '~ case peu lisible sur la fiche d’origine', 'na': 'cases grises = pas de réponse disponible'}
 def h_grille(mod, s, g, Q):
@@ -170,17 +211,17 @@ def h_grille(mod, s, g, Q):
     def ligne(n):
         a, st, src = g[n]; ok = nb.get(n, 'ABCDE')
         b = ''.join('<td>'+('' if l not in ok else f'<span class="b{" x" if l in a else " v" if st == "na" else ""}">{CROIX if l in a else ""}</span>')+('%s' if l == 'E' else '')+'</td>' for l in 'ABCDE')
-        x = {'ann': 'Annulée', 'jum': f'id. {src}', 'jprob': f'id. ≈ {src}', 'lu': '~', 'prob': '' if toutprob else '≈'}.get(st, src)
+        x = {'ann': src or 'Annulée', 'jum': f'id. {src}', 'jprob': f'id. ≈ {src}', 'lu': '~', 'prob': '' if toutprob else '≈'}.get(st, src)
         return f'<tr{" class=a" if st == "ann" else ""}><td class=n>Q{n}</td>{b % (f"<span class=sr>{esc(x)}</span>" if x else "")}</tr>'
     H = '<tr><th></th>'+''.join(f'<th>{l}</th>' for l in 'ABCDE')+'</tr>'
-    tb = '<table style="left:104pt">'+H+''.join(map(ligne, range(1, 26)))+'</table><table style="left:322pt">'+H+''.join(map(ligne, range(26, N+1)))+'</table>'
+    tb = '<table style="left:104pt">'+H+''.join(map(ligne, range(1, min(N, 25)+1)))+'</table>'+('<table style="left:322pt">'+H+''.join(map(ligne, range(26, N+1)))+'</table>' if N > 25 else '')
     st = {v[1] for v in g.values()}; k = sum(v[1] != 'na' for v in g.values())
     if s['corr'] == 'banque': src = 'Grille recomposée à partir des '+('réponses <b>probables</b>, non officielles,' if toutprob else 'réponses officielles')+' de la banque QE'+(' (fiche d’origine absente ou mal scannée).' if s['src'] or s.get('scan') else '.')
     elif s['corr'] == 'grille': src = f'Grille recomposée : fiche officielle abîmée, cases relues à fort grossissement ({k} réponses sur {N}).'
     else: src = f'Grille recomposée : aucune fiche officielle pour cette session, réponses reprises de questions identiques d’autres sessions ({k} sur {N}).'
     leg = ' &nbsp;·&nbsp; '.join(LEG[x] for x in LEG if x in st and LEG[x] and not (x == 'prob' and toutprob))
     cs = lambda t, n: f'<div class=cs style="top:{t}pt">'+'<i></i>'*n+'</div>'
-    ses = s['titre'] if s['titre'].startswith(('Session', '2e')) else 'Session '+s['titre'][0].lower()+s['titre'][1:] if ',' in s['titre'] or 'Ratt' in s['titre'] else 'Session '+s['titre']
+    ses = s['titre'] if s['titre'].startswith(('Session', '2e', '1re')) else 'Session '+s['titre'][0].lower()+s['titre'][1:] if ',' in s['titre'] or 'Ratt' in s['titre'] else 'Session '+s['titre']
     return f'<body><div class=f><div class=l style="top:14pt">Code<br>candidat</div>{cs(14, 12)}<div class=l style="top:61pt">Nom</div>{cs(57, 17)}<div class=l style="top:106pt">Prénom</div>{cs(101, 17)}<div class=l style="left:322pt;top:-1pt;font-size:8.4pt">Remarques :</div><div class=rq>Université Cadi Ayyad<br>Faculté de Médecine et de Pharmacie de Marrakech<br>_<br>Année Universitaire {annee(s["titre"])}<br>{esc(ses)}<br>_<br>{esc(MODULES[mod]["court"])}<br>5ème Année</div><div class=st>CORRECTION</div><hr>{tb}<div class=pied>{src}{"<br>"+leg if leg else ""}</div></div>'
 def h_sommaire(mod, L, total, tx=False):
     M = MODULES[mod]; n = len(L); h = min(24.2, 610/n); rows = ''; prec = None
@@ -195,7 +236,7 @@ table{{width:100%;border-collapse:collapse}}td{{height:{h:.2f}pt;padding:0;verti
 td:nth-child(3){{width:88pt}}td:nth-child(4){{width:122pt}}
 .bt{{display:flex;justify-content:space-between;align-items:center;height:{min(17,h-4):.1f}pt;border:.9pt solid #000;border-radius:5pt;padding:0 8pt;font-size:8pt;font-weight:500;color:#000;text-decoration:none;margin-left:6pt}}.bt b{{font-weight:700}}.pl{{background:#e4e4e4}}.no{{border:.6pt dashed #888;color:#444;justify-content:center;font-weight:400}}
 .ft{{margin-top:auto;border-top:.6pt solid #000;padding-top:5pt;font-size:7.2pt;line-height:1.5}}'''
-    return css, f'''<div class=p><div class=lg><img class=f src="{FM}"><div>5<sup>e</sup> année de médecine<br><b>Semestre 9</b></div><img class=u src="{UC}"></div>
+    return css, f'''<div class=p><div class=lg><img class=f src="{FM}"><div>5<sup>e</sup> année de médecine<br><b>Semestre {SEM[1:]}</b></div><img class=u src="{UC}"></div>
 <div class=tt><div class=k>Recueil des examens et corrigés</div><h1>{esc(M["nom"])}</h1><p>{n} sessions, de {re.search(r"20..",L[-1]["titre"])[0]} à 2026 &nbsp;·&nbsp; {total} pages</p></div><table>{rows}</table>
 <div class=ft>Cliquez sur un bouton pour ouvrir le sujet ou le corrigé ; le nombre est la page du document. Chaque page a un bouton « Sommaire ». {'Recueil d’étude, pas un document de la faculté : sujets recomposés à partir du texte de la banque QE ; la mention « scan » indique les sessions qui n’existent qu’en image. Les corrigés sont les fiches scannées, sauf mention « grille recomposée ».' if tx else 'Recueil d’étude : les sujets sont les scans d’origine nettoyés pour l’impression ; les pages <b>recomposées</b> et les <b>grilles recomposées</b> sont signalées et ne sont pas des documents de la faculté.'}</div></div>'''
 
@@ -217,7 +258,7 @@ def _nettoie(t):
     fil = [] if rot else scans.filigranes(o, pg.rect.width, pg.rect.height, pg)
     w, h = pg.rect.width, pg.rect.height
     fil = fil+[(a*w, b*h, c*w, e*h) for a, b, c, e in TAMPONS.get((nom, p), [])]
-    return scans.clean(doc, p, rot, masques=fil)
+    return scans.clean(doc, p, rot, masques=fil, fort=(nom, p) in FORT)
 def bouton(pg, x1, txt, cible, plein=False):
     w = fb.text_length(txt, 7.6)+14; r = pymupdf.Rect(x1-w, 13, x1, 28)
     pg.draw_rect(r, color=0, fill=.89 if plein else None, width=.8, radius=.3)
@@ -230,7 +271,7 @@ def habille(pg, M, titre, partie, num, total, autre):
     pg.insert_text((30, 23.2), titre, fontsize=9.4, fontname='ib', fontfile=FB)
     pg.insert_text((30+fb.text_length(titre, 9.4)+7, 23.2), partie, fontsize=8, fontname='ir', fontfile=FR)
     pg.draw_line((30, 33), (565, 33), color=0, width=.6)
-    pg.insert_text((30, 833), f'S9 · {M["court"]}', fontsize=7.4, fontname='ir', fontfile=FR)
+    pg.insert_text((30, 833), f'{SEM.upper()} · {M["court"]}', fontsize=7.4, fontname='ir', fontfile=FR)
     t = f'{num} / {total}'; pg.insert_text((565-fb.text_length(t, 8), 833), t, fontsize=8, fontname='ib', fontfile=FB)
 def construit(mod, pool, tx=False):
     M = MODULES[mod]; Q = banque(M['cle']); BR = bruts(); d = W/f'html-{mod}{"-t" if tx else ""}'; jobs = {}
@@ -242,20 +283,25 @@ def construit(mod, pool, tx=False):
         if not s['src']: jobs[f's{i}'] = ('', h_sujet(mod, s, Q))
         if s['corr'] in ('banque', 'grille', 'jumelles', 'texte'):
             s['g'] = grille(mod, s, Q, BR); jobs[f'c{i}'] = ('@page{margin:46pt 34pt 44pt 42pt}', h_grille(mod, s, s['g'], Q))
+        if s['src']:
+            for p in s['pages']:
+                if isinstance(p, str): jobs[f'r{i}'] = ('', h_page(mod, p.split(':', 1)[1], Q))
     pdfs(jobs, d)
     norm = lambda src, p: (src, *(p if isinstance(p, tuple) else (p, 0)))
     plan = []; L = []; n = 2; scanl = []
     for i, s in enumerate(M['sessions']):
-        ps = n; su = [norm(s['src'], p) for p in s['pages']] if s['src'] else [('PDF', f's{i}', k) for k in range(len(pymupdf.open(d/f's{i}.pdf')))]
+        ps = n; su = [('PDF', f'r{i}', 0) if isinstance(p, str) else norm(s['src'], p) for p in s['pages']] if s['src'] else [('PDF', f's{i}', k) for k in range(len(pymupdf.open(d/f's{i}.pdf')))]
         co = [] if not s['corr'] else [('PDF', f'c{i}', k) for k in range(len(pymupdf.open(d/f'c{i}.pdf')))] if s['g'] else [norm(s['corr'].split(':')[0], int(s['corr'].split(':')[1]))]
         if s['g']: assert len(co) == 1, (s['titre'], len(co))
         pc = n+len(su) if co else None; n += len(su)+len(co)
         plan += [(s, 'S', k, len(su), x, ps, pc) for k, x in enumerate(su)]+[(s, 'C', 0, 1, x, ps, pc) for x in co]
         scanl += [x for x in su+co if x[0] != 'PDF']
-        k = sum(v[1] != 'na' for v in s['g'].values()) if s['g'] else 50; assert k, s['titre']; N = 42 if s['note'] == 'F' else 50
+        N = nbq(s); k = sum(v[1] != 'na' for v in s['g'].values()) if s['g'] else N; assert k, s['titre']
         prob = s['g'] and {v[1] for v in s['g'].values()} == {'prob'}
-        lc = 'Corrigé' if k == N and not prob else 'Corrigé probable' if prob else f'Partiel {k}/{N}'
-        rem = {'T': 'sujet recomposé', 'R': 'sujet recomposé', 'R1': 'sujet recomposé', 'F': 'fragments recomposés', 'M1': 'questions 1 à 12 manquantes', 'M2': 'questions 26 à 34 manquantes'}.get(s['note'], '')
+        lc = 'Corrigé recopié' if s.get('recopie') else 'Corrigé' if k == N and not prob else 'Corrigé probable' if prob else f'Partiel {k}/{N}'
+        rem = {'T': 'sujet recomposé', 'R': 'sujet recomposé', 'R1': 'sujet recomposé', 'F': 'fragments recomposés', 'M1': 'questions 1 à 12 manquantes', 'M2': 'questions 26 à 34 manquantes', 'Q': 'rédactionnel'}.get(s['note'], '')
+        if s.get('recopie'): rem = 'corrigé recopié, non officiel'
+        if s['src'] and any(isinstance(p, str) for p in s['pages']): rem = 'une page recomposée'
         if s['g'] and s['corr'] != 'texte' and (s['src'] or s.get('scan')): rem = 'grille recomposée'
         if tx and s['src']: rem = 'scan' + (' · '+rem if rem else '')
         L.append(dict(titre=s['titre'], ps=ps, pc=pc, lc=lc, rem=rem))
@@ -270,22 +316,22 @@ def construit(mod, pool, tx=False):
         pg = out[no-1]
         if x[0] == 'PDF':
             src = ouv.setdefault(x[1], pymupdf.open(d/f'{x[1]}.pdf')); pg.show_pdf_page(pg.rect, src, x[2])
-            if t == 'S': pg.insert_text((A4[0]/2-3, 812), str(k+1), fontsize=10, fontname='tiro')
+            if t == 'S' and x[1][0] == 's': pg.insert_text((A4[0]/2-3, 812), str(k+1), fontsize=10, fontname='tiro')
         else:
             im, b, (w, h) = img[x]; e = min(A4[0]*ECH/w, A4[1]*ECH/h); L_, H_ = w*e, h*e
             x0 = (A4[0]-L_)/2; r = pymupdf.Rect(x0, HAUT, x0+L_, HAUT+H_)
             o = pymupdf.open(W/(f'ocr/{x[0]}-{x[1]:03d}.pdf' if not x[2] else f'ocr/{x[0]}-{x[1]:03d}r.pdf')); R = o[0].rect
             pg.show_pdf_page(r, o, 0, clip=pymupdf.Rect(b[0]*R.width/w, b[1]*R.height/h, b[2]*R.width/w, b[3]*R.height/h), keep_proportion=False)
             pg.insert_image(r, stream=im)
-        habille(pg, M, s['titre'], ('Sujet' + (f' · {k+1}/{nb}' if nb > 1 else '')) if t == 'S' else 'Corrigé', no, total, (('Corrigé', pc) if pc else None) if t == 'S' else ('Sujet', ps))
+        habille(pg, M, s['titre'], ('Sujet' + (f' · {k+1}/{nb}' if nb > 1 else '')) if t == 'S' else 'Corrigé recopié par des étudiants, non officiel' if s.get('recopie') else 'Corrigé', no, total, (('Corrigé', pc) if pc else None) if t == 'S' else ('Sujet', ps))
     toc = [[1, 'Sommaire', 1]]
     for e in L:
         toc.append([1, e['titre'], e['ps']]); toc.append([2, 'Sujet', e['ps']])
         if e['pc']: toc.append([2, e['lc'], e['pc']])
-    out.set_toc(toc, collapse=1); out.set_metadata({'title': f'Examens S9 – {M["court"]}', 'subject': 'Recueil des examens et corrigés, 5e année, FMPM', 'keywords': 'S9, FMPM, examens, corrigés'})
-    out.set_pagemode('UseOutlines'); c = RAC/'docs/examens-s9'/(M['fichier'].replace('.pdf', '_Texte.pdf') if tx else M['fichier']); c.parent.mkdir(exist_ok=True)
+    out.set_toc(toc, collapse=1); out.set_metadata({'title': f'Examens {SEM.upper()} – {M["court"]}', 'subject': 'Recueil des examens et corrigés, 5e année, FMPM', 'keywords': f'{SEM.upper()}, FMPM, examens, corrigés'})
+    out.set_pagemode('UseOutlines'); c = DOC/(M['fichier'].replace('.pdf', '_Texte.pdf') if tx else M['fichier']); c.parent.mkdir(exist_ok=True)
     out.subset_fonts(); out.save(c, garbage=4, deflate=True, use_objstms=1); print(mod, total, 'p.', round(c.stat().st_size/1e6, 1), 'Mo')
 if __name__ == '__main__':
     tx = '--texte' in sys.argv
     with ProcessPoolExecutor(4) as pool:
-        for m in [a for a in sys.argv[2:] if a in MODULES] or MODULES: construit(m, pool, tx)
+        for m in [a for a in sys.argv[3:] if a in MODULES] or MODULES: construit(m, pool, tx)

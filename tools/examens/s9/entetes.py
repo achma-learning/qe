@@ -80,3 +80,6 @@ TABLEAUX = {('psy', 'Juillet 2022', 44): [('', 'Dénomination Commune Internatio
 FIGURES = {('urg', 'Janvier 2022', 13): ('urgN', 56, .143, .4255, .459, .683)}
 # mise en page du texte de la banque : unités « /1 » ou « /I » lues à la place de « /l », points parasites, puces à la ligne
 ARTEFACTS = [(r'(mmol|mg|\dg) ?/[1I]\b', r'\1/l'), (r'\s*[·|]\s*$', ''), (r'\s*• ', '\n• ')]
+# numérotation (question, proposition) et classe de mise en page de chaque module
+STY = {'orl': ('{}-', '{}-'), 'gyn': ('{}.', '{}-'), 'psy': ('{}.', '{}.'), 'urg': ('{}.', '{}.')}
+STYLE = {m: m for m in STY}
