@@ -1489,7 +1489,7 @@ Les affirmations correctes concernant les ulcères gastriques :
 A] La présence chronique d'Helicobacter pylori peut augmenter le risque de cancer gastrique.
 B] Les ulcères gastriques causés par les AINS sont généralement associés à un risque élevé de transformation maligne.
 C] Une surveillance régulière par endoscopie est recommandée pour les patients avec ulcère gastrique afin de détecter un éventuel cancer.
-D] Helicobacter pylori ct les AINS réduisent le risque de cancer gastrique en diminuant l'acidité gastrique.
+D] Helicobacter pylori et les AINS réduisent le risque de cancer gastrique en diminuant l'acidité gastrique.
 E] La prise en charge des ulcères gastriques doit toujours inclure une recherche active de Helicobacter pylori et, si présent, son éradication.
 
 Correction officielle - Mai 2024 Q23 - ulcéres gastro duodenales = A,C,E
@@ -3301,7 +3301,7 @@ Les affirmations correctes concernant les ulcères gastriques :
 A] La présence chronique d'Helicobacter pylori peut augmenter le risque de cancer gastrique.
 B] Les ulcères gastriques causés par les AINS sont généralement associés à un risque élevé de transformation maligne.
 C] Une surveillance régulière par endoscopie est recommandée pour les patients avec ulcère gastrique afin de détecter un éventuel cancer.
-D] Helicobacter pylori ct les AINS réduisent le risque de cancer gastrique en diminuant l'acidité gastrique.
+D] Helicobacter pylori et les AINS réduisent le risque de cancer gastrique en diminuant l'acidité gastrique.
 E] La prise en charge des ulcères gastriques doit toujours inclure une recherche active de Helicobacter pylori et, si présent, son éradication.
 
 Correction officielle - Décembre 2024 Q23 - ulcéres gastro duodenales = A,C,E
@@ -4218,7 +4218,7 @@ A] Test respiratoire à l'urée marqué au carbone 13
 B] Recherche de l'antigène Helicobacter pylori dans les selles
 C] Sérologie Helicobacter pylori
 D] Endoscopie digestive avec biopsies antrales
-E] Recherche de l'anticorps de l' Helicobacter pylori dans les selles
+E] Recherche de l'anticorps de l'Helicobacter pylori dans les selles
 
 Correction officielle - Mai 2023 Q49 - helicobacter pylori = A,B,D
 
@@ -5101,7 +5101,7 @@ Après une hépatite B aiguë il faut
 A] Une Surveillance mensuelle des transaminases
 B] Un Contrôle des anticorps anti HBC à 6 mois
 C] Un Contrôle des antigènes HBs à 6 mois
-D] Un Contrôle de l' ADN virale à 6 mois
+D] Un Contrôle de l'ADN virale à 6 mois
 E] Faire une ponction biopsie hépatique ou un fibroscan
 
 Correction officielle - Mai 2022 Q22 - Hépatites = C
@@ -6112,7 +6112,7 @@ Correction officielle - Juin 2021 Q5 - ulcéres gastro duodenales = B,C,E
 
 Juin 2021 Q6 - helicobacter pylori
 
-L' Helicobacter pylori doit être recherché en cas :
+L'Helicobacter pylori doit être recherché en cas :
 
 A] Des épigastralgies aiguës
 B] D'ulcère gastrique
@@ -6782,7 +6782,7 @@ A] La recherche des Anticorps anti HP dans le sang
 B] Le test respiratoire à l'urée C13
 C] La recherche de l'antigène de l'HP dans les selles
 D] La recherche de l'ARN de l'HP dans les selles
-E] La recherche des antigènes de l' HP dans le sang
+E] La recherche des antigènes de l'HP dans le sang
 
 Correction officielle - Mai 2020 Q11 - helicobacter pylori = B,C
 
@@ -7464,7 +7464,7 @@ Correction officielle - Mai 2019 Q17 - helicobacter pylori = A,D,E
 
 Mai 2019 Q18 - helicobacter pylori
 
-Parmi ces examens quels sont ceux qui permettent le contrôle de l'éradication de l' Hélicobacter Pylori
+Parmi ces examens quels sont ceux qui permettent le contrôle de l'éradication de l'Hélicobacter Pylori
 
 A] La sérologie
 B] Le test respiratoire à l'urée marqué au C13
@@ -7476,7 +7476,7 @@ Correction officielle - Mai 2019 Q18 - helicobacter pylori = B
 
 Mai 2019 Q19 - helicobacter pylori
 
-parmi ces facteurs quels sont les facteurs de risque d'infection de l' Helicobacter Pylori
+parmi ces facteurs quels sont les facteurs de risque d'infection de l'Helicobacter Pylori
 
 A] Bas niveau socio-économique
 B] Environnement surpeuplé

@@ -2664,7 +2664,7 @@ Correction officielle - Juin 2024 Q18 = D
 A] Commencer par une Bithérapie à base ARAII + Diurétique de l'anse
 B] Commencer par une bithérapie à base ARA II +Inhibiteur calcique
 C] Commencer par une bithérapie à base de Spironolactone + diurétique de l'anse
-D] Commencer par une monothérapie à base d' hydrochlorothiazide
+D] Commencer par une monothérapie à base d'hydrochlorothiazide
 E] Prescrire des mesures hygiéno-diététiques sans traitement et contrôle dans 01mois
 
 Correction officielle - Juin 2024 Q19 = B
@@ -3872,7 +3872,7 @@ Correction officielle - Décembre 2024 Q18 = D
 A] Commencer par une Bithérapie à base ARAII + Diurétique de l'anse
 B] Commencer par une bithérapie à base ARA II +Inhibiteur calcique
 C] Commencer par une bithérapie à base de Spironolactone + diurétique de l'anse
-D] Commencer par une monothérapie à base d' hydrochlorothiazide
+D] Commencer par une monothérapie à base d'hydrochlorothiazide
 E] Prescrire des mesures hygiéno-diététiques sans traitement et contrôle dans 01mois
 
 Correction officielle - Décembre 2024 Q19 = B
@@ -8635,7 +8635,7 @@ Correction officielle - Juin 2019 Q13 = E
 
 # Juin 2019 Q14 - Diabète
 
-14. Dans le traitement médical du diabète de type 2, l' initiation de l'insulinothérapie:
+14. Dans le traitement médical du diabète de type 2, l'initiation de l'insulinothérapie:
 
 A] Peut être associée à un traitement oral
 B] La dose d'initiation est de 0,1 à 0,2 u/kg/j
@@ -9058,7 +9058,7 @@ Correction officielle - Juin 2019 Q48 = A,C
 49. Le contrôle endoscopique se fait
 
 A] Systématiquement après traitement d'un ulcère gastrique
-B] Systématiquement après éradication de l' l'hélicobacter pylori
+B] Systématiquement après éradication de l'hélicobacter pylori
 C] Si persistance des signes cliniques malgré la prolongation de la durée de traitement et l'augmentation des doses des inhibiteurs de la pompe à proton
 D] En cas d'un ulcère bulbaire à l'hélicobacter pylori négatif
 E] En cas d'un ulcère bulbaire du sujet âgé
@@ -9385,7 +9385,7 @@ Correction officielle - Mai 2018 Q25 = C
 
 26. Lors d'une goutte, les nouvelles indications du traitement hypo uricémiant sont:
 
-A] Des crises récurrentes≥2 /an.
+A] Des crises récurrentes ≥2 /an.
 B] Des calculs rénaux.
 C] Une uricémie> 60 mg/l.
 D] L'âge <40 ans.

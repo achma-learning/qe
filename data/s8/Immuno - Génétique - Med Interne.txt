@@ -2745,7 +2745,7 @@ Correction probable - Décembre 2024 Q27 = B,C
 
 A] Les anticorps antinucléaires
 B] Les anticorps anti-phospholipides
-C] Les anticorps anti-ẞ2GP1
+C] Les anticorps anti-β2GP1
 D] Les anticorps anti-cardiolipines
 E] Les anticorps anti-cytoplasme des polynucléaires neutrophiles (ANCA)
 
@@ -3359,7 +3359,7 @@ Correction officielle - Mai 2023 Q28 = B,E
 
 29. L'immunité anti-bactérienne fait appel à trois principaux acteurs suivants :
 
-A] Les interférons a/ß
+A] Les interférons a/β
 B] Les phagocytes
 C] Les cellules NK
 D] Les anticorps neutralisants
@@ -3625,7 +3625,7 @@ Correction officielle - Mai 2023 Q50 = C,E
 
 # Normal 2022 Q1 - Lupus érythémateux systémique
 
-1. Cas 1. Une patiente de 25 ans consulte pour une douleur rétrosternale irradiant dans le bras gauche. Dans ses antécédents, on note une embolie pulmonaire il y a 6 mois. Elle est contraception orale oestroprogestative depuis 4 ans. La TA est à 120 mm/75 mm aux 2 bras, la température à 38,5 C. Il n'y a pas de souffle à l'auscultation. Les pouls périphériques sont bien perçus. L'auscultation pulmonaire est normale, il n ' y a pas d' hépatomégalie, pas d'oedème des membres inférieurs. L'ECG: sus-décalage de ST diffus surtout en D2, V3, V4; pas d'onde Q. Sur le plan paraclinique VS: 70 mm la 1re heure; CRP: 12 mg/l; GB: 3 200/mm3; PNN: 900; Ly: 800; Hb: 9 g/100 ml; VGM: 95, TCMH: 28, plaquettes: 70 000/mm3; TP: 87%; TCA: 40/30; créatinine : 10 mg/l. Antinucléaires en IFI: 1/1280.Quel est votre diagnostic?
+1. Cas 1. Une patiente de 25 ans consulte pour une douleur rétrosternale irradiant dans le bras gauche. Dans ses antécédents, on note une embolie pulmonaire il y a 6 mois. Elle est contraception orale oestroprogestative depuis 4 ans. La TA est à 120 mm/75 mm aux 2 bras, la température à 38,5 C. Il n'y a pas de souffle à l'auscultation. Les pouls périphériques sont bien perçus. L'auscultation pulmonaire est normale, il n'y a pas d'hépatomégalie, pas d'oedème des membres inférieurs. L'ECG: sus-décalage de ST diffus surtout en D2, V3, V4; pas d'onde Q. Sur le plan paraclinique VS: 70 mm la 1re heure; CRP: 12 mg/l; GB: 3 200/mm3; PNN: 900; Ly: 800; Hb: 9 g/100 ml; VGM: 95, TCMH: 28, plaquettes: 70 000/mm3; TP: 87%; TCA: 40/30; créatinine : 10 mg/l. Antinucléaires en IFI: 1/1280.Quel est votre diagnostic?
 
 A] Une polyarthrite rhumatoïde
 B] Une sclérodermie systémique
@@ -6778,7 +6778,7 @@ Correction probable - Ratt 2020 Q24 = A,B,C,D,E
 
 # Ratt 2020 Q25 - Les hypersensibilités
 
-25. . Laquelle des situations pathologiques suivantes est liée à une hypersensibilité de type VI?
+25. . Laquelle des situations pathologiques suivantes est liée à une hypersensibilité de type IV ?
 
 A] Accidents transfusionnels ABO
 B] Incompatibilité fœto-maternelle Rhésus
@@ -7214,7 +7214,7 @@ Correction probable - Normal 2019 Q10 = A,B
 
 # Normal 2019 Q11 - SAPL
 
-11. Cas clinique: 3. Mme âgée de 36 ans souffre depuis hier d'une jambe gauche augmentée de volume douloureuse et dont l'échodoppler veineux montre une phlébite surale I 'anamnèse nous apprend qu' elle a des antécédents de 3 avortements à répétitions, et une thrombophlébite du membre inférieure droit il ya 2 ans, sa tension artérielle est à 120/70 mmhg. Quel est votre diagnostic?
+11. Cas clinique: 3. Mme âgée de 36 ans souffre depuis hier d'une jambe gauche augmentée de volume douloureuse et dont l'échodoppler veineux montre une phlébite surale I 'anamnèse nous apprend qu'elle a des antécédents de 3 avortements à répétitions, et une thrombophlébite du membre inférieure droit il ya 2 ans, sa tension artérielle est à 120/70 mmhg. Quel est votre diagnostic?
 
 A] une cryoglobulinémie
 B] une polyangéite microscopique
@@ -7384,7 +7384,7 @@ Correction probable - Normal 2019 Q24 = C,D
 
 25. L'allergie IgE dépendante est caractérisée par :
 
-A] L'apparition des symptômes cliniques au 1" contact avec l'allergène
+A] L'apparition des symptômes cliniques au 1er contact avec l'allergène
 B] L'apparition des symptômes cliniques 24 à 4814 après le contact avec l'allergène
 C] La synthèse et la fixation des IgE sur les mastocytes-basophiles lors de la phase de latence
 D] La dégranulation des mastocytes-basophiles lors de la phase de latence
@@ -7457,7 +7457,7 @@ Correction probable - Normal 2019 Q30 = A,C,D,E
 31. Les acteurs suivants exercent une action antibactérienne prépondérante :
 
 A] Les anticorps neutralisants
-B] Les IFN a et ẞ
+B] Les IFN a et β
 C] Le système du complément
 D] Les cellules NK
 E] Les lymphocytes T cytotoxiques
@@ -7746,7 +7746,7 @@ Correction officielle - Ratt 2019 Q4 = A,C
 
 # Ratt 2019 Q5 - Lupus érythémateux systémique
 
-5. L'histologie rénale est en faveur d' une glomérulonéphrite stade IV,Le traitement repose sur :
+5. L'histologie rénale est en faveur d'une glomérulonéphrite stade IV,Le traitement repose sur :
 
 A] Les bolus de méthylprednisolone
 B] Le cyclophosphamide
@@ -7799,7 +7799,7 @@ Correction officielle - Ratt 2019 Q8 = C
 A] Une parotidomégalie
 B] Une gammapathie polyclonale
 C] Une polynucléose neutrophile
-D] L'élévation de la ß2 microglobuline
+D] L'élévation de la β2 microglobuline
 E] L'apparition de chaînes légères dans les urines
 
 Correction officielle - Ratt 2019 Q9 = A,D,E

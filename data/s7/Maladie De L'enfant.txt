@@ -4287,7 +4287,7 @@ Correction officielle - Normal 2022 Q3 = B,C,E
 
 # Normal 2022 Q4 - Pathologies infectieuses et métaboliques du nouveau-né
 
-4. L' encéphalopathie anoxo-ischémique du nouveau-né à terme :
+4. L'encéphalopathie anoxo-ischémique du nouveau-né à terme :
 
 A] Est une conséquence d'une asphyxie périnatale du nouveau-né
 B] L'évaluation par l'électroencéphalogramme d'amplitude permet d'évaluer le degré de sévérité de l'atteinte neurologique.
@@ -4542,10 +4542,10 @@ Correction officielle - Normal 2022 Q24 = A,B,C,D
 25. Chez un nourrisson de 6 mois :
 
 A] L'utilisation du lait de vache entier est possible
-B] L' allaitement au sein doit être poursuivi
+B] L'allaitement au sein doit être poursuivi
 C] L'apport de préparation pour nourrisson en plus du lait maternel est recommandé
 D] Une diversification peut être commencée progressivement
-E] L' apport de gluten est permis
+E] L'apport de gluten est permis
 
 Correction officielle - Normal 2022 Q25 = B,D,E
 
@@ -4687,7 +4687,7 @@ Correction officielle - Normal 2022 Q36 = C
 
 A] Échographie de la masse.
 B] Échographie cardiaque.
-C] Vérification de la perméabilité de l 'œsophage.
+C] Vérification de la perméabilité de l'œsophage.
 D] Une ponction de la masse.
 E] Une voie veineuse et perfusion.
 
@@ -4735,7 +4735,7 @@ Correction officielle - Normal 2022 Q40 = B
 
 A] D'une hernie inguinale étranglée.
 B] D'un kyste du cordon.
-C] D' une hydrocèle communicante.
+C] D'une hydrocèle communicante.
 D] D'une hydrocèle non communicante.
 E] D'une torsion du testicule.
 
@@ -4969,7 +4969,7 @@ A] Le début est brutal.
 B] Peut se compliquer d'un syndrome hémolytique et urémique.
 C] Peut se compliquer d'une pleurésie.
 D] Le traitement de première intention repose sur les macrolides.
-E] Le traitement de première intention repose sur l 'amoxicilline à la dose de 100 mg/kg/j .
+E] Le traitement de première intention repose sur l'amoxicilline à la dose de 100 mg/kg/j .
 
 Correction officielle - Normal 2021 Q10 = A,B,C,E
 
@@ -4977,7 +4977,7 @@ Correction officielle - Normal 2021 Q10 = A,B,C,E
 
 11. Quelles sont les propositions exactes concernant la bronchiolite virale aiguë :
 
-A] La prise en charge repose sur l' hydratation et le fractionnement des repas.
+A] La prise en charge repose sur l'hydratation et le fractionnement des repas.
 B] L'hospitalisation est indiquée lorsqu'il y'a une cardiopathie sous-jacente.
 C] L'hospitalisation est indiquée lorsque l'âge est inférieur à 6 semaines.
 D] Le traitement repose sur la prescription de corticoïdes.
@@ -4989,8 +4989,8 @@ Correction officielle - Normal 2021 Q11 = A,B,C
 
 12. Un nourrisson de 16 mois consulte pour le troisième épisode de dyspnée sifflante. Quels sont les éléments en faveur d'un asthme du nourrisson :
 
-A] L'absence d' intervalle libre entre les épisodes.
-B] La présence d 'un stridor.
+A] L'absence d'intervalle libre entre les épisodes.
+B] La présence d'un stridor.
 C] La réversibilité des symptômes sous β2 mimétiques.
 D] La notion de dermatite atopique chez le nourrisson.
 E] Le retentissement sur la courbe staturo pondérale.
@@ -5071,7 +5071,7 @@ Correction officielle - Normal 2021 Q18 = B,C
 
 # Normal 2021 Q19 - Méningites
 
-19. Les éléments en faveur d' une méningite tuberculeuse sont :
+19. Les éléments en faveur d'une méningite tuberculeuse sont :
 
 A] Une installation rapide
 B] Une installation insidieuse
@@ -5121,7 +5121,7 @@ Correction officielle - Normal 2021 Q22 = E
 
 23. Quelles sont les propositions en faveur d'une glomérulonéphrite aiguë post streptococcique :
 
-A] L' âge inférieur à 2 ans
+A] L'âge inférieur à 2 ans
 B] Une hypocomplémentémie transitoire
 C] Des angines traitées
 D] Une évolution souvent favorable
@@ -5181,10 +5181,10 @@ Correction officielle - Normal 2021 Q27 = D,E
 
 28. Concernant les différents types d'insuline, quelles sont les propositions correctes ?
 
-A] L' insuline rapide (ordinaire) doit être utilisée avant les repas
-B] L' insuline semi-lente (intermédiaire ou NPH) doit être injectée deux fois par jour
-C] Les analogues rapides d' insuline peuvent être injectés avant ou après les repas
-D] Les analogues d' action prolongée entraînent fréquemment une hypoglycémie
+A] L'insuline rapide (ordinaire) doit être utilisée avant les repas
+B] L'insuline semi-lente (intermédiaire ou NPH) doit être injectée deux fois par jour
+C] Les analogues rapides d'insuline peuvent être injectés avant ou après les repas
+D] Les analogues d'action prolongée entraînent fréquemment une hypoglycémie
 E] Les mélanges fixes d'insulines doivent être préférés chez les enfants
 
 Correction officielle - Normal 2021 Q28 = A,B,C
@@ -5245,7 +5245,7 @@ A] Est due à une mauvaise diversification alimentaire
 B] Est responsable d'une diminution des réserves en fer de l'organisme
 C] Favorise les infections
 D] Est responsable d'une anémie macrocytaire
-E] Peut-être prévenue par un allaitement maternel exclusif jusqu'à l' âge de 6 mois
+E] Peut-être prévenue par un allaitement maternel exclusif jusqu'à l'âge de 6 mois
 
 Correction officielle - Normal 2021 Q33 = A,B,C,E
 
@@ -5253,7 +5253,7 @@ Correction officielle - Normal 2021 Q33 = A,B,C,E
 
 34. Parmi les anomalies suivantes, laquelle ou lesquelles est (sont) en faveur d'une hémophilie de l'enfant :
 
-A] L' hémarthrose est la manifestation la plus fréquente
+A] L'hémarthrose est la manifestation la plus fréquente
 B] L'hémostase primaire est perturbée
 C] Le test de Coombs est positif
 D] Les réserves en fer sont augmentées
@@ -5304,7 +5304,7 @@ Correction officielle - Normal 2021 Q37 = B,C
 A] Méga uretère primitif
 B] Reflux vésico-urétérale
 C] Syndrome de jonction pyélo-urétérale
-D] Valves de l 'urètre postérieur
+D] Valves de l'urètre postérieur
 E] Duplication pyélo-urétérale
 
 Correction officielle - Normal 2021 Q38 = B,D
@@ -5325,7 +5325,7 @@ Correction officielle - Normal 2021 Q39 = B,E
 
 40. Un nourrisson de 4 mois est amené en consultation pour une grosse bourse gauche, évoluant depuis la naissance. Après examen, le diagnostic retenu est une hydrocèle gauche non communicante. Quels éléments ont permis de retenir ce diagnostic et d'éliminer les autres pathologies du canal péritonéo-vaginal ?
 
-A] La liberté de l 'orifice inguinal profond.
+A] La liberté de l'orifice inguinal profond.
 B] Le siège scrotal de la tuméfaction.
 C] Le caractère non réductible.
 D] L'épreuve de la transillumination négative.
@@ -5409,11 +5409,11 @@ Correction officielle - Normal 2021 Q46 = B,D
 
 47. Un nourrisson de 3 mois est adressé pour une limitation à 30° de l'abduction de la hanche droite, raccourcissement du membre inférieur droit, sans signe de ressaut ou de Piston perceptible après plusieurs examens. Le test de Klisic est positif. Quel sera votre conduite à tenir.
 
-A] Le test de klisic affirme l 'ascension de la tête fémorale
-B] Il s' agit d' une hanche luxée irréductible
+A] Le test de klisic affirme l'ascension de la tête fémorale
+B] Il s'agit d'une hanche luxée irréductible
 C] Attendre l'âge de 4 mois pour faire une radiographie du bassin de face et traiter en fonction du résultat
-D] Traiter par culotte d' abduction ou Harnais de Pavlik
-E] Préconiser une surveillance et prévoir la chirurgie à l' âge de la marche
+D] Traiter par culotte d'abduction ou Harnais de Pavlik
+E] Préconiser une surveillance et prévoir la chirurgie à l'âge de la marche
 
 Correction officielle - Normal 2021 Q47 = A,B,C
 
@@ -5421,7 +5421,7 @@ Correction officielle - Normal 2021 Q47 = A,B,C
 
 48. Garçon de 7 ans, qui pèse 20 kg, admis aux urgences pour suspicion d'ostéomyélite débutante de l'extrémité inférieure du fémur droit. Quel traitement probabiliste vous pouvez démarrer par voie intra-veineuse en urgence :
 
-A] L' association amoxicilline-acide clavulanique 3 g/jour
+A] L'association amoxicilline-acide clavulanique 3 g/jour
 B] L'association amoxicilline-acide clavulanique 1,5 g/jour
 C] L'amoxicilline seule 3 g/jour
 D] La céfalotine 3 g/jour
@@ -5447,7 +5447,7 @@ Correction officielle - Normal 2021 Q49 = D
 
 A] équin de la cheville
 B] varus de l'arrière pied
-C] adduction de l 'avant pied
+C] adduction de l'avant pied
 D] supination de la plante du pied
 E] verticalisation du talus
 
@@ -5561,7 +5561,7 @@ A] Une installation rapide
 B] Une installation insidieuse
 C] Une normoglycorachie
 D] Une formule lymphocytaire
-E] L'existence d 'oreillons.
+E] L'existence d'oreillons.
 
 Correction officielle - Ratt 2021 Q9 = A
 
@@ -5607,7 +5607,7 @@ Correction officielle - Ratt 2021 Q12 = B,D,E
 
 A] La prise d'une voie veineuse périphérique et l'administration de sérum glucosé.
 B] Un traitement anticonvulsivant par voie intraveineuse ou par voie rectale.
-C] L' intubation et la ventilation invasive systématiquement
+C] L'intubation et la ventilation invasive systématiquement
 D] Une antibiothérapie à base d'amoxicilline systématiquement
 E] Une surveillance clinique uniquement.
 
@@ -5627,7 +5627,7 @@ Correction officielle - Ratt 2021 Q14 = A,B,C,D
 
 # Ratt 2021 Q15 - Développement et croissance néonatale
 
-15. Un nouveau-né d 'âge gestationnel de 32 semaines d 'aménorrhées , présente à la première heure de vie une détresse respiratoire néonatale. Les diagnostiques les plus probables sont :
+15. Un nouveau-né d'âge gestationnel de 32 semaines d'aménorrhées , présente à la première heure de vie une détresse respiratoire néonatale. Les diagnostiques les plus probables sont :
 
 A] Une infection néonatale précoce
 B] Une infection néonatale tardive
@@ -5666,7 +5666,7 @@ Correction officielle - Ratt 2021 Q17 = C
 18. Parmi les complications respiratoires du prématuré, une seule réponse est juste :
 
 A] La maladie des membranes hyalines
-B] L' inhalation du liquide méconial
+B] L'inhalation du liquide méconial
 C] La hernie diaphragmatique
 D] Le kyste bronchogénique
 E] L'emphysème lobaire géant
@@ -5701,8 +5701,8 @@ Correction officielle - Ratt 2021 Q20 = A
 
 21. Concernant les différents types d'insuline, quelles sont les propositions correctes :
 
-A] L' insuline rapide (ordinaire) doit être utilisée avant les repas
-B] L' insuline semi-lente (intermédiaire ou NPH) doit être injectée deux fois par jour
+A] L'insuline rapide (ordinaire) doit être utilisée avant les repas
+B] L'insuline semi-lente (intermédiaire ou NPH) doit être injectée deux fois par jour
 C] Les analogues rapides d'insuline peuvent être injectés avant ou après les repas
 D] Les analogues d'action prolongée entraînent fréquemment une hypoglycémie
 E] Les mélanges fixes d'insulines doivent être préférés chez les enfants
@@ -5717,7 +5717,7 @@ A] Peut se manifester par une douleur abdominale aiguë simulant un abdomen chir
 B] Est diagnostiquée devant une hyperglycémie avec cétose et glycosurie
 C] Son traitement repose sur un remplissage par du sérum salé pendant 24  heures
 D] Son traitement associe une insulinothérapie par voie veineuse
-E] Peut se compliquer d 'un œdème cérébral
+E] Peut se compliquer d'un œdème cérébral
 
 Correction officielle - Ratt 2021 Q22 = A,B,D,E
 
@@ -5894,7 +5894,7 @@ Correction officielle - Ratt 2021 Q36 = B,C
 37. Pour transférer ce nouveau-né dans un service spécialisé, il faudra :
 
 A] Le réchauffer.
-B] L' intuber.
+B] L'intuber.
 C] Le perfuser.
 D] L'installer en décubitus dorsal.
 E] L'aspirer régulièrement à la seringue
@@ -5915,7 +5915,7 @@ Correction officielle - Ratt 2021 Q38 = D
 
 # Ratt 2021 Q39 - Urologie pédiatrique
 
-39. Fille de 3 ans fébrile à 39° avec des brûlures mictionnelles. Notion de plusieurs épisodes similaires traités en automédication . Un ECBU fait montre une hyperleucocytose avec présence d 'un germe : Escherichia Coli ; une Échographie abdominale retrouve une urétérohydronéphrose bi-latérale. Quel est votre premier diagnostic ?
+39. Fille de 3 ans fébrile à 39° avec des brûlures mictionnelles. Notion de plusieurs épisodes similaires traités en automédication . Un ECBU fait montre une hyperleucocytose avec présence d'un germe : Escherichia Coli ; une Échographie abdominale retrouve une urétérohydronéphrose bi-latérale. Quel est votre premier diagnostic ?
 
 A] Syndrome de jonction bilatérale
 B] Valves de l'urètre postérieur
@@ -6197,7 +6197,7 @@ Correction probable - Juin 2019 Q11 = A,C,D
 
 12. Les signes en faveur d'une encéphalopathie anoxo-ischémique sont :
 
-A] Score d' APGAR < 5 à la 10ème minute
+A] Score d'APGAR < 5 à la 10ème minute
 B] Une bradycardie fœtale
 C] Une décélération précoce.
 D] Un liquide amniotique méconial.
@@ -6682,7 +6682,7 @@ Correction officielle - Normal 2018 Q1 = C
 2. Vous recevez dans votre cabinet un enfant de 5 ans fébrile à 38,5 °C avec un purpura, votre conduite est de :
 
 A] Donner une dose de ceftriaxone et transférer le patient à l'hôpital en urgence .
-B] Transférer l' enfant en urgence à l'hôpital
+B] Transférer l'enfant en urgence à l'hôpital
 C] Faire un hémogramme
 D] Faire une ponction lombaire
 E] Faire un bilan d'hémostase
@@ -6721,7 +6721,7 @@ A] La bronchiolite virale est une infection virale saisonnière.
 B] Peut se compliquer d'une hyponatrémie
 C] L'hospitalisation est indiquée lorsque la SaO2 est inférieure à 94%
 D] L'hospitalisation est indiquée lorsque l'enfant prend moins de 50% de sa ration alimentaire
-E] Le traitement repose sur la nébulisation systématique d' adrénaline.
+E] Le traitement repose sur la nébulisation systématique d'adrénaline.
 
 Correction officielle - Normal 2018 Q5 = A,B,D
 
@@ -6888,8 +6888,8 @@ Correction officielle - Normal 2018 Q18 = A,B,C,E
 A] L'aspect de la peau
 B] L'aspect des oreilles
 C] L'aspect des organes génitaux
-D] L' aspect du front
-E] L' aspect des plis plantaires
+D] L'aspect du front
+E] L'aspect des plis plantaires
 
 Correction officielle - Normal 2018 Q19 = A,B,C,E
 
@@ -7123,7 +7123,7 @@ Correction officielle - Normal 2018 Q38 = E
 
 # Normal 2018 Q39 - Malformations congénitales
 
-39. Vous êtes appelés en maternité pour examiner un nouveau né de sexe masculin à terme âgé de 6 heures qui présente une détresse respiratoire. L' examen clinique trouve un abdomen scaphoïde, un hémithorax gauche globuleux avec des bruits hydro-aériques:
+39. Vous êtes appelés en maternité pour examiner un nouveau né de sexe masculin à terme âgé de 6 heures qui présente une détresse respiratoire. L'examen clinique trouve un abdomen scaphoïde, un hémithorax gauche globuleux avec des bruits hydro-aériques:
 
 A] Il s'agit d'une maladie des membranes hyalines
 B] Il s'agit d'une hernie rétro costo xyphoïdienne
@@ -7147,7 +7147,7 @@ Correction officielle - Normal 2018 Q40 = B,D
 
 # Normal 2018 Q41 - Chirurgie digestive et abdominale pédiatrique
 
-41. Un nouveau né de sexe masculin âgé de 3 jours présente des vomissements bilieux. L'anamnèse trouve une absence d’émission méconiale. L'examen clinique trouve un nouveau-né déshydraté avec un abdomen distendu, les orifices herniaires sont libres. L' épreuve à la sonde est positive; vous suspectez :
+41. Un nouveau né de sexe masculin âgé de 3 jours présente des vomissements bilieux. L'anamnèse trouve une absence d’émission méconiale. L'examen clinique trouve un nouveau-né déshydraté avec un abdomen distendu, les orifices herniaires sont libres. L'épreuve à la sonde est positive; vous suspectez :
 
 A] Une atrésie colique
 B] Une atrésie du grêle
@@ -7175,7 +7175,7 @@ Correction officielle - Normal 2018 Q42 = E
 
 A] Il s'agit d'un volvulus sur mésentère commun
 B] Il s'agit d'un iléus méconial
-C] Il s' agit d'une entérocolite sur maladie d'Hirschsprung
+C] Il s'agit d'une entérocolite sur maladie d'Hirschsprung
 D] Il s'agit d'une invagination intestinale aiguë primitive
 E] Il s'agit d'une invagination intestinale secondaire
 
@@ -7234,8 +7234,8 @@ Correction officielle - Normal 2018 Q47 = C,E
 48. La fracture en bois vert est définie par :
 
 A] Un tassement sans solution de continuité
-B] Une fracture dont une corticale est pliée, alors que l' autre corticale est rompue
-C] Une courbure plastique sur toute la longueur de l' os
+B] Une fracture dont une corticale est pliée, alors que l'autre corticale est rompue
+C] Une courbure plastique sur toute la longueur de l'os
 D] Une fracture dont le trait passe dans le cartilage de croissance
 E] Une fracture dont le trait est fin, spiroïde alors que le périoste est intact
 
@@ -7576,7 +7576,7 @@ Correction probable - Ratt 2018 Q25 = C,E
 A] Le syndrome néphrotique est pur corticosensible
 B] Les rechutes se voient dans 20% des cas
 C] On retrouve un syndrome néphritique
-D] L' OAP est fréquent
+D] L'OAP est fréquent
 E] Les douleurs abdominales avec fièvre font évoquer une péritonite
 
 Correction probable - Ratt 2018 Q26 = A,E
@@ -7825,7 +7825,7 @@ Correction probable - Ratt 2018 Q46 = A
 
 47. En cas d'ostéomyélite aiguë non compliquée de l'extrémité inférieure du fémur du grand enfant :
 
-A] A l'interrogatoire, la notion de traumatisme n 'est jamais retrouvée
+A] A l'interrogatoire, la notion de traumatisme n'est jamais retrouvée
 B] L'inspection montre un aspect tuméfié de l'extrémité inférieure du fémur
 C] La palpation de la métaphyse fémorale inférieure entraîne une douleur vive, intense et circulaire
 D] Le traitement antibiotique est basé sur l'association amoxicilline-acide clavulanique
@@ -8175,7 +8175,7 @@ Correction officielle - Normal 2017 Q25 = B,C,E
 
 # Normal 2017 Q26 - Gastroentérologie pédiatrique
 
-26. Les vomissements chroniques de l 'enfant :
+26. Les vomissements chroniques de l'enfant :
 
 A] S'ils sont bilieux depuis la naissance, ils évoquent un RGO
 B] S'ils sont associés à une anémie, ils évoquent une malabsorption
@@ -8193,7 +8193,7 @@ A] Il évoque en premier une incompatibilité ABO
 B] peut être secondaire à une atrésie des voies biliaires
 C] Le TP bas traduit toujours une insuffisance hépatocellulaire
 D] Le taux des gamma GT est normal
-E] L'absence de vésicule biliaire à l' échographie évoque l'atrésie des voies biliaires
+E] L'absence de vésicule biliaire à l'échographie évoque l'atrésie des voies biliaires
 
 Correction officielle - Normal 2017 Q27 = B
 
@@ -8214,8 +8214,8 @@ Correction officielle - Normal 2017 Q28 = B,D,E
 29. Le kwashiorkor:
 
 A] Est une malnutrition due à une carence en protéines
-B] Se caractérise par la présence des œdèmes et de l' anorexie
-C] Survient chez le nourrisson avant l' âge d'un an
+B] Se caractérise par la présence des œdèmes et de l'anorexie
+C] Survient chez le nourrisson avant l'âge d'un an
 D] La réhabilitation nutritionnelle doit assurer un apport en protéines ne dépassant pas 1 g/kg/jour
 E] Le traitement antiparasitaire est systématique
 
@@ -8261,7 +8261,7 @@ Correction officielle - Normal 2017 Q32 = E
 
 33. La prise en charge de la pyélonéphrite aiguë chez un nourrisson de 2 mois comprend :
 
-A] L' association d'une C3G par voie injectable et un aminoside pendant 10 jours
+A] L'association d'une C3G par voie injectable et un aminoside pendant 10 jours
 B] Une C3G par voie orale et un aminoside pendant 10 jours
 C] Une C3G par voie parentérale pendant 10 jours
 D] Une quinolone par voie injectable pendant 10 jours
@@ -8285,7 +8285,7 @@ Correction officielle - Normal 2017 Q34 = C,E
 
 35. L'omphalocèle ou exomphalos se caractérise par :
 
-A] L' absence de membrane
+A] L'absence de membrane
 B] la présence du défect en latéro-ombilical droit
 C] la présence du défect en latéro-ombilical gauche
 D] La présence de malformations congénitales associées
@@ -8370,7 +8370,7 @@ Correction officielle - Normal 2017 Q41 = C,E
 42. Concernant La cryptorchidie :
 
 A] Elle se définit par la présence du testicule à la face interne de la cuisse ou au niveau du périnée
-B] L' âge de prédilection de la chirurgie se situe vers 04 ans
+B] L'âge de prédilection de la chirurgie se situe vers 04 ans
 C] Le testicule descend dans la bourse puis remonte en cas de stimulation.
 D] Elle fait courir le risque de dégénérescence maligne.
 E] Elle fait courir le risque d'infertilité en cas de bilatéralité
@@ -8382,7 +8382,7 @@ Correction officielle - Normal 2017 Q42 = D,E
 43. Concernant la hernie de l'ovaire :
 
 A] La cure chirurgicale doit être envisagée le plus rapidement possible
-B] Le diagnostic est confirmé par l' écho-doppler
+B] Le diagnostic est confirmé par l'écho-doppler
 C] La bilatéralité doit faire craindre une anomalie de développement sexuel
 D] Elle est due à la persistance anormale du canal péritonéo-vaginal
 E] La chirurgie consiste à faire la réfection de la paroi

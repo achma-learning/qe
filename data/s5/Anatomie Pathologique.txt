@@ -4935,7 +4935,7 @@ Correction officielle - 2020 N Q8 = B,C
 
 9. Quelles sont les conditions d'une bonne fixation tissulaire :
 
-A] Raccourcir le temps d' ischémie froide à moins de 1h
+A] Raccourcir le temps d'ischémie froide à moins de 1h
 B] Fixer avec du bouin
 C] Ouvrir un colon par le bord anté mésentérique et le débarrasser des matières fécales
 D] Mettre les prélèvements tissulaires dans des flacons à fermeture large
@@ -5125,7 +5125,7 @@ Correction officielle - 2020 N Q24 = A,B,E
 
 # 2020 N Q25 - Métastases
 
-25. Devant une métastase hépatique d 'un primitif inconnu :
+25. Devant une métastase hépatique d'un primitif inconnu :
 
 A] L’étude immunohistochimique à elle seul peut déterminer l’origine du primitif
 B] Un primitif digestif doit être recherché en premier lieu
@@ -5369,7 +5369,7 @@ Correction officielle - 2020 N Q44 = B
 
 A] La présence de quelques macrophages spumeux sous-endothéliaux
 B] L'accumulation de lipides extracellulaires
-C] L'Apparition d' un centre lipidique, avec cristaux de cholestérol
+C] L'Apparition d'un centre lipidique, avec cristaux de cholestérol
 D] La plaque athéromateuse ulcérée
 E] La strie lipidique
 
@@ -5389,7 +5389,7 @@ Correction officielle - 2020 N Q46 = A,B,D,E
 
 # 2020 N Q47 - Les maladies de surcharges
 
-47. Vous recevez au laboratoire une pièce d'hépatectomie d' un patient ictérique. Celle-ci est augmentée de taille de couleur verte .  A ce stade, quel est votre diagnostic le plus probable ?
+47. Vous recevez au laboratoire une pièce d'hépatectomie d'un patient ictérique. Celle-ci est augmentée de taille de couleur verte .  A ce stade, quel est votre diagnostic le plus probable ?
 
 A] Une Cholestase
 B] Une Hémochromatose
@@ -6075,7 +6075,7 @@ A] correspond à l'augmentation du volume de cellules individuelles d'un organe 
 B] Correspond à l'augmentation du nombre de cellules dans un tissu
 C] S'observe dans le myomètre de la femme enceinte
 D] Est une réponse à un stimulus chronique ou à un endommagement persistant
-E] Est généralement associée à l' hyperplasie cellulaire
+E] Est généralement associée à l'hyperplasie cellulaire
 
 Correction officielle - 2019 R Q3 = A,C,D,E
 
@@ -6083,7 +6083,7 @@ Correction officielle - 2019 R Q3 = A,C,D,E
 
 4. La métaplasie :
 
-A] Est l'augmentation de la taille des cellules d' un tissu
+A] Est l'augmentation de la taille des cellules d'un tissu
 B] Est la transformation d'un tissu normal en un autre tissu de structure normale et de fonction différente
 C] Peut être physiologique ou pathologique
 D] Peut évoluer vers un cancer
@@ -6122,14 +6122,14 @@ Correction officielle - 2019 R Q6 = C
 A] Une bonne limitation périphérique
 B] La destruction des tissus voisins
 C] Une croissance lente
-D] L' absence de métastases
-E] La présence d' emboles vasculaire
+D] L'absence de métastases
+E] La présence d'emboles vasculaire
 
 Correction officielle - 2019 R Q7 = B,E
 
 # 2019 R Q8 - Techniques en anatomie pathologique
 
-8. Entourez les étapes réalisées par l'automate de déshydratation ou d' inclusion :
+8. Entourez les étapes réalisées par l'automate de déshydratation ou d'inclusion :
 
 A] Imprégnation des fragments par la paraffine pure liquéfiée
 B] Montage de lames
@@ -6217,7 +6217,7 @@ Correction officielle - 2019 R Q14 = A,C,D,E
 
 A] résistance aux agressions mécaniques
 B] agrégation des cellules cancéreuses (embole)
-C] s' entourer de plaquettes pour s' isoler des cellules cytotoxiques
+C] s'entourer de plaquettes pour s'isoler des cellules cytotoxiques
 D] prolifération excessive dans la circulation sanguine
 E] synthèse de stroma réaction
 
@@ -6265,7 +6265,7 @@ Correction officielle - 2019 R Q18 = A,B,C,E
 
 A] Est une consultation anatomopathologique per opératoire
 B] La réponse peut être différée en cas de doute diagnostic
-C] Il permet la vérification des limites d' exérèse
+C] Il permet la vérification des limites d'exérèse
 D] Il permet l'adaptation de l'intervention à la nature de la lésion identifiée
 E] Est à éviter si lésion de petite taille < 1cm
 
@@ -6419,7 +6419,7 @@ Correction officielle - 2019 R Q31 = B,C,D,E
 
 32. La capacité des phagocytes à traverser la paroi du vaisseau sanguin pour rejoindre le site du processus inflammatoire est appelée :
 
-A] L' opsonisation
+A] L'opsonisation
 B] Le chimiotactisme
 C] La bactéricidie
 D] La phagocytose
@@ -6537,7 +6537,7 @@ Correction officielle - 2019 R Q41 = C,D
 
 # 2019 R Q42 - L’inflammation granulomateuse
 
-42. Concernant l'évolution des lésions tuberculeuses, le phénomène qui permet le passage d' une lésion caséo-exsudative à une caverne à paroi exsudative est appelé:
+42. Concernant l'évolution des lésions tuberculeuses, le phénomène qui permet le passage d'une lésion caséo-exsudative à une caverne à paroi exsudative est appelé:
 
 A] La liquéfaction
 B] L'exsudation
@@ -6703,7 +6703,7 @@ A] Est l'étude des cellules isolées
 B] Son but principal est de poser le diagnostic d'un carcinome infiltrant
 C] Peut rechercher des stigmates d'infection virale au niveau du col utérin
 D] Peut être obtenu par raclage de cellules desquamant spontanément
-E] Peut être obtenu par ponction d' une tumeur à l'aiguille sous contrôle radiologique
+E] Peut être obtenu par ponction d'une tumeur à l'aiguille sous contrôle radiologique
 
 Correction officielle - 2018 N Q5 = A,C,D,E
 
@@ -6846,7 +6846,7 @@ Correction officielle - 2018 N Q16 = A,B,C,D,E
 A] Le Détachement cellulaire de la tumeur primitive
 B] L'invasion de la matrice extracellulaire
 C] Le passage dans la circulation sanguine
-D] L' Arrêt au niveau du site de métastase
+D] L'Arrêt au niveau du site de métastase
 E] La nécrose tumorale
 
 Correction officielle - 2018 N Q17 = A,B,C,D
@@ -7280,7 +7280,7 @@ Correction officielle - 2017 N Q2 = A,C,D,E
 3. Une hyperplasie :
 
 A] l'accroissement des cellules d'un tissu, d'un organe avec augmentation de volume sans modification architecturale
-B] L' Augmentation de la taille des cellules d'un tissu
+B] L'Augmentation de la taille des cellules d'un tissu
 C] Peut être physiologique ou pathologique
 D] Peut survenir au niveau mammaire
 E] N'est jamais associée à une hypertrophie cellulaire
@@ -7304,7 +7304,7 @@ Correction officielle - 2017 N Q4 = A,B,C,D,E
 5. L'étude cytopathologique :
 
 A] est l'étude Des cellules isolées
-B] son but principal est de pose; le diagnostic d' un carcinome infiltrant
+B] son but principal est de pose; le diagnostic d'un carcinome infiltrant
 C] peut rechercher des stigmates d'infection virale au niveau du col utérin
 D] peut être obtenu par Raclage de cellules desquamant spontanément
 E] Peut être obtenu par Ponction d'une tumeur à l'aiguille sous contrôle radiologique
@@ -7711,7 +7711,7 @@ Correction officielle - 2017 N Q38 = B,C,D,E
 
 39. Parmi les médiateurs chimiques suivants, quel est celui qui joue un rôle central entre les voies de coagulation, d'activation du complément et des kinines ?
 
-A] L' histamine
+A] L'histamine
 B] La fraction C3b du complément
 C] La Thromboxane A2
 D] Le facteur XII d'Hageman
@@ -7723,7 +7723,7 @@ Correction officielle - 2017 N Q39 = D
 
 40. La détersion :
 
-A] Permet l' élimination de l'agent pathogène
+A] Permet l'élimination de l'agent pathogène
 B] Prépare obligatoirement la phase de réparation cicatrisation
 C] Peut-être spontanée
 D] Aboutit à une inflammation chronique si elle est incomplète

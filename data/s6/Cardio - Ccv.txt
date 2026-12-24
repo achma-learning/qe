@@ -641,7 +641,7 @@ Juin 2025 Q3 - endocardite infectieuse
 Mr Saber, âgé de 42 ans, hospitalisé pour endocardite à poste d'entrée bucco-dentaire. Le germe responsable de cette endocardite infectieuse est :
 
 A] Streptocoques D
-B] Streptocoques A ẞ hémolytique
+B] Streptocoques A β hémolytique
 C] Streptocoques non groupable (Viridans)
 D] Staphylocoques
 E] Haemophilus
@@ -833,7 +833,7 @@ On parle d'un SCA ST+ en antérieur quand le sus décalage ST est noté dans les
 
 A] DI-AVL
 B] V5-V6
-C] VI-V6
+C] V1-V6
 D] V7-V9
 E] DII-DIII- AVF
 
@@ -893,7 +893,7 @@ Vous recevez Mr B. S, 64 ans pour plusieurs syncopes depuis 48H. Il a une fibril
 
 A] ECG normal
 B] Bradycardie sinusale
-C] Bloc auriculo-ventriculaire 1er degré (1)
+C] Bloc auriculo-ventriculaire 1er degré (I)
 D] Bloc auriculoventriculaire Mobitz I (Luciani-Wenkebach)
 E] Bloc auriculoventriculaire complet ou 3ème degré (III)
 
@@ -1205,10 +1205,10 @@ Mai 2024 Q1 - RAA
 
 Soufiane, âgé de 11 ans, ayant des antécédents d'angines à répétition et qui a présenté un rhumatisme articulaire aigu. Parmi les paramètres incriminés dans la survenue du Rhumatisme chez cet enfant :
 
-A] Le bas niveau socio-économique et le streptocoque ẞ hémolytique du groupe B
-B] Le terrain génétique ct le streptocoque a hémolytique du groupe A
-C] Le bas niveau socio-économique et le streptocoque ẞ hémolytique du groupe A
-D] La cardiopathie préexistante et le streptocoque ẞ hémolytique du groupe A
+A] Le bas niveau socio-économique et le streptocoque β hémolytique du groupe B
+B] Le terrain génétique et le streptocoque α hémolytique du groupe A
+C] Le bas niveau socio-économique et le streptocoque β hémolytique du groupe A
+D] La cardiopathie préexistante et le streptocoque β hémolytique du groupe A
 E] Le bas niveau socio-économique et la porte d'entrée
 
 Correction officielle - Mai 2024 Q1 - RAA = C
@@ -1448,7 +1448,7 @@ Parmi les propositions concernant le frottement péricardique lesquelles sont ex
 A] De siège méso-cardiaque, superficiel
 B] Son timbre en craquement de cuir neuf
 C] Il est systolo-diastolique
-D] Variable avec le temps et la position ct persiste en apnée
+D] Variable avec le temps et la position et persiste en apnée
 E] Son absence élimine le diagnostic
 
 Correction officielle - Mai 2024 Q21 - pericardite = A,B,C,D
@@ -1459,7 +1459,7 @@ Parmi les propositions suivantes concernant la péricardite aiguë virale, lesqu
 
 A] Début brutal avec douleur intense et fièvre
 B] Survient fréquemment chez le sujet jeune
-C] Évolution souvent rapide ct bénigne
+C] Évolution souvent rapide et bénigne
 D] L'épanchement péricardique est abondant à l'échocardiographie
 E] La biopsie péricardique est indispensable pour la confirmation diagnostique
 
@@ -1479,12 +1479,12 @@ Correction officielle - Mai 2024 Q23 - syncope = B
 
 Mai 2024 Q24 - trouble de conduction et de rythme
 
-Vous recevez aux urgences Mr A. H. âgé de 71 ans pour syncope. Il est suivi pour une Insuffisance rénale terminale, au stade d'hémodialyse raison de 2 séances par semaine, Mr A.H. est parti en voyage et il a raté 3 séances d'hémodialyse. L'examen physique objectivé un état respiratoire et hémodynamique stables avec bradycardie a 30 bpm. On vous demande d'interpréter l'ECC réalisé aux urgences et répondre aux questions: Sur l'ECG vous posez le diagnostic d'un (e):
+Vous recevez aux urgences Mr A. H. âgé de 71 ans pour syncope. Il est suivi pour une Insuffisance rénale terminale, au stade d'hémodialyse raison de 2 séances par semaine, Mr A.H. est parti en voyage et il a raté 3 séances d'hémodialyse. L'examen physique objectivé un état respiratoire et hémodynamique stables avec bradycardie a 30 bpm. On vous demande d'interpréter l'ECG réalisé aux urgences et répondre aux questions: Sur l'ECG vous posez le diagnostic d'un (e):
 
 A] Bradycardie sinusale
 B] Bloc auriculoventriculaire Mobitz I (Wenkebach)
 C] Bloc auriculoventriculaire complet ou 3ème degré (III)
-D] Bloc auriculo-ventriculaire 1er degré (1)
+D] Bloc auriculo-ventriculaire 1er degré (I)
 E] ECG normal
 
 Correction officielle - Mai 2024 Q24 - trouble de conduction et de rythme = C
@@ -1517,9 +1517,9 @@ Mai 2024 Q27 - hta
 
 L'hypertension artérielle grade 3 est définie par des chiffres tensionnels:
 
-A] ≥ 140 mmHg de systolique et/ou ≥80 mmHg de diastolique
-B] 160 mmHg de systolique et/ou ≥ 100 mmHg de diastolique
-C] 160 mmHg de systolique et/ou ≥ 90 mmHg de diastolique
+A] ≥ 140 mmHg de systolique et/ou ≥ 80 mmHg de diastolique
+B] ≥ 160 mmHg de systolique et/ou ≥ 100 mmHg de diastolique
+C] ≥ 160 mmHg de systolique et/ou ≥ 90 mmHg de diastolique
 D] ≥ 180 mmHg de systolique et/ou ≥ 110 mmHg de diastolique
 
 Correction officielle - Mai 2024 Q27 - hta = D
@@ -1529,7 +1529,7 @@ Mai 2024 Q28 - hta
 La pression artérielle normale haute :
 
 A] Est une hypertension artérielle à traiter immédiatement
-B] Est définie comme une hypertension artérielle de consultation 2 130/85 mmHg
+B] Est définie comme une hypertension artérielle de consultation ≥ 130/85 mmHg
 C] Est définie comme une hypertension artérielle > 120/80 mmHg
 D] Nécessite un traitement pharmacologique si risque cardiovasculaire faible
 
@@ -2025,7 +2025,7 @@ On parle d'un SCA ST+ de topographie inférieure quand le sus décalage ST est n
 
 A] DI-AVL
 B] DII-DIII- AVF
-C] VI-V6
+C] V1-V6
 D] V5- V6
 E] V7-V9
 
@@ -2074,7 +2074,7 @@ Vous recevez aux urgences Mr A. C. âgé de 78 ans pour syncope. L'anamnèse not
 A] Bradycardie sinusale
 B] Bloc auriculoventriculaire Mobitz 1 (Wenkebach)
 C] Bloc auriculoventriculaire complet ou 3ème degré (III)
-D] Bloc auriculo-ventriculaire 1" degré (1)
+D] Bloc auriculo-ventriculaire 1er degré (I)
 E] ECG normal
 
 Correction officielle - Juin 2024 Q24 - trouble de conduction et de rythme = C
@@ -2107,10 +2107,10 @@ Juin 2024 Q27 - hta
 
 L'hypertension artérielle grade 2 est définie par des chiffres tensionnels:
 
-A] 2140 mmHg de systolique et/ou ≥ 80 mmHg de diastolique
+A] ≥ 140 mmHg de systolique et/ou ≥ 80 mmHg de diastolique
 B] Entre 160 et 179 de systolique et/ou entre 100 et 109 mmHg de diastolique
-C] 160 mmHg de sou≥ 90 mmHg de diastolique
-D] 2180 mmHg de systolique et/ou 2 110 mmHg de diastolique
+C] ≥ 160 mmHg de systolique et/ou ≥ 90 mmHg de diastolique
+D] ≥ 180 mmHg de systolique et/ou ≥ 110 mmHg de diastolique
 
 Correction officielle - Juin 2024 Q27 - hta = B
 
@@ -2173,8 +2173,8 @@ Juin 2024 Q33 - hta
 
 On diagnostique une HVG à l'ECG chez un hypertendue devant :
 
-A] une onde R>S en VI
-B] une onde S profonde en VI et une onde R ample en V5 V6
+A] une onde R>S en V1
+B] une onde S profonde en V1 et une onde R ample en V5 V6
 C] une onde Q de nécrose
 D] une onde R ample en D1
 
@@ -2603,7 +2603,7 @@ On parle d'un SCA ST+ de topographie latérale quand le sus décalage ST est not
 
 A] DI-AVL
 B] DII-DIII- AVF
-C] VI-V6
+C] V1-V6
 D] V5- V6
 E] V7-V9
 
@@ -2664,7 +2664,7 @@ Mr A. H. 71 ans fait une syncope. Il est suivi pour une insuffisance rénale ter
 A] Bradycardie sinusale
 B] Bloc auriculoventriculaire Mobitz 1 (Wenkebach)
 C] Bloc auriculoventriculaire complet (III)
-D] Bloc auriculo-ventriculaire 1" degré (1)
+D] Bloc auriculo-ventriculaire 1er degré (I)
 E] ECG normal
 
 Correction officielle - Novembre 2024 Q24 - trouble de conduction et de rythme = C
@@ -2753,7 +2753,7 @@ Novembre 2024 Q32 - atherosclerose
 L'hypercholestérolémie familiale est retenue devant :
 
 A] un taux de LDL-cholestérol > 1,3 g/l et age jeune
-B] un taux de 1.DL-cholestérol > 1,5 g/l et genre féminin
+B] un taux de LDL-cholestérol > 1,5 g/l et genre féminin
 C] un taux de LDL-cholestérol> 1 g/l et coronaropathie
 D] un taux de LDL-cholestérol> 1,9 g/l et xanthomes tendineux
 
@@ -2763,8 +2763,8 @@ Novembre 2024 Q33 - hta
 
 On diagnostique une HVG à l'ECG chez un hypertendue devant :
 
-A] une onde R>S en VI
-B] une onde S profonde en VI et une onde R ample en V5 V6
+A] une onde R>S en V1
+B] une onde S profonde en V1 et une onde R ample en V5 V6
 C] une onde Q de nécrose
 D] une onde R ample en DI
 
@@ -3946,7 +3946,7 @@ L'HTA Grade 3 est définie par les chiffres tensionnels suivants :
 A] une pression systolique ≥ 140 mmHg
 B] une pression diastolique ≥ 90 mmHg
 C] une pression systolique 150 mmHg
-D] une pression diastolique≥ 110 mmHg
+D] une pression diastolique ≥ 110 mmHg
 
 Correction officielle - Mai 2023 Q33 - hta = D
 
@@ -4020,10 +4020,10 @@ Mai 2023 Q40 - htp
 
 On parle d'une hypertension artérielle pulmonaire si on a une dyspnée avec :
 
-A] une pression pulmonaire systolique > à 25 mmHg et une pression capillaire à 15 mmHG
-B] une pression pulmonaire moyenne 2 à 20 mmHg et une pression capillaire 2 à 15 mmHG
-C] une pression pulmonaire moyenne> à 20 mmHg et une pression capillaire normale
-D] une pression pulmonaire systolique à 20 mmHg et une pression capillaire normale
+A] une pression pulmonaire systolique ≥ à 25 mmHg et une pression capillaire ≥ à 15 mmHg
+B] une pression pulmonaire moyenne ≥ à 20 mmHg et une pression capillaire ≥ à 15 mmHg
+C] une pression pulmonaire moyenne ≥ à 20 mmHg et une pression capillaire normale
+D] une pression pulmonaire systolique ≥ à 20 mmHg et une pression capillaire normale
 
 Correction officielle - Mai 2023 Q40 - htp = C
 
@@ -4167,11 +4167,11 @@ Juin 2023 Q2 - RAA
 
 Ali âgé de 13 ans, ayant un antécédent de RAA. Son poids est de 47 Kg. Pour prévenir la récidive de cette maladie. Vous décidez de le mettre sous Extencilline à raison de :
 
-A] 1,2 M UI 21 jours par voie orale
-B] 0,6 M UI 15 jours par voie orale
-C] 1,2 MUI/21 jours en intramusculaire
+A] 1,2 M UI/21 jours par voie orale
+B] 0,6 M UI/15 jours par voie orale
+C] 1,2 M UI/21 jours en intramusculaire
 D] 0,6 M UI/21 jours par voie orale
-E] 0,6 M UI/ 15 jours par voie orale
+E] 0,6 M UI/15 jours par voie orale
 
 Correction officielle - Juin 2023 Q2 - RAA = C
 
@@ -4402,8 +4402,8 @@ Juin 2023 Q22 - sca st +
 
 Un infarctus myocardique latéral donne des signes directs dans les dérivations ECG:
 
-A] DI, VL. V5. V6
-B] D2, D3. VF
+A] DI, VL, V5, V6
+B] D2, D3, VF
 C] V2, V3, V4
 D] V7, V8, V9
 
@@ -4523,9 +4523,9 @@ Juin 2023 Q33 - hta
 
 L'HTA Grade 2 est définie par une pression diastolique:
 
-A] >140 mmHg
-B] > 100 mmHg
-C] > 110 mmHg
+A] ≥ 140 mmHg
+B] ≥ 100 mmHg
+C] ≥ 110 mmHg
 D] ≥ 120 mmHg
 
 Correction officielle - Juin 2023 Q33 - hta = B
@@ -5701,9 +5701,9 @@ Correction officielle - Mai 2021 Q34 - hta = A
 
 Mai 2021 Q35 - atherosclerose
 
-En traitant hypercholestérolémie chez un coronarien, on vise comme objectif LOL :
+En traitant hypercholestérolémie chez un coronarien, on vise comme objectif LDL :
 
-A] LOL < 1,30 g/l
+A] LDL < 1,30 g/l
 B] LDL < 2,3 g/l
 C] LDL < 1,6 g/l
 D] LDL < 0,7 g/l
@@ -5880,7 +5880,7 @@ l'homogreffe cardiaque :
 A] Est caractérisée par une durée de vie limitée
 B] Peut être prélevée à partir d'un cadavre
 C] Peut se calcifier
-D] Peut être d 'origine animale
+D] Peut être d'origine animale
 E] Est similaire à une valve mécanique
 
 Correction officielle - Mai 2021 Q50 - protheses valvulaires = A,B,C
@@ -5891,7 +5891,7 @@ Juin 2021 (Correction officielle) : https://www.e-qe.online/exam/88a7114d-9cfa-4
 
 Juin 2021 Q1 - pericardite
 
-Patiente âgée de 45 ans sans facteurs de risque admis pour des douleurs thoraciques positionnelles se majorant à l'inspiration profonde. L 'ETT est sans anomalie. Quel est le diagnostic le plus probable ?
+Patiente âgée de 45 ans sans facteurs de risque admis pour des douleurs thoraciques positionnelles se majorant à l'inspiration profonde. L'ETT est sans anomalie. Quel est le diagnostic le plus probable ?
 
 A] Une péricardite aiguë
 B] Embolie pulmonaire
@@ -5946,7 +5946,7 @@ Correction officielle - Juin 2021 Q5 - sca st + = C
 
 Juin 2021 Q6 - angor chronique stable
 
-Afin de dépister l 'athérosclérose chez un patient âgé de 60 ans diabétique obèse et hypertendu, on demande :
+Afin de dépister l'athérosclérose chez un patient âgé de 60 ans diabétique obèse et hypertendu, on demande :
 
 A] la fonction rénale
 B] la microalbuminurie de 24H
@@ -6144,10 +6144,10 @@ Juin 2021 Q23 - IM
 Hassan âgé de 79 ans admis pour insuffisance mitrale (IM) aiguë. Les étiologies de cette IM aiguë que vous allez chercher chez lui sont :
 
 A] le prolapsus et le lupus
-B] L' IDM et le prolapsus
+B] L'IDM et le prolapsus
 C] le rhumatisme articulaire aigu et le lupus
 D] l'IDM et l'IM dégénérative
-E] l' IDM et le rhumatisme articulaire aigu
+E] l'IDM et le rhumatisme articulaire aigu
 
 Correction officielle - Juin 2021 Q23 - IM = D
 
@@ -6268,7 +6268,7 @@ Correction officielle - Juin 2021 Q33 - atherosclerose = C
 
 Juin 2021 Q34 - hta
 
-L' HTA est un facteur de risque cardiovasculaire :
+L'HTA est un facteur de risque cardiovasculaire :
 
 A] non modifiable
 B] transitoire
@@ -6279,12 +6279,12 @@ Correction officielle - Juin 2021 Q34 - hta = D
 
 Juin 2021 Q35 - atherosclerose
 
-En traitant une hypercholestérolémie chez un coronarien, on cible com me objectif LDL :
+En traitant une hypercholestérolémie chez un coronarien, on cible comme objectif LDL :
 
 A] LDL < 1,30 g/l
 B] LDL < 1 g/l
 C] LDL < 0,7 g/l
-D] LOL < 1,6 g/l
+D] LDL < 1,6 g/l
 
 Correction officielle - Juin 2021 Q35 - atherosclerose = C
 
@@ -6350,7 +6350,7 @@ la valve cardiaque biologique :
 A] Est caractérisé par une durée de vie similaire à la valve mécanique
 B] Est indiquée chez le sujet âgé
 C] Ne dégénère jamais
-D] Peut être d 'origine humaine
+D] Peut être d'origine humaine
 E] A besoin d'un traitement anticoagulant à vie
 
 Correction officielle - Juin 2021 Q41 - protheses valvulaires = B,D
@@ -6459,7 +6459,7 @@ A] La rupture est fatale
 B] Le traitement chirurgical doit être programmé
 C] Le traitement antalgique et anti-hypertenseur sont les seules options thérapeutiques
 D] Le traitement endovasculaire est urgent
-E] Le pronostic est meilleur qu' une dissection de l'aorte descendante
+E] Le pronostic est meilleur qu'une dissection de l'aorte descendante
 
 Correction officielle - Juin 2021 Q50 - dissections de l'aorte = A,E
 
@@ -6582,7 +6582,7 @@ Mai 2020 Q11 - htp
 Une HTAP est définie comme une HTP précapillaire car :
 
 A] PAP ≥ 25 mmHg et PAPO ≥ 15 mmHg et résistances <3 Unités wood
-B] P AP ≥ 5 mmHg et PAPO <12 mmHg
+B] PAP ≥ 25 mmHg et PAPO <12 mmHg
 C] PAP ≥ 20 mmHg et PAPO <12 mmHg
 D] PAP ≥ 25 mmHg et PAPO ≤ 15 mmHg et résistances >3 Unités wood
 
@@ -6604,7 +6604,7 @@ Mai 2020 Q13 - insuffisance cardiaque + cardiomyopathie
 L'insuffisance cardiaque systolique est de mauvais pronostic en présence de :
 
 A] débit cardiaque plus de 2 l/min
-B] dyspnée d' effort stade II
+B] dyspnée d'effort stade II
 C] hyponatrémie marquée
 D] O2 max à 30 ml/Kg/min
 
@@ -6636,7 +6636,7 @@ Mai 2020 Q16 - sca st +
 
 le traitement en urgence de ce même patient doit faire appel à :
 
-A] L' angioplastie primaire
+A] L'angioplastie primaire
 B] La thrombolyse
 C] Drainage péricardique
 D] la mise en place d’une sonde de stimulation intra cavitaire
@@ -6735,7 +6735,7 @@ Mai 2020 Q25 - RAA
 
 Wiam, 15 ans admise pour arthrites fugaces et migratrices. L'examen CV est normal. La VS = 72. Les ASLO = 50. L'élément qui concorde pas avec le diagnostic du Rhumatisme articulaire aigu est :
 
-A] L' âge de la fille
+A] L'âge de la fille
 B] La valeur de la VS
 C] La valeur des ASLO
 D] Le sexe féminin
@@ -6749,7 +6749,7 @@ Othmane 12 ans ayant eu un RAA à l'âge de 10 ans. Pour éviter une nouvelle po
 
 A] L'Extencilline / 21 jours
 B] La corticothérapie/ 15 jours
-C] L' aspirine / 21 jours
+C] L'aspirine / 21 jours
 D] L'Extencilline/ 1 semaine
 E] La corticothérapie/ 1 semaine
 
@@ -6761,7 +6761,7 @@ Imrane 5 ans, suivi pour cardiopathie congénitale cyanogène. Son pédiatre lui
 
 A] Il a un risque de rhumatisme articulaire aigu
 B] Son âge le classe à haut risque d'endocardite infectieuse
-C] Sa cardiopathie est à haut risque d' endocardite infectieuse.
+C] Sa cardiopathie est à haut risque d'endocardite infectieuse.
 D] Son sexe masculin le classe à haut risque d'endocardite infectieuse
 E] Il fait partie du groupe B du risque d'endocardite infectieuse
 
@@ -6845,7 +6845,7 @@ Mme Aïcha, âgée de 48 ans, admise pour embolie pulmonaire à probabilité int
 
 A] Les D-dimères
 B] L'angioscanner
-C] L' écho-cœur
+C] L'écho-cœur
 D] Le dosage des troponines
 E] La scintigraphie
 
@@ -6883,7 +6883,7 @@ A] L'HAD et l'HVD
 B] L'HAG et le BBD
 C] L'HVD et l'HVG
 D] L'HVG et l'HAG
-E] L 'HVD et le BBD
+E] L'HVD et le BBD
 
 Correction officielle - Mai 2020 Q37 - cardiopathie congenitale = D
 
@@ -6942,7 +6942,7 @@ Dans la coarctation du nouveau né :
 A] L'aorte abdominale est souvent malade
 B] La circulation collatérale est assurée par les artères intercostales
 C] La dyspnée constitue le principal symptôme
-D] L' aortographie confirme le diagnostic
+D] L'aortographie confirme le diagnostic
 E] Le pouls fémoral est toujours aboli
 
 Correction officielle - Mai 2020 Q42 - coarctations de l'aorte = B,C
@@ -6965,7 +6965,7 @@ Dans la manifestation clinique des varices des membres inférieurs :
 
 A] La pigmentation de la peau est un signe tardif
 B] La rupture des varices est habituelle
-C] La station debout favorise l' apparition des symptômes
+C] La station debout favorise l'apparition des symptômes
 D] Les symptômes sont peu spécifiques
 E] La jambe pendante aggrave les signes
 
@@ -7236,7 +7236,7 @@ Correction officielle - Juin 2020 Q17 - pericardite = D
 
 Juin 2020 Q18 - trouble de conduction et de rythme
 
-Patient âgé de 70 ans admis pour syncope, l'ECG montre un allongement progressif de l'espace PR suivi d' une onde P bloquée. Quel est votre diagnostic ?
+Patient âgé de 70 ans admis pour syncope, l'ECG montre un allongement progressif de l'espace PR suivi d'une onde P bloquée. Quel est votre diagnostic ?
 
 A] BAV complet
 B] Brady arythmie
@@ -7247,7 +7247,7 @@ Correction officielle - Juin 2020 Q18 - trouble de conduction et de rythme = C
 
 Juin 2020 Q19 - trouble de conduction et de rythme
 
-parmi les manifestations cliniques du bloc auriculo ventriculaire la syncope d 'ADAMS Stokes qui est :
+parmi les manifestations cliniques du bloc auriculo ventriculaire la syncope d'ADAMS Stokes qui est :
 
 A] une perte de connaissance à l'emporte pièce
 B] une perte de connaissance précédée de prodromes
@@ -7531,7 +7531,7 @@ Juin 2020 Q43 - anevrysme de l'aorte abdominale
 
 L’anévrysme de l'aorte abdominale sous rénal :
 
-A] Est une dilatation de l' aorte abdominale avec perte de parallélisme de ses bords
+A] Est une dilatation de l'aorte abdominale avec perte de parallélisme de ses bords
 B] Peut être découvert lors d'un examen clinique
 C] Est le plus fréquent des anévrismes artériels
 D] La palpation abdominale lors de tout examen clinique permet son dépistage
@@ -7547,7 +7547,7 @@ A] L'ischémie du membre supérieur droit
 B] L'ischémie médullaire
 C] La récidive de la coarctation
 D] Le chylothorax
-E] L' infection pulmonaire
+E] L'infection pulmonaire
 
 Correction officielle - Juin 2020 Q44 - coarctations de l'aorte = B,C,D,E
 
@@ -7616,10 +7616,10 @@ Juin 2020 Q50 - dissections de l'aorte
 Dans la dissection aiguë de l'aorte ascendante :
 
 A] La douleur thoracique n'est pas constante
-B] La porte d'entrée est souvent située dans l' aorte thoracique descendante
+B] La porte d'entrée est souvent située dans l'aorte thoracique descendante
 C] La mortalité spontanée est très élevée
-D] L' extension peut se faire vers les artères carotides
-E] L' épanchement péricardique n'aggrave pas le pronostic
+D] L'extension peut se faire vers les artères carotides
+E] L'épanchement péricardique n'aggrave pas le pronostic
 
 Correction officielle - Juin 2020 Q50 - dissections de l'aorte = C,D
 
@@ -7667,7 +7667,7 @@ L'athérosclérose (un seul choix) :
 A] est une pathologie veineuse
 B] est rare
 C] entraîne des complications cérébrovasculaires
-D] diminue avec l 'âge
+D] diminue avec l'âge
 
 Correction officielle - Mai 19 Q4 - angor chronique stable = C
 
@@ -7676,8 +7676,8 @@ Mai 19 Q5 - trouble de conduction et de rythme
 L’ECG du bloc auriculo ventriculaire de 3e degré se caractérise par (un seul choix) :
 
 A] une dissociation auriculo ventriculaire
-B] L 'absence d onde P
-C] des espaces PR constants et un blocage inopiné de l' onde p
+B] L'absence d onde P
+C] des espaces PR constants et un blocage inopiné de l'onde p
 D] Un allongement progressif de l’espace PR suivi d’une onde p bloquée
 
 Correction officielle - Mai 19 Q5 - trouble de conduction et de rythme = A
@@ -7709,7 +7709,7 @@ Mai 19 Q8 - trouble de conduction et de rythme
 En vue d'une stratégie de restauration du rythme sinusal chez un patient en fibrillation atrial sur un cœur sain on a recours à (un seul choix) :
 
 A] Inhibiteur de l'enzyme de conversion
-B] l 'amlodipine
+B] l'amlodipine
 C] la flécaïne
 D] La corticothérapie
 
@@ -7840,7 +7840,7 @@ Mai 19 Q20 - risques cardiovasculaire
 
 Le sevrage tabagique permet :
 
-A] une disparition du sur-risque d 'AVC en 3 ans
+A] une disparition du sur-risque d'AVC en 3 ans
 B] une disparition du sur-risque d'AVC en 1 an
 C] une disparition du sur-risque d'IDM en 3 ans
 D] une disparition du sur-risque de récidive d'IDM chez le coronarien
@@ -7852,7 +7852,7 @@ Mai 19 Q21 - risques cardiovasculaire
 la toxicité artérielle du Tabac passe par :
 
 A] une augmentation du taux de LDL
-B] une augmentation de l 'oxydation des LOL
+B] une augmentation de l'oxydation des LDL
 C] une diminution du fibrinogène
 D] une augmentation du thromboxane A2 libéré par les plaquettes
 
@@ -7915,7 +7915,7 @@ Correction officielle - Mai 19 Q26 - hta = A,C
 
 Mai 19 Q27 - risques cardiovasculaire
 
-un patient de 65 ans, qui a une maladie rénale chronique stade 3, tabagique, hypertendue grade 1 (PA à 150 / 90 mmHg). avec HVG à l 'ECG, a un risque cardiovasculaire globale :
+un patient de 65 ans, qui a une maladie rénale chronique stade 3, tabagique, hypertendue grade 1 (PA à 150/90 mmHg), avec HVG à l'ECG, a un risque cardiovasculaire globale :
 
 A] faible vu le grade de l'HTA
 B] modéré
@@ -7942,7 +7942,7 @@ Abdoullah, âgé de 13 ans, admis pour des arthrites fugaces et migratrices int�
 
 A] Un critère majeur
 B] Un critère mineur
-C] Une preuve d 'une infection post-streptococcique
+C] Une preuve d'une infection post-streptococcique
 D] 2 critères majeurs
 E] 2 critères mineurs
 
@@ -7991,7 +7991,7 @@ Abdelhak, âgé de 27 ans, suivi pour insuffisance mitrale sévère. Parmi les c
 A] La dilatation du ventricule gauche
 B] Le bas débit cardiaque
 C] L'état de choc cardiogénique
-D] L' insuffisance cardiaque droite
+D] L'insuffisance cardiaque droite
 E] La thrombose veineuse profonde
 
 Correction officielle - Mai 19 Q33 - IM = D
@@ -8046,7 +8046,7 @@ Correction officielle - Mai 19 Q37 - cardiopathie congenitale = A
 
 Mai 19 Q38 - cardiopathie congenitale
 
-Un nourrisson de 6 mots qui présente une communication inter-ventriculaire large. Cette cardiopathie peut être responsable de : ( une seule réponse juste )
+Un nourrisson de 6 mois qui présente une communication inter-ventriculaire large. Cette cardiopathie peut être responsable de : ( une seule réponse juste )
 
 A] d'insuffisance cardiaque droite uniquement .
 B] d'insuffisance cardiaque droite et d'hypertension pulmonaire uniquement
@@ -8076,7 +8076,7 @@ A] Démarrer le sintrom seul et faire un INR dans 48 h
 B] Démarrer le sintrom + HBPM et faire un INR dans 48 h
 C] Démarrer l’HBPM pendant 28 h puis relai par le sintrom en fonction de l'INR
 D] Démarrer le sintrom en injectable puis relai par voie orale en fonction de l'INR
-E] Démarrer le sintrom pendant 48 h puis relai pas l'HBPM selon l 'INR
+E] Démarrer le sintrom pendant 48 h puis relai pas l'HBPM selon l'INR
 
 Correction officielle - Mai 19 Q40 - mvte = B
 
@@ -8288,7 +8288,7 @@ Dans le stade A de l'insuffisance cardiaque, on retrouve (un seul choix) :
 A] l'insuffisance cardiaque au stade II de la dyspnée
 B] les décompensations d'insuffisance cardiaque à FE préservée
 C] les décompensations d'insuffisance cardiaque à FE altérée
-D] les facteurs prédisposant à l ' insuffisance cardiaque
+D] les facteurs prédisposant à l'insuffisance cardiaque
 
 Correction officielle - Juin 19 Q8 - insuffisance cardiaque + cardiomyopathie = B
 
@@ -8360,10 +8360,10 @@ Correction officielle - Juin 19 Q14 - hta = D
 
 Juin 19 Q15 - pericardite
 
-Patient âgé de 30 ans sans facteurs de risque admis pour des douleurs thoraciques positionnelles se majorant à l'inspiration profonde. L 'ETT a montré un épanchement liquidien de 20 mm ; il s'agit (un seul choix) :
+Patient âgé de 30 ans sans facteurs de risque admis pour des douleurs thoraciques positionnelles se majorant à l'inspiration profonde. L'ETT a montré un épanchement liquidien de 20 mm ; il s'agit (un seul choix) :
 
 A] Embolie pulmonaire
-B] Une dissection de l 'aorte
+B] Une dissection de l'aorte
 C] Un infarctus du myocarde
 D] Une péricardite aiguë
 
@@ -8521,7 +8521,7 @@ A] L'ECG
 B] L'écho-cœur
 C] L'écho-coeur et les hémocultures
 D] L'écho-cœur et les radiographies des articulations concernées
-E] L'ECG et l 'écho-cœur
+E] L'ECG et l'écho-cœur
 
 Correction officielle - Juin 19 Q29 - RAA = E
 
@@ -8569,7 +8569,7 @@ A] L'infarctus du myocarde
 B] L'embolie pulmonaire
 C] L'hypertension pulmonaire
 D] La thrombose veineuse profonde
-E] La dissection de l 'aorte
+E] La dissection de l'aorte
 
 Correction officielle - Juin 19 Q33 - IM = C
 
@@ -8605,7 +8605,7 @@ A] Une cure totale d'emblée et en urgence.
 B] Un Rashkind en urgence
 C] Un cerclage de l'artère pulmonaire.
 D] Une cure totale à l'âge de 6 mois
-E] Un Rashkind à l' âge de 6 mois
+E] Un Rashkind à l'âge de 6 mois
 
 Correction officielle - Juin 19 Q36 - cardiopathie congenitale = B
 
@@ -8623,7 +8623,7 @@ Correction officielle - Juin 19 Q37 - cardiopathie congenitale = E
 
 Juin 19 Q38 - mvte
 
-Mme Aïcha, âgée de 28 ans, admise pour embolie pulmonaire à probabilité élevée. L'examen ne montre pas de signe de choc ou d 'hypotension. L'examen à demander chez la patiente en premier est : (Une seule réponse juste)
+Mme Aïcha, âgée de 28 ans, admise pour embolie pulmonaire à probabilité élevée. L'examen ne montre pas de signe de choc ou d'hypotension. L'examen à demander chez la patiente en premier est : (Une seule réponse juste)
 
 A] D-dimère
 B] L'angioscanner
@@ -8717,7 +8717,7 @@ Juin 19 Q46 - coarctations de l'aorte
 Les complications du traitement chirurgical de la coarctation de l'aorte sont :
 
 A] L'ischémie du membre supérieur
-B] L' ischémie médullaire
+B] L'ischémie médullaire
 C] L'hémorragie
 D] Le chylothorax
 

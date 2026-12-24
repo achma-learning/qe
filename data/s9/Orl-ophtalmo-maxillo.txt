@@ -1841,7 +1841,7 @@ Correction officielle - Rattrapage 2025 Q50 = B,C,D
 1. Les signes cliniques suivants sont en faveur d'une otospongiose
 
 A] Un tympan mat a l'otoscopie .
-B] La présence de bulles d' air dernière la membrane tympanique .
+B] La présence de bulles d'air dernière la membrane tympanique .
 C] Une manoeuvre de valsalva positif
 D] Un tympanogramme ample
 E] Une surdité de transmission à l'audiométrie tonale liminaire
@@ -1864,7 +1864,7 @@ Correction officielle - Janvier 2024 Q2 = D
 
 3. Le signes cliniques suivants sont en faveur d'une otite séro-muqueuse:
 
-A] Des bulles d' air derrière une membrane tympanique intacte
+A] Des bulles d'air derrière une membrane tympanique intacte
 B] Une fièvre
 C] Une perforation tympanique marginale
 D] Une tympanosclérose
@@ -1876,10 +1876,10 @@ Correction officielle - Janvier 2024 Q3 = A
 
 4. Les signes cliniques suivants sont en faveur d'une otite moyenne chronique cholestéatomateuse :
 
-A] Des épisodes d' otorrhée fétide et tenace
+A] Des épisodes d'otorrhée fétide et tenace
 B] Une perforation tympanique non marginale
 C] La présence de débris épidermiques à travers la perforation tympanique
-D] La présence d 'une tympanosclérose .
+D] La présence d'une tympanosclérose .
 E] La présence de bulles d'air derrière la membrane tympanique
 
 Correction officielle - Janvier 2024 Q4 = A,C
@@ -1898,13 +1898,13 @@ Correction officielle - Janvier 2024 Q5 = A,B,C
 
 # Janvier 2024 Q6 - Paralysie des nerfs
 
-6. Les signes suivants sont en faveur d' une paralysie faciale périphérique secondaire à un neurinome de l’acoustique
+6. Les signes suivants sont en faveur d'une paralysie faciale périphérique secondaire à un neurinome de l’acoustique
 
 A] L'association a une surdité de perception
-B] L' installation progressive
-C] L' association a un vertige
+B] L'installation progressive
+C] L'association a un vertige
 D] La présence de lésion vésiculeuse de la zone de ramsay hunt.
-E] L' association a une otorrhée fétide
+E] L'association a une otorrhée fétide
 
 Correction officielle - Janvier 2024 Q6 = A,B,C
 
@@ -6130,7 +6130,7 @@ Correction officielle - Janvier 2021 Q5 = A,B,C
 
 A] L'étude des réflexes stapédiens
 B] Le test de schirmer
-C] L' électrogustométrie
+C] L'électrogustométrie
 D] L'électromyographie faciale
 E] L'électroneurographie faciale
 
@@ -6306,7 +6306,7 @@ Correction officielle - Janvier 2021 Q20 = A
 
 # Janvier 2021 Q21 - Traumatisme de la face
 
-21. Quels sont les signes cliniques qu 'on peut rencontrer dans la fracture du plancher de l'orbite
+21. Quels sont les signes cliniques qu'on peut rencontrer dans la fracture du plancher de l'orbite
 
 A] hypoesthésie frontale(V1)
 B] recul du maxillaire
@@ -6404,7 +6404,7 @@ Correction officielle - Janvier 2021 Q28 = A,B,C,E
 
 29. Parmi les étiologies de la Constriction permanente des mâchoires :
 
-A] L' Ankylose Temporo-mandibulaire.
+A] L'Ankylose Temporo-mandibulaire.
 B] La maladie de Langenbeck.
 C] Le tétanos.
 D] La sclérose des partie molles post-radique .
@@ -8872,7 +8872,7 @@ A] est une urgence
 B] peut se compliquer d'une cécité
 C] se manifeste par une baisse aiguë non douloureuse de la vue
 D] son traitement est d'abord médical
-E] le traitement de l'œil Adelphe n 'est pat nécessaire
+E] le traitement de l'œil Adelphe n'est pat nécessaire
 
 Correction probable - Qe ophthalmologie regrouper 1 Q33 = A,B,D
 

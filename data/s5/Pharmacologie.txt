@@ -3531,7 +3531,7 @@ Correction probable - 2024 Exceptionnel Q50 = A,C,D,E
 
 A] Est une phase qui suit la phase de développement d'un médicament
 B] Cherche une nouvelle molécule qui après étude sera un médicament
-C] Fait partie de la phase VI des essais cliniques
+C] Fait partie de la phase IV des essais cliniques
 D] Se passe dans les laboratoires de recherche
 E] Étudie l'effet cancérigène du médicament
 
@@ -6994,7 +6994,7 @@ Correction officielle - 2020 N Q37 = A,D
 38. L'acide acétylsalicylique à dose antiagrégante est indiqué dans :
 
 A] La prévention primaire chez le diabétique
-B] L' infarctus de myocarde
+B] L'infarctus de myocarde
 C] La fibrillation auriculaire
 D] La thrombose veineuse
 E] L'angioplastie coronaire
@@ -7008,7 +7008,7 @@ Correction officielle - 2020 N Q38 = B,E
 A] Agissent par le biais de l'antithrombine III
 B] Nécessitent une surveillance biologique
 C] Sont indiqués dans la fibrillation atriale valvulaire
-D] Sont contre indiqués dans l' insuffisance rénale sévère
+D] Sont contre indiqués dans l'insuffisance rénale sévère
 E] Ont un taux moindre d'hémorragie par rapport aux antivitamines K
 
 Correction officielle - 2020 N Q39 = E
@@ -7104,7 +7104,7 @@ Correction officielle - 2020 N Q46 = A,B,C,E
 A] La sélectivité de l’inhibition de la cyclo-oxygénase
 B] La durée de vie du médicament
 C] L’activité freinatrice de l’axe hypothalamo hypophysaire
-D] L' activité anti-inflammatoire du médicament
+D] L'activité anti-inflammatoire du médicament
 E] L'effet génomique dose-dépendant
 
 Correction officielle - 2020 N Q47 = A,B
@@ -7625,7 +7625,7 @@ A] trinitrine
 B] antivitamine K
 C] diltiazem
 D] trimétazidine
-E] ẞ bloquant
+E] β bloquant
 
 Correction officielle - 2019 N Q40 = E
 

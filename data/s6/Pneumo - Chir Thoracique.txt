@@ -992,7 +992,7 @@ L'anomalie fonctionnelle qui est altérée précocement lors des PID est:
 A] La CV
 B] Le volume résiduel
 C] La DLCO
-D] La Pa 02
+D] La PaO2
 E] La Pa CO2
 
 Correction officielle - MAI 2024 Q31 - pneumopathies interstitielles diffuses = C
@@ -1294,7 +1294,7 @@ JUILLET 2024 Q6 - Abcès pulmonaires
 L'abcès du poumon d'origine amibienne :
 
 A] Est souvent de localisation basale gauche.
-B] Est un abcès d' origine bactérienne
+B] Est un abcès d'origine bactérienne
 C] La coloration de la vomique est brun chocolat
 D] On recherche dans les antécédents la notion d'amibiase intestinale
 E] Il répond bien aux imidazolés
@@ -3408,7 +3408,7 @@ L'anomalie fonctionnelle qui est altérée précocement lors des PID est:
 A] La CV
 B] Le volume résiduel
 C] La DLCO
-D] La Pa 02
+D] La PaO2
 E] La Pa CO2
 
 Correction officielle - JUIN 2023 Q31 - pneumopathies interstitielles diffuses = C
@@ -3676,7 +3676,7 @@ L'anomalie fonctionnelle qui est altérée précocement lors des PID est :
 A] La CV
 B] Le volume résiduel
 C] La DLCO
-D] La Pa 02
+D] La PaO2
 E] La Pa CO2
 
 Correction officielle - MAI 2022 Q4 - pneumopathies interstitielles diffuses = C

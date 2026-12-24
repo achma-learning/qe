@@ -716,7 +716,7 @@ Correction officielle - Février 2025 Q8 = A,D
 
 # Février 2025 Q9 - Rea Cardio-Respiratoire
 
-9. Dans l' évaluation de la gravité des pneumopathie communautaires, un seul de ses critères ne fait pas partie des critères du score de CURB 65 :
+9. Dans l'évaluation de la gravité des pneumopathie communautaires, un seul de ses critères ne fait pas partie des critères du score de CURB 65 :
 
 A] Confusion
 B] rée > 7 mmol/l
@@ -1295,7 +1295,7 @@ Correction officielle - Janvier 2024 Q6 = E
 
 # Janvier 2024 Q7 - Infection associé aux soins
 
-7. Cas 3:Un patient de 60 ans, sous chimiothérapie pour une hémopathie,a un cathéter veineux central (CVC) en place depuis 6 jours pour l'administration de médicaments. Il développe une fièvre de 38.7°C, des frissons ct une rougeur autour du site d'insertion du cathéter. Par ailleurs, le patient est stable sur le plan hémodynamique. Quel est le test diagnostic initial le plus approprié ?
+7. Cas 3:Un patient de 60 ans, sous chimiothérapie pour une hémopathie,a un cathéter veineux central (CVC) en place depuis 6 jours pour l'administration de médicaments. Il développe une fièvre de 38.7°C, des frissons et une rougeur autour du site d'insertion du cathéter. Par ailleurs, le patient est stable sur le plan hémodynamique. Quel est le test diagnostic initial le plus approprié ?
 
 A] Échographie du site d'insertion
 B] Culture de l’écouvillonnage de la peau autour du cathéter
@@ -3907,7 +3907,7 @@ Correction officielle - Janvier 2023 Q22 = B,D,E
 
 A] Joue un rôle majeur dans l’excitabilité musculaire
 B] Sa régulation rénale fait appel à l’aldostérone
-C] Sa régulation rénale fait appel à l’ ADH
+C] Sa régulation rénale fait appel à l’ADH
 D] L’hyperkaliémie met en jeu le pronostic vital par les troubles de rythme cardiaque
 E] L’hypokaliémie met en jeu le pronostic vital par les troubles de rythme cardiaque
 
@@ -4849,7 +4849,7 @@ Correction officielle - Rattrapage 2023 Q50 = D
 
 1. Pour poser le diagnostic du SDRA selon la définition de Berlin, Il faut faire:
 
-A] Épreuve d' effort
+A] Épreuve d'effort
 B] ECG
 C] Gazométrie artérielle
 D] NFS
@@ -4864,7 +4864,7 @@ Correction officielle - Janvier 2022 Q1 = C
 A] Élévation du débit cardiaque
 B] Hypervolémie
 C] Élévation des résistances systémiques
-D] Diminution de l' index cardiaque
+D] Diminution de l'index cardiaque
 E] Baisse des résistances systémiques
 
 Correction officielle - Janvier 2022 Q2 = A,E
@@ -5269,7 +5269,7 @@ Correction officielle - Janvier 2022 Q35 = A
 
 36. Parmi les facteurs extrinsèques de la survenue d'une escarre on note:
 
-A] L' âge avancé
+A] L'âge avancé
 B] Les anomalies constitutionnelles du tissu conjonctif
 C] La macération
 D] Les immunosuppresseurs
@@ -5414,7 +5414,7 @@ Correction officielle - Janvier 2022 Q47 = A,D,E
 48. Les soins palliatifs :
 
 A] Sont obligatoires chez tous les patients quel que soit leur avis
-B] Doivent s'inscrire dans le cadre d' une démarche globale
+B] Doivent s'inscrire dans le cadre d'une démarche globale
 C] Comprennent une évaluation nutritionnelle et hydrique
 D] Intéressent uniquement les patients cancéreux
 E] L'alimentation parentérale doit être démarrée d'emblée
@@ -6019,7 +6019,7 @@ Correction officielle - Janvier 2021 Q47 = A,B,E
 
 A] Une évaluation de l'état nutritionnel est primordiale
 B] la démarche nutritionnelle commence par la recherche des symptômes gênants
-C] l' Avis de l'entourage du patient n'est pas important
+C] l'Avis de l'entourage du patient n'est pas important
 D] est toujours indiquée quel que soit le contexte et l'avis du patient
 E] l'hydratation doit être raisonnable mais non délétère
 
@@ -6325,7 +6325,7 @@ A] Le phénomène « d'accélération-décélération» peut être responsable d
 B] Les lésions secondaires sont inévitables et se développent après une semaine
 C] les agressions cérébrales secondaires d'origine systémique sont dominées par l'hypotension artérielle et l'hypoxémie
 D] Les agressions cérébrales secondaires sont sources d'oedème et d'ischémie
-E] L 'hématome extra dural simule un processus expansif intra-crânien
+E] L'hématome extra dural simule un processus expansif intra-crânien
 
 Correction officielle - Juin 2021 Q23 = A,C,D,E
 
@@ -6369,11 +6369,11 @@ Correction officielle - Juin 2021 Q26 = C,D,E
 
 27. Le diagnostic clinique de l'état de mort encéphalique repose sur:
 
-A] L 'absence totale de l 'activité motrice spontanée
+A] L'absence totale de l'activité motrice spontanée
 B] La préservation du réflexe de toux
 C] L'abolition des réflexes du tronc cérébral
 D] La reprise d'une ventilation déclenchée par un stimulus hypercapnique
-E] L' élimination des situations confondantes
+E] L'élimination des situations confondantes
 
 Correction officielle - Juin 2021 Q27 = A,C,E
 
@@ -6540,7 +6540,7 @@ Correction officielle - Juin 2021 Q40 = D
 A] Le soulagement de la douleur et des autres symptômes
 B] L'approche monodisciplinaire
 C] La préservation de la dignité et du confort du malade
-D] L' intégration des dimensions psychologiques et spirituelles
+D] L'intégration des dimensions psychologiques et spirituelles
 E] La prise en charge de la famille et des soignants
 
 Correction officielle - Juin 2021 Q41 = A,C,D,E
@@ -6564,7 +6564,7 @@ Correction officielle - Juin 2021 Q42 = A,B,C,D
 A] Conseiller et soutenir les patients et leurs proches
 B] Identifier les besoins des patients et des proches et les accompagner
 C] Le suivi des patients est assuré uniquement par d'autres organismes
-D] Coordonner l' activité des différentes entités
+D] Coordonner l'activité des différentes entités
 E] Participer à la formation et à la recherche en soins palliatifs
 
 Correction officielle - Juin 2021 Q43 = A,B,D,E
@@ -6586,7 +6586,7 @@ Correction officielle - Juin 2021 Q44 = A,B,C,E
 45. La prise en charge du deuil avant le décès consiste à :
 
 A] Garantir une PEC globale du patient et sa famille
-B] Maintenir un niveau d 'information honnête
+B] Maintenir un niveau d'information honnête
 C] Évaluer et prendre en charge les besoins de la famille
 D] Ne pas intervenir dans la réconciliation entre les membres de la famille
 E] Encourager les endeuillés à ne pas exprimer leur deuil
@@ -6634,7 +6634,7 @@ Correction officielle - Juin 2021 Q48 = A,D,E
 49. la prise en charge des patients en soins palliatifs :
 
 A] Commence obligatoirement par une évaluation de l'état nutritionnel
-B] L'avis du patient et de son entourage n' est pas essentiel
+B] L'avis du patient et de son entourage n'est pas essentiel
 C] L'interrogatoire et l'examen physique sont primordiaux
 D] L'hydratation doit être prudente et non délétère
 E] La recherche des symptômes gênants doit se faire avant toute thérapeutique
@@ -6648,7 +6648,7 @@ Correction officielle - Juin 2021 Q49 = A,C,D,E
 A] Un interrogatoire minutieux
 B] Les mesures anthropométriques
 C] Le dosage des-marqueurs tumoraux
-D] Le dosage de l' albumine uniquement
+D] Le dosage de l'albumine uniquement
 E] Le dosage de la préalbumine et de l'albumine essentiellement
 
 Correction officielle - Juin 2021 Q50 = A,B,E
@@ -8185,7 +8185,7 @@ A] Sont dues à un gaz inodore, incolore, et insipide ce qui permet de s'apercev
 B] Ne surviennent qu'au cours des incendies
 C] Ne sont jamais mortelles
 D] L'oxygénothérapie n'est pas indiquée en cas de récupération neurologique complète après une perte de connaissance initiale
-E] Le CO se fixe sur l'hémoglobine avec une affinité plus importante que celle de l'02
+E] Le CO se fixe sur l'hémoglobine avec une affinité plus importante que celle de l'O2
 
 Correction officielle - Mai 2018 Q27 = E
 
