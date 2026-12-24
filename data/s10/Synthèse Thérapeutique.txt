@@ -2063,7 +2063,7 @@ C] Contre indiqué en cas de pathologie cardiovasculaire
 D] Traitement bien toléré
 E] Administration par voie orale
 
-Correction officielle - Mai 2024 Q19 = A,B,C,D,E
+Correction officielle - Mai 2024 Q19 = A,B,C,D,E (Annulée)
 
 # Mai 2024 Q20 - Vaccination
 
@@ -2147,7 +2147,7 @@ C] La moxifloxacine
 D] Le Cotrimoxazole
 E] Le cefuroxim Axêtil
 
-Correction officielle - Mai 2024 Q26 = A,B,E
+Correction officielle - Mai 2024 Q26 = A,B,E (Annulée)
 
 # Mai 2024 Q27 - OMA
 
@@ -2303,7 +2303,7 @@ C] Une atteinte douloureuse
 D] Des CPK augmentées
 E] Un tracé myogène sans activité
 
-Correction officielle - Mai 2024 Q39 = B,C,E
+Correction officielle - Mai 2024 Q39 = B,C,E (Annulée)
 
 # Mai 2024 Q40 - IRABC
 
@@ -4527,7 +4527,7 @@ C] Bronchodilatateurs
 D] Corticoïdes systémiques
 E] Mucomodulateurs
 
-Correction officielle - Mai 2023 Q23 = D
+Correction officielle - Mai 2023 Q23 = C
 
 # Mai 2023 Q24 - IRABC
 
@@ -5939,7 +5939,7 @@ C] Nécessite la prescription de médicaments d'épargne cortisonique
 D] Se manifeste par des signes d'insuffisance surrénalienne
 E] Doit faire évoquer une infection sous jacente
 
-Correction officielle - Mai 2022 Q40 = B,C
+Correction officielle - Mai 2022 Q40 = B,C (Annulée)
 
 # Mai 2022 Q41 - Diabète
 

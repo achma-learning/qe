@@ -53,7 +53,7 @@ window.QE_POLY = {
     "original": {
      "file": "docs/examens-s9/S9_Examens_Sante-Mentale.pdf",
      "pages": 224,
-     "mo": 29.8
+     "mo": 29.9
     }
    },
    "sessions": 28,
@@ -90,7 +90,7 @@ window.QE_POLY = {
     "texte": {
      "file": "docs/examens-s10/S10_Examens_Medecine-Legale-Travail-Ethique_Texte.pdf",
      "pages": 176,
-     "mo": 23.9
+     "mo": 24.0
     },
     "original": {
      "file": "docs/examens-s10/S10_Examens_Medecine-Legale-Travail-Ethique.pdf",
@@ -130,7 +130,7 @@ window.QE_POLY = {
     "texte": {
      "file": "docs/examens-s10/S10_Examens_Sante-Publique_Texte.pdf",
      "pages": 139,
-     "mo": 14.7
+     "mo": 14.8
     },
     "original": {
      "file": "docs/examens-s10/S10_Examens_Sante-Publique.pdf",

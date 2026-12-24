@@ -2463,7 +2463,7 @@ C] Les soins d'urgence de proximité
 D] Le ramassage des blessés de la commune
 E] Les consultations du post-partum
 
-Correction officielle - Mai 2023 Q11 = A,E
+Correction officielle - Mai 2023 Q11 = A,E (Annulée)
 
 # Mai 2023 Q12 - Sécurité de soins
 
@@ -2659,7 +2659,7 @@ Correction officielle - Mai 2023 Q27 = C
 A] Promotionnelle
 B] Préventive
 
-Correction officielle - Mai 2023 Q28 = [pending]
+Correction officielle - Mai 2023 Q28 = Annulée
 
 # Mai 2023 Q29 - Déterminant de santé publique
 
@@ -2846,7 +2846,7 @@ C] Étiologique
 D] Prospective
 E] Rétrospective
 
-Correction officielle - Mai 2023 Q44 = A,C,E
+Correction officielle - Mai 2023 Q44 = C,E (Rectifiée — grille : A,C,E)
 
 # Mai 2023 Q45 - Études cas témoins
 
@@ -2903,7 +2903,7 @@ C] Elle permet de construire des groupes comparables lors d'un essai clinique
 D] Elle permet de contrôler les facteurs de confusion inconnus
 E] Aucune réponse n'est juste
 
-Correction officielle - Mai 2023 Q49 = C,D
+Correction officielle - Mai 2023 Q49 = B,C,D (Rectifiée — grille : C,D)
 
 # Mai 2023 Q50 - Essai clinique randomisée
 

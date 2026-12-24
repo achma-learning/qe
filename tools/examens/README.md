@@ -14,7 +14,9 @@ Propre à un semestre : `s9/`, `s10/` avec `sessions.py`, `entetes.py` et `data/
   ni recadrage, ni déplacement. `FORT` (dans `sessions.py`) : pages très grises ou piquées, nettoyage renforcé.
 - `build.py` — sommaire cliquable d'une page, sujets et grilles recomposés à la mise en page de la faculté, signets,
   boutons Sommaire / Sujet / Corrigé, calque OCR invisible.
-- `verifie.py` — contrôle des PDF produits : liens, folios, toutes les questions, chaque proposition et chaque mot
+- `NOTES` (dans `sessions.py`, facultatif) : précision « Note QE » imprimée sous une fiche officielle vide ou contradictoire.
+- `verifie.py` — contrôle des PDF produits : un objet lien par page (un lien partagé entre pages ne marche que sur la
+  première dans beaucoup de lecteurs), clic sur chaque bouton avec PDFium, liens, folios, toutes les questions, chaque proposition et chaque mot
   d'énoncé de la banque présents sur la page, grilles = banque.
 - `index.py` — écrit `data/_poly.js`, la liste lue par `poly.html`. À relancer après chaque construction.
 - `s9/data/*.txt` — trois sujets ORL retranscrits car leur scan est noir ou taché (juin 2019, 2e session 2019, juillet 2018).
@@ -27,7 +29,7 @@ Deux éditions : `*.pdf` (scans d'origine) et `*_Texte.pdf` (`--texte`, sujets c
 70 sessions sur 102 en S9, 56 sur 95 en S10, le reste en scan ou retranscrit). Même sommaire, mêmes corrigés.
 Prévue : `*_Par-cours.pdf`, texte seul, questions groupées par leçon.
 
-    python3 build.py <s9|s10> <travail> [modules] [--texte]   # Python 3 + pymupdf, pillow, numpy, scipy ; Node + Playwright
+    python3 build.py <s9|s10> <travail> [modules] [--texte]   # Python 3 + pymupdf, pypdfium2, pillow, numpy, scipy ; Node + Playwright
     python3 verifie.py <s9|s10> <travail>
     python3 index.py
 
