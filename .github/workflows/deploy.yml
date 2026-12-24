@@ -22,6 +22,7 @@ on:
       - 'tools/**'
       - 'index.html'
       - 'curriculum.html'
+      - 'poly.html'
   workflow_dispatch:
 
 permissions:
@@ -91,10 +92,12 @@ jobs:
         if: github.event_name != 'pull_request'
         run: |
           mkdir -p _site
-          cp index.html report.html high-yield.html condensed.html curriculum.html playlist-fmpm.html data.html planner.html validation.html manifest.webmanifest sw.js icon.svg .nojekyll _site/
+          cp index.html report.html high-yield.html condensed.html curriculum.html playlist-fmpm.html data.html planner.html validation.html poly.html manifest.webmanifest sw.js icon.svg .nojekyll _site/
           cp -r assets data modules qe-analysis _site/
-          # Only the validation PDFs from docs/ (the rest is repo documentation).
-          mkdir -p _site/docs && cp -r docs/validation _site/docs/
+          # From docs/: the validation PDFs and the exam compilations of poly.html (the rest is
+          # repo documentation). GitHub Pages limits a site to 1 GB: S9 + S10 take about 400 MB.
+          mkdir -p _site/docs && cp -r docs/validation docs/examens-* _site/docs/
+          du -sh _site
 
       - name: Configure Pages
         if: github.event_name != 'pull_request'

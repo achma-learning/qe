@@ -1113,6 +1113,7 @@
       { key: 'curriculum', href: navBase + 'curriculum.html',    label: 'Curriculum', title: 'Programme officiel FMPM (S1–S10) par semestre' },
       { key: 'playlist',   href: navBase + 'playlist-fmpm.html', label: 'Playlist',   title: 'Playlist FMPM — Cours par semestre YouTube & Teams' },
       { key: 'data',       href: navBase + 'data.html',          label: 'Data',       title: 'Liens utiles — archives, drives et linktrees' },
+      { key: 'poly',       href: navBase + 'poly.html',          label: 'Poly d\'exam', title: 'Examens et corrigés à imprimer, par semestre : version texte et version originale' },
       { key: 'validation', href: navBase + 'validation.html',    label: 'Validation', title: 'Règles de validation FMPM, seuils par module et documents officiels' },
     ].filter(n => n.key !== opts.active)
      .map(n => `<a class="topbar-link" href="${n.href}" title="${escapeHtml(n.title)}">${n.label}</a>`).join('');
@@ -1822,6 +1823,7 @@
     items.push({ icon: '🧠', title: 'AI report — fix my mistakes', sub: 'build a prompt from your wrong answers', run: go(onViewer ? '../report.html' : 'report.html') });
     items.push({ icon: '📈', title: 'High-yield analysis', sub: 'ranked high-yield docs per module', run: go(onViewer ? '../high-yield.html' : 'high-yield.html') });
     items.push({ icon: '🗂️', title: 'Data — liens utiles', sub: 'archives, drives, linktrees', run: go(onViewer ? '../data.html' : 'data.html') });
+    items.push({ icon: '🖨️', title: 'Poly d\'exam', sub: 'examens et corrigés à imprimer, version texte ou originale', run: go(onViewer ? '../poly.html' : 'poly.html') });
     items.push({ icon: '⚖️', title: 'Validation des modules', sub: 'règles FMPM, seuils par module, barème, documents à partager', run: go(onViewer ? '../validation.html' : 'validation.html') });
     items.push({ icon: '⚙️', title: 'Settings', hint: 'S', run: showSettings });
     items.push({ icon: '⌨️', title: 'Keyboard shortcuts', hint: '?', run: showHelp });
@@ -6438,6 +6440,110 @@
     }, true);
   }
 
+  // ====================  POLY D'EXAM (poly.html)  ======================
+  // Printable exam compilations per semester and module (docs/examens-<sem>/,
+  // built by tools/examens/). The list is data/_poly.js (tools/examens/index.py).
+  // Each module can have three versions; a missing one shows as "bientôt".
+  // The PDFs weigh 15–70 MB: never bundled in the app nor cached by sw.js, and
+  // sharing sends the link, not the file.
+  const SITE_URL = 'https://achma-learning.github.io/qe/';
+  const POLY_VERSIONS = [
+    { key: 'texte',    name: 'Texte',     desc: 'Sujets retapés, plus nets ; scan gardé si l\'année manque dans la banque' },
+    { key: 'original', name: 'Original',  desc: 'Scans de la faculté, nettoyés en noir et blanc' },
+    { key: 'cours',    name: 'Par cours', desc: 'Questions regroupées par leçon' },
+  ];
+
+  function bootPoly() {
+    buildTopbar({ search: false, active: 'poly', crumbHtml: `<a href="index.html">Dashboard</a> · <b>Poly d'exam</b>` });
+    const root = document.getElementById('qe-root') || document.body.appendChild(Object.assign(document.createElement('div'), { id: 'qe-root' }));
+    const poly = window.QE_POLY || {};
+    const sems = window.QE_SEMESTERS || {};
+    const mods = window.QE_MODULES || [];
+    const num = (k) => parseInt(k.slice(1), 10);
+    const keys = Object.keys(poly).sort((a, b) => num(a) - num(b));
+    const later = Object.keys(sems).filter(k => !poly[k]).sort((a, b) => num(a) - num(b));
+    const href = (f) => (IN_APP ? SITE_URL : '') + f;
+
+    const versionRow = (e, v) => {
+      const d = e.versions[v.key];
+      if (!d) {
+        return `
+          <div class="po-ver po-soon">
+            <div class="po-ver-main"><b>${escapeHtml(v.name)}</b><span class="po-meta">bientôt</span><p>${escapeHtml(v.desc)}</p></div>
+          </div>`;
+      }
+      const what = `${v.name}, ${e.nom}`;
+      return `
+        <div class="po-ver">
+          <div class="po-ver-main">
+            <b>${escapeHtml(v.name)}</b><span class="po-meta">${escapeHtml(d.pages)} p. · ${escapeHtml(String(d.mo).replace('.', ','))} Mo</span>
+            <p>${escapeHtml(v.desc)}</p>
+          </div>
+          <div class="po-ver-actions">
+            <a class="dl-btn" href="${escapeHtml(href(d.file))}" target="_blank" rel="noopener" aria-label="Ouvrir : ${escapeHtml(what)}">Ouvrir ↗</a>
+            ${IN_APP ? '' : `<a class="dl-copy" href="${escapeHtml(d.file)}" download title="Télécharger" aria-label="Télécharger : ${escapeHtml(what)}">⬇</a>`}
+            <button class="dl-copy po-share" type="button" data-file="${escapeHtml(d.file)}" data-title="${escapeHtml(e.nom)} (${escapeHtml(v.name)})" title="Partager le lien" aria-label="Partager : ${escapeHtml(what)}">↗ Lien</button>
+          </div>
+        </div>`;
+    };
+    const card = (e) => {
+      const m = mods.find(x => x.slug === e.slug);
+      const n = e.sessions - e.corriges;
+      return `
+        <div class="va-mod po-mod" id="${escapeHtml(e.slug)}">
+          <div class="va-mod-head">
+            ${m ? `<a href="modules/${escapeHtml(e.slug)}.html" title="Ouvrir le module dans la banque">${escapeHtml(e.nom)}</a>` : `<b>${escapeHtml(e.nom)}</b>`}
+            <span class="va-mod-kind">${escapeHtml(e.sessions)} sessions, ${escapeHtml(e.de)} à ${escapeHtml(e.a)}${n > 0 ? ` · ${n} sans corrigé` : ''}</span>
+          </div>
+          ${POLY_VERSIONS.map(v => versionRow(e, v)).join('')}
+        </div>`;
+    };
+
+    root.innerHTML = `
+      <div class="container dl-page po-page">
+        <div class="hero dl-hero">
+          <h1>🖨️ Poly d'exam</h1>
+          <p>Tous les examens d'un module dans un seul PDF A4 en noir et blanc, prêt à imprimer : chaque sujet
+             est suivi de son corrigé, avec un sommaire cliquable et des signets.</p>
+          ${keys.length > 1 ? `<div class="va-hero-actions">${keys.map(k => `<a class="dl-btn" href="#${escapeHtml(k)}">${escapeHtml(sems[k] || k.toUpperCase())}</a>`).join('')}</div>` : ''}
+        </div>
+        ${keys.map(k => `
+          <section class="dl-group" id="${escapeHtml(k)}">
+            <h2 class="dl-group-title">${escapeHtml(sems[k] || k.toUpperCase())}</h2>
+            <div class="va-mods">${poly[k].map(card).join('')}</div>
+          </section>`).join('') || '<p class="dl-group-note">Aucun recueil pour le moment.</p>'}
+        ${later.length && keys.length ? `
+          <section class="dl-group">
+            <h2 class="dl-group-title">À venir</h2>
+            <p class="dl-group-note">${later.map(k => escapeHtml(sems[k])).join(', ')}, avec les trois mêmes versions.</p>
+          </section>` : ''}
+        <div class="dl-foot">Recueils d'étude, pas des documents de la faculté : les pages et les grilles recomposées sont signalées dans chaque PDF.</div>
+      </div>
+    `;
+
+    root.addEventListener('click', (e) => {
+      const b = e.target.closest('.po-share');
+      if (!b) return;
+      const url = SITE_URL + b.dataset.file, title = "Poly d'exam : " + b.dataset.title;
+      const copy = () => copyText(url).then(ok => toast(ok ? '📋 Lien copié' : '❌ Copie impossible', ok ? 'ok' : 'bad'));
+      if (!IN_APP && navigator.share) navigator.share({ title, url }).catch(err => { if (!err || err.name !== 'AbortError') copy(); });
+      else copy();
+    });
+
+    if (location.hash) {
+      const t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (t) { if (t.classList.contains('po-mod')) t.classList.add('va-hit'); setTimeout(() => t.scrollIntoView({ block: t.classList.contains('po-mod') ? 'center' : 'start' }), 50); }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K')) { e.preventDefault(); toggleCommandPalette(); return; }
+      if (handleOverlayKeys(e)) return;
+      if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+      if (handleGlobalKeys(e)) return;
+      if (e.key === '0' || (e.key === 'd' && !e.ctrlKey && !e.metaKey)) { e.preventDefault(); window.location.href = 'index.html'; }
+    }, true);
+  }
+
   function escapeHtml(s) {
     return String(s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   }
@@ -6693,6 +6799,7 @@
     bootPlaylistFMPM,
     bootData,
     bootValidation,
+    bootPoly,
     bootPlanner,
     showHelp,
     showSettings,

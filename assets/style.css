@@ -1080,6 +1080,21 @@ a.cur-sem-head:focus-visible .cur-sem-dl { opacity: 1; transform: translateY(1px
 
 /* Portrait tablets (≤ 1100px): the nav links + controls no longer fit on one
    line — wrap instead of overflowing off the right edge. */
+/* Laptop widths: the nine page links, the search box and the icons have to share one row.
+   Tighter spacing first, a second row if that is still too wide (nothing pushed off screen). */
+@media (max-width: 1600px) {
+  .topbar { flex-wrap: wrap; gap: 8px 7px; }
+  .topbar .brand span:not(.logo) { white-space: nowrap; }
+  .topbar .topbar-link { padding: 4px 8px; font-size: 12.5px; }
+  .topbar .search { flex: 0 1 150px; width: 150px; min-width: 110px; }
+}
+@media (min-width: 1101px) and (max-width: 1400px) {
+  .topbar { column-gap: 5px; padding-left: 10px; padding-right: 10px; }
+  .topbar .topbar-link { padding: 4px 6px; font-size: 12px; }
+  .topbar .crumb { font-size: 12px; }
+  .topbar .search { flex-basis: 118px; width: 118px; padding: 6px 8px; }
+}
+@media (min-width: 1101px) and (max-width: 1300px) { .topbar .brand span:not(.logo) { display: none; } }
 @media (max-width: 1100px) {
   .topbar { flex-wrap: wrap; row-gap: 8px; }
 }
@@ -1808,6 +1823,26 @@ html.light .pl-row:nth-child(even) { background: rgba(0,0,0,.018); }
 .exam-rule-info { margin-top: 8px; font-size: 12.5px; line-height: 1.6; color: var(--text-dim); }
 .exam-rule-info a { color: var(--link); }
 @media (max-width: 600px) { .va-mods { grid-template-columns: 1fr; } .va-calc input { width: 72px; } }
+
+/* ============== POLY D'EXAM (poly.html) ============== */
+.po-page .va-mods { grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); }
+.po-mod { padding: 12px 14px 4px; }
+.po-mod .va-mod-head { margin-bottom: 4px; }
+.po-mod .va-mod-head a, .po-mod .va-mod-head b { font-size: 14.5px; }
+.po-ver { display: flex; align-items: center; justify-content: space-between; gap: 8px 14px; padding: 9px 0; border-top: 1px solid var(--border); }
+.po-ver-main { flex: 1 1 auto; min-width: 0; font-size: 13px; }
+.po-ver-main p { margin: 2px 0 0; font-size: 12px; line-height: 1.45; color: var(--text-dim); }
+.po-meta { margin-left: 8px; font-family: var(--mono); font-size: 11px; color: var(--text-dim); white-space: nowrap; }
+.po-ver-actions { display: flex; gap: 6px; flex-shrink: 0; }
+.po-ver-actions .dl-btn { padding: 7px 12px; }
+.po-ver-actions .dl-copy { display: inline-flex; align-items: center; text-decoration: none; padding: 7px 10px; }
+.po-soon .po-ver-main { color: var(--text-dim); }
+.po-page .dl-group { scroll-margin-top: 70px; }
+@media (max-width: 600px) {
+  .po-ver { flex-direction: column; align-items: stretch; }
+  .po-ver-actions .dl-btn { flex: 1 1 auto; min-height: 40px; }
+  .po-ver-actions .dl-copy { min-width: 44px; min-height: 40px; flex: 0 0 auto; justify-content: center; }
+}
 
 /* Question annulée par la faculté — corrigée normalement, signalée par un bandeau sombre */
 .annul-banner {

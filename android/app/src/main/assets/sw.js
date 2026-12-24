@@ -12,7 +12,7 @@
  * Bump CACHE to force a clean slate on a breaking change.
  * Note: service workers only run over http(s); the file:// copy is already offline.
  */
-const CACHE = 'qe-v13';
+const CACHE = 'qe-v14';
 const NETWORK_TIMEOUT_MS = 3000;
 
 // Small app shell so the dashboard opens offline on a cold start. Paths are
@@ -30,6 +30,8 @@ const SHELL = [
   './data.html',
   './planner.html',
   './validation.html',
+  './poly.html',
+  './data/_poly.js',
   './docs/validation/modalites-validation-fmpm.pdf',
   './docs/validation/bareme-correction-fmpm.pdf',
   './docs/validation/feuille-reponses-qcm.pdf',
@@ -71,6 +73,9 @@ self.addEventListener('fetch', (event) => {
   let url;
   try { url = new URL(req.url); } catch { return; }
   if (url.origin !== self.location.origin) return; // leave cross-origin alone
+
+  // Exam compilations (docs/examens-*/, 15-70 MB each): straight from the network, never cached.
+  if (/\/docs\/examens-/.test(url.pathname)) return;
 
   // Page loads: network-first -> cache -> dashboard fallback.
   // Only successful responses are cached, so a transient 404/redirect can't get
