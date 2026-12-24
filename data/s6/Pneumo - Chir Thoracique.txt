@@ -35,7 +35,7 @@ Correction officielle - Juin 2025 Q1 - pleurésies = A,C,D,E
 
 Juin 2025 Q2 - pleurésies
 
-Une pleurésie transudative est :
+Une pleurésie transsudative est :
 
 A] Pauvre en protides
 B] L'aspect du liquide est sérohématique
@@ -1231,7 +1231,7 @@ JUILLET 2024 (Correction officielle) : https://www.e-qe.online/exam/bac03a24-6c6
 
 JUILLET 2024 Q1 - pleurésies
 
-Une pleurésie transudative est:
+Une pleurésie transsudative est:
 
 A] riche en protides
 B] L'aspect du liquide est jaune citrin
@@ -4832,7 +4832,7 @@ La COVID 19 (cocher les propositions justes) :
 A] Est dû au SARS Cov2
 B] peut être révélée par un syndrome grippal
 C] La PCR respiratoire confirme le diagnostic
-D] La TOM thoracique objective un aspect en verre dépoli dans les formes typiques
+D] La TDM thoracique objective un aspect en verre dépoli dans les formes typiques
 E] Le pronostic est réservé chez les sujet âgés et ceux avec comorbidités
 
 Correction officielle - MAI 2021 Q50 - Infection respiratoires basses = A,B,C,D,E
@@ -5075,7 +5075,7 @@ Les dilatations de bronches (DDB) :
 
 A] Peuvent être acquises ou congénitales
 B] La bronchorrhée matinale est évocatrice du diagnostic
-C] La TOM thoracique normale élimine le diagnostic de DDB
+C] La TDM thoracique normale élimine le diagnostic de DDB
 D] La fibroscopie bronchique est indiquée dans le bilan étiologique
 E] La spirométrie est indiquée dans le bilan de retentissement des DDB
 
@@ -5739,7 +5739,7 @@ Les signes cliniques retrouvés au cours des pneumopathies interstitielles diffu
 
 A] Hippocratisme digital pouvant précéder de plusieurs années la dyspnée
 B] La cyanose est retrouvée dans les stades plus avancés
-C] l'auscultation révèle la présence des râles crépitants sec (velcro)
+C] l'auscultation révèle la présence des râles crépitants secs (velcro)
 D] la présence d'un syndrome cave supérieur
 E] Aucune des propositions n'est juste
 
@@ -5822,7 +5822,7 @@ MAI 2020 Q32 - cancer bronchiques
 Les moyens de certitude diagnostique du cancer bronchique sont :
 
 A] La bronchoscopie avec biopsies
-B] La TOM thoracique
+B] La TDM thoracique
 C] La biopsie scanno-guidée
 D] La biopsie d'une lésion périphérique ou ganglionnaire
 E] Échographie abdominale
@@ -6063,7 +6063,7 @@ Correction officielle - JUIN 2020 Q1 - pleurésies = A,B,C,D
 
 JUIN 2020 Q2 - pleurésies
 
-Une pleurésie transudative:
+Une pleurésie transsudative:
 
 A] Est riche en protides
 B] Peut être d'origine cardiaque
@@ -6955,7 +6955,7 @@ Correction officielle - MAI 2019 Q25 - infections vih = B,D,E
 
 MAI 2019 Q26 - pleurésies
 
-Une pleurésie transudative:
+Une pleurésie transsudative:
 
 A] Est Pauvre en protides
 B] Peut être d'origine tumorale
@@ -7078,7 +7078,7 @@ MAI 2019 Q36 - Kyste hydatique pulmonaire
 Le kyste hydatique pulmonaire:
 
 A] Est une anthropozoonose
-B] Est fréquent des les pays d'élevage
+B] Est fréquent dans les pays d'élevage
 C] Est la première localisation chez l'enfant
 D] Doit être ponctionné pour confirmer le diagnostic
 E] Son traitement est essentiellement médical
@@ -7297,7 +7297,7 @@ JUIN 2019 Q4 - pleurésies
 
 La pleurésie purulente :
 
-A] Est une pleurésie transudative
+A] Est une pleurésie transsudative
 B] Est rare et de mauvais pronostic
 C] est une urgence thérapeutique
 D] Son traitement dépend du stade
@@ -7647,7 +7647,7 @@ Les signes cliniques retrouvés au cours des pneumopathies interstitielles diffu
 
 A] Hippocratisme digital
 B] La cyanose est retrouvée dans les stades plus avancés.
-C] l'auscultation révèle la présence des râles crépitants sec (velcro)
+C] l'auscultation révèle la présence des râles crépitants secs (velcro)
 D] la présence d'un syndrome cave supérieur
 E] l'auscultation révèle la présence des râles ronflants
 
@@ -8298,7 +8298,7 @@ MAI 2018 Q37 - Kyste hydatique pulmonaire
 Le kyste hydatique pulmonaire:
 
 A] Est une anthropozoonose
-B] Est rare des les pays d'élevage
+B] Est rare dans les pays d'élevage
 C] Est la première localisation chez l'adulte
 D] Doit être ponctionné pour confirmer le diagnostic
 E] Son traitement est essentiellement chirurgical

@@ -72,7 +72,7 @@ Correction probable - Ratt 2025 Q4 = D
 
 Ratt 2025 Q5 - IM
 
-Lamiaa, patiente de 29 ans, suivie pour insuffisance mitrale sévère. Parmi les retentissements en aval de ce cette valvulopathie, on note :
+Lamiaa, patiente de 29 ans, suivie pour insuffisance mitrale sévère. Parmi les retentissements en aval de cette valvulopathie, on note :
 
 A] La dilatation ventriculaire gauche
 B] L'hypertrophie ventriculaire gauche
@@ -638,7 +638,7 @@ Correction officielle - Juin 2025 Q2 - RAA = A
 
 Juin 2025 Q3 - endocardite infectieuse
 
-Mr Saber, âgé de 42 ans, hospitalisé pour endocardite à poste d'entrée bucco-dentaire. Le germe responsable de cette endocardite infectieuse est :
+Mr Saber, âgé de 42 ans, hospitalisé pour endocardite à porte d'entrée bucco-dentaire. Le germe responsable de cette endocardite infectieuse est :
 
 A] Streptocoques D
 B] Streptocoques A β hémolytique
@@ -662,7 +662,7 @@ Correction officielle - Juin 2025 Q4 - IA = C
 
 Juin 2025 Q5 - IM
 
-Lamiaa, patiente de 29 ans, suivie pour insuffisance mitrale sévère. Parmi les retentissements en amont de ce cette valvulopathie, on note:
+Lamiaa, patiente de 29 ans, suivie pour insuffisance mitrale sévère. Parmi les retentissements en amont de cette valvulopathie, on note:
 
 A] La dilatation ventriculaire gauche
 B] L'hypertrophie ventriculaire gauche
@@ -841,7 +841,7 @@ Correction officielle - Juin 2025 Q19 - sca st + = C
 
 Juin 2025 Q20 - sca st +
 
-Quel est le mécanisme physiopathologique le plus fréquent d'un un syndrome coronarien aigu avec sus décalage persistant du segment ST:
+Quel est le mécanisme physiopathologique le plus fréquent d'un syndrome coronarien aigu avec sus décalage persistant du segment ST:
 
 A] Occlusion partielle d'une artère coronaire par thrombose
 B] Occlusion complète d'une artère coronaire par thrombose
@@ -985,7 +985,7 @@ L'hypercholestérolémie familiale est évoquée devant :
 A] un taux de LDL-cholestérol > 1,3 g/l et age jeune
 B] un taux de LDL-cholestérol > 1,9 g/l et xanthomes tendineux
 C] un taux de LDL-cholestérol > 1,5 g/l et genre féminin
-D] un taux de LDL-cholestérol> 1 g/l et coronaropathie
+D] un taux de LDL-cholestérol > 1 g/l et coronaropathie
 
 Correction officielle - Juin 2025 Q32 - atherosclerose = B
 
@@ -1227,7 +1227,7 @@ Correction officielle - Mai 2024 Q2 - RAA = D
 
 Mai 2024 Q3 - endocardite infectieuse
 
-Othmane, 44 ans, hospitalisé pour endocardite infectieuse à poste d'entrée bucco-dentaire. Le germe incriminé dans cette endocardite est:
+Othmane, 44 ans, hospitalisé pour endocardite infectieuse à porte d'entrée bucco-dentaire. Le germe incriminé dans cette endocardite est:
 
 A] Streptocoque a-hémolytique (Non groupables)
 B] Streptocoque B-hémolytique du groupe A
@@ -1491,11 +1491,11 @@ Correction officielle - Mai 2024 Q24 - trouble de conduction et de rythme = C
 
 Mai 2024 Q25 - trouble de conduction et de rythme
 
-Le bilan du patient réalisé aux urgences note Une Échocardiographie normale avec Fraction d'éjection VG (FEVG) conservée, Une insuffisance rénale avec : Urée : 2.5 g/l, créatinine: 101 mg/l, DFG: 5.4 ml/mn, hyperkaliémie : 7,8 meq/1, Dans ce contexte clinique et en analysant le bilan vous indiquez:
+Le bilan du patient réalisé aux urgences note Une Échocardiographie normale avec Fraction d'éjection VG (FEVG) conservée, Une insuffisance rénale avec : Urée : 2.5 g/l, créatinine: 101 mg/l, DFG: 5.4 ml/mn, hyperkaliémie : 7,8 meq/l. Dans ce contexte clinique et en analysant le bilan vous indiquez:
 
 A] Un pacemaker double chambre définitif (permanent)
 B] L'amiodarone IV + bêtabloquant
-C] Une stimulation cardiaque provisoire (SEES) + une hémodialyse en urgence + des mesures hypolipémiantes
+C] Une stimulation cardiaque provisoire (SEES) + une hémodialyse en urgence + des mesures hypokaliémiantes
 D] Coronarographie
 E] Aucune proposition n'est correcte
 
@@ -2069,7 +2069,7 @@ Correction officielle - Juin 2024 Q23 - syncope = C
 
 Juin 2024 Q24 - trouble de conduction et de rythme
 
-Vous recevez aux urgences Mr A. C. âgé de 78 ans pour syncope. L'anamnèse note un patient sans antécédents particuliers. L'examen physique a objectivé un état respiratoire et hémodynamique stables avec bradycardie à 30 bpm Le bilan biologique n'a pas révélé d'anomalie (troponines, TSH, ionogramme sanguin, clairance de créatinine) On vous demande d'interpréter l'ECG réalisé aux urgences et répondre aux questions: Sur l'ECG vous posez le diagnostic d'un (e):
+Vous recevez aux urgences Mr A. C. âgé de 78 ans pour syncope. L'anamnèse note un patient sans antécédents particuliers. L'examen physique a objectivé un état respiratoire et hémodynamique stables avec bradycardie à 30 bpm. Le bilan biologique n'a pas révélé d'anomalie (troponines, TSH, ionogramme sanguin, clairance de créatinine). On vous demande d'interpréter l'ECG réalisé aux urgences et répondre aux questions: Sur l'ECG vous posez le diagnostic d'un (e):
 
 A] Bradycardie sinusale
 B] Bloc auriculoventriculaire Mobitz 1 (Wenkebach)
@@ -2164,8 +2164,8 @@ L'hypercholestérolémie familiale est retenue devant :
 
 A] un taux de LDL-cholestérol > 1,3 g et age jeune
 B] un taux de LDL-cholestérol > 1,5 g/l et genre féminin
-C] un taux de LDL-cholestérol> 1 g/l et coronaropathie
-D] un taux de LDL-cholestérol> 1,9 g/l et xanthomes tendineux
+C] un taux de LDL-cholestérol > 1 g/l et coronaropathie
+D] un taux de LDL-cholestérol > 1,9 g/l et xanthomes tendineux
 
 Correction officielle - Juin 2024 Q32 - atherosclerose = D
 
@@ -2697,10 +2697,10 @@ Novembre 2024 Q27 - hta
 
 L'hypertension artérielle grade 2 est définie par des chiffres tensionnels:
 
-A] >140 mmHg de systolique et/ou ≥ 80 mmHg de diastolique
+A] ≥ 140 mmHg de systolique et/ou ≥ 80 mmHg de diastolique
 B] Entre 160 et 179 mmHg de systolique et/ou entre 100 et 109 mmHg de diastolique
-C] >160 mmHg de systolique et/ou ≥ 90 mmHg de diastolique
-D] >180 mmHg de systolique et/ou ≥ 110 mmHg de diastolique
+C] ≥ 160 mmHg de systolique et/ou ≥ 90 mmHg de diastolique
+D] ≥ 180 mmHg de systolique et/ou ≥ 110 mmHg de diastolique
 
 Correction officielle - Novembre 2024 Q27 - hta = B
 
@@ -2754,8 +2754,8 @@ L'hypercholestérolémie familiale est retenue devant :
 
 A] un taux de LDL-cholestérol > 1,3 g/l et age jeune
 B] un taux de LDL-cholestérol > 1,5 g/l et genre féminin
-C] un taux de LDL-cholestérol> 1 g/l et coronaropathie
-D] un taux de LDL-cholestérol> 1,9 g/l et xanthomes tendineux
+C] un taux de LDL-cholestérol > 1 g/l et coronaropathie
+D] un taux de LDL-cholestérol > 1,9 g/l et xanthomes tendineux
 
 Correction officielle - Novembre 2024 Q32 - atherosclerose = D
 
@@ -3249,7 +3249,7 @@ Correction probable - Décembre 2024 Q23 = C
 
 Décembre 2024 Q24 - trouble de conduction et de rythme
 
-(photos ) Mr Said, 75 ans fait une syncope. A L'examen, il a un état respiratoire et hémodynamique stable avec bradycardie à 34 bpm. On vous demande d'interpréter l'ECG réalisé aux urgences et répondre aux questions: Sur l'ECG vous posez le diagnostic d'un (e):
+Mr Said, 75 ans fait une syncope. A L'examen, il a un état respiratoire et hémodynamique stable avec bradycardie à 34 bpm. On vous demande d'interpréter l'ECG réalisé aux urgences et répondre aux questions: Sur l'ECG vous posez le diagnostic d'un (e):
 
 A] Bradycardie sinusale
 B] Bloc auriculoventriculaire Mobitz I (Wenkebach)
@@ -3290,7 +3290,7 @@ L'hypertension artérielle grade 1 est définie par des chiffres tensionnels :
 A] Entre 120 et 130 mmHg de systolique et/ou entre 70 et 80 mmHg de diastolique.
 B] Entre 140 et 159 mmHg de systolique et/ou entre 90 et 99 mmHg de diastolique
 C] Entre 130 et 140 mmHg de systolique et/ou entre 70 et 80 mmHg de diastolique
-D] Entre 1600 et 180 mmHg de systolique et/ou entre 100 et 110 mmHg de diastolique
+D] Entre 160 et 180 mmHg de systolique et/ou entre 100 et 110 mmHg de diastolique
 
 Correction probable - Décembre 2024 Q27 = B
 
@@ -3344,7 +3344,7 @@ L'hypercholestérolémie familiale est retenue devant :
 
 A] un taux de LDL-cholestérol > 1,3 g/l et âge jeune
 B] un taux de LDL-cholestérol > 1,5 g/l et genre féminin
-C] un taux de LDL-cholestérol> 1 g/l et coronaropathie
+C] un taux de LDL-cholestérol > 1 g/l et coronaropathie
 D] un taux de LDL-cholestérol > 1,9 g/l et xanthomes tendineux
 
 Correction probable - Décembre 2024 Q32 = D
@@ -3373,7 +3373,7 @@ Correction probable - Décembre 2024 Q34 = B
 
 Décembre 2024 Q35 - insuffisance cardiaque + cardiomyopathie
 
-L'échocoeur de mr Khalid a montré un VG dilaté avec une Fraction d'éjection à 35%, un une insuffisance mitrale modérée. On retient le diagnostic de:
+L'échocoeur de mr Khalid a montré un VG dilaté avec une Fraction d'éjection à 35%, une insuffisance mitrale modérée. On retient le diagnostic de:
 
 A] Une insuffisance cardiaque diastolique
 B] Insuffisance cardiaque à haut débit
@@ -3815,7 +3815,7 @@ Correction officielle - Mai 2023 Q21 - sca st + = C
 
 Mai 2023 Q22 - sca st +
 
-Vous optez pour une thrombolyse TV chez ce patient. Parmi les propositions suivantes, laquelle est fausse ?
+Vous optez pour une thrombolyse IV chez ce patient. Parmi les propositions suivantes, laquelle est fausse ?
 
 A] Elle est d'autant plus efficace qu'elle est réalisée tôt
 B] En cas de thrombolyse, on associe un traitement anticoagulant à la double anti-agrégation
@@ -4502,7 +4502,7 @@ Juin 2023 Q31 - AOMI
 L'IPS dans le cadre d'une AOMI permet de:
 
 A] rendre le risque cardiovasculaire du malade faible
-B] Dévaluer le pronostic de l'AOMI
+B] D'évaluer le pronostic de l'AOMI
 C] d'orienter vers le type de traitement à adopter
 D] de diagnostic une thrombose veineuse associée
 
@@ -6623,7 +6623,7 @@ Correction officielle - Mai 2020 Q14 - hta = A
 
 Mai 2020 Q15 - sca st +
 
-Patient âgé de 65 ans tabagique, hypertendu , diabétique admis en urgence pour douleurs thoraciques constrictives de repos survenues brutalement et évoluant depuis 14 H ; l’ECG réalisé est le suivant : votre diagnostic ?
+Patient âgé de 65 ans tabagique, hypertendu , diabétique admis en urgence pour douleurs thoraciques constrictives de repos survenues brutalement et évoluant depuis 14 H ; l’ECG réalisé est le suivant. Quel est votre diagnostic ?
 
 A] Infarctus inférieur
 B] Angor instable
@@ -7098,7 +7098,7 @@ La définition d'une HTA équilibrée à la MAPA est une :
 A] PAS ≤ 140 mmHg en diurne
 B] PAD ≤ 90 mmHg en nocturne
 C] PAS <135 mmHg en diurne
-D] PAS < 120 mmHg en. diurne
+D] PAS < 120 mmHg en diurne
 
 Correction officielle - Juin 2020 Q5 - hta = C
 
@@ -7421,7 +7421,7 @@ Correction officielle - Juin 2020 Q33 - Rao = C
 
 Juin 2020 Q34 - mvte
 
-Mr Miloud, âgé de 75 ans, hospitalisé pour thrombose veineuse profonde du membre inférieur gauche. L'examen trouve un signe de Romans positif car :
+Mr Miloud, âgé de 75 ans, hospitalisé pour thrombose veineuse profonde du membre inférieur gauche. L'examen trouve un signe de Homans positif car :
 
 A] La dorsiflexion du pied provoque une douleur
 B] La palpation du mollet est douloureuse
@@ -8112,7 +8112,7 @@ A] La rupture est redoutable
 B] Le traitement chirurgical est indiqué
 C] Le traitement antalgique et antihypertenseur sont les seules options thérapeutiques
 D] Le traitement endovasculaire est urgent
-E] Le pronostic est meilleur qu•une dissection de l'aorte descendante
+E] Le pronostic est meilleur qu'une dissection de l'aorte descendante
 
 Correction officielle - Mai 19 Q43 - dissections de l'aorte = A,B,D
 
@@ -8428,7 +8428,7 @@ Juin 19 Q21 - trouble de conduction et de rythme
 
 En vue d'une stratégie de restauration du rythme sinusal chez un patient en fibrillation atrial sur un cœur sain on a recours à (un seul choix) :
 
-A] Inhibiteur de I’enzyme de conversion
+A] Inhibiteur de l’enzyme de conversion
 B] l'amlodipine
 C] la flécaïne
 D] la corticothérapie

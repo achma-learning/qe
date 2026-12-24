@@ -3275,7 +3275,7 @@ Décembre 2024 Q21 - tbk digestive
 Concernant la tuberculose péritonéale?
 
 A] L'ascite tuberculeux est caractérisé par un liquide exsudatif.
-B] L'ascite est généralement transudative.
+B] L'ascite est généralement transsudative.
 C] La recherche d'autres localisations de tuberculose est importante pour optimiser le régime de traitement.
 D] Le traitement médical avec une thérapie antituberculeuse est la première ligne de traitement et dure généralement 6 mois
 E] En l'absence de vaccination, la prévention de la tuberculose péritonéale repose sur l'éviction des sujets symptomatiques.
@@ -4142,7 +4142,7 @@ Mai 2023 Q43 - tbk digestive
 
 Concernant la tuberculose abdominale:
 
-A] La tuberculose péritonéale doit être évoquée devant tout ascite transudative
+A] La tuberculose péritonéale doit être évoquée devant tout ascite transsudative
 B] La recherche d'une localisation pulmonaire ou ganglionnaire doit faire partie du bilan diagnostic
 C] La localisation iléo-cæcale dans sa forme intestinale est prédominante
 D] Le traitement de 2 mois permet la guérison
@@ -6988,7 +6988,7 @@ C] Une endocardite bactérienne
 D] Une sigmoïdite
 E] Une cholécystite aiguë
 
-Correction officielle - Mai 2020 Q28 - ischemie intestinale aigu = [pending]
+Correction officielle - Mai 2020 Q28 - ischemie intestinale aigu = Annulée
 
 Mai 2020 Q29 - lithiase de la vesicule biliaire
 
