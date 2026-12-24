@@ -5,7 +5,7 @@ def r(a, b): return list(range(a, b+1))
 def S(titre, src=None, pages=(), corr=None, banque=None, note='', texte=None): return dict(titre=titre, src=src, pages=list(pages), corr=corr, banque=banque, note=note, texte=texte)
 B = 'banque'
 MODULES = {
-'orl': dict(cle='s9-orl-ophtalmo-maxillo', nom='ORL · Ophtalmologie · Chirurgie maxillo-faciale', court='ORL – Ophtalmo – Maxillo', fichier='S9_Examens_ORL-Ophtalmo-Maxillo.pdf', epreuve='Épreuve d’ORL, d’ophtalmologie et de chirurgie maxillo-faciale', sessions=[
+'orl': dict(banque='Orl-ophtalmo-maxillo.txt', cle='s9-orl-ophtalmo-maxillo', nom='ORL · Ophtalmologie · Chirurgie maxillo-faciale', court='ORL – Ophtalmo – Maxillo', fichier='S9_Examens_ORL-Ophtalmo-Maxillo.pdf', epreuve='Épreuve d’ORL, d’ophtalmologie et de chirurgie maxillo-faciale', sessions=[
  S('Session normale 2026', corr=B, banque='Normal 2026', note='T'),
  S('Février 2025', 'orlN', r(1,7), 'orlN:8'),
  S('Rattrapage 2025', 'orlN', r(9,16), 'psyN:17'),
@@ -33,7 +33,7 @@ MODULES = {
  S('Mai 2013', 'orlO', r(112,119), 'orlO:120'),
  S('Juin 2013', 'orlO', r(121,128)),
 ]),
-'gyn': dict(cle='s9-gyneco-obstetricale', nom='Gynécologie · Obstétrique', court='Gynéco-Obstétrique', fichier='S9_Examens_Gyneco-Obstetrique.pdf', epreuve='Épreuve de gynécologie-obstétrique', sessions=[
+'gyn': dict(banque='Gyneco-obstétricale.txt', cle='s9-gyneco-obstetricale', nom='Gynécologie · Obstétrique', court='Gynéco-Obstétrique', fichier='S9_Examens_Gyneco-Obstetrique.pdf', epreuve='Épreuve de gynécologie-obstétrique', sessions=[
  S('Session normale 2026', corr=B, banque='Normal 2026', note='T'),
  S('Rattrapage, juin 2026', 'gynR26', r(1,6), 'gynR26:7'),
  S('Février 2025', 'gynN', r(1,8), 'gynN:9'),
@@ -60,7 +60,7 @@ MODULES = {
  S('Janvier 2014', 'gynO', r(112,117), 'gynO:118'),
  S('Juin 2014', 'gynO', r(119,125)),
 ]),
-'psy': dict(cle='s9-sante-mentale', nom='Santé mentale · Psychiatrie', court='Santé mentale', fichier='S9_Examens_Sante-Mentale.pdf', epreuve='Épreuve de pathologie psychiatrique', sessions=[
+'psy': dict(banque='Santé Mentale.txt', cle='s9-sante-mentale', nom='Santé mentale · Psychiatrie', court='Santé mentale', fichier='S9_Examens_Sante-Mentale.pdf', epreuve='Épreuve de pathologie psychiatrique', sessions=[
  S('Session normale 2026', corr=B, banque='Normal 2026', note='T'),
  S('Février 2025', 'psyN', r(1,7), 'psyN:8'),
  S('Rattrapage 2025', corr=B, banque='2025 Rattrapage', note='T'),
@@ -90,7 +90,7 @@ MODULES = {
  S('Janvier 2013', 'psyO', r(146,151), 'psyO:152'),
  S('Juin 2013', 'psyO', r(153,157), 'psyO:158', note='M2'),
 ]),
-'urg': dict(cle='s9-urgence-rea-soins-palliatifs', nom='Urgences · Réanimation · Chirurgie plastique · Soins palliatifs', court='Urgences – Réa – Plastique – Palliatifs', fichier='S9_Examens_Urgences-Rea-Plastique-Palliatifs.pdf', epreuve='Épreuve d’urgences-réanimation, chirurgie plastique et soins palliatifs', sessions=[
+'urg': dict(banque='Urgence-rea-soins-palliatifs-plastique.txt', cle='s9-urgence-rea-soins-palliatifs', nom='Urgences · Réanimation · Chirurgie plastique · Soins palliatifs', court='Urgences – Réa – Plastique – Palliatifs', fichier='S9_Examens_Urgences-Rea-Plastique-Palliatifs.pdf', epreuve='Épreuve d’urgences-réanimation, chirurgie plastique et soins palliatifs', sessions=[
  S('Session normale 2026', corr=B, banque='Normal 2026', note='T'),
  S('Février 2025', 'urgN', r(1,8), 'urgN:9'),
  S('Janvier 2024', 'urgN', r(10,17), B, 'Janvier 2024'),

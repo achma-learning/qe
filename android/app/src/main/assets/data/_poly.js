@@ -1,0 +1,167 @@
+// Généré par tools/examens/index.py — ne pas modifier à la main.
+window.QE_POLY = {
+ "s9": [
+  {
+   "slug": "s9-orl-ophtalmo-maxillo",
+   "nom": "ORL · Ophtalmologie · Chirurgie maxillo-faciale",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s9/S9_Examens_ORL-Ophtalmo-Maxillo_Texte.pdf",
+     "pages": 211,
+     "mo": 6.6
+    },
+    "original": {
+     "file": "docs/examens-s9/S9_Examens_ORL-Ophtalmo-Maxillo.pdf",
+     "pages": 210,
+     "mo": 25.5
+    }
+   },
+   "sessions": 26,
+   "de": 2013,
+   "a": 2026,
+   "corriges": 25
+  },
+  {
+   "slug": "s9-gyneco-obstetricale",
+   "nom": "Gynécologie · Obstétrique",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s9/S9_Examens_Gyneco-Obstetrique_Texte.pdf",
+     "pages": 200,
+     "mo": 5.8
+    },
+    "original": {
+     "file": "docs/examens-s9/S9_Examens_Gyneco-Obstetrique.pdf",
+     "pages": 205,
+     "mo": 34.3
+    }
+   },
+   "sessions": 25,
+   "de": 2014,
+   "a": 2026,
+   "corriges": 24
+  },
+  {
+   "slug": "s9-sante-mentale",
+   "nom": "Santé mentale · Psychiatrie",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s9/S9_Examens_Sante-Mentale_Texte.pdf",
+     "pages": 224,
+     "mo": 7.4
+    },
+    "original": {
+     "file": "docs/examens-s9/S9_Examens_Sante-Mentale.pdf",
+     "pages": 224,
+     "mo": 29.8
+    }
+   },
+   "sessions": 28,
+   "de": 2013,
+   "a": 2026,
+   "corriges": 28
+  },
+  {
+   "slug": "s9-urgence-rea-soins-palliatifs",
+   "nom": "Urgences · Réanimation · Chirurgie plastique · Soins palliatifs",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s9/S9_Examens_Urgences-Rea-Plastique-Palliatifs_Texte.pdf",
+     "pages": 204,
+     "mo": 5.7
+    },
+    "original": {
+     "file": "docs/examens-s9/S9_Examens_Urgences-Rea-Plastique-Palliatifs.pdf",
+     "pages": 176,
+     "mo": 27.7
+    }
+   },
+   "sessions": 23,
+   "de": 2014,
+   "a": 2026,
+   "corriges": 22
+  }
+ ],
+ "s10": [
+  {
+   "slug": "s10-med-legal-ethique",
+   "nom": "Médecine légale · Médecine du travail · Éthique et déontologie",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s10/S10_Examens_Medecine-Legale-Travail-Ethique_Texte.pdf",
+     "pages": 176,
+     "mo": 23.9
+    },
+    "original": {
+     "file": "docs/examens-s10/S10_Examens_Medecine-Legale-Travail-Ethique.pdf",
+     "pages": 185,
+     "mo": 48.3
+    }
+   },
+   "sessions": 29,
+   "de": 2014,
+   "a": 2026,
+   "corriges": 21
+  },
+  {
+   "slug": "s10-nephro-uro",
+   "nom": "Néphrologie · Urologie",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s10/S10_Examens_Nephrologie-Urologie_Texte.pdf",
+     "pages": 201,
+     "mo": 15.5
+    },
+    "original": {
+     "file": "docs/examens-s10/S10_Examens_Nephrologie-Urologie.pdf",
+     "pages": 188,
+     "mo": 46.1
+    }
+   },
+   "sessions": 23,
+   "de": 2016,
+   "a": 2026,
+   "corriges": 23
+  },
+  {
+   "slug": "s10-sante-publique",
+   "nom": "Médecine communautaire · Santé publique",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s10/S10_Examens_Sante-Publique_Texte.pdf",
+     "pages": 139,
+     "mo": 14.7
+    },
+    "original": {
+     "file": "docs/examens-s10/S10_Examens_Sante-Publique.pdf",
+     "pages": 136,
+     "mo": 30.3
+    }
+   },
+   "sessions": 18,
+   "de": 2014,
+   "a": 2026,
+   "corriges": 15
+  },
+  {
+   "slug": "s10-synthese-therapeutique",
+   "nom": "Synthèse thérapeutique",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s10/S10_Examens_Synthese-Therapeutique_Texte.pdf",
+     "pages": 218,
+     "mo": 28.7
+    },
+    "original": {
+     "file": "docs/examens-s10/S10_Examens_Synthese-Therapeutique.pdf",
+     "pages": 208,
+     "mo": 53.1
+    }
+   },
+   "sessions": 25,
+   "de": 2014,
+   "a": 2026,
+   "corriges": 25
+  }
+ ]
+};

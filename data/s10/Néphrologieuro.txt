@@ -1964,7 +1964,7 @@ Correction officielle - Normal 2025 Q10 = A,C,E
 A] Les œdèmes sont fréquents.
 B] La pression artérielle est très élevée.
 C] On peut noter un syndrome polyuro-polydipsique.
-D] La protéinurie est très abondante et séleetive.
+D] La protéinurie est très abondante et sélective.
 E] La leucocyturie est fréquente.
 
 Correction officielle - Normal 2025 Q11 = C,E
@@ -1983,12 +1983,12 @@ Correction officielle - Normal 2025 Q12 = A,D,E
 
 # Normal 2025 Q13 - MRC
 
-13. Les insuffisances rénales chroniques avec diminutión de la taille rénale sont secondaire à :
+13. Les insuffisances rénales chroniques avec diminution de la taille rénale sont secondaire à :
 
 A] La goutte.
 B] Amylose.
 C] Hypertension artérielle.
-D] Hydrenéphrose bilatérale.
+D] Hydronéphrose bilatérale.
 E] Diabète.
 
 Correction officielle - Normal 2025 Q13 = A,C
@@ -2012,7 +2012,7 @@ Correction officielle - Normal 2025 Q14 = A,D,E
 A] Protéinurie abondante (>6 g/j)
 B] Rein de petite taille
 C] Antécédents de surdité familiale
-D] Présence d'antieorps anti-DNA
+D] Présence d'anticorps anti-DNA
 E] Coloration Rouge congo positive en microscopie optique
 
 Correction officielle - Normal 2025 Q15 = A,E
@@ -2022,8 +2022,8 @@ Correction officielle - Normal 2025 Q15 = A,E
 16. Quels éléments sont compatibles avec une Glomérulonéphrite extracapillaire
 
 A] Oligurie avec baisse rapide du DFG
-B] Syndrome néphotique pur sans hématurie
-C] Hématurie macroscopique récidivanter
+B] Syndrome néphrotique pur sans hématurie
+C] Hématurie macroscopique récidivante
 D] Bandelette urinaire (BU) : leucocyturie isolée sans protéinurie
 E] Présence de croissant extracapillaire en microscopie optique
 
@@ -2153,9 +2153,9 @@ Correction officielle - Normal 2025 Q26 = A,C,E
 
 27. Après bilan initial, le patient a été hospitalisé et a bénéficié d'une cystoscopie qui a révélé une tumeur vésicale latérale gauche unique de 3 cm, qui a été reséquée complétement et dont le résultat d'anatomie pathologique a conclu à un carcinome urothélial infiltrant le chorion et de haut grade. Quel est le stade de cette tumeur (une seule réponse est juste) :
 
-A] Pla
+A] PTa
 B] CIS
-C] PT2а
+C] PT2a
 D] PT1
 E] PT2b
 
@@ -2205,7 +2205,7 @@ A] Est un cancer urothélial
 B] Est un carcinome à cellules claires
 C] La forme sarcomatoide est moins agressive
 D] Est un cancer chimio-résistant
-E] Son traitement chirurgical est la néphro-urétéregiamie
+E] Son traitement chirurgical est la néphro-urétérectomie
 
 Correction officielle - Normal 2025 Q31 = B,D
 
@@ -2238,7 +2238,7 @@ Correction officielle - Normal 2025 Q33 = C
 34. Quelles sont les complications du reflux vésico-rénal ?
 
 A] Calcul rénal bilatéral
-B] Carcinome épidérmoïde du rein
+B] Carcinome épidermoïde du rein
 C] Insuffisance rénale chronique
 D] Néphrite interstitielle ?
 E] Sténose de l'uretère
@@ -2301,7 +2301,7 @@ A] une hypercalciurie.
 B] une hypercalcémie.
 C] une hyperoxalurie.
 D] une hyperglycémie.
-E] une hypocitráturie.
+E] une hypocitraturie.
 
 Correction officielle - Normal 2025 Q39 = A,B,C,E
 
@@ -2393,11 +2393,11 @@ Correction officielle - Normal 2025 Q46 = C
 
 47. Dans les fistules uro-génitales, indiquez la ou les propositions exactes :
 
-A] Les causes obstétricales prédominent dans les pays industralisés.
+A] Les causes obstétricales prédominent dans les pays industrialisés.
 B] Touchent principalement les femmes âgées.
 C] La fistule vésico-utérine est la forme la plus fréquente.
 D] L'interposition de tissus bien vascularisés entre les deux plans vaginaux et vésicaux est primordiale.
-E] Les deux plans sont suturés en oppósés.
+E] Les deux plans sont suturés en opposés.
 
 Correction officielle - Normal 2025 Q47 = D,E
 
@@ -2405,7 +2405,7 @@ Correction officielle - Normal 2025 Q47 = D,E
 
 48. Un jeune homme de 25 ans, avec une cryptorchidie droite opérée à l'âge de 05 ans, se présente pour un scrotum droit qui augmente de volume depuis 02 mois sans fièvre ni signes urinaires. L'examen trouve une masse scrotale droite dure, sans signes inflammatoires avec un sillon épididyme-testiculaire conservé. Le(s) bilan (s) à lui prescrire dans un premier temps comprend :
 
-A] Biopsie du testicule droit en passant à travers le serotum
+A] Biopsie du testicule droit en passant à travers le scrotum
 B] Echographie-doppler des bourses
 C] ECBU
 D] Dosage du taux sérique des marqueurs tumoraux du testicule
@@ -2431,7 +2431,7 @@ Correction officielle - Normal 2025 Q49 = A,B
 
 A] Creuse des cavernes dans le parenchyme rénal.
 B] Atteint la voie excrétrice urinaire par voie hématogène.
-C] Donne un tableau clinique de pyélonéphrite aigue récidivante aseptique très éyocateur du diagnostic.
+C] Donne un tableau clinique de pyélonéphrite aigue récidivante aseptique très évocateur du diagnostic.
 D] Est toujours diagnostiquée par la mise en évidence du bacille tuberculeux dans les urines.
 E] Nécessite un bilan lésionnel par une uro-tomodensitométrie.
 
@@ -2483,7 +2483,7 @@ Correction officielle - Mai 2024 Q3 = E
 
 A] Une cystectomie
 B] Une pelvectomie antérieure
-C] Néphrotomies phroshome
+C] Néphrotomies
 D] Epuration extra rénale
 E] Une chimiothérapie systémique
 
@@ -2491,7 +2491,7 @@ Correction officielle - Mai 2024 Q4 = C
 
 # Mai 2024 Q5 - HBP
 
-5. Mr N. K 62 ans consulte pour une dysurie, une pollakiurie diurne et nocturne et une hématúrie. L'examen général trouve un patient apyrétique et en bon état générant. Le toucher rectal (TR) trouve une prostate estimée à 40 g homogène et à surface régulière. Quels examens complémentaires à réaliser ?
+5. Mr N. K 62 ans consulte pour une dysurie, une pollakiurie diurne et nocturne et une hématurie. L'examen général trouve un patient apyrétique et en bon état générant. Le toucher rectal (TR) trouve une prostate estimée à 40 g homogène et à surface régulière. Quels examens complémentaires à réaliser ?
 
 A] PSA prostatique.
 B] Urographie intraveineuse (UIV)
@@ -2839,7 +2839,7 @@ Correction officielle - Mai 2024 Q33 = A,B,D
 
 # Mai 2024 Q34 - Glomerunephrite extra capillaire
 
-34. Les glomérulonéphrite extra-capillaire (GNEC) peuvent secondaire ȧ:
+34. Les glomérulonéphrite extra-capillaire (GNEC) peuvent secondaire à :
 
 A] Une maladie d'alport
 B] Une néphropathie lupique
@@ -3350,7 +3350,7 @@ Correction probable - Juin 2024 Q25 = A,B,C
 26. La tuberculose urinaire:
 
 A] Creuse des cavernes dans le parenchyme rénal.
-B] Atteint la voie excrétrice urinaire par vale canalaire à travers la papille rénale.
+B] Atteint la voie excrétrice urinaire par voie canalaire à travers la papille rénale.
 C] Donne un tableau clinique de pyélonéphrite aigue récidivante aseptique très évocateur du diagnostic.
 D] Est toujours diagnostiquée par la mise en évidence du bacille tuberculeux dans les urines.
 E] Nécessite un bilan lésionnel par une uro-tomodensitométrie.
@@ -3435,7 +3435,7 @@ Correction probable - Juin 2024 Q32 = B
 
 A] le lupus érythémateux systémique
 B] la vascularite à IgA
-C] le virus de l'immunodéfiscience humaine
+C] le virus de l'immunodéficience humaine
 D] les hépatites virales
 E] la cirrhose alcoolique
 
@@ -3507,7 +3507,7 @@ Correction probable - Juin 2024 Q38 = A
 
 A] La leucocyturie est fréquente
 B] On peut noter un syndrome polyuro-polydipsique
-C] Les cedèmes sont fréquents
+C] Les œdèmes sont fréquents
 D] La protéinurie est très abondante et sélective
 E] La pression artérielle est très élevée
 
@@ -3527,7 +3527,7 @@ Correction probable - Juin 2024 Q40 = A,E
 
 # Juin 2024 Q41 - Nephro lupique
 
-41. Les manifestations de la néphropathie iupique sont:
+41. Les manifestations de la néphropathie lupique sont:
 
 A] Une protéinurie
 B] Une hématurie microscopique
@@ -3587,7 +3587,7 @@ Correction probable - Juin 2024 Q45 = A,B,C,E
 
 # Juin 2024 Q46 - Glomerunephrite extra capillaire
 
-46. La maladie de Good Pasture:
+46. La maladie de Goodpasture:
 
 A] Représente la principale cause des GNRP
 B] Se traduit par un syndrome pneumo-rénal!
@@ -3728,7 +3728,7 @@ Correction probable - Novembre 2024 Q6 = B,E
 A] l'anamnèse et l'examen clinique doivent éliminer un facteur de risque ou une cause probable d'infertilité
 B] l'échographie urogénitale est rarement utile en première intention
 C] une asthénospermie au spermogramme signifie un taux anormalement élevé de spermatozoides anormaux
-D] une étude génétique est systémiquement demandée
+D] une étude génétique est systématiquement demandée
 E] toute cause curable d'infertilité doit être traitée
 
 Correction probable - Novembre 2024 Q7 = A,E
@@ -4913,7 +4913,7 @@ A] L'Hypertension artérielle est rare
 B] La rétinopathie est toujours absente
 C] Les reins sont de taille normale à l'échographie malgré l'insuffisance rénale sévère
 D] Le contrôle glycémique n'influence pas l'évolution de la néphropathie
-E] Le stade de << Néphropathie avérée » correspond à une protéinurie de 24h supérieure à 300 mg/24h
+E] Le stade de « Néphropathie avérée » correspond à une protéinurie de 24h supérieure à 300 mg/24h
 
 Correction officielle - Mai 2023 Q5 = C
 
@@ -8125,7 +8125,7 @@ A] Est limité à celui de la population à risque
 B] Est réalisé tous les trois mois
 C] Fait appel à la mesure de la créatinine urinaire pour estimer le DFG
 D] Est systématique pour tout le personnel
-E] Nécessite la réalisation d'un ratio albuminurie.créatininurie (A.C)
+E] Nécessite la réalisation d'un ratio albuminurie/créatininurie (A/C)
 
 Correction officielle - Juin 2021 Q21 = A,E
 
@@ -8825,7 +8825,7 @@ A] Est fréquemment un carcinome urothélial
 B] A pour facteur de risque l'intoxication tabagique
 C] Peut être révélée par des lombalgies
 D] Son diagnostic repose sur l'URO-TDM
-E] A pour traitement la néphrecto-urétérectomie
+E] A pour traitement la néphro-urétérectomie
 
 Correction officielle - Juin 2020 Q29 = A,B,C,D,E
 
@@ -9333,7 +9333,7 @@ A] Est limité à celui de la population à risque
 B] Est réalisé tous les trois mois
 C] Fait appel à la mesure de la créatinine urinaire pour estimer le DFG
 D] Est systématique pour tout le personnel
-E] Nécessite la réalisation d'un ratio albuminurie.créatininurie (A.C)
+E] Nécessite la réalisation d'un ratio albuminurie/créatininurie (A/C)
 
 Correction officielle - Septembre 2020 Q21 = A,E
 
@@ -9779,7 +9779,7 @@ Correction probable - Mai 2019 Q8 = B,C
 
 A] Est un cancer radiosensible
 B] Est un cancer résistant à la chimiothérapie
-C] Est fréquemment un adénocarcinome á cellules Claires.
+C] Est fréquemment un adénocarcinome à cellules Claires.
 D] Sa forme sarcomatoïde est la plus agressive.
 E] La triade (hématurie, douleur et masse Lombaire) est rare.
 
@@ -9876,7 +9876,7 @@ Correction probable - Mai 2019 Q16 = A,B,C
 A] Le diagnostic peut être fait par Uroscanner
 B] Fuite urinaire par le redon suite a une chirurgie rétropéritonéale
 C] La réparation peut faire appel à Suture termino-terminale
-D] La réparation peut faire appel à Réimplantation urótéro-vésicale
+D] La réparation peut faire appel à Réimplantation urétéro-vésicale
 E] La réparation peut faire appel à Plastie urétérale par l'intestin
 
 Correction probable - Mai 2019 Q17 = A,B,C,D,E
@@ -10055,7 +10055,7 @@ Correction probable - Mai 2019 Q31 = A,C,D
 
 A] D'une dégradation de la fonction rénale
 B] D'une protéinuRIe
-C] D'un bon control tensionnel
+C] D'un bon contrôle tensionnel
 D] Des dysfonctions tubulaires
 E] D'une expansion mésangiale
 
@@ -10077,11 +10077,11 @@ Correction probable - Mai 2019 Q33 = B,D
 
 34. Au cours de la néphropathie diabétique:
 
-A] Le stade II de Mogensen correspond à la « Néphropathie incipiens >>
-B] Le stade de « Néphropathie avérée »> correspond à une protéinurie de 24h comprise entre 30-300 mg/24h
+A] Le stade II de Mogensen correspond à la « Néphropathie incipiens »
+B] Le stade de « Néphropathie avérée » correspond à une protéinurie de 24h comprise entre 30-300 mg/24h
 C] Les reins sont de taille normale à l'échographie
 D] Les patients sont souvent hypertendus
-E] Le control glycémique n'a aucun bénéfice à ce stade
+E] Le contrôle glycémique n'a aucun bénéfice à ce stade
 
 Correction probable - Mai 2019 Q34 = A,B,C,D
 
@@ -10766,7 +10766,7 @@ Correction officielle - Mai 2018 Q42 = C
 43. La néphropathie vasculaire est évoquée devant :
 
 A] Une hypertension artérielle ancienne
-B] Des épisodes de << flash OAP >>
+B] Des épisodes de « flash OAP »
 C] Une hypercholestérolémie
 D] Une dégradation de la fonction rénale sous bloqueurs du système rénine-angiotensine
 E] Un antécédent de syndrome œdémateux
@@ -10787,7 +10787,7 @@ Correction officielle - Mai 2018 Q44 = A,B,D,E
 
 # Mai 2018 Q45 - IRA
 
-45. La << formule MDRD » pour l'évaluation de la filtration glomérulaire :
+45. La « formule MDRD » pour l'évaluation de la filtration glomérulaire :
 
 A] Est meilleur par rapport à la formule de Cockroft
 B] Prend en considération le sexe
@@ -10799,7 +10799,7 @@ Correction officielle - Mai 2018 Q45 = A,B,C
 
 # Mai 2018 Q46 - MRC
 
-46. La progression de l'insuffisance rénale chronique selon << la théorie de Brenner >> Correspond à :
+46. La progression de l'insuffisance rénale chronique selon « la théorie de Brenner » Correspond à :
 
 A] Une réduction néphronique après néphrectomie totale
 B] Une réduction néphronique après néphrectomie subtotale (1/2)
@@ -10823,7 +10823,7 @@ Correction officielle - Mai 2018 Q47 = A,B
 
 # Mai 2018 Q48 - Nephro diabétique
 
-48. La néphropathie diabétique << Stade 1 de Mogensen » chez le diabétique type 1 se traduit par :
+48. La néphropathie diabétique « Stade 1 de Mogensen » chez le diabétique type 1 se traduit par :
 
 A] Augmentation de la taille des reins.
 B] Augmentation du volume glomérulaire.

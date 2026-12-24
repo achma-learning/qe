@@ -696,7 +696,7 @@ Correction officielle - Normal 2025 Q6 = B,D,E
 7. Comment peut-on évaluer les résultats de l'intervention ?
 
 A] Conduire une étude transversale descriptive
-B] Comparer avec un contexte similaire avecmême intervention
+B] Comparer avec un contexte similaire avec même intervention
 C] Conduire une évaluation normative de l'intervention
 D] Comparer avec une période similaire avec intervention
 E] Evaluer l'efficacité théorique et réelle de l'intervention
@@ -753,7 +753,7 @@ Correction officielle - Normal 2025 Q11 = A,D,E
 
 # Normal 2025 Q12 - Sécurité de soins
 
-12. La stratégie de recherche des causes d'un ElAS doit comprendre :
+12. La stratégie de recherche des causes d'un EIAS doit comprendre :
 
 A] L'usage du modèle de Reason
 B] La recherche des causes profondes
@@ -891,7 +891,7 @@ Correction officielle - Normal 2025 Q23 = A
 
 # Normal 2025 Q24 - SANTE environmental
 
-24. Les preuves scientifiques se sont accumulées en rapport avec le lien entre l'exposition à l'amiante et le mésothéliome. Il s'agit d'une exposition professionnelie au long court pour laquelle la maladie se développe après une période de latence de plusieurs années. L'exposition au tabac est un autre facteur de risque de ce cancer. Par rapport aux carcinogènes du tabac, de quel type d'agents s'agit-il ?
+24. Les preuves scientifiques se sont accumulées en rapport avec le lien entre l'exposition à l'amiante et le mésothéliome. Il s'agit d'une exposition professionnelle au long court pour laquelle la maladie se développe après une période de latence de plusieurs années. L'exposition au tabac est un autre facteur de risque de ce cancer. Par rapport aux carcinogènes du tabac, de quel type d'agents s'agit-il ?
 
 A] Chimique
 B] Physique
@@ -1045,7 +1045,7 @@ Correction officielle - Normal 2025 Q37 = A
 
 # Normal 2025 Q38 - Études cas témoins
 
-38. A partir de cette étude, on peut calculer l'incidence du mésothémiomedans la population générale :
+38. A partir de cette étude, on peut calculer l'incidence du mésothéliome dans la population générale :
 
 A] Vrai
 B] Faux
@@ -1076,7 +1076,7 @@ Correction officielle - Normal 2025 Q40 = C
 
 # Normal 2025 Q41 - Études descriptives
 
-41. Afin d'estimer l'ampleur du tabagisme chez la population marocaine, les autorités de santé publique mènent une étude auprès d'un échantillon aléatoiro de 1000 suiets adultes. La variable principale dans publique mènent une etude auprès d'un échantillon aléatoire de 1000 sujets adultes. La variable principale dans cette étude le fait de fumer tous les jours depuis 6 mois ou plus. Dans l'échantillon, il y avait 260 fumeurs selon la définition considérée. L'échantillon adopté dans cet exemple est un échantillon probabiliste :
+41. Afin d'estimer l'ampleur du tabagisme chez la population marocaine, les autorités de santé publique mènent une étude auprès d'un échantillon aléatoire de 1000 sujets adultes. La variable principale dans cette étude le fait de fumer tous les jours depuis 6 mois ou plus. Dans l'échantillon, il y avait 260 fumeurs selon la définition considérée. L'échantillon adopté dans cet exemple est un échantillon probabiliste :
 
 A] Vrai
 B] Faux
@@ -1099,7 +1099,7 @@ Correction officielle - Normal 2025 Q42 = C
 
 Il s'agit d'une étude :
 
-A. Interventioprielle
+A. Interventionnelle
 B. Étiologique
 C. Evaluative
 D. Descriptive
@@ -1395,7 +1395,7 @@ Correction officielle - juin 2024 Q17 = C,D
 
 # juin 2024 Q18 - Déterminant de santé publique
 
-18. Dans le cadre des fonctions essentielles de santé publique, les fonctions « support >> incluent?
+18. Dans le cadre des fonctions essentielles de santé publique, les fonctions « support » incluent?
 
 A] La protection de la santé
 B] La communication
@@ -1467,7 +1467,7 @@ Correction officielle - juin 2024 Q23 = B
 
 # juin 2024 Q24 - SANTE environmental
 
-24. Les preuves scientifiques se sont accumulées en apport avec le lien entre l'exposition à l'amiante et le mésothéliome. Il s'agit d'une exposition professionnelle au long court pour laquelle la maladie se développe après une période de latence de plusieurs années.Par rapport à l'amiante, de quel type d'agent s'agit-il ?
+24. Les preuves scientifiques se sont accumulées en rapport avec le lien entre l'exposition à l'amiante et le mésothéliome. Il s'agit d'une exposition professionnelle au long court pour laquelle la maladie se développe après une période de latence de plusieurs années.Par rapport à l'amiante, de quel type d'agent s'agit-il ?
 
 A] Physique
 B] Biologique
@@ -1605,7 +1605,7 @@ Correction officielle - juin 2024 Q35 = B
 
 # juin 2024 Q36 - Études cas témoins
 
-36. A partir de cette étude, on peut calculer l'incidence du mésothémiome dans la population générale :
+36. A partir de cette étude, on peut calculer l'incidence du mésothéliome dans la population générale :
 
 A] Vrai
 B] Faux
@@ -2046,7 +2046,7 @@ Correction probable - Novembre 2024 Q24 = D
 
 # Novembre 2024 Q25 - SANTE environmental
 
-25. L'accident de Chernobyl est un accident très connu dans l'histoire des catastrophes environnementales. Il a été causé par une explosion dans une centrale nucléaire en Ukraine. Les radiations ionisantes se sont répandues sur un large périmètre. Les effets sur la santé étaient de différents types: comme le syndrôme d'irradiation aiguë et le cancer de la thyroïde. Figure 1: Différents modèles d'exposition en santé environnementale De quel type d'agent s'agit-il?
+25. L'accident de Chernobyl est un accident très connu dans l'histoire des catastrophes environnementales. Il a été causé par une explosion dans une centrale nucléaire en Ukraine. Les radiations ionisantes se sont répandues sur un large périmètre. Les effets sur la santé étaient de différents types: comme le syndrome d'irradiation aiguë et le cancer de la thyroïde. Figure 1: Différents modèles d'exposition en santé environnementale De quel type d'agent s'agit-il?
 
 A] Chimique
 B] Physique
@@ -2080,7 +2080,7 @@ Correction probable - Novembre 2024 Q27 = A
 
 # Novembre 2024 Q28 - SANTE environmental
 
-28. Le syndrôme d'irradiation aiguë correspond à un effet de santé :
+28. Le syndrome d'irradiation aiguë correspond à un effet de santé :
 
 A] Retardé
 B] Aigu
@@ -2257,7 +2257,7 @@ Correction probable - Novembre 2024 Q43 = B
 
 # Novembre 2024 Q44 - Études cas témoins
 
-44. On cherche à évaluer la relation entre le tabagisme et le syndrôme métabolique. Deux groupes ont été constitués : le premier (groupe des cas) est constitué de 100 patients suivis pour syndrôme métabolique, le deuxième est un groupe témoin constitué également de 100 témoins indemnes de syndrôme métabolique. Les deux échantillons sont constitués de volontaires. Nous avons recherché un antécédent de tabagisme d'au moins 10 paquets années. Le nombre de tabagiques ayant fumé 10 paquets années ou plus, était de 45 dans le groupe des cas et de 15 dans le groupe des témoins. De quel type d'étude s'agit-il ?
+44. On cherche à évaluer la relation entre le tabagisme et le syndrome métabolique. Deux groupes ont été constitués : le premier (groupe des cas) est constitué de 100 patients suivis pour syndrome métabolique, le deuxième est un groupe témoin constitué également de 100 témoins indemnes de syndrome métabolique. Les deux échantillons sont constitués de volontaires. Nous avons recherché un antécédent de tabagisme d'au moins 10 paquets années. Le nombre de tabagiques ayant fumé 10 paquets années ou plus, était de 45 dans le groupe des cas et de 15 dans le groupe des témoins. De quel type d'étude s'agit-il ?
 
 A] Etude de cohorte
 B] Essai clinique randomisé
@@ -2423,7 +2423,7 @@ Correction officielle - Mai 2023 Q7 = E
 8. Concernant les dimensions de la qualité :
 
 A] L'efficience inclut le rapport qualité prix
-B] L'efficience est « délivrer des soins optimaux >>
+B] L'efficience est « délivrer des soins optimaux »
 C] L'efficience est la capacité à atteindre le résultat
 D] L'efficience est la capacité à atteindre des soins opportuns
 E] L'efficacité est synonyme de l'efficacité des soins
@@ -2935,7 +2935,7 @@ Correction officielle - Mai 2022 Q1 = D
 
 # Mai 2022 Q2 - Concept de base en santé publique
 
-2. La notion de santé comme «< capacité d'adaptation » correspond au modèle:
+2. La notion de santé comme « capacité d'adaptation » correspond au modèle:
 
 A] Écologique
 B] Biomédical
@@ -2983,7 +2983,7 @@ Correction officielle - Mai 2022 Q5 = C,D
 
 # Mai 2022 Q6 - Déterminant de santé publique
 
-6. Dans le cadre des fonctions essentielles de santé publique, les fonctions « support >> incluent ?
+6. Dans le cadre des fonctions essentielles de santé publique, les fonctions « support » incluent ?
 
 A] La protection de la santé
 B] La gestion des urgences sanitaires
@@ -3019,7 +3019,7 @@ Correction officielle - Mai 2022 Q8 = C
 
 # Mai 2022 Q9 - Déterminant de santé publique
 
-9. Concernant les « habitudes de vie »> en tant que déterminants:
+9. Concernant les « habitudes de vie » en tant que déterminants:
 
 A] Elles correspondent à des choix individuels
 B] Elles sont incontrôlables par les individus
@@ -3149,14 +3149,14 @@ Correction officielle - Mai 2022 Q19 = A,E
 
 20. La randomisation est une technique utilisée dans les études cas-témoins pour constituer deux groupes comparables de malades et de non-malades:
 
-A] Vral
+A] Vrai
 B] Faux
 
 Correction officielle - Mai 2022 Q20 = B
 
 # Mai 2022 Q21 - Études descriptives
 
-21. Afin d'estimer l'ampleur du surpoids au niveau de la ville de Marrakech, un chercheur a mené une étude auprès d'un échantillon accidentel de 1000 sujets adultes jeunes (âgés de 18-25 ans). Les variables principales dans cette étude étaient le poids et la taille. Par la suite, l'indice de masse corporelle a été calculé et les sujets ont été classés en : poids normal/surpoids. Dans l'échantillon, Il y avait 350 personnes en surpoids. La variable « poids >> correspond à une question:
+21. Afin d'estimer l'ampleur du surpoids au niveau de la ville de Marrakech, un chercheur a mené une étude auprès d'un échantillon accidentel de 1000 sujets adultes jeunes (âgés de 18-25 ans). Les variables principales dans cette étude étaient le poids et la taille. Par la suite, l'indice de masse corporelle a été calculé et les sujets ont été classés en : poids normal/surpoids. Dans l'échantillon, Il y avait 350 personnes en surpoids. La variable « poids » correspond à une question:
 
 A] Ouverte
 B] Fermée
@@ -3491,7 +3491,7 @@ Correction officielle - Mai 2022 Q49 = A,B,D
 
 50. Suite à la revue des dossiers des patientes hospitalisées au service, il s'est avéré que les résultats des bilans ne sont pas notés dans 60% des dossiers choisis au hasard. Nous pouvons conclure que le facteur humain est la cause évidente du problème de retard de prise en charge chirurgicale de Mme F.N.
 
-A] Vral
+A] Vrai
 B] Faux
 
 Correction officielle - Mai 2022 Q50 = B
@@ -3959,7 +3959,7 @@ Correction officielle - Mai 2021 Q39 = C
 
 # Mai 2021 Q40 - Études cas témoins
 
-40. Par la suite, ce chercheur s'est intéressé aux facteurs de risque de développer le diabète. Il a mené une autre étude où il a recruté les 52 patients diabétiques et les a comparés avec un autre groupe de 52 personnes non diabétiques. Il a posé des questions concernant leurs antécédents et expositions antérieurs. Les données sont résumés dans le tableau suivant: Pour compléter les données du tableau, la valeur de Xest?
+40. Par la suite, ce chercheur s'est intéressé aux facteurs de risque de développer le diabète. Il a mené une autre étude où il a recruté les 52 patients diabétiques et les a comparés avec un autre groupe de 52 personnes non diabétiques. Il a posé des questions concernant leurs antécédents et expositions antérieurs. Les données sont résumés dans le tableau suivant: Pour compléter les données du tableau, la valeur de X est ?
 
 A] 19
 B] 20
@@ -4146,7 +4146,7 @@ Correction officielle - Mai 2020 Q5 = A,D,E
 
 # Mai 2020 Q6 - Intervention de santé
 
-6. Mme Fatima âgée de 57 ans, diabétique de type 2 sous insuline depuis 10 ans a été adressée par le médecin du centre de santé au Centre Hospitaller Interrégionalpour une symptomatologie digestive présente depuis une semaine n'ayant pas répondu au traitement symptomatique. Mme Fatima est sans couverture médicale. Lors de la consultation effectuée par un endocrinologue,le médecin a décidé d'hospitaliser la patiente. L'offre de soins au Maroc est régie par un ensemble de principes. Quel principe fait défaut dans la description du cas?:
+6. Mme Fatima âgée de 57 ans, diabétique de type 2 sous insuline depuis 10 ans a été adressée par le médecin du centre de santé au Centre Hospitalier Interrégional pour une symptomatologie digestive présente depuis une semaine n'ayant pas répondu au traitement symptomatique. Mme Fatima est sans couverture médicale. Lors de la consultation effectuée par un endocrinologue,le médecin a décidé d'hospitaliser la patiente. L'offre de soins au Maroc est régie par un ensemble de principes. Quel principe fait défaut dans la description du cas?:
 
 A] L'égalité
 B] La solidarité
@@ -4215,7 +4215,7 @@ Correction officielle - Mai 2020 Q11 = A,B,C
 
 # Mai 2020 Q12 - Sécurité de soins
 
-12. A partir de l'étude du cas, vous pouvez confirmer que le « service d'endocrinologie surchargé »> (absence de place pour Mme Fatima) est un facteur patent à l'origine de l'événement indésirable:
+12. A partir de l'étude du cas, vous pouvez confirmer que le « service d'endocrinologie surchargé » (absence de place pour Mme Fatima) est un facteur patent à l'origine de l'événement indésirable:
 
 A] Qui
 B] Non
@@ -4276,7 +4276,7 @@ Correction officielle - Mai 2020 Q16 = B,D
 
 A] L'accent est mis sur les atteintes physiques
 B] L'importance est donnée aux aspects sociaux de la santé
-C] Il y a un saut qualitatif du statut << non malade >> au statut << malade >>
+C] Il y a un saut qualitatif du statut « non malade » au statut « malade »
 D] La prévention est favorisée par rapport au traitement
 E] L'adoption d'une conception positive de la santé
 
@@ -4485,7 +4485,7 @@ Correction officielle - Mai 2020 Q34 = B
 
 # Mai 2020 Q35 - Études descriptives
 
-35. Pour son sujet de thèse, un étudiant de 7ème année s'est posé la question de recherche suivante: Est-ce que les étudiants provenant du milieu urbain ont plus tendance à faire une spécialité comme choix de carrière alors que ceux provenant du milieu rural ont tendance à choisir la médecine générale à l'issue de leurs études? Il a décidé de constituer 2 échantillons de 100 sujets chacun, diplômés de la faculté de médecine de Marrakech. Le premier échantillon est composé de diplômés ayant intégré la fonction publique en tant que médecins généralistes ; le deuxième échantillon est composé de diplômés ayant passé le concours de résidanat dans différentes spécialités. Il a développé un questionnaire incluant entre autres, les 3 questions suivantes : 1-Précisez votre choix de carrière: médecine générale/spécialité 2-Avant de vous inscrire à la faculté de médecine, vous habitlez dans le milieu : rural urbain 3- Qu'est ce qui a motivé votre choix de carrière ? Il a administré le questionnaire aux médecins diplômés de son entourage ayant accepté de participer à son étude. Il a continué son recrutement Jusqu'à obtention de 100 sujets dans chaque groupe. Après analyse des résultats, l'étudiant obtient le tableau suivant: Les questions fermées dans un questionnaire:
+35. Pour son sujet de thèse, un étudiant de 7ème année s'est posé la question de recherche suivante: Est-ce que les étudiants provenant du milieu urbain ont plus tendance à faire une spécialité comme choix de carrière alors que ceux provenant du milieu rural ont tendance à choisir la médecine générale à l'issue de leurs études? Il a décidé de constituer 2 échantillons de 100 sujets chacun, diplômés de la faculté de médecine de Marrakech. Le premier échantillon est composé de diplômés ayant intégré la fonction publique en tant que médecins généralistes ; le deuxième échantillon est composé de diplômés ayant passé le concours de résidanat dans différentes spécialités. Il a développé un questionnaire incluant entre autres, les 3 questions suivantes : 1-Précisez votre choix de carrière: médecine générale/spécialité 2-Avant de vous inscrire à la faculté de médecine, vous habitiez dans le milieu : rural urbain 3- Qu'est ce qui a motivé votre choix de carrière ? Il a administré le questionnaire aux médecins diplômés de son entourage ayant accepté de participer à son étude. Il a continué son recrutement Jusqu'à obtention de 100 sujets dans chaque groupe. Après analyse des résultats, l'étudiant obtient le tableau suivant: Les questions fermées dans un questionnaire:
 
 A] Sont rapides à remplir
 B] Sont faciles à interpréter
@@ -4541,7 +4541,7 @@ Correction officielle - Mai 2020 Q39 = A
 
 40. L'étude décrite permettra de calculer la prévalence du choix de la médecine générale chez les diplômés de la faculté de médecine de Marrakech.
 
-A] Vral
+A] Vrai
 B] Faux
 
 Correction officielle - Mai 2020 Q40 = B
@@ -4553,7 +4553,7 @@ Correction officielle - Mai 2020 Q40 = B
 A] Etude de cohorte
 B] Essai clinique randomisé
 C] Etude cas-témoins
-D] Étudetransversale
+D] Étude transversale
 E] Etude exposés - non exposés
 
 Correction officielle - Mai 2020 Q41 = C
@@ -5094,7 +5094,7 @@ Correction officielle - Mai 2019 Q36 = B,C
 
 # Mai 2019 Q37 - Étude cohorte
 
-37. A partir de cette étude, on peut calculer l'incidence du cancer du poumon chez les personnes quiconsomment l'alcool:
+37. A partir de cette étude, on peut calculer l'incidence du cancer du poumon chez les personnes qui consomment l'alcool:
 
 A] Vrai
 B] Faux
@@ -5231,11 +5231,11 @@ Correction officielle - Mai 2019 Q48 = B,C,D
 
 # Mai 2019 Q49 - Prévention et promotion de santé
 
-49. Chez un diabétique sous insuline (18 unités par jour) se rendant à partir de New yorka Casablanca avec escale de 2H puis départ vers dubai quelle dose d'insuline doit il prendre à chaque étape (casablanca et dubai) hormis les mesures hygiénodiététiques
+49. Chez un diabétique sous insuline (18 unités par jour) se rendant à partir de New York à Casablanca avec escale de 2H puis départ vers dubai quelle dose d'insuline doit il prendre à chaque étape (casablanca et dubai) hormis les mesures hygiénodiététiques
 
 A] De New york à Casablanca je réduis ma dose d'insuline nécessaire de 4,5 unités
 B] De New york à Casablanca j'augmente ma dose d'insuline nécessaire de 4,5 unités
-C] De Casablanca à Dubal je réduis ma dose d'insuline nécessaire de 3 unités
+C] De Casablanca à Dubai je réduis ma dose d'insuline nécessaire de 3 unités
 D] De Casablanca à Dubai j'augmente ma dose d'insuline nécessaire de 3 unités
 E] Je ne change pas mes doses d'insuline
 
@@ -5886,10 +5886,10 @@ Correction officielle - Mai 2018 Q3 = D
 
 # Mai 2018 Q4 - Déterminant de santé publique
 
-4. Identifiez la proposition fausse concernant les caractéristiques des déterminants << habitudes de vie »:
+4. Identifiez la proposition fausse concernant les caractéristiques des déterminants « habitudes de vie »:
 
 A] Elles correspondent à des choix individuels
-B] Elles peuvent êtrecontrôléespar les individus
+B] Elles peuvent être contrôlées par les individus
 C] Elles sont modifiables par des interventions adéquates
 D] Elles dépendent de la structure organique de l'homme
 E] Elles ont une influence sur la santé de l'homme
@@ -6063,7 +6063,7 @@ Correction officielle - Mai 2018 Q18 = B
 
 # Mai 2018 Q19 - SANTE environmental
 
-19. Quellevole d'entrée est impliquée lors de l'exposition à ces aérosols?
+19. Quelle voie d'entrée est impliquée lors de l'exposition à ces aérosols?
 
 A] Inhalation
 B] Ingestion
@@ -6100,7 +6100,7 @@ Correction officielle - Mai 2018 Q21 = D
 22. Les questions fermées dans un questionnaire :
 
 A] Sont rapides à remplir
-B] Sont difficile àinterpréter
+B] Sont difficile à interpréter
 C] Sont simples à coder
 D] Limitent la liberté d'expression du sujet
 E] Toutes les réponses sont fausses
@@ -6377,7 +6377,7 @@ Correction officielle - Mai 2018 Q45 = B
 A] Réduction de sodium à moins de 7g/]
 B] Perte de poids chez un sujet en surpoids ou obèse
 C] Activité physique de type aérobie adaptée 150 mn/semaine
-D] Activité physique de type anaéroble adaptée 150 mn/semaine
+D] Activité physique de type anaérobie adaptée 150 mn/semaine
 E] Régime alimentaire riche en fruits et légumes
 
 Correction officielle - Mai 2018 Q46 = B,C,E
@@ -6412,7 +6412,7 @@ Correction officielle - Mai 2018 Q48 = B,C,D
 
 A] Eviter du voyage en avion dans son état actuel
 B] Eviter tout vaccin quel que soit sa destination
-C] Prendre une chimioproplylaxie antipaludienne si elle voyage dans un pays en zone II
+C] Prendre une chimioprophylaxie antipaludienne si elle voyage dans un pays en zone II
 D] Prendre le vaccin contre la fièvre jaune si elle voyage en zone d'endémie
 E] Ne pas prendre de vaccin contre la méningite communautaire si elle se rend en zone d'endémie
 
@@ -6423,9 +6423,9 @@ Correction officielle - Mai 2018 Q49 = A
 50. Quelle est la ou les stratégie(s) de chimioprophylaxie antipaludienne pour un voyage d'un homme de plus de 50KG, se rendant dans un pays du groupe II selon l'OMS
 
 A] 1cp de Mefloquine/j la veille du départ, le séjour et 4 semaines après le retour
-B] 2 cp de proguanil 100mg et un cp de cloroquine 100mg la veille du départ, le séjour et 4 semaines après le retour
-C] 2 cp de cloroquine 100mg la veille du départ, le séjour et 4 semaines après le retour
-D] 1 cp de cloroquine-proguanil la veille du départ, le séjour et 4 semaines après le retour
+B] 2 cp de proguanil 100mg et un cp de chloroquine 100mg la veille du départ, le séjour et 4 semaines après le retour
+C] 2 cp de chloroquine 100mg la veille du départ, le séjour et 4 semaines après le retour
+D] 1 cp de chloroquine-proguanil la veille du départ, le séjour et 4 semaines après le retour
 E] 1 cp de Atovaquone + proguanil la veille du départ, le séjour et 4 semaines après le retour
 
 Correction officielle - Mai 2018 Q50 = B,D

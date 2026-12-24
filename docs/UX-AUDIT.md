@@ -115,6 +115,12 @@ question and a "Due today (N)" entry on the dashboard.
 One JSON blob of all `qe:*` keys → download/upload. Critical for a device-bound,
 offline tool (backup + move between machines). ~40 lines, no deps.
 
+**R6 — Poly d'exam for every semester** _(in progress: S9 and S10 done)_
+`poly.html` offers printable compilations per module in three versions: **Texte**
+(typeset), **Original** (cleaned scans), **Par cours** (text only, questions grouped
+by lesson, not started). Order: S6, then the other semesters, then Par cours.
+Watch the 1 GB limit of GitHub Pages (S9 + S10 = about 400 MB of site).
+
 **R5 — Cross-module "Theme browser"** (already a README TODO)
 Re-mix questions by topic tag across exams using `QE_TOPICS`.
 

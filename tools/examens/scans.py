@@ -8,13 +8,34 @@ def bilevel(doc, p):
     im = doc[p-1].get_images()
     return bool(im) and sum(i[4] == 1 for i in im) > len(im)/2
 
-def clean(doc, p, rot=0, dpi=None, masques=()):
-    bw = bilevel(doc, p); dpi = dpi or (300 if bw else 200)
+def renforce(a, k):
+    """page très grise ou piquée (photo froissée, photocopie de photocopie) : l'encre est mesurée par rapport au
+    grain qui l'entoure, l'encre pâle est relevée là où le fond est propre. Aucune lettre n'est supprimée."""
+    H, W = a.shape; plein = lambda m, o: nd.zoom(m, (H/m.shape[0], W/m.shape[1]), order=o)
+    t = a[::2, ::2]
+    bg = plein(nd.gaussian_filter(nd.percentile_filter(t, 88, size=int(23*k)|1), 6*k), 1)
+    D = nd.gaussian_filter(np.clip(1-a/np.maximum(bg, 40), 0, 1), k)
+    L = plein(nd.gaussian_filter(nd.percentile_filter(D[::4, ::4], 55, size=int(17*k)|1), 4*k), 1)      # densité du grain
+    u = D[:H//8*8, :W//8*8].reshape(H//8, 8, W//8, 8).max((1, 3))
+    hi = plein(nd.gaussian_filter(nd.percentile_filter(u, 90, size=int(15*k)|1), 5*k), 1)                 # noirceur du texte voisin
+    g = 1+(np.clip(.62/np.maximum(hi, .12), 1, 3.2)-1)*np.clip(1-L/.12, 0, 1)
+    e = np.clip((g*(D-1.15*L)-(.045+.045*np.clip(L/.08, 0, 1)))/(.34*(1-.45*L)), 0, 1)
+    ink = e > .25; lab, n = nd.label(ink, np.ones((3, 3)))
+    if n:                                        # poussières : très petites taches loin de toute ligne de texte
+        ar = np.bincount(lab.ravel()); big = (ar >= 60*k*k)[lab] & ink
+        dm = nd.maximum(nd.uniform_filter(big.astype(np.float32), (int(15*k)|1, int(45*k)|1)), lab, np.arange(n+1))
+        kill = ((ar < 20*k*k) & (dm < .025)) | ((ar < 50*k*k) & (dm < .008)); kill[0] = False
+        e[nd.binary_dilation(kill[lab], iterations=2) & ~nd.binary_dilation(big, iterations=2)] = 0
+    return (255*(1-e)).astype(np.float32)
+
+def clean(doc, p, rot=0, dpi=None, masques=(), fort=False):
+    bw = not fort and bilevel(doc, p); dpi = dpi or (300 if bw else 200)
     x = doc[p-1].get_pixmap(dpi=dpi, colorspace='gray', alpha=False)
     a = np.frombuffer(x.samples, np.uint8).reshape(x.height, x.stride)[:, :x.width].astype(np.float32)
     if rot: a = np.rot90(a, -rot//90)
     k = dpi/100
-    if not bw:                                   # fond gris/ombres -> blanc
+    if fort: a = renforce(a, dpi/200)
+    elif not bw:                                 # fond gris/ombres -> blanc
         s = a[::4, ::4]
         bg = nd.gaussian_filter(nd.percentile_filter(s, 85, size=int(16*k)|1), 6*k)
         bg = nd.zoom(bg, (a.shape[0]/bg.shape[0], a.shape[1]/bg.shape[1]), order=1)

@@ -1,0 +1,93 @@
+{
+ "_doc": "Réponses officielles d'une question identique d'une autre session (énoncé et cinq propositions comparés un à un). Écartées volontairement : 18, 19, 20 (une proposition change) et 37 (le poids du patient change, donc la dose).",
+ "syn Septembre 2025 (2e session)": {
+  "7": [
+   "C",
+   "Mai 2021 Q15"
+  ],
+  "8": [
+   "ABD",
+   "Rattrapage 2026 Q4"
+  ],
+  "9": [
+   "AE",
+   "Juin 2025 Q4"
+  ],
+  "11": [
+   "BCD",
+   "Mai 2021 Q17"
+  ],
+  "12": [
+   "ABCE",
+   "Juin 2025 Q2"
+  ],
+  "14": [
+   "BD",
+   "Juin 2025 Q23"
+  ],
+  "15": [
+   "BE",
+   "Mai 2024 Q21"
+  ],
+  "16": [
+   "ABD",
+   "Juin 2025 Q25"
+  ],
+  "17": [
+   "ABC",
+   "Juin 2025 Q26"
+  ],
+  "21": [
+   "D",
+   "Rattrapage 2026 Q48"
+  ],
+  "22": [
+   "D",
+   "Mai 2026 Q29"
+  ],
+  "23": [
+   "AB",
+   "Mai 2024 Q18"
+  ],
+  "24": [
+   "CD",
+   "Rattrapage 2026 Q11"
+  ],
+  "25": [
+   "ADE",
+   "Rattrapage 2026 Q12"
+  ],
+  "26": [
+   "C",
+   "Juin 2025 Q29"
+  ],
+  "27": [
+   "E",
+   "Rattrapage 2026 Q14"
+  ],
+  "28": [
+   "E",
+   "Mai 2024 Q24"
+  ],
+  "29": [
+   "D",
+   "Mai 2024 Q25"
+  ],
+  "30": [
+   "ABE",
+   "Mai 2024 Q26"
+  ],
+  "31": [
+   "ABCDE",
+   "Mai 2024 Q27"
+  ],
+  "36": [
+   "B",
+   "Juin 2023 Q30"
+  ],
+  "38": [
+   "B",
+   "Mai 2026 Q5"
+  ]
+ }
+}
