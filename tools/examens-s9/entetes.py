@@ -78,12 +78,5 @@ TABLEAUX = {('psy', 'Juillet 2022', 44): [('', 'Dénomination Commune Internatio
   ('A', 'Amitriptyline', 'Laroxyl°', '75 – 150'), ('B', 'Escitalopram', 'Seroplex°', '10 – 20'), ('C', 'Fluoxetine', 'Prozac°', '50 – 200'),
   ('D', 'Paroxetine', 'Deroxat°', '50 – 200'), ('E', 'Venlafaxine', 'Effexor°', '75 – 150')]}
 FIGURES = {('urg', 'Janvier 2022', 13): ('urgN', 56, .143, .4255, .459, .683)}
-# coquilles de la banque relevées en comparant au scan (la réponse officielle ne change pas) : (question, option) -> (avant, après)
-COQUILLES = {('gyn', 'Février 2025', 11, 'D'): ("l'hypocoagulabilité", "hypercoagulabilité"),
-             ('gyn', 'Février 2020', 3, 'B'): ("l'hypo oestrogénie", "l'hyper-estrogénie")}
-# artefacts d'OCR restés dans la banque (motif -> texte)
-ARTEFACTS = [(r'repouse fausse', 'réponse fausse'), (r'otorthée', 'otorrhée'), (r"buLles d' air", "bulles d'air"), (r'celulite', 'cellulite'), (r'\bfotale', 'fœtale'),
-  (r'angiopatbie', 'angiopathie'), (r'\bIors\b', 'lors'), (r'bêtaHcg', 'bêta-HCG'), (r'semames', 'semaines'), (r'prlmigeste', 'primigeste'), (r'obligatolre', 'obligatoire'),
-  (r'\bvole basse', 'voie basse'), (r'pelvirnétrie', 'pelvimétrie'), (r'confinnée', 'confirmée'), (r'ménoPause', 'ménopause'), (r'abandances', 'abondances'), (r'Schizophrenic\b', 'Schizophrénie'),
-  (r'anhedonic\b', 'anhédonie'), (r'à la manic\b', 'à la manie'), (r'HCOz™', 'HCO3⁻'), (r'gastdque', 'gastrique'), (r'infonnation', 'information'), (r'Néc~ssitent', 'Nécessitent'),
-  (r'chnrge', 'charge'), (r'Mauvaise observation du', 'Mauvaise observance du'), (r'(mmol|mg|\dg) ?/[1I]\b', r'\1/l'), (r'\s*[·|]\s*$', ''), (r'\s*• ', '\n• ')]
+# mise en page du texte de la banque : unités « /1 » ou « /I » lues à la place de « /l », points parasites, puces à la ligne
+ARTEFACTS = [(r'(mmol|mg|\dg) ?/[1I]\b', r'\1/l'), (r'\s*[·|]\s*$', ''), (r'\s*• ', '\n• ')]

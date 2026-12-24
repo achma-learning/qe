@@ -1262,7 +1262,7 @@ Correction officielle - Février 2025 Q2 = A,C (Rectifiée — grille : B,D,E)
 
 3. Au cours d'une alloimmunisation foetomaternelle (AFM) :
 
-A] Les hématies fotales passent dans 45% la circulation maternelle au cours du 3eme trimestre
+A] Les hématies fœtales passent dans 45% la circulation maternelle au cours du 3eme trimestre
 B] Le risque de passage des hématies fœtales est maximal pendant l'accouchement
 C] Les alloAc concernés au cours d'une première grossesse sont les Ig A
 D] Le système C et E peuvent être concernés
@@ -1298,8 +1298,8 @@ Correction officielle - Février 2025 Q5 = B
 
 6. Au cours de la formation du liquide amniotique (LA) :
 
-A] La voie de production concerne uniquement la diurèse fotale à partir de 10 SA
-B] La déglutition fotale est la principale voie de production du LA
+A] La voie de production concerne uniquement la diurèse fœtale à partir de 10 SA
+B] La déglutition fœtale est la principale voie de production du LA
 C] Le placenta et le cordon participent à la formation du LA
 D] La voie transmembrannaire est unidirectionnelle
 E] Une production excessive peut résulter d'un myéloméningocèle
@@ -1348,7 +1348,7 @@ Correction officielle - Février 2025 Q9 = A,B,C,E
 
 A] La macrosomie
 B] L'hypoxie foetale
-C] La souffrance fotale
+C] La souffrance fœtale
 D] le retard de croissance in utero
 E] L'accouchement prématuré
 
@@ -1361,7 +1361,7 @@ Correction officielle - Février 2025 Q10 = A,B,C
 A] Le débit cardiaque reste stable
 B] La contractilité du myocarde augmente sous l'effet des oestrogènes
 C] La tension artérielle augmente dès le premier trimestre
-D] Il y a une tendance à l'hypocoagulabilité
+D] Il y a une tendance à l'hypercoagulabilité
 E] Il y a une augmentation des facteurs de coagulation.
 
 Correction officielle - Février 2025 Q11 = B,E
@@ -1566,7 +1566,7 @@ A] Est une présentation dystocique
 B] Nécessite toujours une césarienne
 C] Est très fréquente au cours de l'accouchement prématuré
 D] Peut être due à une malformation utérine
-E] Se complique toujours de souffrance fotale aigue
+E] Se complique toujours de souffrance fœtale aigue
 
 Correction officielle - Février 2025 Q28 = C,D
 
@@ -1574,7 +1574,7 @@ Correction officielle - Février 2025 Q28 = C,D
 
 29. Les facteurs de mauvais pronostic de l'accouchement du siège sont :
 
-A] La déflexion de la tête fotale
+A] La déflexion de la tête fœtale
 B] La multiparité
 C] L'obésité maternelle
 D] Une taille maternelle de 140 cm
@@ -1611,7 +1611,7 @@ Correction officielle - Février 2025 Q31 = A,C,E
 32. En cas de menace d'accouchement prématurée :
 
 A] L'echographie endovaginale permet de poser le diagnostic.
-B] L'hospitalisation est la régle quelque soit la longueur du col utérin.
+B] L'hospitalisation est la règle quelque soit la longueur du col utérin.
 C] La réalisation d'une hémoculture est obligatoire.
 D] Le recours aux marqueurs biochimiques est obligatoire pour poser le diagnostic.
 E] l'échographie obstétricale permet de faire le bilan étiologique.
@@ -5033,7 +5033,7 @@ Correction officielle - Janvier 2023 Q14 = A,C,E
 
 # Janvier 2023 Q15 - diabete et grossesse
 
-15. Cas clinique QCM Madame S., 30 ans, a un diabète de type 1 depuis l'âge de 15 ans. Celui-ci est correctement équilibré par une insulinothérapie. Le bilan des complications dégénératives était négatif 2 ans auparavant. Elle souhaite être enceinte. Les cycles menstruels sont réguliers de 28 jours sous contraception orale par micro-progestatif continu. Quel(s) examen(s) est (sont) à réaliser pour dépister les complications de microangiopatbie du diabète?
+15. Cas clinique QCM Madame S., 30 ans, a un diabète de type 1 depuis l'âge de 15 ans. Celui-ci est correctement équilibré par une insulinothérapie. Le bilan des complications dégénératives était négatif 2 ans auparavant. Elle souhaite être enceinte. Les cycles menstruels sont réguliers de 28 jours sous contraception orale par micro-progestatif continu. Quel(s) examen(s) est (sont) à réaliser pour dépister les complications de microangiopathie du diabète?
 
 A] électrocardiogramme
 B] fond d'œil
@@ -5045,7 +5045,7 @@ Correction officielle - Janvier 2023 Q15 = A,B,D,E
 
 # Janvier 2023 Q16 - diabete et grossesse
 
-16. L'HbAlc était de 9 % Iors du bilan. Malgré vos conseils, Mme S. est enceinte le mois suivant . Quel(s) est (sont) la (les) malformation (s) congénital(s) associé(s) à une HbAlc de 9 % en periconceptionnel ?
+16. L'HbA1c était de 9 % lors du bilan. Malgré vos conseils, Mme S. est enceinte le mois suivant . Quel(s) est (sont) la (les) malformation (s) congénital(s) associé(s) à une HbA1c de 9 % en periconceptionnel ?
 
 A] malformations cardiaques
 B] malformations rénales
@@ -5093,7 +5093,7 @@ Correction officielle - Janvier 2023 Q19 = A,B,C,D
 
 # Janvier 2023 Q20 - grossesse extra uterine
 
-20. Un taux de bêtaHcg à 1000UI/L avec une échographie endovaginale qui montre un utérus vide, il peut s'agir:
+20. Un taux de bêta-HCG à 1000UI/L avec une échographie endovaginale qui montre un utérus vide, il peut s'agir:
 
 A] D'une grossesse extra-utérine
 B] D'une grossesse intra-utérine
@@ -5120,7 +5120,7 @@ Correction officielle - Janvier 2023 Q21 = C,D
 22. Devant des métrorragies avec un retard de règles de 6 semaines, quels diagnostics évoquerez-vous ?
 
 A] Une menace d'avortement
-B] Une môle hydatifonne
+B] Une môle hydatiforme
 C] Une grossesse extra-utérine
 D] Un cancer du col utérin associé à une grossesse
 E] Un fibrome utérin
@@ -5373,7 +5373,7 @@ Correction officielle - Janvier 2023 Q42 = B,C,E
 
 A] La Pression Artérielle Augmente Au 1er Trimestre
 B] Le volume plasmatique baisse tout au long de la grossesse .
-C] L'hormone cborionique gonadotrope (HCG) est sécrété par le corps jaune jusqu'à 12 semames de grossesse
+C] L'hormone chorionique gonadotrope (HCG) est sécrété par le corps jaune jusqu'à 12 semaines de grossesse
 D] Le surfactant pulmonaire est sécrété à partir de 20 SA
 E] les facteurs de coagulation baissent au 3ème trimestre
 
@@ -5529,7 +5529,7 @@ Correction officielle - Juin 2023 Q5 = B,D
 
 # Juin 2023 Q6 - Contraception
 
-6. Quelles sont les 2 principales contre-Indications de Ia contraception hormonale
+6. Quelles sont les 2 principales contre-Indications de la contraception hormonale
 
 A] L'obésité
 B] La multiparité
@@ -5761,7 +5761,7 @@ Correction officielle - Juin 2023 Q24 = B,C,D,E
 
 A] sont liées à l'HPV
 B] Risquent de progresser vers l'invasion
-C] Peuvent s'associer à un lichen scléreux atrophlque
+C] Peuvent s'associer à un lichen scléreux atrophique
 D] Sont des VIN de bas grade
 E] Aucune réponse n'est juste Obstétrique :
 
@@ -5781,7 +5781,7 @@ Correction officielle - Juin 2023 Q26 = A
 
 # Juin 2023 Q27 - infection urinaire et grossesse
 
-27. Une prlmigeste asymptomatique de 20 ans à 16 semaines de gestation se présente pour sa première visite prénatale et un ECBU montrant un taux de BGN > 10^5 /ml.
+27. Une primigeste asymptomatique de 20 ans à 16 semaines de gestation se présente pour sa première visite prénatale et un ECBU montrant un taux de BGN > 10^5 /ml.
 il s'agit
 
 A] Cystite
@@ -5866,7 +5866,7 @@ Correction officielle - Juin 2023 Q33 = A,C
 
 # Juin 2023 Q34 - maladie trophoblastique gestationelle
 
-34. Quels sont les signes échographlques d'une môle hydatiforme complète :
+34. Quels sont les signes échographiques d'une môle hydatiforme complète :
 
 A] Aspect d'un pseudosac intra-utérin
 B] Sac intra-utérin sans embryon visible
@@ -5928,7 +5928,7 @@ Correction officielle - Juin 2023 Q38 = A,B,C,D
 
 39. Dans la prise en charge de I'AFM :
 
-A] L'amniocentèse est obligatolre avant toute décision
+A] L'amniocentèse est obligatoire avant toute décision
 B] Le doppler cérébral permet d'apprécier le degré d’anémie fœtale
 C] La décision d'extraction peut uniquement porter sur le titrage des AC
 D] Il ne faut extraire qu'en cas d'apparition de l'anasarque foetoplacentaire
@@ -5989,10 +5989,10 @@ Correction officielle - Juin 2023 Q43 = C,E
 44. Dans la cardiopathie au cours de la grossesse :
 
 A] La consultation préconceptionnelle bien faite améliore le pronostic
-B] La patiente a un risque supplémentaire de maladie thromboembollque
+B] La patiente a un risque supplémentaire de maladie thromboembolique
 C] La période de la délivrance n'expose à aucun risque pour la femme
 D] La dilatation valvulaire percutanée au cours de la grossesse est contre indiquée
-E] L'accouchement par vole basse est à privilégier
+E] L'accouchement par voie basse est à privilégier
 
 Correction officielle - Juin 2023 Q44 = A,B,E
 
@@ -6061,7 +6061,7 @@ Correction officielle - Juin 2023 Q49 = B
 50. Quelle est l'attitude thérapeutique la plus adaptée.
 
 A] Faire une césarienne.
-B] Tenter l'accouchement par vole basse.
+B] Tenter l'accouchement par voie basse.
 C] La tocolyse.
 D] La corticothérapie.
 E] L'hospitalisation avec surveillance du bien être foetal
@@ -6076,7 +6076,7 @@ Correction officielle - Juin 2023 Q50 = A
 
 1. Une patiente de 25 ans se présente pour des douleurs pelviennes sur une grossesse de 9 semaines d'aménorrhée. L'interrogatoire retrouve une notion de métrorragies de moyenne abondance suivie d'une expulsion d'un produit. L'examen retrouve un col admettant un doigt et un saignement minime. Ce tableau correspond à :
 
-A] Môle hydatifonne
+A] Môle hydatiforme
 B] Menace d'avortement
 C] Un avortement incomplet
 D] Un avortement en cours
@@ -6103,7 +6103,7 @@ Correction officielle - Janvier 2022 Q2 = B
 A] Une césarienne systématique s'il s'agit d'une grossesse macrosomie
 B] Faire une tocolyse
 C] Faire une échographie
-D] N'accepter la voie basse que si la scanno-pelvirnétrie est normale.
+D] N'accepter la voie basse que si la scanno-pelvimétrie est normale.
 E] Faire une césarienne si placenta est fundique antérieur.
 
 Correction officielle - Janvier 2022 Q3 = C
@@ -6341,7 +6341,7 @@ Correction officielle - Janvier 2022 Q22 = A,C,D
 23. Au cours de la surveillance de la grossesse gémellaire :
 
 A] L'échographie du premier trimestre est obligatoire
-B] La chorionicité doit être confinnée au troisième trimestre
+B] La chorionicité doit être confirmée au troisième trimestre
 C] Le syndrome de transfuseur- transfusé est suspecté si discordance du liquide amniotique entre les deux jumeaux
 D] Les modalités et le lieu de l'accouchement doivent être déterminés précocement
 E] La prévention du risque d'accouchement prématuré est nécessaire
@@ -7913,10 +7913,10 @@ Correction officielle - Février 2020 Q2 = A,B,E
 3. Le cancer de l'endomètre :
 
 A] est très fréquent chez la femme en période d'activité génitale
-B] a comme facteur de risque l'hypo oestrogénie relative
+B] a comme facteur de risque l'hyper-estrogénie relative
 C] son traitement est exclusivement chirurgical
 D] l'adénocarcinome endométrioïde à un pronostic meilleur
-E] son diagnostic nécessite toujours un bilan paraclinigue
+E] son diagnostic nécessite toujours un bilan paraclinique
 
 Correction officielle - Février 2020 Q3 = B,D,E
 
@@ -8095,7 +8095,7 @@ Correction officielle - Février 2020 Q17 = B,C
 A] Le terme de son accouchement
 B] Le mode contraceptif après l'accouchement
 C] L'indice de masse corporelle (IMC)
-D] Les antécédents familiaux de ménoPause précoce
+D] Les antécédents familiaux de ménopause précoce
 E] La notion d'hémorragie grave de la délivrance avec transfusion
 
 Correction officielle - Février 2020 Q18 = B,C,D,E
@@ -8162,7 +8162,7 @@ Correction officielle - Février 2020 Q23 = D
 
 # Février 2020 Q24 - grossesse extra uterine
 
-24. Cas clinique : (Questions 24 et 25). Madame K.B. 32 ans se présente pour des métrorragies de petites abandances sur un retard de règles de 10 Jours. L'examen retrouve un col fermé, un pelvis souple et une apyrexie a 37.4C . Les diagnostics à évoquer sont :
+24. Cas clinique : (Questions 24 et 25). Madame K.B. 32 ans se présente pour des métrorragies de petites abondances sur un retard de règles de 10 Jours. L'examen retrouve un col fermé, un pelvis souple et une apyrexie a 37.4C . Les diagnostics à évoquer sont :
 
 A] Un cancer du col
 B] Une grossesse normale
@@ -9310,7 +9310,7 @@ Correction officielle - Décembre 2017 Q18 = A,B,C,E
 
 # Décembre 2017 Q19 - Cardiopathie et grossesse
 
-19. Concemant la grossesse chez la cardiaque
+19. Concernant la grossesse chez la cardiaque
 
 A] Le pronostic dépend du stade de la NYHA de la dyspnée
 B] La chirurgie cardiaque avec radiologie interventionnelle est possible au cours de la grossesse

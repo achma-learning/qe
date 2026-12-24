@@ -8,7 +8,7 @@ from concurrent.futures import ProcessPoolExecutor
 import pymupdf
 import scans
 from sessions import MODULES, TAMPONS
-from entetes import ENTETES, TABLEAUX, FIGURES, COQUILLES, ARTEFACTS
+from entetes import ENTETES, TABLEAUX, FIGURES, ARTEFACTS
 ICI = pathlib.Path(__file__).parent; RAC = ICI.parent.parent; W = pathlib.Path(sys.argv[1]).resolve()
 A4 = (595.28, 841.89); ECH = .925; HAUT = 40   # page d'origine entière, réduite à 92,5 % pour laisser les bandeaux
 F = '/usr/share/fonts/opentype/inter/'; FR, FB = F+'Inter-Medium.otf', F+'Inter-Bold.otf'
@@ -20,13 +20,7 @@ def banque(cle):
     js = (RAC/f'data/{cle}.data.js').read_text()
     code = 'const window={};'+js+';process.stdout.write(JSON.stringify(window.QE_DATA.questions))'
     f = W/f'_{cle}.cjs'; f.write_text(code)
-    Q = json.loads(subprocess.run(['node', str(f)], capture_output=True, text=True, check=True).stdout)
-    mod = next(m for m in MODULES if MODULES[m]['cle'] == cle)
-    for q in Q:
-        for o in q['options']:
-            k = COQUILLES.get((mod, q['exam'], q['qn'], o['letter']))
-            if k: assert k[0] in o['text'] or k[1] in o['text'], o['text']; o['text'] = o['text'].replace(*k)
-    return Q
+    return json.loads(subprocess.run(['node', str(f)], capture_output=True, text=True, check=True).stdout)
 def bruts():
     """réponses particulières de la banque brute : annulées et doubles grilles"""
     o = {}

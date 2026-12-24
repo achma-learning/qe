@@ -4,7 +4,7 @@ Construit les 4 PDF de `docs/examens-s9/` (non déployés), un par module : les 
 session**, avec leur fiche de correction. À ne pas confondre avec `docs/annales-s9/` (QCM classés par cours).
 
 - `sessions.py` — ordre des sessions, pages de chaque scan, origine du corrigé.
-- `entetes.py` — édition texte : examen de la banque, en-tête relevé sur chaque scan, figures, coquilles corrigées à la mise en page.
+- `entetes.py` — édition texte : examen de la banque, en-tête relevé sur chaque scan, figures, retouches de mise en page.
 - `scans.py` — nettoyage pour l'impression N&B (fond blanc, bords noirs, filigrane). La page d'origine reste entière :
   ni recadrage, ni déplacement.
 - `build.py` — sommaire cliquable d'une page, sujets et grilles recomposés à la mise en page de la faculté, signets,
