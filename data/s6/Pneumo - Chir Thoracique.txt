@@ -1,6 +1,6 @@
 Pneumo - Chir Thoracique
 
-total number of question = 699, between Juin 2025 to MAI 2018
+total number of question = 749, between Juin 2025 to MAI 2018
 
 Juin 2025 = 50 Questions
 MAI 2024 = 50 Questions
@@ -16,6 +16,7 @@ JUIN 2020 = 50 Questions
 MAI 2019 = 50 Questions
 JUIN 2019 = 50 Questions
 MAI 2018 = 50 Questions
+Exceptionnelle Décembre 2024 = 50/50 Questions
 
 ---
 
@@ -1879,7 +1880,7 @@ C] La mesure du PH est très importante dans la prise en charge.
 D] Est une urgence thérapeutique
 E] Son traitement se fait en ambulatoire
 
-Correction probable - SEPTEMBRE 2024 Q4 = C,D
+Correction probable - SEPTEMBRE 2024 Q4 = B,C,D
 
 SEPTEMBRE 2024 Q5 - Abcès pulmonaires
 
@@ -1951,7 +1952,7 @@ C] Le poumon est la première localisation chez l'adulte
 D] La sérologie hydatique est toujours positive
 E] Son traitement est surtout chirurgical
 
-Correction probable - SEPTEMBRE 2024 Q10 = A,B,C,E
+Correction probable - SEPTEMBRE 2024 Q10 = A,B,E
 
 SEPTEMBRE 2024 Q11 - Kyste hydatique pulmonaire
 
@@ -2119,7 +2120,7 @@ C] L'image en grelot est objectivée sur la radiographie thoracique
 D] La chirurgie est le traitement de référence
 E] La corticothérapie inhalée est le traitement de référence
 
-Correction probable - SEPTEMBRE 2024 Q24 = A,B,C,D
+Correction probable - SEPTEMBRE 2024 Q24 = A,C,D
 
 SEPTEMBRE 2024 Q25 - pneumopathies interstitielles diffuses
 
@@ -2239,7 +2240,7 @@ C] L'histiocytose X
 D] La tuberculose pulmonaire commune
 E] La pneumopathie d'hypersensibilité
 
-Correction probable - SEPTEMBRE 2024 Q34 = B,C
+Correction probable - SEPTEMBRE 2024 Q34 = A,B,C
 
 SEPTEMBRE 2024 Q35 - asthme
 
@@ -8460,3 +8461,605 @@ D] Facteurs de risque de récidive.
 E] L'opérabilité du patient.
 
 Correction officielle - MAI 2018 Q50 - pneumothorax = A,B,C,D,E
+
+---
+
+Exceptionnelle Décembre 2024 Q1 - infections vih
+
+Patient vivant avec le VIH présente une dyspnée aigue, sa radiographie thoracique objective un syndrome interstitiel. Le diagnostic à évoquer en premier est :
+
+A] Une Pneumocystose
+B] Une pneumonie bactérienne
+C] Un pneumothorax
+D] Un abcès pulmonaire
+E] Une tuberculose pulmonaire commune
+
+Correction officielle - Exceptionnelle Décembre 2024 Q1 - infections vih = A
+
+Exceptionnelle Décembre 2024 Q2 - mycoses et aspergillose
+
+L'hémoptysie chez un ancien tuberculeux doit faire discuter les diagnostics suivants :
+
+A] Une rechute
+B] Un aspergillome
+C] Les dilatations des bronches
+D] Une pleurésie
+E] Une fibrose pulmonaire idiopathique
+
+Correction officielle - Exceptionnelle Décembre 2024 Q2 - mycoses et aspergillose = A,B,C
+
+Exceptionnelle Décembre 2024 Q3 - mycoses et aspergillose
+
+L'aspergillome pulmonaire localisé :
+
+A] Peut être révélé par des hémoptysies
+B] Peut être révélé par une vomique
+C] L'image en grelot est objectivée sur la radiographie thoracique
+D] La chirurgie est le traitement de référence
+E] La corticothérapie inhalée est le traitement de référence
+
+Correction officielle - Exceptionnelle Décembre 2024 Q3 - mycoses et aspergillose = A,C,D
+
+Exceptionnelle Décembre 2024 Q4 - pneumopathies interstitielles diffuses
+
+Les diagnostics à évoquer devant un tableau de PID sont :
+
+A] Une miliaire tuberculeuse
+B] Une sarcoïdose
+C] Un kyste hydatique
+D] Une pneumopathie d'hypersensibilité
+E] Une fibrose pulmonaire idiopathique
+
+Correction officielle - Exceptionnelle Décembre 2024 Q4 - pneumopathies interstitielles diffuses = A,B,D,E
+
+Exceptionnelle Décembre 2024 Q5 - pneumopathies interstitielles diffuses
+
+Le Bilan au cours des PID comporte :
+
+A] Une TDM thoracique HR
+B] Une fibroscopie bronchique
+C] Un bilan immunologique
+D] Une pléthysmographie
+E] Test de marche de 6 min
+
+Correction officielle - Exceptionnelle Décembre 2024 Q5 - pneumopathies interstitielles diffuses = A,B,C,D,E
+
+Exceptionnelle Décembre 2024 Q6 - pneumopathies interstitielles diffuses
+
+L'anomalie fonctionnelle précoce au cours des PID est :
+
+A] Un trouble ventilatoire restrictif
+B] Un trouble ventilatoire obstructif réversible
+C] Un trouble ventilatoire obstructif non réversible
+D] Un trouble ventilatoire mixte
+E] Une baisse de la DLCO
+
+Correction officielle - Exceptionnelle Décembre 2024 Q6 - pneumopathies interstitielles diffuses = E
+
+Exceptionnelle Décembre 2024 Q7 - pneumopathies interstitielles diffuses
+
+La fibrose pulmonaire idiopathique :
+
+A] Survient souvent après 50 ans
+B] Le tabagisme et le reflux sont des facteurs de risque
+C] L'existence des cas familiaux est possible
+D] Les lésions radiologiques prédominent en basal et en sous pleural (aspect en rayon de miel)
+E] Se caractérise par une lymphocytose au LBA
+
+Correction officielle - Exceptionnelle Décembre 2024 Q7 - pneumopathies interstitielles diffuses = A,B,C,D
+
+Exceptionnelle Décembre 2024 Q8 - pneumopathies interstitielles diffuses
+
+Devant une alvéolite lymphocytaire au LBA on peut évoquer :
+
+A] Une sarcoïdose
+B] Une fibrose pulmonaire idiopathique
+C] Une Pneumopathie d'hypersensibilité
+D] Une connectivite (stade précoce)
+E] Une pneumopathie médicamenteuse
+
+Correction officielle - Exceptionnelle Décembre 2024 Q8 - pneumopathies interstitielles diffuses = A,C,D,E
+
+Exceptionnelle Décembre 2024 Q9 - BPCO
+
+Les facteurs de risque de la BPCO sont :
+
+A] Le tabac
+B] La pollution atmosphérique
+C] L'exposition aux biomasses
+D] L'exposition allergénique
+E] Le déficit en alpha 1 antitrypsine
+
+Correction officielle - Exceptionnelle Décembre 2024 Q9 - BPCO = A,B,C,E
+
+Exceptionnelle Décembre 2024 Q10 - BPCO
+
+Le bilan de la BPCO comporte :
+
+A] Une radiographie thoracique
+B] Dosage des IgE spécifiques
+C] Des tests cutanés
+D] Une évaluation cardio-vasculaire
+E] Une spirométrie
+
+Correction officielle - Exceptionnelle Décembre 2024 Q10 - BPCO = A,D,E
+
+Exceptionnelle Décembre 2024 Q11 - BPCO
+
+Le traitement de fond de la BPCO des patients du groupe E est basé sur :
+
+A] Association LABA et LAMA
+B] LABA seul
+C] SABA
+D] Corticothérapie inhalée
+E] Association SABA et corticothérapie inhalée
+
+Correction officielle - Exceptionnelle Décembre 2024 Q11 - BPCO = A
+
+Exceptionnelle Décembre 2024 Q12 - BPCO
+
+L'exacerbation de BPCO est :
+
+A] Dominée par les causes infectieuses
+B] Est traitée par bronchodilatateurs courte durée d'action (SABA)
+C] L'oxygénothérapie est indiquée en cas d'hypoxémie
+D] La VNI est indiquée en cas d'hypercapnie
+E] En rapport avec un pneumothorax
+
+Correction officielle - Exceptionnelle Décembre 2024 Q12 - BPCO = A,B,C,D
+
+Exceptionnelle Décembre 2024 Q13 - pneumopathies interstitielles diffuses
+
+Les PID en rapport avec le tabac sont :
+
+A] La fibrose pulmonaire idiopathique
+B] La pneumopathie desquamative
+C] L'histiocytose X
+D] La tuberculose pulmonaire commune
+E] La pneumopathie d'hypersensibilité
+
+Correction officielle - Exceptionnelle Décembre 2024 Q13 - pneumopathies interstitielles diffuses = A,B,C
+
+Exceptionnelle Décembre 2024 Q14 - asthme
+
+En faveur de l'asthme :
+
+A] L'existence d'une atopie familiale
+B] La recrudescence des symptômes cliniques
+C] Le débit expiratoire de pointe est augmenté
+D] La spirométrie met en évidence un trouble ventilatoire obstructif réversible
+E] La spirométrie met en évidence un trouble ventilatoire restrictif
+
+Correction officielle - Exceptionnelle Décembre 2024 Q14 - asthme = A,B,D
+
+Exceptionnelle Décembre 2024 Q15 - asthme
+
+Le contrôle de l'asthme est basé sur :
+
+A] Les symptômes journaliers
+B] Les symptômes nocturnes
+C] La limitation d'activité
+D] La survenue des exacerbations
+E] La fonction respiratoire (VEMS/DEP)
+
+Correction officielle - Exceptionnelle Décembre 2024 Q15 - asthme = A,B,C,D,E
+
+Exceptionnelle Décembre 2024 Q16 - cancer bronchiques
+
+Devant une opacité hilaire droite irrégulière suspecte isolée chez un patient tabagique, l'examen de première intention à visée étiologique est :
+
+A] La TDM thoracique
+B] La biopsie scanno-guidée
+C] La fibroscopie bronchique
+D] La biopsie ganglionnaire
+E] La biopsie pleurale
+
+Correction officielle - Exceptionnelle Décembre 2024 Q16 - cancer bronchiques = C
+
+Exceptionnelle Décembre 2024 Q17 - pathologie du tabac
+
+Parmi les composants de la cigarette on retrouve :
+
+A] Le CO
+B] La nicotine
+C] Les goudrons
+D] Les irritants
+E] Les allergènes
+
+Correction officielle - Exceptionnelle Décembre 2024 Q17 - pathologie du tabac = A,B,C,D
+
+Exceptionnelle Décembre 2024 Q18 - BPCO
+
+Au cours de la BPCO, la spirométrie :
+
+A] Permet le diagnostic positif
+B] Aide au diagnostic différentiel avec un asthme
+C] Evalue la sévérité de la BPCO
+D] Apprécie le pronostic
+E] Guide le choix thérapeutique
+
+Correction officielle - Exceptionnelle Décembre 2024 Q18 - BPCO = A,B,C,D,E
+
+Exceptionnelle Décembre 2024 Q19 - asthme
+
+Le bilan étiologique de certitude au cours de l'asthme est basé sur :
+
+A] L'interrogatoire
+B] Les tests cutanés
+C] Le dosage des IgE spécifiques
+D] NFS
+E] Les tests de provocation bronchique non spécifique
+
+Correction officielle - Exceptionnelle Décembre 2024 Q19 - asthme = B,C
+
+Exceptionnelle Décembre 2024 Q20 - AAE et pneumopathie d'hypersensibilité
+
+L'exposition aux protéines aviaires est responsable de :
+
+A] Tuberculose pulmonaire commune
+B] Kyste hydatique
+C] Fibrose pulmonaire idiopathique
+D] Pneumopathie d'hypersensibilité
+E] BPCO
+
+Correction officielle - Exceptionnelle Décembre 2024 Q20 - AAE et pneumopathie d'hypersensibilité = D
+
+Exceptionnelle Décembre 2024 Q21 - sarcoidose
+
+La sarcoïdose est :
+
+A] Une granulomatose bénigne
+B] L'atteinte médiastino-pulmonaire est fréquente
+C] L'atteinte extra-pulmonaire est absente
+D] L'atteinte ganglionnaire médiastinale est unilatérale
+E] L'atteinte interstitielle prédomine aux bases et en sous pleural
+
+Correction officielle - Exceptionnelle Décembre 2024 Q21 - sarcoidose = A,B
+
+Exceptionnelle Décembre 2024 Q22 - pneumoconioses
+
+L'exposition à l'amiante expose au risque de :
+
+A] Cancer bronchique
+B] Mésothéliome
+C] Asbestose
+D] Silicose
+E] Kyste hydatique
+
+Correction officielle - Exceptionnelle Décembre 2024 Q22 - pneumoconioses = A,B,C
+
+Exceptionnelle Décembre 2024 Q23 - pleurésies
+
+Une pleurésie exsudative est :
+
+A] Riche en protides
+B] L'aspect du liquide est jaune citrin
+C] Elle peut être d'origine tumorale
+D] La biopsie pleurale n'est pas indiquée dans le bilan étiologique
+E] D'origine mécanique
+
+Correction officielle - Exceptionnelle Décembre 2024 Q23 - pleurésies = A,B,C
+
+Exceptionnelle Décembre 2024 Q24 - pleurésies
+
+Parmi les étiologies des pleurésies transsudatives on retient :
+
+A] La tumeur pleurale secondaire
+B] Le syndrome néphrotique
+C] La cirrhose du foie
+D] L'insuffisance cardiaque gauche
+E] La tuberculose pleurale
+
+Correction officielle - Exceptionnelle Décembre 2024 Q24 - pleurésies = B,C,D
+
+Exceptionnelle Décembre 2024 Q25 - pleurésies
+
+Dans les épanchements pleuraux liquidiens, la ponction pleurale :
+
+A] Elle confirme le diagnostic de la pleurésie
+B] Elle permet une orientation étiologique
+C] Elle peut être un geste thérapeutique
+D] Une radio thorax après ponction n'est pas systématique
+E] Est un geste pouvant être compliqué de pneumothorax
+
+Correction officielle - Exceptionnelle Décembre 2024 Q25 - pleurésies = A,B,C,E
+
+Exceptionnelle Décembre 2024 Q26 - pleurésies
+
+La pleurésie purulente :
+
+A] Est fréquente
+B] Elle survient souvent chez les sujets immunodéprimés
+C] La mesure du PH est très importante dans la prise en charge
+D] Est une urgence thérapeutique
+E] Son traitement se fait en ambulatoire
+
+Correction officielle - Exceptionnelle Décembre 2024 Q26 - pleurésies = B,C,D
+
+Exceptionnelle Décembre 2024 Q27 - Abcès pulmonaires
+
+L'abcès du poumon :
+
+A] Est souvent d'origine bactérienne
+B] Il survient sur un terrain fragile
+C] La fibroscopie bronchique est indiquée dans le bilan
+D] La durée du traitement antibiotique est courte 7-10 jours
+E] La chirurgie est la base du traitement
+
+Correction officielle - Exceptionnelle Décembre 2024 Q27 - Abcès pulmonaires = A,B,C
+
+Exceptionnelle Décembre 2024 Q28 - Abcès pulmonaires
+
+L'abcès du poumon d'origine amibienne :
+
+A] Est souvent de localisation basale droite
+B] Est un abcès d'origine parasitaire
+C] La coloration de la vomique est brun chocolat
+D] On recherche dans les antécédents la notion d'amibiase intestinale
+E] Il répond bien à l'amoxicilline
+
+Correction officielle - Exceptionnelle Décembre 2024 Q28 - Abcès pulmonaires = A,B,C,D
+
+Exceptionnelle Décembre 2024 Q29 - DDB
+
+Parmi les étiologies congénitales des DDB on retient :
+
+A] Le SIDA
+B] La dyskinésie ciliaire primitive
+C] Le RGO [reflux gastroœsophagien]
+D] La mucoviscidose
+E] Les infections respiratoires de l'enfance
+
+Correction officielle - Exceptionnelle Décembre 2024 Q29 - DDB = B,D
+
+Exceptionnelle Décembre 2024 Q30 - DDB
+
+Les complications aigues des DDB on retient :
+
+A] Les hémoptysies
+B] Les surinfections aigues bronchiques
+C] L'insuffisance cardiaque droite
+D] L'amylose rénale
+E] Le retard staturo-pondéral chez l'enfant
+
+Correction officielle - Exceptionnelle Décembre 2024 Q30 - DDB = A,B
+
+Exceptionnelle Décembre 2024 Q31 - DDB
+
+Le traitement chirurgical des DDB est indiqué :
+
+A] Dans les formes localisées compliquées d'hémoptysies
+B] Chez tous les patients présentant des DDB
+C] Dans les formes diffuses
+D] Chez les patients asymptomatiques
+E] Dans les formes localisées compliquées de suppurations bronchiques à répétition
+
+Correction officielle - Exceptionnelle Décembre 2024 Q31 - DDB = A,E
+
+Exceptionnelle Décembre 2024 Q32 - Kyste hydatique pulmonaire
+
+Le kyste hydatique pulmonaire :
+
+A] Est une anthropozoonose
+B] L'homme est un hôte accidentel
+C] Le poumon est la première localisation chez l'adulte
+D] La sérologie hydatique est toujours positive
+E] Son traitement est surtout chirurgical
+
+Correction officielle - Exceptionnelle Décembre 2024 Q32 - Kyste hydatique pulmonaire = A,B,E
+
+Exceptionnelle Décembre 2024 Q33 - Kyste hydatique pulmonaire
+
+Le kyste hydatique pulmonaire compliqué :
+
+A] Est souvent asymptomatique
+B] Une urticaire peut être observée dans ce cas
+C] On recherche dans l'interrogatoire la notion de vomique hydatique
+D] L'aspect radiologique de boulet de canon est caractéristique
+E] La sérologie hydatique est souvent positive
+
+Correction officielle - Exceptionnelle Décembre 2024 Q33 - Kyste hydatique pulmonaire = B,C,E
+
+Exceptionnelle Décembre 2024 Q34 - primo infection TBK
+
+La primo-infection tuberculeuse :
+
+A] Est souvent latente
+B] Au Maroc elle touche surtout les adultes
+C] La kérato-conjonctivite phlycténulaire est évocatrice du diagnostic
+D] Son diagnostic est bactériologique
+E] Elle peut évoluer vers une tuberculose maladie
+
+Correction officielle - Exceptionnelle Décembre 2024 Q34 - primo infection TBK = A,C,E
+
+Exceptionnelle Décembre 2024 Q35 - primo infection TBK
+
+Une IDR à la tuberculine peut être négative dans les situations suivantes :
+
+A] Vaccination par le BCG
+B] Tuberculose maladie
+C] En cas de coïnfection VIH et tuberculose
+D] En cas de traitement par les anti TNF alpha
+E] Primo-infection tuberculeuse
+
+Correction officielle - Exceptionnelle Décembre 2024 Q35 - primo infection TBK = C,D
+
+Exceptionnelle Décembre 2024 Q36 - TBK commune
+
+La tuberculose pulmonaire commune :
+
+A] Est une entité clinique la plus fréquente
+B] Les BK sont souvent présents dans les sécrétions bronchiques
+C] Son diagnostic est surtout bactériologique
+D] Doit être évoquée devant toute pneumopathie non améliorée par les antibiotiques
+E] Le complexe primaire est l'aspect radiologique évocateur
+
+Correction officielle - Exceptionnelle Décembre 2024 Q36 - TBK commune = A,B,C,D
+
+Exceptionnelle Décembre 2024 Q37 - TBK aigue
+
+La tuberculose pulmonaire aigue comporte :
+
+A] La tuberculose pulmonaire commune
+B] La miliaire tuberculeuse
+C] La primo-infection tuberculeuse
+D] La phtisie galopante
+E] La pneumonie caséeuse
+
+Correction officielle - Exceptionnelle Décembre 2024 Q37 - TBK aigue = B,D,E
+
+Exceptionnelle Décembre 2024 Q38 - TBK aigue
+
+La tuberculose pulmonaire aigue :
+
+A] Est une entité clinique rare mais grave
+B] Elle survient sur un terrain fragile
+C] Elle réalise un tableau d'insuffisance respiratoire aigue
+D] Son diagnostic est basé sur des tests immunologiques
+E] Est une urgence thérapeutique
+
+Correction officielle - Exceptionnelle Décembre 2024 Q38 - TBK aigue = A,B,C,E
+
+Exceptionnelle Décembre 2024 Q39 - Tumeurs mediastinales
+
+Une tumeur du médiastin antérieur associée à une myasthénie, vous évoquez [une seule réponse]
+
+A] Un goitre endothoracique
+B] Un choriocarcinome
+C] Un kyste bronchogénique
+D] Un thymome
+E] Un neurofibrome
+
+Correction officielle - Exceptionnelle Décembre 2024 Q39 - Tumeurs mediastinales = D
+
+Exceptionnelle Décembre 2024 Q40 - Tumeurs mediastinales
+
+Une tumeur du médiastin postérieur associée à des taches café au lait, vous évoquez [une seule réponse]
+
+A] Goitre plongeant
+B] Kyste pleuro-péricardique
+C] Un tératome
+D] Un thymome
+E] Neurofibrome
+
+Correction officielle - Exceptionnelle Décembre 2024 Q40 - Tumeurs mediastinales = E
+
+Exceptionnelle Décembre 2024 Q41 - insuffisance respiratoire aigue
+
+Cochez les signes cliniques qui se voient en cas d'hypercapnie :
+
+A] Hypotension artérielle
+B] Vasodilatation cutanée
+C] Astérixis [mouvements anormaux des mains]
+D] Cyanose des lèvres
+E] Somnolence
+
+Correction officielle - Exceptionnelle Décembre 2024 Q41 - insuffisance respiratoire aigue = B,C,E
+
+Exceptionnelle Décembre 2024 Q42 - insuffisance respiratoire aigue
+
+Les étiologies de l'insuffisance respiratoire aigue avec une radiographie thoracique anormale :
+
+A] Pneumopathie extensive bilatérale
+B] Polyradiculonévrite
+C] Œdème aigu du poumon
+D] L'intoxication par le monoxyde de carbone
+E] Pneumothorax droit
+
+Correction officielle - Exceptionnelle Décembre 2024 Q42 - insuffisance respiratoire aigue = A,C,E
+
+Exceptionnelle Décembre 2024 Q43 - insuffisance respiratoire aigue
+
+Un patient de 35 ans opéré il y a 4 jours pour fracture du fémur présente un tableau d'insuffisance respiratoire aigue, l'examen trouve des mollets douloureux quel est le diagnostic le plus probable ?
+
+A] Pneumothorax gauche
+B] Embolie pulmonaire
+C] Exacerbation aigue de BPCO
+D] Asthme aigu grave
+E] Infection au Covid 19
+
+Correction officielle - Exceptionnelle Décembre 2024 Q43 - insuffisance respiratoire aigue = B
+
+Exceptionnelle Décembre 2024 Q44 - pneumothorax
+
+Pneumothorax cataménial :
+
+A] Survient chez la femme âgée de plus de 50 ans
+B] Le côté droit est le plus atteint
+C] Les récidives survenant avec la même chronologie par rapport aux menstruations
+D] Fréquemment associé à une endométriose thoracique
+E] Le traitement des récidives est chirurgical
+
+Correction officielle - Exceptionnelle Décembre 2024 Q44 - pneumothorax = B,C,D,E
+
+Exceptionnelle Décembre 2024 Q45 - pneumothorax
+
+Le traitement du pneumothorax spontané secondaire :
+
+A] Consiste exclusivement à un drainage thoracique
+B] Peut se faire par thoracotomie ou thoracoscopie
+C] La résection des bulles est une des méthodes pour traiter la cause
+D] La pleurectomie consiste à enlever la plèvre viscérale
+E] La chirurgie est indiquée dès le premier épisode
+
+Correction officielle - Exceptionnelle Décembre 2024 Q45 - pneumothorax = B,C,E
+
+Exceptionnelle Décembre 2024 Q46 - pneumothorax
+
+Le pneumothorax spontané primaire :
+
+A] Survient chez les patients porteurs d'une pathologie pulmonaire connue
+B] Survient le plus souvent chez des patients jeunes et tabagiques
+C] Radiologiquement, se traduit par une opacité d'allure liquidienne
+D] Le traitement consiste à un drainage thoracique d'urgence
+E] Le traitement consiste en une chirurgie d'urgence
+
+Correction officielle - Exceptionnelle Décembre 2024 Q46 - pneumothorax = B,D
+
+Exceptionnelle Décembre 2024 Q47 - pneumothorax
+
+Le drainage thoracique :
+
+A] Est la mise en place d'un drain dans la cavité pleurale
+B] Se fait exclusivement dans la région axillaire
+C] Peut être unilatéral ou bilatéral
+D] Nécessite une surveillance quotidienne
+E] Est destiné à évacuer les épanchements pleuraux
+
+Correction officielle - Exceptionnelle Décembre 2024 Q47 - pneumothorax = A,C,D,E
+
+Exceptionnelle Décembre 2024 Q48 - les traumatismes thoraciques
+
+Les plaies thoraciques :
+
+A] Peuvent être responsables d'un chylothorax
+B] Peuvent être pénétrantes ou non pénétrantes
+C] Sont fréquemment causées par les armes à feu
+D] Peuvent être responsables d'un épanchement liquidien
+E] Peuvent être responsables de lésions abdominales associées
+
+Correction officielle - Exceptionnelle Décembre 2024 Q48 - les traumatismes thoraciques = A,B,D,E
+
+Exceptionnelle Décembre 2024 Q49 - les traumatismes thoraciques
+
+Lors d'un traumatisme du thorax :
+
+A] Les traumatismes thoraciques fermés sont plus fréquents que les plaies thoraciques
+B] Les lésions associées extra-thoraciques sont fréquentes
+C] La prise en charge doit être multidisciplinaire
+D] Nécessite une intervention chirurgicale d'emblée
+E] 80% des traumatismes thoraciques sont gérés par un simple drainage thoracique
+
+Correction officielle - Exceptionnelle Décembre 2024 Q49 - les traumatismes thoraciques = A,B,C,E
+
+Exceptionnelle Décembre 2024 Q50 - pneumothorax
+
+La surveillance du drainage thoracique lors d'un pneumothorax comprend :
+
+A] Le contrôle de l'état de la peau autour de l'orifice du drain et la fixation de ce dernier
+B] L'intégrité du système de drainage
+C] L'existence d'un bullage
+D] La surveillance des signes cliniques du malade
+E] La radiographie thoracique quotidiennement
+
+Correction officielle - Exceptionnelle Décembre 2024 Q50 - pneumothorax = A,B,C,D,E

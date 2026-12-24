@@ -72,3 +72,55 @@ join G193 G197 Juin 2025#21 JUILLET 2024#17 JUIN 2023#18 JUIN 2021#15
 join G191 MAI 2022#24 MAI 2021#18 JUIN 2020#18 MAI 2020#16
 join G190 MAI 2022#25 MAI 2021#17 MAI 2020#15 JUIN 2019#14 MAI 2018#26
 join G194 G196
+
+# --- sessions ajoutées après coup (décembre 2026), relues à la main dans la décision JSON ---
+# join SEPTEMBRE 2024#22 Exceptionnelle Décembre 2024#1
+# join Juin 2025#23 Exceptionnelle Décembre 2024#2
+# join SEPTEMBRE 2024#24 Exceptionnelle Décembre 2024#3
+# join SEPTEMBRE 2024#25 Exceptionnelle Décembre 2024#4
+# join SEPTEMBRE 2024#26 Exceptionnelle Décembre 2024#5
+# join MAI 2020#26 Exceptionnelle Décembre 2024#6
+# join SEPTEMBRE 2024#28 Exceptionnelle Décembre 2024#7
+# join SEPTEMBRE 2024#29 Exceptionnelle Décembre 2024#8
+# join MAI 2024#34 Exceptionnelle Décembre 2024#9
+# join SEPTEMBRE 2024#31 Exceptionnelle Décembre 2024#10
+# join JUILLET 2024#37 Exceptionnelle Décembre 2024#11
+# join SEPTEMBRE 2024#33 Exceptionnelle Décembre 2024#12
+# join SEPTEMBRE 2024#34 Exceptionnelle Décembre 2024#13
+# join SEPTEMBRE 2024#35 Exceptionnelle Décembre 2024#14
+# join MAI 2023#21 Exceptionnelle Décembre 2024#15
+# join SEPTEMBRE 2024#37 Exceptionnelle Décembre 2024#16
+# join MAI 2021#43 Exceptionnelle Décembre 2024#17
+# join SEPTEMBRE 2024#39 Exceptionnelle Décembre 2024#18
+# join SEPTEMBRE 2024#40 Exceptionnelle Décembre 2024#19
+# join SEPTEMBRE 2024#41 Exceptionnelle Décembre 2024#20
+# join SEPTEMBRE 2024#42 Exceptionnelle Décembre 2024#21
+# join SEPTEMBRE 2024#43 Exceptionnelle Décembre 2024#22
+# join SEPTEMBRE 2024#1 Exceptionnelle Décembre 2024#23
+# join SEPTEMBRE 2024#2 Exceptionnelle Décembre 2024#24
+# join SEPTEMBRE 2024#3 Exceptionnelle Décembre 2024#25
+# join SEPTEMBRE 2024#4 Exceptionnelle Décembre 2024#26
+# join SEPTEMBRE 2024#5 Exceptionnelle Décembre 2024#27
+# join SEPTEMBRE 2024#6 Exceptionnelle Décembre 2024#28
+# join MAI 2024#8 Exceptionnelle Décembre 2024#29
+# join SEPTEMBRE 2024#8 Exceptionnelle Décembre 2024#30
+# join SEPTEMBRE 2024#9 Exceptionnelle Décembre 2024#31
+# join SEPTEMBRE 2024#10 Exceptionnelle Décembre 2024#32
+# join SEPTEMBRE 2024#11 Exceptionnelle Décembre 2024#33
+# join SEPTEMBRE 2024#12 Exceptionnelle Décembre 2024#34
+# join SEPTEMBRE 2024#13 Exceptionnelle Décembre 2024#35
+# join SEPTEMBRE 2024#14 Exceptionnelle Décembre 2024#36
+# join SEPTEMBRE 2024#15 Exceptionnelle Décembre 2024#37
+# join SEPTEMBRE 2024#16 Exceptionnelle Décembre 2024#38
+# join SEPTEMBRE 2024#17 Exceptionnelle Décembre 2024#39
+# join SEPTEMBRE 2024#18 Exceptionnelle Décembre 2024#40
+# join MAI 2021#21 Exceptionnelle Décembre 2024#41
+# join SEPTEMBRE 2024#20 Exceptionnelle Décembre 2024#42
+# join SEPTEMBRE 2024#21 Exceptionnelle Décembre 2024#43
+# join MAI 2021#22 Exceptionnelle Décembre 2024#44
+# join MAI 2021#23 Exceptionnelle Décembre 2024#45
+# join MAI 2021#24 Exceptionnelle Décembre 2024#46
+# join MAI 2021#25 Exceptionnelle Décembre 2024#47
+# join MAI 2021#26 Exceptionnelle Décembre 2024#48
+# join MAI 2021#27 Exceptionnelle Décembre 2024#49
+# join SEPTEMBRE 2024#45 Exceptionnelle Décembre 2024#50

@@ -97,4 +97,5 @@ TAMPONS = {
 }
 FORT = {('car22r', p) for p in range(1, 8)} | {('carN', 75), ('carN', 91), ('carN', 101), ('gasN', 87), ('pneN', 11), ('cor', 2), ('cor', 3)}
 CADRES = {('cor', 2): (0, .205, .842, .835), ('cor', 3): (0, 0, .885, .98), ('pneN', 11): (.10, .06, .90, .94, 14)}
-NOTES = {}
+NOTES = {     # liste des rectifications relevée par les étudiants, page 8 du même fichier (car22r)
+ ('car', 'Juin 2022 (2e session)'): 'Chirurgie cardiovasculaire, réponses rectifiées selon une liste relevée par des étudiants : 41 = B · 42 = D · 43 = E · 44 = D · 45 = AD · 46 = ABDE · 49 = BE · 50 = CD. La banque QE suit ces rectifications.'}
