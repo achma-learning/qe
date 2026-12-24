@@ -35,7 +35,7 @@ Correction officielle - Juin 2025 Q1 - pleurésies = A,C,D,E
 
 Juin 2025 Q2 - pleurésies
 
-Une pleurésie transudative est :
+Une pleurésie transsudative est :
 
 A] Pauvre en protides
 B] L'aspect du liquide est sérohématique
@@ -239,7 +239,7 @@ Correction officielle - Juin 2025 Q18 - insuffisance respiratoire aigue = C,D,E
 
 Juin 2025 Q19 - insuffisance respiratoire aigue
 
-Les étiologies de l'insuffisance respiratoire aigüe avec une radiographie thoracique normale:
+Les étiologies de l'insuffisance respiratoire aiguë avec une radiographie thoracique normale:
 
 A] Pleurésie bilatérale
 B] L'intoxication par le monoxyde de carbone
@@ -279,7 +279,7 @@ Une tumeur du médiastin postérieur associée à des taches café au lait, vous
 
 A] Lymphome
 B] Un thymome
-C] Kyste paracesophagien
+C] Kyste paraœsophagien
 D] Hernie hiatale
 E] Neurofibrome
 
@@ -867,7 +867,7 @@ Correction officielle - MAI 2024 Q20 - insuffisance respiratoire aigue = C,D,E
 
 MAI 2024 Q21 - insuffisance respiratoire aigue
 
-Un patient de 75 ans opéré il y a 4 jours pour fracture du bassin présentant un tableau d'insuffisance respiratoire aigüe quel est le diagnostic le plus probable:
+Un patient de 75 ans opéré il y a 4 jours pour fracture du bassin présentant un tableau d'insuffisance respiratoire aiguë quel est le diagnostic le plus probable:
 
 A] Pneumothorax gauche
 B] Exacerbation aiguë de BPCO
@@ -917,7 +917,7 @@ MAI 2024 Q25 - pneumothorax
 
 Les signes de gravité du pneumothorax sont :
 
-A] Etat de Choc hémorragique
+A] État de Choc hémorragique
 B] Détresse respiratoire aiguë
 C] Polypnée > 30/min
 D] Cyanose
@@ -992,7 +992,7 @@ L'anomalie fonctionnelle qui est altérée précocement lors des PID est:
 A] La CV
 B] Le volume résiduel
 C] La DLCO
-D] La Pa 02
+D] La PaO2
 E] La Pa CO2
 
 Correction officielle - MAI 2024 Q31 - pneumopathies interstitielles diffuses = C
@@ -1016,7 +1016,7 @@ Devant une alvéolite lymphocytaire au LBA on peut évoquer :
 A] Une sarcoïdose
 B] Une fibrose pulmonaire idiopathique
 C] Une Pneumopathie d'hypersensibilité
-D] Une connectivité (stade précoce)
+D] Une connectivite (stade précoce)
 E] Aucune proposition n'est juste
 
 Correction officielle - MAI 2024 Q33 - pneumopathies interstitielles diffuses = A,C,D
@@ -1231,7 +1231,7 @@ JUILLET 2024 (Correction officielle) : https://www.e-qe.online/exam/bac03a24-6c6
 
 JUILLET 2024 Q1 - pleurésies
 
-Une pleurésie transudative est:
+Une pleurésie transsudative est:
 
 A] riche en protides
 B] L'aspect du liquide est jaune citrin
@@ -1294,7 +1294,7 @@ JUILLET 2024 Q6 - Abcès pulmonaires
 L'abcès du poumon d'origine amibienne :
 
 A] Est souvent de localisation basale gauche.
-B] Est un abcès d' origine bactérienne
+B] Est un abcès d'origine bactérienne
 C] La coloration de la vomique est brun chocolat
 D] On recherche dans les antécédents la notion d'amibiase intestinale
 E] Il répond bien aux imidazolés
@@ -1318,7 +1318,7 @@ JUILLET 2024 Q8 - DDB
 Les complications chroniques des DDB on retient :
 
 A] Les hémoptysies
-B] Les surinfections aigues bronchiques
+B] Les surinfections aiguës bronchiques
 C] L'insuffisance cardiaque droite
 D] L'amylose rénale
 E] Le retard staturo-pondéral chez l'enfant
@@ -1399,7 +1399,7 @@ Correction officielle - JUILLET 2024 Q14 - TBK commune = A,B,D,E
 
 JUILLET 2024 Q15 - TBK aigue
 
-La tuberculose pulmonaire aigue comporte:
+La tuberculose pulmonaire aiguë comporte:
 
 A] La tuberculose pulmonaire commune
 B] La miliaire tuberculeuse
@@ -1545,7 +1545,7 @@ JUILLET 2024 Q27 - pneumothorax
 
 Les signes de gravité du pneumothorax sont :
 
-A] Etat de Choc hémorragique
+A] État de Choc hémorragique
 B] Détresse respiratoire aiguë
 C] Polypnée > 30/min
 D] Cyanose
@@ -1654,7 +1654,7 @@ JUILLET 2024 Q36 - BPCO
 Le bilan de la BPCO comporte:
 
 A] une radiographie thoracique
-B] Dosage des lmmunoglobluline
+B] Dosage des immunoglobuline
 C] Des tests cutanés
 D] Une évaluation cardio-vasculaire
 E] Une spirométrie
@@ -1668,7 +1668,7 @@ Le traitement de fond de la BPCO des patients du groupe E est basé sur :
 A] Association LABA et LAMA
 B] LABA seul
 C] SABA
-D] Corticothérapie inhale
+D] Corticothérapie inhalée
 E] Association SABA et corticothérapie inhalée
 
 Correction officielle - JUILLET 2024 Q37 - BPCO = A
@@ -1727,7 +1727,7 @@ Au cours de la BPCO, la spirométrie:
 
 A] Permet le diagnostic positif
 B] Aide au diagnostic différentiel avec un asthme
-C] Evalue la sévérité de la BPCO
+C] Évalue la sévérité de la BPCO
 D] Apprécie le pronostic
 E] Guide le choix thérapeutique
 
@@ -1759,7 +1759,7 @@ Correction officielle - JUILLET 2024 Q44 - AAE et pneumopathie d'hypersensibilit
 
 JUILLET 2024 Q45 - sarcoidose
 
-La sarcoidose est:
+La sarcoïdose est:
 
 A] une granulomatose bénigne
 B] L'atteinte médiastino-pulmonaire est fréquente
@@ -1795,7 +1795,7 @@ Correction officielle - JUILLET 2024 Q47 - pneumopathies interstitielles diffuse
 
 JUILLET 2024 Q48 - asthme
 
-Les facteurs de risques d'un asthme aigue grave sont:
+Les facteurs de risques d'un asthme aiguë grave sont:
 
 A] Mauvaise observance
 B] Déni de la maladie
@@ -2015,11 +2015,11 @@ Correction probable - SEPTEMBRE 2024 Q15 = B,D,E
 
 SEPTEMBRE 2024 Q16 - TBK aigue
 
-La tuberculose pulmonaire aigue:
+La tuberculose pulmonaire aiguë:
 
 A] Est entité clinique rare mais grave
 B] Elle survient sur un terrain fragile
-C] Elle réalise un tableau d'insuffisance respiratoire aigue
+C] Elle réalise un tableau d'insuffisance respiratoire aiguë
 D] Son diagnostic est basé sur des tests immunologiques
 E] Est une urgence thérapeutique
 
@@ -2063,11 +2063,11 @@ Correction probable - SEPTEMBRE 2024 Q19 = B,C,E
 
 SEPTEMBRE 2024 Q20 - insuffisance respiratoire aigue
 
-Les étiologies de l'insuffisance respiratoire aigue avec une radiographie thoracique anormale:
+Les étiologies de l'insuffisance respiratoire aiguë avec une radiographie thoracique anormale:
 
 A] Pneumopathie extensive bilatérale
 B] Polyradiculonévrite
-C] Edème aigu du poumon
+C] Œdème aigu du poumon
 D] L'intoxication par le monoxyde de carbone
 E] Pneumothorax droit
 
@@ -2295,7 +2295,7 @@ Au cours de la BPCO, la spirométrie:
 
 A] Permet le diagnostic positif
 B] Aide au diagnostic différentiel avec un asthme
-C] Evalue la sévérité de la BPCO
+C] Évalue la sévérité de la BPCO
 D] Apprécie le pronostic
 E] Guide le choix thérapeutique
 
@@ -2377,11 +2377,11 @@ SEPTEMBRE 2024 Q46 - les traumatismes thoraciques
 
 Lors d'un traumatisme du thorax, la survenue d'un pneumomédiastin:
 
-A] Evoque une lésion trachéale
+A] Évoque une lésion trachéale
 B] Peut nécessiter la réalisation d'une bronchoscopie
 C] Peut s'accompagner d'un pneumothorax
 D] Nécessite une intervention chirurgicale d'emblée
-E] Evoque une lésion de l'isthme aortique
+E] Évoque une lésion de l'isthme aortique
 
 Correction probable - SEPTEMBRE 2024 Q46 = A,B,C
 
@@ -2523,7 +2523,7 @@ Correction officielle - MAI 2023 Q7 - asthme = A,B,D
 
 MAI 2023 Q8 - asthme
 
-Les facteurs de risques d'un asthme aigue grave sont :
+Les facteurs de risques d'un asthme aiguë grave sont :
 
 A] Mauvaise observance
 B] Déni de la maladie
@@ -2623,7 +2623,7 @@ Le diagnostic histologique d'un cancer bronchique peut être réalisé par :
 
 A] Bronchoscopie
 B] Biopsie scanno-guidée
-C] Echo-endoscopie bronchique
+C] Écho-endoscopie bronchique
 D] Biopsie d'un site métastatique
 E] Chirurgie
 
@@ -2865,7 +2865,7 @@ A] La TDM thoracique
 B] La bronchographie
 C] La radiographie thoracique
 D] La fibroscopie bronchique
-E] EFR (Evaluation de la fonction respiratoire)
+E] EFR (Évaluation de la fonction respiratoire)
 
 Correction officielle - MAI 2023 Q36 - DDB = B
 
@@ -3107,7 +3107,7 @@ L'abcès du poumon d'origine amibienne:
 
 A] Est souvent de localisation basale gauche
 B] La coloration de la vomique est brun chocolat
-C] Est un abcès qui répond bien à l'amoxiclline
+C] Est un abcès qui répond bien à l'amoxicilline
 D] Est un abcès d'origine parasitaire
 E] On recherche dans les antécédents la notion d'amibiase intestinale
 
@@ -3133,7 +3133,7 @@ A] Le retard staturo-pondéral chez l'enfant
 B] L'amylose rénale.
 C] SurInfections aiguës bronchiques
 D] Insuffisance cardiaque droite
-E] Insuffisance respiratoire aigue
+E] Insuffisance respiratoire aiguë
 
 Correction officielle - JUIN 2023 Q8 - DDB = C,E
 
@@ -3181,7 +3181,7 @@ A] Est souvent patente
 B] Au Maroc elle touche surtout les adultes
 C] Son diagnostic est basé sur les tests immunologique.
 D] Son diagnostic est surtout bactériologique
-E] Erythème noueux est évocateur du diagnostic
+E] Érythème noueux est évocateur du diagnostic
 
 Correction officielle - JUIN 2023 Q12 - primo infection TBK = C,E
 
@@ -3211,7 +3211,7 @@ Correction officielle - JUIN 2023 Q14 - TBK commune = A,B,D
 
 JUIN 2023 Q15 - TBK aigue
 
-La tuberculose pulmonaire aigue:
+La tuberculose pulmonaire aiguë:
 
 A] Est une urgence thérapeutique
 B] Elle réalise un tableau d'insuffisance respiratoire aiguë
@@ -3223,13 +3223,13 @@ Correction officielle - JUIN 2023 Q15 - TBK aigue = A,B,C,D
 
 JUIN 2023 Q16 - Tumeurs mediastinales
 
-En dehors de la grossesse la beta HCG peut être augmentée en cas de tumeur médiastinale laquelle?
+En dehors de la grossesse la bêta HCG peut être augmentée en cas de tumeur médiastinale laquelle?
 
 A] Un choriocarcinome
 B] Un Tératome
 C] Kyste bronchogénique
 D] Un neurofibrome
-E] Un seminome
+E] Un séminome
 
 Correction officielle - JUIN 2023 Q16 - Tumeurs mediastinales = A
 
@@ -3250,7 +3250,7 @@ JUIN 2023 Q18 - Tumeurs mediastinales
 Une tumeur du médiastin antérieur associée à une gynécomastie chez un jeune homme de 20 ans, vous évoquez (seule réponse)
 
 A] Un tératome
-B] Un seminome
+B] Un séminome
 C] Un choriocarcinome
 D] Un neurofibrome
 E] Un thymome
@@ -3271,19 +3271,19 @@ Correction officielle - JUIN 2023 Q19 - insuffisance respiratoire aigue = A,C,D
 
 JUIN 2023 Q20 - insuffisance respiratoire aigue
 
-Les étiologies de l'insuffisance respiratoire aigue avec une radiographie thoracique anormale?
+Les étiologies de l'insuffisance respiratoire aiguë avec une radiographie thoracique anormale?
 
 A] Intoxication au monoxyde de carbone (CO)
 B] Pneumothorax droit
 C] Infarctus pulmonaire (embolie pulmonaire)
-D] OAP (æedème aigu du poumon)
-E] Polyradiculonéyrfte (maladie Guillain-Barré)
+D] OAP (œdème aigu du poumon)
+E] Polyradiculonévrite (maladie Guillain-Barré)
 
 Correction officielle - JUIN 2023 Q20 - insuffisance respiratoire aigue = B,C,D
 
 JUIN 2023 Q21 - insuffisance respiratoire aigue
 
-Un Patient de 64 ans opéré il y 3 jours pour fracture du bassin présentent un tableau d'insuffisance aigue quel est le diagnostic le plus probable?
+Un Patient de 64 ans opéré il y 3 jours pour fracture du bassin présentent un tableau d'insuffisance aiguë quel est le diagnostic le plus probable?
 
 A] Pneumothorax droit
 B] Intoxication au monoxyde de carbone (CO)
@@ -3321,7 +3321,7 @@ JUIN 2023 Q24 - les traumatismes thoraciques
 
 Lors d'un traumatisme du thorax, la survenue d'un hémothorax:
 
-A] Evoque une lésion ŒEsophagienne
+A] Évoque une lésion Œsophagienne
 B] Nécessite la réalisation d'une bronchoscopie
 C] se traduit par un syndrome d'épanchement liquidien
 D] Nécessite une intervention chirurgicale d'emblée
@@ -3408,7 +3408,7 @@ L'anomalie fonctionnelle qui est altérée précocement lors des PID est:
 A] La CV
 B] Le volume résiduel
 C] La DLCO
-D] La Pa 02
+D] La PaO2
 E] La Pa CO2
 
 Correction officielle - JUIN 2023 Q31 - pneumopathies interstitielles diffuses = C
@@ -3444,7 +3444,7 @@ Les facteurs de risque de la BPCO sont:
 A] Le tabac
 B] La pollution atmosphérique
 C] L'exposition aux biomasses
-D] L'exposition allergenique
+D] L'exposition allergénique
 E] Le déficit en alpha 1 antitrypsine
 
 Correction officielle - JUIN 2023 Q35 - BPCO = A,B,C,E
@@ -3547,11 +3547,11 @@ Correction officielle - JUIN 2023 Q43 - pathologie du tabac = A,B,C,D,E
 
 JUIN 2023 Q44 - BPCO
 
-Au cours de la BPCO, la spirometrie:
+Au cours de la BPCO, la spirométrie:
 
 A] Permet le diagnostic positif
 B] Aide au diagnostic différentiel avec un asthme
-C] Evalue la sévérité de la BPCO
+C] Évalue la sévérité de la BPCO
 D] Apprécie le pronostic
 E] Guide le choix thérapeutique
 
@@ -3583,7 +3583,7 @@ Correction officielle - JUIN 2023 Q46 - syndrome d'apnée du sommeil = A,B,C,D,E
 
 JUIN 2023 Q47 - sarcoidose
 
-L'atteinte ganglionnaire médiastinale au cours de la sarcoidose est:
+L'atteinte ganglionnaire médiastinale au cours de la sarcoïdose est:
 
 A] Souvent unilatérale
 B] souvent bilatérale
@@ -3595,7 +3595,7 @@ Correction officielle - JUIN 2023 Q47 - sarcoidose = B,C,E
 
 JUIN 2023 Q48 - Infection respiratoires basses
 
-La bronchite aigue est :
+La bronchite aiguë est :
 
 A] Une inflammation des bronches
 B] Une inflammation du parenchyme
@@ -3607,7 +3607,7 @@ Correction officielle - JUIN 2023 Q48 - Infection respiratoires basses = A
 
 JUIN 2023 Q49 - Infection respiratoires basses
 
-Le diagnostic de pneumonie aigue à pneumocoque est retenu devant:
+Le diagnostic de pneumonie aiguë à pneumocoque est retenu devant:
 
 A] Amaigrissement
 B] Début aigu
@@ -3676,7 +3676,7 @@ L'anomalie fonctionnelle qui est altérée précocement lors des PID est :
 A] La CV
 B] Le volume résiduel
 C] La DLCO
-D] La Pa 02
+D] La PaO2
 E] La Pa CO2
 
 Correction officielle - MAI 2022 Q4 - pneumopathies interstitielles diffuses = C
@@ -3698,7 +3698,7 @@ MAI 2022 Q6 - pneumopathies interstitielles diffuses
 Devant une alvéolite lymphocytaire au LBA on peut évoquer :
 
 A] Une sarcoïdose
-B] Une fibrose pulmonaire idiopathique (Nutro phil)
+B] Une fibrose pulmonaire idiopathique
 C] Une Pneumopathie d'hypersensibilité
 D] Une connectivite (stade précoce)
 E] Aucune proposition n'est juste
@@ -3891,7 +3891,7 @@ La bronchite aiguë :
 
 A] C'est la forme la plus fréquente des IRABC
 B] L'examen clinique met en évidence des signes en foyers
-C] l'étiologie est dominée par les causes virales (ren)
+C] l'étiologie est dominée par les causes virales
 D] Le traitement est souvent symptomatique
 E] L'antibiothérapie est systématique
 
@@ -4012,7 +4012,7 @@ Dans le bilan des dilatations des bronches (DDB) vous demandez ces examens sauf 
 A] TDM thoracique
 B] Radiographie thoracique
 C] Fibroscopie bronchique
-D] EFR (Evaluation de la fonction respiratoire)
+D] EFR (Évaluation de la fonction respiratoire)
 E] Bronchographie
 
 Correction officielle - MAI 2022 Q32 - DDB = E
@@ -4213,7 +4213,7 @@ MAI 2022 Q49 - les traumatismes thoraciques
 
 Lors d'un traumatisme du thorax, la survenue d'un hémothorax :
 
-A] Évoque une lésion ŒEsophagienne
+A] Évoque une lésion Œsophagienne
 B] Nécessite la réalisation d'une bronchoscopie
 C] se traduit par un syndrome d'épanchement aérien
 D] Nécessite une intervention chirurgicale d'emblée
@@ -4317,7 +4317,7 @@ A] TDM thoracique
 B] Radiographie thoracique
 C] Bronchographie
 D] Fibroscopie bronchique
-E] EFR (Evaluation de la fonction respiratoire)
+E] EFR (Évaluation de la fonction respiratoire)
 
 Correction officielle - MAI 2021 Q7 - DDB = C
 
@@ -4385,7 +4385,7 @@ MAI 2021 Q13 - primo infection TBK
 
 Une IDR à la tuberculine peut être négative en cas :
 
-A] En cas de.coïnfectiontuberculose et VIH
+A] En cas de.coinfection tuberculose et VIH
 B] En cas de traitement corticoïde au long cours
 C] Sujet sain ( absence de contact avec le BK)
 D] Primo-infection latente
@@ -4589,7 +4589,7 @@ MAI 2021 Q30 - BPCO
 
 Les complications chroniques de la BPCO sont:
 
-A] Etendue des lésions de l'emphysème pulmonaire
+A] Étendue des lésions de l'emphysème pulmonaire
 B] Pneumothorax
 C] Hypertension pulmonaire
 D] Insuffisance respiratoire obstructif
@@ -4688,7 +4688,7 @@ Les circonstances de découverte d'un cancer bronchique sont :
 A] Une dysphagie
 B] Le syndrome cave supérieur
 C] Les troubles de conscience
-D] Syndrome de Claude Bernard Homer
+D] Syndrome de Claude Bernard Horner
 E] Une dysphonie
 
 Correction officielle - MAI 2021 Q38 - cancer bronchiques = A,B,C,D,E
@@ -4749,7 +4749,7 @@ A] La nicotine
 B] Le CO
 C] Les goudrons
 D] Les irritants
-E] Les allergens
+E] Les allergènes
 
 Correction officielle - MAI 2021 Q43 - pathologie du tabac = A,B,C,D
 
@@ -4832,7 +4832,7 @@ La COVID 19 (cocher les propositions justes) :
 A] Est dû au SARS Cov2
 B] peut être révélée par un syndrome grippal
 C] La PCR respiratoire confirme le diagnostic
-D] La TOM thoracique objective un aspect en verre dépoli dans les formes typiques
+D] La TDM thoracique objective un aspect en verre dépoli dans les formes typiques
 E] Le pronostic est réservé chez les sujet âgés et ceux avec comorbidités
 
 Correction officielle - MAI 2021 Q50 - Infection respiratoires basses = A,B,C,D,E
@@ -5013,7 +5013,7 @@ JUIN 2021 Q15 - Tumeurs mediastinales
 
 Un homme de 36 ans présente une masse médiastinale antérieure avec présence de gynécomastie à l'examen clinique, quel est votre diagnostic?
 
-A] Sarcoidose type 1
+A] Sarcoïdose type 1
 B] Neurofibrome
 C] Kyste bronchogénique
 D] Thymome
@@ -5051,7 +5051,7 @@ La sérologie du kyste hydatique pulmonaire :
 
 A] Est un élément important du diagnostic positif
 B] Peut être quantitative ou qualitative
-C] Est un élément de de surveillance post-chirurgical
+C] Est un élément de surveillance post-chirurgical
 D] Peut être franchement positive en cas de kyste hydatique remanié
 E] Négative elle élimine le diagnostic
 
@@ -5075,7 +5075,7 @@ Les dilatations de bronches (DDB) :
 
 A] Peuvent être acquises ou congénitales
 B] La bronchorrhée matinale est évocatrice du diagnostic
-C] La TOM thoracique normale élimine le diagnostic de DDB
+C] La TDM thoracique normale élimine le diagnostic de DDB
 D] La fibroscopie bronchique est indiquée dans le bilan étiologique
 E] La spirométrie est indiquée dans le bilan de retentissement des DDB
 
@@ -5097,7 +5097,7 @@ JUIN 2021 Q22 - BPCO
 
 Les complications aiguës de la BPCO sont :
 
-A] Etendue des lésions de l'emphysème pulmonaire
+A] Étendue des lésions de l'emphysème pulmonaire
 B] Pneumothorax
 C] Hypertension pulmonaire
 D] Insuffisance respiratoire obstructif
@@ -5209,7 +5209,7 @@ A] Le tabac .
 B] La pollution
 C] Sexe féminin
 D] Déficit en alpha 1 antitrypsine
-E] Exposition aux biomass
+E] Exposition aux biomasses
 
 Correction officielle - JUIN 2021 Q31 - BPCO = A,B,E
 
@@ -5644,7 +5644,7 @@ La paralysie des cordes vocales traduit l'atteinte du :
 A] Nerf phrénique
 B] Nerf pneumogastrique (X)
 C] Chaîne Sympathique
-D] Nerf réccurrent gauche
+D] Nerf récurrent gauche
 E] Plexus brachial
 
 Correction officielle - MAI 2020 Q17 - Tumeurs mediastinales = D
@@ -5739,7 +5739,7 @@ Les signes cliniques retrouvés au cours des pneumopathies interstitielles diffu
 
 A] Hippocratisme digital pouvant précéder de plusieurs années la dyspnée
 B] La cyanose est retrouvée dans les stades plus avancés
-C] l'auscultation révèle la présence des râles crépitants sec (velcro)
+C] l'auscultation révèle la présence des râles crépitants secs (velcro)
 D] la présence d'un syndrome cave supérieur
 E] Aucune des propositions n'est juste
 
@@ -5811,7 +5811,7 @@ Les circonstances de découverte du cancer bronchique sont :
 
 A] L'hémoptysie
 B] Des céphalées
-C] Un syndrome de Claude Bernard Homer
+C] Un syndrome de Claude Bernard Horner
 D] Une pneumopathie récidivante dans des territoires différents
 E] Un syndrome cave supérieur .
 
@@ -5822,10 +5822,10 @@ MAI 2020 Q32 - cancer bronchiques
 Les moyens de certitude diagnostique du cancer bronchique sont :
 
 A] La bronchoscopie avec biopsies
-B] La TOM thoracique
-C] La biopsie scanna-guidée
+B] La TDM thoracique
+C] La biopsie scanno-guidée
 D] La biopsie d'une lésion périphérique ou ganglionnaire
-E] Echographie abdominale
+E] Échographie abdominale
 
 Correction officielle - MAI 2020 Q32 - cancer bronchiques = A,C,D
 
@@ -5855,7 +5855,7 @@ Correction officielle - MAI 2020 Q34 - asthme = D
 
 MAI 2020 Q35 - asthme
 
-Une spirométrie a été réalisée ci-joint le résultat: Avant bronchodilatateurs: VEMS: 1.99 L soit 85% de la théorie, CVF: 2,81 L, VEMS/CVF : 70% et Après bronchodilatateurs: VEMS: 2.30 L soit 98.7% de la théorie, CVF: 2.85 L, VEMS/CVF : 80.7% . Interpretez :
+Une spirométrie a été réalisée ci-joint le résultat: Avant bronchodilatateurs: VEMS: 1.99 L soit 85% de la théorie, CVF: 2,81 L, VEMS/CVF : 70% et Après bronchodilatateurs: VEMS: 2.30 L soit 98.7% de la théorie, CVF: 2.85 L, VEMS/CVF : 80.7% . Interprétez :
 
 A] spirométrie normale
 B] Trouble ventilatoire obstructif réversible
@@ -6059,11 +6059,11 @@ C] Elle permet une orientation étiologique
 D] Peut se compliquer de pneumothorax
 E] Est un geste anodin ne nécessitant pas de précautions particulières
 
-Correction officielle - JUIN 2020 Q1 - pleurésies = A,C,D
+Correction officielle - JUIN 2020 Q1 - pleurésies = A,B,C,D
 
 JUIN 2020 Q2 - pleurésies
 
-Une pleurésie transudative:
+Une pleurésie transsudative:
 
 A] Est riche en protides
 B] Peut être d'origine cardiaque
@@ -6071,7 +6071,7 @@ C] La plèvre est saine
 D] La ponction biopsie pleurale est indiquée dans son bilan étiologique
 E] L'aspect du liquide pleural est sérofibrineux
 
-Correction officielle - JUIN 2020 Q2 - pleurésies = C,D,E
+Correction officielle - JUIN 2020 Q2 - pleurésies = B,C
 
 JUIN 2020 Q3 - pleurésies
 
@@ -6083,7 +6083,7 @@ C] Hépatopathie
 D] Mésothéliome pleural
 E] Syndrome néphrotique
 
-Correction officielle - JUIN 2020 Q3 - pleurésies = A,B,C,E
+Correction officielle - JUIN 2020 Q3 - pleurésies = A,D
 
 JUIN 2020 Q4 - pleurésies
 
@@ -6095,19 +6095,19 @@ C] La mesure du PH pleural est très importante dans sa prise en charge
 D] Est une urgence thérapeutique
 E] Son traitement dépend du stade
 
-Correction officielle - JUIN 2020 Q4 - pleurésies = A,B,C,D
+Correction officielle - JUIN 2020 Q4 - pleurésies = A,C,D,E
 
 JUIN 2020 Q5 - Abcès pulmonaires
 
 L'abcès du poumon:
 
 A] Est fréquent Tau
-B] Est souvent d'origine parasitaire backe
+B] Est souvent d'origine parasitaire
 C] Survient souvent sur un terrain fragile
 D] Il peut se compliquer de DDB
 E] La durée du traitement antibiotique est prolongée
 
-Correction officielle - JUIN 2020 Q5 - Abcès pulmonaires = B,D,E
+Correction officielle - JUIN 2020 Q5 - Abcès pulmonaires = C,D,E
 
 JUIN 2020 Q6 - Abcès pulmonaires
 
@@ -6119,7 +6119,7 @@ C] Est un abcès qui répond bien à l'amoxicilline
 D] Est une pathologie fréquente
 E] On recherche des antécédents d'abcès amibien du foie
 
-Correction officielle - JUIN 2020 Q6 - Abcès pulmonaires = A,B,C,D
+Correction officielle - JUIN 2020 Q6 - Abcès pulmonaires = A,B,E
 
 JUIN 2020 Q7 - DDB
 
@@ -6129,9 +6129,9 @@ A] TDM thoracique
 B] Radiographie thoracique
 C] Bronchographie
 D] Fibroscopie bronchique
-E] EFR (Evaluation de la fonction respiratoire)
+E] EFR (Évaluation de la fonction respiratoire)
 
-Correction officielle - JUIN 2020 Q7 - DDB = B,D
+Correction officielle - JUIN 2020 Q7 - DDB = C
 
 JUIN 2020 Q8 - DDB
 
@@ -6143,7 +6143,7 @@ C] Déficit immunitaire congénital
 D] RGO (reflux gastro-oesophagien)
 E] Abcès pulmonaire
 
-Correction officielle - JUIN 2020 Q8 - DDB = A,C,E
+Correction officielle - JUIN 2020 Q8 - DDB = D,E
 
 JUIN 2020 Q9 - DDB
 
@@ -6155,7 +6155,7 @@ C] Retard staturo-pondéral chez l'enfant
 D] Insuffisance cardiaque droite
 E] Insuffisance respiratoire chronique
 
-Correction officielle - JUIN 2020 Q9 - DDB = B,C,E
+Correction officielle - JUIN 2020 Q9 - DDB = A,B,C,D,E
 
 JUIN 2020 Q10 - Kyste hydatique pulmonaire
 
@@ -6167,7 +6167,7 @@ C] Est la deuxième localisation chez l'adulte après la localisation hépatique
 D] Son traitement est surtout chirurgical
 E] La radiologie thoracique permet de confirmer le diagnostic
 
-Correction officielle - JUIN 2020 Q10 - Kyste hydatique pulmonaire = A,B,C,E
+Correction officielle - JUIN 2020 Q10 - Kyste hydatique pulmonaire = A,C,D
 
 JUIN 2020 Q11 - Kyste hydatique pulmonaire
 
@@ -6179,7 +6179,7 @@ C] On recherchera une notion de vomique hydatique
 D] La sérologie hydatique souvent positive
 E] Aspect de boulet de canon à la radiologie thoracique est caractéristique
 
-Correction officielle - JUIN 2020 Q11 - Kyste hydatique pulmonaire = A,B,C,D,E
+Correction officielle - JUIN 2020 Q11 - Kyste hydatique pulmonaire = B,C,D
 
 JUIN 2020 Q12 - primo infection TBK
 
@@ -6191,7 +6191,7 @@ C] Son diagnostic est basé sur des tests immunologiques
 D] La kératoconjonctivite phlycténulaire est évocatrice du diagnostic
 E] Son diagnostic est basé sur la recherche de BK dans les expectorations.
 
-Correction officielle - JUIN 2020 Q12 - primo infection TBK = E
+Correction officielle - JUIN 2020 Q12 - primo infection TBK = B,C,D
 
 JUIN 2020 Q13 - primo infection TBK
 
@@ -6203,7 +6203,7 @@ C] En cas de coinfection tuberculose et VIH
 D] En cas de traitement corticoïde au long cours
 E] Sujet sain
 
-Correction officielle - JUIN 2020 Q13 - primo infection TBK = D
+Correction officielle - JUIN 2020 Q13 - primo infection TBK = C,D,E
 
 JUIN 2020 Q14 - TBK commune
 
@@ -6215,7 +6215,7 @@ C] La caverne est un aspect radiologique évocateur
 D] Les BK sont souvent présents dans les sécrétions bronchiques
 E] Elle peut se compliquer de DDB
 
-Correction officielle - JUIN 2020 Q14 - TBK commune = C,D,E
+Correction officielle - JUIN 2020 Q14 - TBK commune = B,C,D,E
 
 JUIN 2020 Q15 - TBK aigue
 
@@ -6227,7 +6227,7 @@ C] Survient souvent sur un terrain fragile
 D] Son traitement peut attendre la confirmation bactériologique
 E] Elle est souvent de mauvais pronostic
 
-Correction officielle - JUIN 2020 Q15 - TBK aigue = E
+Correction officielle - JUIN 2020 Q15 - TBK aigue = A,B,C,E
 
 JUIN 2020 Q16 - Tumeurs mediastinales
 
@@ -6239,7 +6239,7 @@ C] Kyste pleuro-péricardique
 D] Adénopathies médiastinales
 E] Neurofibrome
 
-Correction officielle - JUIN 2020 Q16 - Tumeurs mediastinales = B
+Correction officielle - JUIN 2020 Q16 - Tumeurs mediastinales = A,B,C
 
 JUIN 2020 Q17 - Tumeurs mediastinales
 
@@ -6251,7 +6251,7 @@ C] Un neurofibrome
 D] Kyste bronchogénique
 E] Goitre plongeant
 
-Correction officielle - JUIN 2020 Q17 - Tumeurs mediastinales = D
+Correction officielle - JUIN 2020 Q17 - Tumeurs mediastinales = B
 
 JUIN 2020 Q18 - Tumeurs mediastinales
 
@@ -6263,7 +6263,7 @@ C] Un neurofibrome
 D] Kyste bronchogénique
 E] Goitre plongeant
 
-Correction officielle - JUIN 2020 Q18 - Tumeurs mediastinales = A,B,C,E
+Correction officielle - JUIN 2020 Q18 - Tumeurs mediastinales = C
 
 JUIN 2020 Q19 - Tumeurs mediastinales
 
@@ -6275,7 +6275,7 @@ C] Chaîne sympathique
 D] Nerf phrénique
 E] Nerf grand hypoglosse (XII).
 
-Correction officielle - JUIN 2020 Q19 - Tumeurs mediastinales = D,E
+Correction officielle - JUIN 2020 Q19 - Tumeurs mediastinales = A
 
 JUIN 2020 Q20 - insuffisance respiratoire aigue
 
@@ -6287,7 +6287,7 @@ C] Intoxication au monoxyde de carbone (CO)
 D] Asthme aigu grave
 E] OAP (œdème aigu du poumon)
 
-Correction officielle - JUIN 2020 Q20 - insuffisance respiratoire aigue = A,B,D,E
+Correction officielle - JUIN 2020 Q20 - insuffisance respiratoire aigue = A
 
 JUIN 2020 Q21 - insuffisance respiratoire aigue
 
@@ -6299,7 +6299,7 @@ C] Polyradiculonévrite
 D] Intoxication au CO (monoxyde de carbone)
 E] Embolie pulmonaire (infarctus pulmonaire)
 
-Correction officielle - JUIN 2020 Q21 - insuffisance respiratoire aigue = D,E
+Correction officielle - JUIN 2020 Q21 - insuffisance respiratoire aigue = C,D
 
 JUIN 2020 Q22 - les traumatismes thoraciques
 
@@ -6311,7 +6311,7 @@ C] se traduit par un syndrome d'épanchement aérien
 D] Nécessite une intervention chirurgicale d'emblée
 E] Peut être traité par un simple drainage.
 
-Correction officielle - JUIN 2020 Q22 - les traumatismes thoraciques = A,B,D,E
+Correction officielle - JUIN 2020 Q22 - les traumatismes thoraciques = E
 
 JUIN 2020 Q23 - pneumothorax
 
@@ -6323,7 +6323,7 @@ C] Se traduit sur la radiographie thoracique par une opacité liquidienne
 D] Est traité par un drainage thoracique
 E] Présente un taux de récidive de plus de 50%
 
-Correction officielle - JUIN 2020 Q23 - pneumothorax = A,B
+Correction officielle - JUIN 2020 Q23 - pneumothorax = D
 
 JUIN 2020 Q24 - pneumothorax
 
@@ -6335,7 +6335,7 @@ C] Révèle ou complique une affection pulmonaire préexistante
 D] La chirurgie est indiquée dès le premier épisode
 E] Les récidives sont fréquentes
 
-Correction officielle - JUIN 2020 Q24 - pneumothorax = A,B,C,D
+Correction officielle - JUIN 2020 Q24 - pneumothorax = B,C,D,E
 
 JUIN 2020 Q25 - les traumatismes thoraciques
 
@@ -6347,19 +6347,19 @@ C] Le volet antérieur est plus mobile que le volet postérieur
 D] Est secondaire à un traumatisme thoracique violant.
 E] L'ostéosynthèse peut constituer l'une des méthodes thérapeutiques
 
-Correction officielle - JUIN 2020 Q25 - les traumatismes thoraciques = A,B,C
+Correction officielle - JUIN 2020 Q25 - les traumatismes thoraciques = B,C,D,E
 
 JUIN 2020 Q26 - les traumatismes thoraciques
 
 Les signes de gravité d'un hémothorax sont :
 
-A] Etat de Choc hémorragique
+A] État de Choc hémorragique
 B] Radiographie de thorax normal
 C] Bradycardie.
 D] Pâleur extrême
 E] Le drain thoracique qui ramène moins de 300cc de sang.
 
-Correction officielle - JUIN 2020 Q26 - les traumatismes thoraciques = D
+Correction officielle - JUIN 2020 Q26 - les traumatismes thoraciques = A,C,D
 
 JUIN 2020 Q27 - pneumothorax
 
@@ -6371,7 +6371,7 @@ C] Fuite aérienne prolongée
 D] Récidive à l'ablation du drain
 E] Pneumothorax spontané secondaire.
 
-Correction officielle - JUIN 2020 Q27 - pneumothorax = B,D,E
+Correction officielle - JUIN 2020 Q27 - pneumothorax = A,C,D,E
 
 JUIN 2020 Q28 - AAE et pneumopathie d'hypersensibilité
 
@@ -6381,9 +6381,9 @@ A] Est la plus fréquente des PHS
 B] Est caractérisée par une lymphocytose au LBA dans les formes précoces
 C] Est une granulomatose
 D] Est due à l'inhalation d'antigènes protéiques contenus dans les déjections d'oiseaux
-E] Evolue vers la fibrose en cas d'exposition chronique
+E] Évolue vers la fibrose en cas d'exposition chronique
 
-Correction officielle - JUIN 2020 Q28 - AAE et pneumopathie d'hypersensibilité = A,B,C,D
+Correction officielle - JUIN 2020 Q28 - AAE et pneumopathie d'hypersensibilité = A,B,C,E
 
 JUIN 2020 Q29 - pneumopathies interstitielles diffuses
 
@@ -6395,7 +6395,7 @@ C] a un intérêt thérapeutique
 D] aucun intérêt
 E] est contre-indiqué
 
-Correction officielle - JUIN 2020 Q29 - pneumopathies interstitielles diffuses = A,B,C,D
+Correction officielle - JUIN 2020 Q29 - pneumopathies interstitielles diffuses = A,B,C
 
 JUIN 2020 Q30 - pneumopathies interstitielles diffuses
 
@@ -6407,7 +6407,7 @@ C] Une prédominance des lésions en sous pleurales et au niveau des bases
 D] une Baisse de la DLCO
 E] L'hippocratisme digital est fréquent
 
-Correction officielle - JUIN 2020 Q30 - pneumopathies interstitielles diffuses = B,D
+Correction officielle - JUIN 2020 Q30 - pneumopathies interstitielles diffuses = C,D,E
 
 JUIN 2020 Q31 - pneumopathies interstitielles diffuses
 
@@ -6419,7 +6419,7 @@ C] Hypertension pulmonaire
 D] Insuffisance cardiaque droite
 E] Insuffisance respiratoire chronique
 
-Correction officielle - JUIN 2020 Q31 - pneumopathies interstitielles diffuses = A,B,C,E
+Correction officielle - JUIN 2020 Q31 - pneumopathies interstitielles diffuses = A,B,C,D,E
 
 JUIN 2020 Q32 - asthme
 
@@ -6431,7 +6431,7 @@ C] Toux ou sifflements après exposition à des pneumallergènes ou irritants
 D] Recrudescence et périodicité des symptômes
 E] Existence d'un terrain atopique
 
-Correction officielle - JUIN 2020 Q32 - asthme = A,C,D
+Correction officielle - JUIN 2020 Q32 - asthme = A,C,D,E
 
 JUIN 2020 Q33 - asthme
 
@@ -6443,11 +6443,11 @@ C] L'existence d'un trouble ventilatoire obstructif non réversible
 D] Test de provocation bronchique non spécifique positif
 E] Des tests cutanés aux pneumallergènes positifs
 
-Correction officielle - JUIN 2020 Q33 - asthme = A
+Correction officielle - JUIN 2020 Q33 - asthme = A,B,D
 
 JUIN 2020 Q34 - asthme
 
-Les facteurs de risques d'un asthme aigue grave sont:
+Les facteurs de risques d'un asthme aiguë grave sont:
 
 A] Mauvaise observance
 B] Déni de la maladie
@@ -6455,7 +6455,7 @@ C] VEMS <40% de la théorique
 D] Consommation tabagique
 E] Arrêt de la corticothérapie dans 3 mois
 
-Correction officielle - JUIN 2020 Q34 - asthme = D
+Correction officielle - JUIN 2020 Q34 - asthme = A,B,C,D,E
 
 JUIN 2020 Q35 - BPCO
 
@@ -6467,7 +6467,7 @@ C] Exposition aux biomasses
 D] Bas niveau socio-économique
 E] Les infections respiratoires
 
-Correction officielle - JUIN 2020 Q35 - BPCO = B
+Correction officielle - JUIN 2020 Q35 - BPCO = A,C,D,E
 
 JUIN 2020 Q36 - BPCO
 
@@ -6479,7 +6479,7 @@ C] Un érythème noueux
 D] signe de Campbell et Hoover positif
 E] Un syndrome cave supérieur
 
-Correction officielle - JUIN 2020 Q36 - BPCO = C,E
+Correction officielle - JUIN 2020 Q36 - BPCO = A,B,D
 
 JUIN 2020 Q37 - BPCO
 
@@ -6491,7 +6491,7 @@ C] Cancer bronchique
 D] Ostéoporose
 E] Cardiopathie
 
-Correction officielle - JUIN 2020 Q37 - BPCO = D
+Correction officielle - JUIN 2020 Q37 - BPCO = A,B,C,D,E
 
 JUIN 2020 Q38 - sarcoidose
 
@@ -6500,10 +6500,10 @@ La sarcoïdose médiastino-pulmonaire peut être révélée par :
 A] Une dyspnée d'effort
 B] Une toux sèche
 C] Une baisse de l'acuité visuelle
-D] Une asthenia
+D] Une asthénie
 E] Peut être de découverte systématique
 
-Correction officielle - JUIN 2020 Q38 - sarcoidose = A,B,C,E
+Correction officielle - JUIN 2020 Q38 - sarcoidose = A,B,C,D,E
 
 JUIN 2020 Q39 - pneumoconioses
 
@@ -6515,7 +6515,7 @@ C] D'infections respiratoires à répétition
 D] D'un lymphome
 E] Hypertension pulmonaire
 
-Correction officielle - JUIN 2020 Q39 - pneumoconioses = A,B,C,D,E
+Correction officielle - JUIN 2020 Q39 - pneumoconioses = A,B,C,E
 
 JUIN 2020 Q40 - cancer bronchiques
 
@@ -6527,7 +6527,7 @@ C] Un syndrome cave supérieur
 D] Une douleur thoracique
 E] Troubles de conscience
 
-Correction officielle - JUIN 2020 Q40 - cancer bronchiques = A,C,D,E
+Correction officielle - JUIN 2020 Q40 - cancer bronchiques = A,B,C,D,E
 
 JUIN 2020 Q41 - cancer bronchiques
 
@@ -6537,9 +6537,9 @@ A] Ptosis
 B] Exophtalmie
 C] Myosis
 D] Un œdème en pèlerine
-E] Enophtalmie
+E] Énophtalmie
 
-Correction officielle - JUIN 2020 Q41 - cancer bronchiques = A,C,D,E
+Correction officielle - JUIN 2020 Q41 - cancer bronchiques = A,C,E
 
 JUIN 2020 Q42 - cancer bronchiques
 
@@ -6547,7 +6547,7 @@ Le diagnostic positif d'un cancer bronchique peut être réalisé par:
 
 A] Bronchoscopie
 B] Biopsie scanno-guidée
-C] Echo-endoscopie bronchique
+C] Écho-endoscopie bronchique
 D] Biopsie d'un site métastatique
 E] Chirurgie
 
@@ -6563,19 +6563,19 @@ C] Une échographie abdominale
 D] Une TDM cérébrale
 E] Biopsie ostéo-médullaire
 
-Correction officielle - JUIN 2020 Q43 - cancer bronchiques = A,B,C,D
+Correction officielle - JUIN 2020 Q43 - cancer bronchiques = A,C,D
 
 JUIN 2020 Q44 - mycoses et aspergillose
 
 L'infection à aspergillus la plus redoutable chez les personnes immunodéprimées est:
 
-A] Apsergillome
+A] Aspergillome
 B] L'aspergillose pulmonaire invasive
 C] L'aspergillose broncho-pulmonaire allergique
 D] La bronchite aspergillaire
 E] L'asthme aspergillaire
 
-Correction officielle - JUIN 2020 Q44 - mycoses et aspergillose = A,B,D,E
+Correction officielle - JUIN 2020 Q44 - mycoses et aspergillose = B
 
 JUIN 2020 Q45 - pathologie du tabac
 
@@ -6587,7 +6587,7 @@ C] Les irritants
 D] Le CO
 E] Les allergènes
 
-Correction officielle - JUIN 2020 Q45 - pathologie du tabac = A,B,C,E
+Correction officielle - JUIN 2020 Q45 - pathologie du tabac = A,B,C,D
 
 JUIN 2020 Q46 - infections vih
 
@@ -6599,7 +6599,7 @@ C] Une pneumopathie interstitielle hypoxémiante
 D] isolement de l'aspergillus dans le LBA
 E] Une pneumonie franche alvéolaire
 
-Correction officielle - JUIN 2020 Q46 - infections vih = A,C,D,E
+Correction officielle - JUIN 2020 Q46 - infections vih = A,B,C
 
 JUIN 2020 Q47 - Infection respiratoires basses
 
@@ -6611,7 +6611,7 @@ C] L'Herpès labial est fréquent
 D] Une toux sèche
 E] L'existence de signes extra-respiratoires
 
-Correction officielle - JUIN 2020 Q47 - Infection respiratoires basses = A,C,D,E
+Correction officielle - JUIN 2020 Q47 - Infection respiratoires basses = A,D,E
 
 JUIN 2020 Q48 - Infection respiratoires basses
 
@@ -6623,7 +6623,7 @@ C] Mycoplasme
 D] Chlamydiae
 E] Virus
 
-Correction officielle - JUIN 2020 Q48 - Infection respiratoires basses = A,B,C,D,E
+Correction officielle - JUIN 2020 Q48 - Infection respiratoires basses = C,D,E
 
 JUIN 2020 Q49 - syndrome d'apnée du sommeil
 
@@ -6647,7 +6647,7 @@ C] Céphalées matinales
 D] Ronflements
 E] Nycturie
 
-Correction officielle - JUIN 2020 Q50 - syndrome d'apnée du sommeil = B,C,D
+Correction officielle - JUIN 2020 Q50 - syndrome d'apnée du sommeil = D,E
 
 ---
 
@@ -6766,7 +6766,7 @@ MAI 2019 Q10 - BPCO
 Le bilan de la BPCO comporte:
 
 A] une radiographie thoracique
-B] Une bronchoscopic
+B] Une bronchoscopie
 C] Des tests cutanés
 D] Une évaluation cardio-vasculaire
 E] Une spirométrie
@@ -6841,7 +6841,7 @@ A] La corticothérapie inhalée est la pierre angulaire du traitement
 B] La corticothérapie inhalée peut être associée à un bronchodilatateur longue durée d'action en fonction de la sévérité de la maladie
 C] Le traitement est adaptée en fonction du niveau du contrôle
 D] Le tiotropium peut être associé dans le palier 4
-E] Education thérapeutique est indispensable
+E] Éducation thérapeutique est indispensable
 
 Correction officielle - MAI 2019 Q16 - asthme = A,B,C,D,E
 
@@ -6865,7 +6865,7 @@ A] La bronchoscopie avec biopsies
 B] La TDM thoracique
 C] La biopsie scanno-guidée
 D] La biopsie d'une lésion périphérique ou ganglionnaire
-E] Echographie abdominale
+E] Échographie abdominale
 
 Correction officielle - MAI 2019 Q18 - cancer bronchiques = A,C,D
 
@@ -6955,7 +6955,7 @@ Correction officielle - MAI 2019 Q25 - infections vih = B,D,E
 
 MAI 2019 Q26 - pleurésies
 
-Une pleurésie transudative:
+Une pleurésie transsudative:
 
 A] Est Pauvre en protides
 B] Peut être d'origine tumorale
@@ -7045,7 +7045,7 @@ A] La radiographie thoracique standard est l'examen de référence pour le diagn
 B] Une radiographie thoracique standard normale élimine le diagnostic
 C] La TDM thoracique peut être normale.
 D] La spirométrie est indiqué dans le bilan de retentissement de la maladie
-E] La bronchoscopic est indiquée dans le bilan étiologique
+E] La bronchoscopie est indiquée dans le bilan étiologique
 
 Correction officielle - MAI 2019 Q33 - DDB = D,E
 
@@ -7078,7 +7078,7 @@ MAI 2019 Q36 - Kyste hydatique pulmonaire
 Le kyste hydatique pulmonaire:
 
 A] Est une anthropozoonose
-B] Est fréquent des les pays d'élevage
+B] Est fréquent dans les pays d'élevage
 C] Est la première localisation chez l'enfant
 D] Doit être ponctionné pour confirmer le diagnostic
 E] Son traitement est essentiellement médical
@@ -7117,13 +7117,13 @@ A] Une pneumonie aiguë
 B] L'OEdème aigu du poumon (OAP)
 C] Un pneumothorax
 D] Une Embolie pulmonaire
-E] Un asthme aigue grave
+E] Un asthme aiguë grave
 
 Correction officielle - MAI 2019 Q39 - insuffisance respiratoire aigue = D
 
 MAI 2019 Q40 - insuffisance respiratoire aigue
 
-Patient âgé de 22 ans longiligne présente de manière brutale un tableau d'insuffisance respiratoire aigue et dont l'examen pleuro-pulmonaire trouve un tympanisme et une diminution des vibrations vocales et des murmures vésiculaires à droite quel diagnostic évoquez-vous:
+Patient âgé de 22 ans longiligne présente de manière brutale un tableau d'insuffisance respiratoire aiguë et dont l'examen pleuro-pulmonaire trouve un tympanisme et une diminution des vibrations vocales et des murmures vésiculaires à droite quel diagnostic évoquez-vous:
 
 A] Pleurésie droite
 B] Pneumopathie droite
@@ -7289,7 +7289,7 @@ A] Jaune citrin
 B] Jaune clair
 C] Purulent
 D] Chyleux
-E] Serohématique
+E] Sérohématique
 
 Correction officielle - JUIN 2019 Q3 - pleurésies = A,C,D,E
 
@@ -7297,7 +7297,7 @@ JUIN 2019 Q4 - pleurésies
 
 La pleurésie purulente :
 
-A] Est une pleurésie transudative
+A] Est une pleurésie transsudative
 B] Est rare et de mauvais pronostic
 C] est une urgence thérapeutique
 D] Son traitement dépend du stade
@@ -7337,7 +7337,7 @@ A] La TDM thoracique est l'examen de référence pour le diagnostic
 B] Une radiographie thoracique standard normale n'élimine pas le diagnostic
 C] La TDM thoracique peut être normale.
 D] La bronchoscopie est indiquée dans le bilan étiologique
-E] La spirometrie est indiqué dans le bilan de retentissement de la maladie
+E] La spirométrie est indiqué dans le bilan de retentissement de la maladie
 
 Correction officielle - JUIN 2019 Q7 - DDB = A,B,D,E
 
@@ -7355,7 +7355,7 @@ Correction officielle - JUIN 2019 Q8 - DDB = C,D,E
 
 JUIN 2019 Q9 - DDB
 
-Les complications aigues de la DDB sont :
+Les complications aiguës de la DDB sont :
 
 A] Hémoptysie
 B] Surinfections bronchiques
@@ -7367,7 +7367,7 @@ Correction officielle - JUIN 2019 Q9 - DDB = A,B
 
 JUIN 2019 Q10 - insuffisance respiratoire aigue
 
-Les étiologies de l'insuffisance respiratoire aigue par obstruction des voies aériennes sont:
+Les étiologies de l'insuffisance respiratoire aiguë par obstruction des voies aériennes sont:
 
 A] Pleurésie massive d'installation rapide
 B] Décompensation de BPCO
@@ -7379,7 +7379,7 @@ Correction officielle - JUIN 2019 Q10 - insuffisance respiratoire aigue = B,C
 
 JUIN 2019 Q11 - insuffisance respiratoire aigue
 
-Devant un tableau d'insuffisance respiratoire aigue avec une radiographie thoracique montrant une opacité pulmonaire vous évoquez:
+Devant un tableau d'insuffisance respiratoire aiguë avec une radiographie thoracique montrant une opacité pulmonaire vous évoquez:
 
 A] Une Pneumonie
 B] Pneumothorax
@@ -7444,7 +7444,7 @@ Devant une tumeur du médiastin postérieur associée à des taches café au lai
 A] Un tératome
 B] Neurofibrome
 C] Un goitre plongeant
-D] Un Seminome
+D] Un Séminome
 E] Un Kyste pleuro- péricardique
 
 Correction officielle - JUIN 2019 Q16 - Tumeurs mediastinales = B
@@ -7487,7 +7487,7 @@ Correction officielle - JUIN 2019 Q19 - primo infection TBK = A,B
 
 JUIN 2019 Q20 - TBK aigue
 
-La tuberculose pulmonaire aigue comprend :
+La tuberculose pulmonaire aiguë comprend :
 
 A] La pneumonie caséeuse
 B] La bronchopneumonie tuberculeuse (la phtisie galopante)
@@ -7537,7 +7537,7 @@ JUIN 2019 Q24 - pneumothorax
 
 Les signes de gravité du pneumothorax sont:
 
-A] Etat de Choc hémorragique
+A] État de Choc hémorragique
 B] Détresse respiratoire aiguë
 C] Polypnée > 30/min
 D] Cyanose
@@ -7599,7 +7599,7 @@ Au cours de la BPCO, la spirométrie:
 
 A] Permet le diagnostic positif
 B] Aide au diagnostic différentiel avec un asthme
-C] Evalue la sévérité de la BPCO
+C] Évalue la sévérité de la BPCO
 D] Apprécie le pronostic
 E] Guide le choix thérapeutique
 
@@ -7621,7 +7621,7 @@ JUIN 2019 Q31 - BPCO
 
 Les complications chroniques de la BPCO sont:
 
-A] Etendue des lésions de l'emphysème pulmonaire
+A] Étendue des lésions de l'emphysème pulmonaire
 B] Pneumothorax
 C] Hypertension pulmonaire
 D] Insuffisance respiratoire obstructif
@@ -7647,9 +7647,9 @@ Les signes cliniques retrouvés au cours des pneumopathies interstitielles diffu
 
 A] Hippocratisme digital
 B] La cyanose est retrouvée dans les stades plus avancés.
-C] l'auscultation révèle la présence des râles crépitants sec (velcro)
+C] l'auscultation révèle la présence des râles crépitants secs (velcro)
 D] la présence d'un syndrome cave supérieur
-E] l'auscultation révèle la présence des råles ronflants
+E] l'auscultation révèle la présence des râles ronflants
 
 Correction officielle - JUIN 2019 Q33 - pneumopathies interstitielles diffuses = A,B,C
 
@@ -7670,7 +7670,7 @@ JUIN 2019 Q35 - pneumopathies interstitielles diffuses
 La présence d'une alvéolite neutrophile au LBA doit faire discuter les diagnostics suivants:
 
 A] Une fibrose pulmonaire idiopathique
-B] Une sarcoidose au stade précoce
+B] Une sarcoïdose au stade précoce
 C] Une sarcoïdose au stade de fibrose
 D] Une connectivite
 E] Un lymphome
@@ -7766,10 +7766,10 @@ JUIN 2019 Q43 - infections vih
 La pneumocystose:
 
 A] Est la plus fréquente des infections respiratoire au cours du SIDA
-B] Réalise un tableau de pneumopathie interstitielle aigue hypoxémiante
+B] Réalise un tableau de pneumopathie interstitielle aiguë hypoxémiante
 C] Réalise un tableau de pneumonie alvéolaire
 D] Survient pour un taux de CD4 <200
-E] Est traitée par l'association Sulfamethoxazol- Trimethoprime
+E] Est traitée par l'association Sulfaméthoxazole- Triméthoprime
 
 Correction officielle - JUIN 2019 Q43 - infections vih = A,B,D,E
 
@@ -7815,7 +7815,7 @@ L'aspergillose pulmonaire invasive:
 
 A] Survient chez les patients immunodéprimés.
 B] Cause de mortalité importante.
-C] Le dosage du galactomanane et mise en évidence de l'Aspergillus LBA +++permet le diagnostic positif
+C] Le dosage du galactomannane et mise en évidence de l'Aspergillus LBA +++permet le diagnostic positif
 D] La présence d'un terrain atopique est suggestif de la maladie
 E] Survient chez les patients asthmatiques
 
@@ -7826,7 +7826,7 @@ JUIN 2019 Q48 - sarcoidose
 L'atteinte ganglionnaire médiastinale au cours de la sarcoïdose est:
 
 A] bilatérale
-B] Assymétrique
+B] Asymétrique
 C] Non compressive
 D] Peut se calcifier
 E] Peut s'associer à une atteinte interstitielle pulmonaire
@@ -7865,7 +7865,7 @@ MAI 2018 Q1 - pneumopathies interstitielles diffuses
 
 En faveur de pneumopathie interstitielle diffuse chronique:
 
-A] Evolution < 3 mois
+A] Évolution < 3 mois
 B] Une opacité alvéolaire bilatérale
 C] Opacité réticulaires et micronodulaires bilatérales
 D] un trouble ventilatoire restrictif à la plethysmographie
@@ -7905,7 +7905,7 @@ A] âge <50 ans
 B] Atteinte hétérogène et bilatérale à la TDM thoracique
 C] prédominance des lésions en sous-pleurale et au niveau des bases
 D] Prédominance des lésions en rayon de miel avec DDB de traction dans les formes évoluées
-E] Une neutrophilic au LBA
+E] Une neutrophilie au LBA
 
 Correction officielle - MAI 2018 Q4 - pneumopathies interstitielles diffuses = B,C,D,E
 
@@ -7947,7 +7947,7 @@ Correction officielle - MAI 2018 Q7 - asthme = A,B,D
 
 MAI 2018 Q8 - asthme
 
-Les facteurs de risques d'un asthme aigue grave sont:
+Les facteurs de risques d'un asthme aiguë grave sont:
 
 A] Mauvaise observance
 B] Déni de la maladie
@@ -8001,7 +8001,7 @@ A] Hémoptysie
 B] Amaigrissement
 C] Un syndrome cave supérieur
 D] Une douleur thoracique
-E] Pneumopathie aigue récidivante dans des territoires différents
+E] Pneumopathie aiguë récidivante dans des territoires différents
 
 Correction officielle - MAI 2018 Q12 - cancer bronchiques = A,B,C,D
 
@@ -8013,17 +8013,17 @@ A] Ptosis
 B] Exophtalmie
 C] Myosis
 D] Un œdème en pèlerine
-E] Enophtalmic
+E] Énophtalmie
 
 Correction officielle - MAI 2018 Q13 - cancer bronchiques = A,C,E
 
 MAI 2018 Q14 - cancer bronchiques
 
-Le diagnostic positif d'un cancer bronchique peut âtre réalisé par:
+Le diagnostic positif d'un cancer bronchique peut être réalisé par:
 
 A] Bronchoscopie
 B] Biopsie scanno-guidée
-C] Echo-endoscopie bronchique
+C] Écho-endoscopie bronchique
 D] Biopsie d'un site métastatique
 E] Chirurgie
 
@@ -8031,7 +8031,7 @@ Correction officielle - MAI 2018 Q14 - cancer bronchiques = A,B,C,D,E
 
 MAI 2018 Q15 - cancer bronchiques
 
-Le bilan d'extension d'un carcinome épidérmoide du poumon comporte systématiquement:
+Le bilan d'extension d'un carcinome épidermoïde du poumon comporte systématiquement:
 
 A] Une TDM thoracique
 B] Une échographie cardiaque
@@ -8045,7 +8045,7 @@ MAI 2018 Q16 - infections vih
 
 En faveur d'une pneumocystose:
 
-A] Début aigue
+A] Début aiguë
 B] Fièvre à 39° avec des râles crépitants
 C] Une pneumopathie interstitielle hypoxémiante
 D] Isolement de l'aspergillus dans le LBA
@@ -8059,7 +8059,7 @@ Un taux de lymphocytes CD4 <100 peut exposer aux infections suivantes:
 
 A] Mycobactéries atypiques
 B] Mycoses
-C] Cytomegalovirus
+C] Cytomégalovirus
 D] Pneumocystose
 E] Aspergillose
 
@@ -8157,7 +8157,7 @@ A] Survient chez des patients présentant un asthme difficile ou atteints de muc
 B] s'accompagne d'une hyperéosinophilie
 C] Les DDB proximales est l'anomalie radiologique la plus fréquente
 D] Le test cutané à Aspergillus est positif
-E] S'accompagne d'une élévation du taux du galactomanane
+E] S'accompagne d'une élévation du taux du galactomannane
 
 Correction officielle - MAI 2018 Q25 - mycoses et aspergillose = A,B,C,D
 
@@ -8169,7 +8169,7 @@ A] Kyste pleuro-péricardique
 B] Neurofibrome
 C] Thymome
 D] Goitre plongeant
-E] Seminome
+E] Séminome
 
 Correction officielle - MAI 2018 Q26 - Tumeurs mediastinales = C
 
@@ -8204,7 +8204,7 @@ Dans le bilan des dilatations des bronches (DDB):
 A] La TDM peut être normale
 B] La fibroscopie bronchique est l'examen de référence pour confirmer le diagnostic
 C] La TDM montre un aspect de bague à chaton
-D] La bronchographic est un examen de routine
+D] La bronchographie est un examen de routine
 E] L'EFR est utile dans le bilan de DDB
 
 Correction officielle - MAI 2018 Q29 - DDB = C,E
@@ -8214,7 +8214,7 @@ MAI 2018 Q30 - DDB
 Les complications chroniques des DDB:
 
 A] Insuffisance cardiaque droite
-B] Insuffisance respiratoire aigue
+B] Insuffisance respiratoire aiguë
 C] Retard staturo-pondérale
 D] Amylose rénale
 E] Les surinfections
@@ -8264,7 +8264,7 @@ Une IDR à la tuberculine peut être négative dans cas de:
 A] Miliaire tuberculeuse
 B] Vaccination par le BCG
 C] Primo-infection latente
-D] Coïnfection tuberculose et VIH
+D] Coinfection tuberculose et VIH
 E] Sarcoïdose
 
 Correction officielle - MAI 2018 Q34 - primo infection TBK = A,D,E
@@ -8289,7 +8289,7 @@ A] Tâches café au lait
 B] Myasthénie
 C] Gynécomastie
 D] Exophtalmie
-E] Elévation importante du taux de beta HCG et d'alpha foetoproteine
+E] Élévation importante du taux de bêta HCG et d'alpha foetoprotéine
 
 Correction officielle - MAI 2018 Q36 - Tumeurs mediastinales = C,E
 
@@ -8298,7 +8298,7 @@ MAI 2018 Q37 - Kyste hydatique pulmonaire
 Le kyste hydatique pulmonaire:
 
 A] Est une anthropozoonose
-B] Est rare des les pays d'élevage
+B] Est rare dans les pays d'élevage
 C] Est la première localisation chez l'adulte
 D] Doit être ponctionné pour confirmer le diagnostic
 E] Son traitement est essentiellement chirurgical
@@ -8379,10 +8379,10 @@ Correction officielle - MAI 2018 Q43 - pleurésies = C,D,E
 
 MAI 2018 Q44 - insuffisance respiratoire aigue
 
-Devant un tableau d'insuffisance respiratoire aigue avec une radiographie thoracique normale on peut évoquer :
+Devant un tableau d'insuffisance respiratoire aiguë avec une radiographie thoracique normale on peut évoquer :
 
 A] Pneumonie
-B] Edème aigu du poumon (OAP)
+B] Œdème aigu du poumon (OAP)
 C] Pneumothorax
 D] Intoxication au CO
 E] Polyradiculonévrite
@@ -8391,7 +8391,7 @@ Correction officielle - MAI 2018 Q44 - insuffisance respiratoire aigue = D,E
 
 MAI 2018 Q45 - insuffisance respiratoire aigue
 
-Devant un patient en situation d'insuffisance respiratoire aigue quel (s) signes en faveur d'une hypercapnie?
+Devant un patient en situation d'insuffisance respiratoire aiguë quel (s) signes en faveur d'une hypercapnie?
 
 A] Cyanose des extrémités
 B] Hypotension artérielle
@@ -8409,7 +8409,7 @@ A] Se caractérise cliniquement par un syndrome d'épanchement aérien,
 B] La radiographie de thorax est non sensible dans les premières 48 heures,
 C] Les lésions ne sont visibles à la TDM thoracique qu'après 24h,
 D] L'évolution peut se faire vers la surinfection,
-E] Son pronostic est grave si elle évolue vers le syndrome de détresse respiratoire aigue.
+E] Son pronostic est grave si elle évolue vers le syndrome de détresse respiratoire aiguë.
 
 Correction officielle - MAI 2018 Q46 - les traumatismes thoraciques = B,D,E
 

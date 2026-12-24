@@ -386,7 +386,7 @@ Correction officielle - janvier 2026 Q30 = A,D
 
 A] La stéatose
 B] L'hémochromatose
-C] La calcinoïse
+C] La calcinose
 D] La tuberculose
 E] La cirrhose
 
@@ -666,7 +666,7 @@ Correction officielle - Janvier 2025 Q3 = B,C,D
 
 A] L'opsonisation
 B] Le chimiotactisme
-C] La bactericidie
+C] La bactéricidie
 D] La phagocytose
 E] La diapédèse
 
@@ -690,7 +690,7 @@ Correction officielle - Janvier 2025 Q5 = A
 
 A] L'opsonisation
 B] Le chimiotactisme
-C] La bactericidie
+C] La bactéricidie
 D] La phagocytose
 E] La diapédèse
 
@@ -728,7 +728,7 @@ A] La cirrhose
 B] L'amylose
 C] La sclérose
 D] La chéloïde
-E] Le botriomycom
+E] Le botriomycome
 
 Correction officielle - Janvier 2025 Q9 = E
 
@@ -758,7 +758,7 @@ Correction officielle - Janvier 2025 Q11 = A,C,D
 
 # Janvier 2025 Q12 - L’inflammation spécifique
 
-12. La présence de koilocytes est évocatrice d'une infection:
+12. La présence de koïlocytes est évocatrice d'une infection:
 
 A] Tuberculeuse
 B] A l'hépatite virale B
@@ -775,7 +775,7 @@ Correction officielle - Janvier 2025 Q12 = E
 A] La cellule de Muller
 B] La cellule de Virchow
 C] La cellule de Langhans
-D] La cellule épithéloïde
+D] La cellule épithélioïde
 E] La cellule de Touton
 
 Correction officielle - Janvier 2025 Q13 = B
@@ -784,7 +784,7 @@ Correction officielle - Janvier 2025 Q13 = B
 
 14. Le passage d'une lésion caséo-exsudative tuberculeuse à une caverne à paroi exsudative est appelé :
 
-A] La liquefaction
+A] La liquéfaction
 B] La caséification
 C] L'exsudation
 D] La suppuration
@@ -811,7 +811,7 @@ Correction officielle - Janvier 2025 Q15 = D
 A] Une Cholestase
 B] Une Hémochromatose
 C] Une Thésaurismose
-D] Une Steatose
+D] Une Stéatose
 E] Une Maladie de Wilson
 
 Correction officielle - Janvier 2025 Q16 = B
@@ -846,7 +846,7 @@ Correction officielle - Janvier 2025 Q18 = B
 
 A] Bilirubine
 B] Réaction de Perls qui colore le fer ionisé en bleu
-C] Etude ultrastructurale au microscope électronique
+C] Étude ultrastructurale au microscope électronique
 D] Congélation d'un tissu frais et coloration Noir Soudan
 E] Coloration à la Rhodamine
 
@@ -882,7 +882,7 @@ Correction officielle - Janvier 2025 Q21 = A,B,D,E
 
 A] L'aspect en verre dépoli
 B] Le Granulome
-C] Les dépôts amyloides
+C] Les dépôts amyloïdes
 D] Le Noyau sableux
 E] Les Corps astéroïdes
 
@@ -904,8 +904,8 @@ Correction officielle - Janvier 2025 Q23 = E
 
 24. Le suivi à très long terme de ce patient par des biopsies récurrentes à mis en évidence le développement d'un cancer chez ce patient. Il s'agit probablement?
 
-A] Un chroriocarcinome
-B] Un leiomyosarcome
+A] Un choriocarcinome
+B] Un léiomyosarcome
 C] glioblastome
 D] Un myélome
 E] Un hépatocarcinome
@@ -944,7 +944,7 @@ A] Est une lésion précancéreuse
 B] Est la transformation d'un tissu normale en un autre tissu de structure normale et de fonction différente.
 C] Est une anomalie de prolifération et de différentiation cellulaire confinée à l'épithélium
 D] Se traduisant par des anomalies architecturales et cellulaires
-E] Peut évoluer vers un carcinome épidermolde infiltrant du col utérin
+E] Peut évoluer vers un carcinome épidermoïde infiltrant du col utérin
 
 Correction officielle - Janvier 2025 Q27 = A,C,D,E
 
@@ -956,7 +956,7 @@ A] Poser le diagnostic de carcinome mammaire
 B] Rédiger un compte rendu anatomopathologique
 C] Préciser le grade tumorale
 D] Rechercher des emboles vasculaires associés
-E] Evaluer la demi-vie d'une substance thérapeutique
+E] Évaluer la demi-vie d'une substance thérapeutique
 
 Correction officielle - Janvier 2025 Q28 = A,B,C,D
 
@@ -991,7 +991,7 @@ Correction officielle - Janvier 2025 Q30 = A,C,D,E
 A] Est caractérisée par une prolifération tumorale avec infiltration du chorion sous-jacent.
 B] Peut-être de bas grade ou de haut grade
 C] Est la transformation d'un tissu normale en un autre tissu de structure normale et de fonction différente
-D] Consistes-en des anomalies de prolifération et de différentiation cellulaire limitées à l'épithélium
+D] Consiste en des anomalies de prolifération et de différentiation cellulaire limitées à l'épithélium
 E] Se traduit par des anomalies architecturales et cellulaires épithéliales
 
 Correction officielle - Janvier 2025 Q31 = B,D,E
@@ -1111,7 +1111,7 @@ Correction officielle - Janvier 2025 Q40 = A,B,C,D,E
 A] Sont plus fréquentes dans les sarcomes
 B] Peuvent faire suite à un envahissement lymphatique
 C] Sont plus fréquentes dans les mélanomes
-D] Leur répartition dépond du mode de drainage veineux de l'organe atteint
+D] Leur répartition dépend du mode de drainage veineux de l'organe atteint
 E] Indiquent que le cancer est en voie de guérison
 
 Correction officielle - Janvier 2025 Q41 = A,B,C,D
@@ -1121,7 +1121,7 @@ Correction officielle - Janvier 2025 Q41 = A,B,C,D
 42. Les cellules cancéreuses:
 
 A] Sont caractérisées par des divisions cellulaires désordonnées
-B] Echappent au le système immunitaire
+B] Échappent au le système immunitaire
 C] Ignorent les signaux qui leur indiquent de cesser de se diviser ou de mourir quand elles le devraient
 D] Peuvent être bien différenciées
 E] Envahissent les tissus et les organes adjacents et à distance
@@ -1166,7 +1166,7 @@ Correction officielle - Janvier 2025 Q45 = A
 
 # Janvier 2025 Q46 - Généralités sur les tumeurs bénignes
 
-46. Les tumeurs épitheliale benigne à differenciation glandulaire sont appelées : (qcu)
+46. Les tumeurs épithéliale bénigne à différenciation glandulaire sont appelées : (qcu)
 
 A] Léiomyosarcomes
 B] Lipomes
@@ -1194,7 +1194,7 @@ Correction officielle - Janvier 2025 Q47 = C
 
 A] Spectrométrie de masse
 B] Test génétique
-C] Etude immunohistochimique
+C] Étude immunohistochimique
 D] Dossier clinique et paraclinique
 E] La coloration au rouge Congo
 
@@ -1401,7 +1401,7 @@ Correction officielle - Normal 2024 Q14 = A,B,D,E
 15. Les cellules cancéreuses:
 
 A] Sont caractérisées par des divisions cellulaires désordonnées
-B] Echappent au le système immunitaire
+B] Échappent au le système immunitaire
 C] Ignorent les signaux qui leur indiquent de cesser de se diviser ou de mourir quand elles le devraient
 D] Peuvent être bien différenciées
 E] Envahissent les tissus et les organes adjacents et à distance
@@ -2065,7 +2065,7 @@ Correction officielle - Ratt 2024 Q19 = A,B,D,E
 20. Les cellules cancéreuses:
 
 A] Sont caractérisées par des divisions cellulaires désordonnées
-B] Echappent au le système immunitaire
+B] Échappent au le système immunitaire
 C] Ignorent les signaux qui leur indiquent de cesser de se diviser ou de mourir quand elles le devraient
 D] Peuvent être bien différenciées
 E] Envahissent les tissus et les organes adjacents et à distance
@@ -2360,7 +2360,7 @@ Correction officielle - Ratt 2024 Q44 = B
 
 A] Bilirubine
 B] Réaction de Perls qui colore le fer ionisé en bleu
-C] Etude ultrastructurale au microscope électronique
+C] Étude ultrastructurale au microscope électronique
 D] Congélation d'un tissu frais et coloration Noir Soudan
 E] Coloration à la Rhodamine
 
@@ -2370,9 +2370,9 @@ Correction officielle - Ratt 2024 Q45 = B
 
 46. Mr H.T. est un jeune homme sportif de 26 ans. Il est admis aux urgences, pour une profonde plaie de l'avant bras avec une importante perte de substance et probable fracture osseuse de la jambe. Cette plaie est souillée par de la terre. Quelle est l'évolution spontanée (sans traitement) de cette plaie ?
 
-A] Cicatrice de 1ére intention
+A] Cicatrice de 1ère intention
 B] Cicatrice de seconde intention
-C] Cicatrice de 3éme intention
+C] Cicatrice de 3ème intention
 D] Restitution ad-intégrale
 E] Régénération parfaite
 
@@ -3109,7 +3109,7 @@ Correction officielle - 2023 N Q6 = A,B,C,D,E
 
 A] Absence complète d'un organe liée à l'absence de son ébauche embryonnaire
 B] Développement embryonnaire anormal d'un viscère aboutissant à la constitution d'un organe fonctionnel mais de petite taille
-C] Anomalie cellulaire ou tissulaire acquise en rapport avec un trouble nutritionnel localex
+C] Anomalie cellulaire ou tissulaire acquise en rapport avec un trouble nutritionnel local
 D] Absence d'un tissu ou d'un organe par non développement de son ébauche embryonnaire
 E] Développement insuffisant d'un organe lorsque les stimuli assurant sa trophicité normale cessent
 
@@ -3419,9 +3419,9 @@ Correction officielle - 2023 N Q32 = A
 
 33. Mr H.T. est un jeune homme sportif de 26 ans. Il est admis aux urgences, pour une profonde plaie à l'avant bras avec une importante perte de substance.  Cette plaie est souillée par de la terre. Quelle est l'évolution spontanée (sans traitement) de cette plaie ?
 
-A] Cicatrice de 1ére intention
+A] Cicatrice de 1ère intention
 B] Cicatrice de seconde intention
-C] Cicatrice de 3éme intention
+C] Cicatrice de 3ème intention
 D] Restitution ad-intégrale
 E] Régénération parfaite
 
@@ -3929,7 +3929,7 @@ Correction officielle - 2022 N Q24 = B
 
 A] Bilirubine
 B] Réaction de Perls qui colore le fer ionisé en bleu
-C] Etude ultrastructurale au microscope électronique
+C] Étude ultrastructurale au microscope électronique
 D] Congélation d'un tissu frais et coloration Noir Soudan
 E] Coloration à la Rhodamine
 
@@ -4548,7 +4548,7 @@ Correction officielle - 2021 N Q26 = A,B
 27. Sur le plan macroscopique, la strie lipidique est caractérisée par :
 
 A] Une élevure jaunâtre inférieure à 1 mm
-B] Une traînée jaunâtre à peine saillante allongée dans le sens du courant sanguín
+B] Une traînée jaunâtre à peine saillante allongée dans le sens du courant sanguin
 C] Une plaque grisâtre et translucide sur l'intima
 D] Une lésion lenticulaire jaunâtre de 0,5 à 3 cm de diamètre
 E] Une tumeur bourgeonnante ulcérée
@@ -4729,7 +4729,7 @@ Correction officielle - 2021 N Q41 = B
 
 A] Bilirubine
 B] Réaction de Perls qui colore le fer ionisé en bleu
-C] Etude ultrastructurale au microscope électronique
+C] Étude ultrastructurale au microscope électronique
 D] Congélation d'un tissu frais et coloration Noir Soudan
 E] Coloration à la Rhodamine
 
@@ -4775,9 +4775,9 @@ Correction officielle - 2021 N Q45 = D,E
 
 46. Mr Y.L. est une personne âgée de 86 ans. Il est suivi pour un diabète mal contrôlé avec notamment des complications vasculaires. Il est admis aux urgences, pour une profonde plaie à l'avant-bras avec une importante perte de substance. Cette plaie est souillée par de la terre. Quelle est l'évolution spontanée (sans traitement) de cette plaie ?
 
-A] Cicatrice de 1ére intention
+A] Cicatrice de 1ère intention
 B] Cicatrice de seconde intention
-C] Cicatrice de 3éme intention
+C] Cicatrice de 3ème intention
 D] Restitution ad-intégrale
 E] Régénération parfaite
 
@@ -4935,7 +4935,7 @@ Correction officielle - 2020 N Q8 = B,C
 
 9. Quelles sont les conditions d'une bonne fixation tissulaire :
 
-A] Raccourcir le temps d' ischémie froide à moins de 1h
+A] Raccourcir le temps d'ischémie froide à moins de 1h
 B] Fixer avec du bouin
 C] Ouvrir un colon par le bord anté mésentérique et le débarrasser des matières fécales
 D] Mettre les prélèvements tissulaires dans des flacons à fermeture large
@@ -5008,9 +5008,9 @@ Correction officielle - 2020 N Q14 = A,C,D,E
 15. Parmi Les mécanismes de Survie des cellules cancéreuses dans la circulation sanguine, on note :
 
 A] résistance aux agressions mécaniques
-B] agrégation des cellul es cancéreuses (embole)
+B] agrégation des cellules cancéreuses (embole)
 C] synthèse de stroma réaction
-D] s'entourer de plaquettes pour s'isoler des cellul es cytotoxique
+D] s'entourer de plaquettes pour s'isoler des cellules cytotoxique
 E] Prolifération excessive dans la circulation sanguine
 
 Correction officielle - 2020 N Q15 = A,B,D
@@ -5115,7 +5115,7 @@ Correction officielle - 2020 N Q23 = A,B,C,E
 
 24. Les tumeurs germinales :
 
-A] Siègent es sentie ll em ent au niveau ovarien ou testiculaire
+A] Siègent essentiellement au niveau ovarien ou testiculaire
 B] Peuvent siéger le long de l'axe cranio -caudal
 C] Le mélanome en fait partie
 D] Le sarcome en fait partie
@@ -5125,7 +5125,7 @@ Correction officielle - 2020 N Q24 = A,B,E
 
 # 2020 N Q25 - Métastases
 
-25. Devant une métastase hépatique d 'un primitif inconnu :
+25. Devant une métastase hépatique d'un primitif inconnu :
 
 A] L’étude immunohistochimique à elle seul peut déterminer l’origine du primitif
 B] Un primitif digestif doit être recherché en premier lieu
@@ -5347,7 +5347,7 @@ A] La cellule de Müller
 B] La cellule de Virchow
 C] La cellule de Langhans
 D] Là cellule épithélioïde
-E] La cellule de Teuton
+E] La cellule de Touton
 
 Correction officielle - 2020 N Q43 = B
 
@@ -5369,7 +5369,7 @@ Correction officielle - 2020 N Q44 = B
 
 A] La présence de quelques macrophages spumeux sous-endothéliaux
 B] L'accumulation de lipides extracellulaires
-C] L'Apparition d' un centre lipidique, avec cristaux de cholestérol
+C] L'Apparition d'un centre lipidique, avec cristaux de cholestérol
 D] La plaque athéromateuse ulcérée
 E] La strie lipidique
 
@@ -5389,7 +5389,7 @@ Correction officielle - 2020 N Q46 = A,B,D,E
 
 # 2020 N Q47 - Les maladies de surcharges
 
-47. Vous recevez au laboratoire une pièce d'hépatectomie d' un patient ictérique. Celle-ci est augmentée de taille de couleur verte .  A ce stade, quel est votre diagnostic le plus probable ?
+47. Vous recevez au laboratoire une pièce d'hépatectomie d'un patient ictérique. Celle-ci est augmentée de taille de couleur verte .  A ce stade, quel est votre diagnostic le plus probable ?
 
 A] Une Cholestase
 B] Une Hémochromatose
@@ -5543,7 +5543,7 @@ A] Imprégnation des fragments par la paraffine pure liquéfiée
 B] Confection des coupes en utilisant un microtome
 C] Montage de lames
 D] Déshydratation des prélèvements par passage dans une série de bains d'éthanol de concentration croissante
-E] Eclaircissement par passage dans le toluène ou xylène
+E] Éclaircissement par passage dans le toluène ou xylène
 
 Correction officielle - 2019 N Q9 = A,D,E
 
@@ -5741,7 +5741,7 @@ Correction officielle - 2019 N Q25 = A,B,C,D,E
 
 # 2019 N Q26 - Les maladies de surcharges
 
-26. Vous recevez au laboratoire une pièce d'hépatectomie. Celle-ci est augmentée de taille de couleur rouillé.  A ce stade, quel est votre diagnostic le plus probable ?
+26. Vous recevez au laboratoire une pièce d'hépatectomie. Celle-ci est augmentée de taille de couleur rouille.  A ce stade, quel est votre diagnostic le plus probable ?
 
 A] Une Cholestase
 B] Une Hémochromatose
@@ -5781,7 +5781,7 @@ Correction officielle - 2019 N Q28 = B
 
 A] Bilirubine
 B] Réaction de Perls qui colore le fer ionisé en bleu
-C] Etude ultrastructurale au microscope électronique
+C] Étude ultrastructurale au microscope électronique
 D] Congélation d'un tissu frais et coloration Noir Soudan
 E] Coloration à la Rhodamine
 
@@ -6009,7 +6009,7 @@ Correction officielle - 2019 N Q47 = E
 
 A] L'histamine
 B] La fraction C3b du complément
-C] La Thromboxan A2
+C] La Thromboxane A2
 D] Le facteur XII d'Hageman
 E] La bradykinine
 
@@ -6073,9 +6073,9 @@ Correction officielle - 2019 R Q2 = A,B,C,D,E
 
 A] correspond à l'augmentation du volume de cellules individuelles d'un organe ou d'une partie du corps avec augmentation de son niveau de fonctionnement sont augmentés
 B] Correspond à l'augmentation du nombre de cellules dans un tissu
-C] S'observe dans le myomètre de la femme encein'te
+C] S'observe dans le myomètre de la femme enceinte
 D] Est une réponse à un stimulus chronique ou à un endommagement persistant
-E] Est généralement associée à l' hyperplasie cellulaire
+E] Est généralement associée à l'hyperplasie cellulaire
 
 Correction officielle - 2019 R Q3 = A,C,D,E
 
@@ -6083,7 +6083,7 @@ Correction officielle - 2019 R Q3 = A,C,D,E
 
 4. La métaplasie :
 
-A] Est l'augmentation de la taille des cellules d' un tissu
+A] Est l'augmentation de la taille des cellules d'un tissu
 B] Est la transformation d'un tissu normal en un autre tissu de structure normale et de fonction différente
 C] Peut être physiologique ou pathologique
 D] Peut évoluer vers un cancer
@@ -6122,14 +6122,14 @@ Correction officielle - 2019 R Q6 = C
 A] Une bonne limitation périphérique
 B] La destruction des tissus voisins
 C] Une croissance lente
-D] L' absence de métastases
-E] La présence d' emboles vasculaire
+D] L'absence de métastases
+E] La présence d'emboles vasculaire
 
 Correction officielle - 2019 R Q7 = B,E
 
 # 2019 R Q8 - Techniques en anatomie pathologique
 
-8. Entourez les étapes réalisées par l'automate de déshydratation ou d' inclusion :
+8. Entourez les étapes réalisées par l'automate de déshydratation ou d'inclusion :
 
 A] Imprégnation des fragments par la paraffine pure liquéfiée
 B] Montage de lames
@@ -6217,7 +6217,7 @@ Correction officielle - 2019 R Q14 = A,C,D,E
 
 A] résistance aux agressions mécaniques
 B] agrégation des cellules cancéreuses (embole)
-C] s' entourer de plaquettes pour s' isoler des cellules cytotoxiques
+C] s'entourer de plaquettes pour s'isoler des cellules cytotoxiques
 D] prolifération excessive dans la circulation sanguine
 E] synthèse de stroma réaction
 
@@ -6265,7 +6265,7 @@ Correction officielle - 2019 R Q18 = A,B,C,E
 
 A] Est une consultation anatomopathologique per opératoire
 B] La réponse peut être différée en cas de doute diagnostic
-C] Il permet la vérification des limites d' exérèse
+C] Il permet la vérification des limites d'exérèse
 D] Il permet l'adaptation de l'intervention à la nature de la lésion identifiée
 E] Est à éviter si lésion de petite taille < 1cm
 
@@ -6300,7 +6300,7 @@ Correction officielle - 2019 R Q21 = D,E
 22. Le conditionnement en anatomie pathologique :
 
 A] Est une étape cruciale dans la préparation des échantillons anatomo-pathologiques
-B] Facilite la pénétration du formol dans les pièces opératoires volu mineuses
+B] Facilite la pénétration du formol dans les pièces opératoires volumineuses
 C] Le talon est ouvert au niveau du bord anté mésentérique et fixés sur un liège
 D] La rate est coupée en feuillets de livre
 E] Un flacon de 100ml est généralement suffisant pour une pièce de mastectomie
@@ -6419,7 +6419,7 @@ Correction officielle - 2019 R Q31 = B,C,D,E
 
 32. La capacité des phagocytes à traverser la paroi du vaisseau sanguin pour rejoindre le site du processus inflammatoire est appelée :
 
-A] L' opsonisation
+A] L'opsonisation
 B] Le chimiotactisme
 C] La bactéricidie
 D] La phagocytose
@@ -6537,7 +6537,7 @@ Correction officielle - 2019 R Q41 = C,D
 
 # 2019 R Q42 - L’inflammation granulomateuse
 
-42. Concernant l'évolution des lésions tuberculeuses, le phénomène qui permet le passage d' une lésion caséo-exsudative à une caverne à paroi exsudative est appelé:
+42. Concernant l'évolution des lésions tuberculeuses, le phénomène qui permet le passage d'une lésion caséo-exsudative à une caverne à paroi exsudative est appelé:
 
 A] La liquéfaction
 B] L'exsudation
@@ -6703,7 +6703,7 @@ A] Est l'étude des cellules isolées
 B] Son but principal est de poser le diagnostic d'un carcinome infiltrant
 C] Peut rechercher des stigmates d'infection virale au niveau du col utérin
 D] Peut être obtenu par raclage de cellules desquamant spontanément
-E] Peut être obtenu par ponction d' une tumeur à l'aiguille sous contrôle radiologique
+E] Peut être obtenu par ponction d'une tumeur à l'aiguille sous contrôle radiologique
 
 Correction officielle - 2018 N Q5 = A,C,D,E
 
@@ -6711,7 +6711,7 @@ Correction officielle - 2018 N Q5 = A,C,D,E
 
 6. Une fixation tissulaire optimale nécessite:
 
-A] Une fixation imm édiat e
+A] Une fixation immédiate
 B] Le formol dilué à 4%
 C] L'utilisation de récipients adéquats
 D] Le Bouin pour la réalisation d'une étude de biologie moléculaire ultérieure
@@ -6846,7 +6846,7 @@ Correction officielle - 2018 N Q16 = A,B,C,D,E
 A] Le Détachement cellulaire de la tumeur primitive
 B] L'invasion de la matrice extracellulaire
 C] Le passage dans la circulation sanguine
-D] L' Arrêt au niveau du site de métastase
+D] L'Arrêt au niveau du site de métastase
 E] La nécrose tumorale
 
 Correction officielle - 2018 N Q17 = A,B,C,D
@@ -6867,7 +6867,7 @@ Correction officielle - 2018 N Q18 = A,B,C,E
 
 19. Parmi les propositions concernant l'amylose, laquelle (lesquelles) est (sont) exacte(s) ?
 
-A] il s'agit de dépôts protéiques anormaux s'accumulent dans différents viscères de l'organisme
+A] il s'agit de dépôts protéiques anormaux s'accumulant dans différents viscères de l'organisme
 B] Il s'agit d'une maladie de surcharge lipidique
 C] il s’agit du dépôt glucidiques intra-hépatiques
 D] En microscopie optique, elle prend l'aspect d'une substance éosinophile, amorphe
@@ -7048,7 +7048,7 @@ Correction officielle - 2018 N Q33 = A,B,C,D,E
 34. Là stéatose hépatique est définie par l'accumulation anormale de ?
 
 A] Triglycérides
-B] Arriylose
+B] Amylose
 C] Bilirubine
 D] Calcium
 E] Fer
@@ -7213,7 +7213,7 @@ Correction officielle - 2018 N Q47 = E
 
 # 2018 N Q48 - L'inflammation
 
-48. La réaction vasculo-sangμine de l'inflammation regroupe:
+48. La réaction vasculo-sanguine de l'inflammation regroupe:
 
 A] La Détersion
 B] La cicatrisation
@@ -7257,7 +7257,7 @@ Correction officielle - 2018 N Q50 = B,C
 
 A] Les Malformations
 B] L'inflammation
-C] Lés Troubles circulatoires
+C] Les Troubles circulatoires
 D] Les Phénomènes dégénératifs
 E] Les Tumeurs
 
@@ -7280,7 +7280,7 @@ Correction officielle - 2017 N Q2 = A,C,D,E
 3. Une hyperplasie :
 
 A] l'accroissement des cellules d'un tissu, d'un organe avec augmentation de volume sans modification architecturale
-B] L' Augmentation de la taille des cellules d'un tissu
+B] L'Augmentation de la taille des cellules d'un tissu
 C] Peut être physiologique ou pathologique
 D] Peut survenir au niveau mammaire
 E] N'est jamais associée à une hypertrophie cellulaire
@@ -7304,7 +7304,7 @@ Correction officielle - 2017 N Q4 = A,B,C,D,E
 5. L'étude cytopathologique :
 
 A] est l'étude Des cellules isolées
-B] son but principal est de pose; le diagnostic d' un carcinome infiltrant
+B] son but principal est de pose; le diagnostic d'un carcinome infiltrant
 C] peut rechercher des stigmates d'infection virale au niveau du col utérin
 D] peut être obtenu par Raclage de cellules desquamant spontanément
 E] Peut être obtenu par Ponction d'une tumeur à l'aiguille sous contrôle radiologique
@@ -7385,7 +7385,7 @@ Correction officielle - 2017 N Q11 = A,C
 
 # 2017 N Q12 - Introduction à la pathologie tumorale
 
-12. Leiomyosarcome :
+12. Léiomyosarcome :
 
 A] Est une tumeur maligne germinale
 B] Est une tumeur maligne mésenchymateuse
@@ -7558,7 +7558,7 @@ Correction officielle - 2017 N Q25 = A,B,C,D
 A] Concerne les organismes morts
 B] Est synonyme d'une infection
 C] Représente une réponse à une agression
-D] Se déroule de façon préférentiel dans un tissu vascularisé
+D] Se déroule de façon préférentielle dans un tissu vascularisé
 E] Concerne les organismes unicellulaires
 
 Correction officielle - 2017 N Q26 = C,D
@@ -7711,7 +7711,7 @@ Correction officielle - 2017 N Q38 = B,C,D,E
 
 39. Parmi les médiateurs chimiques suivants, quel est celui qui joue un rôle central entre les voies de coagulation, d'activation du complément et des kinines ?
 
-A] L' histamine
+A] L'histamine
 B] La fraction C3b du complément
 C] La Thromboxane A2
 D] Le facteur XII d'Hageman
@@ -7723,7 +7723,7 @@ Correction officielle - 2017 N Q39 = D
 
 40. La détersion :
 
-A] Permet l' élimination de l'agent pathogène
+A] Permet l'élimination de l'agent pathogène
 B] Prépare obligatoirement la phase de réparation cicatrisation
 C] Peut-être spontanée
 D] Aboutit à une inflammation chronique si elle est incomplète
@@ -7786,7 +7786,7 @@ Correction officielle - 2017 N Q44 = B,C,D
 A] Est induite par une substance non résorbable
 B] Se caractérise par l'abondance de cellules épithélioïdes par rapport aux cellules géantes
 C] Se.caractérise par la présence de cellules multinucléées de type Langhans
-D] Se caractérise p;u la présence de cellules multinuclées dont les noyaux sont centraux
+D] Se caractérise p;u la présence de cellules multinucléées dont les noyaux sont centraux
 E] Peut concerner les lipides libérés en cas de nécrose tissulaires
 
 Correction officielle - 2017 N Q45 = A,D,E
@@ -7843,7 +7843,7 @@ Correction officielle - 2017 N Q49 = A,C,D
 
 50. Les cellules épithélioïdes :
 
-A] Sont des cellules multinuclées
+A] Sont des cellules multinucléées
 B] Sont des cellules hautement mobiles
 C] Possèdent une importante fonction sécrétoire
 D] Jouent un rôle dans l'isolement de l'agent pathogène

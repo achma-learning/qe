@@ -28,7 +28,7 @@ def renforce(a, k):
         e[nd.binary_dilation(kill[lab], iterations=2) & ~nd.binary_dilation(big, iterations=2)] = 0
     return (255*(1-e)).astype(np.float32)
 
-def clean(doc, p, rot=0, dpi=None, masques=(), fort=False):
+def clean(doc, p, rot=0, dpi=None, masques=(), fort=False, cadre=None):
     bw = not fort and bilevel(doc, p); dpi = dpi or (300 if bw else 200)
     x = doc[p-1].get_pixmap(dpi=dpi, colorspace='gray', alpha=False)
     a = np.frombuffer(x.samples, np.uint8).reshape(x.height, x.stride)[:, :x.width].astype(np.float32)
@@ -78,6 +78,10 @@ def clean(doc, p, rot=0, dpi=None, masques=(), fort=False):
         lab[~ink] = 0
         sz = np.bincount(lab.ravel()); lim = 3.2*k if bw else 1.5*k
         a[(sz < lim)[lab] & ink] = 255; ink = a < 128
+    if cadre:                                    # photo d'une fiche : redressée, puis recadrée (fractions de la page redressée)
+        x0, y0, x1, y1, *t = cadre
+        if t: a = nd.rotate(np.clip(a, 0, 255), t[0], reshape=True, order=1, cval=255)
+        h, w = a.shape; a = a[int(y0*h):int(y1*h), int(x0*w):int(x1*w)]
     b = (0, 0, a.shape[1], a.shape[0])           # page entière : mise en page d'origine conservée
     c = a[b[1]:b[3], b[0]:b[2]].astype(np.uint8)
     im = Image.fromarray(c); f = io.BytesIO()

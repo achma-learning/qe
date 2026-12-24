@@ -122,8 +122,8 @@ Correction officielle - Normal 2026 Q9 = A,B,E
 # Normal 2026 Q10 - Diagnostics à évoquer (hyperleucocytose)
 
 10. Le bilan chez cette patiente a objectivé : hb à 6 g/dl, GB : 70000/μl, Pq : 34000/μl; Quels sont les diagnostics à évoquer ?
-A] Leucémie aigüe lymphoblastique
-B] Leucémie aigüe myéloblastique
+A] Leucémie aiguë lymphoblastique
+B] Leucémie aiguë myéloblastique
 C] Aplasie médullaire
 D] Leucémie lymphoïde chronique
 E] Myélodysplasie
@@ -143,7 +143,7 @@ Correction officielle - Normal 2026 Q11 = A
 
 # Normal 2026 Q12 - Maladie de Vaquez / Polyglobulie
 
-12. Un patient âgé de 75 ans qui se présente pour céphalées et érythrose faciale, a une splénomégalie et son bilan a objectivé une hb à 19g/dl, Hte : 50%, GB : 34000/μl, et des pq : 400 000/μL :
+12. Un patient âgé de 75 ans qui se présente pour céphalées et érythrose faciale, a une splénomégalie et son bilan a objectivé une hb à 19g/dl, Ht : 50%, GB : 34000/μl, et des pq : 400 000/μL :
 A] Le patient présente un syndrome d'hyperviscosité sanguine
 B] Le bilan objective une polyglobulie
 C] L'hyperleucocytose est en faveur de l'origine secondaire
@@ -169,7 +169,7 @@ Correction officielle - Normal 2026 Q13 = C,D,E
 A] Anémie ferriprive
 B] Anémie mégaloblastique
 C] Anémie inflammatoire
-D] Beta-thalassémie
+D] Bêta-thalassémie
 E] Déficit en G6PD
 
 Correction officielle - Normal 2026 Q14 = B
@@ -607,9 +607,9 @@ Correction officielle - Normal 2025 Q2 = A,B,C,D,E
 3. Un patient de 42 ans présente une fatigue intense, des ecchymoses spontanées et des épistaxis récurrents depuis plusieurs semaines. Quels signes cliniques supplémentaires seraient évocateurs d'une aplasie médullaire sévère:
 
 A] perte de poids
-B] adenopathies cervicales palpables
+B] adénopathies cervicales palpables
 C] splénomégalie modéré
-D] paleur cutanéo-muqueuse
+D] pâleur cutanéo-muqueuse
 E] mycose buccale
 
 Correction officielle - Normal 2025 Q3 = D,E
@@ -668,7 +668,7 @@ Correction officielle - Normal 2025 Q7 = C
 
 A] hémophilie A légère
 B] hémophilie B légère
-C] hemophilie A modérée
+C] hémophilie A modérée
 D] hémophilie B modérée
 E] hémophilie A sévère
 
@@ -676,7 +676,7 @@ Correction officielle - Normal 2025 Q8 = C
 
 # Normal 2025 Q9 - L'hémophilie
 
-9. Un garçon de 3 ans atteint d'hémophilie A sévère se présente aux urgences pour suspicion d'appendicite aigue. Quelle est la première chose à faire ?
+9. Un garçon de 3 ans atteint d'hémophilie A sévère se présente aux urgences pour suspicion d'appendicite aiguë. Quelle est la première chose à faire ?
 
 A] administration immédiate de concentré de facteur VIII
 B] examen clinique complet
@@ -704,9 +704,9 @@ Correction officielle - Normal 2025 Q10 = E
 
 A] C'est une complication banale au cours de la prise en charge des hémopathie malignes et tumeurs solides
 B] Elle est définie par une neutropénie inférieure à 0,5 G/L associée à une fièvre ≥ 38,3°C
-C] On reconnait trois tableaux de neutropénies fébriles (fièvre d'origine indéterminée, fièvre cliniquement documentée et fièvre microbiologiquement documentée)
+C] On reconnaît trois tableaux de neutropénies fébriles (fièvre d'origine indéterminée, fièvre cliniquement documentée et fièvre microbiologiquement documentée)
 D] Les fièvres d'origine indéterminée étant les plus fréquentes
-E] Le traitement initial urgent repose sur une antibiothérapie à large spectre, orientée essentiellement contre les baciles à gram négatif.
+E] Le traitement initial urgent repose sur une antibiothérapie à large spectre, orientée essentiellement contre les bacilles à gram négatif.
 
 Correction officielle - Normal 2025 Q11 = B,C,D,E
 
@@ -716,8 +716,8 @@ Correction officielle - Normal 2025 Q11 = B,C,D,E
 
 A] C'est une complication grave des hyperleucocytose majeures
 B] il est plus fréquent au cours des lymphomes non hodgkiniens
-C] Les patients présentant des leucémie aigues myéloïdes hyperleucocytaires sont les plus à risque
-D] Le diagnostic est suspecté devant un tableau d'insuffisance respiratoire aigue ou d'encéphalopathie, chez un patient récemment diagnostiqué d'une leucémie aigue hyperleucocytaire
+C] Les patients présentant des leucémie aiguës myéloïdes hyperleucocytaires sont les plus à risque
+D] Le diagnostic est suspecté devant un tableau d'insuffisance respiratoire aiguë ou d'encéphalopathie, chez un patient récemment diagnostiqué d'une leucémie aiguë hyperleucocytaire
 E] Le traitement repose essentiellement sur le traitement spécifique et urgent de la leucémie
 
 Correction officielle - Normal 2025 Q12 = A,C,D,E
@@ -729,7 +729,7 @@ Correction officielle - Normal 2025 Q12 = A,C,D,E
 A] C'est une complication métabolique grave plus fréquente au cours des hémopathies malignes par rapport aux tumeurs solides
 B] Il peut être spontané ou provoqué par la chimiothérapie intensive
 C] Le syndrome biologique est défini par la présence d'une hyperkaliémie, hyperuricémie, hyperphosphorémie et hypocalcémie
-D] Le syndrome de lyse clinique associe les signes biologiques avec une insuffisance rénale aigue, un trouble de rythme cardiaque ou des convulsions
+D] Le syndrome de lyse clinique associe les signes biologiques avec une insuffisance rénale aiguë, un trouble de rythme cardiaque ou des convulsions
 E] Le traitement fait appel à une hyperhydratation associée a une prise en charge spécifique de chaque anomalie (hyperkaliémie, hyperuricémie, hyperphosphatémie hypocalcémie, insuffisance rénale
 
 Correction officielle - Normal 2025 Q13 = A,B,C,D,E
@@ -739,7 +739,7 @@ Correction officielle - Normal 2025 Q13 = A,B,C,D,E
 14. Cas clinique: Patiente de 17 ans, ayant eu ses ménarches à l'âge de 12 ans, consulte pour asthénie avec dyspnée d'effort, et importante chute de cheveux. L'interrogatoire relève un cycle menstruel irrégulier et prolongé (durée 8 à 10 jours) avec des menstruations douloureuses et abondantes. L'examen clinique objective une pâleur cutanéo-muqueuse. L'hémogramme montre une Hémoglobine (Hb) à 6,5 g/L, avec un Volume globulaire moyen (VGM) à 63 fl, des globules blancs (GB) normaux et des plaquettes à 500 G/L. Quel est le diagnostic à évoquer en premier devant ce tableau ?
 
 A] Anémie ferriprive
-B] Leucémie aigüe
+B] Leucémie aiguë
 C] Lymphome de Hodgkin
 D] Syndrome thalassémique majeur
 E] Leucémie myéloïde chronique
@@ -752,7 +752,7 @@ Correction officielle - Normal 2025 Q14 = A
 
 A] Dosage de la ferritine et de la CRP
 B] Réalisation d'un Myélogramme en urgence
-C] Electrophorèse des protéines sériques
+C] Électrophorèse des protéines sériques
 D] Électrophorèse de l'hémoglobine d'emblée
 E] Scanner thoraco-abdomino-pelvien
 
@@ -766,7 +766,7 @@ A] Correction de la carence en fer (jusqu'à normalisation de la ferritine) et b
 B] Correction de l'anémie par transfusion en urgence
 C] Supplémentation en fer jusqu'à normalisation de l'anémie
 D] Traitement par vitamine B12 injectable tous les mois à vie
-E] Chimiothérapie intensive type leucémie aigue
+E] Chimiothérapie intensive type leucémie aiguë
 
 Correction officielle - Normal 2025 Q16 = A
 
@@ -778,7 +778,7 @@ A] Leucémie lymphoïde chronique
 B] Leucémie aiguë myéloïde
 C] Leucémie myéloïde chronique
 D] Lymphome de Hodgkin
-E] Béta-thalassémie majeure
+E] Bêta-thalassémie majeure
 
 Correction officielle - Normal 2025 Q17 = C
 
@@ -786,8 +786,8 @@ Correction officielle - Normal 2025 Q17 = C
 
 18. Quel examen permet de confirmer avec certitude le diagnostic suspecté ?
 
-A] Electrophorèse de l'hémoglobine
-B] Splenectomie avec étude histologique de la rate
+A] Électrophorèse de l'hémoglobine
+B] Splénectomie avec étude histologique de la rate
 C] Biopsie ostéomédullaire
 D] Myélogramme
 E] Caryotype hématologique à la recherche de la t(9,22) ou chromosome de Philadelphie et/ou recherche du transcrit Bcr-Abl par biologie moléculaire (PCR)
@@ -837,7 +837,7 @@ Correction officielle - Normal 2025 Q21 = B,C
 A] Les hypomethylants avec allogreffe de moelle
 B] Le traitement de support
 C] Une immuno-chimiothérapie suivi d'autogreffe de moelle
-D] Les inhibiteurs du thyrosine kinase
+D] Les inhibiteurs du tyrosine kinase
 E] Une Radiothérapie seule
 
 Correction officielle - Normal 2025 Q22 = B,C
@@ -846,7 +846,7 @@ Correction officielle - Normal 2025 Q22 = B,C
 
 23. Enfant de 5 ans est hospitalisé pour douleurs intenses du rachis lombaire et des 2 membres inférieurs apparues 2 semaines auparavant. L'examen clinique retrouve une fièvre à 39°, des conjonctives décolorées, et une splénomégalie. L'hémogramme montre: GB-1400/mm3, Hb-5,8g/dl, VGM-84fl, CCMH-32%, Pq-21000/mm3. Le frottis sanguin objective des cellules atypiques. Quel est le diagnostic le plus probable?
 
-A] Une exacerbation aigue d'un rhumatisme articulaire aigue
+A] Une exacerbation aiguë d'un rhumatisme articulaire aiguë
 B] Une crise vaso-occlusive chez un drépanocytaire
 C] Une leucémie aiguë lymphoblastique
 D] Une aplasie médullaire
@@ -859,8 +859,8 @@ Correction officielle - Normal 2025 Q23 = C
 24. Quel est l'examen paraclinique nécessaire pour confirmer votre diagnostic
 
 A] Recherche de BK
-B] Electrophorèse de l'hémoglobine
-C] Myélogramme et immunophenotypage médullaire
+B] Électrophorèse de l'hémoglobine
+C] Myélogramme et immunophénotypage médullaire
 D] TDM thoraco-abdomino-pelvienne
 E] Biopsie ostéomédullaire
 
@@ -872,7 +872,7 @@ Correction officielle - Normal 2025 Q24 = C
 
 A] La mise en condition en urgence en cas de crise hémolytique
 B] L'éducation du patient est de sa famille
-C] La splenectomie
+C] La splénectomie
 D] L'échange transfusionnelle
 E] La supplémentation en acide folique
 
@@ -897,7 +897,7 @@ Correction officielle - Normal 2025 Q26 = A,B,D
 A] Le type histologique
 B] L'âge du patient
 C] Le stade Ann Arbor de la maladie
-D] Le performens status (PS) du patient
+D] Le performance status (PS) du patient
 E] Les signes généraux
 
 Correction officielle - Normal 2025 Q27 = C
@@ -909,7 +909,7 @@ Correction officielle - Normal 2025 Q27 = C
 A] Un myélome multiple
 B] Une leucémie myéloïde chronique
 C] Une crise vaso-occlusive drépanocytaire
-D] Une leucémie aigue hyperleucocytaire
+D] Une leucémie aiguë hyperleucocytaire
 E] Une leucémie lymphoïde chronique
 
 Correction officielle - Normal 2025 Q28 = B,C,D
@@ -920,7 +920,7 @@ Correction officielle - Normal 2025 Q28 = B,C,D
 
 A] Un dosage élevé de l'EPO
 B] Une BOM caractéristique
-C] Une présence de la mutaion Jak 2
+C] Une présence de la mutation Jak 2
 D] Un taux d'hémoglobine élevé
 E] Un taux de globules rouges élevé
 
@@ -1000,7 +1000,7 @@ Correction officielle - Normal 2025 Q35 = E
 
 # Normal 2025 Q36 - radiothérapie
 
-36. Parmi ces complications de la curiethérapie, une est une complication aigue ; laquelle ?
+36. Parmi ces complications de la curiethérapie, une est une complication aiguë ; laquelle ?
 
 A] L'atrophie muqueuse
 B] La nécrose cartilagineuse du nez
@@ -1041,7 +1041,7 @@ Correction officielle - Normal 2025 Q38 = A
 A] Blocage de la polymérisation des microtubules
 B] Altération de la réplication de l'ADN en remplaçant des bases nucléiques
 C] création de lésions simple et double sur l'ADN
-D] Inhibition des enzymes topoisomerases
+D] Inhibition des enzymes topoisomérases
 E] Inhibition de la Thymidylate synthase
 
 Correction officielle - Normal 2025 Q39 = B,E
@@ -1053,7 +1053,7 @@ Correction officielle - Normal 2025 Q39 = B,E
 A] Les anthracyclines
 B] Les taxanes
 C] Les alkylants
-D] Les inhibiteurs des topoisomerases
+D] Les inhibiteurs des topoisomérases
 E] Les sels de platine
 
 Correction officielle - Normal 2025 Q40 = A
@@ -1702,7 +1702,7 @@ Correction officielle - normal 2024 Q43 = A,B,D,E
 
 44. Les thérapies ciblées en oncologie représentent une innovation thérapeutique. Quelles sont les affirmations justes:
 
-A] Ce sont des traitements dirigés contre une cible moléculaire impliquée dans la cancérogénèse
+A] Ce sont des traitements dirigés contre une cible moléculaire impliquée dans la cancérogenèse
 B] Une thérapie ciblée peut avoir plusieurs cibles moléculaires
 C] Ce sont des traitements non spécifiques de la cellule tumorale
 D] Ce sont des traitements plus toxiques que la chimiothérapie
@@ -2080,7 +2080,7 @@ Correction officielle - ratt 2024 Q24 = C
 
 A] Le myélogramme n'est pas indispensable s'il existe une blastose sanguine > 10%.
 B] Elles peuvent être secondaires à des chimiothérapies anticancéreuses
-C] L'immunophénotypage des blastes précise la lignée lymphoide ou myéloide
+C] L'immunophénotypage des blastes précise la lignée lymphoïde ou myéloïde
 D] L'analyse cytogénétique est indispensable pour établir le diagnostic
 E] Les leucémies aiguës hyperleucocytaires sont des urgences thérapeutiques
 
@@ -2184,7 +2184,7 @@ Correction officielle - ratt 2024 Q33 = D
 
 # ratt 2024 Q34 - radiothérapie
 
-34. les complications aigues après une radiothérapie externe :
+34. les complications aiguës après une radiothérapie externe :
 
 A] Peuvent être sous forme de mal de rayons
 B] Sont réversibles après l'arrêt de l'irradiation
@@ -2260,7 +2260,7 @@ Correction officielle - ratt 2024 Q39 = A,C
 
 A] Peut s'associer aux autres types dans le cadre de douleurs << Mixtes >>
 B] Peut être due au développement du cancer ou de ses métastases
-C] Peut être d'origine iatrogènes
+C] Peut être d'origine iatrogène
 D] Est évaluée par le questionnaire DN4
 E] Est traitée systématiquement par des opioïdes
 
@@ -2321,7 +2321,7 @@ Correction officielle - ratt 2024 Q44 = A,C
 A] Anti-métabolites
 B] Inhibiteurs de la topoisomérase II
 C] Taxanes
-D] Inhibiteurs topoisomerase 1
+D] Inhibiteurs topoisomérase 1
 E] Alcaloïdes de la pervenche
 
 Correction officielle - ratt 2024 Q45 = D
@@ -2333,7 +2333,7 @@ Correction officielle - ratt 2024 Q45 = D
 A] Anti-métabolites
 B] Inhibiteurs de la topoisomérase II
 C] Taxanes
-D] Inhibiteurs topoisomerase I
+D] Inhibiteurs topoisomérase I
 E] Alcaloïdes de la pervenche
 
 Correction officielle - ratt 2024 Q46 = B
@@ -2358,7 +2358,7 @@ A] L'administration de la chimiothérapie se fait d'une manière périodique sel
 B] Elle doit se faire principalement par voie veineuse centrale
 C] Elle peut se faire en hôpital du jour
 D] Elle nécessite une préparation au lit du malade
-E] Elle nécessite un bilan pré thérapeutiquo
+E] Elle nécessite un bilan pré thérapeutique
 
 Correction officielle - ratt 2024 Q48 = A,B,C,E
 
@@ -2366,7 +2366,7 @@ Correction officielle - ratt 2024 Q48 = A,B,C,E
 
 49. Les thérapies ciblées en oncologie représentent une innovation thérapeutique. Quelles sont les affirmations justes:
 
-A] Ce sont des traitements dirigés contre une cible moléculaire impliquée dans la cancérogénèse
+A] Ce sont des traitements dirigés contre une cible moléculaire impliquée dans la cancérogenèse
 B] Une thérapie ciblée doit avoir une seule cible moléculaire
 C] Ce sont des traitements spécifiques pour la cellule tumorale
 D] Ce sont des traitements moins toxiques que la chimiothérapie o
@@ -2696,7 +2696,7 @@ Correction probable - Octobre 2024 Q25 = A
 
 A] Viro-inactivé
 B] sécurisé
-C] phénotypé
+C] phénotype
 D] irradié
 E] d'aphérèse
 
@@ -2768,7 +2768,7 @@ Correction probable - Octobre 2024 Q31 = D
 
 A] Un appareil qui utilise des radiations ionisantes à visée diagnostique
 B] Un projecteur de sources radioactives comme l'Iridium
-C] Un appareil qui utilise des radiations ionisantes à yisée thérapeutiquev
+C] Un appareil qui utilise des radiations ionisantes à visée thérapeutique
 D] Un appareil de radiologie simulant ce qu'on va irradier
 E] Un appareil qui utilise une source de Cobalt 60
 
@@ -2776,7 +2776,7 @@ Correction probable - Octobre 2024 Q32 = C
 
 # Octobre 2024 Q33 - radiothérapie
 
-33. les complications aigues après une radiothérapie externe: QCU
+33. les complications aiguës après une radiothérapie externe: QCU
 
 A] Peuvent être sous forme de mal de rayons
 B] Sont irréversibles après l'arrêt de l'irradiation
@@ -2817,7 +2817,7 @@ Correction probable - Octobre 2024 Q35 = D
 A] L'atrophie cutanée et muqueuse
 B] La thrombophlébite
 C] La nécrose cartilagineuse du nez
-D] La déchirure vaginalev
+D] La déchirure vaginale
 E] La perforation utérine
 
 Correction probable - Octobre 2024 Q36 = D,E
@@ -2853,7 +2853,7 @@ Correction probable - Octobre 2024 Q38 = A,B,D,E
 A] Agents alkylants
 B] Anti-métabolites
 C] Taxanes
-D] Inhibiteurs topoisomerase 1
+D] Inhibiteurs topoisomérase 1
 E] Anti-angiogéniques
 
 Correction probable - Octobre 2024 Q39 = A
@@ -2874,7 +2874,7 @@ Correction probable - Octobre 2024 Q40 = A,B,D
 
 41. Les thérapies ciblées en oncologie représentent une innovation thérapeutique. Quelles sont les affirmations justes:
 
-A] Ce sont des traitements dirigés contre une cible moléculaire impliquée dans la cancérogénèse
+A] Ce sont des traitements dirigés contre une cible moléculaire impliquée dans la cancérogenèse
 B] Une thérapie ciblée peut avoir plusieurs cibles moléculaires
 C] Ce sont des traitements spécifiques de la cellule tumorale
 D] Ce sont des traitements moins toxiques que la chimiothérapie
@@ -3180,7 +3180,7 @@ Correction officielle - session Novembre 2024 Q15 = C
 
 A] Viro-inactivé
 B] sécurisé
-C] phénotypé
+C] phénotype
 D] irradié
 E] d'aphérèse
 
@@ -3392,7 +3392,7 @@ Correction officielle - session Novembre 2024 Q33 = D
 
 # session Novembre 2024 Q34 - radiothérapie
 
-34. les complications aigues après une radiothérapie externe :
+34. les complications aiguës après une radiothérapie externe :
 
 A] Peuvent être sous forme de mal de rayons
 B] Sont réversibles après l'arrêt de l'irradiation
@@ -3418,7 +3418,7 @@ Correction officielle - session Novembre 2024 Q35 = C
 
 36. Quelle (s) hormone (s) peut (peuvent) être ciblée (s) dans le traitement du cancer du sein?
 
-A] Progesterone
+A] Progestérone
 B] Oestrogène
 C] Testostérone
 D] Insuline
@@ -3452,7 +3452,7 @@ Correction officielle - session Novembre 2024 Q38 = C
 
 # session Novembre 2024 Q39 - Hormonothérapie
 
-39. Quels sont les principaux effets secondaires d'une hormonothérapie par Tamoxiféne à long terme chez la femme ménopausée ?
+39. Quels sont les principaux effets secondaires d'une hormonothérapie par Tamoxifène à long terme chez la femme ménopausée ?
 
 A] Augmentation du risque de cancer de l'endomètre
 B] Diminution de la densité osseuse
@@ -3562,7 +3562,7 @@ Correction officielle - session Novembre 2024 Q47 = B,E
 
 48. Les thérapies ciblées en oncologie représentent une innovation thérapeutique. Quelles sont les affirmations justes :
 
-A] Ce sont des traitements dirigés contre une cible moléculaire impliquée dans la cancérogénèse
+A] Ce sont des traitements dirigés contre une cible moléculaire impliquée dans la cancérogenèse
 B] Une thérapie ciblée peut avoir plusieurs cibles moléculaires
 C] Ce sont des traitements spécifiques de la cellule tumorale
 D] Ce sont des traitements plus toxiques que la chimiothérapie
@@ -3782,7 +3782,7 @@ Correction officielle - normal 2023 Q15 = A,C,D
 
 16. Un enfant de 5 ans présente des douleurs intenses du rachis lombaire et des deux membres inférieurs apparues 2 jours auparavant avec à l'examen clinique une fébricule à 38°, un syndrome anémique, un ictère et une splénomégalie. L'hémogramme montre: GB = 14000/mm', Hb = 5,8g/dl, VGM = 84 fl, CCMH = 32%, Pq = 210000/mm3. Les réticulocytes = 300000/mm3. Le frottis sanguin objective des globules rouges sous forme de faucille avec un chiffre de bilirubine indirecte élevé. Quel est le diagnostic le plus probable?
 
-A] une exacerbation aigue d'un rhumatisme
+A] une exacerbation aiguë d'un rhumatisme
 B] une crise vaso-occlusive chez un drépanocytaire
 C] une angiocholite
 D] une spondylodiscite tuberculeuse
@@ -3810,7 +3810,7 @@ A] le sexe masculin
 B] les cas similaires dans la famille
 C] la notion de prise de fèves
 D] les signes d'hémolyse intratissulaire
-E] l'installation aigüe
+E] l'installation aiguë
 
 Correction officielle - normal 2023 Q18 = A,B,C,E
 
@@ -3857,7 +3857,7 @@ Correction officielle - normal 2023 Q21 = B
 A] un lymphome non hodgkinien
 B] lymphome de Hodgkin
 C] une tuberculose ganglionnaire
-D] une leucémie aigüe myéloblastique
+D] une leucémie aiguë myéloblastique
 E] un myélome multiple
 
 Correction officielle - normal 2023 Q22 = A,B,C
@@ -4001,7 +4001,7 @@ Correction officielle - normal 2023 Q33 = D
 A] De mauvais pronostic
 B] Un facteur prédictif de résistance à l'hormonothérapie
 C] Est en faveur d'un cancer indifférencié
-D] Est une indication à prescrire du tamoxifene chez la femme jeune
+D] Est une indication à prescrire du tamoxifène chez la femme jeune
 E] Est une indication à prescrire un inhibiteur d'aromatase chez la femme jeune
 
 Correction officielle - normal 2023 Q34 = D
@@ -4097,7 +4097,7 @@ Correction officielle - normal 2023 Q41 = C,D,E
 A] Traiter la maladie métastatique
 B] Réduire le volume de la tumeur
 C] Éviter les récidives
-D] Evaluer l'efficacité de la chimiothérapie in-vivo
+D] Évaluer l'efficacité de la chimiothérapie in-vivo
 E] Permettre une chirurgie conservatrice
 
 Correction officielle - normal 2023 Q42 = B,D,E
@@ -4118,7 +4118,7 @@ Correction officielle - normal 2023 Q43 = A,B,E
 
 44. Les thérapies ciblées en oncologie représentent une innovation thérapeutique. Quelles sont les affirmations justes:
 
-A] Ce sont des traitements dirigés contre une cible moléculaire impliquée dans la cancérogénèse
+A] Ce sont des traitements dirigés contre une cible moléculaire impliquée dans la cancérogenèse
 B] Une thérapie ciblée peut avoir plusieurs cibles moléculaires
 C] Ce sont des traitements non spécifiques de la cellule tumorale
 D] Ce sont des traitements moins toxiques que la chimiothérapie
@@ -4228,7 +4228,7 @@ Correction officielle - normal 2022 Q2 = C
 
 # normal 2022 Q3 - Les leucémies
 
-3. Un homme de 50 ans consulte pour pâleur, asthénie et dyspnée d'effort. L'examen clinique ne montre qu'une splénomégalie modérée, Il est apyrétique.L'hémogramme montre: Hb = 10g/dl Ht =:30%, GR = 3300000/mm3, GB = 200000/mm3 (PNN 1%, Lc = 1%, monocytes = 15%, Pq = 110000/mm3. Réticulocytes = 0,8%. Blastes avec des corps d'Auer = 83%. Le bilan d'hémostase normal. La vie du malade est menacée à court terme dans les 24 heures par
+3. Un homme de 50 ans consulte pour pâleur, asthénie et dyspnée d'effort. L'examen clinique ne montre qu'une splénomégalie modérée, Il est apyrétique.L'hémogramme montre: Hb = 10g/dl Ht = 30%, GR = 3300000/mm3, GB = 200000/mm3 (PNN 1%, Lc = 1%, monocytes = 15%, Pq = 110000/mm3. Réticulocytes = 0,8%. Blastes avec des corps d'Auer = 83%. Le bilan d'hémostase normal. La vie du malade est menacée à court terme dans les 24 heures par
 
 A] une hémorragie cérébrale
 B] une CIVD
@@ -4324,7 +4324,7 @@ Correction officielle - normal 2022 Q10 = E
 
 # normal 2022 Q11 - CIVD
 
-11. Un allongement du temps de Quick associé à un allongement du TCA s' observe au cours :
+11. Un allongement du temps de Quick associé à un allongement du TCA s'observe au cours :
 
 A] de l'insuffisance hépatocellulaire
 B] d'une coagulation intravasculaire disséminée
@@ -4424,7 +4424,7 @@ Correction officielle - normal 2022 Q18 = A,B,D
 
 A] une aplasie médullaire
 B] une maladie d'Hodgkin,
-C] une leucémie aigüe
+C] une leucémie aiguë
 D] une leucémie lymphoïde chronique
 E] une maladie de Biermer
 
@@ -4460,7 +4460,7 @@ Correction officielle - normal 2022 Q21 = E
 
 A] Les lymphangiomes.
 B] Les ostéosarcomes
-C] Les leucémies aigües
+C] Les leucémies aiguës
 D] Les syndromes lymphoprolifératifs
 E] Les syndromes myéloprolifératifs
 
@@ -4508,7 +4508,7 @@ Correction officielle - normal 2022 Q25 = A,B,C,D
 
 A] Viro-inactivé
 B] sécurisé
-C] phénotypé
+C] phénotype
 D] irradié
 E] d'aphérèse
 
@@ -4686,8 +4686,8 @@ Correction officielle - normal 2022 Q40 = A,B,C
 
 41. En cancérologie : Les études épidémiologique descriptives permettent de :
 
-A] Etudier la distribution du cancer
-B] Etudier la fréquence des cancers
+A] Étudier la distribution du cancer
+B] Étudier la fréquence des cancers
 C] Générer des hypothèses étiologiques
 D] Vérifier le lien entre exposition à un facteur de risque et la survenue d'un cancer
 E] Comparer les indicateurs de morbidité et mortalité
@@ -4808,7 +4808,7 @@ Correction officielle - normal 2022 Q50 = A,B,C,D
 
 # ratt 2022 Q1 - Les anémies
 
-1. Chez une femme de 45 ans vous découvrez une anemie hypochrome microcytaire à 9 g/dl d'hémoglobine et un examen clinique normal. Quelle est la réponse juste:
+1. Chez une femme de 45 ans vous découvrez une anémie hypochrome microcytaire à 9 g/dl d'hémoglobine et un examen clinique normal. Quelle est la réponse juste:
 
 A] Faire un myélogramme
 B] Demander un dosage de la vitamine B9
@@ -4980,7 +4980,7 @@ Correction officielle - ratt 2022 Q14 = C,D
 
 A] Viro-inactivé
 B] sécurisé
-C] phénotypé
+C] phénotype
 D] irradié
 E] d'aphérèse
 
@@ -5136,8 +5136,8 @@ Correction officielle - ratt 2022 Q27 = A,C
 
 A] Viro-inactivé
 B] Sécurisé
-C] D'aphérése
-D] Phénotypé
+C] D'aphérèse
+D] Phénotype
 E] irradié
 
 Correction officielle - ratt 2022 Q28 = A,B
@@ -5218,7 +5218,7 @@ Correction officielle - ratt 2022 Q34 = A,C
 
 35. La tomodensitométrie (TDM) :
 
-A] Etudie le siège de la tumeur
+A] Étudie le siège de la tumeur
 B] Connue par l'absence d'irradiation
 C] A une meilleure sensibilité au niveau cérébral et pelvien
 D] A une meilleure sensibilité au niveau thoracique et abdominal
@@ -5290,8 +5290,8 @@ Correction officielle - ratt 2022 Q40 = C,E
 
 41. Dans le cancer du sein avec des récepteurs hormonaux positifs :
 
-A] Le Tamoxifene est prescrit en adjuvant chez la femme jeune
-B] Le Tamoxifene est prescrit en adjuvant chez la femme ménopausée
+A] Le Tamoxifène est prescrit en adjuvant chez la femme jeune
+B] Le Tamoxifène est prescrit en adjuvant chez la femme ménopausée
 C] Le Tamoxifène est prescrit pour une durée d'1 an
 D] Après prescription du tamoxifène une surveillance de l'utérus est nécessaire
 E] Toutes les réponses sont fausses
@@ -5500,7 +5500,7 @@ Correction officielle - normal 2021 Q7 = B
 
 A] le thiamphénicol
 B] le chloramphénicol
-C] l'imipenem
+C] l'imipénème
 D] les sels d'or
 E] la morphine
 
@@ -5598,7 +5598,7 @@ A] Faire un myélogramme
 B] Demander un dosage de la vitamine B12
 C] Demander une coloscopie
 D] Demander une fibroscopie gastrique
-E] Demander un dosage de' lreférritinérnie
+E] Demander un dosage de' ferritinémie
 
 Correction officielle - normal 2021 Q16 = E
 
@@ -5607,7 +5607,7 @@ Correction officielle - normal 2021 Q16 = E
 17. Le caractère mégaloblastique d'une anémie repose sur l'interprétation du résultat de l'une des analyses suivantes. Laquelle ?
 
 A] détermination du volume globulaire moyen
-B] examen microscopiqµe du frottis sanguin
+B] examen microscopique du frottis sanguin
 C] examen microscopique du frottis médullaire
 D] coloration de Perls appliquée au frottis médullaire
 E] dosage de la vitamine B12 et des folates sériques
@@ -5814,7 +5814,7 @@ A] Est une curiethérapie endoluminale
 B] Est une curiethérapie interstitielle
 C] Peut être indiquée après la radiothérapie externe
 D] Peut être à haut débit de dose
-E] Est une curiethérapie encavitaire
+E] Est une curiethérapie endocavitaire
 
 Correction officielle - normal 2021 Q34 = B,C,D
 
@@ -5886,7 +5886,7 @@ A] Peut-être secondaire au tamoxifène
 B] Peut être secondaire aux analogues de LH-RH
 C] Est secondaire à une exagération de la sécrétion la progestérone par les gonades
 D] Peut être responsable d'une urgence thérapeutique
-E] Peut être prévenu par des des anti androgènes périphériques
+E] Peut être prévenu par des anti androgènes périphériques
 
 Correction officielle - normal 2021 Q40 = B,D,E
 
@@ -5981,7 +5981,7 @@ Correction officielle - normal 2021 Q47 = A,C,D
 A] Alopécie totale
 B] Neutropénie
 C] Syndrome main-pied
-D] lnsuffisance rénale
+D] Insuffisance rénale
 E] Toxicité cardiaque
 
 Correction officielle - normal 2021 Q48 = B,D
@@ -6019,7 +6019,7 @@ Correction officielle - normal 2021 Q50 = B,C,E
 1. Parmi les propositions suivantes, quelle est la première anomalie observée, lors d'une anémie par carence martiale ?
 
 A] diminution de la ferritinémie
-B] baisse du taux d'hemoglobine
+B] baisse du taux d'hémoglobine
 C] augmentation des réticulocytes
 D] diminution du volume globulaire moyen
 E] diminution de la teneur globulaire moyenne en hémoglobine
@@ -6068,7 +6068,7 @@ Correction officielle - normal 2020 Q4 = D
 
 A] La crise vaso-occlusive
 B] Les infections
-C] L 'hypersplénisme
+C] L'hypersplénisme
 D] La lithiase biliaire
 E] Le retard staturo-pondéral
 
@@ -6220,7 +6220,7 @@ Correction officielle - normal 2020 Q17 = D
 
 # normal 2020 Q18 - Les lymphome
 
-18. le lymphome médiastinal se manifeste Ie plus souvent par :
+18. le lymphome médiastinal se manifeste le plus souvent par :
 
 A] Un syndrome d'insuffisance médullaire
 B] un syndrome cave supérieure
@@ -6270,8 +6270,8 @@ Correction officielle - normal 2020 Q21 = E
 
 22. le purpura thrombopénique idiopathique est défini comme « chronique » :
 
-A] après 1 mois d' évolution
-B] après 3 mois d' évolution
+A] après 1 mois d'évolution
+B] après 3 mois d'évolution
 C] après 6 mois d'évolution
 D] après 12 mois d'évolution
 E] aucune réponse n'est juste
@@ -6478,7 +6478,7 @@ A] A l'administration initiale des antagonistes du LHRH
 B] A l'administration initiale des agonistes LHRH
 C] A la castration chirurgicale
 D] Peut se voir chez la femme
-E] À l'administration de Becalutamide
+E] À l'administration de Bicalutamide
 
 Correction officielle - normal 2020 Q39 = B,D
 
@@ -6487,10 +6487,10 @@ Correction officielle - normal 2020 Q39 = B,D
 40. L’Échelle d'auto évaluation de l'intensité de la douleur la plus utilisée :
 
 A] Échelle visuelle analogique
-B] Echelle numérique
+B] Échelle numérique
 C] DN4
 D] Doloplus
-E] Echelle verbale simple
+E] Échelle verbale simple
 
 Correction officielle - normal 2020 Q40 = A
 
@@ -6559,8 +6559,8 @@ Correction officielle - normal 2020 Q45 = A,D,E
 46. la radiothérapie externe :
 
 A] Est souvent curative
-B] Les sources sont situées à l' intérieur du malade
-C] Utilise le Stroncium pour le traitement des métastases osseuses
+B] Les sources sont situées à l'intérieur du malade
+C] Utilise le Strontium pour le traitement des métastases osseuses
 D] La source radioactive est située à l'extérieur du malade
 E] Peut être utilisé seule ou en association avec la chimiothérapie
 
@@ -6595,7 +6595,7 @@ Correction officielle - normal 2020 Q48 = B
 49. les incidents après une radiothérapie externe :
 
 A] Surviennent au delà de 6 mois après la fin de traitement
-B] Bont exclusivement objectifs
+B] Sont exclusivement objectifs
 C] Sont irréversibles
 D] Sont réversibles
 E] Surviennent au cours du traitement et avant 6 mois
@@ -6634,7 +6634,7 @@ Correction officielle - normal 2019 Q1 = C
 
 2. Un Sujet de 70 ans atteint d'une leucémie lymphoïde chronique stade A nécessite une :
 
-A] abstension thérapèutique
+A] abstention thérapeutique
 B] Monochimiothérapie à base de chloraminophène
 C] Autogreffe de moelle
 D] Allogreffe de moelle
@@ -6672,7 +6672,7 @@ Correction officielle - normal 2019 Q4 = B
 
 A] est plus fréquent chez l'homme
 B] est secondaire à une thrombopénie liée à une destruction centrale des plaquettes
-C] est undiagnostic d'élimination
+C] est un diagnostic d'élimination
 D] nécessite une transfusion de plaquettes en urgence
 E] nécessite la transfusion de plasma frais congelé en urgence
 
@@ -6793,7 +6793,7 @@ Correction officielle - normal 2019 Q14 = A
 A] Hyperplaquettose,
 B] Hippocratisme digital
 C] Prurit à l'eau
-D] Polynudéosemeutrophile
+D] Polynucléose neutrophile
 E] Splénomégalie
 
 Correction officielle - normal 2019 Q15 = B
@@ -6814,7 +6814,7 @@ Correction officielle - normal 2019 Q16 = D
 
 17. quel est l'effet principal de la thalidomide au cours du myélome multiple ?
 
-A] anti-angiogéniqµe
+A] anti-angiogénique
 B] antalgique
 C] anti-inflammatoire
 D] antibiotique
@@ -6841,7 +6841,7 @@ Correction officielle - normal 2019 Q18 = B
 A] Polychimiothérapie
 B] Autogreffe de moelle osseuse
 C] Hydroxyurée
-D] lmatinib mésylate
+D] Imatinib mésylate
 E] interféron alpha
 
 Correction officielle - normal 2019 Q19 = D
@@ -6913,7 +6913,7 @@ Correction officielle - normal 2019 Q24 = A
 A] La crise vaso-occlusive
 B] Les infections
 C] L'hypersplénisme
-D] La lithiase bi liaire
+D] La lithiase biliaire
 E] Le retard staturo-pondéral
 
 Correction officielle - normal 2019 Q25 = A
@@ -6972,7 +6972,7 @@ Correction officielle - normal 2019 Q29 = E
 
 A] est une hémolyse intratissulaire
 B] évolue le plus souvent défavorablement
-C] est d' apparition,tardive:après transfusion de culots globulaires
+C] est d'apparition,tardive:après transfusion de culots globulaires
 D] ne se complique jamais de coagulation intravasculaire disséminée
 E] est très fréquente
 
@@ -7105,7 +7105,7 @@ Correction officielle - normal 2019 Q40 = B,D,E
 A] Survient uniquement dans la première semaine après le cycle de chimiothérapie
 B] Peut être spécifique de la molécule administrée
 C] Peut être commune à toutes les molécules de chimiothérapie
-D] Peut survenir q ue lques année s après la fin de la chimiothérapie
+D] Peut survenir quelques années après la fin de la chimiothérapie
 E] L'alopécie est une complication commune à toutes les molécules de chimiothérapie
 
 Correction officielle - normal 2019 Q41 = B,C,D
@@ -7148,7 +7148,7 @@ Correction officielle - normal 2019 Q44 = D
 
 # normal 2019 Q45 - Bilan d'extension et classification des cancers
 
-45. La Tomographie par émissioµ de positons (TEP) :
+45. La Tomographie par émission de positons (TEP) :
 
 A] Présente une sensibilité élevée dans la détection de l'atteinte ganglionnaire
 B] .Présente une sensibilité faible dans la détection de l'atteinte ganglionnaire
@@ -7416,7 +7416,7 @@ Correction officielle - Ratt 2019 Q16 = D
 
 # Ratt 2019 Q17 - Les lymphome
 
-17. Quel est le profil immunohistochimique des cellules de Reedsternberg dans la maladie d'Hodgkin ?
+17. Quel est le profil immunohistochimique des cellules de Reed-Sternberg dans la maladie d'Hodgkin ?
 
 A] CD30 positif
 B] CD15 positif
@@ -7488,7 +7488,7 @@ Correction officielle - Ratt 2019 Q22 = B,D,E
 
 # Ratt 2019 Q23 - CIVD
 
-23. Parmi les hémopathies suivantes une coagulation intravasculaire disséminée doit être recherchée systématiquement au coûts de :
+23. Parmi les hémopathies suivantes une coagulation intravasculaire disséminée doit être recherchée systématiquement au cours de :
 
 A] une leucémie lymphoïde chronique
 B] une leucémie à tricholeucocytes
@@ -7516,7 +7516,7 @@ Correction officielle - Ratt 2019 Q24 = A,E
 
 A] Viro-inactivé
 B] sécurisé
-C] phénotypé
+C] phénotype
 D] irradié
 E] d'aphérèse
 
@@ -7548,7 +7548,7 @@ Correction officielle - Ratt 2019 Q27 = A,C,E
 
 # Ratt 2019 Q28 - Les leucémies
 
-28. Chez une femme de 65 ans, une polyadénopathie cervicale bilatérale et symétrique associée à une hyperlymphocytose sanguine à 15000/mn3 doit faire rechercher :
+28. Chez une femme de 65 ans, une polyadénopathie cervicale bilatérale et symétrique associée à une hyperlymphocytose sanguine à 15000/mm3 doit faire rechercher :
 
 A] une leucémie myéloïde chronique
 B] une leucémie lymphoïde chronique
@@ -7624,7 +7624,7 @@ Correction officielle - Ratt 2019 Q33 = A,B,C
 
 A] Les anti métabolites agissent sur la phase Gl du cycle cellulaire  
 B] Les taxanes agissent sur la phase M du cycle cellulaire  
-C] Les vincaalcaloides agissent sur la phase S du cycle cellulaire  
+C] Les vinca-alcaloïdes agissent sur la phase S du cycle cellulaire  
 D] Les alkylants ont une interaction directe avec l'ADN  
 E] Les antitopoisomérases sont des inhibiteurs enzymatiques  
 
@@ -7649,7 +7649,7 @@ Correction officielle - Ratt 2019 Q35 = B,C,E
 A] Permet d'identifier un cancer à un stade infraclinique
 B] A pour but de réduire l’incidence des cancers
 C] Permet de diminuer la mortalité par cancer
-D] Permet la prévention des séquel les de chimiothérapie
+D] Permet la prévention des séquelles de chimiothérapie
 E] Permet la réinsertion sociale et professionnelle
 
 Correction officielle - Ratt 2019 Q36 = A,C
@@ -7682,9 +7682,9 @@ Correction officielle - Ratt 2019 Q38 = B,E
 
 39. L'intensité de la douleur peut être évaluée par :
 
-A] Des échel les d'auto évaluation
+A] Des échelles d'auto évaluation
 B] Des échelles d'hétéro évaluation
-C] Echelle visuelle analogique (EVA)
+C] Échelle visuelle analogique (EVA)
 D] Le questionnaire DN4
 E] Le suivi de l'EVA sous traitement
 
@@ -7816,8 +7816,8 @@ Correction officielle - Ratt 2019 Q49 = A,B
 
 A] A une meilleure sensibilité au niveau cérébral et pelvien
 B] A une meilleure sensibilité au niveau thoracique et abdominal
-C] Etudie les extensions de la tumeur aux organes de voisinage
-D] Etudie le siège de la tumeur
+C] Étudie les extensions de la tumeur aux organes de voisinage
+D] Étudie le siège de la tumeur
 E] Connue par l'absence d'irradiation
 
 Correction officielle - Ratt 2019 Q50 = B,C,D

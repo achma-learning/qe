@@ -65,18 +65,18 @@ La pratique de la cœlioscopie en chirurgie abdominale est indiquée dans les pa
 A] Cholécystite lithiasique
 B] Cholécystite alithiasique
 C] Lithiase vésiculaire avec dégénérescence maligne
-D] hydro cholécyste lithiasique
+D] hydrocholécyste lithiasique
 E] Pyo cholécyste
 
 Correction probable - Ratt 2025 Q4 = C
 
 Ratt 2025 Q5 - occlusion intestinale aigu
 
-CAS CLINIQUE : Une patiente de 42 ans ayant l'antécédent d'une césarienne il y a 2 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de pfanenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités. Le premier diagnostic à évoquer est :
+CAS CLINIQUE : Une patiente de 42 ans ayant l'antécédent d'une césarienne il y a 2 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de Pfannenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités. Le premier diagnostic à évoquer est :
 
 A] Une maladie de Crohn
 B] Une rétention utérine
-C] Une occlusion intestinale aigüe sur bride
+C] Une occlusion intestinale aiguë sur bride
 D] Une appendicite méso coeliaque
 E] Une diverticulose sigmoïdienne
 
@@ -483,7 +483,7 @@ Ratt 2025 Q39 - gastrite
 Parmi les étiologies des gastropathies, on peut citer :
 
 A] La maladie de ménétrier
-B] La gastropathie d'hypertension porta
+B] La gastropathie d'hypertension portale
 C] La gastropathie radique
 D] La maladie de biermer
 E] La gastrite à helicobacter pylori
@@ -555,7 +555,7 @@ Ratt 2025 Q45 - fistules anales et suppuration
 Une fistule anale peut se manifester par :
 
 A] Une fièvre
-B] Un suitement
+B] Un suintement
 C] Un prurit
 D] Une dysurie
 E] Une douleur abdominale
@@ -600,7 +600,7 @@ Correction probable - Ratt 2025 Q48 = B,D,E
 
 Ratt 2025 Q49 - troubles fonctionnels intestinaux
 
-Le syndrome de l'intestin irritable (SIl) :
+Le syndrome de l'intestin irritable (SII) :
 
 A] Est une maladie organique
 B] Est secondaire à des lésions inflammatoire du tractus digestif haut
@@ -844,7 +844,7 @@ Correction officielle - Juin 2025 Q19 - lithiase de la vesicule biliaire = E
 
 Juin 2025 Q20 - cancer du rectum
 
-Un monsieur de 59 ans consulte pour rectorragie de faible abondance qui dure depuis 1 mois. Le transit est normal, la rectoscopie montre une lésion tumorale à 13 em de la marge anale. La biopsie a conclu à un adénocarcinome moyennement différencié et le bilan d'extension est négatif. I'IRM pelvienne a conclu à un stade T3 de la classification TNM. Le traitement:
+Un monsieur de 59 ans consulte pour rectorragie de faible abondance qui dure depuis 1 mois. Le transit est normal, la rectoscopie montre une lésion tumorale à 13 em de la marge anale. La biopsie a conclu à un adénocarcinome moyennement différencié et le bilan d'extension est négatif. l'IRM pelvienne a conclu à un stade T3 de la classification TNM. Le traitement:
 
 A] Comporte une colostomie première suivie de radiothérapie
 B] Consiste en la pose de stent
@@ -898,7 +898,7 @@ A] Une maladie de crohn
 B] Une rétention utérine
 C] Une diverticulose sigmoïdienne
 D] Une appendicite méso coeliaque
-E] Une occlusion intestinale aigüe sur bride
+E] Une occlusion intestinale aiguë sur bride
 
 Correction officielle - Juin 2025 Q24 - occlusion intestinale aigu = E
 
@@ -1135,7 +1135,7 @@ Juin 2025 Q44 - mici
 Le bilan initial chez cette patiente doit comporter:
 
 A] une numération formule sanguine
-B] une protéine créactive
+B] une protéine C réactive
 C] une échographie abdominale
 D] un scanner abdominal
 E] une coloscopie
@@ -1148,9 +1148,9 @@ L'examen clinique de la patiente a mis en évidence une arthrite du genou gauche
 
 A] une appendicite aiguë
 B] un plastron appendiculaire
-C] une maladie de crohn iléo coecale
+C] une maladie de crohn iléo caecale
 D] une tuberculose iléocoecale
-E] un adénocarcinome coecal
+E] un adénocarcinome caecal
 
 Correction officielle - Juin 2025 Q45 - mici = C
 
@@ -1259,7 +1259,7 @@ Mai 2024 Q4 - mici
 Quel examen demanderiez-vous pour confirmer pour le diagnostic
 
 A] Recherche de BK dans les crachats
-B] Une enterolRM
+B] Une Entéro-IRM
 C] Une échographie abdominopelvienne
 D] Fibroscopie œsogastroduodénale avec biopsies duodénales
 E] Coloscopie avec biopsies
@@ -1489,7 +1489,7 @@ Les affirmations correctes concernant les ulcères gastriques :
 A] La présence chronique d'Helicobacter pylori peut augmenter le risque de cancer gastrique.
 B] Les ulcères gastriques causés par les AINS sont généralement associés à un risque élevé de transformation maligne.
 C] Une surveillance régulière par endoscopie est recommandée pour les patients avec ulcère gastrique afin de détecter un éventuel cancer.
-D] Helicobacter pylori ct les AINS réduisent le risque de cancer gastrique en diminuant l'acidité gastrique.
+D] Helicobacter pylori et les AINS réduisent le risque de cancer gastrique en diminuant l'acidité gastrique.
 E] La prise en charge des ulcères gastriques doit toujours inclure une recherche active de Helicobacter pylori et, si présent, son éradication.
 
 Correction officielle - Mai 2024 Q23 - ulcéres gastro duodenales = A,C,E
@@ -1700,7 +1700,7 @@ Correction officielle - Mai 2024 Q40 - cancer du pancreas = B,E
 
 Mai 2024 Q41 - appendicites aigues
 
-Un patient âgé de 44 ans se présente pour des douleurs de la fosse iliaque droite évoluant depuis deux semaines. L'examen montre une température à 37,49C et une masse de la fosse iliaque droite indolore. Les diagnostics à évoquer sont :
+Un patient âgé de 44 ans se présente pour des douleurs de la fosse iliaque droite évoluant depuis deux semaines. L'examen montre une température à 37,4°C et une masse de la fosse iliaque droite indolore. Les diagnostics à évoquer sont :
 
 A] Une tumeur caecale
 B] Une appendicite aiguë
@@ -1740,7 +1740,7 @@ Une patiente de 30 ans ayant l'antécédent d'une césarienne il y a 4 ans consu
 
 A] Une diverticulose sigmoïdienne
 B] Une sténose gastrique pylorique
-C] Une occlusion intestinale aigüe sur bride
+C] Une occlusion intestinale aiguë sur bride
 D] Une appendicite méso coeliaque
 E] Une maladie de crohn
 
@@ -1920,7 +1920,7 @@ Correction officielle - Juin 2024 Q8 - appendicites aigues = A,B,C,E
 
 Juin 2024 Q9 - appendicites aigues
 
-Le bilan paraclinique conclut à une appendicite aigue, le traitement consiste en :
+Le bilan paraclinique conclut à une appendicite aiguë, le traitement consiste en :
 
 A] Une ordonnance médicale comportant un antibiotique et un antalgique
 B] Une hospitalisation dans un service de chirurgie
@@ -1970,7 +1970,7 @@ Juin 2024 Q13 - occlusion intestinale aigu
 
 Une patiente de 36 ans ayant l'antécédent d'une césarienne il y a 2 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de pfannenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités. Le premier diagnostic à évoquer est:
 
-A] Une occlusion intestinale aigüe sur bride
+A] Une occlusion intestinale aiguë sur bride
 B] Une sténose gastrique pylorique
 C] Une diverticulose sigmoïdienne
 D] Une appendicite méso coeliaque
@@ -2114,7 +2114,7 @@ Juin 2024 Q25 - Traumatisme de l'abdomen
 
 L'indication chirurgicale dans les plaies abdominales se pose devant :
 
-A] Un épiplocèle: issu du grand épiploons à travers la plaic
+A] Un épiplocèle: issu du grand épiploons à travers la plaie
 B] Une éviscération
 C] Un hématome pariétale
 D] Une plaie large plus de 5 cm
@@ -2142,13 +2142,13 @@ A] Est un virus à ARN
 B] Fait partie des virus hépatotropes
 C] transmis par voie sexuelle
 D] Peut être responsable d'une hépatite chronique en cas d'immunosuppression
-E] Peut être responsable d'une hépatite aigue fulminante
+E] Peut être responsable d'une hépatite aiguë fulminante
 
 Correction officielle - Juin 2024 Q27 - Hépatites = A,B,E
 
 Juin 2024 Q28 - Hépatites
 
-Les critères de gravité d'une hépatite aigue sont:
+Les critères de gravité d'une hépatite aiguë sont:
 
 A] La présence de signe d'encéphalopathie à l'examen clinique
 B] La présence d'un ictère
@@ -2574,7 +2574,7 @@ Septembre 2024 Q13 - occlusion intestinale aigu
 
 Une patiente de 30 ans ayant l'antécédent d'une césarienne il y a 4 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de pfannenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités. Le premier diagnostic à évoquer est:
 
-A] Une occlusion intestinale aigüe sur bride
+A] Une occlusion intestinale aiguë sur bride
 B] Une sténose gastrique pylorique
 C] Une diverticulose sigmoïdienne
 D] Une appendicite méso coeliaque
@@ -3241,7 +3241,7 @@ Les gastrites chroniques atrophiantes sont:
 A] La gastrite auto-immune
 B] La gastrite granulomateuse
 C] La gastrite à éosinophiles
-D] Les gastrites aigues virales
+D] Les gastrites aiguës virales
 E] La gastrite chronique à Helicobacter pylori
 
 Correction officielle - Décembre 2024 Q18 - gastrite = A,E
@@ -3275,7 +3275,7 @@ Décembre 2024 Q21 - tbk digestive
 Concernant la tuberculose péritonéale?
 
 A] L'ascite tuberculeux est caractérisé par un liquide exsudatif.
-B] L'ascite est généralement transudative.
+B] L'ascite est généralement transsudative.
 C] La recherche d'autres localisations de tuberculose est importante pour optimiser le régime de traitement.
 D] Le traitement médical avec une thérapie antituberculeuse est la première ligne de traitement et dure généralement 6 mois
 E] En l'absence de vaccination, la prévention de la tuberculose péritonéale repose sur l'éviction des sujets symptomatiques.
@@ -3301,7 +3301,7 @@ Les affirmations correctes concernant les ulcères gastriques :
 A] La présence chronique d'Helicobacter pylori peut augmenter le risque de cancer gastrique.
 B] Les ulcères gastriques causés par les AINS sont généralement associés à un risque élevé de transformation maligne.
 C] Une surveillance régulière par endoscopie est recommandée pour les patients avec ulcère gastrique afin de détecter un éventuel cancer.
-D] Helicobacter pylori ct les AINS réduisent le risque de cancer gastrique en diminuant l'acidité gastrique.
+D] Helicobacter pylori et les AINS réduisent le risque de cancer gastrique en diminuant l'acidité gastrique.
 E] La prise en charge des ulcères gastriques doit toujours inclure une recherche active de Helicobacter pylori et, si présent, son éradication.
 
 Correction officielle - Décembre 2024 Q23 - ulcéres gastro duodenales = A,C,E
@@ -3552,7 +3552,7 @@ Une patiente de 30 ans ayant l'antécédent d'une césarienne il y a 4 ans consu
 
 A] Une diverticulose sigmoïdienne
 B] Une sténose gastrique pylorique
-C] Une occlusion intestinale aigüe sur bride
+C] Une occlusion intestinale aiguë sur bride
 D] Une appendicite méso coeliaque
 E] Une maladie de crohn
 
@@ -3638,7 +3638,7 @@ Mai 2023 Q1 - appendicites aigues
 
 Une patiente âgée de 38 ans présente des douleurs de la fosse iliaque droite depuis 3 jours avec des nausées. L'examen physique montre une température à 38°et une défense de la fosse iliaque droite. Quels sont les diagnostics les plus probables?
 
-A] Une salpingite aigue
+A] Une salpingite aiguë
 B] Une cholécystite aiguë
 C] Un plastron appendiculaire
 D] Une appendicite aiguë
@@ -3688,7 +3688,7 @@ Le cancer de la tête du pancréas peut se manifester par :
 
 A] Un prurit
 B] Une grosse vésicule palpable
-C] Un ictère cheléstatique
+C] Un ictère cholestatique
 D] Un ictère non cholestatique
 E] Une hémorragie digestive basse
 
@@ -3722,11 +3722,11 @@ Mai 2023 Q8 - cancer de l'oesophage
 
 Le cancer de l'œsophage :
 
-A] Le diagnostic repose sur le transit oesogastroduodénale (TOGD), qui doit être systématique devant toute dysphagic.
+A] Le diagnostic repose sur le transit oesogastroduodénale (TOGD), qui doit être systématique devant toute dysphagie.
 B] Il est plus fréquent chez l'homme.
 C] L'alimentation salée est le facteur favorisant le plus important.
 D] il est souvent associé à une dénutrition.
-E] Son pronostic est ban 53 % de survie à 5 ans tous stades confondus.
+E] Son pronostic est bon 53 % de survie à 5 ans tous stades confondus.
 
 Correction officielle - Mai 2023 Q8 - cancer de l'oesophage = B,D
 
@@ -3785,7 +3785,7 @@ Une jeune patiente s'est présentée à l'urgence pour douleur de l'hypochondre 
 A] une appendicite méso coeliaque
 B] une lithiase de la vésicule biliaire
 C] un ulcère du bulbe duodénal
-D] une pancréatite aigue
+D] une pancréatite aiguë
 E] une colopathie fonctionnelle
 
 Correction officielle - Mai 2023 Q13 - lithiase de la vesicule biliaire = B
@@ -3928,7 +3928,7 @@ Quel(s) renseignement(s) allez vous donner au patient par rapport au traitement 
 
 A] son traitement est toujours chirurgical
 B] le meilleur traitement est la mise en place d'une prothèse
-C] le port d'une gaine est suffisant sans recours à la chirurgic
+C] le port d'une gaine est suffisant sans recours à la chirurgie
 D] le meilleur traitement chirurgical est aponevrotique
 E] la prise en charge des facteurs de risque fait partie du traitement pour éviter une récidive
 
@@ -3990,7 +3990,7 @@ A] Est un trouble moteur mineur de l'œsophage
 B] Est un trouble moteur primitif de l'œsophage
 C] De cause inconnue,
 D] Caractérisé par une relaxation du SIO absente ou incomplète lors de la déglutition
-E] Définie par un péristaltisme puissant du corps de l'cesophage
+E] Définie par un péristaltisme puissant du corps de l'œsophage
 
 Correction officielle - Mai 2023 Q30 - troubles moteurs oesophagiens = B,C,D
 
@@ -4002,7 +4002,7 @@ A] est un trouble fonctionnel intestinal fréquent
 B] est secondaire à des lésions organiques du tractus digestif haut
 C] la qualité de vie est souvent altérée
 D] est représenté par un groupe uniforme de patient
-E] La fibroscopic haute est obligatoire pour retenir le diagnostic
+E] La fibroscopie haute est obligatoire pour retenir le diagnostic
 
 Correction officielle - Mai 2023 Q31 - troubles fonctionnels intestinaux = A,C
 
@@ -4046,7 +4046,7 @@ Mai 2023 Q35 - dyspepsie
 
 Les éléments en faveur d'une dyspepsie sont:
 
-A] une brulure épigastrique
+A] une brûlure épigastrique
 B] des régurgitations acides
 C] une Satiété précoce
 D] une hémorragie digestive
@@ -4068,7 +4068,7 @@ Correction officielle - Mai 2023 Q36 - gastrite = B,C,D,E
 
 Mai 2023 Q37 - gastrite
 
-La gastrite aigue phlegmoneuse est:
+La gastrite aiguë phlegmoneuse est:
 
 A] fréquente
 B] d'origine auto- immune
@@ -4142,9 +4142,9 @@ Mai 2023 Q43 - tbk digestive
 
 Concernant la tuberculose abdominale:
 
-A] La tuberculose péritonéale doit être évoquée devant tout ascite transudative
+A] La tuberculose péritonéale doit être évoquée devant tout ascite transsudative
 B] La recherche d'une localisation pulmonaire ou ganglionnaire doit faire partie du bilan diagnostic
-C] La localisation iléo-caccale dans sa forme intestinale est prédominante
+C] La localisation iléo-cæcale dans sa forme intestinale est prédominante
 D] Le traitement de 2 mois permet la guérison
 E] En absence de vaccination, la prévention repose sur me dépistage précoce des patients infectés
 
@@ -4155,9 +4155,9 @@ Mai 2023 Q44 - cirrhose
 Patient âgé de 56 ans, éthylique et tabagique chronique consulte pour un ictère remarqué par la famille depuis une semaine avec amaigrissement. Quels sont les diagnostics à évoquer chez ce patient?
 
 A] Une cirrhose
-B] Un adenocarcinome de la tête du pancréas
+B] Un adénocarcinome de la tête du pancréas
 C] Une hépatite B chronique
-D] Une hépatite A algue
+D] Une hépatite A aiguë
 E] Une tuberculose hépatique
 
 Correction officielle - Mai 2023 Q44 - cirrhose = A,B,C,D,E
@@ -4169,7 +4169,7 @@ L'échographie abdominale ne montre aucune anomalie . A ce stade quels sont les 
 A] Une cirrhose
 B] Un adénocarcinome de la tête du pancréas
 C] Une hépatite B chronique
-D] Une hépatite A aigue
+D] Une hépatite A aiguë
 E] Une tuberculose hépatique
 
 Correction officielle - Mai 2023 Q45 - cirrhose = A,B
@@ -4218,7 +4218,7 @@ A] Test respiratoire à l'urée marqué au carbone 13
 B] Recherche de l'antigène Helicobacter pylori dans les selles
 C] Sérologie Helicobacter pylori
 D] Endoscopie digestive avec biopsies antrales
-E] Recherche de l'anticorps de l' Helicobacter pylori dans les selles
+E] Recherche de l'anticorps de l'Helicobacter pylori dans les selles
 
 Correction officielle - Mai 2023 Q49 - helicobacter pylori = A,B,D
 
@@ -4446,7 +4446,7 @@ Juin 2023 Q18 - cancer de l'oesophage
 
 Le cancer de l'œsophage :
 
-A] L'adénocarcinome sur endobrachyoesophage est le type histologique le plus fréquent
+A] L'adénocarcinome sur endobrachyœsophage est le type histologique le plus fréquent
 B] La localisation du (1/3) inférieur, sous la crosse aortique est la plus fréquente
 C] Le méga-œsophage est un facteur de risque du cancer de l'œsophage
 D] Les mycoses œsophagiennes peuvent provoquer un cancer de l'œsophage
@@ -4581,7 +4581,7 @@ Les signes cliniques pouvant poser le diagnostic de dyspepsie sont :
 A] Un syndrome de détresse post-prandiale
 B] Une satiété précoce
 C] Une hématémèse
-D] Des melena
+D] Des méléna
 E] Une brûlure épigastrique
 
 Correction officielle - Juin 2023 Q29 - dyspepsie = A,B,E
@@ -4895,7 +4895,7 @@ Mai 2022 Q5 - rgo
 Parmi les mécanismes physiopathologiques du RGO (reflux gastro-oesophagien) vous retenez:
 
 A] La défaillance de la barrière anti reflux
-B] l'infection à hélicobacter pylorie
+B] l'infection à hélicobacter pylori
 C] l'altération de la clairance œsophagienne
 D] l'agressivité du liquide qui reflux
 E] l'accélération de la vidange gastrique
@@ -5039,7 +5039,7 @@ Mai 2022 Q17 - mici
 Mr RM âgé de 36 ans consulte pour une anémie sidéropénique avec amaigrissement. Quels sont les diagnostics à évoquer chez ce patient?
 
 A] Un adénocarcinome gastrique
-B] Une maladie cœeliaque
+B] Une maladie cœliaque
 C] Une maladie de crohn intestinale
 D] Un adénocarcinome colique
 E] Une tuberculose iléo colique
@@ -5066,7 +5066,7 @@ A] Endoscopie digestive haute
 B] Endoscopie digestive haute avec biopsies duodénales
 C] Recherche de l'anticorps antitransglutaminase
 D] Coloscopie avec cathétérisme iléal
-E] Entero IRM
+E] Entéro IRM
 
 Correction officielle - Mai 2022 Q19 - mici = D
 
@@ -5101,7 +5101,7 @@ Après une hépatite B aiguë il faut
 A] Une Surveillance mensuelle des transaminases
 B] Un Contrôle des anticorps anti HBC à 6 mois
 C] Un Contrôle des antigènes HBs à 6 mois
-D] Un Contrôle de l' ADN virale à 6 mois
+D] Un Contrôle de l'ADN virale à 6 mois
 E] Faire une ponction biopsie hépatique ou un fibroscan
 
 Correction officielle - Mai 2022 Q22 - Hépatites = C
@@ -5281,7 +5281,7 @@ L'abcès hépatique peut être secondaire a:
 A] maladies inflammatoires de l'intestin
 B] phlébite du membre inférieur
 C] une appendicite
-D] cholécystite aigue.
+D] cholécystite aiguë.
 E] abcès d'origine extradigestive
 
 Correction officielle - Mai 2022 Q37 - Abcès hépatique = A,C,D,E
@@ -5291,9 +5291,9 @@ Mai 2022 Q38 - lithiase de la vesicule biliaire
 Mme Fatima âgée de 40ans, sous contraception orale, éprouve depuis deux semaines des douleurs intermittentes de l'hypochondre droit, irradiant vers l'épaule droite, qui sont rythmées par la prise d'un repas copieux. L'Examen clinique Température 37°c, Pas d'ictère cutanéo conjonctival, l'abdomen est souple et le reste de l'examen clinique est normal. Quel est le diagnostic le plus probable?
 
 A] Angiocholite
-B] Cholécystite Aigue
+B] Cholécystite Aiguë
 C] Lithiase vésiculaire non compliquée
-D] Pancréatite aigue
+D] Pancréatite aiguë
 E] Ulcère gastrique
 
 Correction officielle - Mai 2022 Q38 - lithiase de la vesicule biliaire = C
@@ -5525,7 +5525,7 @@ Le contrôle de l'éradication de l'Helicobacter pylori (HP) peut se faire par
 A] La sérologie (détection des Ac anti HP)
 B] Test respiratoire à l'urée marqué au carbone C13
 C] Recherche de l'Ag HP dans les selles
-D] Etude anatomopathologique du prélèvement biopsique gastrique à la recherche de l'HP
+D] Étude anatomopathologique du prélèvement biopsique gastrique à la recherche de l'HP
 E] La culture avec antibiogramme
 
 Correction officielle - Mai 2021 Q7 - helicobacter pylori = B,C,D
@@ -5799,10 +5799,10 @@ Mai 2021 Q30 - ischemie intestinale aigu
 Une ischémie intestinale aiguë sans lésion vasculaire est secondaire à:
 
 A] Une endocardite bactérienne
-B] Une leucémie aigue
-C] Une appendicite aigue
+B] Une leucémie aiguë
+C] Une appendicite aiguë
 D] Un état de choc septique
-E] Une pancréatite aigue
+E] Une pancréatite aiguë
 
 Correction officielle - Mai 2021 Q30 - ischemie intestinale aigu = D
 
@@ -5922,7 +5922,7 @@ A] Une lipasémie
 B] Une fibroscopie digestive haute
 C] Une coloscopie
 D] Une TDM Thoracique
-E] Une echoendoscopie digestive
+E] Une échoendoscopie digestive
 
 Correction officielle - Mai 2021 Q40 - pancreatites aigues = A
 
@@ -5976,11 +5976,11 @@ Correction officielle - Mai 2021 Q44 - kyste hydatique du foie = B,C,D
 
 Mai 2021 Q45 - occlusion intestinale aigu
 
-Une patiente de 30 ans ayant l'antécédent d'une césarienne il y a 8 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de pfanenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités. Le premier diagnostic à évoquer est:
+Une patiente de 30 ans ayant l'antécédent d'une césarienne il y a 8 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de Pfannenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités. Le premier diagnostic à évoquer est:
 
 A] Un volvulus gastrique
 B] Une sténose gastrique pylorique
-C] Une occlusion intestinale aigüe sur bride
+C] Une occlusion intestinale aiguë sur bride
 D] Une appendicite méso coeliaque
 E] Un infarctus mésentérique veineux
 
@@ -6026,7 +6026,7 @@ Mai 2021 Q49 - kyste hydatique du foie
 
 Le kyste hydatique du foie :
 
-A] Est une affection parasitaire du foie due à ECCHINOCOCCUS GRANULOSIS
+A] Est une affection parasitaire du foie due à ECHINOCOCCUS GRANULOSUS
 B] Son cycle parasitaire comprend le mouton et les chats domestiques
 C] Le stade 3 de la classification de Gharbi correspond à une image multi vésiculaire
 D] Se complique assez souvent de fistulisation dans les voies biliaires
@@ -6094,7 +6094,7 @@ A] L'atteinte constante du rectum
 B] L'atteinte continue et diffuse de la muqueuse
 C] L'atteinte transmurale
 D] L'anomalie de la sécrétion
-E] La présence de granulome épithéloïde giganto-cellulaire sans nécrose caséeuse
+E] La présence de granulome épithélioïde giganto-cellulaire sans nécrose caséeuse
 
 Correction officielle - Juin 2021 Q4 - mici = A,B,D
 
@@ -6112,9 +6112,9 @@ Correction officielle - Juin 2021 Q5 - ulcéres gastro duodenales = B,C,E
 
 Juin 2021 Q6 - helicobacter pylori
 
-L' Helicobacter pylori doit être recherché en cas :
+L'Helicobacter pylori doit être recherché en cas :
 
-A] Des épigastralgies aigues
+A] Des épigastralgies aiguës
 B] D'ulcère gastrique
 C] D'anémie sidéropénique inexpliquée
 D] D'antécédent de cancer gastrique chez un frère
@@ -6130,7 +6130,7 @@ A] Un Ag HBs élevé
 B] Un taux des alanines aminotransférases normal
 C] Un taux d'ADN viral du VHB compris entre 2000 et 20000 UI/ml
 D] Des lésions histologiques minimes
-E] Un Ac antHBc type IgG positif
+E] Un Ac anti-HBc type IgG positif
 
 Correction officielle - Juin 2021 Q7 - Hépatites = A,C,E
 
@@ -6141,7 +6141,7 @@ Une hépatite A aiguë se caractérise par :
 A] Un taux des transaminases ≥ 10 fois la normale
 B] La présence du virus dans les selles pendant les 4 semaines qui suivent la contamination
 C] Un taux de prothrombine bas
-D] Un Ac antiHVA type Ig M positif
+D] Un Ac anti-HVA type Ig M positif
 E] Une élévation de la température
 
 Correction officielle - Juin 2021 Q8 - Hépatites = A,B,D
@@ -6525,7 +6525,7 @@ A l'interrogatoire la douleur est intense, transfixiante et continue. A l'examen
 A] Une gastrite aiguë
 B] Un abcès du foie
 C] Une crise d'ulcère gastrique
-D] Une pancréatite aigue
+D] Une pancréatite aiguë
 E] Une diverticulite du sigmoïde
 
 Correction officielle - Juin 2021 Q40 - pancreatites aigues = D
@@ -6538,7 +6538,7 @@ A] Une lipasémie
 B] Une fibroscopie digestive haute
 C] Une coloscopie
 D] Une TDM Thoracique
-E] Une echoendoscopie digestive
+E] Une échoendoscopie digestive
 
 Correction officielle - Juin 2021 Q41 - pancreatites aigues = A
 
@@ -6595,7 +6595,7 @@ Juin 2021 Q46 - cancer du colon
 Le cancer du côlon gauche :
 
 A] Est rare au Maroc
-B] Evolué se manifeste cliniquement beaucoup plus par une occlusion intestinale
+B] Évolué se manifeste cliniquement beaucoup plus par une occlusion intestinale
 C] Ne se complique jamais d'une hémorragie digestive
 D] Nécessite une radiothérapie pré opératoire
 E] Son traitement de choix : est une colectomie subtotale
@@ -6604,11 +6604,11 @@ Correction officielle - Juin 2021 Q46 - cancer du colon = B
 
 Juin 2021 Q47 - occlusion intestinale aigu
 
-Une patiente de 52 ans ayant l'antécédent d'une césarienne il y a 18 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de pfanenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités.Le premier diagnostic à évoquer est:
+Une patiente de 52 ans ayant l'antécédent d'une césarienne il y a 18 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de Pfannenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités.Le premier diagnostic à évoquer est:
 
 A] Une gastro entérite virale
 B] Une sténose gastrique pylorique
-C] Une occlusion intestinale aigüe sur bride
+C] Une occlusion intestinale aiguë sur bride
 D] Un infarctus mésentérique veineux
 E] Une appendicite méso coeliaque
 
@@ -6680,7 +6680,7 @@ Correction officielle - Mai 2020 Q2 - troubles fonctionnels intestinaux = C
 
 Mai 2020 Q3 - troubles fonctionnels intestinaux
 
-Lors desTroubles fonctionnelles intestinaux quels symptômes peut-on retrouver:
+Lors des troubles fonctionnelles intestinaux quels symptômes peut-on retrouver:
 
 A] Des douleurs abdominales chroniques
 B] Des troubles du transit
@@ -6695,7 +6695,7 @@ Mai 2020 Q4 - rgo
 Monsieur Ahmed âgé de 25 ans sans antécédents pathologiques particuliers qui se présente pour des brûlures rétro-sternales ascendante à point de départ épigastrique et des régurgitations acides sans hémorragies digestives ni altération de l'état générale ni dysphagie et avec un examen clinique normal. Quel est le diagnostic le plus probable (une seule proposition):
 
 A] une Achalasie
-B] un adenocarcinome gastrique
+B] un adénocarcinome gastrique
 C] une dyspepsie
 D] une maladie ulcéreuse gastroduodénale
 E] un reflux gastro-oesophagien
@@ -6708,7 +6708,7 @@ Devant ce patient vous:
 
 A] retenez cliniquement le diagnostic de RGO
 B] demandez une PH Métrie.
-C] demandez une fibroscopie cesogastroduodénale.
+C] demandez une fibroscopie œsogastroduodénale.
 D] réalisez une échographie abdominale
 E] réalisez un bilan biologique
 
@@ -6721,7 +6721,7 @@ Chez ce patient une surveillance s'impose à la recherche de complications, lesq
 A] adénocarcinome de l'oesophage
 B] adénocarcinome gastrique
 C] hémorragie digestive
-D] sténose peptique de l'cesophage
+D] sténose peptique de l'œsophage
 E] œsophagite
 
 Correction officielle - Mai 2020 Q6 - rgo = A,C,D,E
@@ -6770,7 +6770,7 @@ A] Une tuberculose gastrique
 B] Un lymphome gastrique
 C] Un ulcère gastrique
 D] Une maladie de Crohn
-E] Un adenocarcinome gastrique
+E] Un adénocarcinome gastrique
 
 Correction officielle - Mai 2020 Q10 - ulcéres gastro duodenales = A,B,C,D,E
 
@@ -6779,10 +6779,10 @@ Mai 2020 Q11 - helicobacter pylori
 Pour vérifier l'éradication de l'Hélicobacter Pylori (HP) les examens à demander sont:
 
 A] La recherche des Anticorps anti HP dans le sang
-B] Letest respiratoire à l'urée C13
+B] Le test respiratoire à l'urée C13
 C] La recherche de l'antigène de l'HP dans les selles
 D] La recherche de l'ARN de l'HP dans les selles
-E] La recherche des antigènes de l' HP dans le sang
+E] La recherche des antigènes de l'HP dans le sang
 
 Correction officielle - Mai 2020 Q11 - helicobacter pylori = B,C
 
@@ -6802,7 +6802,7 @@ Mai 2020 Q13 - Hépatites
 
 Les critères de sévérité d'une hépatite aiguë sont :
 
-A] Un taux de prothrombine inferieur à 50%
+A] Un taux de prothrombine inférieur à 50%
 B] La présence d'un ictère
 C] Les signes cliniques d'encéphalopathie hépatique
 D] Une fibrose hépatique sévère
@@ -6824,13 +6824,13 @@ Correction officielle - Mai 2020 Q14 - Hépatites = B,D,E
 
 Mai 2020 Q15 - Hépatites
 
-Les hépatites virales aigues pouvant évoluer vers la chronicité sont :
+Les hépatites virales aiguës pouvant évoluer vers la chronicité sont :
 
 A] L'hépatite virale à VHA
 B] L'hépatite virale à VHB
 C] L'hépatite virale à VHC
 D] L'hépatite virale à VHE
-E] L'hépatite virale due au cytomegalovirus
+E] L'hépatite virale due au cytomégalovirus
 
 Correction officielle - Mai 2020 Q15 - Hépatites = B,C,D
 
@@ -6874,10 +6874,10 @@ Mai 2020 Q19 - cirrhose
 
 Une cirrhose du foie peut se compliquer de :
 
-A] Moelena
+A] Méléna
 B] Carcinome hépatocellulaire
 C] Décompensation ascitique
-D] Syndrome hépatorenal
+D] Syndrome hépatorénal
 E] Infection du liquide d'ascite
 
 Correction officielle - Mai 2020 Q19 - cirrhose = A,B,C,D,E
@@ -6935,7 +6935,7 @@ Mai 2020 Q24 - dyspepsie
 Parmi les causes d'une dyspepsie organique, on doit rechercher :
 
 A] Un cancer de l'estomac
-B] Un ulcère gastro-duodenal
+B] Un ulcère gastro-duodénal
 C] Une oesophagite peptique
 D] Une anémie
 E] Une gastrite
@@ -6947,9 +6947,9 @@ Mai 2020 Q25 - gastrite
 Parmi les étiologies des gastropathies, on peut citer:
 
 A] la maladie de ménétrier
-B] la gastrite aigue à helicobacterpylori
+B] la gastrite aiguë à Helicobacter pylori
 C] la gastropathie d'hypertension portale.
-D] la gastropathieradique
+D] la gastropathie radique
 E] la maladie de biermer
 
 Correction officielle - Mai 2020 Q25 - gastrite = A,C,D
@@ -6982,22 +6982,22 @@ Mai 2020 Q28 - ischemie intestinale aigu
 
 Les étiologies des ischémies intestinales aiguës d'origine veineuse sont possibles sauf une, laquelle :
 
-A] Une appendicite aigue
+A] Une appendicite aiguë
 B] Un état de choc hémorragique
 C] Une endocardite bactérienne
 D] Une sigmoïdite
-E] Une cholecystite aigue
+E] Une cholécystite aiguë
 
-Correction officielle - Mai 2020 Q28 - ischemie intestinale aigu = [pending]
+Correction officielle - Mai 2020 Q28 - ischemie intestinale aigu = Annulée
 
 Mai 2020 Q29 - lithiase de la vesicule biliaire
 
 Un homme de 47 ans consulte pour des douleurs abdominales évoluant depuis deux jours. L'examen physique montre une température à 38°C et une défense abdominale généralisée.Ces diagnostics sont possibles sauf un, lequel?
 
 A] Un infarctus mésentérique
-B] Une péritonite par perforation d'ulcère gastro-duodenal
+B] Une péritonite par perforation d'ulcère gastro-duodénal
 C] Une pancréatite aiguë
-D] Une cholecystite aiguë
+D] Une cholécystite aiguë
 E] Une péritonite appendiculaire
 
 Correction officielle - Mai 2020 Q29 - lithiase de la vesicule biliaire = D
@@ -7019,7 +7019,7 @@ Mai 2020 Q31 - cancer du pancreas
 Ces facteurs favorisent le cancer du pancréas sauf un, le quel?
 
 A] La pancréatite chronique
-B] Le cystadénomemucineux
+B] Le cystadénome mucineux
 C] Le tabac
 D] L'alcool
 E] Le diabète
@@ -7030,7 +7030,7 @@ Mai 2020 Q32 - lithiase de la vesicule biliaire
 
 Madame Amina, âgée de 52 ans consulte pour douleur abdominale aiguë localisée à l'hypochondre droit.Quels sont les diagnostics probables chez cette patiente:
 
-A] Une cholecystite aiguë
+A] Une cholécystite aiguë
 B] Une appendicite aiguë sous hépatique
 C] Une salpingite aiguë
 D] Une diverticulite du colon sigmoïde
@@ -7040,7 +7040,7 @@ Correction officielle - Mai 2020 Q32 - lithiase de la vesicule biliaire = A,B,E
 
 Mai 2020 Q33 - lithiase de la vesicule biliaire
 
-Après interrogatoire et examen clinique, vous pensez au diagnostic de cholécystite aigue, quel est le 1er examen complémentaire que vous demanderez chez cette patiente:
+Après interrogatoire et examen clinique, vous pensez au diagnostic de cholécystite aiguë, quel est le 1er examen complémentaire que vous demanderez chez cette patiente:
 
 A] Une bili-IRM
 B] Une TDM abdominale
@@ -7052,12 +7052,12 @@ Correction officielle - Mai 2020 Q33 - lithiase de la vesicule biliaire = D
 
 Mai 2020 Q34 - lithiase de la vesicule biliaire
 
-Après confirmation du diagnostic de cholecystite aiguë, quelle est votre conduite à tenir :
+Après confirmation du diagnostic de cholécystite aiguë, quelle est votre conduite à tenir :
 
 A] Ponction écho guidée
-B] Echoendoscopie et extraction de calcul
+B] Échoendoscopie et extraction de calcul
 C] Antibiothérapie et préparation pour chirurgie
-D] Mise en place d'uné prothèse biliaire
+D] Mise en place d'une prothèse biliaire
 E] Drainage scanno guidé
 
 Correction officielle - Mai 2020 Q34 - lithiase de la vesicule biliaire = C
@@ -7196,13 +7196,13 @@ Correction officielle - Mai 2020 Q45 - kyste hydatique du foie = C
 
 Mai 2020 Q46 - occlusion intestinale aigu
 
-L'occlusion intestinale aigue est due fréquemment à
+L'occlusion intestinale aiguë est due fréquemment à
 
 A] une hernie interne
 B] des brides et adhérences post opératoires
 C] un volvulus du mésentère commun
 D] cancer de l'intestin grêle
-E] une ischémie intestinale aigue
+E] une ischémie intestinale aiguë
 
 Correction officielle - Mai 2020 Q46 - occlusion intestinale aigu = B
 
@@ -7286,7 +7286,7 @@ Mai 2019 Q3 - troubles fonctionnels intestinaux
 
 Les troubles fonctionnels intestinaux (TFI)
 
-A] correspondent à une symptomatologie digestive aigue
+A] correspondent à une symptomatologie digestive aiguë
 B] orientent vers un dysfonctionnement du tube digestif bas.
 C] sont expliqués par une anomalie organique, morphologique et/ou biologique
 D] sont un diagnostic d'élimination.
@@ -7392,9 +7392,9 @@ Correction officielle - Mai 2019 Q11 - parasitoses digestives = A,C,E
 
 Mai 2019 Q12 - parasitoses digestives
 
-L'oxyuorose:
+L'oxyurose:
 
-A] est due à un nematode ovipare
+A] est due à un nématode ovipare
 B] a un cycle simple
 C] peut occasionner un prurit
 D] peut occasionner des douleurs abdominales
@@ -7432,7 +7432,7 @@ La maladie de Wilson est::
 
 A] à transmission autosomale dominante
 B] peut entrainer une anémie hémolytique
-C] peut entrainer un sydrome extra-pyramidal
+C] peut entrainer un syndrome extra-pyramidal
 D] n'entraine pas de lésions hépatiques
 E] nécessite un traitement médical par chélateur de cuivre
 
@@ -7464,7 +7464,7 @@ Correction officielle - Mai 2019 Q17 - helicobacter pylori = A,D,E
 
 Mai 2019 Q18 - helicobacter pylori
 
-Parmi ces examens quels sont ceux qui permettent le contrôle de l'éradication de l' Hélicobacter Pylori
+Parmi ces examens quels sont ceux qui permettent le contrôle de l'éradication de l'Hélicobacter Pylori
 
 A] La sérologie
 B] Le test respiratoire à l'urée marqué au C13
@@ -7476,7 +7476,7 @@ Correction officielle - Mai 2019 Q18 - helicobacter pylori = B
 
 Mai 2019 Q19 - helicobacter pylori
 
-parmi ces facteurs quels sont les facteurs de risque d'infection de l' Helicobacter Pylori
+parmi ces facteurs quels sont les facteurs de risque d'infection de l'Helicobacter Pylori
 
 A] Bas niveau socio-économique
 B] Environnement surpeuplé
@@ -7488,7 +7488,7 @@ Correction officielle - Mai 2019 Q19 - helicobacter pylori = A,B,C
 
 Mai 2019 Q20 - Hépatites
 
-En cas de suspicion d'une hépatite virale Caigue quel marqueur virologique vous demanderiez-vous ?
+En cas de suspicion d'une hépatite virale C aiguë quel marqueur virologique vous demanderiez-vous ?
 
 A] L'anticorps anti HVC type lg M
 B] L'anticorps anti HVC type lg G
@@ -7506,7 +7506,7 @@ A] La disponibilité de l'eau potable
 B] L'éducation sanitaire
 C] La vaccination
 D] Le dépistage chez la femme enceinte
-E] L'amélioration du niveau d'hygiene
+E] L'amélioration du niveau d'hygiène
 
 Correction officielle - Mai 2019 Q21 - Hépatites = B,C,D
 
@@ -7517,7 +7517,7 @@ En faveur du caractère chronique d'une hépatite sont
 A] Une cytolyse prolongée au delà de 6 mois
 B] La présence de la fibrose à l'étude histologique du prélèvement biopsique hépatique
 C] Un Ag HBS positif
-D] Un taux de prothrombine inferieur à 40%
+D] Un taux de prothrombine inférieur à 40%
 E] Une élévation des transaminases supérieure à 10 fois la normale
 
 Correction officielle - Mai 2019 Q22 - Hépatites = A,B
@@ -7540,7 +7540,7 @@ L'ulcère gastrique peut être révélé par :
 
 A] Des épigastralgies à type de crampes
 B] Une anémie sidéropénique
-C] Des vomissements post prandiales tardifs
+C] Des vomissements post-prandiaux tardifs
 D] Une masse épigastrique
 E] Une contracture abdominale
 
@@ -7562,7 +7562,7 @@ Mai 2019 Q26 - peritonite aigues
 
 Une femme âgée de 34 ans consulte pour des douleurs abdominales généralisées évoluant depuis 24 heures avec des nausées et des vomissements. L'examen physique montre une température à 38°C et une défense abdominale généralisée.Quels sont les diagnostics que vous allez évoquer ?
 
-A] Une occlusion intestinale aigue
+A] Une occlusion intestinale aiguë
 B] Une péritonite par perforation d'ulcère duodénal
 C] Une péritonite appendiculaire
 D] Un péritonite gynécologique
@@ -7644,7 +7644,7 @@ Correction officielle - Mai 2019 Q32 - cancer du pancreas = B,C,E
 
 Mai 2019 Q33 - kyste hydatique du foie
 
-La résection du dôme saillant lors du traitement du kyste hydatique du fole:
+La résection du dôme saillant lors du traitement du kyste hydatique du foie:
 
 A] Est un traitement radical de la maladie
 B] Nécessite l'utilisation d'un scolicide
@@ -7659,10 +7659,10 @@ Mai 2019 Q34 - cancer du colon
 Le cancer du colon sigmoïde
 
 A] Est un problème de santé publique au Maroc
-B] Evolué, se manifeste cliniquement beaucoup plus par une masse de la FID
-C] Ne se complique jamais d'une occlusion intestinale aigue
+B] Évolué, se manifeste cliniquement beaucoup plus par une masse de la FID
+C] Ne se complique jamais d'une occlusion intestinale aiguë
 D] Nécessite une radiothérapie pré opératoire
-E] Son traitement de choix est une sigmoidectomie avec curage mésentérique supérieur
+E] Son traitement de choix est une sigmoïdectomie avec curage mésentérique supérieur
 
 Correction officielle - Mai 2019 Q34 - cancer du colon = A
 
@@ -7670,11 +7670,11 @@ Mai 2019 Q35 - occlusion intestinale aigu
 
 Une patiente de 40 ans ayant l'antécédent d'une césarienne il y a 8 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de pfannenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités.Le premier diagnostic à évoquer est :
 
-A] Une gastroenterite virale
+A] Une gastroentérite virale
 B] Une sténose gastrique pylorique
 C] Une appendicite mésocoeliaque
 D] Un infarctus mésentérique veineux
-E] Une occlusion intestinale aigue sur bride
+E] Une occlusion intestinale aiguë sur bride
 
 Correction officielle - Mai 2019 Q35 - occlusion intestinale aigu = E
 
@@ -7683,7 +7683,7 @@ Mai 2019 Q36 - occlusion intestinale aigu
 Pour confirmer votre diagnostic vous demander:
 
 A] Une fibroscopie digestive haute
-B] Un transit oeso-gastro-duodenal
+B] Un transit oeso-gastro-duodénal
 C] Un scanner abdominal
 D] Une échographie abdominale
 E] Une coloscopie
@@ -7740,7 +7740,7 @@ Correction officielle - Mai 2019 Q40 - Traumatisme de l'abdomen = C,D,E
 
 Mai 2019 Q41 - Traumatisme de l'abdomen
 
-La pénétrance de la plale abdominale est étudié:
+La pénétrance de la plaie abdominale est étudié:
 
 A] Au bloc opératoire
 B] Toujours Sous anesthésie générale
@@ -7756,7 +7756,7 @@ Mme Sanaa, 45 ans consulte pour un ictère d'installation progressive variable, 
 
 A] un cancer de la tête du pancréas
 B] un kyste hydatique du foie fistulisé au niveau des voies biliaires
-C] un ampulome vaterien
+C] un ampulome vatérien
 D] une lithiase du cholédoque
 E] un cancer du canal hépatique commun
 
@@ -7803,9 +7803,9 @@ Mai 2019 Q46 - cancer de l'estomac
 Chez un homme de 60 ayant des épigastralgies et anémie, le diagnostic le plus probable est :
 
 A] cancer de l'estomac
-B] pancréatite aigue
+B] pancréatite aiguë
 C] cancer de l'oesophage
-D] cholécystite aigue
+D] cholécystite aiguë
 E] kyste hydatique du foie
 
 Correction officielle - Mai 2019 Q46 - cancer de l'estomac = A
@@ -7816,7 +7816,7 @@ Le cancer de l'oesophage :
 
 A] peut se développer sur un mégaoesophage
 B] peut se développer sur une oesophagite caustique
-C] est dominé par le carcinome épidermoide
+C] est dominé par le carcinome épidermoïde
 D] est de mauvais pronostic
 E] est le 3eme cancer digestif
 
@@ -7848,7 +7848,7 @@ Correction officielle - Mai 2019 Q49 - pancreatites aigues = D
 
 Mai 2019 Q50 - lithiase de la vesicule biliaire
 
-Trois éléments sont en faveur du diagnostic d'une cholecystite aigue lithiasique, lesquels?
+Trois éléments sont en faveur du diagnostic d'une cholécystite aiguë lithiasique, lesquels?
 
 A] douleur de l'hypochondre droit avec fièvre
 B] anémie
@@ -7952,7 +7952,7 @@ La gastrite à helicobacter pylori :
 
 A] est peu répandue
 B] est secondaire à une contamination plus fréquente au cours de l'enfance
-C] est toujours aigue sans passage à la chronicité
+C] est toujours aiguë sans passage à la chronicité
 D] peut se compliquer d'ulcère
 E] peut se compliquer de cancer
 
@@ -7963,7 +7963,7 @@ Juin 2019 Q9 - rgo
 Patient de 25 ans sans antécédents pathologiques particuliers qui se présente pour des brûlures rétro-sternale ascendante à point de départ épigastrique et des régurgitations acides sans hémorragies digestives ni altérations de l'état générale ni dysphagie et avec un examen clinique normal.Quel est le diagnostic le plus probable (une seule proposition):
 
 A] une Achalasie
-B] un adenocarcinome gastrique
+B] un adénocarcinome gastrique
 C] une dyspepsie
 D] une maladie ulcéreuse gastroduodénale
 E] un reflux gastro-oesophagien
@@ -7975,10 +7975,10 @@ Juin 2019 Q10 - rgo
 Chez ce patient vous:
 
 A] retenez cliniquement votre diagnostic
-B] réalisez une manometrie oesophagienne.
+B] réalisez une manométrie oesophagienne.
 C] demandez une fibroscopie œsogastroduodénale.
 D] réalisez une échographie abdominale
-E] demandez une PH Mètrie
+E] demandez une PH Métrie
 
 Correction officielle - Juin 2019 Q10 - rgo = A
 
@@ -8023,7 +8023,7 @@ Juin 2019 Q14 - diverticulose colique
 la maladie diverticulaire peut correspondre à :
 
 A] la diverticulite
-B] l'abcès péri-divertuculaire
+B] l'abcès péri-diverticulaire
 C] l'hémorragie diverticulaire
 D] l'adénocarcinome diverticulaire
 E] la fistule diverticulaire
@@ -8058,7 +8058,7 @@ Juin 2019 Q17 - helicobacter pylori
 
 Quel est l'examen le plus adapté au dépistage de l'Hélicobacter Pylori ?
 
-A] Etude histologique de la biopsie antrale per endoscopique
+A] Étude histologique de la biopsie antrale per endoscopique
 B] La culture de la biopsie antrale per endoscopique
 C] La sérologie de l'Hélicobacter Pylori
 D] Le test respiratoire à l'urée
@@ -8073,7 +8073,7 @@ Mr MM âgé de 54 ans, éthylique chronique, hypertendu non suivi et se présent
 A] Un ulcère gastroduodénal
 B] Une thrombose de la veine porte
 C] Un infarctus mésentérique
-D] Une pancréatite aigue
+D] Une pancréatite aiguë
 E] Une dyspepsie fonctionnelle
 
 Correction officielle - Juin 2019 Q18 - ulcéres gastro duodenales = A,B,C,D
@@ -8082,10 +8082,10 @@ Juin 2019 Q19 - ulcéres gastro duodenales
 
 L'interrogatoire précise les caractères de la douleur : elle est à type de crampe, soulagée par la prise alimentaire. Ces caractères de la douleur vous font évoquer quel diagnostic ?
 
-A] Un ulcère gastro-duodenal
+A] Un ulcère gastro-duodénal
 B] Une thrombose de la veine porte
 C] Un infarctus mésentérique
-D] Une pancréatite aigue
+D] Une pancréatite aiguë
 E] Une dyspepsie fonctionnelle
 
 Correction officielle - Juin 2019 Q19 - ulcéres gastro duodenales = A
@@ -8107,7 +8107,7 @@ Juin 2019 Q21 - Hépatites
 La présence des anticorps anti HVC dans le sérum:
 
 A] Justifie la recherche de l'ARN du virus de l'hépatite virale C
-B] Confirme le diagnostic d'une hépatite virale C aigue
+B] Confirme le diagnostic d'une hépatite virale C aiguë
 C] Signifie toujours un portage du virus de l'hépatite virale C
 D] Témoigne de la guérison de l'hépatite virale C
 E] Témoigne de l'immunisation contre le virus de l'hépatite virale C après la vaccination
@@ -8116,9 +8116,9 @@ Correction officielle - Juin 2019 Q21 - Hépatites = A
 
 Juin 2019 Q22 - Hépatites
 
-Le critère de diagnostic positif d'une hépatite virale A aigue est:
+Le critère de diagnostic positif d'une hépatite virale A aiguë est:
 
-A] Elévation aigue des transaminases (taux supérieur à 10 fois la normale)
+A] Élévation aiguë des transaminases (taux supérieur à 10 fois la normale)
 B] Ag HVA sériques positifs
 C] Présence du VHA dans les selles
 D] Ac HVA type IgM sériques
@@ -8131,7 +8131,7 @@ Juin 2019 Q23 - Hépatites
 Les étiologies d'une élévation modérée des transaminases sont :
 
 A] Une prise médicamenteuse
-B] Une hépatite virale A aigue
+B] Une hépatite virale A aiguë
 C] Une hépatite auto-immune
 D] Une hépatite alcoolique
 E] Une stéatose hépatique
@@ -8168,8 +8168,8 @@ Mme H.F., âgée de 27 ans, présente des douleurs abdominales d'installation br
 
 A] Une sigmoïdite
 B] Une gastro-entérite
-C] Une appendicite aigue
-D] Une salpingite aigue
+C] Une appendicite aiguë
+D] Une salpingite aiguë
 E] Une grossesse extra-utérine
 
 Correction officielle - Juin 2019 Q26 - appendicites aigues = B,C,D,E
@@ -8188,7 +8188,7 @@ Correction officielle - Juin 2019 Q27 - appendicites aigues = A,B,C,D
 
 Juin 2019 Q28 - appendicites aigues
 
-Le diagnostic retenu est une appendicite aigue, la prise en charge doit comporter ces étapes sauf une:
+Le diagnostic retenu est une appendicite aiguë, la prise en charge doit comporter ces étapes sauf une:
 
 A] Une hospitalisation
 B] Un traitement ambulatoire par antibiothérapie
@@ -8252,7 +8252,7 @@ Mr Ahmed, 55 ans consulte pour un ictère d'installation progressive en un seul 
 
 A] un cancer de la tête du pancréas
 B] un kyste hydatique du foie
-C] une hépatite virale aigue
+C] une hépatite virale aiguë
 D] une lithiase du cholédoque
 E] un cancer du canal hépatique commun
 
@@ -8276,7 +8276,7 @@ La reprise de l'interrogatoire et l'examen clinique retrouve la notion d'épigas
 
 A] un cancer de la tête du pancréas
 B] un kyste hydatique du foie
-C] une hépatite virale aigue
+C] une hépatite virale aiguë
 D] une lithiase du cholédoque
 E] un cancer du canal hépatique commun
 
@@ -8301,7 +8301,7 @@ Les traumatismes de l'abdomen :
 A] Sont un motif de consultation fréquent au niveau des urgences
 B] Touche les femmes plus que les hommes
 C] Les accidents de travails sont la cause la plus fréquente
-D] Peuvent se manifester par une péritonite aigue
+D] Peuvent se manifester par une péritonite aiguë
 E] Peuvent se manifester par un état de choc hémorragique
 
 Correction officielle - Juin 2019 Q37 - Traumatisme de l'abdomen = A,D,E
@@ -8335,10 +8335,10 @@ Juin 2019 Q40 - cancer du colon
 Le cancer du colon sigmoïde
 
 A] Est rare au Maroc
-B] Evolué, se manifeste cliniquement beaucoup plus par une occlusion
+B] Évolué, se manifeste cliniquement beaucoup plus par une occlusion
 C] Ne se complique jamais par un arrêt de matières
 D] Nécessite une radiothérapie pré opératoire
-E] Son traitement de choix : est une sigmoidectomie avec curage mésentérique supérieur
+E] Son traitement de choix : est une sigmoïdectomie avec curage mésentérique supérieur
 
 Correction officielle - Juin 2019 Q40 - cancer du colon = B
 
@@ -8350,7 +8350,7 @@ A] Une sténose gastrique pylorique
 B] Une gastro-entérite
 C] Une appendicite mésocoeliaque
 D] Un infarctus mésentérique veineux
-E] Une occlusion intestinale aigue sur bride
+E] Une occlusion intestinale aiguë sur bride
 
 Correction officielle - Juin 2019 Q41 - occlusion intestinale aigu = E
 
@@ -8394,7 +8394,7 @@ Juin 2019 Q45 - cancer de l'estomac
 
 L'adénocarcinome gastrique :
 
-A] Intéresse fréquemment le corps gastriqur
+A] Intéresse fréquemment le corps gastrique
 B] Est favorisé par l'infection à hélicobacter pylori
 C] Se voit chez l'homme plus que la femme
 D] Peut se développer sur un polype adénomateux
@@ -8407,9 +8407,9 @@ Juin 2019 Q46 - cancer de l'estomac
 Chez une patient de 56 ans présentant des épigastralgies et anémie, les deux diagnostics les plus probables sont :
 
 A] Un ulcère gastrique
-B] Une pancréatite aigue
+B] Une pancréatite aiguë
 C] Un cancer de l'œsophage
-D] Un cholecystite aigue
+D] Un cholécystite aiguë
 E] Un cancer de l'estomac
 
 Correction officielle - Juin 2019 Q46 - cancer de l'estomac = A,E
@@ -8452,7 +8452,7 @@ Correction officielle - Juin 2019 Q49 - pancreatites aigues = E
 
 Juin 2019 Q50 - lithiase de la vesicule biliaire
 
-Le diagnostic d'une cholecystite aigue lithiasique repose sur la triade suivante :
+Le diagnostic d'une cholécystite aiguë lithiasique repose sur la triade suivante :
 
 A] Douleur de l'hypochondre
 B] Anémie
@@ -8519,7 +8519,7 @@ Mai 2018 Q5 - gastrite
 La gastrite à helicobacter pylori :
 
 A] est rare
-B] peut être aigue et chronique
+B] peut être aiguë et chronique
 C] peut être asymptomatique
 D] peut se compliquer d'ulcère
 E] peut se compliquer de cancer
@@ -8614,7 +8614,7 @@ Mai 2018 Q13 - rgo
 
 Parmi les mécanismes physiopathologiques du RGO (reflux gastro-oesophagien) vous retenez:
 
-A] l'infection à hélicobacter pylorie
+A] l'infection à hélicobacter pylori
 B] l'altération de la clairance œsophagienne
 C] l'agressivité du liquide qui reflue
 D] la défaillance de la résistance muqueuse de l'œsophage
@@ -8639,7 +8639,7 @@ Mai 2018 Q15 - diverticulose colique
 la maladie diverticulaire peut correspondre à :
 
 A] la diverticulite
-B] l'abcès péri divertuculaire,
+B] l'abcès péri diverticulaire,
 C] l'hémorragie diverticulaire.
 D] l'adénocarcinome diverticulaire
 E] la fistule diverticulaire
@@ -8662,7 +8662,7 @@ Mai 2018 Q17 - cirrhose
 
 Mr GH âgé de 54 ans, éthylique, se plaint d'une asthénie et dont l'examen retrouve une hépatomégalie à bord tranchant, une ascite et splénomégalie. Quel diagnostic évoquerez-vous en PREMIER?
 
-A] Hépatite virale A aigue sévère
+A] Hépatite virale A aiguë sévère
 B] Hépatite virale B chronique
 C] Cirrhose
 D] Cirrhose post HVC
@@ -8701,7 +8701,7 @@ Votre bilan initial doit comporter:
 A] Une coproparasitologie des selles
 B] Une iléo coloscopie
 C] Un scanner abdominal
-D] Recherche des anticorps antitranglutaminases IgA
+D] Recherche des anticorps antitransglutaminases IgA
 E] Une fibroscopie oeso-gastroduodénale avec biopsie
 
 Correction officielle - Mai 2018 Q20 - mici = A,B
@@ -8720,7 +8720,7 @@ Correction officielle - Mai 2018 Q21 - mici = B,C,D
 
 Mai 2018 Q22 - helicobacter pylori
 
-Parmis ces propositions quelles sont celles qui caractérisent l'Hélicobacter Pylori
+Parmi ces propositions quelles sont celles qui caractérisent l'Hélicobacter Pylori
 
 A] Une bactérie à gram positif
 B] Une bactérie flagellée
@@ -8735,10 +8735,10 @@ Mai 2018 Q23 - ulcéres gastro duodenales
 Un patient âgé de 54 ans, éthylique, se présente aux urgences pour des épigastralgie. Quels sont les diagnostics à évoquer ?
 
 A] Un ulcère gastrique
-B] Une pancréatite aigue
-C] Une gastrite aigue
+B] Une pancréatite aiguë
+C] Une gastrite aiguë
 D] Une thrombose portale
-E] Une cholecystite
+E] Une cholécystite
 
 Correction officielle - Mai 2018 Q23 - ulcéres gastro duodenales = A,B,C,D,E
 
@@ -8747,10 +8747,10 @@ Mai 2018 Q24 - ulcéres gastro duodenales
 Ces épigastralgies sont à type de crampe, calmées par la prise alimentaire. Le diagnostic le plus probable est :
 
 A] Un ulcère gastrique
-B] Une pancréatite aigue
-C] Une gastrite aigue
+B] Une pancréatite aiguë
+C] Une gastrite aiguë
 D] Une thrombose portale
-E] Une cholecystite
+E] Une cholécystite
 
 Correction officielle - Mai 2018 Q24 - ulcéres gastro duodenales = A
 
@@ -8770,9 +8770,9 @@ Mai 2018 Q26 - occlusion intestinale aigu
 
 Une patiente de 40 ans ayant l'antécédent d'une césarienne il y a 8 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de pfannenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités.Le premier diagnostic à évoquer est :
 
-A] Une gastroenterite virale
+A] Une gastroentérite virale
 B] Une sténose gastrique pylorique
-C] Une occlusion intestinale aigue sur bride
+C] Une occlusion intestinale aiguë sur bride
 D] Une appendicite mésocoeliaque
 E] Un infarctus mésentérique veineux
 
@@ -8844,7 +8844,7 @@ Mr Hassan, 65 ans consulte pour un ictère d'installation progressive en un seul
 
 A] un cancer de la tête du pancréas
 B] un kyste hydatique du foie
-C] une hépatite virale aigue
+C] une hépatite virale aiguë
 D] une lithiase du cholédoque
 E] un cancer du canal hépatique commun
 
@@ -8876,7 +8876,7 @@ Correction officielle - Mai 2018 Q34 - Traumatisme de l'abdomen = C
 
 Mai 2018 Q35 - pancreatites aigues
 
-La pancréatite aigue:
+La pancréatite aiguë:
 
 A] Est l'inflammation aiguë de la glande pancréatique par autodigestion.
 B] Son diagnostic positif est fait par le scanner abdominal
@@ -8890,9 +8890,9 @@ Mai 2018 Q36 - peritonite aigues
 
 Madame K.B, âgée de 32 ans, est admise en urgence pour des douleurs abdominales d'installation brutale depuis 36 heures avec des vomissements. L'examen montre un pouls à 112 battements par minute, une tension artérielle à 90/60 mmHg et une température à 38 °C. L'examen abdominal montre une défense abdominale généralisée.Le diagnostic peut être :
 
-A] Cholécystite aigue
+A] Cholécystite aiguë
 B] Une péritonite par perforation d'ulcère duodénal
-C] Une pancréatite aigue
+C] Une pancréatite aiguë
 D] Une péritonite appendiculaire
 E] Une péritonite gynécologique
 
@@ -8912,7 +8912,7 @@ Correction officielle - Mai 2018 Q37 - peritonite aigues = D
 
 Mai 2018 Q38 - peritonite aigues
 
-Après bilan, le diagnostic retenu est une peritonite aiguë, le traitement consiste en:
+Après bilan, le diagnostic retenu est une péritonite aiguë, le traitement consiste en:
 
 A] Une laparotomie par voie coelioscopique
 B] Un traitement ambulatoire par antibiothérapie
@@ -8938,10 +8938,10 @@ Mai 2018 Q40 - ischemie intestinale aigu
 
 Les étiologies d'une ischémie intestinale aiguë d'origine veineuses sont :
 
-A] Une leucémie aigue
+A] Une leucémie aiguë
 B] Un cancer colique
 C] Une sigmoïdite aiguë
-D] Une atherosclérose
+D] Une athérosclérose
 E] Une arythmie complète par fibrillation auriculaire
 
 Correction officielle - Mai 2018 Q40 - ischemie intestinale aigu = A,B,C
@@ -8972,9 +8972,9 @@ Correction officielle - Mai 2018 Q42 - cancer du pancreas = B,D,E
 
 Mai 2018 Q43 - lithiase de la vesicule biliaire
 
-Quels sont les signes cliniques en faveur d'une pyocholecystite aigue ?
+Quels sont les signes cliniques en faveur d'une pyocholécystite aiguë ?
 
-A] douleur de l'hpochondre droit
+A] douleur de l'hypochondre droit
 B] fièvre
 C] vésicule biliaire non palpable
 D] vésicule biliaire non distendue à l'échographie
@@ -8989,17 +8989,17 @@ la lithiase biliaire peut se compliquer de :
 A] angiocholite
 B] occlusion intestinale
 C] hémorragie digestive
-D] péritonite aigue
+D] péritonite aiguë
 E] cancer de la vésicule biliaire
 
 Correction officielle - Mai 2018 Q44 - lithiase de la vesicule biliaire = A,B,D,E
 
 Mai 2018 Q45 - lithiase de la vesicule biliaire
 
-Une angiocholite aigue peut se compliquer de :
+Une angiocholite aiguë peut se compliquer de :
 
 A] une septicémie
-B] une insuffisance rénale aigue
+B] une insuffisance rénale aiguë
 C] abcès de foie
 D] trouble de l'hémostase
 E] cancer des voies biliaires

@@ -68,7 +68,7 @@ Correction officielle - Normal 2026 Q3 = A
 
 A] Une insomnie sans fatigue
 B] Une hypersexualité
-C] Une anécdote
+C] Une anecdote
 D] Des dépenses exagérées
 E] Une hypertonie
 
@@ -226,7 +226,7 @@ A] Éliminer les diagnostics différentiels de l’anorexie mentale
 B] Apprécier le retentissement de la dénutrition
 C] Poser le diagnostic positif de l’anorexie mentale
 D] Chercher les troubles de la croissance chez les patientes prépubères
-E] Mettre en évidence les conséquences du déficit éstroprogestatif
+E] Mettre en évidence les conséquences du déficit œstroprogestatif
 
 Correction officielle - Normal 2026 Q17 = B,D,E
 
@@ -322,7 +322,7 @@ A] Comprend une labilité de l’humeur
 B] Comprend une asthénie
 C] Est de bon pronostic
 D] Comprend une souffrance morale
-E] Nécessite un traitement antidepresseur
+E] Nécessite un traitement antidépresseur
 
 Correction officielle - Normal 2026 Q25 = A,B,C
 
@@ -357,7 +357,7 @@ Correction officielle - Normal 2026 Q27 = A,C,E
 A] La fréquence des lésions anatomocliniques.
 B] L’altération du fonctionnement socioprofessionnel
 C] Les bénéfices primaires et secondaires
-D] La prédominance magdeline
+D] La prédominance mandeline
 E] La fréquence de comorbidités psychiatriques
 
 Correction officielle - Normal 2026 Q28 = B,C,E
@@ -393,7 +393,7 @@ Correction officielle - Normal 2026 Q30 = A,E
 A] Des idées obsédantes.
 B] Des évitements subtils.
 C] Des évitements situationnels.
-D] Des compulsion .
+D] Des compulsions .
 E] Des comportement de réassurance.
 
 Correction officielle - Normal 2026 Q31 = D
@@ -525,14 +525,14 @@ Correction officielle - Normal 2026 Q41 = B,E
 A] L’absence de pointage ou des gestes sociaux à 12 mois
 B] L’absence de mots à 18 mois
 C] Les comportements stéréotypés
-D] Les bizarrerie  sensorielles
+D] Les bizarrerie sensorielles
 E] La perte du langage et des compétences sociales quelque soit l’âge
 
 Correction officielle - Normal 2026 Q42 = A,B,E
 
 # Normal 2026 Q43 - Thérapeutique
 
-43. Mr B.D., 42 ans, marié, père de deux enfants, ingénieur aéronautique, consulte pour une humeur dépressive, une anecdote, une anxieté importante et des plaintes somatiques variées évoluant de façon continue depuis trois semaines. Il a un antécédent d’un état dépressif majeur il y’a deux ans. Vous diagnostiquez un état dépressif majeur (EDM) d’intensité modérée et vous posez l’indication d’un traitement antidépresseur (ATD).Parmi les psychotropes suivants, quelle est la molécule qui fait partie des antidépresseurs (ATD) et que vous pouvez prescrire pour Mr B.D ?
+43. Mr B.D., 42 ans, marié, père de deux enfants, ingénieur aéronautique, consulte pour une humeur dépressive, une anecdote, une anxiété importante et des plaintes somatiques variées évoluant de façon continue depuis trois semaines. Il a un antécédent d’un état dépressif majeur il y’a deux ans. Vous diagnostiquez un état dépressif majeur (EDM) d’intensité modérée et vous posez l’indication d’un traitement antidépresseur (ATD).Parmi les psychotropes suivants, quelle est la molécule qui fait partie des antidépresseurs (ATD) et que vous pouvez prescrire pour Mr B.D ?
 
 A] Aripiprazole (Abilify®)
 B] Bromazepam (Lexomil®)
@@ -635,7 +635,7 @@ Correction officielle - Normal 2026 Q50 = B
 1. Patiente âgée de 45 ans, mère de 2 enfants, amenée seule aux urgences en grande agitation psychomotrice, tenue extravagante, contact familier, l’entretien trouve une patiente délirante (délire de persécution et délire mégalomaniaque), logorrhéique, avec projets multiples, rapporte une fuite des idées, une insomnie sans fatigue et des dépenses excessives. La symptomatologie évolue depuis une semaine.
 Quels sont les diagnostics à évoquer ?
 
-A] Schizophrènie
+A] Schizophrénie
 B] Dépression délirante
 C] Trouble bipolaire
 D] Tumeur cérébrale
@@ -657,9 +657,9 @@ Correction officielle - Février 2025 Q2 = A,B
 
 # Février 2025 Q3 - Bipolarité
 
-3. Le bilan fait s'est révélé normal, la famille rapporte plusieurs accès similaires dans les antécédants quel est le diagnostic à retenir ?
+3. Le bilan fait s'est révélé normal, la famille rapporte plusieurs accès similaires dans les antécédents quel est le diagnostic à retenir ?
 
-A] Schizophrènie
+A] Schizophrénie
 B] Dépression délirante
 C] Trouble bipolaire
 D] Tumeur cérébrale
@@ -707,7 +707,7 @@ Correction officielle - Février 2025 Q6 = A,B,C,E
 
 7. Il faut rechercher P'hypomanie parce que :
 
-A] Non rapportes spontanément
+A] Non rapportés spontanément
 B] Non perçus comme pathologiques
 C] Perçus comme socialement avantageux
 D] Non associés à une souffrance psychique
@@ -720,7 +720,7 @@ Correction officielle - Février 2025 Q7 = A,B,C,D,E
 8. La souffrance morale comprend :
 
 A] Des idées suicidaires
-B] Un sentiments d'indifférence
+B] Un sentiment d'indifférence
 C] Un sentiment d'abandon
 D] De la culpabilité
 E] Une vision pessimiste de soi
@@ -771,7 +771,7 @@ A] Une rémission
 B] Une guérison
 C] Une récidive
 D] La chronicité
-E] Un virage manique
+E] Un virage maniaque
 
 Correction officielle - Février 2025 Q12 = A,B,C,D,E
 
@@ -793,7 +793,7 @@ Correction officielle - Février 2025 Q13 = A,B,C,D
 
 A] L'état subconfusionnels
 B] L'atteinte des facultés cognitives
-C] L'accès psychotique aigue
+C] L'accès psychotique aiguë
 D] L'attaque de panique
 E] Le syndrome de dépersonnalisation
 
@@ -877,7 +877,7 @@ Correction officielle - Février 2025 Q20 = A,B,C,D,E
 
 A] Assurer le suivi somatique
 B] Encourager une bonne hygiène de vie
-C] Evaluer l'observance médicamenteuse
+C] Évaluer l'observance médicamenteuse
 D] Reconnaitre les signes de rechute
 E] Aucune réponse n'est juste
 
@@ -923,9 +923,9 @@ Correction officielle - Février 2025 Q24 = B
 
 25. Le trouble de conversion comporte :
 
-A] Des symptomes moteurs
-B] Des symptomes sensitivo-sensoriels
-C] Des symptomes neurovégétatifs
+A] Des symptômes moteurs
+B] Des symptômes sensitivo-sensoriels
+C] Des symptômes neurovégétatifs
 D] Une dépersonnalisation
 E] Une amnésie dissociative
 
@@ -935,9 +935,9 @@ Correction officielle - Février 2025 Q25 = A,B,C
 
 26. Pour traiter l'hystérie il faut :
 
-A] Eliminer un problème somatique en premier.
+A] Éliminer un problème somatique en premier.
 B] Reconnaitre la réalité de la plainte
-C] Utiliser l'éther et les gifles lors de la crise aigüe.
+C] Utiliser l'éther et les gifles lors de la crise aiguë.
 D] Prescrire un anxiolytique au long cours.
 E] Prescrire un antidépresseur si dépression associée.
 
@@ -959,7 +959,7 @@ Correction officielle - Février 2025 Q27 = B,C,D
 
 28. Dans l'anorexie mentale, les examens complémentaires ont pour but de :
 
-A] Eliminer les diagnostics différentiels
+A] Éliminer les diagnostics différentiels
 B] Apprécier le retentissement de la dénutrition
 C] Poser le diagnostic positif
 D] Chercher les troubles de la croissance
@@ -1007,7 +1007,7 @@ Correction officielle - Février 2025 Q31 = A,C,D,E
 
 32. Les principes de prise en charge des troubles psychosomatiques :
 
-A] Eviter les placebos et les traitements symptomatiques
+A] Éviter les placebos et les traitements symptomatiques
 B] Expliquer la nécessité d'une évaluation psychique et somatique
 C] Demander des examens paracliniques exhaustifs
 D] Rassurer le patient en lui disant que « c'est dans sa tête »
@@ -1035,7 +1035,7 @@ A] Peut débuter à un âge précoce.
 B] Les obsessions phobiques font partie des troubles phobiques.
 C] Dans les obsessions phobiques, la peur existe même en dehors de l'objet phobogène.
 D] Les obsessions idéatives correspondent à la peur de commettre un acte ridicule contre sa volonté.
-E] Le sujet reconnait que les idées obsédantes émanent de sa propre activité psychique.
+E] Le sujet reconnaît que les idées obsédantes émanent de sa propre activité psychique.
 
 Correction officielle - Février 2025 Q34 = A,C,E
 
@@ -1045,7 +1045,7 @@ Correction officielle - Février 2025 Q34 = A,C,E
 
 A] Se caractérise par un début lent et progressif.
 B] Sa durée varie de 1 à 2 jours.
-C] Les palpitations et la gêne respiratoire sont des symptômes tréquents.
+C] Les palpitations et la gêne respiratoire sont des symptômes fréquents.
 D] Se traduit sur le plan psychique par un sentiment de mort imminente.
 E] Un comportement d'agitation ou d'inhibition peut accompagner la crise.
 
@@ -1115,8 +1115,8 @@ Correction officielle - Février 2025 Q40 = E
 
 41. Quelle attitude thérapeutique adoptez-vous pour Mme D.M ?
 
-A] Un antidépresseur tricyclique seul en 1èe intention.
-B] Un antidépresseur inhibiteur de la recapture de la sérotonine seul en jere intention.
+A] Un antidépresseur tricyclique seul en 1ère intention.
+B] Un antidépresseur inhibiteur de la recapture de la sérotonine seul en 1ère intention.
 C] Des conseils psychothérapeutiques avec éventuellement un anxiolytique de courte durée.
 D] Un anxiolytique associé à un antidépresseur.
 E] Un antidépresseur associé à une thérapie cognitivo-comportementale.
@@ -1130,7 +1130,7 @@ Correction officielle - Février 2025 Q41 = B
 A] Les manifestations cliniques peuvent apparaitre immédiatement après l'événement
 B] Les manifestations cliniques peuvent apparaitre après une phase de latence.
 C] La phase de latence ne dure que quelques jours
-D] Les réviviscences font partie de l'expression clinique du trouble.
+D] Les reviviscences font partie de l'expression clinique du trouble.
 E] Les psychothérapies sont des moyens de prise en charge.
 
 Correction officielle - Février 2025 Q42 = A,B,D,E
@@ -1173,7 +1173,7 @@ Correction officielle - Février 2025 Q45 = B
 
 # Février 2025 Q46 - Thérapeutique
 
-46. Les antidepresseurs ISRS sont censés être des psychotropes efficaces et tolérés. En les prescivant à un patient quel est l'effet secondaire le plus redouté ?
+46. Les antidépresseurs ISRS sont censés être des psychotropes efficaces et tolérés. En les prescrivant à un patient quel est l'effet secondaire le plus redouté ?
 
 A] Dysfonction sexuelle
 B] Insomnie
@@ -1199,9 +1199,9 @@ Correction officielle - Février 2025 Q47 = B
 
 48. La mise d'un patient sous traitement à base d'antipsychotique (ATP) implique une surveillance clinique. Quel est l'effet secondaire anticholinergique à rechercher ?
 
-A] Dibète
+A] Diabète
 B] Hyperprolactinémie
-C] Sècheressebuccale
+C] Sécheresse buccale
 D] Surpoids
 E] Syndrome parkinsonien
 
@@ -1225,9 +1225,9 @@ Correction officielle - Février 2025 Q49 = A,B,C
 
 A] Bilan neuro cognitif
 B] Bilan neuro psychologique
-C] Electro-cardiogramme(ECG)
-D] Electro-encéphalogramme (EEG)
-E] Electro-myogramme (EMG)
+C] Électro-cardiogramme(ECG)
+D] Électro-encéphalogramme (EEG)
+E] Électro-myogramme (EMG)
 
 Correction officielle - Février 2025 Q50 = C,D
 
@@ -1757,7 +1757,7 @@ Correction officielle - 2025 Rattrapage Q43 = E
 
 A] Chlorpromazine (Largactil®)
 B] Halopéridol (Haldol®)
-C] Levomépromazine (Nozinan®)
+C] Lévomépromazine (Nozinan®)
 D] Olanzapine (Zyprexa®)
 E] Sulpiride (Dogmatil®)
 
@@ -1841,12 +1841,12 @@ Correction officielle - 2025 Rattrapage Q50 = A
 
 # Janvier 2024 Q1 - Depression
 
-1. Patiente âgée de 35 ans, femme au foyer, mère de 3 enfants, depuis 2 mois, devenue triste, avec trouble du sommeil (hypersomnie la journée et réveil au petit matin), anhedonique, avec perte d'appétit, diminution de la libido, tendance à l'isolement, l'entretien trouve une patiente ralentie, délirante (délire de culpabilité et d'ensorcellement) avec idées suicidaires (suicide altruiste). Quel est le diagnostic le plus probable?
+1. Patiente âgée de 35 ans, femme au foyer, mère de 3 enfants, depuis 2 mois, devenue triste, avec trouble du sommeil (hypersomnie la journée et réveil au petit matin), anhédonique, avec perte d'appétit, diminution de la libido, tendance à l'isolement, l'entretien trouve une patiente ralentie, délirante (délire de culpabilité et d'ensorcellement) avec idées suicidaires (suicide altruiste). Quel est le diagnostic le plus probable?
 
 A] Dépression saisonnière
 B] Dépression délirante
 C] Mélancolie
-D] Schizophrenie
+D] Schizophrénie
 E] Trouble bipolaire type I
 
 Correction officielle - Janvier 2024 Q1 = B
@@ -1973,10 +1973,10 @@ Correction officielle - Janvier 2024 Q11 = A,B,C,D,E
 
 # Janvier 2024 Q12 - Addictions
 
-12. Le syndrome de sevrage au benzodiazepine comprend :
+12. Le syndrome de sevrage au benzodiazépine comprend :
 
 A] Des crises convulsives
-B] Des troubles neurovégetatifs
+B] Des troubles neurovégétatifs
 C] Un état dépressif
 D] Des crampes abdominales
 E] Une faiblesse musculaire
@@ -1985,7 +1985,7 @@ Correction officielle - Janvier 2024 Q12 = A,B,C,D,E
 
 # Janvier 2024 Q13 - Addictions
 
-13. Le syndrome de sevrage aux opiaces comprend :
+13. Le syndrome de sevrage aux opiacés comprend :
 
 A] Une agitation anxieuse
 B] Une mydriase bilatérale
@@ -2009,7 +2009,7 @@ Correction officielle - Janvier 2024 Q14 = A,B,C,E
 
 # Janvier 2024 Q15 - tdah
 
-15. Un enfant avec TDHA:
+15. Un enfant avec TDAH:
 
 A] N'arrive pas à maintenir un effort intellectuel soutenu
 B] Est aisément distrait
@@ -2169,7 +2169,7 @@ Correction officielle - Janvier 2024 Q27 = A,B,E
 
 A] Peut faire le dépistage précoce de la maladie
 B] Assure le suivi somatique des patients
-C] Evalue la compliance médicamenteuse
+C] Évalue la compliance médicamenteuse
 D] Peut reconnaître les signes de début d'une rechute
 E] N'a aucun rôle dans la prise en charge
 
@@ -2265,7 +2265,7 @@ Correction officielle - Janvier 2024 Q35 = B,D
 
 A] Une réaction de stress adapté.
 B] Un état de stress aigu.
-C] Un trouble stress posttraumatique.
+C] Un trouble stress post-traumatique.
 D] Des réactions immédiates brèves.
 E] Un état de stress chronique.
 
@@ -2291,7 +2291,7 @@ A] Des crises phobiques.
 B] Des accès de dépersonnalisation.
 C] Des attaques de paniques.
 D] Une dissociation péritraumatique.
-E] Des crises d'angoisse aigues.
+E] Des crises d'angoisse aiguës.
 
 Correction officielle - Janvier 2024 Q38 = C,E
 
@@ -2313,7 +2313,7 @@ Correction officielle - Janvier 2024 Q39 = A,B
 
 A] Une réaction de stress adapté.
 B] Un état de stress aigu.
-C] Un trouble stress posttraumatique.
+C] Un trouble stress post-traumatique.
 D] Des réactions immédiates brèves.
 E] Un état de stress chronique.
 
@@ -2409,7 +2409,7 @@ Correction officielle - Janvier 2024 Q47 = B
 
 A] Chlorpromazine (Largactil°)
 B] Haloperidol (Haldol°)
-C] Levomepromazine (Nozinan°)
+C] Lévomépromazine (Nozinan°)
 D] Olanzapine (Zyprexa°)
 E] Sulpiride (Dogmatil°)
 
@@ -2419,9 +2419,9 @@ Correction officielle - Janvier 2024 Q48 = D
 
 49. La mise d'un patient sous traitement à base d'antipsychotique implique une surveillance clinique. Quel est l'effet secondaire anticholinergique à rechercher ?
 
-A] Akatisie
+A] Akathisie
 B] Dyskinésie
-C] Sècheresse buccale
+C] Sécheresse buccale
 D] Surpoids
 E] Syndrome parkinsonien
 
@@ -2445,9 +2445,9 @@ Correction officielle - Janvier 2024 Q50 = D
 
 # Rattrapage Septembre 2024 Q1 - Depression
 
-1. Patient âgé de 44 ans, père de 3 enfants, depuis 2 mois devenue triste, anhedonique. insomniaque, avec perte d'appétit, diminution de la libido, idées noires. L'entretien trouve un patient délirant (syndrome de Cotard et délire de persécution avec persécuteur désigné). Quel est le diagnostic le plus probable?
+1. Patient âgé de 44 ans, père de 3 enfants, depuis 2 mois devenue triste, anhédonique. insomniaque, avec perte d'appétit, diminution de la libido, idées noires. L'entretien trouve un patient délirant (syndrome de Cotard et délire de persécution avec persécuteur désigné). Quel est le diagnostic le plus probable?
 
-A] Schizophrenie
+A] Schizophrénie
 B] Dépression délirante
 C] Trouble de panique
 D] Dysthymie
@@ -2535,7 +2535,7 @@ A] Une rémission
 B] Une guérison
 C] Une récidive
 D] La chronicité
-E] Un virage manique
+E] Un virage maniaque
 
 Correction officielle - Rattrapage Septembre 2024 Q8 = A,B,C,D,E
 
@@ -2973,7 +2973,7 @@ Correction officielle - Rattrapage Septembre 2024 Q44 = D
 
 # Rattrapage Septembre 2024 Q45 - Thérapeutique
 
-45. Vous prescrivez le Zolpidem (Stilnox° 10mg/j). Quel est l'effet indésirable que vousredoutez chez Mr A.B?
+45. Vous prescrivez le Zolpidem (Stilnox° 10mg/j). Quel est l'effet indésirable que vous redoutez chez Mr A.B?
 
 A] Une agitation
 B] Une amnésie
@@ -3025,7 +3025,7 @@ Correction officielle - Rattrapage Septembre 2024 Q48 = E
 
 A] Clozapine (Leponex°)
 B] Haloperidol (Haldol°)
-C] Levomepromazine (Nozinan°)
+C] Lévomépromazine (Nozinan°)
 D] Olanzapine (Zyprexa°)
 E] Palipéridone (Xeplion)
 
@@ -3049,7 +3049,7 @@ Correction officielle - Rattrapage Septembre 2024 Q50 = A,C
 
 # Exceptionnelle Octobre 2024 Q1 - Depression
 
-1. Patiente âgé de 41 ans, instituteur, père de 3 enfants, depuis 2 mois, refuse d'aller au travail, devenue triste, insomniaque avec réveil au petit matin, anhedonique, avec perte d'appétit, diminution de la libido, tendance à l'isolement, l'entretien trouve un patient délirant (délire de culpabilité et de persécution avec persécuteur désigné)
+1. Patiente âgé de 41 ans, instituteur, père de 3 enfants, depuis 2 mois, refuse d'aller au travail, devenue triste, insomniaque avec réveil au petit matin, anhédonique, avec perte d'appétit, diminution de la libido, tendance à l'isolement, l'entretien trouve un patient délirant (délire de culpabilité et de persécution avec persécuteur désigné)
 Quel est le diagnostic le plus probable?
 
 A] Dysthymie
@@ -3127,7 +3127,7 @@ Correction probable - Exceptionnelle Octobre 2024 Q6 = A,C,D,E
 A] La mélancolie
 B] Risque suicidaire
 C] Quand c'est mieux pour le patient
-D] En cas de dépression saisonière
+D] En cas de dépression saisonnière
 E] En cas de dysthymie
 
 Correction probable - Exceptionnelle Octobre 2024 Q7 = A,B,C
@@ -3222,7 +3222,7 @@ Correction probable - Exceptionnelle Octobre 2024 Q14 = A,C,D,E
 
 A] L'état subconfusionnels
 B] L'atteinte des facultés cognitives
-C] L'accès psychotique aigue
+C] L'accès psychotique aiguë
 D] L'attaque de panique
 E] Le syndrome de dépersonnalisation
 
@@ -3258,7 +3258,7 @@ Correction probable - Exceptionnelle Octobre 2024 Q17 = A,D,E
 
 A] Ne cherche pas à établir le contact
 B] Comprend les expressions des autres
-C] Utilise le langage de façon echolalique
+C] Utilise le langage de façon écholalique
 D] Arrive à exprimer ses émotions
 E] N'apprécie pas les changements
 
@@ -3545,7 +3545,7 @@ Correction probable - Exceptionnelle Octobre 2024 Q41 = A,C,E
 42. Dans le trouble stress post traumatique :
 
 A] Les manifestations cliniques peuvent apparaitre immédiatement après l'événement traumatique
-B] La dissociation péritraumatique fait partie du syndrome de répétition taumatique
+B] La dissociation péritraumatique fait partie du syndrome de répétition traumatique
 C] La phase de latence dure entre 2 jours et 4 semaines
 D] Les cauchemars traumatiques sont obligatoires pour le diagnostic
 E] La phase de latence est toujours libre de tout symptôme
@@ -3642,7 +3642,7 @@ Correction probable - Exceptionnelle Octobre 2024 Q49 = B
 
 A] Akathisie
 B] Constipation
-C] Dyskinésie aigue
+C] Dyskinésie aiguë
 D] Goutte
 E] Surpoids
 
@@ -3654,7 +3654,7 @@ Correction probable - Exceptionnelle Octobre 2024 Q50 = B
 
 # Exceptionnelle Novembre 2024 Q1 - Depression
 
-1. Patiente âgée de 30 ans, femme au foyer, mère de 3 enfants, depuis 2 mois, devenue triste, avec trouble du sommeil (hypersomnie la journée et réveil au petit matin), anhedonique, avec perte d'appétit, diminution de la libido, tendance à l'isolement, l'entretien trouve une patiente ralentic, délirante (délire de culpabilité et d'ensorcellement) avec idées suicidaires (suicide altruiste).Quel est le diagnostic le plus probable?
+1. Patiente âgée de 30 ans, femme au foyer, mère de 3 enfants, depuis 2 mois, devenue triste, avec trouble du sommeil (hypersomnie la journée et réveil au petit matin), anhédonique, avec perte d'appétit, diminution de la libido, tendance à l'isolement, l'entretien trouve une patiente ralentie, délirante (délire de culpabilité et d'ensorcellement) avec idées suicidaires (suicide altruiste).Quel est le diagnostic le plus probable?
 
 A] Dépression brève récurrente
 B] Dépression délirante
@@ -3822,7 +3822,7 @@ Correction officielle - Exceptionnelle Novembre 2024 Q14 = A,B,C,E
 
 # Exceptionnelle Novembre 2024 Q15 - tdah
 
-15. Un enfant avec TDHA:
+15. Un enfant avec TDAH:
 
 A] N'arrive pas à maintenir un effort intellectuel soutenu
 B] Est aisément distrait
@@ -3894,7 +3894,7 @@ Correction officielle - Exceptionnelle Novembre 2024 Q20 = A,D
 
 # Exceptionnelle Novembre 2024 Q21 - Patient qui délire
 
-21. Quelles sont les propositions justes concernant l'Accès psychotique aigue:
+21. Quelles sont les propositions justes concernant l'Accès psychotique aiguë:
 
 A] Se manifeste par un début chronique
 B] Comprend un thème délirant unique
@@ -4028,7 +4028,7 @@ Correction officielle - Exceptionnelle Novembre 2024 Q31 = B,D
 
 32. Quelles sont les propositions vraies concernant la prise en charge de l'hystérie:
 
-A] Eliminer un problème somatique en premier.
+A] Éliminer un problème somatique en premier.
 B] Reconnaitre la réalité de la plainte
 C] Adopter une attitude neutre et bienveillante.
 D] Ne pas rejeter ni mépriser le patient.
@@ -4112,7 +4112,7 @@ Correction officielle - Exceptionnelle Novembre 2024 Q38 = C
 
 39. Les comportements adoptés par Mme Z.B sont appelés:
 
-A] Des évitements cubtile
+A] Des évitements subtils
 B] Des obsessions
 C] Des compulsions
 D] Des évitements situationnels
@@ -4186,7 +4186,7 @@ Correction officielle - Exceptionnelle Novembre 2024 Q44 = E
 
 A] Clozapine (Léponex°)
 B] Haloperidol (Haldol°)
-C] Levomepromazine (Nozinan°)
+C] Lévomépromazine (Nozinan°)
 D] Olanzapine (Zyprexa°)
 E] Palipéridone (Xéplion°)
 
@@ -4197,7 +4197,7 @@ Correction officielle - Exceptionnelle Novembre 2024 Q45 = A,D,E
 46. La mise d'un patient sous traitement à base d'un antipsychotique (ATP) implique une surveillance clinique. Quels sont les effets secondaires anticholinergiques à rechercher ?
 
 A] Constipation
-B] Dyskinesie
+B] Dyskinésie
 C] Sécheresse buccale
 D] Surpoids
 E] Syndrome parkinsonien
@@ -4218,7 +4218,7 @@ Correction officielle - Exceptionnelle Novembre 2024 Q47 = C,D
 
 # Exceptionnelle Novembre 2024 Q48 - Thérapeutique
 
-48. Parmi les psychotropes suivants, quelles sont les molécules qui font partie des anxiolytiques benzodiazepines ?
+48. Parmi les psychotropes suivants, quelles sont les molécules qui font partie des anxiolytiques benzodiazépines ?
 
 A] Alprazolam (Xanax°)
 B] Buspirone (Buspar°)
@@ -4234,7 +4234,7 @@ Correction officielle - Exceptionnelle Novembre 2024 Q48 = A,E
 
 A] Amitriptyline (Laroxyl°)
 B] Lamotrigine (Lamictal°)
-C] Levomepromazine (Nozinan°)
+C] Lévomépromazine (Nozinan°)
 D] Rispéridone (Risperdal°)
 E] Zolpidem (Stilnox°)
 
@@ -4246,8 +4246,8 @@ Correction officielle - Exceptionnelle Novembre 2024 Q49 = A,C,E
 
 A] Bilan neuro cognitif
 B] Bilan neuro psychologique
-C] Electro-encéphalogramme (EEG)
-D] Electro-cardiogramme (ECG)
+C] Électro-encéphalogramme (EEG)
+D] Électro-cardiogramme (ECG)
 E] Tomodensitométrie cérébrale (TDM)
 
 Correction officielle - Exceptionnelle Novembre 2024 Q50 = C,D,E
@@ -4632,7 +4632,7 @@ Correction officielle - Janvier 2023 Q31 = C,D
 
 32. Les caractéristiques des troubles mentaux critiques sont :
 
-A] Un début et une fin brusque
+A] Un début et une fin brusques
 B] Une durée brève
 C] Des troubles de la vigilance
 D] Une amnésie post critique
@@ -4862,7 +4862,7 @@ Correction officielle - Janvier 2023 Q50 = B
 
 # Juin 2023 Q1 - Depression
 
-1. Patient âgé de 42 ans, instituteur, père de 2 enfants, depuis 1 mois, refuse d'aller au travail, devenue triste, insomniaque avec ruminations anxieuses, anhedonique, avec perte d'appétit, diminution de la libido, tendance à l'isolement, l'entretien trouve un patient délirant (délire de culpabilité et de persécution avec persécuteur désigné). Quel est le diagnostic le plus probable?
+1. Patient âgé de 42 ans, instituteur, père de 2 enfants, depuis 1 mois, refuse d'aller au travail, devenue triste, insomniaque avec ruminations anxieuses, anhédonique, avec perte d'appétit, diminution de la libido, tendance à l'isolement, l'entretien trouve un patient délirant (délire de culpabilité et de persécution avec persécuteur désigné). Quel est le diagnostic le plus probable?
 
 A] Dysthymie
 B] Dépression délirante
@@ -5236,7 +5236,7 @@ Correction officielle - Juin 2023 Q31 = A,C,E
 
 32. Les principes de prise en charge des troubles psychosomatiques :
 
-A] Eviter les placebos et les traitements symptomatiques
+A] Éviter les placebos et les traitements symptomatiques
 B] Expliquer la nécessité d'une évaluation psychique et somatique
 C] Demander des examens paracliniques exhaustifs
 D] Rassurer le patient en lui disant que << c'est dans sa tête >>
@@ -5418,7 +5418,7 @@ Correction officielle - Juin 2023 Q46 = B
 
 A] Aripiprazole (Abilify°)
 B] Bromazepam (Lexomil°)
-C] Paroxetine (Deroxat°)
+C] Paroxétine (Deroxat°)
 D] Rispéridone (Risperdal°)
 E] Venlafaxine (Effexor°)
 
@@ -5541,7 +5541,7 @@ Correction officielle - Mai 2022 Q6 = B
 7. La souffrance morale comprend :
 
 A] Des idées suicidaires
-B] Un sentiments d'indifférence
+B] Un sentiment d'indifférence
 C] Un sentiment d'abandon
 D] De la culpabilité
 E] Une vision pessimiste de soi
@@ -5878,7 +5878,7 @@ Correction officielle - Mai 2022 Q34 = C,E
 
 A] Un traitement anxiolytique seul de durée suffisante.
 B] Un traitement antidépresseur de durée suffisante.
-C] Un traitement béta bloqueur de durée suffisante.
+C] Un traitement bêta bloqueur de durée suffisante.
 D] Une prise en charge TCC.
 E] Un traitement antidépresseur et une prise en charge TCC.
 
@@ -5998,7 +5998,7 @@ Correction officielle - Mai 2022 Q44 = E
 
 A] Clozapine (Leponex°)
 B] Haloperidol (Haldol°)
-C] Levomepromazine (Nozinan°)
+C] Lévomépromazine (Nozinan°)
 D] Olanzapine (Zyprexa°)
 E] Palipéridone (Xéplion)
 
@@ -6010,7 +6010,7 @@ Correction officielle - Mai 2022 Q45 = A,D,E
 
 A] Constipation
 B] Dyskinésie
-C] Sècheresse buccale
+C] Sécheresse buccale
 D] Surpoids
 E] Syndrome parkinsonien
 
@@ -6046,7 +6046,7 @@ Correction officielle - Mai 2022 Q48 = A,E
 
 A] Amitriptyline (Laroxyl°)
 B] Lamotrigine (Lamictal)
-C] Levomepromazine (Nozinan°)
+C] Lévomépromazine (Nozinan°)
 D] Risperidone (Risperdal°)
 E] Zolpidem (Stilnox°)
 
@@ -6058,8 +6058,8 @@ Correction officielle - Mai 2022 Q49 = A,C,E
 
 A] Bilan neuro cognitif
 B] Bilan neuro psychologique
-C] Electro-encéphalogramme (EEG)
-D] Electro-cardiogramme (ECG)
+C] Électro-encéphalogramme (EEG)
+D] Électro-cardiogramme (ECG)
 E] Tomodensitométrie cérébrale (TDM)
 
 Correction officielle - Mai 2022 Q50 = C,D,E
@@ -6591,7 +6591,7 @@ Correction officielle - Juillet 2022 Q43 = A,D
 A] Amitriptyline(Laroxyl) 75 à 150 mg/j
 B] Escitalopram(Seroplex) 10 à 20 mg/j
 C] Fluoxétine(Prozac) 50 à 200 mg/j
-D] Paroxetine(Deroxat) 50 à 200 mg/j
+D] Paroxétine(Deroxat) 50 à 200 mg/j
 E] Venlafaxine(Effexor) 75 à 150 mg/j
 
 Correction officielle - Juillet 2022 Q44 = B
@@ -6613,7 +6613,7 @@ Correction officielle - Juillet 2022 Q45 = A,C,D
 46. La mise d'un patient sous traitement à base d'un antipsychotique (ATP) implique une surveillance clinique. Quels sont les effets secondaires extrapyramidaux à rechercher ?
 
 A] Akathisie
-B] Dyskinesie
+B] Dyskinésie
 C] Sécheresse buccale
 D] Surpoids
 E] Syndrome parkinsonien
@@ -6726,7 +6726,7 @@ Correction officielle - Mai 2021 Q4 = A,B,C
 
 A] Dysthymie
 B] Trouble panique
-C] Episode dépressif majeur (EDM)
+C] Épisode dépressif majeur (EDM)
 D] Trouble bipolaire
 E] Phobie sociale
 
@@ -7157,7 +7157,7 @@ Correction officielle - Mai 2021 Q40 = B
 41. Quelle est l'autre molécule qui pourrait être indiquée dans le cas de Mr H.F?
 
 A] Quétiapine (Seroquel°)
-B] Lévopromazine (Nozinan°)
+B] Lévomépromazine (Nozinan°)
 C] Olanzapine (Medizapin°)
 D] Risperidone ( Risperdal°)
 E] Sertraline (Zoloft°)
@@ -7181,7 +7181,7 @@ Correction officielle - Mai 2021 Q42 = A,B,E
 43. Dans le cadre du traitement d'un état dépressif majeur (EDM) d'intensité sévère, vous posez l'indication d'un traitement antidépresseur imipraminique. Quelle est la contre-indication absolue à rechercher chez votre patient ?
 
 A] Adénome de la prostate
-B] Epilepsie
+B] Épilepsie
 C] Hypertension artérielle
 D] Insuffisance hépatique
 E] insuffisance rénale
@@ -7620,7 +7620,7 @@ A] Une tension musculaire
 B] Une irritabilité
 C] Des idées délirantes
 D] Des réactions de sursauts aux stimuli anodins
-E] Des réviviscences à l'état de veille
+E] Des reviviscences à l'état de veille
 
 Correction officielle - Juin 2021 Q29 = A,B,D
 
@@ -7775,7 +7775,7 @@ Correction officielle - Juin 2021 Q41 = A
 A] Aripiprazole (Abilify*)
 B] Chlorpromazine (Largactil*)
 C] Haloperidol (Haldol*)
-D] Lévopromazine (Nozinan*)
+D] Lévomépromazine (Nozinan*)
 E] Palipéridone (Xeplion*)
 
 Correction officielle - Juin 2021 Q42 = A,E
@@ -7811,8 +7811,8 @@ Correction officielle - Juin 2021 Q44 = A,B,C
 A] Bilan neurocognitif
 B] Bilan neuro psychologique
 C] Électroencéphalogramme (EEG)
-D] Electrocardiogramme (ECG)
-E] Electromyogramme (EMG)
+D] Électrocardiogramme (ECG)
+E] Électromyogramme (EMG)
 
 Correction officielle - Juin 2021 Q45 = C,D
 
@@ -8018,7 +8018,7 @@ Correction officielle - Juillet 2020 Q11 = A,B,D,E
 
 A] Olanzapine
 B] Carbamazepine
-C] Paroxetine
+C] Paroxétine
 D] Fluoxetine
 E] Sertraline
 
@@ -8031,7 +8031,7 @@ Correction officielle - Juillet 2020 Q12 = C,D,E
 A] Clomipramine (anafranil) à 25 mg par jour
 B] Clomipramine (anafranil) à 150 mg par jour
 C] Fluoxetine 5 mg par jour
-D] Paroxetine 20 mg par jour
+D] Paroxétine 20 mg par jour
 E] Lorazepam (temesta) à 1 mg par jour
 
 Correction officielle - Juillet 2020 Q13 = B,D
@@ -8306,7 +8306,7 @@ Correction officielle - Juillet 2020 Q35 = A,B,C,D,E
 
 A] Les intérêts sexuels sont dirigés principalement vers des objets
 B] Les performances ou les désirs sexuels sont diminués
-C] Le coit est réalisé dans d'étranges circonstances
+C] Le coït est réalisé dans d'étranges circonstances
 D] Les actes sexuels peuvent causer du tort à une autre personne
 E] La recherche de partenaires sexuels multiples est prépondérante
 
@@ -8594,10 +8594,10 @@ Correction officielle - Janvier 2019 Q9 = A,B,C,D,E
 
 # Janvier 2019 Q10 - Bipolarité
 
-10. Patient âgé de 45 ans se présente pour une grande agitation psychomotrice, l'entretien trouve un patient excité, hypesynthone, euphorique, délirant (délire mégalomaniaque, délire de persécution). La famille rapporte une insomnie sans fatigue, avec dépenses exagérées, désinhibition sexuelle et hétéroagressivité. Quels sont les diagnostics à évoquer :
+10. Patient âgé de 45 ans se présente pour une grande agitation psychomotrice, l'entretien trouve un patient excité, hypersyntone, euphorique, délirant (délire mégalomaniaque, délire de persécution). La famille rapporte une insomnie sans fatigue, avec dépenses exagérées, désinhibition sexuelle et hétéroagressivité. Quels sont les diagnostics à évoquer :
 
 A] Trouble bipolaire
-B] Accès psychotique aigue post toxique
+B] Accès psychotique aiguë post toxique
 C] Neurosyphilis
 D] Tumeur cérébrale
 E] Une mélancolie
@@ -8658,7 +8658,7 @@ Correction officielle - Janvier 2019 Q14 = A,B,C,D,E
 
 A] Des perturbations cognitives
 B] Un syndrome amotivationnel
-C] Un accès psychotique aigue
+C] Un accès psychotique aiguë
 D] Une schizophrénie
 E] Une démence
 
@@ -8682,7 +8682,7 @@ Correction officielle - Janvier 2019 Q16 = A
 
 A] Alprazolam (Xanax*)
 B] Clorazepate (tranxene*)
-C] Praepam (lysanxia*)
+C] Prazépam (lysanxia*)
 D] Diazépam (valium*)
 E] Oxazepam (seresta*)
 
@@ -9017,7 +9017,7 @@ Correction officielle - Janvier 2019 Q44 = A,B,C,E
 45. Mr MH âgé de 26 ans, sans antécédents médicaux particuliers, consulte aux urgences pour une douleur au niveau de la poitrine, une dyspnée avec sensation d'étouffement, des palpitations, des sueurs profuses, survenant brutalement lors d'un match de football. Le patient est très angoissé. Quels sont les diagnostiques à évoquer devant ce tableau clinique?
 
 A] Une crise cardiaque
-B] Une crise d'angoisse aigue
+B] Une crise d'angoisse aiguë
 C] Une attaque de panique
 D] Un problème pulmonaire
 E] Un trouble panique
@@ -9030,7 +9030,7 @@ Correction officielle - Janvier 2019 Q45 = A,B,C,D
 
 A] ECG
 B] RX thoracique
-C] Echographie cardiaque
+C] Échographie cardiaque
 D] TDM thoracique
 E] TSH
 
@@ -9141,7 +9141,7 @@ Correction officielle - Janvier 2018 Q4 = C
 5. Parmi les antidépresseurs suivant lequel n'est pas une IRSS :
 
 A] Fluoxetine
-B] Paroxetine
+B] Paroxétine
 C] Sertraline
 D] Escitalopram
 E] Clomipramine
@@ -9155,7 +9155,7 @@ Correction officielle - Janvier 2018 Q5 = E
 A] Le trouble panique
 B] Le trouble d'anxiété généralisé
 C] La dysthymie
-D] L' accès maniaque
+D] L'accès maniaque
 E] La phobie sociale
 
 Correction officielle - Janvier 2018 Q6 = D
@@ -9186,13 +9186,13 @@ Correction officielle - Janvier 2018 Q8 = E
 
 # Janvier 2018 Q9 - Bipolarité
 
-9. Patient âgé de 25 ans se présente pour une grande agitation psychomotrice, l'entretien trouve un patient logorrhéique, hypersynthone, euphorique, délirant, la famille rapporte une insomnie sans fatigue, avec dépenses exagérées, hétéroagressivité, le patient avait déjà présenté deux accès similaires dans le passé . Quel est votre diagnostic:
+9. Patient âgé de 25 ans se présente pour une grande agitation psychomotrice, l'entretien trouve un patient logorrhéique, hypersyntone, euphorique, délirant, la famille rapporte une insomnie sans fatigue, avec dépenses exagérées, hétéroagressivité, le patient avait déjà présenté deux accès similaires dans le passé . Quel est votre diagnostic:
 
 A] Trouble bipolaire type I
 B] Trouble bipolaire type II
 C] Trouble bipolaire type III
 D] Trouble cyclothymique
-E] Etat mixte à cycle rapide
+E] État mixte à cycle rapide
 
 Correction officielle - Janvier 2018 Q9 = A
 
@@ -9237,21 +9237,21 @@ Correction officielle - Janvier 2018 Q12 = A
 13. Patient âgé de 45 ans alcoolique chronique depuis 20 ans se présente pour une grande agitation psychomotrice, confus, délirant avec des hallucinations visuelles, à l'examen physique on note une fièvre et des sueurs profuses.Quel est votre diagnostic:
 
 A] Trouble bipolaire
-B] Trouble schizophreniforme
+B] Trouble schizophréniforme
 C] Accès psychotique aiguë
-D] Délirium tremens
+D] Delirium tremens
 E] Ivresse excitomotrice
 
 Correction officielle - Janvier 2018 Q13 = D
 
 # Janvier 2018 Q14 - Addictions
 
-14. Le bilan à demander en 1" intention est:
+14. Le bilan à demander en 1re intention est:
 
 A] TDM cérébrale
 B] Bilan biologique
 C] IRM cérébrale
-D] Electroencéphalogramme
+D] Électroencéphalogramme
 E] Ponction lombaire
 
 Correction officielle - Janvier 2018 Q14 = B
@@ -9260,11 +9260,11 @@ Correction officielle - Janvier 2018 Q14 = B
 
 15. Quel traitement proposez vous:
 
-A] Neuroleptique avec benzodiazepine
+A] Neuroleptique avec benzodiazépine
 B] Neuroleptique avec antidépresseur
-C] Thymorégulateur avec benzodiazepine
-D] Antidépresseur avec benzodiazepine
-E] Sismothérapie avec benzodiazepine
+C] Thymorégulateur avec benzodiazépine
+D] Antidépresseur avec benzodiazépine
+E] Sismothérapie avec benzodiazépine
 
 Correction officielle - Janvier 2018 Q15 = A
 
@@ -9408,7 +9408,7 @@ A] Clomipramine (Anafranil) à 75 mg/J
 B] Escitalopram (Seroplex) à 5 mg/J
 C] Fluoxétine (Prozac) 10 mg/3
 D] Sertraline (Zoloft) 10 mg/J
-E] Paroxetine (Deroxat) 20 mg/3
+E] Paroxétine (Deroxat) 20 mg/3
 
 Correction officielle - Janvier 2018 Q27 = E
 
@@ -9429,7 +9429,7 @@ Correction officielle - Janvier 2018 Q28 = D,E
 29. Parmi les causes de défaut de compétences causant l'Échec scolaires chez l'enfant, on note:
 
 A] Troubles perceptifs
-B] TDHA
+B] TDAH
 C] Déficience mentale
 D] les enfants précoces
 E] L'Autisme
@@ -10190,7 +10190,7 @@ A] L'événement traumatique peut correspondre à des agressions sexuelles
 B] La phase de latence peut durer plusieurs années
 C] Le syndrome de répétition traumatique est pathognomonique de cette pathologie
 D] Le syndrome de répétition traumatique se caractérise par la répétition des réactions de sursaut
-E] Les réviviscences diurnes correspondent à la réaction d'effroi
+E] Les reviviscences diurnes correspondent à la réaction d'effroi
 
 Correction officielle - Septembre 2020 Q42 = A,B,C
 

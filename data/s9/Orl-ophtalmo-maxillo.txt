@@ -43,7 +43,7 @@ Correction officielle - Normal 2026 Q1 = A
 A] une paralysie faciale idiopathique
 B] une paralysie faciale Zostérienne
 C] un neurinome de l'acoustique
-D] une otite cholestéatomeuse
+D] une otite cholestéatomateuse
 E] une maladie de lyme
 
 Correction officielle - Normal 2026 Q2 = B
@@ -74,7 +74,7 @@ Correction officielle - Normal 2026 Q4 = A,E
 
 # Normal 2026 Q5 - Appareil otologique
 
-5. Une otite moyenne aigue collectée est évoquée devant :
+5. Une otite moyenne aiguë collectée est évoquée devant :
 
 A] Une otalgie importante
 B] Un tympan bombé à l'otoscopie
@@ -88,8 +88,8 @@ Correction officielle - Normal 2026 Q5 = A,B
 
 6. Devant une otite séromuqueuse unilatérale le diagnostic à rechercher en premier est :
 
-A] Une otite chronique cholestéatomeuse
-B] Une otite moyenne aigue récidivante
+A] Une otite chronique cholestéatomateuse
+B] Une otite moyenne aiguë récidivante
 C] Une hypertrophie des végétations adénoïdiennes
 D] Un cancer du cavum
 E] Un traumatisme de l'oreille
@@ -98,7 +98,7 @@ Correction officielle - Normal 2026 Q6 = D
 
 # Normal 2026 Q7 - Appareil otologique
 
-7. Les signes cliniques suivants sont en faveur d'une otite moyenne chronique cholestéatomeuse :
+7. Les signes cliniques suivants sont en faveur d'une otite moyenne chronique cholestéatomateuse :
 
 A] Une otorrhée fétide et tenace
 B] Une perforation tympanique marginale
@@ -170,7 +170,7 @@ Correction officielle - Normal 2026 Q12 = E
 
 # Normal 2026 Q13 - Infections RHINO-LARYNGO
 
-13. Dans la rhinosinusite maxillaire aigue non compliquée :
+13. Dans la rhinosinusite maxillaire aiguë non compliquée :
 
 A] Elle est souvent d'origine virale
 B] La guérison spontanée est fréquente
@@ -182,9 +182,9 @@ Correction officielle - Normal 2026 Q13 = A,B,C,D,E
 
 # Normal 2026 Q14 - Infections RHINO-LARYNGO
 
-14. Concernant l'ethmoïdite aigue de l'enfant :
+14. Concernant l'ethmoïdite aiguë de l'enfant :
 
-A] C'est une complication classique de la rhinopharyngite aigue
+A] C'est une complication classique de la rhinopharyngite aiguë
 B] Se manifeste par une fièvre élevée
 C] Se manifeste par un œdème sous-orbitaire
 D] Guérit spontanément
@@ -194,11 +194,11 @@ Correction officielle - Normal 2026 Q14 = A,B,E
 
 # Normal 2026 Q15 - Infections RHINO-LARYNGO
 
-15. La rhinopharyngite aigue :
+15. La rhinopharyngite aiguë :
 
 A] Est une maladie d'adaptation aux germes environnementaux chez l'enfant
 B] Est d'origine virale
-C] Peut se compliquer d'une otite moyenne aigue
+C] Peut se compliquer d'une otite moyenne aiguë
 D] Peut se compliquer d'un abcès rétro-pharyngé
 E] Nécessite toujours l'amoxicilline pour prévenir les complications
 
@@ -259,7 +259,7 @@ Correction officielle - Normal 2026 Q19 = A,B,C
 A] La couche des cellules ganglionnaires fait partie intégrante de la cornée
 B] Les cellules endothéliales des vaisseaux rétiniens font une barrière
 C] L'endothélium cornéen présente une cellularité fixe
-D] L'endothélium cornéen avec la Desmet permet la déturgesence de la cornée
+D] L'endothélium cornéen avec la Descemet permet la déturgescence de la cornée
 E] Les cellules photoréceptrices de la rétine existent au niveau de la fovéa
 
 Correction officielle - Normal 2026 Q20 = B,C,D
@@ -268,7 +268,7 @@ Correction officielle - Normal 2026 Q20 = B,C,D
 
 21. Les éléments intervenant dans la mesure d'un implant intraoculaire après une chirurgie de cataracte sont :
 
-A] La keratometrie
+A] La kératométrie
 B] La longueur axiale
 C] L'épaisseur de la cornée
 D] L'épaisseur du cristallin
@@ -283,7 +283,7 @@ Correction officielle - Normal 2026 Q21 = A,B,E
 A] La présence d'une douleur
 B] La localisation de la rougeur
 C] La présence d'une BAV
-D] L'antécédent d'un herpes
+D] L'antécédent d'un herpès
 E] L'existence de sécrétions matinales collant les cils
 
 Correction officielle - Normal 2026 Q22 = A,C,D,E
@@ -319,7 +319,7 @@ Correction officielle - Normal 2026 Q24 = D
 A] Un prélèvement conjonctival avec étude virale
 B] Une UBM de segment antérieur
 C] Un test a la fluorescéine
-D] Un test a la neosynephrine
+D] Un test a la néosynéphrine
 E] Une gonioscopie
 
 Correction officielle - Normal 2026 Q25 = C
@@ -380,7 +380,7 @@ A] Les exsudats
 B] Les nodules cotonneux
 C] Les AMIRs
 D] Les territoires d’ischémies rétiniens
-E] Les microanévrismes
+E] Les microanévrysmes
 
 Correction officielle - Normal 2026 Q30 = E
 
@@ -535,7 +535,7 @@ Correction officielle - Normal 2026 Q42 = D
 A] TDM faciale (Scanner)
 B] IRM Faciale
 C] Orthopantomogramme
-D] Electromyogramme
+D] Électromyogramme
 E] Pet Scan
 
 Correction officielle - Normal 2026 Q43 = A
@@ -556,7 +556,7 @@ Correction officielle - Normal 2026 Q44 = A,B,C,D
 
 45. Une cellulite cervico-faciale d’origine dentaire peut s’exprimer par :
 
-A] Une ulcération bucale
+A] Une ulcération buccale
 B] Un comblement vestibulaire
 C] Une gêne à l’ouverture buccale (trismus)
 D] Une épistaxis
@@ -647,7 +647,7 @@ Correction officielle - Février 2025 Q1 = B
 A] ne se caractérisent pas par la présence de rhizalyse
 B] les kystes vestigiaux font partie du cadre nosologique
 C] ne nécessite jamais de gestes d'exérèses extensifs
-D] ne s'expriment pas par une hypoesthésie du trijumaux
+D] ne s'expriment pas par une hypoesthésie du trijumeau
 E] ne s'expriment pas par une perte spontanée des dents
 
 Correction officielle - Février 2025 Q2 = A,C
@@ -666,12 +666,12 @@ Correction officielle - Février 2025 Q3 = B,C,D
 
 # Février 2025 Q4 - Cancérologie
 
-4. concernant le syndrome tumoral bénin radiolgique à la mandibule (cochez quatre réponses fausses)
+4. concernant le syndrome tumoral bénin radiologique à la mandibule (cochez quatre réponses fausses)
 
 A] est composé de réactions périostées
 B] est composé d'envahissement canalaire du canal alvéolaire inférieure
 C] est composé de soufflure de corticales
-D] est composé d'alvéoles déshabitées signant une avulsion sponanée des dents
+D] est composé d'alvéoles déshabitées signant une avulsion spontanée des dents
 E] est composé de dents flottantes d'apparence saines
 
 Correction officielle - Février 2025 Q4 = A,B,D,E
@@ -777,7 +777,7 @@ Correction officielle - Février 2025 Q12 = C
 13. Une ankylose temporo-mandibulaire bilatérale chez l'enfant :
 
 A] Est souvent secondaire à une fracture sous condylienne.
-B] Evolue spontanément vers la guérison.
+B] Évolue spontanément vers la guérison.
 C] Entraîne une micro-rétrognathie symétrique.
 D] Retentit sur l'hygiène bucco-dentaire.
 E] Le diagnostic positif est clinique.
@@ -814,9 +814,9 @@ Correction officielle - Février 2025 Q15 = A,C,E
 
 A] Une rougeur, une douleur et une BAV
 B] Une rougeur et BAV
-C] Un œil rouge douleureux sans BAV
+C] Un œil rouge douloureux sans BAV
 D] Une rougeur, pas de douleur et pas de BAV
-E] La rougeur disparait a l'instillation de la neosynephrine .
+E] La rougeur disparaît a l'instillation de la néosynéphrine .
 
 Correction officielle - Février 2025 Q16 = D
 
@@ -824,9 +824,9 @@ Correction officielle - Février 2025 Q16 = D
 
 17. un ulcère de cornée pseudo dendritique se caractérise par
 
-A] La survenue au cours de l'herpes
+A] La survenue au cours de l'herpès
 B] La survenu au cours de l'amibiase cornéenne
-C] Le cercle perikeratique
+C] Le cercle périkératique
 D] La douleur et la baisse d'acuité visuelle
 E] Le myosis
 
@@ -837,7 +837,7 @@ Correction officielle - Février 2025 Q17 = B,C,D
 18. Le traitement de cet ulcère repose sur :
 
 A] Le mannitol
-B] L'acetozolamide
+B] L'acétazolamide
 C] Les antiviraux
 D] Les corticoïdes locaux
 E] Les anti amibiases locaux
@@ -849,7 +849,7 @@ Correction officielle - Février 2025 Q18 = E
 19. La surveillance de l'ulcère se fera par :
 
 A] L'acuité visuelle
-B] Le tonus occulaire
+B] Le tonus oculaire
 C] Le test a la fluorescéine
 D] Le champs visuel
 E] L'échographie oculaire
@@ -858,7 +858,7 @@ Correction officielle - Février 2025 Q19 = C
 
 # Février 2025 Q20 - Œil rouge
 
-20. L'etiologie la plus fréquente de cet ulcère pseudo dendritique est :
+20. L'étiologie la plus fréquente de cet ulcère pseudo dendritique est :
 
 A] Le kératocône
 B] L'herpès cornéen
@@ -875,7 +875,7 @@ Correction officielle - Février 2025 Q20 = E
 A] Le blocage pupillaire est le primum movens
 B] La semimydriase est inconstante
 C] Il existe un myosis
-D] L'obstacle est au niveau trabeculaire
+D] L'obstacle est au niveau trabéculaire
 E] L'hypertonie oculaire est très importante.
 
 Correction officielle - Février 2025 Q21 = D
@@ -923,7 +923,7 @@ Correction officielle - Février 2025 Q24 = C,D
 A] Une cécité définitive
 B] Un passage au GFA
 C] Une cataracte
-D] Un glaucome neovasculaire
+D] Un glaucome néovasculaire
 E] Un décollement de rétine
 
 Correction officielle - Février 2025 Q25 = A
@@ -932,7 +932,7 @@ Correction officielle - Février 2025 Q25 = A
 
 26. Le traitement peut être aussi :
 
-A] La trabeculectomie
+A] La trabéculectomie
 B] Le laser SLT
 C] L'iridectomie chirurgicale
 D] L'iridectomie au laser
@@ -958,7 +958,7 @@ Correction officielle - Février 2025 Q27 = A,B,D,E
 
 A] un œil fort myope
 B] un œil déjà opéré
-C] un œil avec retinopathie diabétique
+C] un œil avec rétinopathie diabétique
 D] un œil avec Pterygion
 E] un œil avec cataracte
 
@@ -1014,7 +1014,7 @@ Correction officielle - Février 2025 Q32 = A,B
 
 # Février 2025 Q33 - Traumatisme du globe
 
-33. Les signes indirects de la plaie de sclére :
+33. Les signes indirects de la plaie de sclère :
 
 A] la présence d'un corps étranger intra oculaire
 B] l'hypotonie
@@ -1122,7 +1122,7 @@ Correction officielle - Février 2025 Q41 = A,C,D,E
 
 # Février 2025 Q42 - Infections RHINO-LARYNGO
 
-42. dans la rhinosinusite maxillaire aigue non compliquée :
+42. dans la rhinosinusite maxillaire aiguë non compliquée :
 
 A] Elle est souvent d'origine virale
 B] Elle se manifeste par des algies faciales
@@ -1841,7 +1841,7 @@ Correction officielle - Rattrapage 2025 Q50 = B,C,D
 1. Les signes cliniques suivants sont en faveur d'une otospongiose
 
 A] Un tympan mat a l'otoscopie .
-B] La présence de bulles d' air dernière la membrane tympanique .
+B] La présence de bulles d'air dernière la membrane tympanique .
 C] Une manoeuvre de valsalva positif
 D] Un tympanogramme ample
 E] Une surdité de transmission à l'audiométrie tonale liminaire
@@ -1853,8 +1853,8 @@ Correction officielle - Janvier 2024 Q1 = C,E
 2. Une otite séro muqueuse unilatérale le diagnostic à rechercher en premier est:
 
 A] otite chronique cholestéatomateuse .
-B] Une otite moyenne aigue récidivante
-C] Une hypertrophie des vegetations adenoidiennes
+B] Une otite moyenne aiguë récidivante
+C] Une hypertrophie des végétations adénoïdiennes
 D] Un cancer du cavum
 E] Un traumatisme de l'oreille
 
@@ -1864,10 +1864,10 @@ Correction officielle - Janvier 2024 Q2 = D
 
 3. Le signes cliniques suivants sont en faveur d'une otite séro-muqueuse:
 
-A] Des bulles d' air derrière une membrane tympanique intacte
-B] Une fievre
+A] Des bulles d'air derrière une membrane tympanique intacte
+B] Une fièvre
 C] Une perforation tympanique marginale
-D] Une tympanosclerose
+D] Une tympanosclérose
 E] Une otorrhée fétide et tenace
 
 Correction officielle - Janvier 2024 Q3 = A
@@ -1876,10 +1876,10 @@ Correction officielle - Janvier 2024 Q3 = A
 
 4. Les signes cliniques suivants sont en faveur d'une otite moyenne chronique cholestéatomateuse :
 
-A] Des épisodes d' otorrhée fétide et tenace
+A] Des épisodes d'otorrhée fétide et tenace
 B] Une perforation tympanique non marginale
 C] La présence de débris épidermiques à travers la perforation tympanique
-D] La présence d 'une tympanosclérose .
+D] La présence d'une tympanosclérose .
 E] La présence de bulles d'air derrière la membrane tympanique
 
 Correction officielle - Janvier 2024 Q4 = A,C
@@ -1890,21 +1890,21 @@ Correction officielle - Janvier 2024 Q4 = A,C
 
 A] L'étude des réflexes stapédiens
 B] Le test de schirmer
-C] L'electrogustometrie
+C] L'électrogustométrie
 D] L'électromyographie faciale
-E] L'electroneurographie faciale
+E] L'électroneurographie faciale
 
 Correction officielle - Janvier 2024 Q5 = A,B,C
 
 # Janvier 2024 Q6 - Paralysie des nerfs
 
-6. Les signes suivants sont en faveur d' une paralysie faciale périphérique secondaire à un neurinome de l’acoustique
+6. Les signes suivants sont en faveur d'une paralysie faciale périphérique secondaire à un neurinome de l’acoustique
 
 A] L'association a une surdité de perception
-B] L' installation progressive
-C] L' association a un vertige
+B] L'installation progressive
+C] L'association a un vertige
 D] La présence de lésion vésiculeuse de la zone de ramsay hunt.
-E] L' association a une otorrhée fétide
+E] L'association a une otorrhée fétide
 
 Correction officielle - Janvier 2024 Q6 = A,B,C
 
@@ -1982,7 +1982,7 @@ Correction officielle - Janvier 2024 Q12 = A,B,C,D,E
 
 # Janvier 2024 Q13 - Infections RHINO-LARYNGO
 
-13. concernant la rhinopharyngites aigue:
+13. concernant la rhinopharyngites aiguë:
 
 A] est une maladie d'adaptation aux germes environnementaux chez l'enfant
 B] Les bactéries sont les principaux agents responsables
@@ -1994,7 +1994,7 @@ Correction officielle - Janvier 2024 Q13 = A,C,D
 
 # Janvier 2024 Q14 - Infections RHINO-LARYNGO
 
-14. Les critères cliniques en faveur de l'origine bactérienne d'une sinusite maxillaire aigue sont :
+14. Les critères cliniques en faveur de l'origine bactérienne d'une sinusite maxillaire aiguë sont :
 
 A] La persistance et l'augmentation des douleurs sinusiennes infra-orbitaires
 B] Le caractère unilatéral de la douleur
@@ -2006,7 +2006,7 @@ Correction officielle - Janvier 2024 Q14 = A,B,D
 
 # Janvier 2024 Q15 - Conduite à tenir : ADP , nodule thyroïdien
 
-15. Lesquelles sont des options thérapeutiques devant une adénopathie cervicale inflammatoire aigue ?
+15. Lesquelles sont des options thérapeutiques devant une adénopathie cervicale inflammatoire aiguë ?
 
 A] Antalgiques
 B] Antibiotiques
@@ -2118,7 +2118,7 @@ Correction officielle - Janvier 2024 Q23 = B,D,E
 
 A] est une microangiopathie
 B] peut évoluer vers la cécité
-C] la classification repose sur les lésions ophtalmo scopiques
+C] la classification repose sur les lésions ophtalmoscopiques
 D] l'angiographie rétinienne à la fluorescéine peut être un complément d'examen
 E] le laser est le meilleur traitement préventif
 
@@ -2128,7 +2128,7 @@ Correction officielle - Janvier 2024 Q24 = A,B,C,D,E
 
 25. la prise en charge de glaucome congénitale comporte:
 
-A] la chirurgie filtrante: trabeculectomie
+A] la chirurgie filtrante: trabéculectomie
 B] le traitement médical
 C] la confirmation par examen sous anesthésie générale
 D] l'abstention
@@ -2141,7 +2141,7 @@ Correction officielle - Janvier 2024 Q25 = A,B,C
 26. le traitement d'une crise de GFA repose sur
 
 A] hospitalisation
-B] l'acetozolamide par voie générale
+B] l'acétazolamide par voie générale
 C] les antiglaucomateux locaux
 D] le mannitol
 E] les myotiques
@@ -2153,7 +2153,7 @@ Correction officielle - Janvier 2024 Q26 = A,B,C,D,E
 27. les anti-glaucomateux fréquemment utilisés sont
 
 A] les alpha agonistes
-B] les bétabloquants
+B] les bêtabloquants
 C] les inhibiteurs de l'anhydrase carbonique
 D] les analogues de prostaglandines
 E] les antimitotiques
@@ -2179,7 +2179,7 @@ Correction officielle - Janvier 2024 Q28 = A
 A] les antiviraux
 B] les antibiotiques
 C] le lavage au sérum physiologique
-D] les corticoides collyre
+D] les corticoïdes collyre
 E] l'association corticoïdes antibiotiques
 
 Correction officielle - Janvier 2024 Q29 = B,C
@@ -2190,8 +2190,8 @@ Correction officielle - Janvier 2024 Q29 = B,C
 
 A] conjonctivites allergique giganto-papillaires
 B] infections bactériennes sévères
-C] amibiase coréenne
-D] glaucome aigue
+C] amibiase cornéenne
+D] glaucome aiguë
 E] décollement de rétine
 
 Correction officielle - Janvier 2024 Q30 = A,B,C
@@ -2200,7 +2200,7 @@ Correction officielle - Janvier 2024 Q30 = A,B,C
 
 31. Une jeune patiente de 28 ans, se présente suite à la projection sur le visage de produit acide, elle dit qu'elle voit rien et qu'elle ne peut pas ouvrir son œil . votre conduite à tenir en urgence est:
 
-A] prendre l'avis d'un plasticien et différer l'examen ophtalmologique après l'ouverture des des paupières
+A] prendre l'avis d'un plasticien et différer l'examen ophtalmologique après l'ouverture des paupières
 B] rassurer la patiente
 C] essayer d'identifier le PH du produit
 D] une hospitalisation dans tous les cas
@@ -2323,7 +2323,7 @@ Correction officielle - Janvier 2024 Q40 = E
 A] diplopie
 B] rhinorrhée
 C] décalage du rebord orbitaire supérieur
-D] hypoesthésie labio mentonière (V3)
+D] hypoesthésie labio mentonnière (V3)
 E] Trouble de l'articulé dentaire
 
 Correction officielle - Janvier 2024 Q41 = A
@@ -2405,7 +2405,7 @@ Correction officielle - Janvier 2024 Q47 = A,B,D,E
 48. Une ankylose temporo-mandibulaire bilatérale chez l'enfant :
 
 A] Est souvent secondaire à une fracture sous condylienne.
-B] Evolue spontanément vers la guérison.
+B] Évolue spontanément vers la guérison.
 C] Entraîne une micro- rétrognathie asymétrique.
 D] Retentit sur l'hygiène bucco-dentaire.
 E] Le diagnostic positif est radio-clinique.
@@ -2469,7 +2469,7 @@ Correction officielle - Rattrapage 2024 Q2 = B,C,D,E
 3. Le traitement de la crise de GFA repose sur
 
 A] Le mannitol
-B] L'acetazolamide
+B] L'acétazolamide
 C] La pilocarpine
 D] Les antimitotiques
 E] Les antiglaucomateux en collyres
@@ -2566,7 +2566,7 @@ Correction officielle - Rattrapage 2024 Q10 = A,B,C,D
 
 A] L'œdème maculaire est un facteur de risque de la BAV
 B] L'OCT est le meilleur moyen pour surveiller un œdème maculaire
-C] Les anti vegfs sont une alternative thérapeutique
+C] Les anti VEGF sont une alternative thérapeutique
 D] Les corticoïdes intra vitréennes peuvent être utilisées
 E] Le Laser est le meilleur traitement préventif
 
@@ -2664,7 +2664,7 @@ A] L'étude du réflexe stapédien
 B] L'électroneurographie faciale
 C] Le test de schirmer
 D] Le testing musculaire facial
-E] L'électrogustomérie
+E] L'électrogustométrie
 
 Correction officielle - Rattrapage 2024 Q19 = A,C,E
 
@@ -2687,7 +2687,7 @@ Correction officielle - Rattrapage 2024 Q20 = B,D,E
 A] Une luxation de la chaîne ossiculaire
 B] Une otospongiose
 C] Une otite séromuqueuse
-D] Une otite moyenne aigue perforée
+D] Une otite moyenne aiguë perforée
 E] Une otite cholestéatomateuse
 
 Correction officielle - Rattrapage 2024 Q21 = B
@@ -2794,7 +2794,7 @@ Correction officielle - Rattrapage 2024 Q29 = B,C,D
 
 A] Dosage de T3 et T4
 B] Dosage de TSH
-C] Echographie cervicale
+C] Échographie cervicale
 D] Radiographie thoracique
 E] TDM du cou
 
@@ -2808,7 +2808,7 @@ A] Chirurgie
 B] Cytoponction thyroïdienne
 C] Ira thérapie
 D] Surveillance
-E] Traitement hormonal freinateur
+E] Traitement hormonal frénateur
 
 Correction officielle - Rattrapage 2024 Q31 = B
 
@@ -3018,7 +3018,7 @@ Correction officielle - Rattrapage 2024 Q48 = A,B,C,D,E
 
 # Rattrapage 2024 Q49 - Infections RHINO-LARYNGO
 
-49. Concernant la rhinopharyngites aigue :
+49. Concernant la rhinopharyngites aiguë :
 
 A] est une maladie d'adaptation aux germes environnementaux chez l'enfant
 B] Les bactéries sont les principaux agents responsables
@@ -3030,7 +3030,7 @@ Correction officielle - Rattrapage 2024 Q49 = A,C,D
 
 # Rattrapage 2024 Q50 - Infections RHINO-LARYNGO
 
-50. Les critères cliniques en faveur de l'origine bactérienne d'une sinusite maxillaire aigue sont
+50. Les critères cliniques en faveur de l'origine bactérienne d'une sinusite maxillaire aiguë sont
 
 A] La persistance et l'augmentation des douleurs sinusiennes infra-orbitaires
 B] Le caractère unilatéral de la douleur
@@ -3229,7 +3229,7 @@ Correction officielle - Exceptionnelle Octobre 2024 Q15 = D
 16. Le traitement de cet ulcère repose sur
 
 A] Le mannitol
-B] L'acetozolamide
+B] L'acétazolamide
 C] Les antiviraux
 D] Les corticoïdes locaux
 E] Les antiglaucomateux en collyres
@@ -3242,7 +3242,7 @@ Correction officielle - Exceptionnelle Octobre 2024 Q16 = C
 
 A] L'acuité visuelle
 B] Le tonus oculaire
-C] Le test a la fluoresceine
+C] Le test a la fluorescéine
 D] Le champ visuel
 E] L'échographie oculaire
 
@@ -3436,7 +3436,7 @@ A] L'étude du réflexe stapédien
 B] L'électroneurographie faciale
 C] Le test de schirmer
 D] Le testing musculaire facial
-E] L'électrogustomérie
+E] L'électrogustométrie
 
 Correction officielle - Exceptionnelle Octobre 2024 Q33 = A,C,E
 
@@ -3459,7 +3459,7 @@ Correction officielle - Exceptionnelle Octobre 2024 Q34 = B,D,E
 A] Une luxation de la chaine ossiculaire
 B] Une otospongiose
 C] Une otite séromuqueuse
-D] Une otite moyenne aigue perforée
+D] Une otite moyenne aiguë perforée
 E] Une otite cholestéatomateuse
 
 Correction officielle - Exceptionnelle Octobre 2024 Q35 = B
@@ -3574,7 +3574,7 @@ Correction officielle - Exceptionnelle Octobre 2024 Q44 = A,B,C,D
 
 # Exceptionnelle Octobre 2024 Q45 - Infections RHINO-LARYNGO
 
-45. concernant la rhinopharyngites aigue :
+45. concernant la rhinopharyngites aiguë :
 
 A] est une maladie d'adaptation aux germes environnementaux chez l'enfant
 B] Les bactéries sont les principaux agents responsables
@@ -3586,7 +3586,7 @@ Correction officielle - Exceptionnelle Octobre 2024 Q45 = A,C,D
 
 # Exceptionnelle Octobre 2024 Q46 - Infections RHINO-LARYNGO
 
-46. Les critères cliniques en faveur de l'origine bactérienne d'une sinusite maxillaire aigue sont :
+46. Les critères cliniques en faveur de l'origine bactérienne d'une sinusite maxillaire aiguë sont :
 
 A] La persistance et l'augmentation des douleurs sinusiennes infra-orbitaires
 B] Le caractère unilatéral de la douleur
@@ -3601,7 +3601,7 @@ Correction officielle - Exceptionnelle Octobre 2024 Q46 = A,B,D
 47. Lesquels de ces explorations est à réaliser systématiquement chez un patient présentant une adénopathie cervicale?
 
 A] Cervicotomie exploratrice
-B] Echographie abdominale
+B] Échographie abdominale
 C] Numération et formule sanguine
 D] Sérologie VIH
 E] VS ou CRP
@@ -3615,7 +3615,7 @@ Correction officielle - Exceptionnelle Octobre 2024 Q47 = C,E
 A] Dosage de T3
 B] Dosage de T4
 C] Dosage de TSH
-D] Echographie cervicale
+D] Échographie cervicale
 E] Numération et formule sanguine
 
 Correction officielle - Exceptionnelle Octobre 2024 Q48 = C,D
@@ -3628,7 +3628,7 @@ A] Chirurgie
 B] Cytoponction thyroïdienne
 C] Irathérapie
 D] Surveillance
-E] Traitement hormonal freinateur
+E] Traitement hormonal frénateur
 
 Correction officielle - Exceptionnelle Octobre 2024 Q49 = B
 
@@ -4063,7 +4063,7 @@ Correction officielle - Novembre 2024 Q34 = B,D,E
 A] Une luxation de la chaîne ossiculaire
 B] Une otospongiose
 C] Une otite séromuqueuse
-D] Une otite moyenne aigue perforée
+D] Une otite moyenne aiguë perforée
 E] Une otite cholestéatomateuse
 
 Correction officielle - Novembre 2024 Q35 = B
@@ -4219,7 +4219,7 @@ Correction officielle - Novembre 2024 Q47 = B,E
 A] Dosage de la calcitonine
 B] Dosage de T3 et T4
 C] Dosage de TSH
-D] Echographie cervicale
+D] Échographie cervicale
 E] Numération et formule sanguine
 
 Correction officielle - Novembre 2024 Q48 = C,D
@@ -4266,7 +4266,7 @@ Correction officielle - Janvier 2023 Q1 = C
 
 # Janvier 2023 Q2 - Appareil otologique
 
-2. Une otite moyenne aigue collectée donne:
+2. Une otite moyenne aiguë collectée donne:
 
 A] Une otalgie intense
 B] Un tympan bombé
@@ -4278,7 +4278,7 @@ Correction officielle - Janvier 2023 Q2 = A,B,C
 
 # Janvier 2023 Q3 - Appareil otologique
 
-3. Une otite moyenne chronique choléstéatomateuse donne
+3. Une otite moyenne chronique cholestéatomateuse donne
 
 A] Une otorrhée fétide et tenace
 B] Une perforation tympanique non marginale
@@ -4292,7 +4292,7 @@ Correction officielle - Janvier 2023 Q3 = A,C,D
 
 4. Une Mononucléose infectieuse donne :
 
-A] Une angine érytématopultacée
+A] Une angine érythématopultacée
 B] Une absence de fièvre
 C] La présence d'un rash cutané
 D] La présence d'une splénomégalie
@@ -4304,7 +4304,7 @@ Correction officielle - Janvier 2023 Q4 = A,D
 
 5. L'atteinte de la portion labyrinthique du nerf facial donne :
 
-A] La présence des reflexes stapédiens
+A] La présence des réflexes stapédiens
 B] La normalité de la gustation des 2/3 antérieurs de l'hémilangue homolatérale
 C] La diminution des secrétions lacrymales au test de schirmer
 D] Un signe de Charles Bell homolatéral
@@ -4316,21 +4316,21 @@ Correction officielle - Janvier 2023 Q5 = C,D
 
 6. Une paralysie faciale idiopathique à frigoré :
 
-A] Donne une paralysie faciale prédominante sur le térritoire facial inférieur
+A] Donne une paralysie faciale prédominante sur le territoire facial inférieur
 B] Est d'installation brutale
 C] Donne des vésicules au niveau de la zone de Ramsay Hunt
 D] Est associée à une otoscopie normale
-E] Evolue favorablement le plus souvent
+E] Évolue favorablement le plus souvent
 
 Correction officielle - Janvier 2023 Q6 = B,C,E
 
 # Janvier 2023 Q7 - Appareil otologique
 
-7. Devant une otite moyenne aigue récidivante il faut rechercher :
+7. Devant une otite moyenne aiguë récidivante il faut rechercher :
 
 A] Le reflux gastro-oesophagien
 B] Un tabagisme passif
-C] Une hypertrophie des végétations adénoidiennes
+C] Une hypertrophie des végétations adénoïdiennes
 D] La vie en collectivité (crèche)
 E] La carence martiale
 
@@ -4374,7 +4374,7 @@ Correction officielle - Janvier 2023 Q10 = A,B
 
 # Janvier 2023 Q11 - Infections RHINO-LARYNGO
 
-11. Dans la rhinosinusite maxillaire aigue non compliquée :
+11. Dans la rhinosinusite maxillaire aiguë non compliquée :
 
 A] Elle est souvent d'origine virale
 B] La guérison spontanée est fréquente
@@ -4400,7 +4400,7 @@ Correction officielle - Janvier 2023 Q12 = A,B,C,D,E
 
 13. La sinusite bloquée
 
-A] est une forme compliquée des sinusites aigues
+A] est une forme compliquée des sinusites aiguës
 B] est caractérisée par une accentuation des douleurs
 C] est caractérisée par la disparition de la rhinorrhée
 D] est caractérisée par l'abondance de la rhinorrhée
@@ -4547,7 +4547,7 @@ Correction officielle - Janvier 2023 Q24 = A,B,C
 A] L'équilibre glycémique
 B] L'équilibre des facteurs de risque vasculaires
 C] Le laser argon avec pan photocoagulation
-D] Les anti vegfs
+D] Les anti VEGF
 E] Les antibiotiques
 
 Correction officielle - Janvier 2023 Q25 = A,B,C,D
@@ -4556,7 +4556,7 @@ Correction officielle - Janvier 2023 Q25 = A,B,C,D
 
 26. Les signes présents au cours de la rétinopathie diabétique non proliférante sont
 
-A] La neovascularisation
+A] La néovascularisation
 B] Les microanévrysmes
 C] Les exsudats
 D] Le décollement de rétine tractionnel
@@ -4691,7 +4691,7 @@ Correction officielle - Janvier 2023 Q36 = A,C,D
 A] l'induration à la palpation de la lésion
 B] l'aspect superficiel
 C] l'aspect irrégulier des berges
-D] la guerison spontanée
+D] la guérison spontanée
 E] saignement au contact
 
 Correction officielle - Janvier 2023 Q37 = A,C,E
@@ -4794,7 +4794,7 @@ Correction officielle - Janvier 2023 Q45 = C
 
 # Janvier 2023 Q46 - Cancérologie
 
-46. Un adénome pleomorphe de la parotide (tumeur mixte) est suspecté, outre son siège dans l'aire parotidienne sur :
+46. Un adénome pléomorphe de la parotide (tumeur mixte) est suspecté, outre son siège dans l'aire parotidienne sur :
 
 A] Sa très grande fréquence parmi les tumeurs parotidiennes.
 B] Sa consistance molle.
@@ -4860,7 +4860,7 @@ Correction officielle - Janvier 2023 Q50 = A,C,D
 
 1. Un patient de 45 ans consulte pour douleur et rougeur oculaire droite associes a une photophobie. Citer le test qui confirme le diagnostic d'ulcère de cornée
 
-A] Le shirmmer
+A] Le Schirmer
 B] Le rose bengale
 C] Le PEV
 D] Instillation de néosynéphrine
@@ -4899,7 +4899,7 @@ Correction officielle - Rattrapage 2023 Q3 = C,D,E
 A] Une leucocorie
 B] Un hypopion
 C] Une opacité de cornée
-D] Une hematocornee
+D] Une hématocornée
 E] Une amblyopie
 
 Correction officielle - Rattrapage 2023 Q4 = A
@@ -4969,7 +4969,7 @@ Correction officielle - Rattrapage 2023 Q9 = A,B,C,D,E
 10. les mesures prophylactiques seront:
 
 A] Iridectomie de l'œil atteint et de l'œil adelphe
-B] Les antis glaucomateux
+B] Les anti glaucomateux
 C] Les antiviraux
 D] Les corticoïdes par voie générale
 E] L'équilibre glycémique
@@ -5103,14 +5103,14 @@ Correction officielle - Rattrapage 2023 Q20 = A,C,E
 A] Une luxation de la chaîne ossiculaire
 B] Une otospongiose
 C] Une otite séromuqueuse
-D] Une otite moyenne aigue perforée
+D] Une otite moyenne aiguë perforée
 E] Une otite cholestéatomateuse
 
 Correction officielle - Rattrapage 2023 Q21 = A,B
 
 # Rattrapage 2023 Q22 - Appareil otologique
 
-22. Une otite moyenne aigue collectée est évoquée devant:
+22. Une otite moyenne aiguë collectée est évoquée devant:
 
 A] Une otalgie
 B] Un tympan bombé à l'otoscopie
@@ -5122,7 +5122,7 @@ Correction officielle - Rattrapage 2023 Q22 = A,B
 
 # Rattrapage 2023 Q23 - Appareil otologique
 
-23. Les signes cliniques suivants sont en faveur d'une otite moyenne chronique cholesteatomateuse:
+23. Les signes cliniques suivants sont en faveur d'une otite moyenne chronique cholestéatomateuse:
 
 A] Une otorrhée fétide et tenace
 B] Une perforation tympanique marginale
@@ -5246,7 +5246,7 @@ Correction officielle - Rattrapage 2023 Q32 = A,B,C,D
 
 A] Dosage de T3 et T4
 B] Dosage de TSH
-C] Echographie cervicale
+C] Échographie cervicale
 D] Radiographie thoracique
 E] Scintigraphie thyroïdienne
 
@@ -5270,9 +5270,9 @@ Correction officielle - Rattrapage 2023 Q34 = D
 
 A] Adénopathie cervicale métastatique d'un cancer du larynx
 B] Adénopathie cervicale réactionnelle à une angine
-C] Lymphadenite d'origine tuberculeuse
+C] Lymphadénite d'origine tuberculeuse
 D] Lymphome Hodgkinien
-E] Sarcoidose
+E] Sarcoïdose
 
 Correction officielle - Rattrapage 2023 Q35 = A
 
@@ -5292,7 +5292,7 @@ Correction officielle - Rattrapage 2023 Q36 = A,B,C
 
 37. Devant une ulcération buccale suspecte de malignité, quel est l'examen clé du diagnostic:
 
-A] le scaner
+A] le scanner
 B] l'orthopantomogramme
 C] l'examen anatomo pathologique
 D] le Pet scan
@@ -5434,7 +5434,7 @@ Correction officielle - Rattrapage 2023 Q48 = A,B,D,E
 
 # Rattrapage 2023 Q49 - Cancérologie
 
-49. Un adénome pleomorphe de la parotide est suspecté, outre son siège dans l'aire parotidienne sur :
+49. Un adénome pléomorphe de la parotide est suspecté, outre son siège dans l'aire parotidienne sur :
 
 A] Sa très grande fréquence parmi les tumeurs parotidiennes.
 B] Sa consistance molle.
@@ -5465,7 +5465,7 @@ Correction officielle - Rattrapage 2023 Q50 = A,B,C,D,E
 1. Devant une surdité de transmission à tympan normal avec un tympanogramme de compliance normale et dont le sommet est centré par 0, le diagnostic à évoquer est:
 
 A] Une otite séromuqueuse
-B] Une otite choléstéatomateuse
+B] Une otite cholestéatomateuse
 C] Une luxation de la chaine ossiculaire
 D] Une otite moyenne chronique simple avec perforation tympanique
 E] Une otospongiose
@@ -5479,7 +5479,7 @@ Correction officielle - Janvier 2022 Q1 = E
 A] Une paralysie faciale idiopathique
 B] Une paralysie faciale Zostérienne
 C] Un neurinome de l'acoustique
-D] Une otite choléstéatomateuse
+D] Une otite cholestéatomateuse
 E] Une maladie de lyme
 
 Correction officielle - Janvier 2022 Q2 = C
@@ -5503,14 +5503,14 @@ Correction officielle - Janvier 2022 Q3 = A,C,E
 A] Une luxation de la chaine ossiculaire
 B] Une otospongiose
 C] Une otite séromuqueuse
-D] Une otite moyenne aigue perforée
-E] Une otite choléstéatomateuse
+D] Une otite moyenne aiguë perforée
+E] Une otite cholestéatomateuse
 
 Correction officielle - Janvier 2022 Q4 = C
 
 # Janvier 2022 Q5 - Appareil otologique
 
-5. Une otite moyenne aigue collectée est évoquée devant les signes cliniques suivants:
+5. Une otite moyenne aiguë collectée est évoquée devant les signes cliniques suivants:
 
 A] Une otalgie
 B] Un tympan bombé à l'otoscopie
@@ -5594,7 +5594,7 @@ Correction officielle - Janvier 2022 Q11 = A
 
 # Janvier 2022 Q12 - Appareil otologique
 
-12. Devant une otite moyenne aigue les indications d'une paracentèse sont :
+12. Devant une otite moyenne aiguë les indications d'une paracentèse sont :
 
 A] Une otite moyenne aiguë hyperalgique
 B] Une otite moyenne aiguë compliquée
@@ -5610,7 +5610,7 @@ Correction officielle - Janvier 2022 Q12 = A,B,C,D
 
 A] permet de vérifier la mobilité des cordes vocales
 B] permet d'apprécier l'extension de la tumeur
-C] permet des faires des biopsies
+C] permet des faire des biopsies
 D] se fait sous anesthésie locale
 E] est indispensable dans la démarche diagnostique
 
@@ -5645,7 +5645,7 @@ Correction officielle - Janvier 2022 Q15 = A,C,D
 16. Tous les signes suivants, permettent d'évoquer la possibilité d'un cancer du rhinopharynx sauf un. Lequel?
 
 A] hypoacousie unilatérale
-B] Epistaxis
+B] Épistaxis
 C] Névralgie faciale
 D] Diplopie
 E] Dysphagie
@@ -5654,7 +5654,7 @@ Correction officielle - Janvier 2022 Q16 = E
 
 # Janvier 2022 Q17 - Infections RHINO-LARYNGO
 
-17. La rhinopharyngite aigue:
+17. La rhinopharyngite aiguë:
 
 A] est une maladie d'adaptation aux germes environnementaux chez l'enfant
 B] peut se compliquer d'une ethmoïdite aiguë
@@ -5920,10 +5920,10 @@ Correction officielle - Janvier 2022 Q38 = A,B,C,D,E
 
 39. le glaucome congénital
 
-A] La buphtalmie est le signele plus fréquent
+A] La buphtalmie est le signe le plus fréquent
 B] Le larmoiement est absent
-C] Son traitement est medical
-D] Il est souvent unilateral
+C] Son traitement est médical
+D] Il est souvent unilatéral
 E] Nécessite un traitement chirurgical
 
 Correction officielle - Janvier 2022 Q39 = A,E
@@ -5981,9 +5981,9 @@ Correction officielle - Janvier 2022 Q43 = A,B,C,D,E
 44. les traitements de glaucome peuvent être
 
 A] Les analogues de prostaglandines
-B] Les bétabloquants
+B] Les bêtabloquants
 C] Les alpha agonistes
-D] Les inhibiteurs de l'anhydrase carboniques
+D] Les inhibiteurs de l'anhydrase carbonique
 E] Les antiseptiques
 
 Correction officielle - Janvier 2022 Q44 = A,B,C,D
@@ -5992,7 +5992,7 @@ Correction officielle - Janvier 2022 Q44 = A,B,C,D
 
 45. le traitement d'une conjonctivite bactérienne repose
 
-A] Les antibiotiques par voie generale
+A] Les antibiotiques par voie générale
 B] Les antiviraux
 C] Les antiseptiques
 D] Les collyres antibiotiques
@@ -6081,8 +6081,8 @@ Correction officielle - Janvier 2021 Q1 = A
 2. Devant une otite séromuqueuse unilatérale le diagnostic à rechercher en premier est :
 
 A] Une otite chronique cholestéatomateuse
-B] Une otite moyenne aigue récidivante
-C] Une hypertrophie des végétations adénoidiennes
+B] Une otite moyenne aiguë récidivante
+C] Une hypertrophie des végétations adénoïdiennes
 D] Un cancer du cavum
 E] Un traumatisme de l'oreille
 
@@ -6130,7 +6130,7 @@ Correction officielle - Janvier 2021 Q5 = A,B,C
 
 A] L'étude des réflexes stapédiens
 B] Le test de schirmer
-C] L' éléctrogustométrie
+C] L'électrogustométrie
 D] L'électromyographie faciale
 E] L'électroneurographie faciale
 
@@ -6251,7 +6251,7 @@ Correction officielle - Janvier 2021 Q15 = A,B,C,D
 A] Dosage de T3
 B] Dosage de T 4
 C] Dosage de TSH
-D] Echographie cervicale
+D] Échographie cervicale
 E] Scintigraphie thyroïdienne
 
 Correction officielle - Janvier 2021 Q16 = C,D
@@ -6276,7 +6276,7 @@ A] Adénopathie cervicale métastatique d'un cancer du cavum
 B] Adénopathie cervicale métastatique d'un cancer du larynx
 C] Lymphadénite tuberculeuse
 D] Lymphome non Hodgkinien
-E] Toxoplasmose Epreuve de stomatologie et chirurgie maxillo faciale
+E] Toxoplasmose Épreuve de stomatologie et chirurgie maxillo faciale
 
 Correction officielle - Janvier 2021 Q18 = B
 
@@ -6306,7 +6306,7 @@ Correction officielle - Janvier 2021 Q20 = A
 
 # Janvier 2021 Q21 - Traumatisme de la face
 
-21. Quels sont les signes cliniques qu 'on peut rencontrer dans la fracture du plancher de l'orbite
+21. Quels sont les signes cliniques qu'on peut rencontrer dans la fracture du plancher de l'orbite
 
 A] hypoesthésie frontale(V1)
 B] recul du maxillaire
@@ -6404,10 +6404,10 @@ Correction officielle - Janvier 2021 Q28 = A,B,C,E
 
 29. Parmi les étiologies de la Constriction permanente des mâchoires :
 
-A] L' Ankylose Temporo-mandibulaire.
+A] L'Ankylose Temporo-mandibulaire.
 B] La maladie de Langenbeck.
 C] Le tétanos.
-D] La sclérose des partie molles post-radîque .
+D] La sclérose des partie molles post-radique .
 E] L'hématome calcifié du muscle temporal.
 
 Correction officielle - Janvier 2021 Q29 = A,B,D,E
@@ -6452,7 +6452,7 @@ Correction officielle - Janvier 2021 Q32 = A,B,C,D,E
 
 33. Devant un œil rouge avec baisse d'acuité visuelle il faut évoquer en premier :
 
-A] Le glaucome aigue
+A] Le glaucome aiguë
 B] Le décollement de rétine
 C] La cataracte corticale
 D] L'uvéite antérieure
@@ -6536,7 +6536,7 @@ Correction officielle - Janvier 2021 Q39 = A,B,D,E
 
 40. Un ulcère de cornée dendritique peut évoquer
 
-A] un herpes
+A] un herpès
 B] Une amibiase
 C] Un trachome
 D] Une conjonctivite virale
@@ -6552,7 +6552,7 @@ A] inférieur supérieur nasal et temporal
 B] Est souvent asymétrique
 C] Est souvent symétrique
 D] Facile à observer en cas de myopie
-E] Temporal supérieur nasal inferieur
+E] Temporal supérieur nasal inférieur
 
 Correction officielle - Janvier 2021 Q41 = A,B
 
@@ -6570,7 +6570,7 @@ Correction officielle - Janvier 2021 Q42 = A,B,E
 
 # Janvier 2021 Q43 - Retinopathie diabétique
 
-43. Dans la rétinopathiediabétique :
+43. Dans la rétinopathie diabétique :
 
 A] l'hyperglycémie chronique est le facteur primordial.
 B] La lésion anatomopathologique initiale est la raréfaction des cellules de Muller.
@@ -6594,7 +6594,7 @@ Correction officielle - Janvier 2021 Q44 = A,B,E
 
 # Janvier 2021 Q45 - Traumatisme du globe
 
-45. un jeune ouvrier consulte en urgence suite à un traumatisme de l'œil droit avec projection d'un corps lors de la taille d'une pierre, l'examen à l'admission retrouve une nappe rouge .violacée sur la sclére , avec baisse de l'acuité visuelle .comment appelle-t-on la nappe rouge ?
+45. un jeune ouvrier consulte en urgence suite à un traumatisme de l'œil droit avec projection d'un corps lors de la taille d'une pierre, l'examen à l'admission retrouve une nappe rouge .violacée sur la sclère , avec baisse de l'acuité visuelle .comment appelle-t-on la nappe rouge ?
 
 A] Une hémorragie sous conjonctivale
 B] Un abcès conjonctival
@@ -6645,7 +6645,7 @@ Correction officielle - Janvier 2021 Q48 = A,B,D,E
 49. un patient opéré pour plaie de sclère deux ans auparavant consulte pour baisse de l'acuité visuelle du 2eme œil, le diagnostic le plus probable est
 
 A] La phtyse
-B] L'ophtalmie sympatique
+B] L'ophtalmie sympathique
 C] Le glaucome
 D] La cataracte
 E] Aucune proposition n'est juste
@@ -6654,7 +6654,7 @@ Correction officielle - Janvier 2021 Q49 = B
 
 # Janvier 2021 Q50 - Traumatisme du globe
 
-50. les brulures oculaires
+50. les brûlures oculaires
 
 A] Par base sont plus grave que celles par acide
 B] Leurs gestion démarre aux lieu de l'accident
@@ -7174,7 +7174,7 @@ Correction officielle - Janvier 2020 Q42 = A,B,E
 
 # Janvier 2020 Q43 - Retinopathie diabétique
 
-43. la rétinopathie diabetique est caractérisée par
+43. la rétinopathie diabétique est caractérisée par
 
 A] une macroangiopathie
 B] est secondaire à l'hyperglycémie chronique
@@ -7222,7 +7222,7 @@ Correction officielle - Janvier 2020 Q46 = A,B
 
 # Janvier 2020 Q47 - Traumatisme du globe
 
-47. après éclaircissement des milieux endoculaires, l'examen a permis de mettre en évidence une rupture du sphincter irien, un iridodonesis. L'examen du FO retrouve un pôle postérieur pâle et une macula rouge rouge cerise . comment appelle-t-on cette complication du pôle postérieur?
+47. après éclaircissement des milieux endoculaires, l'examen a permis de mettre en évidence une rupture du sphincter irien, un iridodonesis. L'examen du FO retrouve un pôle postérieur pâle et une macula rouge cerise . comment appelle-t-on cette complication du pôle postérieur?
 
 A] occlusion de la veine centrale de la rétine
 B] occlusion de l'artère centrale de la rétine
@@ -7277,7 +7277,7 @@ Correction officielle - Janvier 2020 Q50 = A,B,E
 1. Devant une surdité de transmission à tympan normal avec un tympanogramme de compliance diminuée et dont le sommet est centré par 0, les diagnostics à évoquer sont :
 
 A] une otite séromuqueuse
-B] une otite choléstéatomateuse
+B] une otite cholestéatomateuse
 C] une luxation de la chaine ossiculaire
 D] une fixation de la tête du marteau
 E] une otospongiose
@@ -7291,7 +7291,7 @@ Correction officielle - Mai 2018 Q1 = D,E
 A] une paralysie faciale idiopathique
 B] une paralysie faciale Zostérienne
 C] un neurinome de l'acoustique
-D] une otite choléstéatomateuse.....
+D] une otite cholestéatomateuse.....
 E] une maladie de lyme
 
 Correction officielle - Mai 2018 Q2 = B
@@ -7304,25 +7304,25 @@ A] L'électromyographie faciale
 B] L'électroneurographie faciale
 C] Le test de schirmer
 D] Le testing musculaire facial
-E] La gustomérie
+E] La gustométrie
 
 Correction officielle - Mai 2018 Q3 = A,B,D
 
 # Mai 2018 Q4 - Appareil otologique
 
-4. Devant une surdité de transmission droite à tympan intact avec une manœuvre de valsalva négative, un tympnaogramme plat, le diagnostic à évoquer est :
+4. Devant une surdité de transmission droite à tympan intact avec une manœuvre de valsalva négative, un tympanogramme plat, le diagnostic à évoquer est :
 
 A] Une luxation de la chaine ossiculaire
 B] Une otospongiose
 C] Une otite séromuqueuse
-D] Une otite moyenne aigue perforée
-E] Une otite choléstéatomateuse-
+D] Une otite moyenne aiguë perforée
+E] Une otite cholestéatomateuse-
 
 Correction officielle - Mai 2018 Q4 = C
 
 # Mai 2018 Q5 - Appareil otologique
 
-5. Une otite moyenne aigue collectée est évoquée devant :
+5. Une otite moyenne aiguë collectée est évoquée devant :
 
 A] Une otalgie intense
 B] Un tympan congestif et bombé à l'otoscopie
@@ -7370,7 +7370,7 @@ Correction officielle - Mai 2018 Q8 = A,C,D
 
 # Mai 2018 Q9 - Conduite à tenir : ADP , nodule thyroïdien
 
-9. Devant un nodule thyroidien:
+9. Devant un nodule thyroïdien:
 
 A] Une cytoponction du nodule est systématique
 B] La loboisthmectomie avec un examen extemporané est indiquée
@@ -7384,7 +7384,7 @@ Correction officielle - Mai 2018 Q9 = D
 
 10. Devant une paralysie faciale périphérique, les éléments suivants font évoquer l'atteinte de la portion labyrinthique du nerf facial:
 
-A] L'absence des reflexes stapédiens
+A] L'absence des réflexes stapédiens
 B] La diminution de la gustation des 2/3 antérieurs de l'hémilangue homolatérale
 C] La diminution des secrétions lacrymales au test de schirmer
 D] Une paralysie faciale du territoire supérieur
@@ -7398,7 +7398,7 @@ Correction officielle - Mai 2018 Q10 = A,B,C
 
 A] La paralysie faciale totale
 B] L'installation progressive
-C] La presence d'une otite cholestéatomateuse homolatérale
+C] La présence d'une otite cholestéatomateuse homolatérale
 D] Une atteinte concomitante de la sensibilité de la face
 E] La présence de lésion vésiculeuse de la zone de Ramsay Hunt.
 
@@ -7408,7 +7408,7 @@ Correction officielle - Mai 2018 Q11 = A
 
 12. Devant une paralysie faciale périphérique, les éléments suivants font évoquer l'atteinte de la portion tympanique du nerf facial:
 
-A] La présence des reflexes stapédiens
+A] La présence des réflexes stapédiens
 B] La diminution de la gustation des 2/3 antérieurs de l'hémilangue homolatérale
 C] La normalité des secrétions lacrymales au test de schirmer
 D] Une paralysie faciale du territoire supérieur
@@ -7418,11 +7418,11 @@ Correction officielle - Mai 2018 Q12 = B,C
 
 # Mai 2018 Q13 - Appareil otologique
 
-13. Les facteurs favorisants d'une otite moyenne aigue récidivante sont:
+13. Les facteurs favorisants d'une otite moyenne aiguë récidivante sont:
 
 A] Le reflux gastro-oesophagien
 B] Un tabagisme passif
-C] Une hypertrophie des végétations adénoidiennes
+C] Une hypertrophie des végétations adénoïdiennes
 D] La vie en collectivité (crèche)
 E] La carence martiale
 
@@ -7430,7 +7430,7 @@ Correction officielle - Mai 2018 Q13 = A,B,C,D,E
 
 # Mai 2018 Q14 - Cancer ORL
 
-14. Dans le carcinome épidermoide du larynx :
+14. Dans le carcinome épidermoïde du larynx :
 
 A] La laryngoscopie directe est indispensable dans la démarche diagnostique
 B] La Panendoscopie permet de rechercher des tumeurs synchrones
@@ -7466,19 +7466,19 @@ Correction officielle - Mai 2018 Q16 = A,C,E
 
 # Mai 2018 Q17 - Cancer ORL
 
-17. Le ou les moyens thérapeutiques dans le carcinome epidermoide de la langue mobile :
+17. Le ou les moyens thérapeutiques dans le carcinome épidermoïde de la langue mobile :
 
 A] La glossectomie
 B] Le curage ganglionnaire cervical
 C] La radiothérapie externe
-D] La curitherapie
+D] La curiethérapie
 E] La chimiothérapie
 
 Correction officielle - Mai 2018 Q17 = A,B,C,D,E
 
 # Mai 2018 Q18 - Infections RHINO-LARYNGO
 
-18. La sinusite maxillaire aigue :
+18. La sinusite maxillaire aiguë :
 
 A] est de diagnostic clinique
 B] peut être favorisée par une rhinite vasomotrice
@@ -7528,7 +7528,7 @@ Correction officielle - Mai 2018 Q21 = B
 
 22. Dans la rétinopathie diabétique :
 
-A] L'athérosclérose rétinienne est la lesion primordiale.
+A] L'athérosclérose rétinienne est la lésion primordiale.
 B] est une complication tardive du diabète.
 C] doit faire rechercher une néphropathie diabétique
 D] Le laser est le meilleur traitement préventif.
@@ -7542,7 +7542,7 @@ Correction officielle - Mai 2018 Q22 = B,C,D,E
 
 A] doit faire rechercher une infection « TORCH >>
 B] nécessite un traitement après 5 ans
-C] Peut se manifester par un retinoblastome.
+C] Peut se manifester par un rétinoblastome.
 D] n'est pas héréditaire.
 E] peut être associer a un glaucome congénital.
 
@@ -7580,7 +7580,7 @@ A] Ne doit être traité qu'à l'âge de 4 ans.
 B] N'est jamais associée à la trisomie 21.
 C] Peut-être dans le cadre d'un syndrome polymalformatif.
 D] La rubéole peut être la cause.
-E] Son trainement est seulement chirurgical.
+E] Son traitement est seulement chirurgical.
 
 Correction officielle - Mai 2018 Q26 = C,D
 
@@ -7598,7 +7598,7 @@ Correction officielle - Mai 2018 Q27 = A,B,C,D
 
 # Mai 2018 Q28 - Greffe
 
-28. le kératocone est caractérisé par:
+28. le kératocône est caractérisé par:
 
 A] une infection sévère de la cornée
 B] la survenue chez le sujet âgé
@@ -7613,7 +7613,7 @@ Correction officielle - Mai 2018 Q28 = D,E
 29. Le glaucome chronique se caractérise par :
 
 A] Une obstruction à l'écoulement de l'humeur aqueuse au niveau de la pupille.
-B] Un ralentissant de la résorption de l'humeur aqueuse au niveau du trabeculum.
+B] Un ralentissant de la résorption de l'humeur aqueuse au niveau du trabéculum.
 C] Son traitement est toujours chirurgical
 D] son dépistage ne présente aucun intérêt.
 E] Représente une cause de cécité dans le monde.
@@ -7721,9 +7721,9 @@ Correction officielle - Mai 2018 Q37 = B,C,D
 38. Quels le risque d'une fracture mandibulaire condylienne chez l'enfant ?
 
 A] Le déplacement secondaire
-B] Gênes respiratoire
+B] Gêne respiratoire
 C] La dysmorphose mandibulo-faciale
-D] L'osteite
+D] L'ostéite
 E] l'hypoesthésie du V3
 
 Correction officielle - Mai 2018 Q38 = C
@@ -7781,7 +7781,7 @@ Correction officielle - Mai 2018 Q42 = C
 43. Une ankylose temporo-mandibulaire bilatérale chez l'enfant :
 
 A] Est rarement secondaire à une fracture sous condylienne.
-B] Evolue spontanément vers la guérison.
+B] Évolue spontanément vers la guérison.
 C] Entraîne une micro-rétrognathie symétrique.
 D] Ne retentit pas sur l'hygiène bucco-dentaire.
 E] Le diagnostic positif est clinique.
@@ -7816,9 +7816,9 @@ Correction officielle - Mai 2018 Q45 = B,D
 
 46. un patient de 18 ans s'est présenté aux urgences pour une plaie jugale pré auriculaire gauche, profonde et étendue sur 6 cm suite à une agression par arme blanche. Vous devez rechercher systématiquement :
 
-A] une tumefaction jugale gauche
+A] une tuméfaction jugale gauche
 B] une atteinte du canal lacrymonasal gauche,
-C] une atteinte du canal de Stenon (canal parotidien) gauche
+C] une atteinte du canal de Sténon (canal parotidien) gauche
 D] une atteinte de la glande parotidienne gauche
 E] la paralysie faciale gauche.
 
@@ -7855,7 +7855,7 @@ Correction officielle - Mai 2018 Q48 = A,C,D
 A] Aspect de dents flottantes avec intégrité des racines
 B] La soufflure des corticales
 C] La rupture des corticales
-D] La rhysalyse résorption des racines)
+D] La rhizalyse résorption des racines)
 E] Le refoulement du nerf alvéolaire inférieur
 
 Correction officielle - Mai 2018 Q49 = B,D,E
@@ -7878,7 +7878,7 @@ Correction officielle - Mai 2018 Q50 = A,B,C,E
 
 # Mai 2017 Q1 - Appareil otologique
 
-1. Les signes cliniques suivants sont en faveur d'une otite moyenne chronique choléstéatomateuse :
+1. Les signes cliniques suivants sont en faveur d'une otite moyenne chronique cholestéatomateuse :
 
 A] Une otorrhée fétide et tenace
 B] Une fièvre
@@ -7892,9 +7892,9 @@ Correction officielle - Mai 2017 Q1 = A,D,E
 
 2. Les signes cliniques suivants doivent faire penser à une otite tuberculeuse :
 
-A] Une otorrhée chronique trainante sans choléstéatome à l'otoscopie
+A] Une otorrhée chronique traînante sans cholestéatome à l'otoscopie
 B] Un tympan nécrotique avec des perforations multiples à l'otoscopie
-C] La présence de bulles d'air retrotympanique
+C] La présence de bulles d'air rétrotympanique
 D] Un tympan congestif.
 E] Un tympan mat
 
@@ -7908,7 +7908,7 @@ A] Une antibiothérapie
 B] Une corticothérapie de courte durée
 C] La mise en place de drain transtympanique
 D] Une rhinocavoscopie à la recherche d'un cancer du cavum
-E] Une paracenthèse
+E] Une paracentèse
 
 Correction officielle - Mai 2017 Q3 = D
 
@@ -7932,15 +7932,15 @@ A] Une surdité de transmission à l'audiogramme
 B] Une épreuve de Rinne négative
 C] Une épreuve de weber latéralisée du coté sourd
 D] Un tympanogramme de compliance diminuée
-E] Une manoevre de valsalva négative
+E] Une manœuvre de valsalva négative
 
 Correction officielle - Mai 2017 Q5 = E
 
 # Mai 2017 Q6 - Conduite à tenir : ADP , nodule thyroïdien
 
-6. Devant un nodule thyroidien, le bilan paraclinique initial comprend :
+6. Devant un nodule thyroïdien, le bilan paraclinique initial comprend :
 
-A] Une échographie thyroidienne
+A] Une échographie thyroïdienne
 B] Le dosage de la TSHu
 C] Le dosage de la T3 et de la T4 libre
 D] Le dosage de la calcitonine
@@ -7954,7 +7954,7 @@ Correction officielle - Mai 2017 Q6 = A,B
 
 A] Est systématique
 B] S'accompagne parfois d'un examen anatomopathologique extemporané
-C] Nest pas indispensable si les bilans paracliniques permettent le diagnostic
+C] N'est pas indispensable si les bilans paracliniques permettent le diagnostic
 D] Permet de guider la prise en charge ultérieure chez le patient
 E] Aucune réponse
 
@@ -7964,9 +7964,9 @@ Correction officielle - Mai 2017 Q7 = C,D
 
 8. Devant une paralysie faciale périphérique, les examens suivants permettent de faire le diagnostic de gravité sont:
 
-A] L'étude des reflexes stapédiens
+A] L'étude des réflexes stapédiens
 B] Le testing musculaire
-C] L'éléctrogustométrie
+C] L'électrogustométrie
 D] L'électromyographie faciale
 E] L'électroneurographie faciale
 
@@ -7976,7 +7976,7 @@ Correction officielle - Mai 2017 Q8 = B,D,E
 
 9. Devant une paralysie faciale périphérique, les éléments suivants font évoquer l'atteinte de la première portion du nerf facial:
 
-A] L'absence des reflexes stapédiens
+A] L'absence des réflexes stapédiens
 B] La diminution de la gustation des 2/3 antérieurs de l'hémilangue homolatérale
 C] La diminution des secrétions lacrymales au test de schirmer
 D] L'absence d'activité musculaire à l'électromyographie faciale
@@ -7989,10 +7989,10 @@ Correction officielle - Mai 2017 Q9 = A,B,C
 10. Les séquelles des otites moyennes chroniques simples sont ;
 
 A] La tympanosclérose
-B] Larupture de la chaine ossiculaire
+B] La rupture de la chaine ossiculaire
 C] La perforation tympanique séquellaire
 D] L'otospongiose
-E] L'otite chronique choléstéatomateuse
+E] L'otite chronique cholestéatomateuse
 
 Correction officielle - Mai 2017 Q10 = A,B,C
 
@@ -8002,9 +8002,9 @@ Correction officielle - Mai 2017 Q10 = A,B,C
 
 A] Peut être causée par une déviation.septale
 B] Le bilan radiologique est systématique pour confirmer le diagnostic
-C] peut se compliquer par un abcèscérébral
+C] peut se compliquer par un abcès cérébral
 D] peut faire appel à un traitement chirurgical
-E] le traitement est toujours medical
+E] le traitement est toujours médical
 
 Correction officielle - Mai 2017 Q11 = A,C,D
 
@@ -8082,7 +8082,7 @@ Correction officielle - Mai 2017 Q17 = B,E
 
 # Mai 2017 Q18 - Cancer ORL
 
-18. Le bilan effectué montre qu'il s'agit d'un carcinome épidermoide du tiers moyen de la corde vocale gauche, sans métastases ganglionnaires ou à distance, classé T1N0M0, avec un bon état respiratoire. Les modalités thérapeutiques possibles sont :
+18. Le bilan effectué montre qu'il s'agit d'un carcinome épidermoïde du tiers moyen de la corde vocale gauche, sans métastases ganglionnaires ou à distance, classé T1N0M0, avec un bon état respiratoire. Les modalités thérapeutiques possibles sont :
 
 A] Stratégie de préservation laryngée
 B] Radiothérapie exclusive
@@ -8097,8 +8097,8 @@ Correction officielle - Mai 2017 Q18 = B,C
 19. Le virus incriminé dans le carcinome nasopharyngien est:
 
 A] L'Epstein Barr virus.
-B] L'herpes virus
-C] Le virus respiratoire syncitial
+B] L'herpès virus
+C] Le virus respiratoire syncytial
 D] Le papilloma virus
 E] Le virus des oreillons
 
@@ -8109,7 +8109,7 @@ Correction officielle - Mai 2017 Q19 = A
 20. Le cancer du cavum peut être évoqué devant :
 
 A] Une paralysie du VI
-B] Une otite moyenne aigue
+B] Une otite moyenne aiguë
 C] Obstruction nasale unilatérale
 D] Une épistaxis récidivante
 E] Une adénopathie cervicale haute postérieure
@@ -8122,7 +8122,7 @@ Correction officielle - Mai 2017 Q20 = A,C,D,E
 
 A] est une tumeur bénigne
 B] est curable
-C] son extension se fait au nerf optique et à la choroide
+C] son extension se fait au nerf optique et à la choroïde
 D] le strabisme et la leucocorie doivent représenter les signes d'alarme
 E] son traitement est médical
 
@@ -8144,7 +8144,7 @@ Correction officielle - Mai 2017 Q22 = A,B,D,E
 
 23. Le glaucome congénital
 
-A] se manifeste par une enophtalmie
+A] se manifeste par une énophtalmie
 B] se manifester par un larmoiement
 C] son traitement est médical
 D] peut survenir au delà de 4 ans
@@ -8170,9 +8170,9 @@ Correction officielle - Mai 2017 Q24 = A,B,C
 
 A] est une urgence
 B] peut se compliquer d'une cécité
-C] se manifeste par une baisse aigue non douloureuse de la vue
+C] se manifeste par une baisse aiguë non douloureuse de la vue
 D] son traitement est d'abord médical
-E] le traitement de l'œil Adelphen 'est pat nécessaire
+E] le traitement de l'œil adelphe n'est pas nécessaire
 
 Correction officielle - Mai 2017 Q25 = A,B,D
 
@@ -8195,7 +8195,7 @@ Correction officielle - Mai 2017 Q26 = A,B,D
 A] est une microangiopathie
 B] est une complication fréquente du diabète juvénile
 C] se définit comme étant un épaississement de la région maculaire
-D] l'angiographie rétinienne à la fluoresceine aide à la stadifier
+D] l'angiographie rétinienne à la fluorescéine aide à la stadifier
 E] le laser représente un traitement préventif des complications
 
 Correction officielle - Mai 2017 Q27 = A,B,D,E
@@ -8214,7 +8214,7 @@ Correction officielle - Mai 2017 Q28 = B,E
 
 # Mai 2017 Q29 - Œil rouge
 
-29. L'herpes cornéen se caractérise par:
+29. L'herpès cornéen se caractérise par:
 
 A] un ulcère cornéen dendritique
 B] l'évolution favorable sous corticoïdes
@@ -8268,7 +8268,7 @@ A] une plaie du globe
 B] La présence d un corps étranger intra oculaire
 C] La présence d une cataracte contusive
 D] La présence de masses cristallinienne dans la chambre antérieure
-E] La présence d un iridodialyse
+E] La présence d'une iridodialyse
 
 Correction officielle - Mai 2017 Q33 = A,B
 
@@ -8315,8 +8315,8 @@ Correction officielle - Mai 2017 Q36 = A,D,E
 A] La soufflure des corticales
 B] La rupture des corticales
 C] Le refoulement du nerf alvéolaire inférieur
-D] La rhysalyse (résorption des racines)
-E] Aspect de dents flottantes avec intégrité des raciness
+D] La rhizalyse (résorption des racines)
+E] Aspect de dents flottantes avec intégrité des racines
 
 Correction officielle - Mai 2017 Q37 = A,C,D
 
@@ -8361,9 +8361,9 @@ Correction officielle - Mai 2017 Q40 = E
 41. Quels les risques d'une fracture mandibulaire condylienne chez l'enfant
 
 A] L'ankylose temporo mandibulaire
-B] Gêné respiratoire
+B] Gêne respiratoire
 C] La dysmorphose mandibulo -faciale
-D] L'ostelte
+D] L'ostéite
 E] l'hypoesthésie du V3
 
 Correction officielle - Mai 2017 Q41 = A,C
@@ -8382,7 +8382,7 @@ Correction officielle - Mai 2017 Q42 = B
 
 # Mai 2017 Q43 - Traumatisme de la face
 
-43. Quelle est l'exploration utile pour evaluer une fracture du massif facial
+43. Quelle est l'exploration utile pour évaluer une fracture du massif facial
 
 A] La l'orthopantomogramme
 B] le scanner
@@ -8422,8 +8422,8 @@ Correction officielle - Mai 2017 Q45 = E
 
 A] Améloblastome
 B] Mélanome malin
-C] Carcinome épidermoide
-D] Shwanome malin
+C] Carcinome épidermoïde
+D] Schwannome malin
 E] dyskératose
 
 Correction officielle - Mai 2017 Q46 = C
@@ -8445,7 +8445,7 @@ Correction officielle - Mai 2017 Q47 = A,B,D,E
 48. Une ankylose temporo-mandibulaire bilatérale chez l'enfant :
 
 A] Est souvent secondaire à une fracture sous condylienne.
-B] Evolue spontanément vers la guérison.
+B] Évolue spontanément vers la guérison.
 C] Entraîne une micro- rétrognathie asymétrique.
 D] Retentit sur l'hygiène bucco-dentaire.
 E] Le diagnostic positif est radio-clinique..
@@ -8454,7 +8454,7 @@ Correction officielle - Mai 2017 Q48 = A,D,E
 
 # Mai 2017 Q49 - Cancérologie
 
-49. Un adénome pleomorphe de la parotide (tumeur mixte) est suspecté, outre son siège dans l'aire parotidienne sur :
+49. Un adénome pléomorphe de la parotide (tumeur mixte) est suspecté, outre son siège dans l'aire parotidienne sur :
 
 A] Sa très grande fréquence parmi les tumeurs parotidiennes.
 B] Sa consistance molle.
@@ -8510,7 +8510,7 @@ Correction probable - Qe ophthalmologie regrouper 1 Q2 = A
 
 A] L'utilisation de la Bétadine comme lavage oculaire
 B] La ceftazidime
-C] La cefuroxime
+C] La céfuroxime
 D] Les quinolone
 E] L'antisepsie rigoureuse
 
@@ -8534,7 +8534,7 @@ Correction probable - Qe ophthalmologie regrouper 1 Q4 = A
 
 A] La vancomycine
 B] La ceftazidime
-C] La cefuroxime
+C] La céfuroxime
 D] Les quinolones
 E] Les antimitotiques
 
@@ -8545,10 +8545,10 @@ Correction probable - Qe ophthalmologie regrouper 1 Q5 = C
 6. Les infections TORCH comprennent
 
 A] La tuberculose
-B] L'herpes
+B] L'herpès
 C] La toxoplasmose
 D] La rubéole
-E] Le cytomegalovirus
+E] Le cytomégalovirus
 
 Correction probable - Qe ophthalmologie regrouper 1 Q6 = B,C,D,E
 
@@ -8566,7 +8566,7 @@ Correction probable - Qe ophthalmologie regrouper 1 Q7 = C,D,E
 
 # Qe ophthalmologie regrouper 1 Q8 - Ophtalmo revision
 
-8. le kératocone est caractérisé par:
+8. le kératocône est caractérisé par:
 
 A] une infection sévère de la cornée
 B] la survenue chez le sujet âgé
@@ -8594,7 +8594,7 @@ Correction probable - Qe ophthalmologie regrouper 1 Q9 = C
 
 A] le kératocône
 B] les traumatismes cornéens
-C] l'herpes
+C] l'herpès
 D] la décompensation endothéliale
 E] les dystrophies de cornées
 
@@ -8602,7 +8602,7 @@ Correction probable - Qe ophthalmologie regrouper 1 Q10 = A
 
 # Qe ophthalmologie regrouper 1 Q11 - Ophtalmo revision
 
-11. Un patient présente une keratométrie moyenne de 43 Dioptries ( Dpt) et une longueur axiale de 23 mm . Quelle puissance d'implant on pourra lui mettre après une opération de cataracte : la constante A=118,3
+11. Un patient présente une kératométrie moyenne de 43 Dioptries ( Dpt) et une longueur axiale de 23 mm . Quelle puissance d'implant on pourra lui mettre après une opération de cataracte : la constante A=118,3
 
 A] 22,1 Dpt
 B] 23 Dpt
@@ -8654,7 +8654,7 @@ Correction probable - Qe ophthalmologie regrouper 1 Q14 = C
 
 A] doit faire rechercher une infection « TORCH»
 B] nécessite un traitement après S ans
-C] Peut se manifester par un retinoblastome.
+C] Peut se manifester par un rétinoblastome.
 D] n'est pas héréditaire.
 E] peut être associer a un glaucome congénital.
 
@@ -8668,7 +8668,7 @@ A] Ne doit être traité qu'à l'âge de 4 ans.
 B] N'est jamais associée à la trisomie 21.
 C] Peut-être dans le cadre d'un syndrome polymalformatif.
 D] La rubéole peut être la cause.
-E] Son trainement est seulement chirurgical.
+E] Son traitement est seulement chirurgical.
 
 Correction probable - Qe ophthalmologie regrouper 1 Q16 = C,D
 
@@ -8704,7 +8704,7 @@ A] Ne doit être traité qu'à l'âge de 4 ans.
 B] Peut-être dans le cadre d'un syndrome polymalformatif.
 C] N'est jamais associée à la trisomie 21.
 D] La rubéole peut être la cause.
-E] Son trainement est seulement chirurgical.
+E] Son traitement est seulement chirurgical.
 
 Correction probable - Qe ophthalmologie regrouper 1 Q19 = B,D
 
@@ -8736,11 +8736,11 @@ Correction probable - Qe ophthalmologie regrouper 1 Q21 = A,B,D
 
 22. La cataracte congénitale peut être:
 
-A] héreditaire
+A] héréditaire
 B] secondaire à une embryofoetopathie
 C] peut survenir dans le cadre d'un syndrome polymalformatif
 D] son traitement est essentiellement chirurgical
-E] La toxoplasmose et la rubeole peuvent etre des complications de la chirurgie
+E] La toxoplasmose et la rubéole peuvent être des complications de la chirurgie
 
 Correction probable - Qe ophthalmologie regrouper 1 Q22 = A,B,C,D
 
@@ -8758,7 +8758,7 @@ Correction probable - Qe ophthalmologie regrouper 1 Q23 = B,E
 
 # Qe ophthalmologie regrouper 1 Q24 - Ophtalmo revision
 
-24. Les diagnostics à évoquer devant une cataractee sous capsulaire:
+24. Les diagnostics à évoquer devant une cataracte sous capsulaire:
 
 A] cataracte diabétique
 B] Cataracte post contusif
@@ -8772,11 +8772,11 @@ Correction probable - Qe ophthalmologie regrouper 1 Q24 = A,B,C
 
 25. Une excavation papillaire glaucomateuse répond souvent à la règle
 
-A] Inferieur supérieur nasal et temporal
+A] Inférieur supérieur nasal et temporal
 B] Est souvent asymétrique
 C] Est souvent symétrique
 D] Facile a observer en cas de myopie
-E] Temporal supérieur nasal inferieur
+E] Temporal supérieur nasal inférieur
 
 Correction probable - Qe ophthalmologie regrouper 1 Q25 = A
 
@@ -8784,11 +8784,11 @@ Correction probable - Qe ophthalmologie regrouper 1 Q25 = A
 
 26. Une excavation papillaire glaucomateuse répond souvent à la règle
 
-A] Inferieur supérieur nasal et temporal
-B] Supérieur inferieur temporal nasal
-C] Nasal temporal supérieur inferieur
-D] Temporal nasal supérieur inferieur
-E] Temporal supérieur nasal inferieur
+A] Inférieur supérieur nasal et temporal
+B] Supérieur inférieur temporal nasal
+C] Nasal temporal supérieur inférieur
+D] Temporal nasal supérieur inférieur
+E] Temporal supérieur nasal inférieur
 
 Correction probable - Qe ophthalmologie regrouper 1 Q26 = A
 
@@ -8821,7 +8821,7 @@ Correction probable - Qe ophthalmologie regrouper 1 Q28 = A,B,E
 29. Le glaucome chronique se caractérise par :
 
 A] Une obstruction à l'écoulement de l'humeur aqueuse au niveau de la pupille.
-B] Un ralentissant de la résorption de l'humeur aqueuse au niveau du trabeculum.
+B] Un ralentissant de la résorption de l'humeur aqueuse au niveau du trabéculum.
 C] Son traitement est toujours chirurgical
 D] son dépistage ne présente aucun intérêt.
 E] Représente une cause de cécité dans le monde.
@@ -8856,7 +8856,7 @@ Correction probable - Qe ophthalmologie regrouper 1 Q31 = E
 
 32. Le glaucome congénital
 
-A] se manifeste par une enophtalmie
+A] se manifeste par une énophtalmie
 B] se manifester par un larmoiement
 C] son traitement est médical
 D] peut survenir au delà de 4 ans
@@ -8870,9 +8870,9 @@ Correction probable - Qe ophthalmologie regrouper 1 Q32 = B,E
 
 A] est une urgence
 B] peut se compliquer d'une cécité
-C] se manifeste par une baisse aigue non douloureuse de la vue
+C] se manifeste par une baisse aiguë non douloureuse de la vue
 D] son traitement est d'abord médical
-E] le traitement de l'œil Adelphe n 'est pat nécessaire
+E] le traitement de l'œil Adelphe n'est pat nécessaire
 
 Correction probable - Qe ophthalmologie regrouper 1 Q33 = A,B,D
 
@@ -8893,7 +8893,7 @@ Correction probable - Qe ophthalmologie regrouper 1 Q34 = A,B,D
 35. Le glaucome chronique se caractérise par :
 
 A] Une obstruction à l'écoulement de l'humeur aqueuse au niveau de la pupille.
-B] Un ralentissant de la résorption de l'humeur aqueuse au niveau du trabeculum
+B] Un ralentissant de la résorption de l'humeur aqueuse au niveau du trabéculum
 C] Son traitement est toujours médical.
 D] Représente une cause de cécité dans le monde.
 E] Le traitement médical repose pour les bêtamimétique.
@@ -8928,7 +8928,7 @@ Correction probable - Qe ophthalmologie regrouper 1 Q37 = A,B,C,D
 
 38. Les thérapeutiques du glaucome sont :
 
-A] Les bétabloquants.
+A] Les bêtabloquants.
 B] Les a bloquants.
 C] Les a adrénergiques.
 D] Les inhibiteurs de l'anhydrase carbonique.
@@ -8990,7 +8990,7 @@ Correction probable - Qe ophthalmologie regrouper 1 Q42 = A,B,C,D,E
 
 A] Son diagnostic est basé sur la symptomatologie clinique
 B] Nécessite une prise en charge urgente
-C] Les alterations du champs visuel sont caractéristiques
+C] Les altérations du champs visuel sont caractéristiques
 D] L'hypertonie oculaire est un signe important
 E] Est secondaire a un blocage pupillaire
 
@@ -8998,19 +8998,19 @@ Correction probable - Qe ophthalmologie regrouper 1 Q43 = A,B,D,E
 
 # Qe ophthalmologie regrouper 1 Q44 - Ophtalmo revision
 
-44. Le glaucome chronique a angle ouvert est câractérisé par :
+44. Le glaucome chronique a angle ouvert est caractérisé par :
 
 A] Une hypertonie oculaire
 B] Une baisse de l'acuité visuelle
 C] Des altérations du champ visuel
-D] Une paleur papillaire
+D] Une pâleur papillaire
 E] Une excavation papillaire
 
 Correction probable - Qe ophthalmologie regrouper 1 Q44 = A,C,E
 
 # Qe ophthalmologie regrouper 1 Q45 - Ophtalmo revision
 
-45. Le glaucome congénital se cârâctérise par :
+45. Le glaucome congénital se caractérise par :
 
 A] leucocorie
 B] une augmentation du diameter cornéen
@@ -9025,10 +9025,10 @@ Correction probable - Qe ophthalmologie regrouper 1 Q45 = B,C,E
 46. Dans la rétinopathie diabétique:
 
 A] L'hyperglycémie chronique est le facteur primordial.
-B] La lésionanatomopathologique initiale est la raréfaction des cellules de Muller.
+B] La lésion anatomopathologique initiale est la raréfaction des cellules de Muller.
 C] Le premier signe ophtalmoscopique observé est l'hémorragie rétinienne.
 D] Le laser est le meilleur traitement préventif.
-E] La classification se base sur l'existence ou non d'une neovascularisation
+E] La classification se base sur l'existence ou non d'une néovascularisation
 
 Correction probable - Qe ophthalmologie regrouper 1 Q46 = A,D,E
 
@@ -9036,7 +9036,7 @@ Correction probable - Qe ophthalmologie regrouper 1 Q46 = A,D,E
 
 47. Dans la rétinopathie diabétique :
 
-A] L'athérosclérose rétinienne est la lesion primordiale.
+A] L'athérosclérose rétinienne est la lésion primordiale.
 B] est une complication tardive du diabète.
 C] doit faire rechercher une néphropathie diabétique
 D] Le laser est le meilleur traitement préventif.
@@ -9046,11 +9046,11 @@ Correction probable - Qe ophthalmologie regrouper 1 Q47 = B,C,E
 
 # Qe ophthalmologie regrouper 1 Q48 - Ophtalmo revision
 
-48. la retinopathie diabetique est caractérisée par
+48. la rétinopathie diabétique est caractérisée par
 
 A] une macroangiopathie
 B] est secondaire à l'hyperglycémie chronique
-C] peut être ischémique ou oedemateuse.
+C] peut être ischémique ou oedémateuse.
 D] peut être traitée par injection d'antivegf
 E] Le laser est un traitement préventif
 
@@ -9063,20 +9063,20 @@ Correction probable - Qe ophthalmologie regrouper 1 Q48 = B,C,D,E
 A] est une microangiopathie
 B] est une complication fréquente du diabète juvénile
 C] se définit comme étant un épaississement de la région maculaire
-D] l'angiographie rétinienne à la fluoresceine aide à la stadifier
+D] l'angiographie rétinienne à la fluorescéine aide à la stadifier
 E] le laser représente un traitement préventif des complications
 
 Correction probable - Qe ophthalmologie regrouper 1 Q49 = A,B,D,E
 
 # Qe ophthalmologie regrouper 1 Q50 - Ophtalmo revision
 
-50. Dans la rétinopathiediabétique :
+50. Dans la rétinopathie diabétique :
 
 A] L'hyperglycémie chronique est le facteur primordial.
 B] La lésion anatomopathologique initiale est la raréfaction des cellules de Muller.
-C] Le premier signe ophtalmoscopique observé est l'hémorragierétinienne.
+C] Le premier signe ophtalmoscopique observé est l'hémorragie rétinienne.
 D] Le laser est le meilleur traitement préventif.
-E] La classification se base sur l'existence ou non d'une neovascularisation
+E] La classification se base sur l'existence ou non d'une néovascularisation
 
 ---
 
@@ -9102,7 +9102,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q1 = C,D,E
 
 A] est une complication du diabète
 B] nécessite une prise en charge précoce
-C] peut se compliquer d'une hémorragie intra vilréenne
+C] peut se compliquer d'une hémorragie intra vitréenne
 D] les néovaisseaux rétiniens sont absents .
 E] le microanévrysme est la première manifestation ophtalmoscopique
 
@@ -9112,7 +9112,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q2 = A,B,C,E
 
 3. Devant un œil rouge avec baisse d'acuité visuelle il faut évoquer en premier :
 
-A] Le glaucome aigue
+A] Le glaucome aiguë
 B] Le décollement de rétine
 C] La cataracte corticale
 D] L'uvéite antérieure
@@ -9124,10 +9124,10 @@ Correction probable - Qe ophtalmologie regrouper 2 Q3 = A
 
 4. Un ulcère de cornée dendritique peut évoquer
 
-A] Un herpes
+A] Un herpès
 B] Une amibiase
 C] Un trachome
-D] Une conionctivite virale
+D] Une conjonctivite virale
 E] Une uvéite
 
 Correction probable - Qe ophtalmologie regrouper 2 Q4 = A
@@ -9170,7 +9170,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q7 = B,E
 
 # Qe ophtalmologie regrouper 2 Q8 - Ophtalmo revision
 
-8. L'hèrpes cornéen se caractérise par:
+8. L'herpès cornéen se caractérise par:
 
 A] un ulcère cornéen dendritique
 B] l'évolution favorable sous corticoïdes
@@ -9207,7 +9207,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q10 = A,D,E
 
 11. La conjonctivite allergique
 A] l'histamine est au cœur de l'allergie
-B] peut être peranuelle
+B] peut être perannuelle
 C] son traitement repose sur les corticoïdes
 D] son traitement repose sur les antihistaminiques
 E] la printanière est une forme grave
@@ -9227,7 +9227,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q12 = A,B,C,E
 
 # Qe ophtalmologie regrouper 2 Q13 - Ophtalmo revision
 
-13. L'herpes cornéen se caractérise par:
+13. L'herpès cornéen se caractérise par:
 
 A] un ulcère cornéen
 B] l'évolution favorable sous corticoïdes
@@ -9242,7 +9242,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q13 = A,D
 14. Le port de lentille de contact
 
 A] peut exposer à une infection grave de la cornée
-B] il faut préféré les lentilles souples
+B] il faut préférer les lentilles souples
 C] peut exposer à une amibiase cornéenne
 D] nécessite une hygiène rigoureuse
 E] le lavage des lentilles peut se faire a l'eau de robinet
@@ -9251,7 +9251,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q14 = A,C,D
 
 # Qe ophtalmologie regrouper 2 Q15 - Ophtalmo revision
 
-15. L'herpes cornéen se carâclérise pâr:
+15. L'herpès cornéen se caractérise par:
 
 A] un ulcère dendritique
 B] la corticothérapie est déconseillée
@@ -9275,7 +9275,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q16 = A,E
 
 # Qe ophtalmologie regrouper 2 Q17 - Ophtalmo revision
 
-17. Devant un Oeil rouge douloureux avec baisse d'acuité visuelle on éyoque :
+17. Devant un Oeil rouge douloureux avec baisse d'acuité visuelle on évoque :
 
 A] un glaucome par fermeture de l'angle
 B] une iridocyclite
@@ -9293,7 +9293,7 @@ A] échographie oculaire
 B] une angiographie rétinienne
 C] une TDM cérébrale
 D] une prise du tonus oculaire
-E] un test a la fluorésceine
+E] un test a la fluorescéine
 
 Correction probable - Qe ophtalmologie regrouper 2 Q18 = E
 
@@ -9395,7 +9395,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q26 = B,C,D
 
 27. L'étiologie la plus fréquente des greffes de la cornée est :
 
-A] Traumatises oculaires,
+A] Traumatismes oculaires,
 B] Les complications de chirurgie de cataracte.
 C] Les infections herpétiques cornéennes.
 D] Les dystrophies de la cornée
@@ -9433,7 +9433,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q29 = B,C,E
 
 A] est une tumeur bénigne
 B] est curable
-C] son extension se fait au nerf optique et à la choroide
+C] son extension se fait au nerf optique et à la choroïde
 D] le strabisme et la leucocorie doivent représenter les signes d'alarme
 E] son traitement est médical
 
@@ -9480,7 +9480,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q33 = A,C,D
 34. un jeune ouvrier consulte en urgence suite à un traumatisme de l'œil droit avec projection d'un corps lors de la taille d'une pierre, l'examen à l'admission retrouve une nappe rouge violacée sur la sclère, avec baisse de l'acuité visuelle comment appelle-t-on la nappe rouge.
 
 A] Une hémorragie sous conjonctivale
-B] Un abces conjonctival
+B] Un abcès conjonctival
 C] des papilles conjonctivales
 D] Un hyphéma
 E] Un tyndall
@@ -9528,7 +9528,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q37 = A,B,C,D,E
 38. un patient opéré pour plaie de sclère deux ans auparavant consulte pour baisse de l'acuité visuelle du 2eme œil, le diagnostic le plus probable est
 
 A] La phtyse
-B] L'ophtalmie sympatique
+B] L'ophtalmie sympathique
 C] Le glaucome
 D] La cataracte
 E] Aucune proposition n'est juste
@@ -9561,7 +9561,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q40 = A,B
 
 # Qe ophtalmologie regrouper 2 Q41 - Ophtalmo revision
 
-41. après éclaircissement des milieux endoculaires, l'examen a permis de mettre en évidence une rupture du sphincter irien, un irido donesis. L'examen du FO retrouve un pôle postérieur pâle et une macula rouge rouge cerise . comment appelle-t-on cette complication du pôle postérieur
+41. après éclaircissement des milieux endoculaires, l'examen a permis de mettre en évidence une rupture du sphincter irien, un irido donesis. L'examen du FO retrouve un pôle postérieur pâle et une macula rouge cerise . comment appelle-t-on cette complication du pôle postérieur
 A] occlusion de la veine centrale de la rétine
 B] occlusion de l'artère centrale de la rétine
 C] l'œdème de Berlin
@@ -9589,14 +9589,14 @@ Correction probable - Qe ophtalmologie regrouper 2 Q42 = A,D
 A] d'un début de cataracte
 B] subluxation cristallinienne
 C] fait partie des signes cliniques du glaucome
-D] doit faire rechercher un phaco donesis
+D] doit faire rechercher un phacodonésis
 E] est un signe à prendre en considération pour éventuelle chirurgie ultérieure
 
 Correction probable - Qe ophtalmologie regrouper 2 Q43 = B,D,E
 
 # Qe ophtalmologie regrouper 2 Q44 - Ophtalmo revision
 
-44. Un jeune ouvrier de 23 ans Consulte en urgence suite à un traumatisme de l ceil droit depuis La veille. L'examen retrouve une plaie cornéo sclérale associée à une cataracte traumatique rompue . quelle sera votre conduite à tenir?
+44. Un jeune ouvrier de 23 ans Consulte en urgence suite à un traumatisme de l'œil droit depuis La veille. L'examen retrouve une plaie cornéo sclérale associée à une cataracte traumatique rompue . quelle sera votre conduite à tenir?
 
 A] hospitalisation du patient
 B] parage et suture de La plaie
@@ -9625,7 +9625,7 @@ A] une plaie du globe
 B] La présence d un corps étranger intra oculaire
 C] La présence d une cataracte contusive
 D] La présence de masses cristallinienne dans la chambre antérieure
-E] La présence d un iridodialyse
+E] La présence d'une iridodialyse
 
 Correction probable - Qe ophtalmologie regrouper 2 Q46 = A,B,D
 
@@ -9659,7 +9659,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q48 = A,B,D,E
 
 A] rassurer le patient et le mettre en confiance
 B] mettre un pansement et reporter l'examen au lendemain
-C] faire une echographie vu que le patient ne peut ouvrir son oeil
+C] faire une échographie vu que le patient ne peut ouvrir son oeil
 D] essayer d'ouvrir et d'examiner le globe
 E] hospitalisation et surveillance du patient
 
@@ -9696,7 +9696,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q51 = B,C
 A] une taie de cornée
 B] une perte anatomique de l'œil
 C] une perte fonctionnelle de l'œil
-D] un décollement de rétine rhégmatogène
+D] un décollement de rétine rhegmatogène
 E] une exophtalmie
 
 Correction probable - Qe ophtalmologie regrouper 2 Q52 = A,B,C
@@ -9709,7 +9709,7 @@ A] doit se faire avant l'examen neurologique
 B] la mesure de l'acuité visuelle est obligatoire
 C] l'examen du segment antérieur évalue l'état de la cornée
 D] la prise du tonus oculaire doit se faire quelque soit l'état de la cornée
-E] l'examen du fond d'æil esl toujours différé
+E] l'examen du fond d'œil est toujours différé
 
 Correction probable - Qe ophtalmologie regrouper 2 Q53 = B,C
 
@@ -9729,8 +9729,8 @@ Correction probable - Qe ophtalmologie regrouper 2 Q54 = A
 
 55. L'exploration chirurgicale est négative. Après cicatrisation cornéenne l'acuité visuelle est restée basse, L'examen du fond d'œil retrouve une macula rouge cerise et un pole postérieur blanc, le reste de la rétine est sans particularités. Quel est votre diagnostic?
 
-A] un oedéme de berlin
-B] une hémorragie intravitréeme
+A] un œdème de berlin
+B] une hémorragie intravitréenne
 C] un trou maculaire
 D] exsudats maculaires
 E] aspect normal de la macula
@@ -9762,7 +9762,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q57 = E
 
 # Qe ophtalmologie regrouper 2 Q58 - Ophtalmo revision
 
-58. Devant une suspicion d'un corps étrânger intrâoculaire
+58. Devant une suspicion d'un corps étranger intraoculaire
 A] l'exploration chirurgicale s'impose en urgence
 B] la radio standard s'impose en urgence
 C] l'extraction est faite toujours en urgence
@@ -9773,7 +9773,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q58 = D,E
 
 # Qe ophtalmologie regrouper 2 Q59 - Ophtalmo revision
 
-59. La plaie de cornée transfixiante se caractérise pâr :
+59. La plaie de cornée transfixiante se caractérise par :
 
 A] un issu d'humeur aqueuse
 B] une diminution de profondeur de la chambre antérieure
@@ -9787,7 +9787,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q59 = A,B,C,E
 
 60. Le traitement du trachome repose sur:
 
-A] les cephalosporines de 3ème génération
+A] les céphalosporines de 3ème génération
 B] le nettoyage du visage
 C] l'amoxicilline
 D] la chirurgie du trichiasis
@@ -9809,19 +9809,19 @@ Correction probable - Qe ophtalmologie regrouper 2 Q61 = A,B,E
 
 # Qe ophtalmologie regrouper 2 Q62 - Ophtalmo revision
 
-62. les brulures oculaires
+62. les brûlures oculaires
 
 A] Par base sont plus grave que celles par acide
-B] Leurs gestion demarre aux lieu de l'accident
-C] Le lavage oculaire est le reflexe le plus important
-D] La neutralisation est le reflexe le plus important
+B] Leurs gestion démarre aux lieu de l'accident
+C] Le lavage oculaire est le réflexe le plus important
+D] La neutralisation est le réflexe le plus important
 E] L'opacité de cornée néovascularisée est la complication la plus fréquente
 
 Correction probable - Qe ophtalmologie regrouper 2 Q62 = A,B,C
 
 # Qe ophtalmologie regrouper 2 Q63 - Ophtalmo revision
 
-63. devant une brulure oculaire les gestes à faire en urgence
+63. devant une brûlure oculaire les gestes à faire en urgence
 
 A] rassurer le patient
 B] un lavage abondant
@@ -9833,7 +9833,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q63 = B,D,E
 
 # Qe ophtalmologie regrouper 2 Q64 - Ophtalmo revision
 
-64. un ouvrier de 22 ans travaille dans une usine manipulant des produits chimiques. Il a été ce matin victime de la projection d'un liquide dans son ceil droit, Il est très photophobe et accuse une baisse importante de la vueQuel est le geste le plus important à effectuer en urgence (une seule réponse) :
+64. un ouvrier de 22 ans travaille dans une usine manipulant des produits chimiques. Il a été ce matin victime de la projection d'un liquide dans son œil droit, Il est très photophobe et accuse une baisse importante de la vue. Quel est le geste le plus important à effectuer en urgence (une seule réponse) :
 
 A] prendre un anti douleur
 B] repos strict
@@ -9896,10 +9896,10 @@ Correction probable - Qe ophtalmologie regrouper 2 Q68 = B,C,D
 69. A l'interrogatoire, le patient est très photophobe, et avoue que le produit est de nature acide
 
 A] la neutralisation s'impose en urgence
-B] la brulure par acide est plus grave que celle par acide
+B] la brûlure par acide est plus grave que celle par acide
 C] le lavage n'était pas nécessaire
 D] l'examen ophtalmologique s'impose
-E] les lésions engendrées par la brulure sont évolutives avec le temps
+E] les lésions engendrées par la brûlure sont évolutives avec le temps
 
 Correction probable - Qe ophtalmologie regrouper 2 Q69 = D,E
 
@@ -9911,7 +9911,7 @@ A] il faut préciser l'état de la cornée à l'aide de la lumière bleue et la 
 B] examiner le limbe
 C] l'examen de la conjonctive peut être différé
 D] la dilatation permet un meilleur examen de la cornée
-E] il faut stadifier le degré de la brulure
+E] il faut stadifier le degré de la brûlure
 
 Correction probable - Qe ophtalmologie regrouper 2 Q70 = A,B,E
 
@@ -9928,9 +9928,9 @@ Correction probable - Qe ophtalmologie regrouper 2 Q71 = A,C,E
 
 # Qe ophtalmologie regrouper 2 Q72 - Ophtalmo revision
 
-72. La brulure oculaire :
+72. La brûlure oculaire :
 
-A] le pronostic d'une brulure par base est défavorable par rapport à celle par acide
+A] le pronostic d'une brûlure par base est défavorable par rapport à celle par acide
 B] le pronostic visuel ne dépend pas du PH de l'agent causal
 C] la prise en charge est urgente
 D] le lavage doit être réalisé sur les lieux de l'accident

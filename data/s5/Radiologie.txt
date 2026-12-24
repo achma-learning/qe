@@ -73,7 +73,7 @@ Correction officielle - janvier 2026 Q4 = D
 
 5. Ce patient a bénéficié d’un angioscanner qui a fait suspecter un anévrysme de la communicante antérieure. Quel examen permet de confirmer le diagnostic ?
 
-A] Le doppler transcranien
+A] Le doppler transcrânien
 B] Le doppler des vaisseaux du cou
 C] L’angiographie
 D] L’échographie transfontanellaire
@@ -112,7 +112,7 @@ Correction officielle - janvier 2026 Q7 = A,B,D,E
 A] Le scanner abdominal doit être réalisé systématiquement dès la première heure suivant l’apparition de la douleur pour un diagnostic fiable.
 B] La présence de calcifications intra parenchymateuses est le signe radiologique principal permettant de définir la pancréatite aiguë.
 C] Une zone du pancréas qui ne se rehausse pas après injection de produit de contraste au scanner définit la nécrose glandulaire.
-D] L’échographie est l’examen le plus performant pour la recherche de complications vasculaires comme les pseudanevrismes.
+D] L’échographie est l’examen le plus performant pour la recherche de complications vasculaires comme les pseudo-anévrismes.
 E] Le score de Balthazar est un indice pronostique reposant exclusivement sur le dosage de la lipase sanguine.
 
 Correction officielle - janvier 2026 Q8 = C
@@ -172,7 +172,7 @@ Correction officielle - janvier 2026 Q12 = B,D,E
 A] Représente la tumeur hépatique maligne primitive la plus fréquente.
 B] Peut survenir sur un foie sain.
 C] Peut avoir une forme nodulaire ou diffuse.
-D] Un CHC typique est un nodule hypervascularisé au temps artériel (wash in) avec un lavage (wash out) au temps portail.
+D] Un CHC typique est un nodule hypervascularisé au temps artériel (wash in) avec un lavage (wash out) au temps portal.
 E] Une capsule périphérique est un des signes évocateurs de CHC.
 
 Correction officielle - janvier 2026 Q13 = A,B,C,D,E
@@ -364,14 +364,14 @@ Correction officielle - janvier 2026 Q28 = C,D,E
 A] Une déformation et déplacement des hiles.
 B] Un territoire pulmonaire dont le volume ne démunie pas .
 C] Une expansion du parenchyme pulmonaire de voisinage.
-D] La surélévation de la coupole diaphragmatiques homolateral
+D] La surélévation de la coupole diaphragmatiques homolatéral
 E] Une opacité triangulaire à sommet pariétal.
 
 Correction officielle - janvier 2026 Q29 = A,C,D
 
 # janvier 2026 Q30 - Syndrome alvéolaire et interstitiel
 
-30. Le syndrome interstitiel peut se tradure en imagerie par :
+30. Le syndrome interstitiel peut se traduire en imagerie par :
 
 A] Des opacités confluentes et systématiques.
 B] Des images micronodulaires à limites floues.
@@ -460,7 +460,7 @@ Correction officielle - janvier 2026 Q36 = A,B,C,E
 A] De faire le diagnostic de présomption.
 B] De faire le prélèvement histologique pour confirmation.
 C] Le Staging selon la classification TNM
-D] Dévaluer la réponse thérapeutique selon le système RECIST
+D] D'évaluer la réponse thérapeutique selon le système RECIST
 E] Le dépistage
 
 Correction officielle - janvier 2026 Q37 = A,B,C,D,E
@@ -539,12 +539,12 @@ Correction officielle - janvier 2026 Q43 = E
 
 # janvier 2026 Q44 - Syndrome obstructif des voies urinaires
 
-44. Un homme de 40 ans ayant comme antécédents des uréthrites à répétition depuis 2 ans. Il présente depuis 3 mois une dysurie, pollakiurie et une hématurie initiale intermittente. Le premier diagnostic à évoquer devant ce tableau clinique est :
+44. Un homme de 40 ans ayant comme antécédents des urétrites à répétition depuis 2 ans. Il présente depuis 3 mois une dysurie, pollakiurie et une hématurie initiale intermittente. Le premier diagnostic à évoquer devant ce tableau clinique est :
 
 A] Une lithiase rénale
 B] Un syndrome de jonction pyélo-urétéral
 C] Une tumeur de vessie
-D] Une sténose de l’uréthre
+D] Une sténose de l’urètre
 E] Un adénome de la prostate
 
 Correction officielle - janvier 2026 Q44 = D
@@ -651,7 +651,7 @@ Correction officielle - Janvier 2025 Q2 = A,C,D,E
 
 # Janvier 2025 Q3 - Imagerie des voies biliaires
 
-3. Quelles sont les signes échographiques d'une cholécystite aigue lithiasique ?
+3. Quelles sont les signes échographiques d'une cholécystite aiguë lithiasique ?
 
 A] Une vésicule biliaire à paroi fine inférieure à 4mm
 B] Une vésicule biliaire à paroi épaissie supérieure à 4mm
@@ -747,7 +747,7 @@ Correction officielle - Janvier 2025 Q10 = A,B,D,E
 
 # Janvier 2025 Q11 - Les tumeurs osseuses bénignes
 
-11. Les signes en faveurs d'une tumeur osseuse bénigne sont :
+11. Les signes en faveur d'une tumeur osseuse bénigne sont :
 
 A] Évolution lente
 B] Ostéolyse de type IA de Ludowick
@@ -783,7 +783,7 @@ Correction officielle - Janvier 2025 Q13 = B,C,E
 
 # Janvier 2025 Q14 - Les ostéoarthrites - ostéomyelite
 
-14. Enumérez les signes radiographiques d'une ostéomyélite aigue au stade précoce :
+14. Énumérez les signes radiographiques d'une ostéomyélite aiguë au stade précoce :
 
 A] Densification des parties molles
 B] Remodelage et épaississement de la corticale osseuse
@@ -836,7 +836,7 @@ Correction officielle - Janvier 2025 Q17 = D
 A] Il s'agit d'une hypertrophie des fibres musculaires circulaires de la région pylorique
 B] Touche le grand enfant
 C] Se manifeste par des vomissements bilieux
-D] Le diagnostic repose en ler sur le TOGD (transit-oeso-gastro-duodénal)
+D] Le diagnostic repose en 1er sur le TOGD (transit-oeso-gastro-duodénal)
 E] Il s'agit d'une urgence relative
 
 Correction officielle - Janvier 2025 Q18 = A,E
@@ -860,7 +860,7 @@ Correction officielle - Janvier 2025 Q19 = A,B,C,D,E
 A] C'est une obstruction urétéro-vésicale, responsable d'un défaut d'écoulement des urines de l'uretère vers la vessie
 B] Peut-être révélé chez le nourrisson par une infection urinaire
 C] L'échographie montre une dilatation pyélo-calicielle marquée, avec uretère de calibre normal
-D] L'UIV est demandée en lere intention
+D] L'UIV est demandée en 1ère intention
 E] L'Uro-IRM joue un rôle important dans le diagnostic de cette malformation.
 
 Correction officielle - Janvier 2025 Q20 = B,C,E
@@ -872,7 +872,7 @@ Correction officielle - Janvier 2025 Q20 = B,C,E
 A] La Tumeur hépatique maligne la plus fréquente chez l'adolescent
 B] L'échographie est demandée en première intention
 C] Est une masse tissulaire bien limitée en échographie
-D] Il s'associe souvent à un taux sanguin élévé de catécholamines
+D] Il s'associe souvent à un taux sanguin élevé de catécholamines
 E] En écho-Doppler: la thrombose portale est d'une grande valeur diagnostique
 
 Correction officielle - Janvier 2025 Q21 = B,C,E
@@ -1071,7 +1071,7 @@ Correction officielle - Janvier 2025 Q37 = B
 
 # Janvier 2025 Q38 - Imagerie des AVC
 
-38. Parmi les signes scannographiques d'un AVC ischémique du territoire de l'artère cérébrale moyenne à la phase aigue on cite :
+38. Parmi les signes scannographiques d'un AVC ischémique du territoire de l'artère cérébrale moyenne à la phase aiguë on cite :
 
 A] L'hyperdensité spontanée de l'artère cérébrale moyenne
 B] L'effacement du ruban cortical
@@ -1136,7 +1136,7 @@ Correction officielle - Janvier 2025 Q42 = B,D
 A] Une lithiase rénale
 B] Un syndrome de jonction pyélo urétéral
 C] Une tumeur de vessie
-D] Une sténose de l'urèthre
+D] Une sténose de l'urètre
 E] Un adénome de la prostate
 
 Correction officielle - Janvier 2025 Q43 = D
@@ -1233,7 +1233,7 @@ Correction officielle - Janvier 2025 Q50 = C
 
 1. L'angioscanner artériel cérébral permet l'exploration:
 
-A] Des sinus duremériens
+A] Des sinus dure-mériens
 B] Des faisceaux de la substance blanche
 C] Du tronc basilaire
 D] Du flux du liquide céphalo rachidien dans les ventricules
@@ -1687,7 +1687,7 @@ Correction officielle - 2024 N Q38 = A,E
 
 # 2024 N Q39 - Les spondylodiscites
 
-39. Enumérer les signes radiologiques du mal de pott à la phase d'état :
+39. Énumérer les signes radiologiques du mal de pott à la phase d'état :
 
 A] Pincement discal
 B] Géodes en miroir
@@ -1759,7 +1759,7 @@ Correction officielle - 2024 N Q44 = A,E
 
 # 2024 N Q45 - Syndrome obstructif des voies urinaires
 
-45. Un homme âgé de 30 ans ayant comme ATCDs des urèthrites à répétition. Il présente depuis 1 mois une dysurie, pollakiurie et une hématurie initiale. Le premier diagnostic à évoquer devant ce tableau clinique est :
+45. Un homme âgé de 30 ans ayant comme ATCDs des urétrites à répétition. Il présente depuis 1 mois une dysurie, pollakiurie et une hématurie initiale. Le premier diagnostic à évoquer devant ce tableau clinique est :
 
 A] Une lithiase rénale
 B] Un syndrome de jonction pyélo urétéral
@@ -2177,7 +2177,7 @@ A] L'une des malformations des voies urinaires les plus fréquentes chez l'enfan
 B] Obstruction urétéro-vésicale, responsable d'un défaut d'écoulement des urines de l'uretère vers la vessie
 C] Peut-être révélé chez le nourrisson par une infection urinaire
 D] L'échographie montre une dilatation pyélo-calicielle marquée, avec uretère de calibre normal
-E] L'UIV est demandée en lere intention
+E] L'UIV est demandée en 1ère intention
 
 Correction officielle - 2024 R Q29 = A,C,D
 
@@ -2356,7 +2356,7 @@ Correction officielle - 2024 R Q43 = E
 A] L'échographie mammaire
 B] L'IRM mammaire
 C] La galactographie
-D] La mammographic
+D] La mammographie
 E] La biopsie mammaire
 
 Correction officielle - 2024 R Q44 = A
@@ -2387,7 +2387,7 @@ Correction officielle - 2024 R Q46 = E
 
 # 2024 R Q47 - Exploration radiobiologique d’une masse pelvienne
 
-47. Une femme de 24 ans célibataire, se dit vierge, s'est présentée dans un tableau aigue de douleurs pelviennes et métrorragies avec notion de retard de règles sans fièvre. Le test de béta HCG s'est révélé positif. Le premier diagnostic à évoquer est:
+47. Une femme de 24 ans célibataire, se dit vierge, s'est présentée dans un tableau aiguë de douleurs pelviennes et métrorragies avec notion de retard de règles sans fièvre. Le test de bêta HCG s'est révélé positif. Le premier diagnostic à évoquer est:
 
 A] Une grossesse intra utérine
 B] Une torsion de kyste ovarien
@@ -2595,7 +2595,7 @@ Correction probable - 2024 Exceptionnelle Q13 = A
 
 # 2024 Exceptionnelle Q14 - Exploration radiologique du rachis
 
-14. Enumérer les signes radiologiques du mal de pott à la phase d'état :
+14. Énumérer les signes radiologiques du mal de pott à la phase d'état :
 
 A] Pincement discal
 B] Géodes en miroir
@@ -2625,7 +2625,7 @@ A] L'une des malformations des voies urinaires les plus fréquentes chez l'enfan
 B] Obstruction urétéro-vésicale, responsable d'un défaut d'écoulement des urines de l'uretère vers la vessie
 C] Peut-être révélé chez le nourrisson par une infection urinaire
 D] L'échographie montre une dilatation pyélo-calicielle marquée, avec uretère de calibre normal
-E] L'UIV est demandée en lere intention
+E] L'UIV est demandée en 1ère intention
 
 Correction probable - 2024 Exceptionnelle Q16 = A,C
 
@@ -2744,7 +2744,7 @@ Correction probable - 2024 Exceptionnelle Q25 = B,D,E
 A] Survient toujours sur un foie de cirrhose
 B] Représente la tumeur hépatique maligne primitive la plus fréquente
 C] Peut avoir une forme nodulaire ou diffuse
-D] Un CHCtypique est un nodule hypervascularisé au temps artériel (wash in) avec un lavage (wash out) au temps portal
+D] Un CHC typique est un nodule hypervascularisé au temps artériel (wash in) avec un lavage (wash out) au temps portal
 E] Une capsule périphérique est un des signes évocateurs de CHC
 
 Correction probable - 2024 Exceptionnelle Q26 = B,C,D,E
@@ -2931,12 +2931,12 @@ Correction probable - 2024 Exceptionnelle Q41 = B,C,D,E
 
 # 2024 Exceptionnelle Q42 - Exploration radiologique de l'appareil urinaire
 
-42. Un homme âgé de 30 ans ayant comme ATCDs des urèthrite à répétition. Il présente depuis 1 mois une dysurie, pollakiurie et une hématurie initiale. Le premier diagnostic à évoquer devant ce tableau clinique est :
+42. Un homme âgé de 30 ans ayant comme ATCDs des urétrite à répétition. Il présente depuis 1 mois une dysurie, pollakiurie et une hématurie initiale. Le premier diagnostic à évoquer devant ce tableau clinique est :
 
 A] Une lithiase rénale
 B] Un syndrome de jonction pyélo urétéral
 C] Une tumeur de vessie
-D] Une sténose de l'urèthre
+D] Une sténose de l'urètre
 E] Un adénome de la prostate
 
 Correction probable - 2024 Exceptionnelle Q42 = D
@@ -2996,14 +2996,14 @@ Correction probable - 2024 Exceptionnelle Q46 = E
 A] L'échographie mammaire
 B] L'IRM mammaire
 C] La galactographie
-D] La mammographic
+D] La mammographie
 E] La biopsie mammaire
 
 Correction probable - 2024 Exceptionnelle Q47 = A
 
 # 2024 Exceptionnelle Q48 - Exploration radiologique du sein
 
-48. Les limites de la mammographic sont:
+48. Les limites de la mammographie sont:
 
 A] Les seins denses
 B] La femme allaitante
@@ -3479,7 +3479,7 @@ Correction officielle - 2023 N Q36 = A,C,D,E
 
 A] Avec bronchogramme aérien
 B] De type alvéolaire
-C] Décliveα
+C] Déclive
 D] Effaçant le bord droit du cœur
 E] Effaçant la coupole diaphragmatique droite
 
@@ -3806,7 +3806,7 @@ Correction officielle - 2022 N Q13 = A,B,E
 14. Quel est l'examen radiologique à réaliser en première intention ?
 
 A] ASP
-B] Echographie abdominale
+B] Échographie abdominale
 C] IRM abdominale
 D] ECG
 E] TDM thoracique
@@ -4251,7 +4251,7 @@ Correction officielle - 2022 N Q50 = B
 
 # 2021 N Q1 - Moyens d’exploration en neuroradiologie
 
-1. Le scanner cérébral şans injection de produit de contraste iodé permet :
+1. Le scanner cérébral sans injection de produit de contraste iodé permet :
 
 A] D'établir une cartographie des vaisseaux cérébraux
 B] L'exploration des traumatismes crâniens
@@ -4341,7 +4341,7 @@ A] La Projection des omoplates sur les poumons
 B] L'équidistance des extrémités internes des clavicules par rapport à la ligne des épineuses
 C] La visibilité des corps vertébraux en-sous-cardiaque
 D] La visibilité de la poche à air gastrique en sous diaphragmatique gauche
-E] La projection du 6éme arc costal antérieur droit au dessus du diaphragme
+E] La projection du 6ème arc costal antérieur droit au dessus du diaphragme
 
 Correction officielle - 2021 N Q8 = B,D,E
 
@@ -4638,7 +4638,7 @@ Correction officielle - 2021 N Q32 = A,C,D,E
 33. Patient de 30 ans se présente pour douleurs aiguës de l'hypochondre droit avec fièvre non chiffrée, quel est l'examen à réaliser en première intention ?
 
 A] ASP
-B] Echographie abdominale
+B] Échographie abdominale
 C] TDM abdominale
 D] IRM hépatique
 E] Radiographie thoracique
@@ -4723,7 +4723,7 @@ Correction officielle - 2021 N Q39 = D
 
 A] La valve de l'urètre postérieur
 B] La lithiase vésicale
-C] La sténose uréthrale
+C] La sténose urétrale
 D] La duplicité urétérale
 E] Les tumeurs des voies excrétrices
 
@@ -4820,7 +4820,7 @@ Correction officielle - 2021 N Q47 = D
 A] L'AUSP
 B] L'IRM prostatique
 C] Le scanner
-D] L'uréthro cystographie rétrograde
+D] L'urétro cystographie rétrograde
 E] L'échographie vésico prostatique et rénale
 
 Correction officielle - 2021 N Q48 = B
@@ -4833,7 +4833,7 @@ A] Sténose hypertrophique du pylore
 B] Atrésie du grêle
 C] Atrésie duodénale
 D] Sténose œsophagienne
-E] Maladie d'hirschprung
+E] Maladie d'Hirschsprung
 
 Correction officielle - 2021 N Q49 = A
 
@@ -4915,7 +4915,7 @@ Correction officielle - 2021 R Q5 = D
 
 # 2021 R Q6 - Traumatismes crânio-encéphaliques
 
-6. Chez un patient de 32 ans, admis pour céphalée d'installation brutale, le scanner a objectivé une hyperdensité spontanée au niveau des espaces sous arachnoīdiens. Cette description correspond à :
+6. Chez un patient de 32 ans, admis pour céphalée d'installation brutale, le scanner a objectivé une hyperdensité spontanée au niveau des espaces sous arachnoïdiens. Cette description correspond à :
 
 A] Un hématome sous dural
 B] Un hématome intra-parenchymateux
@@ -5039,7 +5039,7 @@ Correction officielle - 2021 R Q15 = C
 
 A] Siège au niveau de la métaphyse
 B] Est une tumeur bénigne
-C] Peut se traduir par une ostéolyse perméative
+C] Peut se traduire par une ostéolyse perméative
 D] Peut s'accompagne d'un éperon de Codman
 E] Peut infiltrer les parties molles
 
@@ -5233,7 +5233,7 @@ A] Une aspergillose
 B] Une tumeur pulmonaire nécrosée
 C] Un abcès pulmonaire fistulisé dans la plèvre
 D] Un kyste hydatique rompu
-E] Unépanchement liquidien pleural de faible abondance
+E] Un épanchement liquidien pleural de faible abondance
 
 Correction officielle - 2021 R Q32 = A,B,C,D
 
@@ -5268,7 +5268,7 @@ Correction officielle - 2021 R Q34 = A,B,C,D
 A] L'AUSP
 B] L'échographie vésico prostatique et rénale
 C] Le scanner
-D] L'uréthro cystographie rétrograde
+D] L'urétro cystographie rétrograde
 E] L'IRM prostatique
 
 Correction officielle - 2021 R Q35 = E
@@ -5311,7 +5311,7 @@ Correction officielle - 2021 R Q38 = A,B,C,E
 
 # 2021 R Q39 - Exploration radiobiologique d’une masse pelvienne
 
-39. Une femme en période d'activité génitale s'est présentée aux urgences dans un tableau de douleurs pelvines métrorragies avec notion de retard de règles, sans fièvre, Le premier diagnostic à évoquer devant ce tableau clinique est :
+39. Une femme en période d'activité génitale s'est présentée aux urgences dans un tableau de douleurs pelviennes métrorragies avec notion de retard de règles, sans fièvre, Le premier diagnostic à évoquer devant ce tableau clinique est :
 
 A] Une appendicite aiguë
 B] Une torsion de kyste ovarien
@@ -5337,7 +5337,7 @@ Correction officielle - 2021 R Q40 = D
 
 41. Dans l'exploration radiologique d'un cancer du col utérin, l'examen de référence est :
 
-A] La TDMpelvienne
+A] La TDM pelvienne
 B] L'échographie pelvienne
 C] L'IRM pelvienne
 D] L'UIV
@@ -5412,7 +5412,7 @@ Correction officielle - 2021 R Q46 = C
 A] Endoscopie colique
 B] IRM abdominale
 C] Radiographie thoracique
-D] Echographie abdominale
+D] Échographie abdominale
 E] Scanner abdominal
 
 Correction officielle - 2021 R Q47 = E
@@ -5884,7 +5884,7 @@ Correction officielle - 2020 N Q35 = A,C,D
 A] ASP
 B] TDM abdominale
 C] IRM abdominale
-D] Echographie abdominale
+D] Échographie abdominale
 E] Radiographie thoracique
 
 Correction officielle - 2020 N Q36 = A
@@ -5895,8 +5895,8 @@ Correction officielle - 2020 N Q36 = A
 
 A] Pneumopéritoine
 B] Niveaux hydroaériques
-C] Epanchement péritonéal
-D] Epanchement pleural
+C] Épanchement péritonéal
+D] Épanchement pleural
 E] Pneumatose pariétale
 
 Correction officielle - 2020 N Q37 = A,B
@@ -6195,7 +6195,7 @@ Correction officielle - 2020 R Q11 = A,B,C
 
 # 2020 R Q12 - Imagerie des cancers broncho-pulmonaires
 
-12. Le syndrome de Pancost et Tobias se traduit par :
+12. Le syndrome de Pancoast et Tobias se traduit par :
 
 A] Une tumeur de l'apex pulmonaire qui peut s'étendre au plexus brachial
 B] Une tumeur pulmonaire maligne lysant l'os en regard
@@ -6282,7 +6282,7 @@ Correction officielle - 2020 R Q18 = B,C,D
 19. Quel est l'examen à réaliser en première intention?
 
 A] ASP
-B] Echographie abdominale
+B] Échographie abdominale
 C] TDM abdominale
 D] IRM hépatique
 E] Radiographie thoracique
@@ -6476,7 +6476,7 @@ Correction officielle - 2020 R Q34 = E
 A] Un hématome extra dural
 B] Un hématome sous dural chronique
 C] Un hématome sous dural aigu
-D] Une contusion oedémato-hémorragique
+D] Une contusion œdémato-hémorragique
 E] Un hématome intraparenchymateux
 
 Correction officielle - 2020 R Q35 = B
@@ -6591,7 +6591,7 @@ Correction officielle - 2020 R Q44 = A
 
 # 2020 R Q45 - Exploration radiologique du pelvis féminin
 
-45. Une femme de 35 ans, mariée, présente une infertilité primaire depuis 2ans, avec une échographie pelvtenne normale. Quel examen faut-il réaliser ?
+45. Une femme de 35 ans, mariée, présente une infertilité primaire depuis 2ans, avec une échographie pelvienne normale. Quel examen faut-il réaliser ?
 
 A] Un scanner pelvien avec contraste
 B] Un scanner pelvien sans contraste.
@@ -6732,7 +6732,7 @@ Correction officielle - 2019 N Q5 = A,B,D
 A] Le déplacement et la déformation du hile qui est attiré vers le lobe atteint.
 B] L'abaissement de la coupole diaphragmatique homolatérale.
 C] Le déplacement du médiastin et du poumon controlatéral vers le côté du collapsus.
-D] L'hyper aération compensatrice des territoires normalement ventilės.
+D] L'hyper aération compensatrice des territoires normalement ventilés.
 E] Le pincement des espaces intercostaux homolatéraux.
 
 Correction officielle - 2019 N Q6 = A,C,D,E
@@ -7068,7 +7068,7 @@ Correction officielle - 2019 N Q33 = A,C,D,E
 A] ASP
 B] TDM abdominale
 C] IRM hépatique
-D] Echographie abdominale
+D] Échographie abdominale
 E] Radiographie thoracique
 
 Correction officielle - 2019 N Q34 = D
@@ -7123,7 +7123,7 @@ Correction officielle - 2019 N Q38 = D
 
 # 2019 N Q39 - Exploration radiologique de l'appareil urinaire
 
-39. Une femme enceinte de 03 semaines d'amenorrhée (SA) est admise pour une colique néphrétique avec à l’échographie rénale une hydronephrose droite. L'examen d'imagerie qui peut être réalisé pour l'exploration de l'appareil urinaire chez cette patiente est:
+39. Une femme enceinte de 03 semaines d'aménorrhée (SA) est admise pour une colique néphrétique avec à l’échographie rénale une hydronéphrose droite. L'examen d'imagerie qui peut être réalisé pour l'exploration de l'appareil urinaire chez cette patiente est:
 
 A] L'AUSP
 B] L'UIV
@@ -7140,7 +7140,7 @@ Correction officielle - 2019 N Q39 = E
 A] L'AUSP
 B] L'échographie vésico prostatique et rénale
 C] Le scanner
-D] L'uréthro cystographie rétrograde
+D] L'urétro cystographie rétrograde
 E] L'IRM prostatique
 
 Correction officielle - 2019 N Q40 = E
@@ -7171,7 +7171,7 @@ Correction officielle - 2019 N Q42 = A,B,C,E
 
 # 2019 N Q43 - Exploration radiologique de l'appareil urinaire
 
-43. La principals indication de l'urétro cystographie rétrograde chez l'adulte est :
+43. La principale indication de l'urétro cystographie rétrograde chez l'adulte est :
 
 A] La valve de l'urètre postérieur
 B] La lithiase vésicale
@@ -7277,7 +7277,7 @@ A] Les soins denses
 B] Les seins radio transparents
 C] La femme allaitante
 D] Les seins inflammatoires
-E] Les seins traites
+E] Les seins traités
 
 Correction officielle - 2019 R Q1 = A,C,D,E
 
@@ -7286,7 +7286,7 @@ Correction officielle - 2019 R Q1 = A,C,D,E
 2. L'échographie mammaire est indiquée :
 
 A] En complément à la mammographie pour une meilleure caractérisation lésionnelle
-B] En première intention chez la femme agée de plus de 30 ans
+B] En première intention chez la femme âgée de plus de 30 ans
 C] Pour le diagnostic précis des microcalcifications mammaires
 D] Chez la femme enceinte et allaitante
 E] Dans un contexte de traumatisme ou d'infection mammaire
@@ -7321,8 +7321,8 @@ Correction officielle - 2019 R Q4 = B
 
 5. L'examen de choix dans le diagnostic de l'endométriose pelvienne est :
 
-A] Echographie sus pubienne
-B] Echographie endovaginale
+A] Échographie sus pubienne
+B] Échographie endovaginale
 C] TDM pelvienne
 D] IRM pelvienne
 E] Hystérosalpingographie (HSG)
@@ -7355,7 +7355,7 @@ Correction officielle - 2019 R Q7 = D
 
 # 2019 R Q8 - Exploration radiobiologique d’une masse pelvienne
 
-8. Une femme en période d'activité génitale s'est présentée aux urgences dans un tableau de douleurs pelviennes et métrorragies avec notion de retard de régles, sans fièvre. Le premier diagnostic à éliminer devant ce tableau clinique est :
+8. Une femme en période d'activité génitale s'est présentée aux urgences dans un tableau de douleurs pelviennes et métrorragies avec notion de retard de règles, sans fièvre. Le premier diagnostic à éliminer devant ce tableau clinique est :
 
 A] Une appendicite aiguë
 B] Une torsion de kyste ovarien
@@ -7409,7 +7409,7 @@ A] Le transit oeso-gastro-duodénal
 B] Le scanner abdominal
 C] L'échographie abdominale.
 D] L'IRM abdominale
-E] Delavement aux hydrosolubles
+E] De lavement aux hydrosolubles
 
 Correction officielle - 2019 R Q12 = C
 
@@ -7429,7 +7429,7 @@ Correction officielle - 2019 R Q13 = B
 
 14. L'IRM encéphalique est une technique :
 
-A] Qui fait appel so ravons
+A] Qui fait appel aux rayons
 B] Qui comporte une seule séquence
 C] Non adaptée pour l'exploration des AVC ischémiques.
 D] Permettant l'exploration des artères sans injection de produit de contraste.
@@ -7442,7 +7442,7 @@ Correction officielle - 2019 R Q14 = D
 15. Parmi les contre-indications à la réalisation de l'IRM cérébrale sans injection de gadolinium, on cite :
 
 A] La sonde gastrique.
-B] Les dispositifs intra utérins (sterilets).
+B] Les dispositifs intra utérins (stérilets).
 C] Les corps étrangers métalliques intra-oculaires.
 D] Le deuxième trimestre de la grossesse
 E] Le troisième trimestre de la grossesse
@@ -7454,7 +7454,7 @@ Correction officielle - 2019 R Q15 = C
 16. Patient de 25 ans, victime d'un traumatisme crânien, se présentant aux urgences avec des troubles de conscience. Quels examens indiqueriez-vous en première intention chez ce patient ?
 
 A] Un scanner cérébral avec IRM encéphalique
-B] Un scanner cérébral avec un Echo-doppler des vaisseaux du cou
+B] Un scanner cérébral avec un Écho-doppler des vaisseaux du cou
 C] Un scanner cérébral avec une radiographie du crâne.
 D] Une radiographie du crâne avec une radiographie du rachis cervical
 E] Un scanner cérébral avec une radiographie du rachis cervical
@@ -7477,7 +7477,7 @@ Correction officielle - 2019 R Q17 = A
 
 18. Les signes scannographiques d'un AVC ischémique au stade de séquelle sont :
 
-A] L'hyperdensite spontanée non systématisée
+A] L'hyperdensité spontanée non systématisée
 B] L'hypodensité hydrique correspondant à une cavité porencéphalique
 C] La prise de contraste nodulaire corticale et sous corticale.
 D] L'hypodensité systématisée à un territoire vasculaire
@@ -7493,7 +7493,7 @@ A] Hyperdensité spontanée des espaces sous arachnoïdiens
 B] Aspect élargi des espaces sous arachnoïdiens
 C] Hypodensité spontanés corticale
 D] Frise de contraste exagérée des vaisseaux à destinée corticale
-E] Aspect larg del vaisseaux dans les espaces sous arachnoïdiens
+E] Aspect large des vaisseaux dans les espaces sous arachnoïdiens
 
 Correction officielle - 2019 R Q19 = A
 
@@ -7539,7 +7539,7 @@ Correction officielle - 2019 R Q22 = A,B,D
 
 A] Supérieur droit à l'artère sous clavière droite.
 B] Moyen droit à l'artère pulmonaire droite.
-C] Inferieur droit à l'oreillette droite.
+C] Inférieur droit à l'oreillette droite.
 D] Moyen gauche à l'artère pulmonaire gauche.
 E] Inférieur gauche au ventricule gauche.
 
@@ -7730,7 +7730,7 @@ Correction officielle - 2019 R Q38 = B,E
 39. Le patiente de 40 consulte pour des coliques hépatiques, l'échographie abdominale objective une formation vésiculaire hyperéchogène avec cône d'ombre postérieur. Quel est votre diagnostic
 
 A] Cancer de la vésicule biliaire
-B] Lithiase de la vésicule blare
+B] Lithiase de la vésicule biliaire
 C] Adénome vésiculaire:
 D] Cholécystite aiguë
 E] Polype vésiculaire
@@ -7780,7 +7780,7 @@ Correction officielle - 2019 R Q42 = B
 A] Une ostéolyse géographique avec sclérose marginale
 B] Une ostéolyse ponctuée
 C] Une ostéolyse mitée
-D] Une réaction périosté homogène et pleine
+D] Une réaction périostée homogène et pleine
 E] Une rupture de la corticale
 
 Correction officielle - 2019 R Q43 = B,C,E
@@ -7804,7 +7804,7 @@ Correction officielle - 2019 R Q44 = A,D,E
 A] L'IRM de l'os concerné
 B] La scintigraphie osseuse
 C] La TDM thoracique
-D] La TDMcérébrale
+D] La TDM cérébrale
 E] L'IRM cérébrale
 
 Correction officielle - 2019 R Q45 = A,B,C
@@ -7935,7 +7935,7 @@ Correction officielle - 2018 N Q5 = C,D
 
 # 2018 N Q6 - Syndrome pleural
 
-6. Devant la suspicion d'une pleurésie sous pulmonaire, les deux examens radiologiques pouvant confirmer le diagnostic sout:
+6. Devant la suspicion d'une pleurésie sous pulmonaire, les deux examens radiologiques pouvant confirmer le diagnostic sont:
 
 A] Le cliché thoracique en position assise et en inspiration profonde
 B] Le cliché thoracique en décubitus dorsal avec rayon vertical
@@ -7950,7 +7950,7 @@ Correction officielle - 2018 N Q6 = C,D
 7. Le collapsus pulmonaire par obstruction :
 
 A] Peut-être en rapport avec une obstruction complète de la bronche
-B] S'accompagne d'une hyper aération compensatrice des territoires normalement ventilės
+B] S'accompagne d'une hyper aération compensatrice des territoires normalement ventilés
 C] S'accompagne d'un abaissement de la coupole diaphragmatique homolatérale
 D] S'accompagne d'un déplacement et une déformation du hile
 E] S'accompagne d'un élargissement des espaces intercostaux homolatéraux
@@ -8109,7 +8109,7 @@ A] ASP debout
 B] Scanner abdominal
 C] IRM abdominale
 D] Fibroscopie digestive
-E] Echographie abdominale
+E] Échographie abdominale
 
 Correction officielle - 2018 N Q20 = A
 
@@ -8247,12 +8247,12 @@ Correction officielle - 2018 N Q31 = B
 
 # 2018 N Q32 - Exploration radiologique du pelvis féminin
 
-32. Une femme de 35 ans mariée et mère d'un enfant présente une infertilité secondaire depuis 2 ans, avec une echographie pelvienne normale. Quel examen faut-il réaliser ?
+32. Une femme de 35 ans mariée et mère d'un enfant présente une infertilité secondaire depuis 2 ans, avec une échographie pelvienne normale. Quel examen faut-il réaliser ?
 
-A] Une hystero sonographie
+A] Une hystéro sonographie
 B] Un scanner pelvien
 C] Une IRM pelvienne
-D] Une hysterosalpingographie
+D] Une hystérosalpingographie
 E] Une artériographie utérine
 
 Correction officielle - 2018 N Q32 = D
@@ -8263,7 +8263,7 @@ Correction officielle - 2018 N Q32 = D
 
 A] L'Infertilité primaire ou secondaire
 B] L'endométriose
-C] Les avortements à repetition
+C] Les avortements à répétition
 D] La recherche de malformation utérine
 E] Le cathétérisme sélectif pour une reperméabilisation tubaire
 
@@ -8297,7 +8297,7 @@ Correction officielle - 2018 N Q35 = C
 
 36. Dans le bilan d'extension d'un cancer du col utérin, l'examen radiologique de référence est :
 
-A] La TDMpelvienne
+A] La TDM pelvienne
 B] L'échographie pelvienne sus pubienne
 C] L'échographie endo vaginale
 D] L'IRM pelvienne
@@ -8379,7 +8379,7 @@ Correction officielle - 2018 N Q42 = B,C
 
 # 2018 N Q43 - Les tumeurs osseuses bénignes
 
-43. Enumérez les caractéristiques de l'ostéochondrome :
+43. Énumérez les caractéristiques de l'ostéochondrome :
 
 A] Il siège au niveau métaphysaire
 B] Il peut être sessile

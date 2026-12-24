@@ -64,7 +64,7 @@ Correction officielle - normal 2025 Q3 = A
 4. Quel est le traitement de première intention
 
 A] Aspirine en faible dose
-B] Un bétabloquant
+B] Un bêtabloquant
 C] Inhibiteur calcique
 D] Corticothérapie orale à faible dose
 E] Statine
@@ -149,7 +149,7 @@ Correction officielle - normal 2025 Q10 = B,C,E
 
 A] Biopsie musculaire
 B] Créatinine phosphokinase (CPK)
-C] Electromyogramme
+C] Électromyogramme
 D] Imagerie par Résonnance Magnétique musculaire
 E] Troponines
 
@@ -221,7 +221,7 @@ Correction officielle - normal 2025 Q16 = A,B,C,D
 
 A] Les infections virales
 B] Les cancers
-C] Les traitements par interferon alpha
+C] Les traitements par interféron alpha
 D] Le paludisme
 E] La maladie de Takayasu
 
@@ -340,10 +340,10 @@ Correction officielle - normal 2025 Q26 = A
 27. A propos des toxidermies médicamenteuses associées à l'hypersensibilité retardée :
 
 A] Le syndrome DRESS implique les lymphocytes TH1 et les macrophages
-B] L'AGEP (pustulose exanthématique aigue généralisée) met en jeu les LTH17 et les PNN
+B] L'AGEP (pustulose exanthématique aiguë généralisée) met en jeu les TH17 et les PNN
 C] Le syndrome de Stevens-Johnson est associé à une éosinophilie
-D] Le syndrome de Lyell implique les LTH2
-E] La Nécrolyse Epidermique Toxique correspond à une forme bénigne de toxidermie
+D] Le syndrome de Lyell implique les TH2
+E] La Nécrolyse Épidermique Toxique correspond à une forme bénigne de toxidermie
 
 Correction officielle - normal 2025 Q27 = B
 
@@ -632,9 +632,9 @@ Correction officielle - normal 2025 Q50 = A,C,D
 1. Mme K,A. âgée de 35 ans, sans antécédents pathologiques particuliers souffre depuis 3 mois d'une fatigabilité du membre supérieur droit (MSD) lors de ses courses avec à l'examen une abolition du pouls radial droit. Quel diagnostic évoquez- vous en premier ?
 
 A] Artérite à cellule géante
-B] Maladie de Behcet
+B] Maladie de Behçet
 C] Maladie de Takayasu
-D] Maladie de kawazaki
+D] Maladie de Kawasaki
 E] Vascularite cryoglobulinémique
 
 Correction officielle - Mai 2024 Q1 = B
@@ -643,10 +643,10 @@ Correction officielle - Mai 2024 Q1 = B
 
 2. Quels examens complémentaires proposez-vous pour votre diagnostic?
 
-A] Echodoppler artériel des troncs supra-aortiques et du MSD
+A] Échodoppler artériel des troncs supra-aortiques et du MSD
 B] Angio- TDM du tronc supra-aortique
 C] TDM cérébrale
-D] Electromyogramme des membres supérieurs
+D] Électromyogramme des membres supérieurs
 E] Ac antinucléaires.
 
 Correction officielle - Mai 2024 Q2 = A,B
@@ -767,7 +767,7 @@ A] Un syndrome des antiphospholipides
 B] Un Lupus systémique
 C] Une maladie de Behçet
 D] Une sclérodermie systémique
-E] Un syndrome de gougerot-Sjogren
+E] Un syndrome de gougerot-Sjögren
 
 Correction officielle - Mai 2024 Q12 = C
 
@@ -851,7 +851,7 @@ A] NFS
 B] Sérologie VIH
 C] Dosage des immunoglobulines
 D] Test d'explosion oxydative des PNN (Burst test)
-E] Immunophenotypage des sous populations lymphocytaires
+E] Immunophénotypage des sous populations lymphocytaires
 
 Correction officielle - Mai 2024 Q19 = A,B,E
 
@@ -874,7 +874,7 @@ Correction officielle - Mai 2024 Q20 = A,B,C,D,E
 A] Est lié à une activation spécifique du mastocyte-basophile
 B] Est lié à un mécanisme non IgE-dépendant
 C] Est induit par des anaphylatoxines
-D] Est caractérisé par une augmentation de la tryptasemie
+D] Est caractérisé par une augmentation de la tryptasémie
 E] Impose l'administration immédiate d'adrénaline
 
 Correction officielle - Mai 2024 Q21 = A,D,E
@@ -957,7 +957,7 @@ Correction officielle - Mai 2024 Q27 = A,B,D,E
 
 A] Virus de la grippe humaine
 B] Virus de la grippe aviaire
-C] Enterobactéries
+C] Entérobactéries
 D] Trypanosomes
 E] Levures
 
@@ -971,7 +971,7 @@ A] Cinétique des anticorps IgM et IgG spécifiques
 B] Avidité des anticorps IgM ou IgG spécifiques
 C] Recherche des marqueurs de l'inflammation
 D] Dosage des immunoglobulines IgM, IgG et IgA
-E] Etude du statut immunitaire (taux des CD4)
+E] Étude du statut immunitaire (taux des CD4)
 
 Correction officielle - Mai 2024 Q29 = A,B
 
@@ -1329,7 +1329,7 @@ Correction probable - Septembre 2024 Q8 = A,B,C,D
 
 # Septembre 2024 Q9 - Syndrome de gougerot-sjogren
 
-9. Quels examens immunologiques vous paraissent indispensables pour le diagnostic d'un syndrome de Gougerot-Sjogren
+9. Quels examens immunologiques vous paraissent indispensables pour le diagnostic d'un syndrome de Gougerot-Sjögren
 
 A] Des Anti-SSB
 B] Des Anti-CCP
@@ -1365,7 +1365,7 @@ Correction probable - Septembre 2024 Q11 = A,B
 
 # Septembre 2024 Q12 - SAPL
 
-12. Mme âgée de 36 ans se présente aux urgence pour une jambe gauche augmentée de volume douloureuse et dont l'échodoppler veineux montre une phlébite surale elle a comme antécédents médicaux 3 avortements à répétitions, et une thrombophlèbite du membre inférieure droit il y a 2 ans, sa tension artérielle est à 120/70 mmhg. Quel est votre diagnostic?
+12. Mme âgée de 36 ans se présente aux urgence pour une jambe gauche augmentée de volume douloureuse et dont l'échodoppler veineux montre une phlébite surale elle a comme antécédents médicaux 3 avortements à répétitions, et une thrombophlébite du membre inférieure droit il y a 2 ans, sa tension artérielle est à 120/70 mmhg. Quel est votre diagnostic?
 
 A] une cryoglobulinémie
 B] une polyangéite microscopique
@@ -1430,7 +1430,7 @@ Correction probable - Septembre 2024 Q16 = A
 A] anti inflammatoire non stéroïdiens
 B] corticoïdes
 C] cyclophosphamides
-D] methotrexate
+D] méthotrexate
 E] tocilizumab
 
 Correction probable - Septembre 2024 Q17 = B
@@ -1563,7 +1563,7 @@ A] Cinétique des marqueurs de l'inflammation
 B] Cinétique des anticorps IgM et IgG spécifiques
 C] Avidité des anticorps IgM ou IgG spécifiques
 D] Dosage des immunoglobulines IgM, IgG et IgA
-E] Etude du statut immunitaire (Taux de CD4)
+E] Étude du statut immunitaire (Taux de CD4)
 
 Correction probable - Septembre 2024 Q29 = B,C
 
@@ -1611,7 +1611,7 @@ A] Azathioprine
 B] Ciclosporine
 C] Endoxan
 D] Méthotrexate
-E] Mycophenolate
+E] Mycophénolate
 
 Correction probable - Septembre 2024 Q33 = A,D,E
 
@@ -1921,7 +1921,7 @@ Correction probable - Novembre 2024 Q8 = A,B,C,D
 
 # Novembre 2024 Q9 - Syndrome de gougerot-sjogren
 
-9. Quels examens immunologiques vous paraissent indispensables pour le diagnostic d'un syndrome de Gougerot-Sjogren
+9. Quels examens immunologiques vous paraissent indispensables pour le diagnostic d'un syndrome de Gougerot-Sjögren
 
 A] Des Anti-SSB
 B] Des Anti-CCP
@@ -1957,7 +1957,7 @@ Correction probable - Novembre 2024 Q11 = A,B
 
 # Novembre 2024 Q12 - SAPL
 
-12. Mme âgée de 36 ans se présente aux urgence pour une jambe gauche augmentée de volume douloureuse et dont l'échodoppler veineux montre une phlébite surale elle a comme antécédents médicaux 3 avortements à répétitions, et une thrombophlèbite du membre inférieure droit il y a 2 ans, sa tension artérielle est à 120/70 mmhg. Quel est votre diagnostic?
+12. Mme âgée de 36 ans se présente aux urgence pour une jambe gauche augmentée de volume douloureuse et dont l'échodoppler veineux montre une phlébite surale elle a comme antécédents médicaux 3 avortements à répétitions, et une thrombophlébite du membre inférieure droit il y a 2 ans, sa tension artérielle est à 120/70 mmhg. Quel est votre diagnostic?
 
 A] une cryoglobulinémie
 B] une polyangéite microscopique
@@ -2022,7 +2022,7 @@ Correction probable - Novembre 2024 Q16 = A
 A] anti inflammatoire non stéroïdiens
 B] corticoïdes
 C] cyclophosphamides
-D] methotrexate
+D] méthotrexate
 E] tocilizumab
 
 Correction probable - Novembre 2024 Q17 = B
@@ -2155,7 +2155,7 @@ A] Cinétique des marqueurs de l'inflammation
 B] Cinétique des anticorps IgM et IgG spécifiques
 C] Avidité des anticorps IgM ou IgG spécifiques
 D] Dosage des immunoglobulines IgM, IgG et IgA
-E] Etude du statut immunitaire (Taux de CD4)
+E] Étude du statut immunitaire (Taux de CD4)
 
 Correction probable - Novembre 2024 Q29 = B,C
 
@@ -2203,7 +2203,7 @@ A] Azathioprine
 B] Ciclosporine
 C] Endoxan
 D] Méthotrexate
-E] Mycophenolate
+E] Mycophénolate
 
 Correction probable - Novembre 2024 Q33 = A,D
 
@@ -2455,7 +2455,7 @@ Correction probable - Décembre 2024 Q3 = B
 
 4. Parmi les auto-anticorps suivants, lequel est le plus spécifique de la sclérodermie systémique et est particulièrement associé à une atteinte pulmonaire sévère ?
 
-A] Anticorps anti-Scl-70 (topoisomerase I)
+A] Anticorps anti-Scl-70 (topoisomérase I)
 B] Anticorps anti-centromères
 C] Anticorps anti-RNA polymérase III
 D] Anticorps anti-fibrilline
@@ -2609,7 +2609,7 @@ Correction probable - Décembre 2024 Q16 = C,D
 
 # Décembre 2024 Q17 - Syndrome de gougerot-sjogren
 
-17. Quels examens immunologiques sont caractéristiques du syndrome de Gougerot-Sjogren?
+17. Quels examens immunologiques sont caractéristiques du syndrome de Gougerot-Sjögren?
 
 A] Anti-SSA
 B] Anti-CCP
@@ -2745,7 +2745,7 @@ Correction probable - Décembre 2024 Q27 = B,C
 
 A] Les anticorps antinucléaires
 B] Les anticorps anti-phospholipides
-C] Les anticorps anti-ẞ2GP1
+C] Les anticorps anti-β2GP1
 D] Les anticorps anti-cardiolipines
 E] Les anticorps anti-cytoplasme des polynucléaires neutrophiles (ANCA)
 
@@ -2758,7 +2758,7 @@ Correction probable - Décembre 2024 Q28 = E
 A] Cinétique des anticorps IgM et IgG spécifiques
 B] Avidité des anticorps IgM ou IgG spécifiques
 C] Dosage des immunoglobulines IgM, IgG et IgA
-D] Etude du statut immunitaire (Taux de CD4)
+D] Étude du statut immunitaire (Taux de CD4)
 E] Recherche des marqueurs de l'inflammation
 
 Correction probable - Décembre 2024 Q29 = A,B
@@ -2807,7 +2807,7 @@ A] Endoxan
 B] Ciclosporine
 C] Tacrolimus
 D] Azathioprine
-E] Mycophenolate
+E] Mycophénolate
 
 Correction probable - Décembre 2024 Q33 = B,C
 
@@ -2993,12 +2993,12 @@ Correction probable - Décembre 2024 Q48 = A
 
 # Décembre 2024 Q49 - Le conseil génétique
 
-49. l’âge paternel avancer augmente le risque de survenue de :
+49. l’âge paternel avancé augmente le risque de survenue de :
 
 A] Maladies à transmission autosomique dominante
 B] Maladies à transmission autosomique récessive
 C] Maladies à transmission dominante liée à l'X
-D] Maladies à transmission récessif  liée à l'X
+D] Maladies à transmission récessif liée à l'X
 E] Maladies Chromosomiques de nombres
 
 Correction probable - Décembre 2024 Q49 = A
@@ -3117,7 +3117,7 @@ Correction officielle - Mai 2023 Q8 = B,C,D,E
 
 # Mai 2023 Q9 - Lupus érythémateux systémique
 
-9. Cas: 1. Patiente de 30 ans, est hospitalisée pour polyarthralgies inflammatoires des petites articulations des main: évoluant depuis 3 mois. Elle n'est pas fébrile. L'auscultation cardiaque et pulmonaire est normale. L'examen rhumatologique est normal en dehors d'une douleur à la palpation des IPP. Le reste de l'examen clinique est normal Sur le plan paraclinique: VS: 60 mm la 1re heure; CRP: 15 mg/1; GB: 3 000/mm3; PNN: 1000; Ly: 800; Hb: 9 g/100 ml; VGM: 92, TCMH: 28, taux de réticulocytes: 200. 000, plaquettes: 100 000/mm3; TP : 8' %; TCA: 40/30; créatinine: 10 mg/l. Antinucléaires en IFI: 1/500.Quelle est le mécanisme de cette anémie ?
+9. Cas: 1. Patiente de 30 ans, est hospitalisée pour polyarthralgies inflammatoires des petites articulations des main: évoluant depuis 3 mois. Elle n'est pas fébrile. L'auscultation cardiaque et pulmonaire est normale. L'examen rhumatologique est normal en dehors d'une douleur à la palpation des IPP. Le reste de l'examen clinique est normal Sur le plan paraclinique: VS: 60 mm la 1re heure; CRP: 15 mg/l; GB: 3 000/mm3; PNN: 1000; Ly: 800; Hb: 9 g/100 ml; VGM: 92, TCMH: 28, taux de réticulocytes: 200. 000, plaquettes: 100 000/mm3; TP : 8' %; TCA: 40/30; créatinine: 10 mg/l. Antinucléaires en IFI: 1/500.Quelle est le mécanisme de cette anémie ?
 
 A] Inflammatoire
 B] Hémolytique
@@ -3359,7 +3359,7 @@ Correction officielle - Mai 2023 Q28 = B,E
 
 29. L'immunité anti-bactérienne fait appel à trois principaux acteurs suivants :
 
-A] Les interférons a/ß
+A] Les interférons a/β
 B] Les phagocytes
 C] Les cellules NK
 D] Les anticorps neutralisants
@@ -3625,7 +3625,7 @@ Correction officielle - Mai 2023 Q50 = C,E
 
 # Normal 2022 Q1 - Lupus érythémateux systémique
 
-1. Cas 1. Une patiente de 25 ans consulte pour une douleur rétrosternale irradiant dans le bras gauche. Dans ses antécédents, on note une embolie pulmonaire il y a 6 mois. Elle est contraception orale oestroprogestative depuis 4 ans. La TA est à 120 mm/75 mm aux 2 bras, la température à 38,5 C. Il n'y a pas de souffle à l'auscultation. Les pouls périphériques sont bien perçus. L'auscultation pulmonaire est normale, il n ' y a pas d' hépatomégalie, pas d'oedème des membres inférieurs. L'ECG: sus-décalage de ST diffus surtout en D2, V3, V4; pas d'onde Q. Sur le plan paraclinique VS: 70 mm la 1re heure; CRP: 12 mg/1; GB: 3 200/mm3; PNN: 900; Ly: 800; Hb: 9 g/100 ml; VGM: 95, TCMH: 28, plaquettes: 70 000/mm3; TP: 87%; TCA: 40/30; créatinine : 10 mg/l. Antinucléaires en IFI: 1/1280.Quel est votre diagnostic?
+1. Cas 1. Une patiente de 25 ans consulte pour une douleur rétrosternale irradiant dans le bras gauche. Dans ses antécédents, on note une embolie pulmonaire il y a 6 mois. Elle est contraception orale oestroprogestative depuis 4 ans. La TA est à 120 mm/75 mm aux 2 bras, la température à 38,5 C. Il n'y a pas de souffle à l'auscultation. Les pouls périphériques sont bien perçus. L'auscultation pulmonaire est normale, il n'y a pas d'hépatomégalie, pas d'oedème des membres inférieurs. L'ECG: sus-décalage de ST diffus surtout en D2, V3, V4; pas d'onde Q. Sur le plan paraclinique VS: 70 mm la 1re heure; CRP: 12 mg/l; GB: 3 200/mm3; PNN: 900; Ly: 800; Hb: 9 g/100 ml; VGM: 95, TCMH: 28, plaquettes: 70 000/mm3; TP: 87%; TCA: 40/30; créatinine : 10 mg/l. Antinucléaires en IFI: 1/1280.Quel est votre diagnostic?
 
 A] Une polyarthrite rhumatoïde
 B] Une sclérodermie systémique
@@ -3679,13 +3679,13 @@ A] L'échographie cardiaque
 B] Enzymes musculaires
 C] La recherche d'anomalies du sédiment urinaire
 D] L'exploration fonctionnelle respiratoire
-E] Le dosage des enzymes muculaires
+E] Le dosage des enzymes musculaires
 
 Correction officielle - Normal 2022 Q5 = A,C
 
 # Normal 2022 Q6 - Phénomène de Raynaud
 
-6. Cas: 2. Patiente de 40 ans, se plaint d'un phénomène de Raynaud bilatéral des mains et des pieds depuis 3 ans. L'examen clinique note une sclérodactylie et des ulcérations pulpaires des doigts. Le bilan biologique objective des anticorps antinucléaires 1/160, spécificité anti topoisomerase1. La capillaroscopie: mégacapillaires. Quel est votre diagnostic?
+6. Cas: 2. Patiente de 40 ans, se plaint d'un phénomène de Raynaud bilatéral des mains et des pieds depuis 3 ans. L'examen clinique note une sclérodactylie et des ulcérations pulpaires des doigts. Le bilan biologique objective des anticorps antinucléaires 1/160, spécificité anti topoisomérase 1. La capillaroscopie: mégacapillaires. Quel est votre diagnostic?
 
 A] Une polyarthrite rhumatoïde
 B] Une sclérodermie systémique
@@ -3713,9 +3713,9 @@ Correction officielle - Normal 2022 Q7 = A,B,C,D
 
 A] Anti-SSA
 B] Biopsie des glandes salivaires
-C] Un test de Shirmer
+C] Un test de Schirmer
 D] Anti-Sm
-E] Anti-topoisomerase 1
+E] Anti-topoisomérase 1
 
 Correction officielle - Normal 2022 Q8 = A,B,C
 
@@ -3746,7 +3746,7 @@ Correction officielle - Normal 2022 Q10 = A,B,C,E
 
 # Normal 2022 Q11 - SAPL
 
-11. Cas : 4. Une patiente de 24 ans avec 2 ATCDS d'avortements spontanés, est admise pour une grosse jambe gauche. L'examen clinique montre une douleur à la palpation du mollet et à dorsiflexion du pied. L'echodoppler veineux réalisé en urgence objective une thrombose veineuse surale s'étendant jusqu'à la veine iliaque primitive. Le bilan d'hémostase: TCA malade: 84 sec, témoin: 31 sec, TP: 84%. Quel est votre diagnostic?
+11. Cas : 4. Une patiente de 24 ans avec 2 ATCDS d'avortements spontanés, est admise pour une grosse jambe gauche. L'examen clinique montre une douleur à la palpation du mollet et à dorsiflexion du pied. L'échodoppler veineux réalisé en urgence objective une thrombose veineuse surale s'étendant jusqu'à la veine iliaque primitive. Le bilan d'hémostase: TCA malade: 84 sec, témoin: 31 sec, TP: 84%. Quel est votre diagnostic?
 
 A] Une polymyosite
 B] Une maladie de Behçet
@@ -3808,10 +3808,10 @@ Correction officielle - Normal 2022 Q15 = B
 
 16. L'atteinte rénale au cours de cette affection
 
-A] Est de type tubulo interstielle
+A] Est de type tubulo interstitielle
 B] Est de mauvais pronostic
 C] Est pauci immune
-D] Est responsable d'une glomérulonephrite rapidement progressive
+D] Est responsable d'une glomérulonéphrite rapidement progressive
 E] Est de type vasculaire
 
 Correction officielle - Normal 2022 Q16 = B,C,D
@@ -3848,7 +3848,7 @@ A] Un âge précoce (avant 6 mois)
 B] Des infections respiratoires sévères à germes encapsulés
 C] Des infections sévères à germes intracellulaires
 D] Des méningites à méningocoque à répétition
-E] Une lymphopenie profonde
+E] Une lymphopénie profonde
 
 Correction officielle - Normal 2022 Q19 = A,C,E
 
@@ -3914,7 +3914,7 @@ Correction officielle - Normal 2022 Q24 = A,D,E
 
 # Normal 2022 Q25 - Les hypersensibilités
 
-25. Le Test IGRA (IFNy Release Assay):
+25. Le Test IGRA (IFNγ Release Assay):
 
 A] Consiste à stimuler des LT mémoires par des antigènes spécifiques du Complexe Mycobacterium
 B] Peut-être faussement négatif au cours d'un déficit immunitaire
@@ -3986,7 +3986,7 @@ Correction officielle - Normal 2022 Q30 = C,D
 
 # Normal 2022 Q31 - Immuno-intervention
 
-31. L'immunothérapie contre le cancer urothelial non invasif de la vessie se base sur :
+31. L'immunothérapie contre le cancer urothélial non invasif de la vessie se base sur :
 
 A] La BCG thérapie
 B] Le Transfert adoptif de lymphocytes T
@@ -4136,16 +4136,16 @@ A] Syndrome de Down
 B] Syndrome de Patau
 C] Syndrome de Cri de chat
 D] Syndrome d'Edwards
-E] ESyndrome de Wolf-Hirschhorn
+E] Syndrome de Wolf-Hirschhorn
 
 Correction officielle - Normal 2022 Q43 = B
 
 # Normal 2022 Q44 - Pathologie chromosomique
 
-44. Vous recevez en consultation un nouveau né de sexe féminin présentant un syndrome malformatif, un retard de croissance intra-utérin et une dysmoprphie faciale en casque de guerrier grec. Quel diagnostic vous suspectez ?
+44. Vous recevez en consultation un nouveau né de sexe féminin présentant un syndrome malformatif, un retard de croissance intra-utérin et une dysmorphie faciale en casque de guerrier grec. Quel diagnostic vous suspectez ?
 
 A] Syndrome de Down
-B] Syndrome de Pateau
+B] Syndrome de Patau
 C] Syndrome de Wolf-Hirschhorn
 D] Syndrome d'Edwards
 E] Syndrome de Cri de chat
@@ -4235,7 +4235,7 @@ Correction officielle - Normal 2022 Q50 = C,D
 A] Une sclérodermie systémique
 B] Une polymyosite
 C] Une dermatomyosite
-D] Un lupus erythémateux disséminé
+D] Un lupus érythémateux disséminé
 E] Une amylose
 
 Correction officielle - Ratt 2022 Q1 = C
@@ -4306,7 +4306,7 @@ Correction officielle - Ratt 2022 Q6 = A,C,E
 
 A] Un hémogramme
 B] Des anticorps antinucléaires
-C] Une capillaroscopic
+C] Une capillaroscopie
 D] Un Doppler du membre supérieur gauche
 E] Une radiographie des mains
 
@@ -4319,7 +4319,7 @@ Correction officielle - Ratt 2022 Q7 = A,B,C
 A] La protection du froid
 B] L'Éviction de la cigarette
 C] La prescription des inhibiteurs calciques
-D] La prescription des bétabloquants
+D] La prescription des bêtabloquants
 E] La corticothérapie
 
 Correction officielle - Ratt 2022 Q8 = A,B,C
@@ -4343,7 +4343,7 @@ Correction officielle - Ratt 2022 Q9 = D,E
 A] est une entité du lupus systémique
 B] comporte une fissuration digitale avec hyperkératose
 C] est caractérisé par un taux normal des enzymes musculaires
-D] est caractérisé par la présence d'anticorps anti-Jol
+D] est caractérisé par la présence d'anticorps anti-Jo1
 E] est caractérisé par une résistance aux traitements immunosuppresseurs
 
 Correction officielle - Ratt 2022 Q10 = B,D,E
@@ -4390,7 +4390,7 @@ Correction officielle - Ratt 2022 Q13 = A,C,D
 
 A] Des céphalées pulsatiles chez un sujet âgé
 B] Des céphalées pulsatiles chez un sujet de moins de 40 ans
-C] Une claudication de la machoire
+C] Une claudication de la mâchoire
 D] Une abolition du pouls temporal
 E] La présence d'une aphtose bipolaire récidivante
 
@@ -4400,7 +4400,7 @@ Correction officielle - Ratt 2022 Q14 = A,C,D
 
 15. Une patiente de 65 ans, sans antécédents particuliers, présente depuis 1 mois des céphalées nocturnes, en casque, insomniantes, ne répondant pas complètement au paracétamol et évoluant dans un contexte fébrile. Le bilan biologique ramené par la patiente trouve une vitesse de sédimentation à 80 mm à la 1 ère heure, une C Réactive protéine à 80 mg/l, des leucocytes à 12500/mm3, des polynucléaires neutrophiles à 10000/mm3, des lymphocytes à 1500/mm3, des plaquettes à 350000/mm3. L'examen clinique trouve une diminution du pouls temporal gauche. Dans l'hypothèse d'une artérite de Horton, quels examens complémentaires demandez-vous ?
 
-A] Un echo doppler artériel à la recherche d'un épaississement de la paroi de l'artère temporale
+A] Un écho doppler artériel à la recherche d'un épaississement de la paroi de l'artère temporale
 B] Un fond d'œil
 C] Des anticorps antinucléaires
 D] Une biopsie de l'artère temporale superficielle
@@ -4488,7 +4488,7 @@ A] Incompatibilité fœto-maternelle Rhésus
 B] Alvéolite allergique extrinsèque
 C] Maladie sérique
 D] Cytopénie auto-immune
-E] Glomérulonephrite lupique
+E] Glomérulonéphrite lupique
 
 Correction officielle - Ratt 2022 Q22 = B,C,E
 
@@ -4524,7 +4524,7 @@ A] Pemphigus
 B] Diabète de type 1
 C] Hépatite auto-immune
 D] Thyroïdite auto-immune
-E] Lupus Erythémateux Systémique
+E] Lupus Érythémateux Systémique
 
 Correction officielle - Ratt 2022 Q25 = A,B,C,D
 
@@ -4604,7 +4604,7 @@ Correction officielle - Ratt 2022 Q31 = B,E
 
 32. La vaccination à base d'antigènes polysaccharidiques conjugués :
 
-A] Vise les bactéries encapsulées (Pneumocoque, Méningocoque, Hemophilus b)
+A] Vise les bactéries encapsulées (Pneumocoque, Méningocoque, Haemophilus b)
 B] Induit des anticorps exclusivement de type IgM
 C] Vise l'induction d'une immunité cellulaire cytotoxique
 D] Induit une mémoire immunologique B et T
@@ -4692,7 +4692,7 @@ A] La non disjonction mitotique
 B] La digynie
 C] La non disjonction méiotique I
 D] La dispermie
-E] La displospermie
+E] La diplospermie
 
 Correction officielle - Ratt 2022 Q39 = B,D,E
 
@@ -4770,13 +4770,13 @@ Correction officielle - Ratt 2022 Q45 = B,E
 
 # Ratt 2022 Q46 - Pathologie chromosomique
 
-46. Parmi les signes cliniques ci-dessous qui doivent faire suspecter un syndrome de Turner, quelle est laproposition fausse ?
+46. Parmi les signes cliniques ci-dessous qui doivent faire suspecter un syndrome de Turner, quelle est la proposition fausse ?
 
 A] Un retard statural chez une fille
 B] Une coarctation de l'aorte
 C] Un impubérisme
 D] Un cubitus valgus
-E] Des yeux mangoloîdes
+E] Des yeux mongoloïdes
 
 Correction officielle - Ratt 2022 Q46 = E
 
@@ -4836,10 +4836,10 @@ Correction officielle - Ratt 2022 Q50 = B,C,D
 
 1. Cas clinique 1:Un patient âgé de 36 ans, est admis pour bilan étiologique d'une phlébite du membre inférieur gauche documentée par une échographie doppler veineuse, il présente également une cécité de l'œil droit séquellaire d'une uvéite récidivante. L'examen clinique retrouve un patient conscient, une température à 37. °C, une tension artérielle à 130/70 mmHg, un pouls à 80/minutes. On note l'existence d'aphtes dans la bouche ainsi que des lésions génitales érosives. L'auscultation cardio- pulmonaire est normale. L'abdomen est souple sans organomégalie. Parmi les étiologies suivantes, laquelle est la plus vraisemblable
 
-A] Une infection à Herpes virus
+A] Une infection à Herpès virus
 B] Une MICI
 C] Une maladie cœliaque
-D] Un lupus erythémateux systémique
+D] Un lupus érythémateux systémique
 E] Une maladie de Behçet
 
 Correction officielle - Normal 2021 Q1 = E
@@ -4851,7 +4851,7 @@ Correction officielle - Normal 2021 Q1 = E
 A] Est une vascularite à ANCA
 B] Touche exclusivement le système veineux.
 C] Se caractérise par l'existence d'anticorps anti- nucléaires
-D] Se caractérise par une prédisposition génétique: HLAB51
+D] Se caractérise par une prédisposition génétique: HLA B51
 E] Est fréquente en Turquie
 
 Correction officielle - Normal 2021 Q2 = D,E
@@ -4872,7 +4872,7 @@ Correction officielle - Normal 2021 Q3 = A,B,C
 
 4. L'atteinte neurologique au cours de cette affection est une
 
-A] Une méningoencephalite
+A] Une méningoencéphalite
 B] Une myélite transverse
 C] Une thrombose des sinus cérébraux
 D] Une encéphalite
@@ -4957,7 +4957,7 @@ Correction officielle - Normal 2021 Q10 = C,D
 11. Le phénomène de Raynaud :
 
 A] Est un trouble neurologique périphérique
-B] Peut-être causé par des médicaments tels que les bétabloquants
+B] Peut-être causé par des médicaments tels que les bêtabloquants
 C] Relève toujours d'une cause locorégionale
 D] Peut témoigner de l'existence d'une connectivite
 E] Est un trouble vasomoteur paroxystique
@@ -4984,7 +4984,7 @@ A] Sont des myopathies du muscle lisse
 B] Se traduisent par un déficit musculaire allant de la simple gène fonctionnelle à la paralysie flasque
 C] se manifestent par une atteinte respiratoire qui est sans gravité
 D] Se traduisent sur le plan biologique par une cytolyse musculaire
-E] Semanifestent par un syndrome neurogène à l'électromyogramme
+E] Se manifestent par un syndrome neurogène à l'électromyogramme
 
 Correction officielle - Normal 2021 Q13 = B,D
 
@@ -5008,7 +5008,7 @@ A] Une vascularite des petits vaisseaux liée aux ANCA
 B] Une maladie de Behçet
 C] Une vascularite des gros vaisseaux
 D] Une myopathie inflammatoire
-E] Un lupus erythémateux systémique
+E] Un lupus érythémateux systémique
 
 Correction officielle - Normal 2021 Q15 = C
 
@@ -5055,7 +5055,7 @@ Correction officielle - Normal 2021 Q18 = A,C
 A] Agammaglobulinémie de Bruton
 B] Déficit en adénine désaminase (ADA)
 C] Déficit immunitaire commun variable
-D] Syndrome d'HyperlgM
+D] Syndrome d'HyperIgM
 E] Déficit sélectif en IgA
 
 Correction officielle - Normal 2021 Q19 = A,C,D,E
@@ -5066,9 +5066,9 @@ Correction officielle - Normal 2021 Q19 = A,C,D,E
 
 A] Des infections sévères à germes intracellulaires
 B] Des infections ORL à germes encapsulées
-C] Une lymphopenie profonde
+C] Une lymphopénie profonde
 D] Une méningite à méningocoque à répétition
-E] Desinfections mycobactériennes à répétition
+E] Des infections mycobactériennes à répétition
 
 Correction officielle - Normal 2021 Q20 = A,C
 
@@ -5076,7 +5076,7 @@ Correction officielle - Normal 2021 Q20 = A,C
 
 21. Les cytokines suivantes sont impliquées dans l'induction de l'allergie:
 
-A] INFY
+A] INFγ
 B] IL-4
 C] IL-5
 D] IL-9
@@ -5148,7 +5148,7 @@ Correction officielle - Normal 2021 Q26 = A
 
 27. La recherche d'anticorps antinucléaires est indiquée dans l'exploration des pathologies suivantes :
 
-A] Lupus erythémateux systémique
+A] Lupus érythémateux systémique
 B] Syndrome de Gougerot Sjögren
 C] Connectivite mixte
 D] Sclérodermie systémique
@@ -5161,7 +5161,7 @@ Correction officielle - Normal 2021 Q27 = A,B,C,D,E
 28. Le TNFa est impliqué dans deux des phénomènes immunopathologiques post-infectieux suivants :
 
 A] Choc septique
-B] Polyradiculonevrite
+B] Polyradiculonévrite
 C] Syndrome d'hyperinflammation lié au Covid-19
 D] Rhumatisme articulaire aigu post-streptococcique
 E] Nécrose caséeuse tuberculeuse
@@ -5185,7 +5185,7 @@ Correction officielle - Normal 2021 Q29 = A,B,C,D,E
 30. L'immunothérapie anti-tumorale fait appel aux approches suivantes:
 
 A] Anticorps monoclonaux anti-Checkpoints (anti-PD-1 et PDL-1)
-B] Transfer adoptif de lymphocytes T autologues spécifiques de type TIL ou CAR-T
+B] Transfert adoptif de lymphocytes T autologues spécifiques de type TIL ou CAR-T
 C] Vaccination à base d'antigènes tumoraux spécifiques
 D] Induction d'une anergie des lymphocytes T cytotoxiques
 E] Administration d'immunoglobulines polyvalentes
@@ -5223,8 +5223,8 @@ Correction officielle - Normal 2021 Q32 = A,B,C,D,E
 A] Sont produits grâce à la technique de l'hybridome
 B] Possèdent des caractéristiques isotypiques, allotypiques et idiotypiques différentes
 C] Peuvent être d'origine animale ou humaine.
-D] Ont une action exclusivementimmunosuppressive
-E] Ont une action immunomodulatricesur des maladies inflammatoires
+D] Ont une action exclusivement immunosuppressive
+E] Ont une action immunomodulatrice sur des maladies inflammatoires
 
 Correction officielle - Normal 2021 Q33 = A,B
 
@@ -5319,7 +5319,7 @@ Correction officielle - Normal 2021 Q40 = B,D
 A] Un pterygium colli chez une fille
 B] Une coarctation de l'aorte chez une fille
 C] Une dysmorphie faciale en casque de guerrier grec
-D] Un écartement mamelonaire
+D] Un écartement mamelonnaire
 E] Un cubitus valgus
 
 Correction officielle - Normal 2021 Q41 = A,B,D,E
@@ -5438,7 +5438,7 @@ Correction officielle - Normal 2021 Q50 = A,B,C,D,E
 
 # Ratt 2021 Q1 - Lupus érythémateux systémique
 
-1. Cas clinique : Patiente de 30 ans est admise pour polyarthralgies inflammatoires des petites articulations des mains et des genoux évoluant depuis 3mois . Dans ses antécédents on note une embolie pulmonaire il y’a 6mois . Les antécédents familiaux sont marquée par un suivi pour une polyarthrite rhumatoïde chez la grande mère , un psoriasis chez le Pere . A l’examen elle pèse 60Kg pour 1m65 elle n’est pas fébrile . L’auscultation cardiaque est normal . Au plan biologique : VS:90mm a la 1 ère heure ; CRP:20 mg/l GB:3000/mm3 ; PNN :900;LY:700;Hb:9; plaquette :90000/mm3; TP:80%; creatinine :8mg/l anticorps antinucléaire en IFI: 1/320 . Les antiSm sont positifs. Quelles étiologies évoquez-vous pour l'anémie ?
+1. Cas clinique : Patiente de 30 ans est admise pour polyarthralgies inflammatoires des petites articulations des mains et des genoux évoluant depuis 3mois . Dans ses antécédents on note une embolie pulmonaire il y’a 6mois . Les antécédents familiaux sont marquée par un suivi pour une polyarthrite rhumatoïde chez la grande mère , un psoriasis chez le père . A l’examen elle pèse 60Kg pour 1m65 elle n’est pas fébrile . L’auscultation cardiaque est normal . Au plan biologique : VS:90mm a la 1 ère heure ; CRP:20 mg/l GB:3000/mm3 ; PNN :900;LY:700;Hb:9; plaquette :90000/mm3; TP:80%; créatinine :8mg/l anticorps antinucléaire en IFI: 1/320 . Les antiSm sont positifs. Quelles étiologies évoquez-vous pour l'anémie ?
 
 A] Inflammatoire
 B] Hémolytique
@@ -5657,9 +5657,9 @@ Correction officielle - Ratt 2021 Q18 = D,E
 19. Sont considérés déficits immunitaires primitifs humoraux:
 
 A] Agammaglobulinémie de Bruton,
-B] Deficit en adénine désaminase (ADA)
-C] Deficit immunitaire commun variable
-D] Syndrome d'HyperlgM
+B] Déficit en adénine désaminase (ADA)
+C] Déficit immunitaire commun variable
+D] Syndrome d'HyperIgM
 E] Syndrome de Di-George
 
 Correction officielle - Ratt 2021 Q19 = A,C,D
@@ -5828,7 +5828,7 @@ A] Anti-lymphocytaire
 B] Antimétabolite
 C] Anti-calcineurine
 D] Antimitotique
-E] Anti-proliferative
+E] Anti-proliférative
 
 Correction officielle - Ratt 2021 Q33 = D
 
@@ -5848,9 +5848,9 @@ Correction officielle - Ratt 2021 Q34 = A,C,D,E
 
 35. La manifestation apparente de la constitution du génome sous la forme d'une maladie est appelée:
 
-A] Phenotype.
-B] Genotype
-C] Genome.
+A] Phénotype.
+B] Génotype
+C] Génome.
 D] Allèle.
 E] Locus.
 
@@ -5935,7 +5935,7 @@ Correction officielle - Ratt 2021 Q41 = C
 A] Les mutations ponctuelles affectent une base ou quelques bases.
 B] Les mutations non sens sont à l'origine du changement d'un acide aminé par un autre.
 C] Les mutations somatiques ne sont pas transmises à la descendance.
-D] Les mutations silencieuses n'ont pas de retentissement phenotypique.
+D] Les mutations silencieuses n'ont pas de retentissement phénotypique.
 E] Les mutations géniques sont mises en évidence par le caryotype.
 
 Correction officielle - Ratt 2021 Q42 = A,C,D
@@ -6042,7 +6042,7 @@ Correction officielle - Ratt 2021 Q50 = A,C,E
 
 # Normal 2020 Q1 - Lupus érythémateux systémique
 
-1. Cas clinique 1: Patiente âgée de 24 ans consulte pour une douleur thoracique augmentée par l'inspiration profonde et la position couchée. Elle est soulagée par la position penchée en avant. Dans ses antécédents, on note deux fausses couches tardives il y a 2 et 3 ans. A l'examen, elle n'est pas fébrile et est en bon état général. L'auscultation cardiaque trouve un frottement péricardique rapeux maximal au niveau du bord gauche du sternum, l'ECG montre un sus décalage diffus ST concave vers le haut L'auscultation pulmonaire est normale. Le reste de. l'examen clinique est normal. Biologie: VS: 80 mm; CRP: 7 mg/l; GB:3000/mm3 (neutrophiles : 900, lymphocytes: 800); Hb:g/100 mL; plaquettes : 90.000/mm3 TP: 97 %; TCA: 43/30; créatinine: 08mg/l. Anti-nucléaires positifs: 1/500; les anticorps anti-cytoplasme des polynucléaires neutrophiles sont négatifs. Quelle étiologie évoquez-vous pour la douleur thoracique ?
+1. Cas clinique 1: Patiente âgée de 24 ans consulte pour une douleur thoracique augmentée par l'inspiration profonde et la position couchée. Elle est soulagée par la position penchée en avant. Dans ses antécédents, on note deux fausses couches tardives il y a 2 et 3 ans. A l'examen, elle n'est pas fébrile et est en bon état général. L'auscultation cardiaque trouve un frottement péricardique râpeux maximal au niveau du bord gauche du sternum, l'ECG montre un sus décalage diffus ST concave vers le haut L'auscultation pulmonaire est normale. Le reste de. l'examen clinique est normal. Biologie: VS: 80 mm; CRP: 7 mg/l; GB:3000/mm3 (neutrophiles : 900, lymphocytes: 800); Hb:g/100 mL; plaquettes : 90.000/mm3 TP: 97 %; TCA: 43/30; créatinine: 08mg/l. Anti-nucléaires positifs: 1/500; les anticorps anti-cytoplasme des polynucléaires neutrophiles sont négatifs. Quelle étiologie évoquez-vous pour la douleur thoracique ?
 
 A] Pleurésie
 B] Pneumopathie Interstitielle
@@ -6144,7 +6144,7 @@ A] L'anticoagulant lupique
 B] Une électrophorèse des protéines sériques
 C] Une vitesse de sédimentation
 D] Une sérologie syphilitique
-E] Des anti-corps antibeta2 GP1
+E] Des anti-corps anti-β2GP1
 
 Correction officielle - Normal 2020 Q9 = B,C
 
@@ -6420,7 +6420,7 @@ A] Induit une réponse immunitaire thymo-indépendante
 B] Fait intervenir des lymphocytes T
 C] Induit des cellules mémoires
 D] Induit des anticorps de différentes classes
-E] Protège contre le Pneumocoque, l'Hemophilus influenzae et le Méningocoque.
+E] Protège contre le Pneumocoque, l'Haemophilus influenzae et le Méningocoque.
 
 Correction officielle - Normal 2020 Q32 = B,C,D,E
 
@@ -6778,7 +6778,7 @@ Correction probable - Ratt 2020 Q24 = A,B,C,D,E
 
 # Ratt 2020 Q25 - Les hypersensibilités
 
-25. . Laquelle des situations pathologiques suivantes est liée à une hypersensibilité de type VI?
+25. . Laquelle des situations pathologiques suivantes est liée à une hypersensibilité de type IV ?
 
 A] Accidents transfusionnels ABO
 B] Incompatibilité fœto-maternelle Rhésus
@@ -7099,7 +7099,7 @@ Correction probable - Ratt 2020 Q50 = C
 A] Une vascularite systémique
 B] Touche exclusivement le système veineux.
 C] Peut se compliquer d'une cécité
-D] Se caractérise par une prédisposition génétique: HLAB51
+D] Se caractérise par une prédisposition génétique: HLA B51
 E] Est très fréquente en Turquie
 
 Correction probable - Normal 2019 Q1 = A,C,D,E
@@ -7180,7 +7180,7 @@ Correction probable - Normal 2019 Q7 = A,B,C,D,E
 
 8. Le traitement des vascularites à ANCA repose sur
 
-A] Corticoldes
+A] Corticoïdes
 B] La colchicine
 C] L'Endoxan
 D] Le Plaquenil
@@ -7214,7 +7214,7 @@ Correction probable - Normal 2019 Q10 = A,B
 
 # Normal 2019 Q11 - SAPL
 
-11. Cas clinique: 3. Mme âgée de 36 ans souffre depuis hier d'une jambe gauche augmentée de volume douloureuse et dont l'échodoppler veineux montre une phlébite surale I 'anamnèse nous apprend qu' elle a des antécédents de 3 avortements à répétitions, et une thrombophlebite du membre inférieure droit il ya 2 ans, sa tension artérielle est à 120/70 mmhg. Quel est votre diagnostic?
+11. Cas clinique: 3. Mme âgée de 36 ans souffre depuis hier d'une jambe gauche augmentée de volume douloureuse et dont l'échodoppler veineux montre une phlébite surale I 'anamnèse nous apprend qu'elle a des antécédents de 3 avortements à répétitions, et une thrombophlébite du membre inférieure droit il ya 2 ans, sa tension artérielle est à 120/70 mmhg. Quel est votre diagnostic?
 
 A] une cryoglobulinémie
 B] une polyangéite microscopique
@@ -7240,7 +7240,7 @@ Correction probable - Normal 2019 Q12 = B,C,D
 
 13. Cas clinique : 4. Mr A âgé de 50 ans présente depuis une semaine une asthénie, une douleur des cuisses et des épaules, une difficulté à monter les escaliers et à se peigner, Érythème et oedème des paupières en lunettes, des lésions érythémato- squameuses en regard des MCP, IPP et IPD 13- Quel est votre diagnostic?
 
-A] Une dermatomyosite sine myosititis
+A] Une dermatomyosite sine myositis
 B] Une dermatomyosite sine dermatitis
 C] Une dermatomyosite
 D] Une polymyosite
@@ -7266,7 +7266,7 @@ Correction probable - Normal 2019 Q14 = A,B,C
 
 A] Artérite à cellule géante (maladie d'HORTON)
 B] maladie de Takayasu
-C] granulomatose avec plyangéite
+C] granulomatose avec polyangéite
 D] polyangéite microscopique
 E] vascularite cryoglobulinémique
 
@@ -7276,7 +7276,7 @@ Correction probable - Normal 2019 Q15 = A
 
 16. quel est le traitement de première intention dans ce cas ?
 
-A] Les antinflammatoire non steroidiens
+A] Les anti-inflammatoires non stéroïdiens
 B] Les corticoïdes
 C] Le cyclophosphamide
 D] Le méthotrexate
@@ -7325,7 +7325,7 @@ Correction probable - Normal 2019 Q19 = A,B,C,D
 20. Devant la suspicion clinique du lupus érythémateux systémique, le diagnostic immunologique se base sur :
 
 A] Le dépistage des anticorps antinucléaires par immunofluorescence indirecte
-B] La recherche des spécificités anti-DNAn, anti-Sm et anti-nucléosomne
+B] La recherche des spécificités anti-DNAn, anti-Sm et anti-nucléosome
 C] La recherche des spécificités anti-scl 70 et anti-centromère
 D] La confrontation clinico-immunologique
 E] Le dosage des immunoglobulines
@@ -7337,7 +7337,7 @@ Correction probable - Normal 2019 Q20 = A,B,D
 21. Devant la suspicion clinique d'un déficit immunitaire primitif, vous devez en premier :
 
 A] Rechercher un déficit humoral par le dosage des immunoglobulines
-B] Rechercher un déficit cellulaire par immunophenotypage
+B] Rechercher un déficit cellulaire par immunophénotypage
 C] Recherche un déficit des phagocytes
 D] Doser les composants du complément
 E] Éliminer une Infection par le VIH par un test sérologique
@@ -7346,11 +7346,11 @@ Correction probable - Normal 2019 Q21 = E
 
 # Normal 2019 Q22 - LES DÉFICITS IMMUNITAIRES
 
-22. Chez un nourrisson de 4 mois présentant des Infections répétitives à germes Intracellulaires, associées à une lymphopenie T a 500/mm3, et une sérologie VIII négative, vous évoqueriez en ler:
+22. Chez un nourrisson de 4 mois présentant des Infections répétitives à germes Intracellulaires, associées à une lymphopénie T a 500/mm3, et une sérologie VIII négative, vous évoqueriez en 1er:
 
 A] Un déficit immunitaire humoral
 B] Un déficit immunitaire combiné sévère
-C] Un déficit inanunitaire cellulaire fonctionnel
+C] Un déficit immunitaire cellulaire fonctionnel
 D] Un déficit du système du complément
 E] Un déficit des phagocytes
 
@@ -7363,14 +7363,14 @@ Correction probable - Normal 2019 Q22 = B
 A] Agranulocytose
 B] Déficit immunitaire commun variable
 C] Maladie de Bruton
-D] Déficit en RAGI/RAG2
+D] Déficit en RAG1/RAG2
 E] Déficit en tyrosine Jak3 (Janus Kinase 3)
 
 Correction probable - Normal 2019 Q23 = D,E
 
 # Normal 2019 Q24 - LES DÉFICITS IMMUNITAIRES
 
-24. Un déficit immunitaire humeral primitif
+24. Un déficit immunitaire humoral primitif
 
 A] S'exprime dès les 1 jours de la naissance
 B] Peut être secondaire à un déficit immunitaire cellulaire
@@ -7384,8 +7384,8 @@ Correction probable - Normal 2019 Q24 = C,D
 
 25. L'allergie IgE dépendante est caractérisée par :
 
-A] L'apparition des symptômes cliniques au 1" contact avec l'allergène
-B] L'apparition des symptômes cliniques 24 à 4814 après le contact avec l'allergéne
+A] L'apparition des symptômes cliniques au 1er contact avec l'allergène
+B] L'apparition des symptômes cliniques 24 à 4814 après le contact avec l'allergène
 C] La synthèse et la fixation des IgE sur les mastocytes-basophiles lors de la phase de latence
 D] La dégranulation des mastocytes-basophiles lors de la phase de latence
 E] La synthèse de cytokines de type Th2 (IL-4, IL-5, 11-9, IL-13)
@@ -7394,7 +7394,7 @@ Correction probable - Normal 2019 Q25 = C,E
 
 # Normal 2019 Q26 - Les hypersensibilités
 
-26. Le choc anaphylactoide:
+26. Le choc anaphylactoïde:
 
 A] Correspond à une allergie IgE dépendante
 B] Correspond à une hypersensibilité de type II
@@ -7409,7 +7409,7 @@ Correction probable - Normal 2019 Q26 = C,D,E
 27. Parmi les situations pathologiques suivantes, lesquelles sont liées à une hypersensibilité de type II ?
 
 A] Accidents transfusionnels ABO
-B] Incompatibilité fato-maternelle Rhésus
+B] Incompatibilité fœto-maternelle Rhésus
 C] Accidents immuno-allergiques médicamenteux
 D] Rejet d'une greffe rénale HLA incompatible
 E] Alvéolite allergique extrinsèque
@@ -7435,7 +7435,7 @@ Correction probable - Normal 2019 Q28 = A
 A] Alvéolite allergique extrinsèque
 B] Maladie du poumon du fermier
 C] Maladie sérique
-D] Périatérite noueuse
+D] Périartérite noueuse
 E] Pneumopathie des éleveurs d'oiseaux
 
 Correction probable - Normal 2019 Q29 = A,B,D,E
@@ -7457,7 +7457,7 @@ Correction probable - Normal 2019 Q30 = A,C,D,E
 31. Les acteurs suivants exercent une action antibactérienne prépondérante :
 
 A] Les anticorps neutralisants
-B] Les IFN a et ẞ
+B] Les IFN a et β
 C] Le système du complément
 D] Les cellules NK
 E] Les lymphocytes T cytotoxiques
@@ -7526,7 +7526,7 @@ Correction probable - Normal 2019 Q36 = D
 
 # Normal 2019 Q37 - Modes de transmission des maladies héréditaires
 
-37. Un bomme âgé de 54 ans est atteint d'hémophilic A. Sa fille est enceinte d'un fœtus de sexe masculin. Quelle est la probabilité pour que ce fatus soit hémophile?
+37. Un homme âgé de 54 ans est atteint d'hémophilie A. Sa fille est enceinte d'un fœtus de sexe masculin. Quelle est la probabilité pour que ce fœtus soit hémophile?
 
 A] 0%
 B] 25%
@@ -7538,7 +7538,7 @@ Correction probable - Normal 2019 Q37 = A
 
 # Normal 2019 Q38 - Pathologie chromosomique
 
-38. A propos des mécanismes de survenue d'une triploidie, quelles sont les propositions justes?
+38. A propos des mécanismes de survenue d'une triploïdie, quelles sont les propositions justes?
 
 A] La diplospermie
 B] La digynie
@@ -7662,9 +7662,9 @@ Correction probable - Normal 2019 Q47 = A,B,D
 
 A] Maladies multifactorielles
 B] Pathologies mitochondriales
-C] Trisomie 13 libre et homogéne
+C] Trisomie 13 libre et homogène
 D] Cas isolés
-E] Affections mongéniques
+E] Affections monogéniques
 
 Correction probable - Normal 2019 Q48 = C,E
 
@@ -7746,7 +7746,7 @@ Correction officielle - Ratt 2019 Q4 = A,C
 
 # Ratt 2019 Q5 - Lupus érythémateux systémique
 
-5. L'histologie rénale est en faveur d' une glomérulonéphrite stade IV,Le traitement repose sur :
+5. L'histologie rénale est en faveur d'une glomérulonéphrite stade IV,Le traitement repose sur :
 
 A] Les bolus de méthylprednisolone
 B] Le cyclophosphamide
@@ -7799,7 +7799,7 @@ Correction officielle - Ratt 2019 Q8 = C
 A] Une parotidomégalie
 B] Une gammapathie polyclonale
 C] Une polynucléose neutrophile
-D] L'élévation de laẞ2 microglobuline
+D] L'élévation de la β2 microglobuline
 E] L'apparition de chaînes légères dans les urines
 
 Correction officielle - Ratt 2019 Q9 = A,D,E
@@ -7820,7 +7820,7 @@ Correction officielle - Ratt 2019 Q10 = C
 
 11. Quels examens complémentaires proposez vous pour votre diagnostic?
 
-A] Echo Doppler artériel du tronc supra-aortique et du MSD
+A] Écho Doppler artériel du tronc supra-aortique et du MSD
 B] Angio TDM du tronc supra-aortique
 C] Angio- IRM du tronc supra-aortique
 D] Artériographie
@@ -7830,7 +7830,7 @@ Correction officielle - Ratt 2019 Q11 = A,B,C,D
 
 # Ratt 2019 Q12 - Sclérodermie
 
-12. Cas clinique : 4.Mr âgé de 45 ans tabagique chronique, présente des douleurs des mains lors de l'expositionau froid et ses doigts « changent de couleur ». L'anamnèse révèle un reflux gastro-oesophagien L'examen clinique trouve des ulcérations digitales de la main droite et une sclérodactylie . Quel est votre diagnostic ?
+12. Cas clinique : 4.Mr âgé de 45 ans tabagique chronique, présente des douleurs des mains lors de l'exposition au froid et ses doigts « changent de couleur ». L'anamnèse révèle un reflux gastro-oesophagien L'examen clinique trouve des ulcérations digitales de la main droite et une sclérodactylie . Quel est votre diagnostic ?
 
 A] Phénomène De Raynaud primitif
 B] Phénomène du Raynaud secondaire a une sclérodermie
@@ -7848,7 +7848,7 @@ A] Protection contre le froid
 B] Bêtabloquant
 C] Inhibiteurs calciques
 D] Trinitrine percutané
-E] Eviction de tabac
+E] Éviction de tabac
 
 Correction officielle - Ratt 2019 Q13 = A,C,D,E
 
@@ -7962,11 +7962,11 @@ Correction officielle - Ratt 2019 Q22 = E
 
 # Ratt 2019 Q23 - LES DÉFICITS IMMUNITAIRES
 
-23. Chez un nourrisson de 15 moins issu d'un mariage consanguin, présentant des otites à Haemophilus influenzae à répétition depuis l'âge de 7 mois, avec un retard de croissance, vous évoqueriez en ler:
+23. Chez un nourrisson de 15 moins issu d'un mariage consanguin, présentant des otites à Haemophilus influenzae à répétition depuis l'âge de 7 mois, avec un retard de croissance, vous évoqueriez en 1er:
 
 A] Un déficit immunitaire combiné sévère
 B] Un déficit immunitaire humoral
-C] Un déficit de l'axe IFNy-IL12
+C] Un déficit de l'axe IFNγ-IL12
 D] Un déficit du complément
 E] Un déficit des phagocytes
 
@@ -7979,7 +7979,7 @@ Correction officielle - Ratt 2019 Q23 = B
 A] Déficit en ADA
 B] Dysgénésie réticulaire
 C] Déficit en gène Artemis
-D] Déficit en gène RAGI/RAG2
+D] Déficit en gène RAG1/RAG2
 E] Déficit en tyrosine kinase Jak3
 
 Correction officielle - Ratt 2019 Q24 = C,D
@@ -8001,7 +8001,7 @@ Correction officielle - Ratt 2019 Q25 = A,B,E
 26. L'allergie est caractérisée par :
 
 A] Des manifestations cliniques au 1er contact avec l'allergène
-B] Des manifestations clíniques 20 à 30 mn après le 2 contact avec l'allergène
+B] Des manifestations cliniques 20 à 30 mn après le 2 contact avec l'allergène
 C] La synthèse et la fixation des IgE sur les mastocytes-basophiles lors de la phase de latence
 D] La dégranulation des mastocytes-basophiles lors de la phase de latence
 E] La synthèse excessive de cytokines de type Th1 (IFN-Y, IL-2)
@@ -8776,7 +8776,7 @@ A] Un retard de croissance intra-utérin
 B] Une fente labio-palatine
 C] Lymphoedème du dos des mains et/ou des pieds.
 D] Un pied en piolet
-E] Excès de peau au niveau de peau de la nuque qui se transform cou palmé ou pterygium colli.
+E] Excès de peau au niveau de peau de la nuque qui se transforme en cou palmé ou pterygium colli.
 
 Correction officielle - Normal génétique 2018 Q40 = A,C,E
 
@@ -8786,7 +8786,7 @@ Correction officielle - Normal génétique 2018 Q40 = A,C,E
 
 A] Xéroderma pigmentosum
 B] Déficit en G6PD
-C] Le syndrome d'X Fragine
+C] Le syndrome d'X Fragile
 D] Syndrome de RETT
 E] Syndrome de Marfan
 
@@ -8811,7 +8811,7 @@ Correction officielle - Normal génétique 2018 Q42 = B,C,E
 A] La biopsie de trophoblastes comporte un risque de fausse couche de 1 à 2%
 B] Le caryotype anténatal sur trophoblastes permet un diagnostic précoce à la 12-14ème Semaine d'aménorrhée
 C] Le diagnostic moléculaire direct est réalisé si le gène est localisé mais non identifié
-D] Le caryotype anténatal sur amnniocytes est réalisé à la 14-17ème Semaine d'Aménorrhée
+D] Le caryotype anténatal sur amniocytes est réalisé à la 14-17ème Semaine d'Aménorrhée
 E] L'échographie permet le diagnostic d'un syndrome malformatif
 
 Correction officielle - Normal génétique 2018 Q43 = C
@@ -8847,7 +8847,7 @@ Correction officielle - Normal génétique 2018 Q45 = B,C,D
 A] Un caryotype constitutionnel postnatal
 B] La FISH à la recherche d'une microdélétion du chromosome 5
 C] La PCR multiplex du gène DMD.
-D] La méthyl PCR du gène FMRI.
+D] La méthyl PCR du gène FMR1.
 E] Le séquençage entier du génome de ce patient
 
 Correction officielle - Normal génétique 2018 Q46 = A,D
@@ -8859,7 +8859,7 @@ Correction officielle - Normal génétique 2018 Q46 = A,D
 A] Un caryotype constitutionnel postnatal
 B] Le Southern blot
 C] La PCR multiplex.
-D] La méthyl PCR du gène FMRI.
+D] La méthyl PCR du gène FMR1.
 E] Le séquençage
 
 Correction officielle - Normal génétique 2018 Q47 = B

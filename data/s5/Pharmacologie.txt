@@ -930,10 +930,10 @@ Correction officielle - 2026 N Q35 = A,B,C,E
 
 36. Parmi les propositions suivantes , laquelle est correcte concernant les antitussifs ?
 
-A] Les antitussifs opiodes comme la codéine agissent en stimulant le réflexe de la toux
-B] La dextrométhorphane est un antitussif non opioide qui agit sur le centre de la toux
+A] Les antitussifs opioïdes comme la codéine agissent en stimulant le réflexe de la toux
+B] La dextrométhorphane est un antitussif non opioïde qui agit sur le centre de la toux
 C] Les antitussifs périphériques agissent principalement en augmentant la production de mucus
-D] La noscapine est contre- indiquée  en cas de toux sèches
+D] La noscapine est contre- indiquée en cas de toux sèches
 E] Les antitussifs périphérique sont indiquer dans la toux productive
 
 Correction officielle - 2026 N Q36 = B
@@ -946,7 +946,7 @@ A] Blocage des canaux calciques de type I
 B] Inhibition de la Na⁺/K⁺-ATPase membranaire
 C] Activation directe des récepteurs β1-adrénergiques
 D] Blocage des canaux solides rapides
-E] Blocage des récepteurs AT II de langiotensine
+E] Blocage des récepteurs AT II de l'angiotensine
 
 Correction officielle - 2026 N Q37 = B
 
@@ -957,7 +957,7 @@ Correction officielle - 2026 N Q37 = B
 A] Le dosage des transaminases doit être réalisé chaque mois chez tous les patients
 B] Un bilan hépatique (ALAT/ASAT) est recommandé avant l’initiation du traitement
 C] La CPK doit être modérée/systolique pendant l’absence de symptômes musculaires
-D] Les statines sont contre indiquenr si les transaminases sont légèrement élevées
+D] Les statines sont contre indiquées si les transaminases sont légèrement élevées
 E] La surveillance clinique est suffisante
 
 Correction officielle - 2026 N Q38 = B
@@ -1071,10 +1071,10 @@ Correction officielle - 2026 N Q47 = D
 
 # 2026 N Q48 - Antiépileptiques
 
-48. Concernant les antitépileptiques, quelles sont ceux qui appartiennent à la première génération ?
+48. Concernant les antiépileptiques, quelles sont ceux qui appartiennent à la première génération ?
 
 A] Felbamate
-B] Acide valproique
+B] Acide valproïque
 C] Ethosuximide
 D] Phénytoïne
 E] Gabapentine
@@ -1137,11 +1137,11 @@ Correction officielle - 2025 N Q2 = A
 
 3. Les études de pharmacodynamie chez l'animal (1 seule bonne réponse):
 
-A] Etudient l'effet mutagène du médicament
-B] Etudient la pharmacocinétique du médicament chez l'animal
-C] Etudient les propriétés pharmacologiques du médicament
-D] Etudient l'effet du médicament sur les fonctions de reproduction
-E] Etudient l'absorption du médicament
+A] Étudient l'effet mutagène du médicament
+B] Étudient la pharmacocinétique du médicament chez l'animal
+C] Étudient les propriétés pharmacologiques du médicament
+D] Étudient l'effet du médicament sur les fonctions de reproduction
+E] Étudient l'absorption du médicament
 
 Correction officielle - 2025 N Q3 = C
 
@@ -1476,7 +1476,7 @@ Correction officielle - 2025 N Q30 = C,E
 A] Trouble de rythme
 B] Angor d'effort
 C] Hypertension artérielle
-D] Insuffisance cardiaque aigue
+D] Insuffisance cardiaque aiguë
 E] Accident vasculaire cérébral hémorragique
 
 Correction officielle - 2025 N Q31 = A,B,C
@@ -1718,10 +1718,10 @@ Correction officielle - 2025 N Q50 = A,B,C,E
 1. Concernant les études précliniques, quelles sont les bonnes propositions?
 
 A] Permettent d'étudier l'effet du médicament chez l'homme
-B] Etudient l'effet cancérigène du médicament chez l'animal
-C] Etudient les effets tératogènes du médicament chez l'animal
-D] Etudient l'effet principal du médicament chez l'animal
-E] Etudient le mécanisme d'action du médicament chez l'animal
+B] Étudient l'effet cancérigène du médicament chez l'animal
+C] Étudient les effets tératogènes du médicament chez l'animal
+D] Étudient l'effet principal du médicament chez l'animal
+E] Étudient le mécanisme d'action du médicament chez l'animal
 
 Correction officielle - 2024 N Q1 = B,D,E
 
@@ -1755,7 +1755,7 @@ Correction officielle - 2024 N Q3 = B
 
 A] Comportent des phases d'études successives
 B] Précèdent les études chez l'animal
-C] Etudient l'effet du médicament chez l'homme
+C] Étudient l'effet du médicament chez l'homme
 D] Peuvent être faits en double aveugle
 E] Se basent sur la répartition des sujets de l'essai au hasard
 
@@ -1765,11 +1765,11 @@ Correction officielle - 2024 N Q4 = A,C,D,E
 
 5. Les essais de phase 1:
 
-A] Etudient la tolérance du médicament chez l'homme
+A] Étudient la tolérance du médicament chez l'homme
 B] Permettent l'étude de la pharmacocinétique du médicament chez l'homme
 C] Sont des essais faits in vitro
 D] Sont fait après obtention de l'autorisation de mise sur le marché du médicament.
-E] Etudient l'efficacité du médicament chez l'homme
+E] Étudient l'efficacité du médicament chez l'homme
 
 Correction officielle - 2024 N Q5 = A,B
 
@@ -2151,7 +2151,7 @@ Correction officielle - 2024 N Q36 = A,E
 
 A] trinitrine
 B] ivabradine
-C] béta bloquant
+C] bêta bloquant
 D] diltiazem
 E] amlodipine
 
@@ -2163,7 +2163,7 @@ Correction officielle - 2024 N Q37 = C,D
 
 A] rivaroxaban
 B] apixaban
-C] acide acetylsalicylique
+C] acide acétylsalicylique
 D] clopidogrel
 E] antivitamine K
 
@@ -2331,7 +2331,7 @@ Correction officielle - 2024 R Q1 = A,B,D
 
 # 2024 R Q2 - La vie du médicament
 
-2. Les études de cancérogénèse
+2. Les études de cancérogenèse
 
 A] Se font en cas d'images histologiques suspectes en toxicologie réitérée
 B] Utilisent une voie d'administration identique à celle utilisée en thérapeutique
@@ -2491,7 +2491,7 @@ Correction officielle - 2024 R Q14 = C
 
 A] Peut être cytolytique
 B] Peut être cholestatique
-C] Peut être de type idiosynchrasique
+C] Peut être de type idiosyncrasique
 D] Ne peut pas être dose dépendante
 E] Peut être de type immunoallergique
 
@@ -2561,7 +2561,7 @@ Correction officielle - 2024 R Q20 = A,C,D,E
 
 21. Les médicaments suivants sont tératogènes :
 
-A] Isotretinoine
+A] Isotrétinoïne
 B] Carbamazepine
 C] Anti-inflammatoires non stéroïdiens
 D] Acide valproïque
@@ -2755,7 +2755,7 @@ Correction officielle - 2024 R Q36 = C
 
 A] digoxine
 B] ivabradine
-C] béta bloquant
+C] bêta bloquant
 D] vérapamil
 E] trimétazidine
 
@@ -2767,7 +2767,7 @@ Correction officielle - 2024 R Q37 = A,C,D
 
 A] apixaban
 B] dabigatran
-C] acide acetylsalicylique
+C] acide acétylsalicylique
 D] ticagrelor
 E] acenocoumarol
 
@@ -2825,7 +2825,7 @@ Correction officielle - 2024 R Q42 = A,D,E
 
 43. Les antalgiques de niveau 1 sont :
 
-A] Paracetamol
+A] Paracétamol
 B] Nefopam
 C] Tramadol
 D] Codéine
@@ -2937,8 +2937,8 @@ Correction probable - 2024 Exceptionnel Q1 = A,B,D,E
 
 2. Quelles sont les bonnes propositions concernant les études de cancérogenèse ?
 
-A] Etudient les effets tératogènes chez l'animal
-B] Etudient les effets pharmacocinétiques chez l'animal
+A] Étudient les effets tératogènes chez l'animal
+B] Étudient les effets pharmacocinétiques chez l'animal
 C] Se font en cas d'images histologiques suspectes en toxicologie réitérée
 D] Utilisent une voie d'administration identique à celle utilisée en thérapeutique
 E] Sont des études de longue durée
@@ -2962,10 +2962,10 @@ Correction probable - 2024 Exceptionnel Q3 = A,B
 4. Les essais cliniques :
 
 A] Évaluent la tolérance du médicament chez l'homme
-B] Etudient la pharmacocinétique du médicament chez l'homme
+B] Étudient la pharmacocinétique du médicament chez l'homme
 C] Sont des études effectuées chez l'animal
 D] Sont toujours précédés par des études chez l'animal
-E] Etudient l'effet du médicament chez l'homme
+E] Étudient l'effet du médicament chez l'homme
 
 Correction probable - 2024 Exceptionnel Q4 = A,B,D,E
 
@@ -2973,11 +2973,11 @@ Correction probable - 2024 Exceptionnel Q4 = A,B,D,E
 
 5. Les essais de phase II:
 
-A] Etudient la tolérance du médicament chez l'homme
+A] Étudient la tolérance du médicament chez l'homme
 B] Permettent l'étude de la pharmacocinétique du médicament chez l'homme
 C] Sont des essais faits in vitro
 D] Sont fait après obtention de l'autorisation de mise sur le marché du médicament.
-E] Etudient l'efficacité du médicament chez l'homme
+E] Étudient l'efficacité du médicament chez l'homme
 
 Correction probable - 2024 Exceptionnel Q5 = A,B,E
 
@@ -3109,7 +3109,7 @@ A] Ne peut pas être dose dépendante
 B] Peut être de type immunoallergique
 C] Peut être cytolytique
 D] Peut être cholestatique
-E] Peut être de type idiosynchrasique
+E] Peut être de type idiosyncrasique
 
 Correction probable - 2024 Exceptionnel Q16 = B,C,D,E
 
@@ -3359,7 +3359,7 @@ Correction probable - 2024 Exceptionnel Q36 = A
 
 A] digoxine
 B] ivabradine
-C] béta bloquant
+C] bêta bloquant
 D] vérapamil
 E] trimétazidine
 
@@ -3531,9 +3531,9 @@ Correction probable - 2024 Exceptionnel Q50 = A,C,D,E
 
 A] Est une phase qui suit la phase de développement d'un médicament
 B] Cherche une nouvelle molécule qui après étude sera un médicament
-C] Fait partie de la phase VI des essais cliniques
+C] Fait partie de la phase IV des essais cliniques
 D] Se passe dans les laboratoires de recherche
-E] Etudie l'effet cancérigène du médicament
+E] Étudie l'effet cancérigène du médicament
 
 Correction officielle - 2023 N Q1 = B,D
 
@@ -3589,9 +3589,9 @@ Correction officielle - 2023 N Q5 = A,B,C,D,E
 
 6. On mène un essai clinique pour:
 
-A] Etudier la pharmacocinétique du médicament chez l'homme
-B] Etudier l'effet pharmacologique du médicament chez l'homme
-C] Etudier l'effet thérapeutique du médicament chez l'homme
+A] Étudier la pharmacocinétique du médicament chez l'homme
+B] Étudier l'effet pharmacologique du médicament chez l'homme
+C] Étudier l'effet thérapeutique du médicament chez l'homme
 D] Évaluer les effets indésirables rares du médicament
 E] Démontrer l'effet cancérigène du médicament
 
@@ -3856,7 +3856,7 @@ Correction officielle - 2023 N Q27 = B,C
 A] Amoxicilline
 B] Pénicilline M
 C] Ceftriaxone
-D] Chloramphenicol
+D] Chloramphénicol
 E] Gentamicine
 
 Correction officielle - 2023 N Q28 = A,B,C,D
@@ -3877,7 +3877,7 @@ Correction officielle - 2023 N Q29 = A,C,D
 
 30. Parmi ces anti-infectieux lesquels traversent la barrière hémato-méningé ?
 
-A] L'amphotericine B
+A] L'amphotéricine B
 B] L'amoxicilline-acide clavulanique
 C] La ceftriaxone
 D] L'aciclovir
@@ -3893,7 +3893,7 @@ A] Est une cycline
 B] Inhibe la synthèse du peptidoglycane
 C] Est active sur les infections urogénitales
 D] Est active sur l'angine streptococcique
-E] Peut être associée aux dérivées de l'érgotamine
+E] Peut être associée aux dérivées de l'ergotamine
 
 Correction officielle - 2023 N Q31 = C,D
 
@@ -4133,10 +4133,10 @@ Correction officielle - 2023 N Q50 = A,B
 
 1. Les études de pharmacodynamie:
 
-A] Etudient l'effet cancérigène du médicament
-B] Etudient les effets tératogènes du médicament
-C] Etudient l'effet principal du médicament
-D] Etudient le mécanisme d'action du médicament
+A] Étudient l'effet cancérigène du médicament
+B] Étudient les effets tératogènes du médicament
+C] Étudient l'effet principal du médicament
+D] Étudient le mécanisme d'action du médicament
 E] Se passent dans les laboratoires de recherche
 
 Correction officielle - 2023 R Q1 = C,D,E
@@ -4184,8 +4184,8 @@ Correction officielle - 2023 R Q4 = C
 A] Sont des essais faits in vitro
 B] Sont fait après obtention de l'autorisation de mise sur le marché du médicament.
 C] Suivent la phase de découverte d'un médicament
-D] Etudient la pharmacocinétique du médicament chez l'homme
-E] Etudient l'effet thérapeutique du médicament chez l'homme
+D] Étudient la pharmacocinétique du médicament chez l'homme
+E] Étudient l'effet thérapeutique du médicament chez l'homme
 
 Correction officielle - 2023 R Q5 = D,E
 
@@ -4341,7 +4341,7 @@ A] Peuvent être livrés en pharmacie sans ordonnance
 B] Peuvent présenter un risque pour la santé
 C] Ne nécessitent pas de surveillance médicale
 D] Sont de prescription obligatoire
-E] Sont des médicaments particulièrement couteux
+E] Sont des médicaments particulièrement coûteux
 
 Correction officielle - 2023 R Q18 = B,D
 
@@ -4351,9 +4351,9 @@ Correction officielle - 2023 R Q18 = B,D
 
 A] Contenir une prescription de lunettes de correction
 B] Comporter l'adresse du patient
-C] Etre sécurisée
-D] Etre simple
-E] Etre non renouvelable
+C] Être sécurisée
+D] Être simple
+E] Être non renouvelable
 
 Correction officielle - 2023 R Q19 = A,C,D,E
 
@@ -4496,8 +4496,8 @@ Correction officielle - 2023 R Q30 = A,B,C,D
 A] Sont virustatiques
 B] Doivent être utilisés en association
 C] Agissent sur différentes étapes de la multiplication du VIH
-D] Agissent aussi sur le Cytomegalovirus
-E] Préviennent la transmission matérno-foetale du VIH
+D] Agissent aussi sur le Cytomégalovirus
+E] Préviennent la transmission materno-foetale du VIH
 
 Correction officielle - 2023 R Q31 = A,B,C,E
 
@@ -4507,7 +4507,7 @@ Correction officielle - 2023 R Q31 = A,B,C,E
 
 A] Agit sur le Sars Cov 2
 B] Est virustatique
-C] Est utilisée dans la rétinite au cytomegalovirus
+C] Est utilisée dans la rétinite au cytomégalovirus
 D] Est indiqué pour prévenir les récidives des infections herpétiques
 E] Sa posologie doit être adaptée si insuffisance rénale
 
@@ -4541,9 +4541,9 @@ Correction officielle - 2023 R Q34 = A,C,E
 
 35. Parmi les anti-tussifs suivants, un seul a un effet analgésique potentiel, lequel?
 
-A] La chlorphenamine
-B] La codéthylline
-C] Le dextrométorphane
+A] La chlorphénamine
+B] La codéthyline
+C] Le dextrométhorphane
 D] La noscapine
 E] La prométhazine
 
@@ -4565,11 +4565,11 @@ Correction officielle - 2023 R Q36 = B
 
 37. Patient âgé de 63ans connu tabagique depuis 10 ans, a eu une angioplastie coronaire de l'artère interventriculaire depuis 2 ans. Quel traitement proposer? (1seule bonne réponse)
 
-A] acide acetylsalicylique
+A] acide acétylsalicylique
 B] ticagrelor
 C] acenocoumarol
 D] dabigatran
-E] association acide acetylsalicylique-clopidogrel
+E] association acide acétylsalicylique-clopidogrel
 
 Correction officielle - 2023 R Q37 = A
 
@@ -4601,7 +4601,7 @@ Correction officielle - 2023 R Q39 = C
 
 40. Parmi les traitements d'insuffisance cardiaque chronique, figure (1seule bonne réponse):
 
-A] antagoniste des récépteurs de l'angiotensine2
+A] antagoniste des récepteurs de l'angiotensine2
 B] amlodipine
 C] diltiazem
 D] trimétazidine
@@ -4614,9 +4614,9 @@ Correction officielle - 2023 R Q40 = A
 41. Effet rebond peut se voir avec (1seule bonne réponse):
 
 A] digoxine
-B] bétabloquant
+B] bêtabloquant
 C] inhibiteurs calciques
-D] antagoniste des récépteurs de l'angiotensine 2
+D] antagoniste des récepteurs de l'angiotensine 2
 E] aucune des propositions
 
 Correction officielle - 2023 R Q41 = B
@@ -4637,7 +4637,7 @@ Correction officielle - 2023 R Q42 = C
 
 43. Concernant la codéine
 
-A] se transforme en morphine par demethylation hépatique
+A] se transforme en morphine par déméthylation hépatique
 B] Entraine un risque de dépendance chez les toxicomanes
 C] Sa durée d'action est de 4h
 D] Contre-indiquée en cas d'asthme
@@ -4688,7 +4688,7 @@ Correction officielle - 2023 R Q46 = A,D,E
 A] Une cortico-dépendance
 B] Un diabète cortico-induit
 C] Une hypertension artérielle
-D] Une insuffisance surrénale aigue
+D] Une insuffisance surrénale aiguë
 E] Un syndrome de sevrage
 
 Correction officielle - 2023 R Q47 = A,D,E
@@ -4788,7 +4788,7 @@ Correction officielle - 2022 N Q4 = E
 A] Étudient la tolérance du médicament à long terme
 B] Représentent la première administration du médicament à l'homme
 C] Recherchent la dose maximale tolérée par l'homme
-D] Comportent des études de cancérogénèse
+D] Comportent des études de cancérogenèse
 E] Étudient l'efficacité du médicament chez l'homme
 
 Correction officielle - 2022 N Q5 = B,C
@@ -4833,8 +4833,8 @@ Correction officielle - 2022 N Q8 = A,E
 
 9. Une interaction médicamenteuse peut :
 
-A] Etre utilisée pour améliorer l'efficacité d'un traitement
-B] Etre la conséquence d'une modification de l'équilibre ionique
+A] Être utilisée pour améliorer l'efficacité d'un traitement
+B] Être la conséquence d'une modification de l'équilibre ionique
 C] Se faire lors de la phase de distribution d'un médicament
 D] Se faire lors de la phase de métabolisme d'un médicament
 E] Se faire lors de la phase d'élimination d'un médicament
@@ -4906,7 +4906,7 @@ Correction officielle - 2022 N Q14 = A,B,D
 15. la relation entre la prise d'un médicament et un effet indésirable est mise en évidence par l'étude de certains de ces éléments, lesquels ? :
 
 A] Le tableau clinique présenté par le patient
-B] L'évolution des troubles après l'arrêt du médicament (ression)
+B] L'évolution des troubles après l'arrêt du médicament (régression)
 C] L'évolution des troubles après réintroduction du médicament
 D] Le délai de survenue de l'événement par rapport à la prise médicamenteuse
 E] L'étude des caractéristiques chimiques du médicament
@@ -5076,7 +5076,7 @@ Correction officielle - 2022 N Q28 = B,C,E
 A] L'amoxicilline
 B] L'association Amoxicilline-Acide clavulanique
 C] La ceftriaxone
-D] La cefotaxime
+D] La céfotaxime
 E] L'Aciclovir
 
 Correction officielle - 2022 N Q29 = A,C,D,E
@@ -5389,8 +5389,8 @@ Correction officielle - 2021 N Q4 = B,D
 
 5. Les études chez l'animal faites avant le démarrage d'un essai clinique :
 
-A] Comportent des études de mutagénèse
-B] Comportent obligatoirement des études de cancérogénèse
+A] Comportent des études de mutagenèse
+B] Comportent obligatoirement des études de cancérogenèse
 C] Comportent des études de pharmacocinétique
 D] Permettent de déterminer la durée d'administration prévue chez l'homme
 E] Permettent de prédire dans tous les cas le risque de toxicité chez l'homme
@@ -5426,7 +5426,7 @@ Correction officielle - 2021 N Q7 = E
 8. Une interaction pharmacodynamique peut :
 
 A] Causer une diminution de l'effet d'un médicament
-B] Etre la conséquence d'une modification de l'équilibre ionique
+B] Être la conséquence d'une modification de l'équilibre ionique
 C] Se faire au niveau de la phase d'absorption d'un médicament
 D] Se faire au niveau de la phase de métabolisme d'un médicament
 E] Se faire au niveau d'un même récepteur
@@ -5775,7 +5775,7 @@ Correction officielle - 2021 N Q36 = C
 
 A] Garder la même dose du traitement
 B] Ajouter une fondaparinux
-C] Remplacer par acide acétyl salycilique à dose antiagrégante
+C] Remplacer par acide acétyl salicylique à dose antiagrégante
 D] Sauter une prise de l'antivitamine K
 E] proposer l'apixaban à la place de l'antivitamine K
 
@@ -5783,7 +5783,7 @@ Correction officielle - 2021 N Q37 = D,E
 
 # 2021 N Q38 - cas clinique en cardio
 
-38. Ticagrélor est indiqué dans :
+38. Ticagrelor est indiqué dans :
 
 A] la prévention primaire chez le diabétique
 B] l'infarctus de myocarde au delà de 12 mois
@@ -5822,7 +5822,7 @@ Correction officielle - 2021 N Q40 = A,D
 41. Contre-Indications des bêta-bloquants :
 
 A] hypertension artérielle
-B] Insuffisance cardiaque chronique logestive
+B] Insuffisance cardiaque chronique congestive
 C] Angor d'effort
 D] Syndrome de Raynaud
 E] Troubles de conduction
@@ -5834,7 +5834,7 @@ Correction officielle - 2021 N Q41 = D,E
 42. Indications des inhibiteurs calciques dihydropyridiniques :
 
 A] Trouble de rythme supraventriculaire
-B] Angor de prinzmétal
+B] Angor de Prinzmetal
 C] Syndrome de Raynaud
 D] Hypertension artérielle
 E] aucune
@@ -5931,7 +5931,7 @@ Correction officielle - 2021 N Q49 = C,D,E
 
 A] Certains d'entre eux ont un effet anxiolytique
 B] Corrigent les dérèglements dépressifs de l'humeur
-C] Comprennent la classe des inhibiteurs de la phosphodiesterase
+C] Comprennent la classe des inhibiteurs de la phosphodiestérase
 D] Comprennent la classe des inhibiteurs de la recapture de la sérotonine
 E] Nécessitent un certain délai pour donner un effet thérapeutique
 
@@ -5996,7 +5996,7 @@ Correction officielle - 2021 R Q4 = A,D
 A] Comportent des études de fertilité
 B] Comportent des études de pharmacodynamie
 C] Comportent des études de génotoxicité
-D] Comportent obligatoirement des études de cancérogénèse
+D] Comportent obligatoirement des études de cancérogenèse
 E] Permettent de prédire dans tous les cas le risque de toxicité chez l'homme
 
 Correction officielle - 2021 R Q5 = A,B,C
@@ -6631,11 +6631,11 @@ Correction officielle - 2020 N Q7 = A,B,C
 
 # 2020 N Q8 - Les interactions médicamenteuses
 
-8. Les intéractions pharmacocinétiques :
+8. Les interactions pharmacocinétiques :
 
 A] Peuvent se faire au niveau de la liaison protéique
 B] Peuvent augmenter la forme libre du médicament
-C] N’intéressent pas pas la phase de métabolisme des médicaments
+C] N’intéressent pas la phase de métabolisme des médicaments
 D] Peuvent causer une inefficacité du traitement
 E] Sont une incompatibilité physico-chimique entre les produits injectables
 
@@ -6670,7 +6670,7 @@ Correction officielle - 2020 N Q10 = A,B,C
 11. Le phénomène de 1er passage :
 
 A] Se fait essentiellement au niveau du foie
-B] Est surtout marqué pour les médicaments liposoluble
+B] Est surtout marqué pour les médicaments liposolubles
 C] Peut conduire à une perte importante du médicament.
 D] Comprend une étape de fixation protéique
 E] Fait partie de la phase d'absorption
@@ -6684,7 +6684,7 @@ Correction officielle - 2020 N Q11 = A,B,C,E
 A] Se fait par les enzymes du cytochrome P450
 B] Généralement aboutit à une inactivation du principe actif
 C] N'est pas influencé par le facteur génétique
-D] Se fait essentiellement alj niveau du rein
+D] Se fait essentiellement au niveau du rein
 E] Peut aboutir à des métabolites actifs
 
 Correction officielle - 2020 N Q12 = A,B,E
@@ -6715,7 +6715,7 @@ Correction officielle - 2020 N Q14 = A,B,C,E
 
 # 2020 N Q15 - Effets indésirables des médicaments et Pharmacovigilance
 
-15. Un effet indésirable par mécanisme idiosynchrasique :
+15. Un effet indésirable par mécanisme idiosyncrasique :
 
 A] N’est pas prévisible
 B] Nécessite une sensibilité préalable au médicament
@@ -6730,7 +6730,7 @@ Correction officielle - 2020 N Q15 = A,E
 16. Les médicaments de la contrefaçon :
 
 A] Sont la conséquence la reproduction frauduleuse d’un principe actif
-B] Peuvent contenir les bons principes actifs mais de façon sous-dosé
+B] Peuvent contenir les bons principes actifs mais de façon sous-dosée
 C] Peuvent ne contenir aucune trace du principe actif
 D] Respectent souvent les exigence de sécurité en matière de médicament
 E] Respectent souvent les exigence de qualité en matière de médicament
@@ -6852,7 +6852,7 @@ Correction officielle - 2020 N Q25 = B,D,E
 A] La biodisponibilité orale
 B] La biodisponibilité intraveineuse
 C] Le métabolisme hépatique des médicament
-D] L'augmentation du volume de distribution en cas d'œdèrnes
+D] L'augmentation du volume de distribution en cas d'œdèmes
 E] La compétition de fixation des toxines urémiques
 
 Correction officielle - 2020 N Q26 = A,C,D,E
@@ -6945,7 +6945,7 @@ Correction officielle - 2020 N Q33 = A,B,C
 
 34. Un patient de 70 ans est suivi pour une fibrose pulmonaire évoluée avec une insuffisance respiratoire, il se plaint d’une toux rebelle, quel (s) antitussif (s) non dépresseurs respiratoires pouvez-vous prescrire?
 
-A] La codeïne
+A] La codéine
 B] La codéthyline.
 C] Le dextrométhorphane
 D] La noscapine
@@ -6994,7 +6994,7 @@ Correction officielle - 2020 N Q37 = A,D
 38. L'acide acétylsalicylique à dose antiagrégante est indiqué dans :
 
 A] La prévention primaire chez le diabétique
-B] L' infarctus de myocarde
+B] L'infarctus de myocarde
 C] La fibrillation auriculaire
 D] La thrombose veineuse
 E] L'angioplastie coronaire
@@ -7008,7 +7008,7 @@ Correction officielle - 2020 N Q38 = B,E
 A] Agissent par le biais de l'antithrombine III
 B] Nécessitent une surveillance biologique
 C] Sont indiqués dans la fibrillation atriale valvulaire
-D] Sont contre indiqués dans l' insuffisance rénale sévère
+D] Sont contre indiqués dans l'insuffisance rénale sévère
 E] Ont un taux moindre d'hémorragie par rapport aux antivitamines K
 
 Correction officielle - 2020 N Q39 = E
@@ -7104,7 +7104,7 @@ Correction officielle - 2020 N Q46 = A,B,C,E
 A] La sélectivité de l’inhibition de la cyclo-oxygénase
 B] La durée de vie du médicament
 C] L’activité freinatrice de l’axe hypothalamo hypophysaire
-D] L' activité anti-inflammatoire du médicament
+D] L'activité anti-inflammatoire du médicament
 E] L'effet génomique dose-dépendant
 
 Correction officielle - 2020 N Q47 = A,B
@@ -7177,10 +7177,10 @@ Correction officielle - 2019 N Q2 = A,B,D
 
 3. Les études de pharmacodynamie:
 
-A] Etudient l'effet principal du médicament
-B] Etudient le mécanisme d'action du médicament
-C] Etudient les effets concomitants du médicament
-D] Etudient les effets tératogènes d'un médicament
+A] Étudient l'effet principal du médicament
+B] Étudient le mécanisme d'action du médicament
+C] Étudient les effets concomitants du médicament
+D] Étudient les effets tératogènes d'un médicament
 E] Se font en cas d'images histologiques suspectes en toxicologie réitérée
 
 Correction officielle - 2019 N Q3 = A,B,C
@@ -7201,7 +7201,7 @@ Correction officielle - 2019 N Q4 = A,B,C,D,E
 
 5. Les essais cliniques: (1 seule proposition est fausse)
 
-A] Etudient la tolérance du médicament chez l'homme
+A] Étudient la tolérance du médicament chez l'homme
 B] Se font chez des sujets non volontaires
 C] Se font chez des sujets sains
 D] Se font chez des sujets malades
@@ -7213,9 +7213,9 @@ Correction officielle - 2019 N Q5 = [pending]
 
 6. Les études chez l'animal requises obligatoirement avant le démarrage d'un essai clinique sont:
 
-A] Les études de cancérogénèse
+A] Les études de cancérogenèse
 B] Les études de fertilité
-C] Les études de mutagénèse
+C] Les études de mutagenèse
 D] Les études de pharmacocinétique
 E] Les études de pharmacodynamie
 
@@ -7391,7 +7391,7 @@ Correction officielle - 2019 N Q20 = A,B,C
 
 # 2019 N Q21 - Les règles générales de la prescription médicamenteuse
 
-21. Les médicaments non fistés :
+21. Les médicaments non listés :
 
 A] Ne sont pas dénués de risque si leur utilisation est prolongée
 B] Sont de prescription obligatoire
@@ -7429,8 +7429,8 @@ Correction officielle - 2019 N Q23 = A,C,D
 
 24. Les médicaments suivants sont tératogènes :
 
-A] L'acide valproique
-B] L'isotretinoine
+A] L'acide valproïque
+B] L'isotrétinoïne
 C] La carbamazepine
 D] Les anti-inflammatoires non stéroïdiens
 E] Les inhibiteurs de l'enzyme de conversion
@@ -7442,10 +7442,10 @@ Correction officielle - 2019 N Q24 = A,B,C
 25. Concernant le suivi thérapeutique pharmacologique:
 
 A] Il doit être fait pour tous les médicaments
-B] Le dosage du médicament se fat à l'etat d'équilibre des concentrations
+B] Le dosage du médicament se fat à l'état d'équilibre des concentrations
 C] Le temps prélèvement n'est pas à prendre en considération
 D] Peut concerner la concentration résiduelle
-E] Peut concernen concentration maximale (Cmax)
+E] Peut concerner la concentration maximale (Cmax)
 
 Correction officielle - 2019 N Q25 = B,D,E
 
@@ -7465,7 +7465,7 @@ Correction officielle - 2019 N Q26 = C,D,E
 
 27. Les diurétiques hyperkaliémiants sont :
 
-A] Le furosemide
+A] Le furosémide
 B] La spironolactone
 C] Le modamide
 D] L'hydrochlorothiazide
@@ -7479,9 +7479,9 @@ Correction officielle - 2019 N Q27 = B,C
 
 A] La pénicilline G
 B] La pénicilline M
-C] La céftriaxone
+C] La ceftriaxone
 D] L'Amoxicilline
-E] La cefotaxime
+E] La céfotaxime
 
 Correction officielle - 2019 N Q28 = C,E
 
@@ -7492,7 +7492,7 @@ Correction officielle - 2019 N Q28 = C,E
 A] Est une pénicilline V
 B] Est administrée par voie injectable uniquement
 C] Est efficace sur le Treponema pallidum (agent de la syphilis)
-D] Agit sur les bacilies Gram négative
+D] Agit sur les bacilles Gram négative
 E] Est éliminée par voie urinaire
 
 Correction officielle - 2019 N Q29 = B,C,E
@@ -7525,7 +7525,7 @@ Correction officielle - 2019 N Q31 = A,B,C,E
 
 32. Le Métronidazole est un imidazolé qui:
 
-A] Est bactericide
+A] Est bactéricide
 B] Agit par inhibition de la synthèse du peptidoglycane
 C] N'agit pas sur les anaérobies
 D] Agit sur l'amibiase
@@ -7549,8 +7549,8 @@ Correction officielle - 2019 N Q33 = A,B,D,E
 
 34. Parmi les anti-tussifs suivants lesquels sont narcotiques ?
 
-A] La codéthylline
-B] Le dextrométorphane
+A] La codéthyline
+B] Le dextrométhorphane
 C] La noscapine
 D] La pholcodine
 E] La chlorphénamine
@@ -7561,10 +7561,10 @@ Correction officielle - 2019 N Q34 = A,D
 
 35. Concernant les bronchodilatateurs, quelles sont les propositions exactes?
 
-A] Les béta-mimétiques de courte durée d'action sont utilisés comme traitement de fond.
-B] La voie orale des béta-mimétiques est plus efficace que la voie inhalée
-C] Les béta-mimétiques sont plus efficaces que les anti-cholinergiques
-D] La théophylline induit plus de tachycardies que les béta-mimétiques inhalés
+A] Les bêta-mimétiques de courte durée d'action sont utilisés comme traitement de fond.
+B] La voie orale des bêta-mimétiques est plus efficace que la voie inhalée
+C] Les bêta-mimétiques sont plus efficaces que les anti-cholinergiques
+D] La théophylline induit plus de tachycardies que les bêta-mimétiques inhalés
 E] Les anti-cholinergiques peuvent être prescrits en traitement de fond
 
 Correction officielle - 2019 N Q35 = C,D,E
@@ -7573,7 +7573,7 @@ Correction officielle - 2019 N Q35 = C,D,E
 
 36. Les antalgiques de niveau 2 sont:
 
-A] Paracetamol
+A] Paracétamol
 B] Nefopam
 C] Tramadol
 D] Codéine
@@ -7601,7 +7601,7 @@ A] dabigatran
 B] rivaroxaban
 C] antivitamine K
 D] clopidogrel
-E] acide acetylsalicylique
+E] acide acétylsalicylique
 
 Correction officielle - 2019 N Q38 = C
 
@@ -7612,7 +7612,7 @@ Correction officielle - 2019 N Q38 = C
 A] verapamil
 B] statine
 C] inhibiteur de l'enzyme de conversion
-D] acide acétyl salycilique
+D] acide acétyl salicylique
 E] fibrate
 
 Correction officielle - 2019 N Q39 = E
@@ -7625,7 +7625,7 @@ A] trinitrine
 B] antivitamine K
 C] diltiazem
 D] trimétazidine
-E] ẞ bloquant
+E] β bloquant
 
 Correction officielle - 2019 N Q40 = E
 
@@ -7648,7 +7648,7 @@ Correction officielle - 2019 N Q41 = B
 A] Infarctus de myocarde après 12 heures
 B] Angor instable
 C] Embolie pulmonaire grave
-D] Insuffisance cardiaque aigue
+D] Insuffisance cardiaque aiguë
 E] Accident vasculaire cérébral ischémique après 6 heures
 
 Correction officielle - 2019 N Q42 = C
@@ -7693,7 +7693,7 @@ Correction officielle - 2019 N Q45 = A,C,D,E
 
 46. Le sevrage d'une corticothérapie au long cours :
 
-A] Prévient l'insuffisance surrénale aigue quand il est progressif
+A] Prévient l'insuffisance surrénale aiguë quand il est progressif
 B] Prévient la corticodépendance quand il est brutal
 C] Se fait sans substitution si la cortisolémie < 5ng/dl
 D] Nécessite une substitution par hydrocortisone si la cortisolémie < 5ng/dl
@@ -7708,7 +7708,7 @@ Correction officielle - 2019 N Q46 = A,D
 A] Une ostéoporose
 B] Un diabète
 C] Une psychose
-D] Une insuffisance surrénale aigue
+D] Une insuffisance surrénale aiguë
 E] Une fragilité cutanée
 
 Correction officielle - 2019 N Q47 = A,B,C,D,E
@@ -7717,9 +7717,9 @@ Correction officielle - 2019 N Q47 = A,B,C,D,E
 
 48. Parmi les antiépileptiques suivants quels sont ceux qui sont des inducteurs enzymatiques ? :
 
-A] L'acide valproique
+A] L'acide valproïque
 B] La carbamazepine
-C] La phenytoine
+C] La phénytoïne
 D] Le phénobarbital
 E] Le felbamate
 
@@ -7769,11 +7769,11 @@ Correction officielle - 2019 R Q1 = B,C,D,E
 
 2. Les études de toxicologie animale :
 
-A] Comprennent des études cancérogénèse
+A] Comprennent des études cancérogenèse
 B] Comprennent des études en administration répétée
 C] Comprennent des études sur la fonction de reproduction
-D] Etudient la phase d'absorption du médicament chez l'animal
-E] Etudient la phase de distribution du médicament chez l'animal
+D] Étudient la phase d'absorption du médicament chez l'animal
+E] Étudient la phase de distribution du médicament chez l'animal
 
 Correction officielle - 2019 R Q2 = A,B,C
 
@@ -7781,10 +7781,10 @@ Correction officielle - 2019 R Q2 = A,B,C
 
 3. Les études de pharmacodynamie:
 
-A] Etudient l'effet principal du médicament
-B] Etudient le mécanisme d'action du médicament
-C] Etudient la phase d'absorption du médicament
-D] Etudient les effets toxiques d'un médicament
+A] Étudient l'effet principal du médicament
+B] Étudient le mécanisme d'action du médicament
+C] Étudient la phase d'absorption du médicament
+D] Étudient les effets toxiques d'un médicament
 E] Se font en cas d'images histologiques suspectes en toxicologie réitérée
 
 Correction officielle - 2019 R Q3 = A,B
@@ -7805,9 +7805,9 @@ Correction officielle - 2019 R Q4 = A,B,C,D
 
 5. Les essais cliniques:
 
-A] Sulvent la phase de découverte d'un médicament
-B] Etudient l'effet du médicament chez l'homme
-C] Etudient la tolérance du médicament chez l'homme
+A] Suivent la phase de découverte d'un médicament
+B] Étudient l'effet du médicament chez l'homme
+C] Étudient la tolérance du médicament chez l'homme
 D] Se font chez des sujets non volontaires
 E] Peuvent de faire chez des sujets sains
 
@@ -7820,8 +7820,8 @@ Correction officielle - 2019 R Q5 = B,C,E
 A] On étudie les paramètres pharmacodynamiques
 B] On fait des études de pharmacocinétique
 C] On fait une recherche de la dose efficace
-D] On fait des études de genotoxicité
-E] On fait des études de cancérogènèse
+D] On fait des études de génotoxicité
+E] On fait des études de cancérogenèse
 
 Correction officielle - 2019 R Q6 = A,B
 
@@ -7832,8 +7832,8 @@ Correction officielle - 2019 R Q6 = A,B
 A] Sont des essais faits in vitro
 B] Peuvent comprendre des enquêtes rétrospectives
 C] Sont des essais faits chez l'animal
-D] Etudient les effets indésirables les plus fréquents
-E] Determinent les effets indésirables d'un médicament après commercialisation
+D] Étudient les effets indésirables les plus fréquents
+E] Déterminent les effets indésirables d'un médicament après commercialisation
 
 Correction officielle - 2019 R Q7 = D
 
@@ -7851,7 +7851,7 @@ Correction officielle - 2019 R Q8 = A,D,E
 
 # 2019 R Q9 - Les interactions médicamenteuses
 
-9. Concernanant les associations médicamenteuses contre-indiquées (contre-indication absolue)
+9. Concernant les associations médicamenteuses contre-indiquées (contre-indication absolue)
 
 A] La prescription de cette association est déconseillée
 B] La prescription de cette association est possible dans certains cas
@@ -7875,11 +7875,11 @@ Correction officielle - 2019 R Q10 = B,C,D,E
 
 # 2019 R Q11 - Pharmacocinétique
 
-11. La phase galenique :
+11. La phase galénique :
 
 A] Est la phase de libération d'un principe actif à partir de la forme pharmaceutique.
 B] Est la phase de passage d'un principe actif de son site d'administration à la circulation générale.
-C] Estila phase de solubilisation d'un principe actif
+C] Est la phase de solubilisation d'un principe actif
 D] Comprend une étape de fixation protéique
 E] Fait partie de la phase d'absorption
 
@@ -7889,7 +7889,7 @@ Correction officielle - 2019 R Q11 = A,C,E
 
 12. Lors du métabolisme d'un médicament:
 
-A] Les métaboltes peuvent être actifs
+A] Les métabolites peuvent être actifs
 B] Le lieu privilégié de la biotransformation est le rein
 C] Le lieu privilégié de la biotransformation est le poumon
 D] Les médicaments peuvent être métabolisés par des réactions de phase 1
@@ -7914,10 +7914,10 @@ Correction officielle - 2019 R Q13 = A,B
 14. Concernant l'élimination d'un médicament, quelles sont les propositions justes?
 
 A] Le médicament peut être éliminé par la sueur
-B] Le medicament peut être éliminé par voie pulmonaire
+B] Le médicament peut être éliminé par voie pulmonaire
 C] Le médicament peut être éliminé par voie lactée
 D] Le médicament peut être éliminé sous forme active.
-E] La reabsorption tubulaire ne dépend pas du PH urinaire.
+E] La réabsorption tubulaire ne dépend pas du PH urinaire.
 
 Correction officielle - 2019 R Q14 = A,B,C,D
 
@@ -7935,13 +7935,13 @@ Correction officielle - 2019 R Q15 = A,B
 
 # 2019 R Q16 - Effets indésirables des médicaments et Pharmacovigilance
 
-16. Un effet indéstrable médicamenteux :
+16. Un effet indésirable médicamenteux :
 
 A] Est la première cause à évoquer devant une symptomatologie chez un patient
 B] Est toujours grave
 C] Peut être le résultat d'une réaction immuno-allergique
 D] Peut se manifester par une malformation congénitale
-E] Pertapparaitre spécifiquement chez certains patients
+E] Peut apparaitre spécifiquement chez certains patients
 
 Correction officielle - 2019 R Q16 = C,D,E
 
@@ -7949,10 +7949,10 @@ Correction officielle - 2019 R Q16 = C,D,E
 
 17. Une atteinte hépatique médicamenteuse :
 
-A] Peutêtre cytolytique
+A] Peut être cytolytique
 B] Peut être favorisée par une interaction médicamenteuse
 C] Est toujours symptomatique
-D] Peut être favo favorisé par un surdosage
+D] Peut être favorisé par un surdosage
 E] Se présente surtout sous forme d'une atteinte hépatique chronique
 
 Correction officielle - 2019 R Q17 = A,B,D
@@ -8072,18 +8072,18 @@ Correction officielle - 2019 R Q26 = C
 A] l'œdème cérébral
 B] le glaucome
 C] l'hypercalcémie majeure
-D] l'hyperaldosteronisme primaire
+D] l'hyperaldostéronisme primaire
 E] l'hypertension-intracrânienne
 
 Correction officielle - 2019 R Q27 = A,B,E
 
 # 2019 R Q28 - Antibiothérapie - Généralités
 
-28. Parmi ces mecanismes lequel n'est pas un mode d'action des antibiotiques ?
+28. Parmi ces mécanismes lequel n'est pas un mode d'action des antibiotiques ?
 
 A] L'inactivation enzymatique
 B] L'inhibition de la synthèse du peptidoglycane
-C] L'inhibition de la synthese protéique
+C] L'inhibition de la synthèse protéique
 D] L'inhibition de la synthèse de l'ADN
 E] L'inhibition de la synthèse de la membrane cytoplasmique
 
@@ -8091,13 +8091,13 @@ Correction officielle - 2019 R Q28 = A
 
 # 2019 R Q29 - Bêta-lactamines
 
-29. Parmiices molecules, laquelle n'est pas une amino-pénicilline ?
+29. Parmi ces molécules, laquelle n'est pas une amino-pénicilline ?
 
-A] La penicilline G
-B] La penicilline M
+A] La pénicilline G
+B] La pénicilline M
 C] L'Amoxicilline
 D] La ceftriaxone
-E] La penicilline V
+E] La pénicilline V
 
 Correction officielle - 2019 R Q29 = D
 
@@ -8118,7 +8118,7 @@ Correction officielle - 2019 R Q30 = A
 31. Parmi ces propositions laquelle est fausse pour la Ciprofloxacine (quinolone de 2ème génération) ?
 
 A] Agit par inhibition de la synthèse d'ADN
-B] Est bactericide
+B] Est bactéricide
 C] A un effet anti-pneumococcique
 D] A une très bonne absorption orale
 E] Peut provoquer une rupture tendineuse
@@ -8131,9 +8131,9 @@ Correction officielle - 2019 R Q31 = C
 
 A] Est une cycline
 B] Ne diffuse pas au niveau de la prostate
-C] Na aucun effet sur Pneumocystis jiroeicii
+C] Na aucun effet sur Pneumocystis jirovecii
 D] Peut provoquer une anémie a forte dose
-E] Peut être prescrit en cas de deficit en G6PD
+E] Peut être prescrit en cas de déficit en G6PD
 
 Correction officielle - 2019 R Q32 = D
 
@@ -8141,9 +8141,9 @@ Correction officielle - 2019 R Q32 = D
 
 33. Toutes ces propositions sont justes pour le Ganciclovir sauf une, laquelle ?
 
-A] Agit sur le virus de Himmunodeficience acquise (VIH)
-B] Agit sur herpes simplex virus
-C] Agit sur le cytomegalovirus
+A] Agit sur le virus de l'immunodéficience acquise (VIH)
+B] Agit sur herpès simplex virus
+C] Agit sur le cytomégalovirus
 D] Agit sur le virus de zona varicelle
 E] Est administre par voie intraveineuse
 
@@ -8153,11 +8153,11 @@ Correction officielle - 2019 R Q33 = A
 
 34. Parmi les anti tussifs suivants, un seul est d'action périphérique, lequel
 
-A] La codethyline
-B] Le dextrometorphane
+A] La codéthyline
+B] Le dextrométhorphane
 C] La noscapine
 D] La pholcodine
-E] La promethazine
+E] La prométhazine
 
 Correction officielle - 2019 R Q34 = E
 
@@ -8165,9 +8165,9 @@ Correction officielle - 2019 R Q34 = E
 
 35. Concernant les bronchodilatateurs, quelles sont les propositions exactes ?
 
-A] Les béta-mimétiques inhalés ne donnent pas de tachycardie.
+A] Les bêta-mimétiques inhalés ne donnent pas de tachycardie.
 B] Les anti-cholinergiques agissent sur les récepteurs muscariniques
-C] Les béta-mimétiques de longue durée d'action sont un traitement de fond
+C] Les bêta-mimétiques de longue durée d'action sont un traitement de fond
 D] Les anti-cholinergiques ne sont pas disponibles en nébulisation
 E] La théophylline peut provoquer des tremblements
 
@@ -8177,7 +8177,7 @@ Correction officielle - 2019 R Q35 = B,C,E
 
 36. Les antalgiques de niveau 1 sont:
 
-A] Paracetamol
+A] Paracétamol
 B] Nefopam
 C] Tramadol
 D] Codéine
@@ -8189,7 +8189,7 @@ Correction officielle - 2019 R Q36 = A,B,E
 
 37. Patient âgé de 66ans connu diabétique depuis 10 ans, a eu une angioplastie coronaire de l'artère circonflexe depuis 1 mois. Quel traitement proposer? (1 seule proposition est juste)
 
-A] acide acetylsalicylique
+A] acide acétylsalicylique
 B] clopidogrel
 C] digoxine
 D] dabigatran
@@ -8216,7 +8216,7 @@ Correction officielle - 2019 R Q38 = A
 A] nicorandil
 B] statine
 C] inhibiteur de l'enzyme de conversion
-D] béta bloquant
+D] bêta bloquant
 E] trimétazidine
 
 Correction officielle - 2019 R Q39 = C
@@ -8228,7 +8228,7 @@ Correction officielle - 2019 R Q39 = C
 A] Trinitrine
 B] verapamil
 C] diltiazem
-D] trimetazidine
+D] trimétazidine
 E] B bloquant
 
 Correction officielle - 2019 R Q40 = E
@@ -8276,7 +8276,7 @@ Correction officielle - 2019 R Q43 = A,B
 A] sont appelés aussi laxatifs purgatifs
 B] ont une action motrice uniquement
 C] sont utiles pour traiter une constipation occasionnelle
-D] ne peuvent pas provoquer de troubles hydro-éléctrolytiques
+D] ne peuvent pas provoquer de troubles hydro-électrolytiques
 E] peuvent provoquer une rectite
 
 Correction officielle - 2019 R Q44 = A,C,E
@@ -8300,8 +8300,8 @@ Correction officielle - 2019 R Q45 = A,B,C,D
 A] La rétention hydro-sodée
 B] L'ostéoporose
 C] Les réactions immuno-allergiques
-D] Le diabete
-E] L'insuffisance rénale aigue
+D] Le diabète
+E] L'insuffisance rénale aiguë
 
 Correction officielle - 2019 R Q46 = A,C,E
 
@@ -8309,7 +8309,7 @@ Correction officielle - 2019 R Q46 = A,C,E
 
 47. L'arrêt progressif d'une corticothérapie au long cours permet d'éviter :
 
-A] Une insuffisance surrénale aigue
+A] Une insuffisance surrénale aiguë
 B] Une hypertension artérielle
 C] Un syndrome de sevrage
 D] Un diabète cortico-induit
@@ -8321,9 +8321,9 @@ Correction officielle - 2019 R Q47 = A,C,E
 
 48. Concernant les antiépileptiques, quelles sont les propositions justes?
 
-A] L'acide valproique est un inducteur enzymatique
+A] L'acide valproïque est un inducteur enzymatique
 B] La carbamazepine est un inhibiteur enzymatique
-C] Its appartiennent tous à une seule génération
+C] Ils appartiennent tous à une seule génération
 D] Ils peuvent être indiqués dans certaines pathologies psychiatriques
 E] Ils agissent sur les canaux ioniques sodiques
 
@@ -8361,7 +8361,7 @@ Correction officielle - 2019 R Q50 = B,D,E
 
 1. On peut obtenir un médicament à partir (1 seule proposition est juste):
 
-A] Des études de toxicologie aigue
+A] Des études de toxicologie aiguë
 B] Des études de toxicologie chronique
 C] D'une plante
 D] Des essais thérapeutiques
@@ -8413,7 +8413,7 @@ A] Le médicament de l'étude est comparé au médicament de référence sur le 
 B] Le médicament peut être administré à des sujets malades
 C] On fait une recherche de la dose efficace
 D] On fait des études de génotoxicité
-E] On fait des études de cancérogènèse
+E] On fait des études de cancérogenèse
 
 Correction officielle - 2018 N Q5 = B
 
@@ -8424,7 +8424,7 @@ Correction officielle - 2018 N Q5 = B
 A] Comprennent une phase A
 B] Peuvent comprendre des enquêtes rétrospectives
 C] Sont les premiers essais faits chez l'homme
-D] Etudient les effets indésirables les plus fréquents
+D] Étudient les effets indésirables les plus fréquents
 E] Déterminent les effets indésirables d'un médicament après commercialisation
 
 Correction officielle - 2018 N Q6 = D
@@ -8495,7 +8495,7 @@ Correction officielle - 2018 N Q11 = E
 
 A] De la phase du métabolisme d'un médicament
 B] De la phase d'absorption d'un médicament
-C] Delélimination d'un médicament
+C] De l'élimination d'un médicament
 D] De la distribution d'un médicament
 E] De l'administration du médicament par voie intraveineuse
 
@@ -8613,7 +8613,7 @@ Correction officielle - 2018 N Q21 = A
 
 22. Lors de la prescription chez l'enfant (1 seule proposition est juste):
 
-A] Il faut adapter la dese du médicament à la clairance de la créatinine
+A] Il faut adapter la dose du médicament à la clairance de la créatinine
 B] Il faut penser aux modifications pharmacodynamiques du médicament chez l'enfant
 C] Il faut préférer la voie intra-veineuse pour administrer le médicament
 D] Les médicaments sans AMM pédiatrique sont privilégiés
@@ -8687,7 +8687,7 @@ Correction officielle - 2018 N Q27 = D
 
 A] Est un antifongique azolé
 B] A une bonne absorption digestive
-C] Permet de traiter une méningite à Cryptococcus neformans
+C] Permet de traiter une méningite à Cryptococcus neoformans
 D] Est efficace sur les aspergilloses
 E] Est éliminé essentiellement par voie biliaire
 
@@ -8709,9 +8709,9 @@ Correction officielle - 2018 N Q29 = B,D,E
 
 30. Le Cotrimoxazole :
 
-A] Est une association de Sulfamethoxazole - Trimethoprime
+A] Est une association de Sulfaméthoxazole - Triméthoprime
 B] Est prescrit en cas de méningite à listéria
-C] Traite la fièvre typhoide
+C] Traite la fièvre typhoïde
 D] Provoque des accidents toxiques hématologiques
 E] Peut être prescrit chez le nouveau-né
 
@@ -8722,7 +8722,7 @@ Correction officielle - 2018 N Q30 = A,B,C,D
 31. L'Aciclovir :
 
 A] Inhibe l'ADN-polymérase virale
-B] Agit sur l'Herpes simplex virus latent
+B] Agit sur l'Herpès simplex virus latent
 C] Est indiqué dans le traitement de l'encéphalite herpétique
 D] Est indiqué pour prévenir les récidives des infections herpétiques
 E] Est actif sur le virus de l'immunodéficience humaine (VIH)
@@ -8735,7 +8735,7 @@ Correction officielle - 2018 N Q31 = A,C,D
 
 A] Permet de traiter une méningite à pneumocoque
 B] A une élimination urinaire active
-C] Est prescrite de première intention en cas d'angines érythèmato-pultacées
+C] Est prescrite de première intention en cas d'angines érythémato-pultacées
 D] A une très bonne tolérance digestive
 E] Existe sous forme injectable
 
@@ -8793,7 +8793,7 @@ Correction officielle - 2018 N Q36 = A,B,C
 
 37. Un patient connu hypertendu, consulte pour palpitations. L'électrocardiogramme note une fibrillation atriale: quel traitement proposer ? (1 seule proposition est juste):
 
-A] Acide acetyl salicylique
+A] Acide acétyl salicylique
 B] clopidogrel
 C] antivitamine K
 D] fondaparinux
@@ -8803,12 +8803,12 @@ Correction officielle - 2018 N Q37 = C
 
 # 2018 N Q38 - cas clinique en cardio
 
-38. Concernant les Indications des béta bloquants: laquelle est juste ?
+38. Concernant les Indications des bêta bloquants: laquelle est juste ?
 
 A] hypertension artérielle pulmonaire
 B] Insuffisance cardiaque congestive
 C] Troubles de rythme
-D] Hypothroidie
+D] Hypothyroïdie
 E] Troubles de conduction auriculo-ventriculaire
 
 Correction officielle - 2018 N Q38 = C
@@ -8853,7 +8853,7 @@ Correction officielle - 2018 N Q41 = C
 
 42. Une patiente âgée de 60 ans connue diabétique, accuse un angor d'effort stable. Quel traitement proposer pour améliorer la symptomatologie? (1 seule proposition est juste):
 
-A] Bétabloquants
+A] Bêtabloquants
 B] Digoxine
 C] Inhibiteur de l'enzyme de conversion
 D] Clopidogrel
@@ -8904,7 +8904,7 @@ Correction officielle - 2018 N Q45 = C
 A] Anticoagulant
 B] Anti-infectieux
 C] Anti-allergique
-D] Immunosupresseur
+D] Immunosuppresseur
 E] Anti-inflammatoire
 
 Correction officielle - 2018 N Q46 = C,D,E
@@ -8916,7 +8916,7 @@ Correction officielle - 2018 N Q46 = C,D,E
 A] L'antécédent d'ulcère
 B] La forte posologie du traitement
 C] L'association aux corticoïdes
-D] L'association au paracetamol
+D] L'association au paracétamol
 E] L'association aux inhibiteurs de la pompe à proton
 
 Correction officielle - 2018 N Q47 = A,B,C

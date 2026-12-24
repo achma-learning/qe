@@ -63,7 +63,7 @@ Correction officielle - Normal 2025 Q3 = A,B,D
 
 A] Mélange alcool éther
 B] Bouin
-C] Glutaraldehyde
+C] Glutaraldéhyde
 D] Cytospray
 E] Formol
 
@@ -112,8 +112,8 @@ Correction officielle - Normal 2025 Q7 = A,B,C
 A] Un tératome mature pluri-tissulaire
 B] Un tératome immature pluri-tissulaire
 C] Un dysgerminome
-D] Un cystadenome séreux
-E] Un cystadenome mucineux
+D] Un cystadénome séreux
+E] Un cystadénome mucineux
 
 Correction officielle - Normal 2025 Q8 = A
 
@@ -131,7 +131,7 @@ Correction officielle - Normal 2025 Q9 = A,B,C,D,E
 
 # Normal 2025 Q10 - tumeur colo-rectale
 
-10. Une lésion polypoide colorectale :
+10. Une lésion polypoïde colorectale :
 
 A] Est une lésion macroscopique qui fait saillie dans la lumière colorectale
 B] Peut être de nature inflammatoire
@@ -520,7 +520,7 @@ Correction officielle - Normal 2025 Q41 = A,C,E
 A] Frottis de contrôle dans 3 mois
 B] Biopsie du col utérin dirigée sous colposcopie
 C] Réalisation des biopsies du col utérin à l'aveugle
-D] Réalisation d'une hysterectomie
+D] Réalisation d'une hystérectomie
 E] Phénotypage viral d'HPV
 
 Correction officielle - Normal 2025 Q42 = B,E
@@ -575,7 +575,7 @@ Correction officielle - Normal 2025 Q46 = C
 
 # Normal 2025 Q47 - Les tumeurs de la prostate
 
-47. Quel couple de marqueurs immunohistochimiques est utilisé pour confirmer le diagnostic un adenocarcinome prostatique acinaire ?
+47. Quel couple de marqueurs immunohistochimiques est utilisé pour confirmer le diagnostic un adénocarcinome prostatique acinaire ?
 
 A] CK7/CK20
 B] PSA/HER2
@@ -633,7 +633,7 @@ A] Cystadénome séreux
 B] Tératomes immatures
 C] Tumeur du sinus endodermique (tumeur du sac vitellin)
 D] Choriocarcinome
-E] Cystadenocarcinome mucineux
+E] Cystadénocarcinome mucineux
 
 Correction officielle - Normal 2024 Q1 = A
 
@@ -1498,7 +1498,7 @@ Correction probable - ratt 2024 Q22 = C,E
 23. L'hépatoblastome :
 
 A] Atteint surtout l'enfant
-B] Se caractérise par une augmentation sérique de la yGT (gamma GT)
+B] Se caractérise par une augmentation sérique de la γGT (gamma GT)
 C] Survient sur un foie sain
 D] L'imagerie est suffisante pour porter le diagnostic
 E] Se révèle par une hépatomégalie tumorale
@@ -1851,7 +1851,7 @@ Correction probable - Exceptionnelle 2024 Q1 = A,B,D,E
 
 A] Est plus fréquente qu’une tumeur primitive
 B] Est le plus souvent due à un néoplasme d’origine digestive
-C] Est le plus souvent multimodulaire
+C] Est le plus souvent multinodulaire
 D] Est rare
 E] Peut-être révélatrice d’un cancer
 
@@ -1876,7 +1876,7 @@ Correction probable - Exceptionnelle 2024 Q3 = A,C,D,E
 A] Fibrosarcoma
 B] Sarcome phyllode
 C] Carcinome mammaire de type non spécifique infiltrant
-D] Leibomyosarcoma
+D] Leiomyosarcoma
 E] Angiosarcoma
 
 Correction probable - Exceptionnelle 2024 Q4 = C
@@ -1897,7 +1897,7 @@ Correction probable - Exceptionnelle 2024 Q5 = A,B,C,D,E
 
 6. Lorsque une lésion mammaire est ACR 5 radiologiquement et le pathologiste répond mastopathie fibrokystique sur biopsie(QCU) :
 
-A] Il faudra rehospiser sous échographie pour obtenir un diagnostic de certitude
+A] Il faudra rebiopsier sous échographie pour obtenir un diagnostic de certitude
 B] Il faut donner un rendez-vous d’une année à la patiente
 C] Il faut faire une cytologie mammaire
 D] Il faut faire une mastectomie
@@ -1949,7 +1949,7 @@ A] Assure le diagnostic de certitude selon la classification de l’OMS 2019
 B] Participe avec les radiologues, chirurgiens et cancérologues à l’établissement de la démarche thérapeutique
 C] Précise dans les cas de chirurgie conservatrice l’étendu et les limites d’exérèse
 D] Fournit les éléments histopronostiques nécessaires à la prise en charge thérapeutique
-E] Évalue le statut Hef2
+E] Évalue le statut Her2
 
 Correction probable - Exceptionnelle 2024 Q10 = A,B,C,D,E
 
@@ -1995,7 +1995,7 @@ Correction probable - Exceptionnelle 2024 Q13 = A
 
 A] Antécédents familiaux de cancer de l’ovaire
 B] Mutations des gènes BRCA
-C] Nuliparité
+C] Nulliparité
 D] Hormonothérapie substitutive
 E] Syndrome de Lynch
 
@@ -2153,7 +2153,7 @@ A] Est une lésion précurseur de l’adénocarcinome œsophagien
 B] Est une complication de l’œsophagite peptique
 C] Touche surtout le 1 /3 supérieur œsophagien
 D] Son diagnostic nécessite la réalisation d’une endoscopie œsophagienne avec biopsie
-E] Est une métaphasie glandulaire de la muqueuse malpighienne
+E] Est une métaplasie glandulaire de la muqueuse malpighienne
 
 Correction probable - Exceptionnelle 2024 Q27 = A,B,D,E
 
@@ -2305,7 +2305,7 @@ Correction probable - Exceptionnelle 2024 Q39 = E
 
 40. Concernant l’adénocarcinome acinaire de la prostate :
 
-A] Naissé à partir des cellules luminales des glandes prostatiques
+A] Naît à partir des cellules luminales des glandes prostatiques
 B] Le dépistage se fait par dosage de la PSA urinaire et le toucher rectal
 C] La zone de prédilection est la zone centrale de la prostate
 D] Le diagnostic de certitude repose sur l’étude anatomopathologique
@@ -2780,7 +2780,7 @@ Correction officielle - Extraordinaire 2024 Q28 = A,B,C,E
 A] Le lymphome de MALT
 B] Le mélanome
 C] La tumeur stromale
-D] Carcinome epidermoide
+D] Carcinome épidermoïde
 E] L'adénocarcinome
 
 Correction officielle - Extraordinaire 2024 Q29 = A,E
@@ -2982,7 +2982,7 @@ Correction officielle - Extraordinaire 2024 Q45 = A,C,D,E
 46. Un patient âgé de 55 ans qui présente des poly-adénopathies chroniques cervicales, axillaires et inguinales. Qu'est-ce que vous conseillez le chirurgien concernant le prélèvement de ces poly-adénopathies :
 
 A] Privilégier le site inguinal
-B] Réaliser juste une cycloponction ganglionnaire
+B] Réaliser juste une cytoponction ganglionnaire
 C] Réaliser une biopsie exérèse d'une adénopathie cervicale
 D] Envoyer le prélèvement à l'état fixé par le formol 4%
 E] De fournir des renseignements cliniques complets
@@ -3082,7 +3082,7 @@ Correction officielle - Normal 2023 Q3 = A,B,C
 4. Les lésions mammaires dont l'exérèse doit être large sont :
 
 A] La tumeur phyllode
-B] L'adenomyoépithéliome
+B] L'adénomyoépithéliome
 C] La fibromatose
 D] L'adénofibrome
 E] Les kystes
@@ -3249,7 +3249,7 @@ Correction officielle - Normal 2023 Q17 = A,C,D,E
 
 18. Quel fixateur utilise-t-on pour un prélèvement d'une lésion mammaire infraclinique?
 
-A] Glutaraldehyde
+A] Glutaraldéhyde
 B] Cytospray
 C] Formol
 D] Mélange alcool ether
@@ -3600,7 +3600,7 @@ Correction officielle - Normal 2023 Q46 = A,C,D
 A] Est le plus fréquent des cancers de l'homme
 B] Le dépistage se fait par le dosage de PSA
 C] Le diagnostic se fait sur biopsies prostatiques et copeaux de résection
-D] La prostatectomie radicale permet d'évaluer les facteurs histopronotiques.
+D] La prostatectomie radicale permet d'évaluer les facteurs histopronostiques.
 E] L'immunohistochimie a un intérêt pour rattacher l'origine prostatique à un carcinome indifférencié
 
 Correction officielle - Normal 2023 Q47 = A,B,C,D,E
@@ -3610,7 +3610,7 @@ Correction officielle - Normal 2023 Q47 = A,B,C,D,E
 48. Le score de Gleason
 
 A] Basé uniquement sur des critères architecturaux
-B] Etabli par la somme des 2 grades les plus représentés au sein de la tumeur
+B] Établi par la somme des 2 grades les plus représentés au sein de la tumeur
 C] Comporte 5 grades de différenciation décroissante, numérotés de 1 à 5
 D] Tient compte des anomalies nucléaires et des mitoses
 E] Le score est établi uniquement sur biopsies
@@ -3925,7 +3925,7 @@ Correction officielle - Ratt 2023 Q23 = A,C,D
 
 24. Quel fixateur utilise-t-on pour un prélèvement d'une lésion mammaire infraclinique? (1 réponse est juste)
 
-A] Glutaraldehyde
+A] Glutaraldéhyde
 B] Cytospray
 C] Formol
 D] Mélange alcool éther
@@ -4096,7 +4096,7 @@ Correction officielle - Ratt 2023 Q37 = A,B,C,D,E
 A] Disparition de la couche basale
 B] Modifications nucléaires
 C] Modifications architecturales
-D] lly a des critères majeurs et mineurs
+D] Il y a des critères majeurs et mineurs
 E] IHC est toujours indiquée
 
 Correction officielle - Ratt 2023 Q38 = A,B,C,D
@@ -4105,7 +4105,7 @@ Correction officielle - Ratt 2023 Q38 = A,B,C,D
 
 39. Le carcinome urothélial papillaire
 
-A] Est une tumeur urotheliale superficielle
+A] Est une tumeur urothéliale superficielle
 B] Est une tumeur infiltrante d'emblée
 C] Ne récidive jamais
 D] Donne toujours des métastases
@@ -4154,7 +4154,7 @@ Correction officielle - Ratt 2023 Q42 = A,B,C,D,E
 43. Parmi les tumeurs urothéliales en général on peut citer
 
 A] papillome urothélial
-B] la néoplasie urotheliale de faible potentiel de malignité
+B] la néoplasie urothéliale de faible potentiel de malignité
 C] le carcinome urothélial papillaire de bas grade
 D] Le carcinome in situ
 E] Le carcinome infiltrant
@@ -4180,7 +4180,7 @@ Correction officielle - Ratt 2023 Q44 = A,B,C,D,E
 A] Est fréquent
 B] souvent multiple
 C] Le chorion est souvent infiltré
-D] Peut être polypoide
+D] Peut être polypoïde
 E] récidive souvent après exérèse
 
 Correction officielle - Ratt 2023 Q45 = D
@@ -4228,7 +4228,7 @@ Correction officielle - Ratt 2023 Q48 = A,B,D
 A] La biopsie est le premier geste à faire
 B] Le dosage des marqueurs tumoraux est utile
 C] La cryptorchidie augmente le risque de survenue
-D] Il  faut chercher des antécédents personnels ou familiaux de TG
+D] Il faut chercher des antécédents personnels ou familiaux de TG
 E] La grosse bourse est le signe clinique essentiel
 
 Correction officielle - Ratt 2023 Q49 = B,C,D,E
@@ -4711,7 +4711,7 @@ Correction officielle - Normal 2022 Q38 = C
 
 A] Cytokératine 20
 B] CD20
-C] Cytokeratine 7
+C] Cytokératine 7
 D] CD3
 E] PS100
 
@@ -4796,7 +4796,7 @@ Correction officielle - Normal 2022 Q45 = B
 A] Une infection HPV
 B] Une bilharziose
 C] Un statut BRCA positif
-D] Une endobrachyoesophage
+D] Une endobrachyœsophage
 E] Une drépanocytose
 
 Correction officielle - Normal 2022 Q46 = D
@@ -4873,7 +4873,7 @@ A] Antécédents familiaux de cancer de l'ovaire
 B] Mutations des gènes BRCA
 C] Hormonothérapie substitutive
 D] Syndrome de Lynch
-E] Nuliparité
+E] Nulliparité
 
 Correction officielle - Normal 2021 Q2 = A,B,C,D,E
 
@@ -5059,7 +5059,7 @@ Correction officielle - Normal 2021 Q17 = A,B,D
 
 # Normal 2021 Q18 - tumeur colo-rectale
 
-18. Que signaler dans le compte rendu anatomopathologique d'un adénome rectal cancerisé?
+18. Que signaler dans le compte rendu anatomopathologique d'un adénome rectal cancérisé?
 
 A] Profondeur de l'invasion de la sous-muqueuse Si> 1 mm
 B] Grade de cancer
@@ -5155,7 +5155,7 @@ Correction officielle - Normal 2021 Q25 = B,C,D,E
 
 # Normal 2021 Q26 - Tumeur rénale
 
-26. Vous recevez au laboratoire une pièce de néphrectomie pour tumeur rénale. A la coupe, la tumeur mesure 6 cm et est de couleur beige-brûnatre homogène, A ce stade, quels sont les 2 diagnostics les plus probables ?
+26. Vous recevez au laboratoire une pièce de néphrectomie pour tumeur rénale. A la coupe, la tumeur mesure 6 cm et est de couleur beige-brunâtre homogène, A ce stade, quels sont les 2 diagnostics les plus probables ?
 
 A] Un carcinome chromophobe
 B] Un carcinome tubulo-papillaire
@@ -5257,7 +5257,7 @@ A] Glandes, tubes et massifs cribriformes
 B] Boyaux de cellules polygonales jointives avec globes cornées
 C] Faisceaux enchevêtrés de cellules fusocellulaire à éosinophile avec des vacuoles périnucléaires
 D] Amas diffuse de cellules monotones avec lésions lympho-épithéliales
-E] Epithélium malpighien avec des amas de cartilage
+E] Épithélium malpighien avec des amas de cartilage
 
 Correction officielle - Normal 2021 Q34 = A
 
@@ -5571,7 +5571,7 @@ Correction officielle - Normal 2020 Q9 = B,C,D,E
 
 A] Mélange alcool ether
 B] Bouin.
-C] Glutaraldehyde
+C] Glutaraldéhyde
 D] Cytospray
 E] Formol tamponné neutre à 4%
 
@@ -5759,7 +5759,7 @@ Correction officielle - Normal 2020 Q25 = A,B,D,E
 
 # Normal 2020 Q26 - Tumeur rénale
 
-26. Vous recevez au laboratoire une pièce de néphrectomie pour tumeur rénale. A la coupe, la tumeur mesure 7 cm et est de couleur beige-brûnatre homogène, A ce stade, quels sont les 2 diagnostics les plus probables?
+26. Vous recevez au laboratoire une pièce de néphrectomie pour tumeur rénale. A la coupe, la tumeur mesure 7 cm et est de couleur beige-brunâtre homogène, A ce stade, quels sont les 2 diagnostics les plus probables?
 
 A] Un carcinome chromophobe
 B] Un carcinome tubulo-papillaire
@@ -6029,7 +6029,7 @@ A] Glandes, tubes et massifs cribriformes
 B] Boyaux de cellules polygonales jointives avec globes cornées
 C] Faisceaux enchevêtrés de cellules fusocellulaire à éosinophile avec des vacuoles périnucléaires
 D] Amas diffuse de cellules monotones avec lésions lympho-épithéliales
-E] Epithélium malpighien avec des amas de cartilage
+E] Épithélium malpighien avec des amas de cartilage
 
 Correction officielle - Normal 2020 Q48 = A
 
@@ -6077,7 +6077,7 @@ Correction officielle - Normal 2019 Q1 = C,E
 
 2. Quel est le type histopathologique le plus fréquent des sarcomes du sein?
 
-A] Leiomyosarcome
+A] Léiomyosarcome
 B] Fibrosarcome
 C] Angiosarcome
 D] Rhabdomyosarcome
@@ -6115,7 +6115,7 @@ Correction officielle - Normal 2019 Q4 = B
 
 A] La localisation
 B] L'architecture tubulaire
-C] Les atypies nucleaires des cellules tumorales
+C] Les atypies nucléaires des cellules tumorales
 D] L'index mitotique
 E] La présence d'emboles vasculaires
 
@@ -6174,7 +6174,7 @@ Correction officielle - Normal 2019 Q9 = A,B,D
 10. Quelles sont les lésions précancéreuses du cancer colorectal :
 
 A] La maladie de crohn
-B] La rectocolite ulcéro-hemorragique
+B] La rectocolite ulcéro-hémorragique
 C] L'adénome tubulo-villeux en dysplasie de haut grade
 D] La colite infectieuse
 E] La colite iatrogène
@@ -6210,7 +6210,7 @@ Correction officielle - Normal 2019 Q12 = A,B,C,D,E
 13. Le polype adénomateux:
 
 A] Est une lésion épithéliale de nature inflammatoire
-B] Est susceptible d'évoluer vers un adenocarcinome
+B] Est susceptible d'évoluer vers un adénocarcinome
 C] Peut présenter des anomalies architecturales et cytologiques à des degrés variables
 D] Sa prévalence diminue avec l'âge
 E] La consommation excessive de viande rouge est un facteur protecteur
@@ -6307,7 +6307,7 @@ Correction officielle - Normal 2019 Q20 = B,C,D
 
 A] Un index mitotique élevé
 B] Des noyaux à chromatine dispersée
-C] Des celiules qui ressemblent aux lymphocytes
+C] Des cellules qui ressemblent aux lymphocytes
 D] Un rapport nucléocytoplasmique élevé
 E] Des globes cornés
 
@@ -6317,7 +6317,7 @@ Correction officielle - Normal 2019 Q21 = A,B,C,D
 
 22. L'adénocarcinome pulmonaire primitif:
 
-A] Peut poser le problème de diagnostic différentiel avec une métastase d'un adenocarcinome mammaire
+A] Peut poser le problème de diagnostic différentiel avec une métastase d'un adénocarcinome mammaire
 B] Se présente toujours sous forme de nodules multiples
 C] Exprime le plus souvent l'anticorps anti-TTF1
 D] Exprime l'anticorps anti-CK7
@@ -6357,7 +6357,7 @@ A] Dépend du stade
 B] Dépend du type histologique
 C] Est meilleur pour le lymphome hodgkinien nodulaire à déplétion lymphocytaire
 D] Dépend de la classification Ann Arbor
-E] Dépond de l'état général du patient
+E] Dépend de l'état général du patient
 
 Correction officielle - Normal 2019 Q25 = A,B,C,D,E
 
@@ -6378,7 +6378,7 @@ Correction officielle - Normal 2019 Q26 = D
 27. Dans ce cas, vous trouverez à l'examen histologique : (1 réponse attendue)
 
 A] Une prolifération tumorale fusocellulaire
-B] Des boyaux de cellules jointives avec des globes comnées
+B] Des boyaux de cellules jointives avec des globes cornées
 C] Un infiltrat de cellules lymphomateuses
 D] Une prolifération riche en cellules en bague à chatons
 E] Une prolifération à cellules claires
@@ -6427,9 +6427,9 @@ Correction officielle - Normal 2019 Q30 = A
 
 A] L'angiomyolipome
 B] L'adénome papillaire
-C] L'adénome métanephrique
+C] L'adénome métanéphrique
 D] L'oncocytome
-E] Le néphrome mesoblastique
+E] Le néphrome mésoblastique
 
 Correction officielle - Normal 2019 Q31 = D
 
@@ -6439,7 +6439,7 @@ Correction officielle - Normal 2019 Q31 = D
 
 A] Un Dysgerminome
 B] Un Tératome
-C] Un Cystadenocarcinome
+C] Un Cystadénocarcinome
 D] Un Lymphome
 E] Un Sarcome
 
@@ -6557,9 +6557,9 @@ Correction officielle - Normal 2019 Q41 = C
 
 42. Vous décidez de faire une étude immunohistochimique pour vous aider dans votre diagnostic. Quel est le premier panel d'anticorps que vous allez utiliser ? (2 réponses attendues)
 
-A] Cytokeratine20
+A] Cytokératine 20
 B] CD20
-C] Cytokeratine7
+C] Cytokératine 7
 D] CD3
 E] Ki67
 
@@ -6569,9 +6569,9 @@ Correction officielle - Normal 2019 Q42 = B,D
 
 43. Quel est l'anticorps qui sera positif ?
 
-A] Cytokeratine20
+A] Cytokératine 20
 B] CD20
-C] Cytokeratine7
+C] Cytokératine 7
 D] CD3
 E] Ki67
 
@@ -6693,10 +6693,10 @@ Correction officielle - Ratt 2019 Q2 = A
 
 3. Vous recevez au laboratoire une pièce de kystectomie ovarienne, A l'ouverture elle est uniloculaire à contenu gélatineux collant. Quel est votre premier diagnostic à l'étape macroscopique ?
 
-A] Cystadenome séreux
-B] Cystadenocarcinome séreux
-C] Cystadénome endométrioide
-D] Cystadenome mucineux
+A] Cystadénome séreux
+B] Cystadénocarcinome séreux
+C] Cystadénome endométrioïde
+D] Cystadénome mucineux
 E] Tumeur de la granulosa juvénile
 
 Correction officielle - Ratt 2019 Q3 = D
@@ -6707,7 +6707,7 @@ Correction officielle - Ratt 2019 Q3 = D
 
 A] Un revêtement de type intestinal
 B] Un revêtement de type tubaire
-C] Un revêtement de type endometrial
+C] Un revêtement de type endométrial
 D] Un revêtement de type transitionnel
 E] Une prolifération monomorphe à noyau ovalaire incisuré
 
@@ -6717,10 +6717,10 @@ Correction officielle - Ratt 2019 Q4 = A
 
 5. Vous recevez au laboratoire une pièce d'ovariectomie pour tumeur ovarienne de 10 cm chez une patiente de 60 ans. A l'ouverture, la tumeur est solido-kystique, friable, hémorragique et nécrotique avec des végétations endo et exo-kystiques. Le liquide est clair, eau de roche. Quel est votre premier diagnostic à l'étape macroscopique ?
 
-A] Cystadenome séreux
-B] Cystadenocarcinome séreux
-C] Cystadenome endométrioîde
-D] Cystadenome mucineux
+A] Cystadénome séreux
+B] Cystadénocarcinome séreux
+C] Cystadénome endométrioïde
+D] Cystadénome mucineux
 E] Tumeur de la granulosa juvénile
 
 Correction officielle - Ratt 2019 Q5 = B
@@ -6741,8 +6741,8 @@ Correction officielle - Ratt 2019 Q6 = E
 
 7. Vous recevez au laboratoire une pièce de kystectomie ovarienne d'une jeune femme de 30 ans, A l'ouverture elle comporte un contenu pilo-sébacé. L'étude histologique retrouve de nombreux tissus exclusivement matures. Quel est votre diagnostic?
 
-A] Un cystadenome séreux
-B] Un cystadenome mucineux
+A] Un cystadénome séreux
+B] Un cystadénome mucineux
 C] Un tératome mature pluri-tissulaire
 D] Un tératome immature pluri-tissulaire
 E] Un dysgerminome
@@ -6811,7 +6811,7 @@ Correction officielle - Ratt 2019 Q12 = B,C,E
 
 # Ratt 2019 Q13 - Méthodes d’étude et de prélèvement des organes lymphoïdes
 
-13. Vous recevez au laboratoire un ganglion pour examen anatomopathologique. A la coupe, le ganglion presente un aspect en chair de poisson. Vous pensez, en premier, à un(e):
+13. Vous recevez au laboratoire un ganglion pour examen anatomopathologique. A la coupe, le ganglion présente un aspect en chair de poisson. Vous pensez, en premier, à un(e):
 
 A] Carcinome
 B] Tératome
@@ -6823,7 +6823,7 @@ Correction officielle - Ratt 2019 Q13 = D
 
 # Ratt 2019 Q14 - Méthodes d’étude et de prélèvement des organes lymphoïdes
 
-14. L'examen histologique est en faveur de votre diagnostic de présemption. Vous décidez de le confirmer par le biais d'un examen immunohistochimique. Que demandez- vous première intention? (2réponses justes):
+14. L'examen histologique est en faveur de votre diagnostic de présomption. Vous décidez de le confirmer par le biais d'un examen immunohistochimique. Que demandez- vous première intention? (2réponses justes):
 
 A] CK7
 B] CD3
@@ -6847,7 +6847,7 @@ Correction officielle - Ratt 2019 Q15 = E
 
 # Ratt 2019 Q16 - Lymphomes non hodgkiniens
 
-16. Devant une suspicion de lymphome lymphoblastique B, quels sont les 2 examens immunohistochmiques que vous allez demander pour le diagnostic ?
+16. Devant une suspicion de lymphome lymphoblastique B, quels sont les 2 examens immunohistochimiques que vous allez demander pour le diagnostic ?
 
 A] Bcl1
 B] Tdt
@@ -6936,7 +6936,7 @@ Correction officielle - Ratt 2019 Q22 = B,C,D
 A] Un lymphome
 B] Un carcinome épidermoïde
 C] Un mélanome
-D] Un adenocarcinome
+D] Un adénocarcinome
 E] Un sarcome
 
 Correction officielle - Ratt 2019 Q23 = B
@@ -6985,7 +6985,7 @@ A] Dépend du stade
 B] Dépend du type histologique
 C] Est meilleur pour le lymphome hodgkinien nodulaire à déplétion lymphocytaire
 D] Dépend de la classification Ann Arbor
-E] Dépond de l'état général du patient
+E] Dépend de l'état général du patient
 
 Correction officielle - Ratt 2019 Q27 = A,B,C,D,E
 
@@ -7005,7 +7005,7 @@ Correction officielle - Ratt 2019 Q28 = B,D
 
 29. Quelles techniques supplémentaires peut-on utilisé dans l'étude des ganglions:
 
-A] Etude bactériologique en cas de suspicion de maladie infectieuse
+A] Étude bactériologique en cas de suspicion de maladie infectieuse
 B] Conservation dans le bouin en cas de maladie de surcharge
 C] La fixation immédiate au formol en cas de suspicion de lymphome
 D] Le recours à la biologie moléculaire en cas de suspicion de lymphome
@@ -7021,7 +7021,7 @@ A] Est une maladie curable
 B] Le début est souvent stéréotypé
 C] Nécessite un bilan d'extension complet
 D] De stade d'Ann Arbor détermine le pronostic et les indications thérapeutiques.
-E] Nécessite le court à l'immunohistochime
+E] Nécessite le court à l'immunohistochimie
 
 Correction officielle - Ratt 2019 Q30 = A,B,C,D,E
 
@@ -7093,7 +7093,7 @@ A] Est le type le plus fréquent 80%
 B] Est fait de 75% des structures glandulaires
 C] Comporte des Digitations munis d'un axe conjonctif
 D] Sa surface reproduit les villosités intestinales
-E] Risque de cancerisé
+E] Risque de cancérisé
 
 Correction officielle - Ratt 2019 Q36 = A,B,E
 
@@ -7337,7 +7337,7 @@ A] L'expression immunohistochimique des cellules tumorales à l'anticorps anti T
 B] Les renseignements cliniques sont importants pour l'orientation diagnostic
 C] L'origine primitive de la tumeur est suspectée
 D] L'origine métastatique de la tumeur est suspectée
-E] L'expression immunohistochimique de l'anticorps anti TTF1 oriente Vers un adenocarcinome pulmonaire primitif
+E] L'expression immunohistochimique de l'anticorps anti TTF1 oriente Vers un adénocarcinome pulmonaire primitif
 
 Correction officielle - Normal 2018 Q6 = A,B,C,D,E
 
@@ -7358,7 +7358,7 @@ Correction officielle - Normal 2018 Q7 = A,E
 8. Le lymphome de hodgkin
 
 A] Est une maladie incurable.
-B] Nécessite le recours à l'immunohistochime pour poser le diagnostic
+B] Nécessite le recours à l'immunohistochimie pour poser le diagnostic
 C] Est caractérisé par une Prolifération de cellules tumorales de Reed Sternberg et/ou variante au sein d'une population cellulaire réactionnelle non néoplasiques
 D] Peut s'associer à une tuberculose ganglionnaire
 E] Diagnostic est essentiellement HISTOPATHOLOGIQUE
@@ -7445,7 +7445,7 @@ A] Dépend du stade
 B] Dépend du type histologique
 C] Est meilleur pour le lymphome hodgkinien nodulaire à prédominance lymphocytaire
 D] Est de bon pronostic lorsqu'on a une atteinte médullaire osseuse
-E] Dépond de l'état général du patient
+E] Dépend de l'état général du patient
 
 Correction officielle - Normal 2018 Q15 = A,B,C,E
 
@@ -7511,7 +7511,7 @@ Correction officielle - Normal 2018 Q20 = A,C,D,E
 
 # Normal 2018 Q21 - tumeur colo-rectale
 
-21. Que signaler dans le compte rendu anatomopathologique d'un adénome rectal cancerisé?
+21. Que signaler dans le compte rendu anatomopathologique d'un adénome rectal cancérisé?
 
 A] Profondeur de l'invasion de la sous-muqueuse Si> 1 mm
 B] Grade de cancer
@@ -7550,7 +7550,7 @@ Correction officielle - Normal 2018 Q23 = A,C,D,E
 24. Les Facteurs prédictifs moléculaires de réponse thérapeutique dans le cancer colorectal
 
 A] Recherche des mutations du gène KRAS
-B] Recherche des mutations du gène EGRF
+B] Recherche des mutations du gène EGFR
 C] Recherche des mutations du gène ALK
 D] Détermine le statut MSI (microsatellite instable)
 E] Recherche des mutations du gène BRCA1
@@ -7727,7 +7727,7 @@ Correction officielle - Normal 2018 Q38 = B
 
 # Normal 2018 Q39 - Lymphomes non hodgkiniens
 
-39. Dans ce cas, quelle est la celiule d'origine?
+39. Dans ce cas, quelle est la cellule d'origine?
 
 A] Le centroblaste
 B] Le centrocyte
@@ -7780,7 +7780,7 @@ Correction officielle - Normal 2018 Q42 = B,C,D
 A] Un lymphome
 B] Un carcinome épidermoïde
 C] Un mélanome
-D] Un adenocarcinome
+D] Un adénocarcinome
 E] Un sarcome
 
 Correction officielle - Normal 2018 Q43 = B
@@ -7814,7 +7814,7 @@ Correction officielle - Normal 2018 Q45 = B
 46. Vous recevez au laboratoire une pièce d'oesophagectomie pour une tumeur œsophagienne du 1/3 inférieur. Les 2 principales étiologies auxquels vous pensez en premier sont ?
 
 A] Un carcinome épidermoïde
-B] Un adenocarcinome
+B] Un adénocarcinome
 C] Un lymphome
 D] Un mélanome
 E] Une tumeur stromale
@@ -7838,7 +7838,7 @@ Correction officielle - Normal 2018 Q47 = A
 48. Dans le cancer de l'œsophage, l'Hélicobacter pylori est incriminé dans ?
 
 A] L'adénocarcinome
-B] Le leiomyosarcome
+B] Le léiomyosarcome
 C] Le carcinome épidermoïde
 D] Le lymphome de Malt
 E] Une tumeur stromale
@@ -8061,7 +8061,7 @@ A] L'absence d'expression immunohistochimique des cellules tumorales à l'antico
 B] Les renseignements cliniques sont importants pour l'orientation diagnostique
 C] L'origine primitive de la tumeur est suspectée
 D] L'origine métastatique de la tumeur est suspectée
-E] L'expression immunohistochimique de l'anticorps anti TTF1 oriente vers un adenocarcinome pulmonaire primitif
+E] L'expression immunohistochimique de l'anticorps anti TTF1 oriente vers un adénocarcinome pulmonaire primitif
 
 Correction officielle - Normal 2017 Q16 = B,C,D,E
 
@@ -8228,7 +8228,7 @@ Correction officielle - Normal 2017 Q29 = A,B,C,D
 A] Est défini par une désorganisation architecturale associée à des atypies cytonucléaires
 B] Peut être d'architecture villeuse
 C] Est une lésion épithéliale de nature inflammatoire
-D] Est susceptible d'évoluer vers un adenocarcinome infiltrant
+D] Est susceptible d'évoluer vers un adénocarcinome infiltrant
 E] Peut s'accompagner d'une dysplasie de haut grade
 
 Correction officielle - Normal 2017 Q30 = A,B,D,E
@@ -8312,7 +8312,7 @@ Correction officielle - Normal 2017 Q36 = A,B,E
 A] Se caractérise par une instabilité des microsatellites
 B] Prédispose aux cancers colorectaux
 C] Est due à une mutation du gène APC
-D] Evolue vers une cancérisation inéluctable
+D] Évolue vers une cancérisation inéluctable
 E] Peut être traitée par une colectomie large
 
 Correction officielle - Normal 2017 Q37 = B,C,D,E
@@ -8322,7 +8322,7 @@ Correction officielle - Normal 2017 Q37 = B,C,D,E
 38. Le Rôle du pathologiste dans la prise en charge des cancers colorectaux est:
 
 A] De poser le diagnostic positif
-B] De foumir les éléments pronostiques nécessaires à la prise en charge thérapeutique
+B] De fournir les éléments pronostiques nécessaires à la prise en charge thérapeutique
 C] De Fournir les éléments prédictifs moléculaires de réponses thérapeutiques
 D] De dépister des lésions précancéreuses
 E] De déterminer le statut MSI (instabilité micro satellitaire)
@@ -8333,7 +8333,7 @@ Correction officielle - Normal 2017 Q38 = A,B,C,D,E
 
 39. Le cancer colorectal
 
-A] Est dominé par Le carcinome épidermoide
+A] Est dominé par Le carcinome épidermoïde
 B] Nécessite une prise en charge thérapeutique multidisciplinaire
 C] Peut être sporadique
 D] Peut survenir chez les patients atteints de rectocolite ulcéro hémorragique
@@ -8343,7 +8343,7 @@ Correction officielle - Normal 2017 Q39 = B,C,D,E
 
 # Normal 2017 Q40 - tumeur colo-rectale
 
-40. Les prélèvements réalisés devant une pièce de résection rectale pour un adenocarcinome du moyen rectum sont:
+40. Les prélèvements réalisés devant une pièce de résection rectale pour un adénocarcinome du moyen rectum sont:
 
 A] La limite de résection proximale
 B] La limite de résection distale
@@ -8420,7 +8420,7 @@ Correction officielle - Normal 2017 Q45 = C,D,E
 A] Peut être découvert lors du suivi d'un malade cirrhotique
 B] Peut être retrouvé chez un patient ayant été traité pour un cancer colorectal
 C] Peut naitre de n'importe quel constituant du parenchyme hépatique
-D] Peut correspondre à un cystadenome biliaire
+D] Peut correspondre à un cystadénome biliaire
 E] Peut correspondre à un hépatocholangiocarcinome
 
 Correction officielle - Normal 2017 Q46 = A,B,C,E

@@ -229,7 +229,7 @@ Correction officielle - Rattrapage 2026 Q17 = D
 
 # Rattrapage 2026 Q18 - Dermato
 
-18. Un patient de 30 ans présente une keratodermie plantaire psoriasiforme. Vous pouvez prescrire
+18. Un patient de 30 ans présente une kératodermie plantaire psoriasiforme. Vous pouvez prescrire
 
 A] Bétaméthasone dipropionate ; Diprolène pommade
 B] Hydrocortisone crème Hydracort crème
@@ -256,7 +256,7 @@ Correction officielle - Rattrapage 2026 Q19 = A,C
 20. Le vaccin contre le rotavirus :
 
 A] Prévient la déshydratation sévère
-B] Evite les formes graves de la maladie
+B] Évite les formes graves de la maladie
 C] Peut être donné à un enfant âgé de moins de 3 mois
 D] Est inclus dans le programme national d'immunisation
 E] Est donné par voie orale.
@@ -315,8 +315,8 @@ Correction officielle - Rattrapage 2026 Q24 = A,B,E
 
 25. Quelle stratégie thérapeutique pour un patient asthmatique avec symptômes diurnes moins de 2 fois par semaines et nocturnes moins d’une fois par mois.
 
-A] Association béta 2 mimétique et corticoïde inhalé en cas de gène
-B] Association béta 2 mimétique et corticoïde inhalé en maintenance
+A] Association bêta 2 mimétique et corticoïde inhalé en cas de gène
+B] Association bêta 2 mimétique et corticoïde inhalé en maintenance
 C] Béta2 mimétique de longue durée d’action seul en maintenance
 D] Béta2 mimétique de courte durée d’action seul en cas de gène
 E] Corticothérapie orale à faible dose en maintenance
@@ -343,13 +343,13 @@ A] Corticothérapie systémique
 B] ERPK 4 2 comprimés par jour en une prise le matin
 C] ERPK 4 1 comprimé deux fois par jour : matin et soir
 D] ERPK 4 3 comprimés par jour en une prise le matin
-E] EIPK3 4 comprimés par jour en une prise le matin
+E] ERIPK3 4 comprimés par jour en une prise le matin
 
 Correction probable - Rattrapage 2026 Q27 = A,D
 
 # Rattrapage 2026 Q28 - IRABC
 
-28. Quels traitements sont indiqués dans une bronchite aigue non compliquée ?
+28. Quels traitements sont indiqués dans une bronchite aiguë non compliquée ?
 
 A] Amoxicilline
 B] Corticoïdes inhalés
@@ -397,7 +397,7 @@ Correction officielle - Rattrapage 2026 Q31 = B,C,D,E
 
 # Rattrapage 2026 Q32 - Ains
 
-32. Un patient âgé de 55 ans, tabagique à raison de 40 P/A, diabétique type 2, et ayant une artériopathie des membres inférieurs, se présente aux urgences pour un lombago depuis 2 jours avec insomnie et absence de position antalgique. Chez ce patient, la prise en charge consiste en :
+32. Un patient âgé de 55 ans, tabagique à raison de 40 P/A, diabétique type 2, et ayant une artériopathie des membres inférieurs, se présente aux urgences pour un lumbago depuis 2 jours avec insomnie et absence de position antalgique. Chez ce patient, la prise en charge consiste en :
 
 A] La prescription de l'Etoricoxib à la dose de 120 mg par voie orale
 B] La prescription de l'Etoricoxib à la dose de 90 mg par voie orale
@@ -567,11 +567,11 @@ Correction officielle - Rattrapage 2026 Q45 = A,C,D,E
 
 46. Parmi les médicaments suivants, lequel ou lesquels est ou sont le traitement de première ligne de la crise de Migraine ?
 
-A] Naproxene
+A] Naproxène
 B] Aspirine
 C] Paracétamol
-D] Risatriptan
-E] Ibuprofen
+D] Rizatriptan
+E] Ibuprofène
 
 Correction officielle - Rattrapage 2026 Q46 = A,B,C,E
 
@@ -592,7 +592,7 @@ Correction officielle - Rattrapage 2026 Q47 = A,B,C,D
 48. Une patiente de 40 ans ; humeur dépressive; elle présente une migraine épisodique handicapante ; quel traitement préventif à prescrire ? (une seule réponse)
 
 A] Carbamazépine 400 mg /j
-B] Bétabloquant
+B] Bêtabloquant
 C] Topiramate
 D] Valproate de sodium
 E] Amitriptyline (Laroxyl)
@@ -603,7 +603,7 @@ Correction officielle - Rattrapage 2026 Q48 = E
 
 49. Enfant de 9 ans, présente une épilepsie absence, quel traitement prescrivez-vous en premier?
 
-A] Phénytoine
+A] Phénytoïne
 B] Carbamazépine
 C] Gabapentine
 D] Valproate de sodium
@@ -615,10 +615,10 @@ Correction officielle - Rattrapage 2026 Q49 = D
 
 50. Parmi ces médicaments antiépileptiques suivants , lequel est prescrit pendant la grossesse?
 
-A] Lévétiracetam
+A] Lévétiracétam
 B] Lamotrigine
 C] Valproate de sodium à forte dose
-D] Phénytoine
+D] Phénytoïne
 E] Carbamazepine
 
 Correction officielle - Rattrapage 2026 Q50 = A,B
@@ -657,7 +657,7 @@ Correction officielle - Normal 2026 Q2 = D
 
 A] Bétaméthasone dipropionate ; Diprolène pommade
 B] Clobétasol propionate ; Dermoval crème
-C] Kétocanazole crème
+C] Kétoconazole crème
 D] Désonide , Locapred crème
 E] Ascabiol lotion
 
@@ -825,7 +825,7 @@ Correction officielle - Normal 2026 Q16 = A,B,C
 
 A] Mise sous Nitroprussiante de sodium en première intention isolée
 B] Administration d’une anticoagulation par HBPM curative
-C] Administration d’un bétabloquant en IV puis relai peros
+C] Administration d’un bêtabloquant en IV puis relai peros
 D] Morphinique selon l’état respiratoire et Tensionnel du patient
 E] Avisé le service de chirurgie cardiaque en urgence
 
@@ -895,9 +895,9 @@ Correction officielle - Normal 2026 Q22 = A,B,C,D,E
 
 23. Dans le traitement médical du diabète de type 2, les glinides :
 
-A] Sont des insulinisecréteurs à demi-vie courte
+A] Sont des insulinosécréteurs à demi-vie courte
 B] Sont des contre-indiqués dans l'insuffisance rénale modérée
-C] Sont des insulinisecréteurs à demi-vie longue de 12 heures
+C] Sont des insulinosécréteurs à demi-vie longue de 12 heures
 D] Leur prise est conditionnée par la prise du repas
 E] Sont contre-indiqués dans l'insuffisance hépatique sévère
 
@@ -967,7 +967,7 @@ Correction officielle - Normal 2026 Q28 = A,B,D
 
 29. Enfant de 5 ans, présente une épilepsie absence, quel traitement prescrivez-vous?
 
-A] Phénytoine
+A] Phénytoïne
 B] Carbamazépine
 C] Gabapentine
 D] Valproate de sodium
@@ -983,13 +983,13 @@ A] Phénobarbital
 B] Carbamazépine
 C] Valproate de sodium
 D] Lamotrigine
-E] Phénytoine
+E] Phénytoïne
 
 Correction officielle - Normal 2026 Q30 = D
 
 # Normal 2026 Q31 - Migraine
 
-31. Lasmiditan et Remigepant sont des nouveaux médicaments de la crise de migraine, ils présentent les caractéristiques suivantes:
+31. Lasmiditan et Rimégépant sont des nouveaux médicaments de la crise de migraine, ils présentent les caractéristiques suivantes:
 
 A] Action contre CGRP (calcitonine gene related peptide)
 B] Contre indiqué en cas de pathologie cardiovasculaire
@@ -1013,7 +1013,7 @@ Correction officielle - Normal 2026 Q32 = A,B,C,D,E
 
 # Normal 2026 Q33 - UGD
 
-33. La dose de l’esoméprazole dans le protocole de l'éradication de l’helicobacter Pylori est :
+33. La dose de l’ésoméprazole dans le protocole de l'éradication de l’helicobacter Pylori est :
 
 A] 20 mg en 2 prises par jour (avant le repas matin et soir)
 B] 20 mg 2 fois par jour (avant le repas matin et soir)
@@ -1135,8 +1135,8 @@ Correction officielle - Normal 2026 Q42 = A,B,C
 
 43. Quelle stratégie thérapeutique pour un patient asthmatique qui des symptômes diurnes plus de 2 fois par semaines et nocturnes plus de 3 fois par mois.
 
-A] Association béta 2 mimétique et corticoïde inhalé en cas de gène
-B] Association béta 2 mimétique et corticoïde inhalé en maintenance
+A] Association bêta 2 mimétique et corticoïde inhalé en cas de gène
+B] Association bêta 2 mimétique et corticoïde inhalé en maintenance
 C] Béta2 mimétique de longue durée d’action seul en maintenance
 D] Béta2 mimétique de courte durée d'action seul en cas de gène
 E] Corticothérapie orale à faible dose en maintenance
@@ -1149,7 +1149,7 @@ Correction officielle - Normal 2026 Q43 = B
 
 A] Corticoïde par voie veineuse
 B] Oxygénothérapie ciblant une SaO2 à 90%
-C] Salméterol en nébulisation
+C] Salmétérol en nébulisation
 D] Salbutamol en nébulisation
 E] Sulfate de magnésium en nébulisation
 
@@ -1193,7 +1193,7 @@ Correction officielle - Normal 2026 Q47 = C
 
 # Normal 2026 Q48 - IRABC
 
-48. Quel traitement n’est pas indiqué dans une bronchite aigue non compliquée ?
+48. Quel traitement n’est pas indiqué dans une bronchite aiguë non compliquée ?
 
 A] Amoxicilline
 B] Boissons abondantes
@@ -1205,7 +1205,7 @@ Correction officielle - Normal 2026 Q48 = A
 
 # Normal 2026 Q49 - IRABC
 
-49. Pneumonie aigue communautaire est diagnostiquée chez un patient de 70 ans, thérapeutique comporte :
+49. Pneumonie aiguë communautaire est diagnostiquée chez un patient de 70 ans, thérapeutique comporte :
 
 A] Amoxicilline + Acide clavulanique 1g x3 par jour
 B] Amoxicilline 1gx3 par jour par voie veineuse
@@ -1305,7 +1305,7 @@ Correction officielle - Normal 2025 Q6 = A,B,C
 
 # Normal 2025 Q7 - Ains
 
-7. Un patient âgé de 60 ans, tabagique, ayant comme ATCD une artériopathie des membres inférieurs et un AVCI il y a 2 ans sous anti agrégants plaquettaires, se présente aux urgences pour soulèvement de charges lourdes . La prise en charge consiste en la prescription de : une lombosciatique gauche hyperalgique d'allure mécanique évoluant depuis 2 jours à la suite de soulevement de charges lourdes ; La prise en charge consiste en la prescription de :
+7. Un patient âgé de 60 ans, tabagique, ayant comme ATCD une artériopathie des membres inférieurs et un AVCI il y a 2 ans sous anti agrégants plaquettaires, se présente aux urgences pour soulèvement de charges lourdes . La prise en charge consiste en la prescription de : une lombosciatique gauche hyperalgique d'allure mécanique évoluant depuis 2 jours à la suite de soulèvement de charges lourdes ; La prise en charge consiste en la prescription de :
 
 A] Coxib (Etoricoxib) à la dose de 120 mg par jour pendant 3 jours
 B] Coxib (Etoricoxib) à la dose de 90 mg par jour pendant 2 semaines
@@ -1319,7 +1319,7 @@ Correction officielle - Normal 2025 Q7 = E
 
 8. Une patiente âgée de 35 ans, suivie pour une spondylarthrite ankylosante axiale se présente aux urgences pour une poussée de sa maladie, avec EVA douleur à 8/10. Elle est en arrêt du traitement parce qu'elle est enceinte en 28 semaines d'aménorrhée. La prise en charge consiste en la prescription de :
 
-A] Celecoxib à la dose de 200 mg par jour pendant une semaine puis à la demande
+A] Célécoxib à la dose de 200 mg par jour pendant une semaine puis à la demande
 B] Etoricoxib à la dose de 90 mg par jour pendant une semaine puis à la demande
 C] Etoricoxib à la dose de 60 mg par jour pendant une semaine puis à la demande
 D] Diclofenac à la dose de 150 mg par jour par voie orale pendant une semaine puis à la demande
@@ -1329,7 +1329,7 @@ Correction officielle - Normal 2025 Q8 = E
 
 # Normal 2025 Q9 - Corticothérapie
 
-9. Vous recevez une patiente aux urgences pour une fracture de poteau colles à traumatisme à basse énergie. Elle est âgée de 65 ans, mal suivie pour une polyarthrite rhumatoïde évoluant depuis plus de 6 ans, sous corticoides seuls en automédication, avec une dose allant de 10 à 20 mg par jour. En plus d'un traitement orthopédique, la prise en charge consiste en :
+9. Vous recevez une patiente aux urgences pour une fracture de poteau colles à traumatisme à basse énergie. Elle est âgée de 65 ans, mal suivie pour une polyarthrite rhumatoïde évoluant depuis plus de 6 ans, sous corticoïdes seuls en automédication, avec une dose allant de 10 à 20 mg par jour. En plus d'un traitement orthopédique, la prise en charge consiste en :
 
 A] La réalisation d'une ostéodensitométrie
 B] La nécessite d'un traitement anti ostéoporotique quel que soit la valeur du T score de la malade
@@ -1391,7 +1391,7 @@ Correction officielle - Normal 2025 Q13 = A,C,D,E
 
 14. Enfant de 5 ans, présente une épilepsie absence, quel traitement prescrivez-vous?
 
-A] Phénytoine
+A] Phénytoïne
 B] Carbamazépine
 C] Gabapentine
 D] Valproate de sodium
@@ -1403,11 +1403,11 @@ Correction officielle - Normal 2025 Q14 = D
 
 15. Parmi ces médicaments antiépileptiques suivants, lequel est prescrit pendant la grossesse :
 
-A] Lévétiracetam
+A] Lévétiracétam
 B] Carbamazépine
 C] Valproate de sodium
 D] Lamotrigine
-E] Phénytoine
+E] Phénytoïne
 
 Correction officielle - Normal 2025 Q15 = A,D
 
@@ -1461,9 +1461,9 @@ Correction officielle - Normal 2025 Q19 = C,D,E
 
 # Normal 2025 Q20 - UGD
 
-20. La cimitidine peut avoir un impact sur la biotransformation hépatiques des médicaments:
+20. La cimétidine peut avoir un impact sur la biotransformation hépatiques des médicaments:
 
-A] L'oméprazol
+A] L'oméprazole
 B] -les anticoagulants oraux,
 C] les benzodiazépines,
 D] les β-bloquants,
@@ -1477,8 +1477,8 @@ Correction officielle - Normal 2025 Q20 = B,C,D,E
 
 A] La quadrithérapie avec bismuth
 B] La quadrithérapie concomitante
-C] l'omeprazole + Amoxicilline + lévofloxacine pendant 10 jours
-D] L'omeprazole + Amoxicilline +métronidazole pendant 10 jours
+C] l'oméprazole + Amoxicilline + lévofloxacine pendant 10 jours
+D] L'oméprazole + Amoxicilline +métronidazole pendant 10 jours
 E] Le rabeprazole+ Amoxicilline +métronidazole pendant 14jours
 
 Correction officielle - Normal 2025 Q21 = A,B,E
@@ -1491,7 +1491,7 @@ A] Rabeprazole
 B] Ranitidine
 C] Antiacide
 D] Les alginates
-E] Esomeprazole
+E] Ésoméprazole
 
 Correction officielle - Normal 2025 Q22 = B
 
@@ -1547,7 +1547,7 @@ Correction officielle - Normal 2025 Q26 = A,B,C
 
 27. La thrombolyse intraveineuse est indiquée en cas :
 
-A] Péricardite aigue
+A] Péricardite aiguë
 B] Tamponnade péricardique avec état de choc cardiogénique
 C] Syndrome coronaire aigu sans sus décalage persistant du segment ST
 D] Embolie pulmonaire avec état de choc
@@ -1617,7 +1617,7 @@ Correction officielle - Normal 2025 Q32 = D
 
 # Normal 2025 Q33 - IRABC
 
-33. Le traitement de la bronchite aigue non compliquée comprend :
+33. Le traitement de la bronchite aiguë non compliquée comprend :
 
 A] L'amoxicilline
 B] L'amoxicilline plus Acide clavulanique
@@ -1631,31 +1631,31 @@ Correction officielle - Normal 2025 Q33 = D,E
 
 34. l'hospitalisation d'un patient ayant une la pneumonie est indiquée devant:
 
-A] L'âge superieur à 65 ans
+A] L'âge supérieur à 65 ans
 B] La confusion
-C] La fréquence cardiaque superieure à 90 bpm
-D] La fréquence respiratoire superieure à 30 cpm
+C] La fréquence cardiaque supérieure à 90 bpm
+D] La fréquence respiratoire supérieure à 30 cpm
 E] Opacité alvéolaire à la radiographie thoracique
 
 Correction officielle - Normal 2025 Q34 = A,B,D
 
 # Normal 2025 Q35 - IRABC
 
-35. Place de l'antibiothérapie devant une bronchite aigue:
+35. Place de l'antibiothérapie devant une bronchite aiguë:
 
-A] L'âge superieur à 65 ans
+A] L'âge supérieur à 65 ans
 B] Des expectorations verdâtres
 C] Une fièvre à 39°C
 D] la persistance de la toux
-E] la présence d'une otite moyenne aigue
+E] la présence d'une otite moyenne aiguë
 
 Correction officielle - Normal 2025 Q35 = C,E
 
 # Normal 2025 Q36 - IRABC
 
-36. Le traitement de l'exacerbation legère de BPCO comporte:
+36. Le traitement de l'exacerbation légère de BPCO comporte:
 
-A] Les anti-leukotriènes
+A] Les anti-leucotriènes
 B] Les bronchodilatateurs
 C] Corticothérapie par voie veineuse
 D] Mucomodificateurs
@@ -1665,12 +1665,12 @@ Correction officielle - Normal 2025 Q36 = B
 
 # Normal 2025 Q37 - IRABC
 
-37. Une pneumonie aigue chez un patient avec comorbidités est traitée en ambulatoire en première intention par :
+37. Une pneumonie aiguë chez un patient avec comorbidités est traitée en ambulatoire en première intention par :
 
 A] Amoxicilline 1g x 3 par jour
 B] Amoxicilline plus Acide-clavulanique 1g x 2 par jour
 C] Amoxicilline plus Acide-clavulanique 1g x 3 par jour
-D] Céphalosporine de 2ême génération 200 mg par jour
+D] Céphalosporine de 2ème génération 200 mg par jour
 E] Azithromycine 250 mg par jour
 
 Correction officielle - Normal 2025 Q37 = C
@@ -1689,7 +1689,7 @@ Correction officielle - Normal 2025 Q38 = A
 
 # Normal 2025 Q39 - IRABC
 
-39. Les mesures de prévention des infections respiratoires aigues basses sont :
+39. Les mesures de prévention des infections respiratoires aiguës basses sont :
 
 A] La Correction des comorbidités
 B] Le lavage des mains
@@ -1739,7 +1739,7 @@ Correction officielle - Normal 2025 Q42 = B
 
 43. La posologie de la phase initiale du traitement antibacillaire chez cette patiente est:
 
-A] RIPk3 : 1 cp trois fois par jours
+A] ERIPK3 : 1 cp trois fois par jours
 B] ERIPk4: 2 cp 1 fois par jour
 C] ERIPk4 : 2 cp 3 fois par jour
 D] ERIPk4: 3 cp 1 fois par jour
@@ -1752,10 +1752,10 @@ Correction officielle - Normal 2025 Q43 = D
 44. Patient asthmatique qui présente des symptômes 1 fois par semaine devrait être traité par:
 
 A] Association de Formoterol et Budesonide à la demande
-B] Béta 2 mimétique à action courte en cas de besoin seul
-C] Béta 2 mimétique de longue durée d'action en traitement de fond
+B] Bêta 2 mimétique à action courte en cas de besoin seul
+C] Bêta 2 mimétique de longue durée d'action en traitement de fond
 D] Corticoïde inhalé à fortes doses en traitement de fond
-E] Corticoide orale en traitement de fond
+E] Corticoïde orale en traitement de fond
 
 Correction officielle - Normal 2025 Q44 = A
 
@@ -1763,9 +1763,9 @@ Correction officielle - Normal 2025 Q44 = A
 
 45. Une patiente asthmatique présente des symptômes 6 jours par semaine le jour et une fois par semaine la nuit, le traitement est :
 
-A] L'association de corticoïde et béta 2 mimétique inhalés en traitement de fond
-B] Les béta 2 mimétiques de longue durée d'action seules
-C] Le Béta 2 mimétique à action courte en cas de besoin seule
+A] L'association de corticoïde et bêta 2 mimétique inhalés en traitement de fond
+B] Les bêta 2 mimétiques de longue durée d'action seules
+C] Le Bêta 2 mimétique à action courte en cas de besoin seule
 D] La corticothérapie inhalée à faible dose en traitement de fond
 E] La corticothérapie orale au long cours
 
@@ -1775,10 +1775,10 @@ Correction officielle - Normal 2025 Q45 = A
 
 46. Le traitement d'une crise modérée d'asthme comporte:
 
-A] Bêta2mimétique de courte durée d'action en nébulisation
-B] Bêta2mimétique de longue durée d'action en nébulisation
+A] Bêta2-mimétique de courte durée d'action en nébulisation
+B] Bêta2-mimétique de longue durée d'action en nébulisation
 C] Corticothérapie inhalée en chambre d'inhalation
-D] Corticotherapie par voie orale
+D] Corticothérapie par voie orale
 E] Ventilation mécanique
 
 Correction officielle - Normal 2025 Q46 = A,D
@@ -2021,7 +2021,7 @@ Correction officielle - Mai 2024 Q15 = A,C
 
 16. Une patiente de 40 ans, Obèse, connue céphalalgique, elle se plaint depuis 8 mois de céphalées hémicrâniennes, battantes, intensité forte, à raison de 4 crises /mois associées à une photo-phonophobie. L'examen neurologique est sans anomalies. Quel traitement prescrivez-vous ?
 
-A] Levetiracetam 500 mg
+A] Lévétiracétam 500 mg
 B] Ibuprofène 200 à 400 mg au début de la céphalée
 C] Élétriptan(Relpax) per os à la fin de la céphalée
 D] Propranolol pendant 3 à 6 mois
@@ -2115,7 +2115,7 @@ Correction officielle - Mai 2024 Q23 = A,B,C
 
 # Mai 2024 Q24 - Sinusite
 
-24. Quel antibiotique prescrire en première intention devant une sinusite maxillaire aigue:
+24. Quel antibiotique prescrire en première intention devant une sinusite maxillaire aiguë:
 
 A] Une moxifloxacine
 B] Une céphalosporine de première génération
@@ -2139,19 +2139,19 @@ Correction officielle - Mai 2024 Q25 = D
 
 # Mai 2024 Q26 - OMA
 
-26. Les antibiotiques suivants peuvent être prescrits dans le traitement de l'otite moyenne aigue?
+26. Les antibiotiques suivants peuvent être prescrits dans le traitement de l'otite moyenne aiguë?
 
 A] L'amoxicilline acide clavulanique
 B] L'amoxicilline
 C] La moxifloxacine
 D] Le Cotrimoxazole
-E] Le cefuroxim Axêtil
+E] Le céfuroxime Axétil
 
 Correction officielle - Mai 2024 Q26 = A,B,E (Annulée)
 
 # Mai 2024 Q27 - OMA
 
-27. Les traitements suivants peuvent faire partie de la prise en charge de l'otite moyenne aigue:
+27. Les traitements suivants peuvent faire partie de la prise en charge de l'otite moyenne aiguë:
 
 A] La corticothérapie orale de courte durée
 B] La désinfection rhinopharyngée par du sérum physiologique
@@ -2180,7 +2180,7 @@ Correction officielle - Mai 2024 Q28 = D
 A] acid fucidique
 B] benzoate de benzoyle (ascabiol)
 C] anti mycosique crème
-D] DESONIDE 0,1% crème (LOCAPRED)
+D] DÉSONIDE 0,1% crème (LOCAPRED)
 E] Bétaméthasone pommade (diprolène 0,05 %, pommade)
 
 Correction officielle - Mai 2024 Q29 = D
@@ -2247,7 +2247,7 @@ Correction officielle - Mai 2024 Q34 = D
 
 # Mai 2024 Q35 - HTA
 
-35. Mr Khalid agé de 54ans, diabétique type 2, obèse IMC à 34 Kg/m2, ayant une dyslipidémie mixte sous Atorvastatine 80 mg/); lors de son suivi on découvre une TA à 165/97 mmhg; quelle est votre attitude thérapeutique :
+35. Mr Khalid âgé de 54ans, diabétique type 2, obèse IMC à 34 Kg/m2, ayant une dyslipidémie mixte sous Atorvastatine 80 mg/); lors de son suivi on découvre une TA à 165/97 mmhg; quelle est votre attitude thérapeutique :
 
 A] Commencer par une Bithérapie à base IEC ARAII
 B] Commencer par une bithérapie à base IEC+bêta bloquant
@@ -2287,7 +2287,7 @@ Correction officielle - Mai 2024 Q37 = A,B,C
 
 A] Hyperglycémie
 B] Hyperkaliémie
-C] Hypercholesterolemie
+C] Hypercholestérolémie
 D] Hypertriglycéridémie
 E] Hypertension artérielle
 
@@ -2307,12 +2307,12 @@ Correction officielle - Mai 2024 Q39 = B,C,E (Annulée)
 
 # Mai 2024 Q40 - IRABC
 
-40. Le traitement de la bronchite aigue non compliquée repose sur:
+40. Le traitement de la bronchite aiguë non compliquée repose sur:
 
 A] Amoxicilline
 B] Amoxicilline plus Acide Clavulanique
 C] Antipyrétique
-D] Corticoïde inhale
+D] Corticoïde inhalé
 E] Vitamine C
 
 Correction officielle - Mai 2024 Q40 = C,E
@@ -2381,9 +2381,9 @@ Correction officielle - Mai 2024 Q45 = D
 
 46. Le traitement d'une crise sévère d'asthme repose sur :
 
-A] Béta 2 mimétiques de longue durée d'action
-B] Béta 2 mimétiques de courte durée d'action en nébulisation
-C] Corticoide inhalée
+A] Bêta 2 mimétiques de longue durée d'action
+B] Bêta 2 mimétiques de courte durée d'action en nébulisation
+C] Corticoïde inhalée
 D] Corticoïde par voie veineuse
 E] Oxygénothérapie
 
@@ -2541,10 +2541,10 @@ Correction officielle - Juin 2024 Q8 = A
 
 9. Chez ce patient, les précautions qu'il faut prendre avant de prescrire un AINS:
 
-A] Evaluer le risque digestif
+A] Évaluer le risque digestif
 B] Mesurer la tension artérielle
-C] Evaluer le pli cutané
-D] Eduquer le patient sur les dangers de l'auto-prescription
+C] Évaluer le pli cutané
+D] Éduquer le patient sur les dangers de l'auto-prescription
 E] Avis spécialisé d'un cardiologue et un endocrinologue
 
 Correction officielle - Juin 2024 Q9 = A,B,C,D,E
@@ -2563,7 +2563,7 @@ Correction officielle - Juin 2024 Q10 = B,C
 
 # Juin 2024 Q11 - Dermato
 
-11. Les dermocorticoides utilisés au long cours sur une surface étendue peuvent induire :
+11. Les dermocorticoïdes utilisés au long cours sur une surface étendue peuvent induire :
 
 A] Des vergetures
 B] Une ostéoporose
@@ -2663,8 +2663,8 @@ Correction officielle - Juin 2024 Q18 = D
 
 A] Commencer par une Bithérapie à base ARAII + Diurétique de l'anse
 B] Commencer par une bithérapie à base ARA II +Inhibiteur calcique
-C] Commencer par une bithérapie à base de Spirinolactone + diurétique de l'anse
-D] Commencer par une monothérapie à base d' hydrochlorothiazide
+C] Commencer par une bithérapie à base de Spironolactone + diurétique de l'anse
+D] Commencer par une monothérapie à base d'hydrochlorothiazide
 E] Prescrire des mesures hygiéno-diététiques sans traitement et contrôle dans 01mois
 
 Correction officielle - Juin 2024 Q19 = B
@@ -2737,7 +2737,7 @@ A] Lévétiracétam
 B] Carbamazepine
 C] Valproate de sodium
 D] Phénobarbital
-E] Phenytoine
+E] Phénytoïne
 
 Correction officielle - Juin 2024 Q25 = B,C,D,E
 
@@ -2791,7 +2791,7 @@ Correction officielle - Juin 2024 Q29 = D,E
 
 # Juin 2024 Q30 - Sinusite
 
-30. Quel antibiotique prescrire en première intention devant une sinusite maxillaire aigue:
+30. Quel antibiotique prescrire en première intention devant une sinusite maxillaire aiguë:
 
 A] Une moxifloxacine
 B] Une céphalosporine de première génération
@@ -2803,7 +2803,7 @@ Correction officielle - Juin 2024 Q30 = E
 
 # Juin 2024 Q31 - Angine
 
-31. Quel antibiotique de première intention peut-on utiliser dans le traitement court de l'angine aigue streptococcique:
+31. Quel antibiotique de première intention peut-on utiliser dans le traitement court de l'angine aiguë streptococcique:
 
 A] La pénicilline V
 B] Le céfuroxime axétil
@@ -2815,31 +2815,31 @@ Correction officielle - Juin 2024 Q31 = D
 
 # Juin 2024 Q32 - OMA
 
-32. Les antibiotiques suivants peuvent être prescrits dans le traitement de l'otite moyenne aigue?
+32. Les antibiotiques suivants peuvent être prescrits dans le traitement de l'otite moyenne aiguë?
 
 A] L'amoxicilline acide clavulanique
 B] L'amoxicilline
 C] La moxifloxacine
 D] Le Cotrimoxazole
-E] Le cefuroxim Axétil
+E] Le céfuroxime Axétil
 
 Correction officielle - Juin 2024 Q32 = A,B,E
 
 # Juin 2024 Q33 - OMA
 
-33. Les traitements suivants peuvent faire partie de la prise en charge de l'otite moyenne aigue:
+33. Les traitements suivants peuvent faire partie de la prise en charge de l'otite moyenne aiguë:
 
 A] La corticothérapie orale de courte durée
 B] La désinfection rhinopharyngée par du sérum physiologique
 C] Les antalgiques et antipyrétiques
 D] La paracentèse
-E] La mastoidectomie
+E] La mastoïdectomie
 
 Correction officielle - Juin 2024 Q33 = A,B,C,D,E
 
 # Juin 2024 Q34 - IRABC
 
-34. Le traitement de la bronchite aigue non compliquée repose sur:
+34. Le traitement de la bronchite aiguë non compliquée repose sur:
 
 A] Amoxicilline
 B] Amoxicilline plus Acide Clavulanique
@@ -2851,11 +2851,11 @@ Correction officielle - Juin 2024 Q34 = C,E
 
 # Juin 2024 Q35 - IRABC
 
-35. L'antibiothérapie est indiquée dans une bronchite aigue devant:
+35. L'antibiothérapie est indiquée dans une bronchite aiguë devant:
 
 A] Fièvre à 37,8°c
 B] Fièvre à 39°c
-C] Otite moyenne aigue
+C] Otite moyenne aiguë
 D] Toux productive
 E] Toux sèche
 
@@ -2887,7 +2887,7 @@ Correction officielle - Juin 2024 Q37 = B,D,E
 
 # Juin 2024 Q38 - IRABC
 
-38. Une pneumonie aigue bactérienne chez un patient de 35 ans et sans antécédents pathologiques doit être traitée par :
+38. Une pneumonie aiguë bactérienne chez un patient de 35 ans et sans antécédents pathologiques doit être traitée par :
 
 A] Amoxicilline 3 g par jours
 B] Amoxicilline 2 g par jour
@@ -2925,8 +2925,8 @@ Correction officielle - Juin 2024 Q40 = D
 
 41. Le traitement d'une crise sévère d'asthme repose sur :
 
-A] Béta 2 mimétiques de longue durée d'action
-B] Béta 2 mimétiques de courte durée d'action en nébulisation
+A] Bêta 2 mimétiques de longue durée d'action
+B] Bêta 2 mimétiques de courte durée d'action en nébulisation
 C] Corticoïde inhalée
 D] Corticoïde par voie veineuse
 E] Oxygénothérapie
@@ -3024,7 +3024,7 @@ Correction officielle - Juin 2024 Q48 = A
 A] L'oméprazole
 B] Le lansoprazole
 C] Le rabeprazole
-D] L'ésomeprazole
+D] L'ésoméprazole
 E] Le pantoprazole
 
 Correction officielle - Juin 2024 Q49 = C,D
@@ -3229,7 +3229,7 @@ Correction officielle - Novembre 2024 Q15 = A,C
 
 16. Une patiente de 40 ans, Obèse, connue céphalalgique, elle se plaint depuis 8 mois de céphalées hémicrâniennes, battantes, intensité forte, à raison de 4 crises /mois associées à une photo-phonophobie. L'examen neurologique est sans anomalies. Quel traitement prescrivez-vous ?
 
-A] Levetiracetam 500 mg
+A] Lévétiracétam 500 mg
 B] Ibuprofène 200 à 400 mg au début de la céphalée
 C] Élétriptan(Relpax) per os à la fin de la céphalée
 D] Propranolol pendant 3 à 6 mois
@@ -3323,7 +3323,7 @@ Correction officielle - Novembre 2024 Q23 = A,B,C
 
 # Novembre 2024 Q24 - Sinusite
 
-24. Quel antibiotique prescrire en première intention devant une sinusite maxillaire aigue:
+24. Quel antibiotique prescrire en première intention devant une sinusite maxillaire aiguë:
 
 A] Une moxifloxacine
 B] Une céphalosporine de première génération
@@ -3347,19 +3347,19 @@ Correction officielle - Novembre 2024 Q25 = D
 
 # Novembre 2024 Q26 - OMA
 
-26. Les antibiotiques suivants peuvent être prescrits dans le traitement de l'otite moyenne aigue?
+26. Les antibiotiques suivants peuvent être prescrits dans le traitement de l'otite moyenne aiguë?
 
 A] L'amoxicilline acide clavulanique
 B] L'amoxicilline
 C] La moxifloxacine
 D] Le Cotrimoxazole
-E] Le cefuroxim Axêtil
+E] Le céfuroxime Axétil
 
 Correction officielle - Novembre 2024 Q26 = A,B
 
 # Novembre 2024 Q27 - OMA
 
-27. Les traitements suivants peuvent faire partie de la prise en charge de l'otite moyenne aigue:
+27. Les traitements suivants peuvent faire partie de la prise en charge de l'otite moyenne aiguë:
 
 A] La corticothérapie orale de courte durée
 B] La désinfection rhinopharyngée par du sérum physiologique
@@ -3388,7 +3388,7 @@ Correction officielle - Novembre 2024 Q28 = D
 A] acid fucidique
 B] benzoate de benzoyle (ascabiol)
 C] anti mycosique crème
-D] DESONIDE 0,1% crème (LOCAPRED)
+D] DÉSONIDE 0,1% crème (LOCAPRED)
 E] Bétaméthasone pommade (diprolène 0,05 %, pommade)
 
 Correction officielle - Novembre 2024 Q29 = D
@@ -3455,7 +3455,7 @@ Correction officielle - Novembre 2024 Q34 = D
 
 # Novembre 2024 Q35 - HTA
 
-35. Mr Khalid agé de 54ans, diabétique type 2, obèse IMC à 34 Kg/m2, ayant une dyslipidémie mixte sous Atorvastatine 80 mg/); lors de son suivi on découvre une TA à 165/97 mmhg; quelle est votre attitude thérapeutique :
+35. Mr Khalid âgé de 54ans, diabétique type 2, obèse IMC à 34 Kg/m2, ayant une dyslipidémie mixte sous Atorvastatine 80 mg/); lors de son suivi on découvre une TA à 165/97 mmhg; quelle est votre attitude thérapeutique :
 
 A] Commencer par une Bithérapie à base IEC ARAII
 B] Commencer par une bithérapie à base IEC+bêta bloquant
@@ -3495,7 +3495,7 @@ Correction officielle - Novembre 2024 Q37 = A,B,C
 
 A] Hyperglycémie
 B] Hyperkaliémie
-C] Hypercholesterolemie
+C] Hypercholestérolémie
 D] Hypertriglycéridémie
 E] Hypertension artérielle
 
@@ -3515,12 +3515,12 @@ Correction officielle - Novembre 2024 Q39 = B,C,E
 
 # Novembre 2024 Q40 - IRABC
 
-40. Le traitement de la bronchite aigue non compliquée repose sur:
+40. Le traitement de la bronchite aiguë non compliquée repose sur:
 
 A] Amoxicilline
 B] Amoxicilline plus Acide Clavulanique
 C] Antipyrétique
-D] Corticoïde inhale
+D] Corticoïde inhalé
 E] Vitamine C
 
 Correction officielle - Novembre 2024 Q40 = C,E
@@ -3589,9 +3589,9 @@ Correction officielle - Novembre 2024 Q45 = D
 
 46. Le traitement d'une crise sévère d'asthme repose sur :
 
-A] Béta 2 mimétiques de longue durée d'action
-B] Béta 2 mimétiques de courte durée d'action en nébulisation
-C] Corticoide inhalée
+A] Bêta 2 mimétiques de longue durée d'action
+B] Bêta 2 mimétiques de courte durée d'action en nébulisation
+C] Corticoïde inhalée
 D] Corticoïde par voie veineuse
 E] Oxygénothérapie
 
@@ -3749,10 +3749,10 @@ Correction officielle - Décembre 2024 Q8 = A
 
 9. Chez ce patient, les précautions qu'il faut prendre avant de prescrire un AINS:
 
-A] Evaluer le risque digestif
+A] Évaluer le risque digestif
 B] Mesurer la tension artérielle
-C] Evaluer le pli cutané
-D] Eduquer le patient sur les dangers de l'auto-prescription
+C] Évaluer le pli cutané
+D] Éduquer le patient sur les dangers de l'auto-prescription
 E] Avis spécialisé d'un cardiologue et un endocrinologue
 
 Correction officielle - Décembre 2024 Q9 = A,B,C,D,E
@@ -3771,7 +3771,7 @@ Correction officielle - Décembre 2024 Q10 = B,C
 
 # Décembre 2024 Q11 - Dermato
 
-11. Les dermocorticoides utilisés au long cours sur une surface étendue peuvent induire :
+11. Les dermocorticoïdes utilisés au long cours sur une surface étendue peuvent induire :
 
 A] Des vergetures
 B] Une ostéoporose
@@ -3871,8 +3871,8 @@ Correction officielle - Décembre 2024 Q18 = D
 
 A] Commencer par une Bithérapie à base ARAII + Diurétique de l'anse
 B] Commencer par une bithérapie à base ARA II +Inhibiteur calcique
-C] Commencer par une bithérapie à base de Spirinolactone + diurétique de l'anse
-D] Commencer par une monothérapie à base d' hydrochlorothiazide
+C] Commencer par une bithérapie à base de Spironolactone + diurétique de l'anse
+D] Commencer par une monothérapie à base d'hydrochlorothiazide
 E] Prescrire des mesures hygiéno-diététiques sans traitement et contrôle dans 01mois
 
 Correction officielle - Décembre 2024 Q19 = B
@@ -3945,7 +3945,7 @@ A] Lévétiracétam
 B] Carbamazepine
 C] Valproate de sodium
 D] Phénobarbital
-E] Phenytoine
+E] Phénytoïne
 
 Correction officielle - Décembre 2024 Q25 = B,C,D,E
 
@@ -3999,7 +3999,7 @@ Correction officielle - Décembre 2024 Q29 = D,E
 
 # Décembre 2024 Q30 - Sinusite
 
-30. Quel antibiotique prescrire en première intention devant une sinusite maxillaire aigue:
+30. Quel antibiotique prescrire en première intention devant une sinusite maxillaire aiguë:
 
 A] Une moxifloxacine
 B] Une céphalosporine de première génération
@@ -4011,7 +4011,7 @@ Correction officielle - Décembre 2024 Q30 = E
 
 # Décembre 2024 Q31 - Angine
 
-31. Quel antibiotique de première intention peut-on utiliser dans le traitement court de l'angine aigue streptococcique:
+31. Quel antibiotique de première intention peut-on utiliser dans le traitement court de l'angine aiguë streptococcique:
 
 A] La pénicilline V
 B] Le céfuroxime axétil
@@ -4023,31 +4023,31 @@ Correction officielle - Décembre 2024 Q31 = D
 
 # Décembre 2024 Q32 - OMA
 
-32. Les antibiotiques suivants peuvent être prescrits dans le traitement de l'otite moyenne aigue?
+32. Les antibiotiques suivants peuvent être prescrits dans le traitement de l'otite moyenne aiguë?
 
 A] L'amoxicilline acide clavulanique
 B] L'amoxicilline
 C] La moxifloxacine
 D] Le Cotrimoxazole
-E] Le cefuroxim Axétil
+E] Le céfuroxime Axétil
 
 Correction officielle - Décembre 2024 Q32 = A,B,E
 
 # Décembre 2024 Q33 - OMA
 
-33. Les traitements suivants peuvent faire partie de la prise en charge de l'otite moyenne aigue:
+33. Les traitements suivants peuvent faire partie de la prise en charge de l'otite moyenne aiguë:
 
 A] La corticothérapie orale de courte durée
 B] La désinfection rhinopharyngée par du sérum physiologique
 C] Les antalgiques et antipyrétiques
 D] La paracentèse
-E] La mastoidectomie
+E] La mastoïdectomie
 
 Correction officielle - Décembre 2024 Q33 = A,B,C,D,E
 
 # Décembre 2024 Q34 - IRABC
 
-34. Le traitement de la bronchite aigue non compliquée repose sur:
+34. Le traitement de la bronchite aiguë non compliquée repose sur:
 
 A] Amoxicilline
 B] Amoxicilline plus Acide Clavulanique
@@ -4059,11 +4059,11 @@ Correction officielle - Décembre 2024 Q34 = C,E
 
 # Décembre 2024 Q35 - IRABC
 
-35. L'antibiothérapie est indiquée dans une bronchite aigue devant:
+35. L'antibiothérapie est indiquée dans une bronchite aiguë devant:
 
 A] Fièvre à 37,8°c
 B] Fièvre à 39°c
-C] Otite moyenne aigue
+C] Otite moyenne aiguë
 D] Toux productive
 E] Toux sèche
 
@@ -4095,7 +4095,7 @@ Correction officielle - Décembre 2024 Q37 = B,D,E
 
 # Décembre 2024 Q38 - IRABC
 
-38. Une pneumonie aigue bactérienne chez un patient de 35 ans et sans antécédents pathologiques doit être traitée par :
+38. Une pneumonie aiguë bactérienne chez un patient de 35 ans et sans antécédents pathologiques doit être traitée par :
 
 A] Amoxicilline 3 g par jours
 B] Amoxicilline 2 g par jour
@@ -4133,8 +4133,8 @@ Correction officielle - Décembre 2024 Q40 = D
 
 41. Le traitement d'une crise sévère d'asthme repose sur :
 
-A] Béta 2 mimétiques de longue durée d'action
-B] Béta 2 mimétiques de courte durée d'action en nébulisation
+A] Bêta 2 mimétiques de longue durée d'action
+B] Bêta 2 mimétiques de courte durée d'action en nébulisation
 C] Corticoïde inhalée
 D] Corticoïde par voie veineuse
 E] Oxygénothérapie
@@ -4232,7 +4232,7 @@ Correction officielle - Décembre 2024 Q48 = A
 A] L'oméprazole
 B] Le lansoprazole
 C] Le rabeprazole
-D] L'ésomeprazole
+D] L'ésoméprazole
 E] Le pantoprazole
 
 Correction officielle - Décembre 2024 Q49 = C,D
@@ -4296,7 +4296,7 @@ Correction officielle - Mai 2023 Q3 = A,B
 A] Corticothérapie faible dose type 0,5 mg/kg/j pendant 6 semaines
 B] Aspirine pendant 3 semaines avec décroissance et colchicine pendant 3 mois
 C] Anticoagulation efficace par AOD pour 6 mois
-D] Protecteur gastrique par Esomeprazole per os
+D] Protecteur gastrique par Ésoméprazole per os
 E] Rééducation cardiaque à l'effort
 
 Correction officielle - Mai 2023 Q4 = B,D
@@ -4366,7 +4366,7 @@ Correction officielle - Mai 2023 Q9 = D
 10. Ahmed patient âgé de 45 ans, suivi pour psoriasis. Il présente actuellement une kératodermie plantaire. Vous pouvez prescrire les produits suivants :
 
 A] Diprosalic® pommade (dipropionate de bétaméthasone)
-B] Ketoderm® crème (Ketoconazole)
+B] Ketoderm® crème (Kétoconazole)
 C] Diprolène pommade (Bétaméthasone)
 D] Hydracort® crème (hydrocortisone) sous occlusion
 E] Différine crème (Adapalène)
@@ -4375,7 +4375,7 @@ Correction officielle - Mai 2023 Q10 = A,C
 
 # Mai 2023 Q11 - Dermato
 
-11. La chlorexidine
+11. La chlorhexidine
 
 A] Est un antiseptique colorant
 B] Peut-être utilisé pour les soins de l'ombilic du nouveau-né
@@ -4387,7 +4387,7 @@ Correction officielle - Mai 2023 Q11 = B,C,E
 
 # Mai 2023 Q12 - Angine
 
-12. Quel est l'antibiotique à prescrire chez un patient allergique aux bétalactamines en cas d'angine aigue streptococcique:
+12. Quel est l'antibiotique à prescrire chez un patient allergique aux bêtalactamines en cas d'angine aiguë streptococcique:
 
 A] Une Amoxicilline-acide clavulanique
 B] Une céphalosporine de 3 ème génération
@@ -4399,7 +4399,7 @@ Correction officielle - Mai 2023 Q12 = D
 
 # Mai 2023 Q13 - OMA
 
-13. L'antibiotique à prescrire en première intention dans le traitement de l'otite moyenne aigue est :
+13. L'antibiotique à prescrire en première intention dans le traitement de l'otite moyenne aiguë est :
 
 A] La moxifloxacine
 B] L'amoxicilline
@@ -4411,7 +4411,7 @@ Correction officielle - Mai 2023 Q13 = B
 
 # Mai 2023 Q14 - Sinusite
 
-14. Quel est l'antibiotique à prescrire en première intention devant une sinusite maxillaire aigue de l'adulte :
+14. Quel est l'antibiotique à prescrire en première intention devant une sinusite maxillaire aiguë de l'adulte :
 
 A] Une Amoxicilline-acide clavulanique
 B] Une céphalosporine de 1 ère génération
@@ -4423,12 +4423,12 @@ Correction officielle - Mai 2023 Q14 = A
 
 # Mai 2023 Q15 - OMA
 
-15. Dans la prise en charge thérapeutique de l'Otite moyenne aigue, la paracentèse est indiquée dans toutes ces situations sauf une :
+15. Dans la prise en charge thérapeutique de l'Otite moyenne aiguë, la paracentèse est indiquée dans toutes ces situations sauf une :
 
 A] Otites compliquées
 B] Otite traînante
 C] Nourrisson de moins de 3 mois
-D] L'otite moyenne aigue hyperalgique
+D] L'otite moyenne aiguë hyperalgique
 E] Otite congestive
 
 Correction officielle - Mai 2023 Q15 = E
@@ -4440,7 +4440,7 @@ Correction officielle - Mai 2023 Q15 = E
 A] L'objectif glycémique thérapeutique en terme d'Hémoglobine glyquée doit être entre 7,5 et 8%
 B] Initiation avec une dose d'insuline basale de 0,3 à 0,4 UI/Kg/jour
 C] Un nombre d'hypoglycémies sévères avec coma hypoglycémique entre à deux et cinq épisodes par semaine
-D] Les incrétines induisant une insulinosecretion post-prandiale permettant de remplacer les bolus d'insuline rapide
+D] Les incrétines induisant une insulinosécrétion post-prandiale permettant de remplacer les bolus d'insuline rapide
 E] Les objectifs glycémiques thérapeutiques : une glycémie à jeun entre 0,80 et 1,20g/l
 
 Correction officielle - Mai 2023 Q16 = B,E
@@ -4485,7 +4485,7 @@ Correction officielle - Mai 2023 Q19 = D
 
 20. L'effet secondaire le plus fréquent sous antithyroïdiens de synthèse de la famille des mercapto-imidazolés est :
 
-A] L'insuffisance rénale aigue
+A] L'insuffisance rénale aiguë
 B] L'insuffisance hépatocellulaire
 C] Le rash urticarien
 D] L'anémie hémolytique
@@ -4507,7 +4507,7 @@ Correction officielle - Mai 2023 Q21 = B,C
 
 # Mai 2023 Q22 - IRABC
 
-22. L'antibiothérapie de première intention dans la bronchite aigue surinfectée est:
+22. L'antibiothérapie de première intention dans la bronchite aiguë surinfectée est:
 
 A] Amoxicilline
 B] Amoxicilline acide clavulanique
@@ -4546,7 +4546,7 @@ Correction officielle - Mai 2023 Q24 = A,D,E
 25. Les antibacillaires de première ligne sont :
 
 A] Ethambutol
-B] Ethionamide
+B] Éthionamide
 C] Gatifloxacine
 D] Isoniazide
 E] Rifampicine
@@ -4655,15 +4655,15 @@ Correction officielle - Mai 2023 Q33 = C,D,E
 
 A] La quadrithérapie avec bismuth
 B] La quadrithérapie concomitante
-C] L'omeprazole + Amoxicilline + lévofloxacine pendant 14 jours
-D] L'omeprazole + Amoxicilline +métronidazole pendant 14 jours
+C] L'oméprazole + Amoxicilline + lévofloxacine pendant 14 jours
+D] L'oméprazole + Amoxicilline +métronidazole pendant 14 jours
 E] Le rabeprazole + Rifabutine +métronidazole pendant 14jours
 
 Correction officielle - Mai 2023 Q34 = A
 
 # Mai 2023 Q35 - Ains
 
-35. Un patient âgé de 45 ans, tabagique à raison de 30 P/A, obèse avec un IMC à 30, un diabète mal équilibré et une goutte depuis 2 ans ayant arrêté la colchicine pour des diarrhées intenses, se présente aux urgences pour une mono arthrite de la 1èremétatarso-phalangienne aigue après un repas copieux, une crise de goutte est fortement suspectée . Le traitement médical consiste en :
+35. Un patient âgé de 45 ans, tabagique à raison de 30 P/A, obèse avec un IMC à 30, un diabète mal équilibré et une goutte depuis 2 ans ayant arrêté la colchicine pour des diarrhées intenses, se présente aux urgences pour une mono arthrite de la 1èremétatarso-phalangienne aiguë après un repas copieux, une crise de goutte est fortement suspectée . Le traitement médical consiste en :
 
 A] Etoricoxib À raison de 120 mg/j associé à un IPP (inhibiteur de la pompe à proton) pendant une courte durée.
 B] Colchicine associé avec un IPP.
@@ -4690,7 +4690,7 @@ Correction officielle - Mai 2023 Q36 = A,B,C,D
 37. Quel est le traitement de fond de la migraine à prescrire chez une patiente déprimée ?
 
 A] Topiramate
-B] Paracetamol
+B] Paracétamol
 C] Amitriptyline (Laroxyl)
 D] Diclofenac
 E] Triptants
@@ -4714,8 +4714,8 @@ Correction officielle - Mai 2023 Q38 = C,D
 39. Parmi ces médicaments antiépileptiques,lequel (ou lesquels) est (sont) indiquée (s) chez la femme enceinte ?
 
 A] Lamotrigine
-B] Phenytoine
-C] Levetiracetam
+B] Phénytoïne
+C] Lévétiracétam
 D] Carbamazepine
 E] Valproate de sodium
 
@@ -4749,7 +4749,7 @@ Correction officielle - Mai 2023 Q41 = A,C,D
 
 42. Un patient de 15 ans, présente une épilepsie myoclonique juvénile, quel traitement prescrivez-vous en première ligne?
 
-A] Phenytoine
+A] Phénytoïne
 B] Oxcarbamazepine
 C] Valproate de sodium
 D] Phénobarbital
@@ -4773,7 +4773,7 @@ Correction officielle - Mai 2023 Q43 = A,B,C,D
 
 44. Parmi ces médicaments lesquels sont classés nouveaux antiépileptiques:
 
-A] Lévetiracétam (Keppra)
+A] Lévétiracétam (Keppra)
 B] Oxcarbamazepine (Trileptal)
 C] Valproate de sodium (Dépakine)
 D] Carbamazepine (tégrétol)
@@ -4811,7 +4811,7 @@ Correction officielle - Mai 2023 Q46 = C,D
 
 A] L'hydrocortisone
 B] La méthylprednisolone
-C] La Dexamethasone
+C] La Dexaméthasone
 D] La prednisone
 E] La Bétaméthasone
 
@@ -4835,8 +4835,8 @@ Correction officielle - Mai 2023 Q48 = A,B,C,D,E
 
 A] Hyperglycémie
 B] Hyperkaliémie
-C] Hypercholesterolemie
-D] Hypertriglyceridemie
+C] Hypercholestérolémie
+D] Hypertriglycéridémie
 E] Hypotension artérielle
 
 Correction officielle - Mai 2023 Q49 = A,C,D
@@ -5075,9 +5075,9 @@ Correction officielle - Juin 2023 Q18 = A,B,C,D
 
 # Juin 2023 Q19 - Épilepsie
 
-19. Parmi ces médicaments lesquels sont classés nouveaux antiepileptiques:
+19. Parmi ces médicaments lesquels sont classés nouveaux antiépileptiques:
 
-A] Lévetiracetam (Keppra)
+A] Lévétiracétam (Keppra)
 B] Oxcarbamazepine (Trileptal)
 C] Valproate de sodium (Dépakine)
 D] Carbamazepine (tégrétol)
@@ -5123,7 +5123,7 @@ Correction officielle - Juin 2023 Q22 = D,E
 
 # Juin 2023 Q23 - IRABC
 
-23. Le traitement de la bronchite aigue repose sur:
+23. Le traitement de la bronchite aiguë repose sur:
 
 A] L'antibiothérapie systématique
 B] L'antipyrétique
@@ -5135,7 +5135,7 @@ Correction officielle - Juin 2023 Q23 = B
 
 # Juin 2023 Q24 - IRABC
 
-24. Les indications de l'antibiothérapie dans la bronchite aigue sont:
+24. Les indications de l'antibiothérapie dans la bronchite aiguë sont:
 
 A] Asthénie
 B] Fébricule à 37.2 °c
@@ -5150,7 +5150,7 @@ Correction officielle - Juin 2023 Q24 = C,D
 25. Le traitement de l'exacerbation sévère de BPCO comporte:
 
 A] Antibiothérapie
-B] Les anti-leukotrienes
+B] Les anti-leucotriènes
 C] Les bronchodilatateurs
 D] Corticothérapie systémique
 E] L'oxygénothérapie
@@ -5234,10 +5234,10 @@ Correction officielle - Juin 2023 Q31 = D
 32. Le traitement de fond de l'asthme intermittent léger comporte:
 
 A] Antihistaminique à la demande
-B] Béta 2 mimétique à action courte en cas de besoin
-C] Béta é mimétique de longue durée d'action seul
+B] Bêta 2 mimétique à action courte en cas de besoin
+C] Bêta é mimétique de longue durée d'action seul
 D] Corticoïde inhalé à faible dose
-E] Corticoide inhalé à forte dose
+E] Corticoïde inhalé à forte dose
 
 Correction officielle - Juin 2023 Q32 = B,D
 
@@ -5245,9 +5245,9 @@ Correction officielle - Juin 2023 Q32 = B,D
 
 33. Le traitement de l'asthme persistant modérée (palier 3) repose sur :
 
-A] L'association corticoïde et béta 2 mimétique inhalés
-B] Les béta 2 mimétiques de longue durée d'action seules
-C] Le Béta 2 mimétique à action courte en cas de besoin seule
+A] L'association corticoïde et bêta 2 mimétique inhalés
+B] Les bêta 2 mimétiques de longue durée d'action seules
+C] Le Bêta 2 mimétique à action courte en cas de besoin seule
 D] La corticothérapie inhalée seule
 E] La corticothérapie orale au long cours
 
@@ -5279,7 +5279,7 @@ Correction officielle - Juin 2023 Q35 = B
 
 # Juin 2023 Q36 - Angine
 
-36. Quel antibiotique prescrire en première intention dans le traitement court de l'angine aigue streptococcique:
+36. Quel antibiotique prescrire en première intention dans le traitement court de l'angine aiguë streptococcique:
 
 A] La cefpodoxime
 B] Le céfuroxime axétil
@@ -5368,7 +5368,7 @@ Correction officielle - Juin 2023 Q42 = A,B,C,D
 A] Favorise l'observance
 B] Préserve l'écologie bactérienne
 C] Est peu coûteuse
-D] Peut être indiquée en cas de cystite aigue bactérienne
+D] Peut être indiquée en cas de cystite aiguë bactérienne
 E] Peut être indiquée en cas d'arthrite septique
 
 Correction officielle - Juin 2023 Q43 = A,B,C,D
@@ -5390,10 +5390,10 @@ Correction officielle - Juin 2023 Q44 = A,B,C,D
 45. Anass, patient âgé de 7 ans, suivi pour dermatite atopique. Il présente actuellement des lésions d'eczéma au niveau des paupières. Vous pouvez prescrire le ou les produits suivants :
 
 A] Diprosalic pommade (dipropionate de bétaméthasone)
-B] Ketoderme crème (ketoconazole)
-C] Diprolene pommade (Bétaméthasone)
+B] Ketoderm crème (kétoconazole)
+C] Diprolène pommade (Bétaméthasone)
 D] Hydracort crème (hydrocortisone)
-E] Différine crème (Adapalene)
+E] Différine crème (Adapalène)
 
 Correction officielle - Juin 2023 Q45 = D
 
@@ -5511,7 +5511,7 @@ Correction officielle - Mai 2022 Q4 = A,B,C,D
 
 # Mai 2022 Q5 - Ains
 
-5. Un patient âgé de 44 ans, chauffeur de camion, sans ATCD pathologique particulier, se présente aux urgences pour une tumefaction de la 1ère métatarso-phalangienne droite survenue au cours de son voyage il y a 4 jours, pour laquelle il a consulté et on lui a prescrit de la colchicine, qu'il n'a pas pu poursuivre du fait des diarrhées abondantes malgré la petite amélioration dès le premier jour. Devant la suspicion d'une crise de goutte, votre prise en charge consiste en :
+5. Un patient âgé de 44 ans, chauffeur de camion, sans ATCD pathologique particulier, se présente aux urgences pour une tuméfaction de la 1ère métatarso-phalangienne droite survenue au cours de son voyage il y a 4 jours, pour laquelle il a consulté et on lui a prescrit de la colchicine, qu'il n'a pas pu poursuivre du fait des diarrhées abondantes malgré la petite amélioration dès le premier jour. Devant la suspicion d'une crise de goutte, votre prise en charge consiste en :
 
 A] Conseiller de poursuivre la colchicine malgré les diarrhées
 B] Prescrire l'Etoricoxib (Arcoxia) à la dose de 120 mg par jour par voie orale pendant 3 à 5 jours.
@@ -5621,10 +5621,10 @@ Correction officielle - Mai 2022 Q13 = C
 
 14. Mr Brahim, âgé de 65ans vient en consultation pour le suivi de son diabète. Lors de cette visite, le médecin trouve une TA à 165/100 mmHg. FC à 75 bpm. Dans ses antécédents, on note un asthme bien équilibré sous traitement, un diabète de type II depuis 15 ans. Parmi les classes suivantes, lesquelles proposeriez-vous en première intention?
 
-A] Bétabloquant + Inhibiteur calcique
+A] Bêtabloquant + Inhibiteur calcique
 B] IEC+ Inhibiteur calcique
 C] ARAII+IEC
-D] Bétabloquant + Hydrochlorothiazide
+D] Bêtabloquant + Hydrochlorothiazide
 E] ARAII+Inhibiteur calcique
 
 Correction officielle - Mai 2022 Q14 = B,E
@@ -5681,7 +5681,7 @@ Correction officielle - Mai 2022 Q18 = B
 
 19. Le traitement radical des hyperthyroïdies, quelque soit l'étiologie, fait appel :
 
-A] A la thyroidectomie totale
+A] A la thyroïdectomie totale
 B] À la radiothérapie externe
 C] À l'irathérapie par le Tcm (Technétium)
 D] A l'irathérapie par de l'iode 131
@@ -5718,7 +5718,7 @@ Correction officielle - Mai 2022 Q21 = A,C,E
 22. Ahmed nourrisson de 8 mois, suivi pour une dermatite atopique, consulte pour des lésions érythémato squameuses des deux paupières. Vous prescrivez :
 
 A] Diprosalic pommade (dipropionate de bétaméthasone) 1 application le soir sous occlusion pendant 5 jours, puis 1 jour sur deux pendant 5 jours.
-B] Ketoderme sachet (Ketoconazole) deux fois par semaine pendant 1 mois
+B] Ketoderm sachet (Kétoconazole) deux fois par semaine pendant 1 mois
 C] Dermoval Gel (propionate de clobétasol) 1 application le soir pendant 5 jours puis 1 jour sur deux pendant 5 jours
 D] Hydracort Crème (hydrocortisone) 1 application le soir pendant 5 jours puis 1 jour sur deux pendant 5 jours
 E] Différine Crème (Adapalène) 1 application le soir pendant 1 mois
@@ -5731,7 +5731,7 @@ Correction officielle - Mai 2022 Q22 = D
 
 A] Est un antiseptique bactériostatique
 B] Peut être utilisée pour les soins de l'ombilic du nouveau-né
-C] A comme principe actif: la chlorexidine
+C] A comme principe actif: la chlorhexidine
 D] Est contre-indiquée chez la femme enceinte
 E] Peut être déstabilisée par la lumière
 
@@ -5825,8 +5825,8 @@ Correction officielle - Mai 2022 Q30 = C,D
 
 31. Parmi ces médicaments antiépileptiques, lequel (ou lesquels) est (sont) prescrit pendant la grossesse?
 
-A] Phenytoine
-B] Levetiracetam
+A] Phénytoïne
+B] Lévétiracétam
 C] Carbamazepine.
 D] Valproate de sodium
 E] Lamotrigine
@@ -5862,7 +5862,7 @@ Correction officielle - Mai 2022 Q33 = A,B,C,D,E
 34. Un enfant de 8 ans, présente une épilepsie généralisée idiopathique, quel traitement prescrivez- vous en première ligne?
 
 A] Gabapentine
-B] Phenytoine
+B] Phénytoïne
 C] Oxcarbamazepine
 D] Valproate de sodium
 E] Phénobarbital
@@ -5873,11 +5873,11 @@ Correction officielle - Mai 2022 Q34 = D
 
 35. La carbamazepine est un médicament antiépileptique classique aggrave quel(s) type d'épilepsie ?
 
-A] Epilepsie focale symptomatique
-B] Epilepsie myoclonique juvénile
-C] Epilepsie généralisée idiopathique
-D] Epilepsie absence
-E] Epilepsie focale idiopathique
+A] Épilepsie focale symptomatique
+B] Épilepsie myoclonique juvénile
+C] Épilepsie généralisée idiopathique
+D] Épilepsie absence
+E] Épilepsie focale idiopathique
 
 Correction officielle - Mai 2022 Q35 = B,D
 
@@ -5886,7 +5886,7 @@ Correction officielle - Mai 2022 Q35 = B,D
 36. Le diagnostic d'une polymyosite est fait récemment chez une patiente de 33 ans devant des un déficit musculaire des ceintures et de la musculature axiale, des CPK à 30 000 et des données histologiques et immunologiques en faveur. Après un bolus de méthylprednisolone ;une corticothérapie orale au long cours est indiquée Quelle molécule est la plus adaptée dans cette situation?
 
 A] L'hydrocortisone
-B] La Dexametasone
+B] La Dexaméthasone
 C] La prednisone
 D] La Méthylprednisolone
 E] La bétaméthasone
@@ -5911,8 +5911,8 @@ Correction officielle - Mai 2022 Q37 = B
 
 A] Hypoglycémie
 B] Hyperkaliémie
-C] Hypercholesterolémie
-D] Hypertriglyceridemie
+C] Hypercholestérolémie
+D] Hypertriglycéridémie
 E] Hypertension artérielle
 
 Correction officielle - Mai 2022 Q38 = C,D,E
@@ -5948,8 +5948,8 @@ Correction officielle - Mai 2022 Q40 = B,C (Annulée)
 A] Une glycémie à jeun entre 80 et 1,20g/l
 B] Une glycémie au coucher à 2 g
 C] Une HbA1C inférieure à 6%
-D] Un nombre d'hypoglycémies inferieur à cinq épisodes par semaine
-E] Un nombre d'hypoglycémies inferieur à cinq épisodes par mois
+D] Un nombre d'hypoglycémies inférieur à cinq épisodes par semaine
+E] Un nombre d'hypoglycémies inférieur à cinq épisodes par mois
 
 Correction officielle - Mai 2022 Q41 = A,E
 
@@ -5967,7 +5967,7 @@ Correction officielle - Mai 2022 Q42 = A,D,E
 
 # Mai 2022 Q43 - Diabète
 
-43. Parmi ces traitements antidiabétiques; lesquels induisent une insulinosécretion?
+43. Parmi ces traitements antidiabétiques; lesquels induisent une insulinosécrétion?
 
 A] Les inhibiteurs des SGLT2
 B] Les sulfamides hypoglycémiants
@@ -5991,7 +5991,7 @@ Correction officielle - Mai 2022 Q44 = A,D
 
 # Mai 2022 Q45 - Angine
 
-45. Quel est l'antibiotique à prescrire en première intention devant une angine aigue streptococcique
+45. Quel est l'antibiotique à prescrire en première intention devant une angine aiguë streptococcique
 
 A] Une Amoxicilline-acide clavulanique
 B] Une céphalosporine de 3ème génération
@@ -6003,7 +6003,7 @@ Correction officielle - Mai 2022 Q45 = C
 
 # Mai 2022 Q46 - OMA
 
-46. L'antibiotique à prescrire en première intention dans le traitement de l'otite moyenne aigue est :
+46. L'antibiotique à prescrire en première intention dans le traitement de l'otite moyenne aiguë est :
 
 A] La moxifloxacine
 B] L'amoxicilline
@@ -6015,7 +6015,7 @@ Correction officielle - Mai 2022 Q46 = B
 
 # Mai 2022 Q47 - Sinusite
 
-47. Quel est l'antibiotique à prescrire en première intention devant une sinusite maxillaire aigue de l'adulte :
+47. Quel est l'antibiotique à prescrire en première intention devant une sinusite maxillaire aiguë de l'adulte :
 
 A] Une Amoxicilline-acide clavulanique
 B] Une céphalosporine de 1 ère génération
@@ -6032,7 +6032,7 @@ Correction officielle - Mai 2022 Q47 = A
 A] Otites compliquées
 B] Otite traînante
 C] Nourrisson de moins de 3 mois
-D] L'otite moyenne aigue hyperalgique
+D] L'otite moyenne aiguë hyperalgique
 E] Otite congestive
 
 Correction officielle - Mai 2022 Q48 = E
@@ -6067,7 +6067,7 @@ Correction officielle - Mai 2022 Q50 = A,C,D,E
 
 # Juin 2022 Q1 - UGD
 
-1. La dose de l'ésoméprazole dans le protocole de l'éradication de l'Helicobater Pylori est:
+1. La dose de l'ésoméprazole dans le protocole de l'éradication de l'Helicobacter Pylori est:
 
 A] 20 mg en 2 prises par jour (avant le repas matin et soir)
 B] 20 mg 2 fois par jour (avant le repas matin et soir)
@@ -6097,7 +6097,7 @@ A] La non observance du traitement
 B] Le régime alimentaire.
 C] La résistance à la clarithromycine
 D] La résistance à l'amoxicilline
-E] La resistance au métronidazole de l'éradication de l'helicobacter Pylori
+E] La résistance au métronidazole de l'éradication de l'helicobacter Pylori
 
 Correction officielle - Juin 2022 Q3 = C
 
@@ -6131,8 +6131,8 @@ Correction officielle - Juin 2022 Q5 = A,C,D,E
 
 A] Le syndrome coronarien aigu sans surélévation du segment ST
 B] Le syndrome coronarien aigu avec surélévation persistante du segment ST admis à J3 de la douleur thoracique
-C] La Péricardite aigue
-D] L'embolie pulmonaire aigue avec des signes de choc
+C] La Péricardite aiguë
+D] L'embolie pulmonaire aiguë avec des signes de choc
 E] La dissection aortique de type B
 
 Correction officielle - Juin 2022 Q6 = D
@@ -6157,7 +6157,7 @@ A] Inhibiteur de l'enzyme de conversion (IEC) + Inhibiteur calcique (IC)
 B] Inhibiteur de l'enzyme de conversion (IEC) + hydrochlorothiazide (HCTZ)
 C] Antagoniste des récepteurs de l'angiotensine (ARA II) + Inhibiteur calcique (IC)
 D] Antagoniste des récepteurs de l'angiotensine (ARA II) + hydrochlorothiazide (HCTZ)
-E] Bétabloquant (BB) + hydrochlorothiazide (HCTZ)
+E] Bêtabloquant (BB) + hydrochlorothiazide (HCTZ)
 
 Correction officielle - Juin 2022 Q8 = E
 
@@ -6169,7 +6169,7 @@ A] <28/1
 B] <1.5 g/l
 C] <1.26 g/l
 D] <0.55 g/l
-E] <0.7 g/1
+E] <0.7 g/l
 
 Correction officielle - Juin 2022 Q9 = D
 
@@ -6192,7 +6192,7 @@ Correction officielle - Juin 2022 Q10 = C,E
 A] On utilise le Levothyrox© avant toute chirurgie
 B] Le traitement nécessite une préparation par l'iode-radioactif ATS
 C] Le traitement radical nécessite systématiquement une préparation par les anti-thyroïdiens de synthèse
-D] Le traitement radical le plus souvent préconisé est la thyroidectomie totale
+D] Le traitement radical le plus souvent préconisé est la thyroïdectomie totale
 E] Le traitement radical le plus souvent préconisé est la radiothérapie externe
 
 Correction officielle - Juin 2022 Q11 = C,D
@@ -6229,7 +6229,7 @@ A] Amitriptyline (Laroxyl)
 B] Diclofenac
 C] Triptants
 D] Aspirine
-E] Paracetamol
+E] Paracétamol
 
 Correction officielle - Juin 2022 Q14 = C
 
@@ -6239,7 +6239,7 @@ Correction officielle - Juin 2022 Q14 = C
 
 A] Amitriptyline( laroxyl) pendant 3 à 6 mois
 B] Carbamazepine 400 mg/j
-C] Ibuprofene 250 à 500 mg à la fin de la céphalée
+C] Ibuprofène 250 à 500 mg à la fin de la céphalée
 D] Elétriptan(Relpax) per os au début de la céphalée
 E] Gabapentine 600 mg/j
 
@@ -6249,8 +6249,8 @@ Correction officielle - Juin 2022 Q15 = A,D
 
 16. Parmi ces médicaments antiépileptiques, lequel (ou lesquels) est (sont) contre indiquée chez la femme enceinte ?
 
-A] Phenytoine
-B] Levetiracetam
+A] Phénytoïne
+B] Lévétiracétam
 C] Carbamazepine
 D] Valproate de sodium
 E] Lamotrigine
@@ -6274,7 +6274,7 @@ Correction officielle - Juin 2022 Q17 = A,B,C,D
 18. Le traitement préventif ou de fond de la migraine est indiqué dans les situations suivantes:
 
 A] Migraines fréquentes et handicapantes
-B] Echec de traitement des crises
+B] Échec de traitement des crises
 C] Risque d'abus médicamenteux
 D] Crise de migraine avec aura
 E] Aucune proposition
@@ -6298,7 +6298,7 @@ Correction officielle - Juin 2022 Q19 = A,B,C,D,E
 20. Un enfant de 8 ans, présente une épilepsie Absence, quel traitement prescrivez-vous en première ligne?
 
 A] Gabapentine
-B] Phenytoine
+B] Phénytoïne
 C] Oxcarbamazepine
 D] Valproate de sodium
 E] Phénobarbital
@@ -6309,11 +6309,11 @@ Correction officielle - Juin 2022 Q20 = D
 
 21. La carbamazepine est un médicament antiépileptique classique aggrave (ent) quel(s) type d'épilepsie ?
 
-A] Epilepsie myoclonique juvénile
-B] Epilepsie focale symptomatique
-C] Epilepsie généralisée idiopathique
-D] Epilepsie absence
-E] Epilepsie focale idiopathique
+A] Épilepsie myoclonique juvénile
+B] Épilepsie focale symptomatique
+C] Épilepsie généralisée idiopathique
+D] Épilepsie absence
+E] Épilepsie focale idiopathique
 
 Correction officielle - Juin 2022 Q21 = A,D
 
@@ -6371,8 +6371,8 @@ Correction officielle - Juin 2022 Q25 = C,E
 
 A] Le syndrome coronarien aigu sans surélévation du segment ST
 B] Le syndrome coronarien aigu avec surélévation persistante du segment ST admis à J3 de la douleur thoracique
-C] La Péricardite aigue
-D] L'embolie pulmonaire aigue avec des signes de choc
+C] La Péricardite aiguë
+D] L'embolie pulmonaire aiguë avec des signes de choc
 E] La dissection aortique de type B
 
 Correction officielle - Juin 2022 Q26 = D
@@ -6397,7 +6397,7 @@ A] Inhibiteur de l'enzyme de conversion (IEC) + Inhibiteur calcique (IC)
 B] Inhibiteur de l'enzyme de conversion (IEC)+ hydrochlorothiazide (HCTZ)
 C] Antagoniste des récepteurs de l'angiotensine (ARA II) + Inhibiteur calcique (IC)
 D] Antagoniste des récepteurs de l'angiotensine (ARA II) + hydrochlorothiazide (HCTZ)
-E] Bétabloquant (BB) + hydrochlorothiazide (HCTZ)
+E] Bêtabloquant (BB) + hydrochlorothiazide (HCTZ)
 
 Correction officielle - Juin 2022 Q28 = E
 
@@ -6405,7 +6405,7 @@ Correction officielle - Juin 2022 Q28 = E
 
 29. Quel est le taux de LDL cholestérol optimal qu'on doit cibler après un syndrome coronarien aigu?
 
-A] <2 g/1
+A] <2 g/l
 B] <1.5 g/l
 C] <1.26 g/l
 D] <0.55 g/l
@@ -6539,7 +6539,7 @@ Correction officielle - Juin 2022 Q39 = A,B,C,D
 
 A] Hyperglycémie
 B] Hyperkaliémie
-C] Hypercholesterolemie
+C] Hypercholestérolémie
 D] Hypertriglycéridémie
 E] Hypertension artérielle HTA
 
@@ -6619,7 +6619,7 @@ Correction officielle - Juin 2022 Q46 = A,C,D
 
 # Juin 2022 Q47 - Angine
 
-47. Chez un enfant allergique aux bétalactamines, quel est l'antibiotique à prescrire en cas d'angine aigue streptococcique:
+47. Chez un enfant allergique aux bêtalactamines, quel est l'antibiotique à prescrire en cas d'angine aiguë streptococcique:
 
 A] Une Amoxicilline-acide clavulanique
 B] Une céphalosporine de 3 ème génération
@@ -6643,19 +6643,19 @@ Correction officielle - Juin 2022 Q48 = E
 
 # Juin 2022 Q49 - OMA
 
-49. Dans la prise en charge thérapeutique de l'Otite moyenne aigue, la paracentèse est indiquée dans toutes ces situation sauf une laquelle ?
+49. Dans la prise en charge thérapeutique de l'Otite moyenne aiguë, la paracentèse est indiquée dans toutes ces situation sauf une laquelle ?
 
 A] Otites compliquées
-B] Otite moyenne aigue hyperalgique
+B] Otite moyenne aiguë hyperalgique
 C] Nourrisson de moins de 3 mois
 D] Déficit immunitaire
-E] Otite moyenne aigue congestive
+E] Otite moyenne aiguë congestive
 
 Correction officielle - Juin 2022 Q49 = E
 
 # Juin 2022 Q50 - OMA
 
-50. L'antibiotique à prescrire en première intention dans le traitement de l'otite moyenne aigue de l'enfant est:
+50. L'antibiotique à prescrire en première intention dans le traitement de l'otite moyenne aiguë de l'enfant est:
 
 A] Une cycline
 B] L'amoxicilline
@@ -6767,7 +6767,7 @@ Correction officielle - Mai 2021 Q8 = A,B,C,E
 
 # Mai 2021 Q9 - IRABC
 
-9. Une patiente de 56 ans, diabétique type II sous antidiabétiques oraux, consulte aux urgences pour une toux productive d'installation aigue avec une asthénie. L'examen physique retrouve une fièvre à 38,5 °C, un herpès labial et un syndrome de condensation basal droit. La Radiographie thoracique montre une opacité alvéolaire lobaire inférieure droite. Le diagnostic le plus probable est :
+9. Une patiente de 56 ans, diabétique type II sous antidiabétiques oraux, consulte aux urgences pour une toux productive d'installation aiguë avec une asthénie. L'examen physique retrouve une fièvre à 38,5 °C, un herpès labial et un syndrome de condensation basal droit. La Radiographie thoracique montre une opacité alvéolaire lobaire inférieure droite. Le diagnostic le plus probable est :
 
 A] Bronchite aiguë
 B] Covid-19
@@ -6784,8 +6784,8 @@ Correction officielle - Mai 2021 Q9 = D
 A] Antibacillaires pendant 6 mois
 B] Amoxicilline 1 g, 3 prises par jour
 C] Amoxicilline-Acide Clavulanique 1 g, 3 prises par jour
-D] Azytromycine 500 mg par jours
-E] Equilibrer le diabète de la patiente
+D] Azithromycine 500 mg par jours
+E] Équilibrer le diabète de la patiente
 
 Correction officielle - Mai 2021 Q10 = C,E
 
@@ -6815,7 +6815,7 @@ Correction officielle - Mai 2021 Q12 = C,D
 
 # Mai 2021 Q13 - Pathologique thyroïdienne
 
-13. Le Carbimazole (Dymazole) ou le Méthimazole (Thyrozl©):
+13. Le Carbimazole (Dymazol) ou le Méthimazole (Thyrozl©):
 
 A] Sont des médicaments utilisés en cas d'hypothyroïdie
 B] Sont des anti-thyroïdiens de synthèse de la famille des dérivés du thio-uracile
@@ -6865,7 +6865,7 @@ Correction officielle - Mai 2021 Q16 = C
 
 17. Dans le traitement médical du diabète de type 2, les inhibiteurs des SGLT2 :
 
-A] Stimulent le récepteur de glucose au niveau de la cellule Béta pancréatique de Langerhans
+A] Stimulent le récepteur de glucose au niveau de la cellule Bêta pancréatique de Langerhans
 B] Inhibent le transporteur de réabsorption du glucose situé au sein du tube contourné rénal
 C] Provoquent une fuite rénale de glucose (glycosurie)
 D] Permettent une baisse de la glycémie sans engendrer d'hypoglycémie
@@ -6875,7 +6875,7 @@ Correction officielle - Mai 2021 Q17 = B,C,D
 
 # Mai 2021 Q18 - Diabète
 
-18. Dans le traitement médical du diabète de type 2, la Métformine:
+18. Dans le traitement médical du diabète de type 2, la Metformine:
 
 A] Provoque une fuite rénale de glucose
 B] Diminue l'insulinorésistance
@@ -6887,7 +6887,7 @@ Correction officielle - Mai 2021 Q18 = B,C,D
 
 # Mai 2021 Q19 - Diabète
 
-19. Chez un patient de 59 ans mutualiste, obèse à haut risque cardiovasculaire avec un diabète de type 2 découvert depuis 9 mois sous Métformine, avec une HBA1C à 8%; quel antidiabétique devrait-on associer à la Métformine (1 seule réponse est juste):
+19. Chez un patient de 59 ans mutualiste, obèse à haut risque cardiovasculaire avec un diabète de type 2 découvert depuis 9 mois sous Metformine, avec une HBA1C à 8%; quel antidiabétique devrait-on associer à la Metformine (1 seule réponse est juste):
 
 A] Un Sulfamide
 B] L'Acarbose
@@ -6935,7 +6935,7 @@ Correction officielle - Mai 2021 Q22 = B,D
 
 # Mai 2021 Q23 - RGO
 
-23. La découverte d'une endobrachyoesophage chez un patient présentant un pyrosis
+23. La découverte d'une endobrachyœsophage chez un patient présentant un pyrosis
 
 A] Justifie la réalisation d'une pH-métrie de 24 heures
 B] Nécessite un traitement par inhibiteur à pompe à proton à forte dose
@@ -7022,10 +7022,10 @@ Correction officielle - Mai 2021 Q29 = D
 30. une kératodermie plantaire psoriasique peut être traitée par:
 
 A] kétoconazole pommade
-B] bétaméthasone pommade (diprolene pommade)
+B] bétaméthasone pommade (Diprolène pommade)
 C] terbinafine pommade
 D] propionate de clobétasol (dermoval crème)
-E] benzoate de de benzoyle Dilué (ascabiol)
+E] benzoate de benzoyle Dilué (ascabiol)
 
 Correction officielle - Mai 2021 Q30 = B,D
 
@@ -7069,7 +7069,7 @@ Correction officielle - Mai 2021 Q33 = B,C,D
 A] une PA systolique entre 120 et 130 mmHg par bithérapie d'emblée
 B] une PA systolique entre 135 et 140 mmHg par monothérapie seulement
 C] un LDL <1g/l par statine à intensité élevée
-D] une prévention coronaire par un bétabloquant en raison de l'hérédité coronaire
+D] une prévention coronaire par un bêtabloquant en raison de l'hérédité coronaire
 
 Correction officielle - Mai 2021 Q34 = A,C
 
@@ -7161,7 +7161,7 @@ Correction officielle - Mai 2021 Q41 = B,D,E
 
 42. L'échec de l'antibiothérapie lié à la bactérie peut être dû à :
 
-A] L'existence d'une lithiase lors du traitement d'une pyelonephrite
+A] L'existence d'une lithiase lors du traitement d'une pyélonéphrite
 B] Une acquisition de résistance au cours du traitement
 C] Une posologie insuffisante de l'antibiotique
 D] Une durée insuffisante de l'antibiothérapie
@@ -7175,7 +7175,7 @@ Correction officielle - Mai 2021 Q42 = B,E
 
 A] Il s'agit d'un vrai échec à l'antibiothérapie
 B] Il s'agit d'un échec à l'antibiothérapie lié au foyer infectieux
-C] Il faut changer la pénicilline M par la céftazidime (céphalosporine de 3ème génération)
+C] Il faut changer la pénicilline M par la ceftazidime (céphalosporine de 3ème génération)
 D] Il faut changer la pénicilline M par la vancomycine
 E] Il faut changer la pénicilline M par l'Amoxicilline-Ac clavulanique
 
@@ -7183,7 +7183,7 @@ Correction officielle - Mai 2021 Q43 = A,D
 
 # Mai 2021 Q44 - Antibiotiques
 
-44. Au 4ème jour, ce même patient fait un pic fébrile à 38,5°C. A l'examen clinique : l'œdème du visage a nettement régressé. Par contre, on retrouve un œdème chaud de la jambe prenant le godet avec un signe de Homans positif. On réalise un echodoppler qui met en évidence une thrombophlébite du membre inférieur droit. Au bilan l'hyperleucocytose à polynucléaires neutrophiles ainsi que la procalcitonine ont régressé par rapport au premier jour. La fièvre du 4ème jour:
+44. Au 4ème jour, ce même patient fait un pic fébrile à 38,5°C. A l'examen clinique : l'œdème du visage a nettement régressé. Par contre, on retrouve un œdème chaud de la jambe prenant le godet avec un signe de Homans positif. On réalise un échodoppler qui met en évidence une thrombophlébite du membre inférieur droit. Au bilan l'hyperleucocytose à polynucléaires neutrophiles ainsi que la procalcitonine ont régressé par rapport au premier jour. La fièvre du 4ème jour:
 
 A] Est due à la bactérie
 B] Est due au foyer infectieux
@@ -7511,7 +7511,7 @@ Correction officielle - Mai 2020 Q20 = A
 
 # Mai 2020 Q21 - OMA
 
-21. Dans la prise en charge thérapeutique de l'otite moyenne aigue, la paracentèse est indiquée dans :
+21. Dans la prise en charge thérapeutique de l'otite moyenne aiguë, la paracentèse est indiquée dans :
 
 A] Otites compliquées
 B] Échec thérapeutique
@@ -7535,7 +7535,7 @@ Correction officielle - Mai 2020 Q22 = C
 
 # Mai 2020 Q23 - Pathologique thyroïdienne
 
-23. Le traitement radical des hyperthyroidies périphériques, quelle que soit l'étiologie, peut faire appel :
+23. Le traitement radical des hyperthyroïdies périphériques, quelle que soit l'étiologie, peut faire appel :
 
 A] Aux antithyroïdiens de synthèse
 B] À la thyroïdectomie totale
@@ -7693,10 +7693,10 @@ Correction officielle - Mai 2020 Q35 = C
 
 36. Parmi ces Inhibiteurs de la pompe à proton quels sont ceux qui peuvent être utilisés sans impact sur les résultats de l'éradication de l'HP quel que soit le polymorphisme du gène du cytochrome 2C19 du patient?
 
-A] Omeprazole
+A] Oméprazole
 B] Lansoprazole
 C] Pantoprazole
-D] Esomeprazole
+D] Ésoméprazole
 E] Rabeprazole
 
 Correction officielle - Mai 2020 Q36 = D,E
@@ -7779,7 +7779,7 @@ Correction officielle - Mai 2020 Q42 = A,B,C
 
 A] Hyperglycémie
 B] Hyperkaliémie
-C] Hypercholesterolemie
+C] Hypercholestérolémie
 D] Hypertriglycéridémie
 E] Hypertension artérielle
 
@@ -7850,7 +7850,7 @@ Correction officielle - Mai 2020 Q48 = D
 49. Patiente de 25 ans présente depuis 2 ans des céphalées hémicrâniennes, pulsatiles, d'intensité moyenne, à raison de 3 épisodes par an avec photophobie, phonophobie et nausées. Examen neurologique sans particularités. Quel (s) traitement (s) prescrivez-vous?
 
 A] Phénobarbital
-B] Ibuprofene 250 mg
+B] Ibuprofène 250 mg
 C] Propranolol 40 mg
 D] Carbamazepine
 E] Eletriptan(Relpax) per os
@@ -7862,7 +7862,7 @@ Correction officielle - Mai 2020 Q49 = B,E
 50. Parmi les médicaments suivants, lequel ou lesquels est ou sont indiqué (es) dans le traitement de fond de la migraine?
 
 A] Aspirine
-B] Paracetamol
+B] Paracétamol
 C] Topiramate
 D] Propranolol
 E] Gabapentine
@@ -7997,7 +7997,7 @@ Correction officielle - Juin 2020 Q10 = D
 
 11. Parmi les antiseptiques incolores, vous retenez :
 
-A] Eosine aqueuse
+A] Éosine aqueuse
 B] Chlorhexidine
 C] Bleu de méthylène
 D] Bétadine
@@ -8091,7 +8091,7 @@ Correction officielle - Juin 2020 Q18 = B,D,E
 
 # Juin 2020 Q19 - Pathologique thyroïdienne
 
-19. En cas d'hypothyroidie, la prise de la L-Thyroxine (Levothyrox®):
+19. En cas d'hypothyroïdie, la prise de la L-Thyroxine (Levothyrox®):
 
 A] doit se faire après le repas du soir
 B] doit se faire au milieu du repas
@@ -8167,7 +8167,7 @@ Correction officielle - Juin 2020 Q24 = A,C,D,E
 
 A] Anticorps monoclonaux
 B] Topiramate
-C] Paracetamol
+C] Paracétamol
 D] Propanolol
 E] Carbamazepine
 
@@ -8211,7 +8211,7 @@ Correction officielle - Juin 2020 Q28 = C
 
 # Juin 2020 Q29 - IRABC
 
-29. La prise en charge de la bronchite aigue non compliquée peut comporter:
+29. La prise en charge de la bronchite aiguë non compliquée peut comporter:
 
 A] Antibiothérapie
 B] Antipyrétique
@@ -8237,7 +8237,7 @@ Correction officielle - Juin 2020 Q30 = A,C,D,E
 
 31. La prise en charge thérapeutique de l'asthme persistant léger comprend :
 
-A] Anti-leukotrienes
+A] Anti-leucotriènes
 B] Bêta 2 mimétique inhalé de longue durée d'action seul
 C] Bêta 2 mimétique de courte d'action en cas de besoin
 D] Corticoïde inhalé à faible dose
@@ -8277,13 +8277,13 @@ A] 2RHE/4 RH
 B] 2RHZE/4RH
 C] 2RHZE/7RH
 D] 4RHZE/2RH
-E] 3RHZE/SRHE
+E] 3RHZE/5RHE
 
 Correction officielle - Juin 2020 Q34 = B
 
 # Juin 2020 Q35 - Angine
 
-35. Quel est l'antibiotique à prescrire chez un patient allergique aux bétalactamines en cas d'angine aigue streptococcique:
+35. Quel est l'antibiotique à prescrire chez un patient allergique aux bêtalactamines en cas d'angine aiguë streptococcique:
 
 A] Une amoxicilline-acide clavulanique
 B] Une céphalosporine de 3 génération
@@ -8307,7 +8307,7 @@ Correction officielle - Juin 2020 Q36 = B
 
 # Juin 2020 Q37 - Sinusite
 
-37. Quel est l'antibiotique à prescrire en première intention devant une sinusite maxillaire aigue de l'adulte :
+37. Quel est l'antibiotique à prescrire en première intention devant une sinusite maxillaire aiguë de l'adulte :
 
 A] Une amoxicilline-acide clavulanique
 B] Une céphalosporine de 1ere génération
@@ -8319,7 +8319,7 @@ Correction officielle - Juin 2020 Q37 = A
 
 # Juin 2020 Q38 - OMA
 
-38. Devant la persistance de l'otalgie, la fièvre et une otoscopie qui montre un tympan bombant à la suite du traitement d'une otite moyenne aigue par Amoxicilline depuis 72 heures, que faut-il préconiser?
+38. Devant la persistance de l'otalgie, la fièvre et une otoscopie qui montre un tympan bombant à la suite du traitement d'une otite moyenne aiguë par Amoxicilline depuis 72 heures, que faut-il préconiser?
 
 A] Changer d'antibiotique
 B] Chercher une mauvaise observance thérapeutique
@@ -8394,7 +8394,7 @@ Correction officielle - Juin 2020 Q43 = A,B,E
 44. Pour prévenir l'insuffisance surrénalienne chez ce patient, la molécule la plus adaptée est :
 
 A] La prednisolone
-B] La prédnisone
+B] La prednisone
 C] L'hydrocortisone
 D] La méthylprednisolone
 E] La dexaméthasone
@@ -8611,7 +8611,7 @@ Correction officielle - Juin 2019 Q11 = B,D,E
 
 # Juin 2019 Q12 - Pathologique thyroïdienne
 
-12. En cas d'hypothyroidie, la prise de la L-Thyroxine (Levothyrox®) doit se faire :
+12. En cas d'hypothyroïdie, la prise de la L-Thyroxine (Levothyrox®) doit se faire :
 
 A] Le soir au coucher
 B] Au milieu du repas
@@ -8635,7 +8635,7 @@ Correction officielle - Juin 2019 Q13 = E
 
 # Juin 2019 Q14 - Diabète
 
-14. Dans le traitement médical du diabète de type 2, l' initiation de l'insulinothérapie:
+14. Dans le traitement médical du diabète de type 2, l'initiation de l'insulinothérapie:
 
 A] Peut être associée à un traitement oral
 B] La dose d'initiation est de 0,1 à 0,2 u/kg/j
@@ -8662,7 +8662,7 @@ Correction officielle - Juin 2019 Q15 = A,D,E
 16. Parmi les médicaments suivants, lequel ou lesquels est ou sont indiqué (es) dans le traitement de la crise de migraine?
 
 A] Carbamazepine
-B] Ibuprofene 250 mg
+B] Ibuprofène 250 mg
 C] Propranolol 40 mg
 D] Phénobarbital
 E] Eletriptan (Relpax) per os
@@ -8675,7 +8675,7 @@ Correction officielle - Juin 2019 Q16 = B,E
 
 A] Anticorps monoclonaux
 B] Topiramate
-C] Paracetamol
+C] Paracétamol
 D] Propranolol
 E] Carbamazepine
 
@@ -8686,7 +8686,7 @@ Correction officielle - Juin 2019 Q17 = A,B,D
 18. Une patiente de 35 ans, connue céphalalgique, se plaint depuis 8 mois de céphalées hémicrâniennes, battantes, d'intensité forte, à raison de 6 crises /mois associées à une photo- phonophobie. Examen neurologique sans anomalies. Quel traitement prescrivez-vous ?
 
 A] Carbamazepine 400 mg /j
-B] Ibuprofene 250 à 500 mg au début de la céphalée
+B] Ibuprofène 250 à 500 mg au début de la céphalée
 C] Élétriptan (Relpax) per os à la fin de la céphalée
 D] Propranolol pendant 3 à 6 mois
 E] Valproate de sodium 600 mg/j
@@ -8719,7 +8719,7 @@ Correction officielle - Juin 2019 Q20 = C
 
 # Juin 2019 Q21 - SCA
 
-21. Patient de 45 ans, admis aux urgences à 2 heures du début des symptômes pour hémiplégie droite aigue sur AVC ischémique localisé au bras postérieur de la capsule interne gauche (territoire de l'artère sylvienne profonde). Quel (s) traitement spécifique (s) prescrivez vous ?
+21. Patient de 45 ans, admis aux urgences à 2 heures du début des symptômes pour hémiplégie droite aiguë sur AVC ischémique localisé au bras postérieur de la capsule interne gauche (territoire de l'artère sylvienne profonde). Quel (s) traitement spécifique (s) prescrivez vous ?
 
 A] Thrombolyse
 B] Anticoagulants
@@ -8889,7 +8889,7 @@ Correction officielle - Juin 2019 Q34 = A,D,E
 
 35. Un patient de 60 ans présente un intertrigo inter orteil macéré, vous choisissez comme traitement (un seul choix)
 
-A] Nitrate d'iconazole Mycoderme poudre
+A] Nitrate d'éconazole Mycoderme poudre
 B] Bétaméthasone dipropionate skinosalic lotion,
 C] Acide fusidique crème
 D] Acéponate d'hydrocortisone Efficort® Crème
@@ -8998,7 +8998,7 @@ Correction officielle - Juin 2019 Q43 = D
 44. Au 7ème mois de traitement apparaît un syndrome douloureux abdominal aigu, quels diagnostics évoquez-vous?
 
 A] Un ulcère perforé
-B] Une pancréatite aigue
+B] Une pancréatite aiguë
 C] Un infarctus du myocarde
 D] Une perforation diverticulaire
 E] Une toxi-infection alimentaire
@@ -9058,7 +9058,7 @@ Correction officielle - Juin 2019 Q48 = A,C
 49. Le contrôle endoscopique se fait
 
 A] Systématiquement après traitement d'un ulcère gastrique
-B] Systématiquement après éradication de l' l'hélicobacter pylori
+B] Systématiquement après éradication de l'hélicobacter pylori
 C] Si persistance des signes cliniques malgré la prolongation de la durée de traitement et l'augmentation des doses des inhibiteurs de la pompe à proton
 D] En cas d'un ulcère bulbaire à l'hélicobacter pylori négatif
 E] En cas d'un ulcère bulbaire du sujet âgé
@@ -9159,9 +9159,9 @@ Correction officielle - Mai 2018 Q6 = E
 
 A] Désonide Locapred
 B] Clobetasol propionate Dermoval® Crème,
-C] Bétaméthasone dipropionate Diprolene pommade
+C] Bétaméthasone dipropionate Diprolène pommade
 D] Hydrocortisone Hydracort
-E] Hydrocortisone Hydrocortisone
+E] Hydrocortisone
 
 Correction officielle - Mai 2018 Q7 = B,C
 
@@ -9218,7 +9218,7 @@ Correction officielle - Mai 2018 Q11 = A,D
 12. Un patient de 32 ans, asthmatique n'est pas contrôlé par fluticasone 250 μg: 2 bouffées par jour, quel(s) est (sont) la (les) options thérapeutiques :
 
 A] Doubler la dose de fluticasone.
-B] Associer un béta-mimétique de longue durée d'action.
+B] Associer un bêta-mimétique de longue durée d'action.
 C] Associer un anti-leucotriène.
 D] Débuter une corticothérapie orale au long cours.
 E] Associer un anti-cholinergique de longue durée d'action
@@ -9266,7 +9266,7 @@ Correction officielle - Mai 2018 Q15 = C,D
 16. Patiente de 25 ans présente depuis 2 ans des céphalées hémicrâniennes, pulsatiles, intensité moyenne, à raison de 3 épisodes par an avec photophobie, phonophobie et nausées. Examen neurologique est sans particularités. Quel traitement prescrivez-vous ?
 
 A] Phénobarbital
-B] Ibuprofene 250 mg
+B] Ibuprofène 250 mg
 C] Propanolol 40 mg
 D] Elétriptan (Relpax) per os
 E] Carbamazepine
@@ -9278,7 +9278,7 @@ Correction officielle - Mai 2018 Q16 = B,D
 17. Parmi les médicaments suivants, lequel ou lesquels est ou sont indiqué (es) dans le traitement de fond de la migraine?
 
 A] Aspirine
-B] Paracetamol
+B] Paracétamol
 C] Dihydroergotamine
 D] Propanolol
 E] Gabapentine
@@ -9328,7 +9328,7 @@ Correction officielle - Mai 2018 Q20 = E
 A] En raison des oedèmes des membres inférieurs
 B] En raison de l'HVG
 C] Ce risque sera mieux prévenu sous IEC
-D] Ce risque sera mieux prévenu sous bétabloquants
+D] Ce risque sera mieux prévenu sous bêtabloquants
 E] Ce risque sera mieux prévenu si on assure un bon contrôle tensionnel
 
 Correction officielle - Mai 2018 Q21 = B,C,E
@@ -9362,8 +9362,8 @@ Correction officielle - Mai 2018 Q23 = B
 24. Les inhibiteurs de la pompe à proton utilisés en cas de quadrithérapie concomitante lors de l'éradication de l'Hélicobacter Pylori sont :
 
 A] L'oméprazole
-B] Le lanzoprazole
-C] L'ésomeprazole
+B] Le lansoprazole
+C] L'ésoméprazole
 D] Le rabeprazole
 E] Le pantoprazole
 
@@ -9385,7 +9385,7 @@ Correction officielle - Mai 2018 Q25 = C
 
 26. Lors d'une goutte, les nouvelles indications du traitement hypo uricémiant sont:
 
-A] Des crises récurrentes≥2 /an.
+A] Des crises récurrentes ≥2 /an.
 B] Des calculs rénaux.
 C] Une uricémie> 60 mg/l.
 D] L'âge <40 ans.
@@ -9455,7 +9455,7 @@ Correction officielle - Mai 2018 Q31 = B,E
 
 # Mai 2018 Q32 - Corticothérapie
 
-32. Une patiente 30 ans, se plaint de polyarthralgies inflammatoires des grosses et petites articulations. Le bilan biologique objective: hémoglobine: 10,9 g/dl ; VGM : 88 μm3; plaquettes: 100 000/mm3; leucocytes: 5000/mm3, lymphocytes 800, créatinine: 10mg/l. VS : 80 mm à la première heure, CRP: 10mg/l. la protéinurie des 24h est à 4g, la biopsie rénale montre une glomérulonephrite classe IV. Vous décidez de mettre en œuvre une corticothérapie au long cours. Le bilan pré thérapeutique comprend :
+32. Une patiente 30 ans, se plaint de polyarthralgies inflammatoires des grosses et petites articulations. Le bilan biologique objective: hémoglobine: 10,9 g/dl ; VGM : 88 μm3; plaquettes: 100 000/mm3; leucocytes: 5000/mm3, lymphocytes 800, créatinine: 10mg/l. VS : 80 mm à la première heure, CRP: 10mg/l. la protéinurie des 24h est à 4g, la biopsie rénale montre une glomérulonéphrite classe IV. Vous décidez de mettre en œuvre une corticothérapie au long cours. Le bilan pré thérapeutique comprend :
 
 A] Une ostéodensitométrie
 B] Une électrophorèse des protéines sériques
@@ -9551,7 +9551,7 @@ Correction officielle - Mai 2018 Q39 = A,B,C
 
 # Mai 2018 Q40 - IRABC
 
-40. Le traitement d'une pneumonie franche lobaire aigue de l'enfant est basé sur :
+40. Le traitement d'une pneumonie franche lobaire aiguë de l'enfant est basé sur :
 
 A] Amoxicilline à 50 mg /kg/j en 3 prises.
 B] Amoxicilline à 100 mg/kg/j en 3 prises.

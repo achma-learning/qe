@@ -1,5 +1,67 @@
 // Généré par tools/examens/index.py — ne pas modifier à la main.
 window.QE_POLY = {
+ "s6": [
+  {
+   "slug": "s6-cardio-ccv",
+   "nom": "Pathologie cardiovasculaire",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s6/S6_Examens_Pathologie-Cardiovasculaire_Texte.pdf",
+     "pages": 227,
+     "mo": 15.9
+    },
+    "original": {
+     "file": "docs/examens-s6/S6_Examens_Pathologie-Cardiovasculaire.pdf",
+     "pages": 207,
+     "mo": 31.9
+    }
+   },
+   "sessions": 27,
+   "de": 2014,
+   "a": 2025,
+   "corriges": 27
+  },
+  {
+   "slug": "s6-gastro-viscerale",
+   "nom": "Pathologie digestive",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s6/S6_Examens_Pathologie-Digestive_Texte.pdf",
+     "pages": 200,
+     "mo": 7.7
+    },
+    "original": {
+     "file": "docs/examens-s6/S6_Examens_Pathologie-Digestive.pdf",
+     "pages": 198,
+     "mo": 27.9
+    }
+   },
+   "sessions": 24,
+   "de": 2014,
+   "a": 2025,
+   "corriges": 24
+  },
+  {
+   "slug": "s6-pneumo-chir-thoracique",
+   "nom": "Pathologie respiratoire",
+   "versions": {
+    "texte": {
+     "file": "docs/examens-s6/S6_Examens_Pathologie-Respiratoire_Texte.pdf",
+     "pages": 172,
+     "mo": 24.0
+    },
+    "original": {
+     "file": "docs/examens-s6/S6_Examens_Pathologie-Respiratoire.pdf",
+     "pages": 181,
+     "mo": 44.6
+    }
+   },
+   "sessions": 22,
+   "de": 2014,
+   "a": 2025,
+   "corriges": 22
+  }
+ ],
  "s9": [
   {
    "slug": "s9-orl-ophtalmo-maxillo",
@@ -7,13 +69,13 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s9/S9_Examens_ORL-Ophtalmo-Maxillo_Texte.pdf",
-     "pages": 211,
+     "pages": 212,
      "mo": 6.6
     },
     "original": {
      "file": "docs/examens-s9/S9_Examens_ORL-Ophtalmo-Maxillo.pdf",
-     "pages": 210,
-     "mo": 25.5
+     "pages": 211,
+     "mo": 25.6
     }
    },
    "sessions": 26,
@@ -27,12 +89,12 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s9/S9_Examens_Gyneco-Obstetrique_Texte.pdf",
-     "pages": 200,
-     "mo": 5.8
+     "pages": 201,
+     "mo": 5.9
     },
     "original": {
      "file": "docs/examens-s9/S9_Examens_Gyneco-Obstetrique.pdf",
-     "pages": 205,
+     "pages": 206,
      "mo": 34.3
     }
    },
@@ -47,12 +109,12 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s9/S9_Examens_Sante-Mentale_Texte.pdf",
-     "pages": 224,
+     "pages": 225,
      "mo": 7.4
     },
     "original": {
      "file": "docs/examens-s9/S9_Examens_Sante-Mentale.pdf",
-     "pages": 224,
+     "pages": 225,
      "mo": 29.9
     }
    },
@@ -67,12 +129,12 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s9/S9_Examens_Urgences-Rea-Plastique-Palliatifs_Texte.pdf",
-     "pages": 204,
-     "mo": 5.7
+     "pages": 205,
+     "mo": 5.8
     },
     "original": {
      "file": "docs/examens-s9/S9_Examens_Urgences-Rea-Plastique-Palliatifs.pdf",
-     "pages": 176,
+     "pages": 177,
      "mo": 27.7
     }
    },
@@ -89,13 +151,13 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s10/S10_Examens_Medecine-Legale-Travail-Ethique_Texte.pdf",
-     "pages": 176,
+     "pages": 177,
      "mo": 24.0
     },
     "original": {
      "file": "docs/examens-s10/S10_Examens_Medecine-Legale-Travail-Ethique.pdf",
-     "pages": 185,
-     "mo": 48.3
+     "pages": 186,
+     "mo": 48.4
     }
    },
    "sessions": 29,
@@ -109,12 +171,12 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s10/S10_Examens_Nephrologie-Urologie_Texte.pdf",
-     "pages": 201,
+     "pages": 202,
      "mo": 15.5
     },
     "original": {
      "file": "docs/examens-s10/S10_Examens_Nephrologie-Urologie.pdf",
-     "pages": 188,
+     "pages": 189,
      "mo": 46.1
     }
    },
@@ -129,12 +191,12 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s10/S10_Examens_Sante-Publique_Texte.pdf",
-     "pages": 139,
+     "pages": 140,
      "mo": 14.8
     },
     "original": {
      "file": "docs/examens-s10/S10_Examens_Sante-Publique.pdf",
-     "pages": 136,
+     "pages": 137,
      "mo": 30.3
     }
    },
@@ -149,13 +211,13 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s10/S10_Examens_Synthese-Therapeutique_Texte.pdf",
-     "pages": 218,
-     "mo": 28.7
+     "pages": 219,
+     "mo": 28.8
     },
     "original": {
      "file": "docs/examens-s10/S10_Examens_Synthese-Therapeutique.pdf",
-     "pages": 208,
-     "mo": 53.1
+     "pages": 209,
+     "mo": 53.2
     }
    },
    "sessions": 25,
