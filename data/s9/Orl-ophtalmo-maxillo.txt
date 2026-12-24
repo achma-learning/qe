@@ -630,7 +630,7 @@ Correction officielle - Normal 2026 Q50 = A,B,C,D
 
 # Février 2025 Q1 - Cellulite cervicofacial d’origine dentaire
 
-1. Concernant la cellulite cervico-faciale d'origine dentaire (cochez la repouse fausse)
+1. Concernant la cellulite cervico-faciale d'origine dentaire (cochez la réponse fausse)
 
 A] elle est polymicrobienne
 B] doit être traitée par AINS
@@ -1080,7 +1080,7 @@ A] L'association à une surdité de perception
 B] L'installation progressive
 C] L'association à un vertige
 D] La présence de lésion vésiculeuse de la zone de Ramsay Hunt.
-E] L'association à une otorthée fétide
+E] L'association à une otorrhée fétide
 
 Correction officielle - Février 2025 Q38 = A,B,C
 
@@ -1880,7 +1880,7 @@ A] Des épisodes d' otorrhée fétide et tenace
 B] Une perforation tympanique non marginale
 C] La présence de débris épidermiques à travers la perforation tympanique
 D] La présence d 'une tympanosclérose .
-E] La présence de buLles d' air derrière la membrane tympanique
+E] La présence de bulles d'air derrière la membrane tympanique
 
 Correction officielle - Janvier 2024 Q4 = A,C
 
@@ -5585,7 +5585,7 @@ Correction officielle - Janvier 2022 Q10 = B,D,E
 11. Devant une paralysie faciale périphérique, les éléments suivants font évoquer une paralysie faciale idiopathique:
 
 A] L'installation brutale
-B] La présence de vésieules au niveau de la zone de Ramsay Hunt
+B] La présence de vésicules au niveau de la zone de Ramsay Hunt
 C] La présence de vertiges
 D] Une paralysie faciale isolée du territoire supérieur
 E] La présence d'une surdité
@@ -6282,7 +6282,7 @@ Correction officielle - Janvier 2021 Q18 = B
 
 # Janvier 2021 Q19 - Traumatisme de la face
 
-19. Quel(s) est (sont) le(s) signe(s) pouvant accompagner une fracture disjonction cranio faciale Iefort Ill ?
+19. Quel(s) est (sont) le(s) signe(s) pouvant accompagner une fracture disjonction cranio faciale Lefort III ?
 
 A] Une mobilité du maxillaire par rapport au massif facial
 B] béance antérieure
@@ -6354,7 +6354,7 @@ Correction officielle - Janvier 2021 Q24 = A,B,C,D
 
 # Janvier 2021 Q25 - Cellulite cervicofacial d’origine dentaire
 
-25. Une celulite cervico-faciale d'origine dentaire peut s'exprimer par :
+25. Une cellulite cervico-faciale d'origine dentaire peut s'exprimer par :
 
 A] Une adénopathie sous maxillaire
 B] Un comblement vestibulaire
@@ -8728,7 +8728,7 @@ A] peut compliquer une plaie du globe
 B] peut être associer à un corps étranger
 C] ne peut survenir en cas de traumatisme fermé du globe
 D] doit faire rechercher une lésion du pole postérieur
-E] est fréquente chez I'enfant
+E] est fréquente chez l'enfant
 
 Correction probable - Qe ophthalmologie regrouper 1 Q21 = A,B,D
 
@@ -8986,7 +8986,7 @@ Correction probable - Qe ophthalmologie regrouper 1 Q42 = A,B,C,D,E
 
 # Qe ophthalmologie regrouper 1 Q43 - Ophtalmo revision
 
-43. Le glaucome aigu par fermeture de I'angle :
+43. Le glaucome aigu par fermeture de l'angle :
 
 A] Son diagnostic est basé sur la symptomatologie clinique
 B] Nécessite une prise en charge urgente
@@ -9243,9 +9243,9 @@ Correction probable - Qe ophtalmologie regrouper 2 Q13 = A,D
 
 A] peut exposer à une infection grave de la cornée
 B] il faut préféré les lentilles souples
-C] peut exposer à une amibiase coméenne
+C] peut exposer à une amibiase cornéenne
 D] nécessite une hygiène rigoureuse
-E] le lavage des lentilles peut se faire a I'eau de robinet
+E] le lavage des lentilles peut se faire a l'eau de robinet
 
 Correction probable - Qe ophtalmologie regrouper 2 Q14 = A,C,D
 
@@ -9265,7 +9265,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q15 = A,B,C,D,E
 
 16. Une sclérite est caractérisée par
 
-A] Œil rouge douloureux avec baisse de I'acuité visuelle
+A] Œil rouge douloureux avec baisse de l'acuité visuelle
 B] Une rougeur localisée
 C] Une hémorragie sous conjonctivale
 D] Le traitement repose les antibiotiques
@@ -9277,7 +9277,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q16 = A,E
 
 17. Devant un Oeil rouge douloureux avec baisse d'acuité visuelle on éyoque :
 
-A] un glaucome par fermeture de I'angle
+A] un glaucome par fermeture de l'angle
 B] une iridocyclite
 C] Une kératite herpétique
 D] une cataracte blanche
@@ -9467,11 +9467,11 @@ Correction probable - Qe ophtalmologie regrouper 2 Q32 = C,E
 
 33. Le rétinoblastome
 
-A] est la tumeur maligne la plus fréquente de I'enfant
+A] est la tumeur maligne la plus fréquente de l'enfant
 B] peut se manifester par un ptosis
 C] la forme bilatérale est héréditaire
 D] son traitement peut inclure la chimiothérapie
-E] Ia forme bilatérale est souvent précoce
+E] la forme bilatérale est souvent précoce
 
 Correction probable - Qe ophtalmologie regrouper 2 Q33 = A,C,D
 
@@ -9706,9 +9706,9 @@ Correction probable - Qe ophtalmologie regrouper 2 Q52 = A,B,C
 53. Un patient de 32 ans consulte en urgence pour douleur oculaire par jet de pierre. L'examen retrouve un patient conscient mais présentant des malaises.L'examen ophtalmologique:
 
 A] doit se faire avant l'examen neurologique
-B] la mesure de I'acuilé visuelle est obligatoire
+B] la mesure de l'acuité visuelle est obligatoire
 C] l'examen du segment antérieur évalue l'état de la cornée
-D] Ia prise d tonus oculaire doit se faire quelque soit l'état de la comée
+D] la prise du tonus oculaire doit se faire quelque soit l'état de la cornée
 E] l'examen du fond d'æil esl toujours différé
 
 Correction probable - Qe ophtalmologie regrouper 2 Q53 = B,C
@@ -9719,15 +9719,15 @@ Correction probable - Qe ophtalmologie regrouper 2 Q53 = B,C
 
 A] rechercher d'autres signes faisant craindre un éclatement du globe
 B] exploration chirurgicale urgente
-C] exploration après cicatrisation coméenne
-D] exploration chirurgicale après résorption de I'hémorragie
+C] exploration après cicatrisation cornéenne
+D] exploration chirurgicale après résorption de l'hémorragie
 E] exploration chirurgicale après normalisation du tonus oculaire
 
 Correction probable - Qe ophtalmologie regrouper 2 Q54 = A
 
 # Qe ophtalmologie regrouper 2 Q55 - Ophtalmo revision
 
-55. L'exploration chirurgicale est négative. Après cicatrisation cornéenne I'acuité visuelle est restée bâsse, L'examen du fond d'œil retrouve une macula rouge cerise et un pole postérieur blanc, le reste de la rétine est sans particularités. Quel est votre diagnostic?
+55. L'exploration chirurgicale est négative. Après cicatrisation cornéenne l'acuité visuelle est restée basse, L'examen du fond d'œil retrouve une macula rouge cerise et un pole postérieur blanc, le reste de la rétine est sans particularités. Quel est votre diagnostic?
 
 A] un oedéme de berlin
 B] une hémorragie intravitréeme
@@ -9742,7 +9742,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q55 = A
 56. Le pronostic:
 
 A] est excellent vu que l'exploration est négative
-B] est mauvais vu I'hypotonie initiale
+B] est mauvais vu l'hypotonie initiale
 C] est mauvais vu l'état de la macula
 D] est bon vu l'état de la macula
 E] est bon vu que l'examen de la rétine est sans particularités
@@ -9765,7 +9765,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q57 = E
 58. Devant une suspicion d'un corps étrânger intrâoculaire
 A] l'exploration chirurgicale s'impose en urgence
 B] la radio standard s'impose en urgence
-C] I'extraction est faite toujours en urgence
+C] l'extraction est faite toujours en urgence
 D] la complication redoutable est la sidérose
 E] il faut toujours chercher une plaie de globe oculaire
 
@@ -9779,7 +9779,7 @@ A] un issu d'humeur aqueuse
 B] une diminution de profondeur de la chambre antérieure
 C] la suture est urgente
 D] le traitement d'une cataracte associée peul se faire secondairement
-E] la complication majeure est I'endophtalmie
+E] la complication majeure est l'endophtalmie
 
 Correction probable - Qe ophtalmologie regrouper 2 Q59 = A,B,C,E
 
@@ -9789,7 +9789,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q59 = A,B,C,E
 
 A] les cephalosporines de 3ème génération
 B] le nettoyage du visage
-C] I'amoxicilline
+C] l'amoxicilline
 D] la chirurgie du trichiasis
 E] les antiseptiques oculaires
 
@@ -9803,7 +9803,7 @@ A] est souvent ferrique
 B] ferrique peut se compliquer de sidérose
 C] en cuivre peut se compliquer de sidérose
 D] le verre et le plastique est les moins tolérés
-E] le plomb est toxique pour Ia rétine.
+E] le plomb est toxique pour la rétine.
 
 Correction probable - Qe ophtalmologie regrouper 2 Q61 = A,B,E
 
@@ -9933,8 +9933,8 @@ Correction probable - Qe ophtalmologie regrouper 2 Q71 = A,C,E
 A] le pronostic d'une brulure par base est défavorable par rapport à celle par acide
 B] le pronostic visuel ne dépend pas du PH de l'agent causal
 C] la prise en charge est urgente
-D] le lavage doit être réalisé sur les lieux de I'accident
-E] Ie Iavage des voies lacrymales n'est pas obligatoire
+D] le lavage doit être réalisé sur les lieux de l'accident
+E] le lavage des voies lacrymales n'est pas obligatoire
 
 Correction probable - Qe ophtalmologie regrouper 2 Q72 = A,C,D
 

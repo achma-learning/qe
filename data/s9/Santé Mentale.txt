@@ -3055,7 +3055,7 @@ Quel est le diagnostic le plus probable?
 A] Dysthymie
 B] Dépression délirante
 C] dépression brève récurrente
-D] Schizophrenic
+D] Schizophrénie
 E] Trouble bipolaire type I
 
 Correction probable - Exceptionnelle Octobre 2024 Q1 = B
@@ -3659,7 +3659,7 @@ Correction probable - Exceptionnelle Octobre 2024 Q50 = B
 A] Dépression brève récurrente
 B] Dépression délirante
 C] Mélancolie
-D] Schizophrénic
+D] Schizophrénie
 E] Trouble bipolaire type I
 
 Correction officielle - Exceptionnelle Novembre 2024 Q1 = B
@@ -5414,7 +5414,7 @@ Correction officielle - Juin 2023 Q46 = B
 
 # Juin 2023 Q47 - Thérapeutique
 
-47. Mr A.B, 48 ans, marié, père de trois enfants, ingénieur bio-médical, consulte la première fois en psychiatrie pour une humeur dépressive, une anhedonic, une anxiété importante et des plaintes somatiques variées évoluant de façon continue depuis trois semaines. Vous diagnostiquez un état dépressif majeur (EDM) d'intensité modérée et vous posez l'indication d'un traitement antidépresseur (ATD). Parmi les psychotropes suivants, quelles sont les molécules qui font partie des antidépresseurs (ATD) et que vous pouvez prescrire pour Mr A.B?
+47. Mr A.B, 48 ans, marié, père de trois enfants, ingénieur bio-médical, consulte la première fois en psychiatrie pour une humeur dépressive, une anhédonie, une anxiété importante et des plaintes somatiques variées évoluant de façon continue depuis trois semaines. Vous diagnostiquez un état dépressif majeur (EDM) d'intensité modérée et vous posez l'indication d'un traitement antidépresseur (ATD). Parmi les psychotropes suivants, quelles sont les molécules qui font partie des antidépresseurs (ATD) et que vous pouvez prescrire pour Mr A.B?
 
 A] Aripiprazole (Abilify°)
 B] Bromazepam (Lexomil°)
@@ -6142,7 +6142,7 @@ Correction officielle - Juillet 2022 Q6 = A,B,C,D
 
 # Juillet 2022 Q7 - Bipolarité
 
-7. Parmi les risques liés à la manic on note:
+7. Parmi les risques liés à la manie on note:
 
 A] L'évolution vers une schizophrénie
 B] La désinsertion socioprofessionnelle
