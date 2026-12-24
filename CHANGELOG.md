@@ -17,6 +17,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added
+- 📄 **Examens S9 imprimables** — `docs/examens-s9/`: 4 PDFs (ORL, Gynéco, Santé mentale, Urgences), 102 past sessions from 2013 to 2026, each paper followed by its correction sheet. Not deployed.
+  - One-page contents with clickable buttons, bookmarks, Sommaire / Sujet / Corrigé buttons on every page, invisible OCR text for search, black-and-white logos.
+  - Original scans keep their layout and are only cleaned for printing. Papers with no scan, or an unreadable one, are typeset in the faculty's layout and say so on the page.
+  - Known gaps: ORL Mai 2015 Q1–12 and Santé mentale Juin 2013 Q26–34 were missing from the scans; 3 sessions have no correction, 8 only a partial one, and Santé mentale octobre 2024 only a probable (unofficial) one.
+  - Built by `tools/examens-s9/` (own README; the source scans are not in the repo).
 - 🔄 **Android app: "Rechercher une mise à jour"** (Settings, dashboard, command palette). The app asks GitHub which Android release is the newest and says:
   - ✅ up to date, or that the installed build is newer than the last published one;
   - ⬆ a new version, with its date, its notes and a download button;
