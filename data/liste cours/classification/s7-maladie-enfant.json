@@ -1408,17 +1408,14 @@
   "Octobre 2024#48": {
    "c": [
     "Sténose hypertrophique du pylore"
-   ]
+   ],
+   "case": "Octobre 2024#48-49"
   },
   "Octobre 2024#49": {
    "c": [
-    "Cancer de l'enfant et leucémie aiguë"
+    "Sténose hypertrophique du pylore"
    ],
-   "flags": [
-    "other_module",
-    "not_found"
-   ],
-   "why": "Hormonothérapie des cancers = oncologie générale, hors pédiatrie"
+   "case": "Octobre 2024#48-49"
   },
   "Octobre 2024#50": {
    "c": [

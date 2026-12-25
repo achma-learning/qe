@@ -674,7 +674,7 @@ Quelle est son osmolarité plasmatique calculée (une réponse) ?
 
 A] 271 mmol/l
 B] 281 mmol/l
-C] 291mmoll
+C] 291 mmol/l
 D] 301 mmol/l
 E] 311 mmol/l
 
@@ -1623,7 +1623,7 @@ Correction officielle - Janvier 2024 Q33 = C
 
 A] Est basée sur le principe de polarisation cellulaire
 B] Favorise la circulation sanguine de la plaie
-C] Est indiqué lors des brûlures superficiels
+C] Est indiqué lors des brûlures superficielles
 D] Est indiqué lors des brûlures de la face
 E] Permet la détersion des pertes de substance
 
@@ -2007,7 +2007,7 @@ Correction officielle - Rattrapage 2024 Q15 = C
 
 # Rattrapage 2024 Q16 - Trouble du milieu intérieur
 
-16. Mr S-M, âgé de 15 ans, admis en réanimation pour troubles de conscience (Score de Glasgow à 13/15), fébrile depuis 2 jours avec diarrhée profuse, il est tachycarde à 130 Bpm, avec une tension artérielle base à 70/45 mmHg. Gazométrie artérielle : pH 7.29, pCO2 30 mmHg, HCO3 14 mmol, Na 128 mmol/l, Cl 94 mmol/l, glucose normal, albumine 40g/l. Interpréter cette gazométrie.
+16. Mr S-M, âgé de 15 ans, admis en réanimation pour troubles de conscience (Score de Glasgow à 13/15), fébrile depuis 2 jours avec diarrhée profuse, il est tachycarde à 130 Bpm, avec une tension artérielle basse à 70/45 mmHg. Gazométrie artérielle : pH 7.29, pCO2 30 mmHg, HCO3 14 mmol, Na 128 mmol/l, Cl 94 mmol/l, glucose normal, albumine 40g/l. Interpréter cette gazométrie.
 
 A] Alcalose respiratoire +Acidose métabolique à trou anionique élevé
 B] Alcalose respiratoire + acidose métabolique à TA normal
@@ -2731,7 +2731,7 @@ Correction officielle - Exceptionnelle Octobre 2024 Q25 = C
 
 # Exceptionnelle Octobre 2024 Q26 - Trouble du milieu intérieur
 
-26. Mr S-M, âgé de 15 ans, admis en réanimation pour troubles de conscience (Score de Glasgow à 13/15), fébrile depuis 2 jours avec diarrhée profuse, il est tachycarde à 130 Bpm, avec une tension artérielle base à 70/45 mmHg. Gazométrie artérielle : pH 7.29, pCO2 30 mmHg, HCO3 14 mmol/l, Na 128 mmol/l, Cl 94 mmol/l, glucose normal, albumine 40 g/l. Interpréter cette gazométrie.
+26. Mr S-M, âgé de 15 ans, admis en réanimation pour troubles de conscience (Score de Glasgow à 13/15), fébrile depuis 2 jours avec diarrhée profuse, il est tachycarde à 130 Bpm, avec une tension artérielle basse à 70/45 mmHg. Gazométrie artérielle : pH 7.29, pCO2 30 mmHg, HCO3 14 mmol/l, Na 128 mmol/l, Cl 94 mmol/l, glucose normal, albumine 40 g/l. Interpréter cette gazométrie.
 
 A] Alcalose respiratoire +Acidose métabolique à trou anionique élevé
 B] Alcalose respiratoire + acidose métabolique à TA normal
@@ -3215,7 +3215,7 @@ Correction officielle - Novembre 2024 Q15 = C
 
 # Novembre 2024 Q16 - Trouble du milieu intérieur
 
-16. Mr S-M, âgé de 15 ans, admis en réanimation pour troubles de conscience (Score de Glasgow à 13/15), fébrile depuis 2 jours avec diarrhée profuse, il est tachycarde à 130 Bpm, avec une tension artérielle base à 70/45 mmHg. Gazométrie artérielle : pH 7.29, pCO2 30 mmHg, HCO3 14 mmol, Na 128 mmol/l, Cl 94 mmol/l, glucose normal, albumine 40g/l. Interpréter cette gazométrie.
+16. Mr S-M, âgé de 15 ans, admis en réanimation pour troubles de conscience (Score de Glasgow à 13/15), fébrile depuis 2 jours avec diarrhée profuse, il est tachycarde à 130 Bpm, avec une tension artérielle basse à 70/45 mmHg. Gazométrie artérielle : pH 7.29, pCO2 30 mmHg, HCO3 14 mmol, Na 128 mmol/l, Cl 94 mmol/l, glucose normal, albumine 40g/l. Interpréter cette gazométrie.
 
 A] Alcalose respiratoire +Acidose métabolique à trou anionique élevé
 B] Alcalose respiratoire + acidose métabolique à TA normal
@@ -3230,10 +3230,10 @@ Correction officielle - Novembre 2024 Q16 = E
 17. Mr AJ, âgé de 58 ans, diabétique et porteur d'une insuffisance rénale chronique, admis en réanimation pour dyspnée aiguë, évoluant depuis 2h. Gazométrie artérielle: pH 7.47, pCO2 20 mmHg, HCO3, 14 mmol/l, Na 135 mmol/l, Cl 114 mmol/l, glycémie 12 mmol/l. Interpréter cette gazométrie .
 
 A] Acidose métabolique à trou anionique élevé
-B] Alcalose métabolique acidose métabolique à TA normal .
+B] Alcalose métabolique + acidose métabolique à TA normal
 C] Alcalose respiratoire + acidose métabolique à TA normal
 D] Acidose métabolique à trou anionique normal
-E] Alcalose respiratoire acidose métabolique à TA élevé
+E] Alcalose respiratoire + acidose métabolique à TA élevé
 
 Correction officielle - Novembre 2024 Q17 = C
 
@@ -3723,7 +3723,7 @@ Correction officielle - Janvier 2023 Q7 = C
 
 # Janvier 2023 Q8 - Trouble du milieu intérieur
 
-8. Mr S-M, âgé de 15 ans, admis en réanimation pour troubles de conscience (Score de Glasgow à 13/15), fébrile depuis 2 jours avec diarrhée profuse, il est tachycarde à 130 Bpm, avec une tension artérielle base à 70/45 mmHg. Gazométrie artérielle : pH 7.29, pCO2 30 mmHg, HCO3 14 mmol/l, Na 128mmol/l, Cl 94mmol/L, glucose normal, albumine 40g/l. Interpréter cette gazométrie.
+8. Mr S-M, âgé de 15 ans, admis en réanimation pour troubles de conscience (Score de Glasgow à 13/15), fébrile depuis 2 jours avec diarrhée profuse, il est tachycarde à 130 Bpm, avec une tension artérielle basse à 70/45 mmHg. Gazométrie artérielle : pH 7.29, pCO2 30 mmHg, HCO3 14 mmol/l, Na 128mmol/l, Cl 94mmol/L, glucose normal, albumine 40g/l. Interpréter cette gazométrie.
 
 A] Alcalose respiratoire +Acidose métabolique à trou anionique élevé
 B] Alcalose respiratoire + acidose métabolique à TA normal
@@ -3795,7 +3795,7 @@ Correction officielle - Janvier 2023 Q13 = A,C,E
 
 # Janvier 2023 Q14 - Intoxication
 
-14. Une patiente de 25 ans est amenée aux urgences par sa famille. Elle a été retrouvée endormie à son domicile par son mari qui ne l’a pas vue depuis 6h.À l'examen clinique vous notez : Une patiente dans un coma calme (GCS = 9/15), La tension artérielle est à 100/50 mmHg, La SpO2 est à 88% en air ambiant, La fréquence respiratoire est à 7cpm, Les pupilles sont symétriques punctiformes et non réactives, Il n’y a pas de trace d’injection sur les bras. Le toxidrome présenté correspond-il à une intoxication par :
+14. Une patiente de 25 ans est amenée aux urgences par sa famille. Elle a été retrouvée endormie à son domicile par son mari qui ne l’a pas vue depuis 6h. À l'examen clinique vous notez : Une patiente dans un coma calme (GCS = 9/15), La tension artérielle est à 100/50 mmHg, La SpO2 est à 88% en air ambiant, La fréquence respiratoire est à 7cpm, Les pupilles sont symétriques punctiformes et non réactives, Il n’y a pas de trace d’injection sur les bras. Le toxidrome présenté correspond-il à une intoxication par :
 
 A] Syndrome cholinergique
 B] Syndrome adrénergique
@@ -4061,7 +4061,7 @@ Correction officielle - Janvier 2023 Q35 = D
 
 36. Lors d’une brûlure thermique de troisième degré circulaire de l’avant-bras :
 
-A] Il ya une destruction partielle des couches de la peau
+A] il y a une destruction partielle des couches de la peau
 B] Une cicatrisation spontanée est possible par les annexes épidermiques
 C] Un lambeau est toujours indiqué
 D] L’excision greffe précoce est le meilleur moyen de cicatrisation
@@ -4181,7 +4181,7 @@ Correction officielle - Janvier 2023 Q45 = A,B
 
 46. En soins palliatifs :
 
-A] la prise en charge commence obligatoirement par une évaluation dites de l’état nutritionnel
+A] la prise en charge commence obligatoirement par une évaluation clinique de l’état nutritionnel
 B] L'avis du patient et de son entourage est essentiel
 C] L’interrogatoire et l’examen physique sont primordiaux
 D] L’hydratation doit être massive
@@ -4363,7 +4363,7 @@ Correction officielle - Rattrapage 2023 Q10 = A
 
 # Rattrapage 2023 Q11 - Intoxication
 
-11. Vous êtes de garde aux urgences, et on vous appelle pour une patiente de 23 ans avec troubles de la conscience, hypotonique, ses réflexes ostéo-tendineux sont normaux et ses réflexes cutanés plantaires indifférents. Ses pupilles sont en mydriase bilatérale peu réactive. Le reste de l'examen est sans particularité hormis une matité sus-pubienne_douloureuse. Les paramètres vitaux sont les suivants: GCS 6/15, fréquence cardiaque de 110 Bpm, tension artérielle à 140/60 mmHg, saturation en oxygène à 96% en air ambiant, température corporelle à 38,7°C, fréquence respiratoire de 15cpm. Par ailleurs l'ECG est sinusal sans trouble de la conduction.Quel(s) toxidrome(s) sont présent(s) chez cette patiente?
+11. Vous êtes de garde aux urgences, et on vous appelle pour une patiente de 23 ans avec troubles de la conscience, hypotonique, ses réflexes ostéo-tendineux sont normaux et ses réflexes cutanés plantaires indifférents. Ses pupilles sont en mydriase bilatérale peu réactive. Le reste de l'examen est sans particularité hormis une matité sus-pubienne_douloureuse. Les paramètres vitaux sont les suivants: GCS 6/15, fréquence cardiaque de 110 Bpm, tension artérielle à 140/60 mmHg, saturation en oxygène à 96% en air ambiant, température corporelle à 38,7°C, fréquence respiratoire de 15cpm. Par ailleurs l'ECG est sinusal sans trouble de la conduction. Quel(s) toxidrome(s) sont présent(s) chez cette patiente?
 
 A] Syndrome anticholinergique
 B] Syndrome adrénergique-
@@ -4375,7 +4375,7 @@ Correction officielle - Rattrapage 2023 Q11 = A,D
 
 # Rattrapage 2023 Q12 - Trouble du milieu intérieur
 
-12. Mr S-M, âgé de 17 ans, admis en réanimation pour troubles de conscience (Score de Glasgow à 11/15), fébrile depuis 2 jours avec diarrhée profuse, il est tachycarde à 130 Bpm, avec une tension artérielle base à 70/45 mmHg. Gazométrie artérielle : pH 7.29, pCO2 30 mmHg, HCO3 14 mmol/l, Na 128mmol/l, Cl 94mmol/l, glucose normal, albumine 40g/l. Interpréter cette gazométrie.
+12. Mr S-M, âgé de 17 ans, admis en réanimation pour troubles de conscience (Score de Glasgow à 11/15), fébrile depuis 2 jours avec diarrhée profuse, il est tachycarde à 130 Bpm, avec une tension artérielle basse à 70/45 mmHg. Gazométrie artérielle : pH 7.29, pCO2 30 mmHg, HCO3 14 mmol/l, Na 128mmol/l, Cl 94mmol/l, glucose normal, albumine 40g/l. Interpréter cette gazométrie.
 
 A] Alcalose respiratoire +Acidose métabolique à trou anionique élevé
 B] Alcalose respiratoire + acidose métabolique à TA normal
@@ -5063,7 +5063,7 @@ Correction officielle - Janvier 2022 Q18 = A,E
 
 # Janvier 2022 Q19 - Trouble du milieu intérieur
 
-19. Madame SM, G1PO, à 10 semaines d'aménorrhée, est admise aux urgences pour vomissements gravidiques depuis une semaine. Consciente, apyrétiques présente des signes de déshydratation (muqueuses sèches, tachycardie, pli cutané, hypotension). Son bilan biologique montre: Na+= 123 mmol/l, K + : 2,1 mmol/L, Cl- : 80 mmol/L, HCO3- : 30 mmol/L, osmolarité sanguine = 270mOsm/L, Urée= 1 g/l (16,6 mmol /L), créatinine: 16 mg/L (140 µmol/L), glycémie : 1,1 g/L, protidémie: 83 g/L. Na+ urinaire: 11 mmol/L. Comment est l'hyponatrémie (une réponse)?
+19. Madame SM, G1P0, à 10 semaines d'aménorrhée, est admise aux urgences pour vomissements gravidiques depuis une semaine. Consciente, apyrétiques présente des signes de déshydratation (muqueuses sèches, tachycardie, pli cutané, hypotension). Son bilan biologique montre: Na+= 123 mmol/l, K + : 2,1 mmol/L, Cl- : 80 mmol/L, HCO3- : 30 mmol/L, osmolarité sanguine = 270mOsm/L, Urée= 1 g/l (16,6 mmol /L), créatinine: 16 mg/L (140 µmol/L), glycémie : 1,1 g/L, protidémie: 83 g/L. Na+ urinaire: 11 mmol/L. Comment est l'hyponatrémie (une réponse)?
 
 A] Hyponatrémie iso-osmolaire
 B] Hyponatrémie hypo-osmolaire
@@ -5279,7 +5279,7 @@ Correction officielle - Janvier 2022 Q36 = C
 
 # Janvier 2022 Q37 - Plastique
 
-37. Une escarre stade Il:
+37. Une escarre stade II:
 
 A] Représente une atteinte du tissu sous cutané
 B] Représente une atteinte du fascia
@@ -5645,7 +5645,7 @@ Correction officielle - Janvier 2021 Q16 = B,C,D,E
 
 17. Quel est le premier maillon de la chaine de survie en intra-hospitalier :
 
-A] Réanimation cardia-respiratoire immédiate de haute qualité
+A] Réanimation cardio-respiratoire immédiate de haute qualité
 B] Défibrillation rapide
 C] Reconnaissance et activation du système d'intervention d'urgence
 D] Surveillance et prévention
@@ -5703,7 +5703,7 @@ Correction officielle - Janvier 2021 Q21 = A,B,C,D
 
 # Janvier 2021 Q22 - Trouble du milieu intérieur
 
-22. Vous recevez Mr.A.T âgé de 26 ans pour des douleurs abdominales, douleurs mictionnelles , vomissements et AEG évoluant depuis quelques jours. L'interrogatoire révèle qu'il est suivi pour un diabète type l traité par insuline depuis l'âge de 12 ans. L'examen montre un patient inconscient avec un GCS à 11/15 sans signes de localisation. La PA 100/60 mmHg, pouls 120, sécheresse des téguments, respiration ample superficielle avec une FR à 26 cycle/min. T° 39°C, pli cutané. Le Dextro fait montre une glycémie capillaire à 3g/l et au Labstix: Glucose++++ et Cétone++++. Le diagnostic d'acidocétose diabétique a été retenu. Quels sont les axes du traitement que vous allez préconiser chez Mr. A.T ?
+22. Vous recevez Mr.A.T âgé de 26 ans pour des douleurs abdominales, douleurs mictionnelles , vomissements et AEG évoluant depuis quelques jours. L'interrogatoire révèle qu'il est suivi pour un diabète type I traité par insuline depuis l'âge de 12 ans. L'examen montre un patient inconscient avec un GCS à 11/15 sans signes de localisation. La PA 100/60 mmHg, pouls 120, sécheresse des téguments, respiration ample superficielle avec une FR à 26 cycle/min. T° 39°C, pli cutané. Le Dextro fait montre une glycémie capillaire à 3g/l et au Labstix: Glucose++++ et Cétone++++. Le diagnostic d'acidocétose diabétique a été retenu. Quels sont les axes du traitement que vous allez préconiser chez Mr. A.T ?
 
 A] Réhydratation
 B] Insulinothérapie
@@ -6177,11 +6177,11 @@ Correction officielle - Juin 2021 Q10 = E
 
 11. Le SDRA sévère correspond à :
 
-A] PaO2/FiO2 <100 mmHg avec PEP > 5 cm H2O
-B] 100 < PaO2/FiO2 < 200 mmHg avec PEP > 5 cm H2O
-C] 200 < PaO2/FiO2 < 300 mmHg avec PEP > 5 cm H2O
-D] 100 < PaO2/FiO2 <200 mmHg avec PEP > 10 cm H2O
-E] 200 < PaO2/FiO2 < 300 mmHg avec PEP > 10 cm H2O
+A] PaO2/FiO2 ≤ 100 mmHg avec PEP ≥ 5 cm H2O
+B] 100 < PaO2/FiO2 ≤ 200 mmHg avec PEP ≥ 5 cm H2O
+C] 200 < PaO2/FiO2 ≤ 300 mmHg avec PEP ≥ 5 cm H2O
+D] 100 < PaO2/FiO2 ≤ 200 mmHg avec PEP ≥ 10 cm H2O
+E] 200 < PaO2/FiO2 ≤ 300 mmHg avec PEP ≥ 10 cm H2O
 
 Correction officielle - Juin 2021 Q11 = A
 
@@ -6190,7 +6190,7 @@ Correction officielle - Juin 2021 Q11 = A
 12. Concernant les critères hémodynamiques du choc cardiogénique une seule proposition est vraie laquelle?
 
 A] Pression artérielle systolique (PAS) < 110 mmHg, pendant au moins 30 minutes, ou baisse de plus de 10 mm Hg de la PAS par rapport à sa valeur habituelle.
-B] Bas débit cardiaque (index cardiaque < 2.2 Umin/m2)
+B] Bas débit cardiaque (index cardiaque < 2.2 L/min/m2)
 C] Pression artérielle pulmonaire d'occlusion (PAPO) <15 mmHg
 D] Bradycardie
 E] Hypertension artérielle pulmonaire
@@ -6223,7 +6223,7 @@ Correction officielle - Juin 2021 Q14 = A,B,C,E
 
 # Juin 2021 Q15 - Traumatisme et coma
 
-15. Cas clinique 1 : Mr. A.T âgé de 27 ans, sans antécédents notables, a été ramené par l'équipe de SMUR suite à un grave AVP. C'est un motocycliste en état d'ivresse non casqué heurté par un Bus avec un point d'impact au niveau du la face et du thorax selon les témoins. L'évaluation sur les lieux de l'accident par le médecin urgentiste a montré un patient inconscient avec un GCS à 10/15 sans déficit moteur. Les pupilles étaient réactives. La PA était à 08/05 mmhg et la FC à 135 bpm. Sa FR était à 32 cycles /min avec des signes de lutte respiratoire et la SpO2 à 75 pour cent. On note un emphysème sous cutané bilatérales diffus allant jusqu'à son cou avec fille dilatation des veines jugulaires. La température était à 36,2° C. L'examen abdominal était sans particularités ainsi que celui du bassin. Ailleurs, On note une fracture fermée du bras droit. A votre avis, quel est le geste salvateur pour ce patient ?
+15. Cas clinique 1 : Mr. A.T âgé de 27 ans, sans antécédents notables, a été ramené par l'équipe de SMUR suite à un grave AVP. C'est un motocycliste en état d'ivresse non casqué heurté par un Bus avec un point d'impact au niveau du la face et du thorax selon les témoins. L'évaluation sur les lieux de l'accident par le médecin urgentiste a montré un patient inconscient avec un GCS à 10/15 sans déficit moteur. Les pupilles étaient réactives. La PA était à 08/05 mmhg et la FC à 135 bpm. Sa FR était à 32 cycles /min avec des signes de lutte respiratoire et la SpO2 à 75 pour cent. On note un emphysème sous cutané bilatérales diffus allant jusqu'à son cou avec une dilatation des veines jugulaires. La température était à 36,2° C. L'examen abdominal était sans particularités ainsi que celui du bassin. Ailleurs, On note une fracture fermée du bras droit. A votre avis, quel est le geste salvateur pour ce patient ?
 
 A] Remplissage vasculaire par des cristalloïdes.
 B] Intubation et ventilation mécanique.
@@ -6295,7 +6295,7 @@ Correction officielle - Juin 2021 Q20 = A,B
 
 # Juin 2021 Q21 - Trouble du milieu intérieur
 
-21. En se basant . Sur les donnés de. L’examen clinique,quelle est la cause de la Décompensation de Mme ,H.A
+21. En se basant sur les données de l'examen clinique, quelle est la cause de la Décompensation de Mme H.A
 
 A] Écart du régime
 B] Mauvaise observance du traitement du diabète
@@ -6307,7 +6307,7 @@ Correction officielle - Juin 2021 Q21 = C
 
 # Juin 2021 Q22 - Trouble du milieu intérieur
 
-22. Quels sont les axes du traitement ,que vous allez préconiser chez Mme. H.A?
+22. Quels sont les axes du traitement, que vous allez préconiser chez Mme. H.A?
 
 A] Réhydratation
 B] Insulinothérapie
@@ -6393,9 +6393,9 @@ Correction officielle - Juin 2021 Q28 = A,C,D,E
 
 29. Parmi les moyens diagnostiques de pneumopathie nosocomiale :
 
-A] Le brossage télescopique protégé avec un seuil de 10*2
-B] Le lavage broncho alvéolaire avec un seuil de 10*4
-C] L'aspiration trachéale avec un seuil de 10*5
+A] Le brossage télescopique protégé avec un seuil de 10²
+B] Le lavage broncho alvéolaire avec un seuil de 10⁴
+C] L'aspiration trachéale avec un seuil de 10⁵
 D] La sensibilité de ces examens est de 100%
 E] Le brossage télescopique protégé est le meilleur moyen diagnostique
 
@@ -6794,8 +6794,8 @@ Correction officielle - Février 2020 Q11 = A,C
 12. Patient de 25 ans, pesant 60Kg. Victime d’une brûlure par flamme estimée à 60%.
 
 A] Ce patient doit recevoir 1200 ml d’albumine en pré hospitalier à la 1ere heure
-B] Ce patient doit recevoir 1200 mI de SS0,9% en pré hospitalier à la 1ere heure
-C] Ce patient doit recevoir 3600 ml de SS0,9% durant les 8 premières heures et 3600 mI de SS0,9%durant les 16 heures restantes.
+B] Ce patient doit recevoir 1200 ml de SS0,9% en pré hospitalier à la 1ere heure
+C] Ce patient doit recevoir 3600 ml de SS0,9% durant les 8 premières heures et 3600 ml de SS0,9%durant les 16 heures restantes.
 D] L'hématocrite fait partie des éléments de surveillance
 E] Devant a gravité de la brûlure et le mécanisme, l’antibiothérapie est obligatoire
 
@@ -8014,7 +8014,7 @@ Correction officielle - Mai 2018 Q12 = D
 13. Après mise en condition, le diagnostic de céto-acidose diabétique est posé. Parmi les propositions de traitement suivantes, laquelle est fausse ?
 
 A] Sérum Salé 0.9%; un litre en une heure
-B] Insuline rapide analogue sous-cutanée 0.2 Ul/kg / 2h après vérification d'une kaliémie normale
+B] Insuline rapide analogue sous-cutanée 0.2 UI/kg / 2h après vérification d'une kaliémie normale
 C] Insuline rapide analogue intraveineuse 0,1 UI/Kg/h après vérification d'une kaliémie normale
 D] Potassium: 2 g/l de sérum perfusé après vérification d'une kaliémie normale
 E] Pas d'insuline si Kaliémie < 3,5mmol/l
@@ -8227,7 +8227,7 @@ Correction officielle - Mai 2018 Q30 = B
 
 # Mai 2018 Q31 - Rea Cardio-Respiratoire
 
-31. Mme AJ est une patiente de 21 ans, sans antécédents pathologiques particuliers. Elle est admise depuis 5 jours en service de chirurgie pour pancréatite aiguë lithiasique (Stade D de Balthazar à la tomodensitométrie). Lors de son admission, la patiente était stable sur le plan clinique. Elle se plaint depuis 2 jours de difficultés à respirer qui se sont aggravées aujourd'hui. L'infirmière de chirurgie vous appelle pour lavoir. A l'examen vous trouvez : TA = 110/62 mm Hg, FC = 114/min, Température axillaire = 37,9°c, diurèse conservée (1700 ml /jr), fréquence respiratoire = 34 /min, tirage intercostal, cyanose, sueurs, râles crépitants bilatéraux à l'auscultation pulmonaire. La radiographie thoracique montre des opacités alvéolaires bilatérales.Quel est le diagnostic le plus probable correspondant à ces symptômes respiratoires ?
+31. Mme AJ est une patiente de 21 ans, sans antécédents pathologiques particuliers. Elle est admise depuis 5 jours en service de chirurgie pour pancréatite aiguë lithiasique (Stade D de Balthazar à la tomodensitométrie). Lors de son admission, la patiente était stable sur le plan clinique. Elle se plaint depuis 2 jours de difficultés à respirer qui se sont aggravées aujourd'hui. L'infirmière de chirurgie vous appelle pour lavoir. A l'examen vous trouvez : TA = 110/62 mm Hg, FC = 114/min, Température axillaire = 37,9°c, diurèse conservée (1700 ml /jr), fréquence respiratoire = 34 /min, tirage intercostal, cyanose, sueurs, râles crépitants bilatéraux à l'auscultation pulmonaire. La radiographie thoracique montre des opacités alvéolaires bilatérales. Quel est le diagnostic le plus probable correspondant à ces symptômes respiratoires ?
 
 A] Embolie pulmonaire
 B] Œdème pulmonaire de surcharge
@@ -9554,7 +9554,7 @@ A] Placer la main plus haut sur le sternum
 B] Récliner à la main l'utérus vers la droite
 C] Enlever le monitorage fœtal pendant la RCR
 D] Mettre les électrodes de défibrillation en antéro-postérieur
-E] Extraire le fœtus si RCR pendant 4 minutes Questions 41 – 48 CHIRURGIE PLASTIQUE CHIRURGIE PLASTIQUE :
+E] Extraire le fœtus si RCR pendant 4 minutes
 
 Correction officielle - Rattrapage Juin 2018 Q40 = [pending]
 
@@ -9989,7 +9989,7 @@ A] L'insulinothérapie par bolus itératifs dès la pose du diagnostic
 B] Une perfusion de 4 à 7 litres par jour
 C] Un apport systématique du potassium quelle que soit la valeur de la kaliémie
 D] Pas d'insulinothérapie si kaliémie inférieure à 3,5 mmol/L
-E] Le potassium à la seringue électrique après avoir vérifié la diurèse et l'absence d'insuffisance rénale sévère Questions 27 – 30 DOULEURS & SOINS PALLIATIFS DOULEURS ET SOINS PALLIATIFS :
+E] Le potassium à la seringue électrique après avoir vérifié la diurèse et l'absence d'insuffisance rénale sévère
 
 Correction officielle - Juin 2017 Q26 = B,D,E
 
@@ -10037,7 +10037,7 @@ A] Une EVA ou EN inférieure à 3
 B] Une somnolence excessive
 C] Une FR inférieure à 10/min
 D] Une SpO2 inférieure à 94 %
-E] Une fracture de plus de 3 côtes Questions 31 – 45 URGENCES-RÉANIMATION URGENCES-RÉANIMATION :
+E] Une fracture de plus de 3 côtes
 
 Correction officielle - Juin 2017 Q30 = A,B,C,D
 
@@ -10217,7 +10217,7 @@ A] La quantité à perfuser est calculée par la formule d'Evans
 B] La quantité à perfuser est de 1645 ml/24 heures
 C] La quantité à perfuser est de 1845 ml/24 heures
 D] La quantité à perfuser est de 822 ml les premières huit heures
-E] Elle ne peut se faire que par des solutés hypertoniques Questions 46 – 50 CHIRURGIE PLASTIQUE CHIRURGIE PLASTIQUE :
+E] Elle ne peut se faire que par des solutés hypertoniques
 
 Correction officielle - Juin 2017 Q45 = B,D
 

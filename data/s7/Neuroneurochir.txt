@@ -1039,7 +1039,7 @@ Correction officielle - Normal 2025 Q31 = A,E
 
 # Normal 2025 Q32 - Pathologies neurologiques périphériques
 
-32. Étude d u LCR montrait une protéinorachie à 0,9 g/L, cellules à 1 éléments, quel(s)traitement (s) proposeriez-vous ?
+32. Étude du LCR montrait une protéinorachie à 0,9 g/L, cellules à 1 éléments, quel(s)traitement (s) proposeriez-vous ?
 
 A] Hospitalisation dans une unité de soins intensifs
 B] Cure d'Immunoglobulines ou séances de plasmaphérèse
@@ -2818,8 +2818,8 @@ Correction probable - Octobre 2024 Q28 = A
 29. La prise en charge de ce patient nécessite :
 
 A] Une prise en charge multidisciplinaire
-B] Un Traitement par périndopril pour ralentir l'évolution de l'atteinte cardiaque
-C] Une kinésithérapie pour prévenir les rétractions
+B] Une kinésithérapie pour prévenir les rétractions
+C] Un Traitement par périndopril pour ralentir l'évolution de l'atteinte cardiaque
 D] Un bilan cardiaque
 E] Un bilan respiratoire
 
@@ -2935,7 +2935,7 @@ Correction probable - Octobre 2024 Q38 = C
 
 # Octobre 2024 Q39 - Le syndrom Parkinsonien
 
-39. Patient âgé 66 ans, se plaint depuis 8 ans une lourdeur des 4 membres. L'examen clinique révèle un tremblement léger de repos des 4 membres. La marche est perturbée avec un ralentissement marqué, perte du ballant des deux MS et un freezing. II existe une raideur plus marquée à droite avec une bradykinésie aussi plus marquée à droite. La réponse au test à la L-dopa est à 80% mais avec une fluctuation d'efficacité importante et des dyskinésies dopa induites. Les éléments en faveur d'un syndrome parkinsonien typique dans ce cas sont :
+39. Patient âgé 66 ans, se plaint depuis 8 ans une lourdeur des 4 membres. L'examen clinique révèle un tremblement léger de repos des 4 membres. La marche est perturbée avec un ralentissement marqué, perte du ballant des deux MS et un freezing. Il existe une raideur plus marquée à droite avec une bradykinésie aussi plus marquée à droite. La réponse au test à la L-dopa est à 80% mais avec une fluctuation d'efficacité importante et des dyskinésies dopa induites. Les éléments en faveur d'un syndrome parkinsonien typique dans ce cas sont :
 
 A] Le sexe
 B] Le freezing
@@ -3519,8 +3519,8 @@ Correction officielle - Novembre 2024 Q36 = C
 
 A] AVCI
 B] Tumeur du tronc cérébral
-C] SEP
-D] Neurobehçet
+C] Neurobehçet
+D] SEP
 E] Processus infectieux
 
 Correction officielle - Novembre 2024 Q37 = C,D,E
@@ -3884,7 +3884,7 @@ Correction officielle - Normal 2023 Q16 = A,B,C,D,E
 A] Est multidisciplinaire
 B] La kinésithérapie permet de prévenir les rétractions
 C] La corticothérapie retarde la perte de la marche
-D] Le périndopril râlent révolution d'atteinte cardiaque
+D] Le périndopril ralentit l'évolution de l'atteinte cardiaque
 E] Aucune proposition
 
 Correction officielle - Normal 2023 Q17 = A,B,C,D
@@ -5163,7 +5163,7 @@ Correction officielle - Normal 2021 Q22 = B
 
 A] Une narcolepsie
 B] Un syndrome d'apnée de sommeil
-C] État de long donneur
+C] État de long dormeur
 D] Une épilepsie frontale
 E] Des cauchemars.
 
@@ -5513,7 +5513,7 @@ Correction officielle - Normal 2020 Q1 = B
 
 2. Parmi les lésions suivantes, la ou lesquelles nécessite(ent) un traitement chirurgical ?
 
-A] Un hémorragie sous dural aigu avec effet de masse sur la ligne médiane
+A] Un hématome sous-dural aigu avec effet de masse sur la ligne médiane
 B] Une plaie craniocérébrale
 C] Un hématome sous dural chronique
 D] Une brèche ostéoméningée avec rhinorrhée
@@ -5707,7 +5707,7 @@ Correction officielle - Normal 2020 Q17 = A,C,E
 
 A] Le diagnostic est basé essentiellement sur L'IRM médullaire
 B] Le méningiome est une étiologie intradurale extramédullaire
-C] La ponction lombaire ,s'impose en urgence
+C] La ponction lombaire, s'impose en urgence
 D] Les troubles sphinctériens sont précoces
 E] L'atteinte neurologique peut être irréversible
 
@@ -7407,7 +7407,7 @@ Correction officielle - Normal 2018 Q8 = A,C,E
 
 # Normal 2018 Q9 - Pathologies neuromusculaires
 
-9. Parmi les causes de décompensation de la myasthénie généralisée, on ,trouve :
+9. Parmi les causes de décompensation de la myasthénie généralisée, on trouve :
 
 A] Une prise d’anxiolytique
 B] Une fièvre
@@ -7999,7 +7999,7 @@ Correction probable - Ratt 2018 Q7 = B,E
 
 # Ratt 2018 Q8 - Pathologies traumatiques
 
-8. Un patient est admis en urgence pour un traumatisme crânien. II ne parle pas, n'ouvre pas les yeux et réagit en décérébration. Son score de glasgow est de :
+8. Un patient est admis en urgence pour un traumatisme crânien. Il ne parle pas, n'ouvre pas les yeux et réagit en décérébration. Son score de glasgow est de :
 
 A] 3/1 5
 B] 4/15

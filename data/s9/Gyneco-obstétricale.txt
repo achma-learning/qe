@@ -2488,7 +2488,7 @@ Correction officielle - Janvier 2024 Q3 = B,D
 4. La post ménopause correspond à:
 
 A] L'absence de sécrétion lutéinique et L'extinction du capital folliculaire
-B] Un Effondrement des taux d'estradiol entraîne une libération du rétrocontrôle négatif avec augmentation de la sécrétion de GNRH
+B] L'effondrement des taux d'œstradiol entraîne une libération du rétrocontrôle négatif avec augmentation de la sécrétion de GNRH
 C] Les LH et FSH sont normales
 D] L’augmentation du risque d’ostéoporose
 E] Le test à la progestérone est négatif
@@ -2561,7 +2561,7 @@ Correction officielle - Janvier 2024 Q9 = B,D,E
 
 A] Le bébé présente un risque d’hyperglycémie
 B] Le bébé présente un risque d’hypoglycémie
-C] Il ya un grand risque de dystocie des épaules
+C] il y a un grand risque de dystocie des épaules
 D] La maman avait un excellent équilibre de la glycémie au cours de la grossesse
 E] Son allaitement est contre indiqué
 
@@ -2692,7 +2692,7 @@ Correction officielle - Janvier 2024 Q20 = C,D,E
 21. Les complications de la prééclampsie sont:
 
 A] L'oedème aigu des poumons
-B] Une Insuffisance rénale
+B] L'insuffisance rénale
 C] Les convulsions
 D] L’accouchement prématuré
 E] La macrosomie
@@ -2821,7 +2821,7 @@ Correction officielle - Janvier 2024 Q31 = A,B,D,E
 
 # Janvier 2024 Q32 - allo immunisation foeto maternelle
 
-32. La prévention de I’alloimmunisation foetomaternelle chez une femme enceinte Rhésus négatif:
+32. La prévention de l'alloimmunisation foetomaternelle chez une femme enceinte Rhésus négatif:
 
 A] Est systématique à 28 SA
 B] Est systématique après une môle hydatiforme
@@ -2833,7 +2833,7 @@ Correction officielle - Janvier 2024 Q32 = A,B,C,D
 
 # Janvier 2024 Q33 - allo immunisation foeto maternelle
 
-33. Dans la prise en charge de AFM :
+33. Dans la prise en charge de l'AFM :
 
 A] L'amniocentèse est obligatoire avant toute décision
 B] Le doppler cérébral permet d’apprécier le degré d’anémie foetale
@@ -2883,7 +2883,7 @@ Correction officielle - Janvier 2024 Q36 = B,C,D,E
 
 37. Dans l’accouchement en présentation de sommet :
 
-A] Un Engagement se fait dans un diamètre transverse
+A] L'engagement se fait dans un diamètre transverse
 B] La descente et la rotation se font au niveau du détroit moyen
 C] Le diagnostic de l’engagement peut se faire par le signe de Farabeuf
 D] L’épisiotomie est obligatoire chez la primipare
@@ -2917,7 +2917,7 @@ Correction officielle - Janvier 2024 Q39 = C,E
 
 # Janvier 2024 Q40 - hematome retro placentaire
 
-40. Un hématome rétro-placentaire est :
+40. L'hématome rétro-placentaire est :
 
 A] Un décollement prématuré d’un placenta bas inséré
 B] Une situation à risque pour la mère et le foetus
@@ -2929,7 +2929,7 @@ Correction officielle - Janvier 2024 Q40 = B,C
 
 # Janvier 2024 Q41 - hematome retro placentaire
 
-41. un Hématome rétro-placentaire peut se manifester par:
+41. L'hématome rétro-placentaire peut se manifester par:
 
 A] Les métrorragies de grandes abondance
 B] La contraction utérine
@@ -3015,7 +3015,7 @@ Correction officielle - Janvier 2024 Q47 = A,B,D,E
 
 48. Au cours de la surveillance prénatale de la grossesse gémellaire :
 
-A] Un Échographie du premier trimestre est obligatoire
+A] L'échographie du premier trimestre est obligatoire
 B] La Chorionicité doit être confirmée au troisième trimestre
 C] Le Syndrome du transfuseur- transfusé est suspecté si discordance du liquide amniotique entre les deux jumeaux
 D] Les modalités et le lieu de l’accouchement doivent être déterminés précocement
@@ -3140,7 +3140,7 @@ Correction officielle - Juillet 2024 Q7 = A,B,E
 8. Concernant l'abcès pelvien :
 
 A] Il peut s'agir d'un abcès de la trompe (pyosalpinx), de l'ovaire (abcès tube-ovarien), du cul-de-sac de Douglas.
-B] II complique une maladie inflammatoire du pelvis
+B] Il complique une maladie inflammatoire du pelvis
 C] Le diagnostic repose sur l'échographie et la cœlioscopie.
 D] Le traitement médical est souvent suffisant
 E] Traitement se fait par drainage chirurgical et antibiothérapie.
@@ -3569,7 +3569,7 @@ Correction officielle - Juillet 2024 Q43 = C,E
 
 # Juillet 2024 Q44 - rupture prematuré des membranes
 
-44. Cas clinique : Mme Khadija âgée de 29 ans, primigeste primipare admise pour des contractions utérines sur grossesse de 32 SA, au TV: col effacé dilaté à 3 cm, présentation céphalique mobile,poche des eaux rompue, perception d'un cordon battant, votre conduite à tenir en 1er temps:
+44. Cas clinique : Mme Khadija âgée de 29 ans, primigeste primipare admise pour des contractions utérines sur grossesse de 32 SA, au TV: col effacé dilaté à 3 cm, présentation céphalique mobile, poche des eaux rompue, perception d'un cordon battant, votre conduite à tenir en 1er temps:
 
 A] Faire un tracé du rythme cardiaque fœtal
 B] Faire une échographie obstétricale
@@ -3732,7 +3732,7 @@ Correction officielle - Rattrapage Octobre 2024 Q6 = B,C,E
 7. L'oligoamnios :
 
 A] La grande citerne est < 2 cm
-B] pndex amniotique est < 8 cm
+B] L'index amniotique est < 8 cm
 C] Peut être révélée par une hauteur utérine diminuée
 D] Peut être à l'origine d'une hypoplasie pulmonaire
 E] Fait obligatoirement rechercher une rupture prématurée des membranes
@@ -3801,7 +3801,7 @@ Correction officielle - Rattrapage Octobre 2024 Q12 = B,C
 
 # Rattrapage Octobre 2024 Q13 - delivrance normale et pathologique
 
-13. Après un accouchement par voie basse,les consignes de sortie comportent
+13. Après un accouchement par voie basse, les consignes de sortie comportent
 
 A] Une rééducation périnéale peut être commencée 8 semaines après l'accouchement
 B] Une antibiothérapie systématique en cas d'épisiotomie
@@ -4348,7 +4348,7 @@ Correction officielle - Rattrapage Novembre 2024 Q7 = A,B,E
 8. Concernant l'abcès pelvien :
 
 A] Il peut s'agir d'un abcès de la trompe (pyosalpinx), de l'ovaire (abcès tube-ovarien), du cul-de-sac de Douglas.
-B] II complique une maladie inflammatoire du pelvis
+B] Il complique une maladie inflammatoire du pelvis
 C] Le diagnostic repose sur l'échographie et la cœlioscopie.
 D] Le traitement médical est souvent suffisant
 E] Traitement se fait par drainage chirurgical et antibiothérapie.
@@ -4777,7 +4777,7 @@ Correction officielle - Rattrapage Novembre 2024 Q43 = C,E
 
 # Rattrapage Novembre 2024 Q44 - rupture prematuré des membranes
 
-44. Cas clinique : Mme Khadija âgée de 29 ans, primigeste primipare admise pour des contractions utérines sur grossesse de 32 SA, au TV: col effacé dilaté à 3 cm, présentation céphalique mobile,poche des eaux rompue, perception d'un cordon battant, votre conduite à tenir en 1er temps:
+44. Cas clinique : Mme Khadija âgée de 29 ans, primigeste primipare admise pour des contractions utérines sur grossesse de 32 SA, au TV: col effacé dilaté à 3 cm, présentation céphalique mobile, poche des eaux rompue, perception d'un cordon battant, votre conduite à tenir en 1er temps:
 
 A] Faire un tracé du rythme cardiaque fœtal
 B] Faire une échographie obstétricale
@@ -4961,7 +4961,7 @@ Correction officielle - Janvier 2023 Q8 = C
 
 # Janvier 2023 Q9 - endometriose
 
-9. Une femme de 23ans,au suivi gynécologique normal, consulte pour dysménorrhées avec cycles réguliers devenant progressivement de plus en plus gênantes. Parmi les propositions suivantes relatives au bilan diagnostic à mettre en œuvre dans un premier temps, laquelle(lesquelles)est(sont)exacte(s)?
+9. Une femme de 23ans, au suivi gynécologique normal, consulte pour dysménorrhées avec cycles réguliers devenant progressivement de plus en plus gênantes. Parmi les propositions suivantes relatives au bilan diagnostic à mettre en œuvre dans un premier temps, laquelle(lesquelles)est(sont)exacte(s)?
 
 A] hystéroscopie
 B] biopsie d'endomètre
@@ -4975,7 +4975,7 @@ Correction officielle - Janvier 2023 Q9 = C
 
 10. Le lichen scléreux de la vulve
 
-A] Est un cancer invasive de la vulve
+A] Est un cancer invasif de la vulve
 B] Fait disparaître les reliefs de la vulve
 C] Est une maladie inflammatoire chronique
 D] Ne récidive jamais après traitement
@@ -5541,7 +5541,7 @@ Correction officielle - Juin 2023 Q6 = C,E
 
 # Juin 2023 Q7 - maladie inflammatoire du pelvis
 
-7. Une Jeune femme nullipare de 24 ans se présente aux urgences nausées, des vomissements et des douleurs pelviennes. Sa dernière menstruation a eu lieu ilya 2 semaines. L'interrogatoire note des partenaires multiples. Sa température est de 38°C,son pouls est de 96/min, et la PA est de 110/60 mmHg. L'examen montre un abdomen souple et une sensibilité du quadrant inférieur sans défense À l'examen pelvien,il Ya un écoulement cervical purulent, une sensibilité modérée au mouvement de l'utérus. Les annexes sont sensibles. Quel est le diagnostic le plus probable?
+7. Une Jeune femme nullipare de 24 ans se présente aux urgences nausées, des vomissements et des douleurs pelviennes. Sa dernière menstruation a eu lieu il y a 2 semaines. L'interrogatoire note des partenaires multiples. Sa température est de 38°C,son pouls est de 96/min, et la PA est de 110/60 mmHg. L'examen montre un abdomen souple et une sensibilité du quadrant inférieur sans défense À l'examen pelvien, il y a un écoulement cervical purulent, une sensibilité modérée au mouvement de l'utérus. Les annexes sont sensibles. Quel est le diagnostic le plus probable?
 
 A] Grossesse extra-utérine
 B] Maladie inflammatoire pelvienne
@@ -5601,7 +5601,7 @@ Correction officielle - Juin 2023 Q11 = C
 
 # Juin 2023 Q12 - Contraception
 
-12. Toutes ces méthodes contraceptives sont considérées comme des progestatifs seuls,sauf:
+12. Toutes ces méthodes contraceptives sont considérées comme des progestatifs seuls, sauf:
 
 A] Les microprogestatifs
 B] Les progestatifs injectables
@@ -5772,7 +5772,7 @@ Correction officielle - Juin 2023 Q25 = B,C
 26. Parmi ces propositions, laquelle définit le diabète gestationnelle:
 
 A] Tout diabète détecté pour la première fois au cours de la grossesse
-B] Tout diabète nécessitant I' insuline au cours de la grossesse
+B] Tout diabète nécessitant l'insuline au cours de la grossesse
 C] Les diabètes qui ne nécessitent pas l'insuline
 D] Les diabètes dont la glycémie à jeun est supérieure a 2 g/dl
 E] Aucune de ces définitions
@@ -5830,7 +5830,7 @@ Correction officielle - Juin 2023 Q30 = C,D
 
 # Juin 2023 Q31 - MFIU
 
-31. Concernant les morts foetales ln utero:
+31. Concernant les morts foetales in utero:
 
 A] sont souvent d'origine vasculaire
 B] elles peuvent être évitables
@@ -5926,7 +5926,7 @@ Correction officielle - Juin 2023 Q38 = A,B,C,D
 
 # Juin 2023 Q39 - allo immunisation foeto maternelle
 
-39. Dans la prise en charge de I'AFM :
+39. Dans la prise en charge de l'AFM :
 
 A] L'amniocentèse est obligatoire avant toute décision
 B] Le doppler cérébral permet d'apprécier le degré d’anémie fœtale
@@ -6046,7 +6046,7 @@ Correction officielle - Juin 2023 Q48 = A
 
 # Juin 2023 Q49 - placenta praevia
 
-49. Quel est le diagnostic le plus probable : l
+49. Quel est le diagnostic le plus probable :
 
 A] Une hématome rétroplacentaire.
 B] Un placenta praevia.
@@ -6172,7 +6172,7 @@ Correction officielle - Janvier 2022 Q8 = B,D
 
 9. La prévention de l’allo immunisation foetomaternelle chez une femme enceinte Rhésus négatif
 
-A] Est systématique ou 5 ème mois
+A] Est systématique au 5 ème mois
 B] Est systématique après un cerclage du col utérin
 C] Est systématique en cas de grossesse extra-utérine
 D] Se fait uniquement en cas de RAI positifs
@@ -6350,7 +6350,7 @@ Correction officielle - Janvier 2022 Q23 = A,C,D,E
 
 # Janvier 2022 Q24 - MFIU
 
-24. Concernant les morts foetales ln utero:
+24. Concernant les morts foetales in utero:
 
 A] sont souvent d'origine vasculaire
 B] elles peuvent être évitables
@@ -6518,7 +6518,7 @@ Correction officielle - Janvier 2022 Q37 = B,C
 
 # Janvier 2022 Q38 - tumeur du sein
 
-38. Une jeune fille de 17 ans présente un nodule du quadrant supéro interne du sein gauche de 4cm ,ferme, mobile, indolore et sans modification de la peau en regard , le diagnostic le plus probable est :
+38. Une jeune fille de 17 ans présente un nodule du quadrant supéro interne du sein gauche de 4cm, ferme, mobile, indolore et sans modification de la peau en regard , le diagnostic le plus probable est :
 
 A] La tuberculose mammaire
 B] La tumeur phyllode
@@ -6534,7 +6534,7 @@ Correction officielle - Janvier 2022 Q38 = D
 
 A] Échographie mammaire
 B] Mammographie
-C] TRM mammaire
+C] IRM mammaire
 D] Cytoponction
 E] Galactographie
 
@@ -6786,7 +6786,7 @@ Correction officielle - Janvier 2021 Q9 = B,C,E
 
 # Janvier 2021 Q10 - allo immunisation foeto maternelle
 
-10. Dans la prise en charge de I'AFM
+10. Dans la prise en charge de l'AFM
 
 A] La cordocentèse est obligatoire avant toute décision
 B] Le doppler cérébral permet d'apprécier le degré d'anémie fœtale
@@ -6849,7 +6849,7 @@ Correction officielle - Janvier 2021 Q14 = A
 15. Parmi ces propositions, laquelle définit le diabète gestationnelle:
 
 A] Tout diabète détecté pour la première fois au cours de la grossesse
-B] Tout diabète nécessitant I' insuline au cours de la grossesse
+B] Tout diabète nécessitant l'insuline au cours de la grossesse
 C] Les diabètes qui ne nécessitent pas l'insuline
 D] Les diabètes dont la glycémie à jeun est supérieure a 2 g/dl
 E] Aucune de ces définitions
@@ -6978,7 +6978,7 @@ Correction officielle - Janvier 2021 Q25 = A,B,C
 
 # Janvier 2021 Q26 - grossesse extra uterine
 
-26. En cas de suspicion d'une grossesse extra-utérine avec un examen clinique normal,que faut-il faire:
+26. En cas de suspicion d'une grossesse extra-utérine avec un examen clinique normal, que faut-il faire:
 
 A] faire une cœlioscopie en urgence
 B] faire une laparotomie immédiatement
@@ -7194,7 +7194,7 @@ Correction officielle - Janvier 2021 Q43 = A,B
 
 # Janvier 2021 Q44 - toxo
 
-44. Mme K.A âgée de 26 ans primigeste, la grossesse actuelle bien suivie estimée à 15SA selon sa DDR au cours du bilan du premier trimestre la sérologie toxoplasmose IgG = 0UI/M L, au cours de la surveillance 1mois après les IgG=400Ul/ml :
+44. Mme K.A âgée de 26 ans primigeste, la grossesse actuelle bien suivie estimée à 15SA selon sa DDR au cours du bilan du premier trimestre la sérologie toxoplasmose IgG = 0 UI/ml, au cours de la surveillance 1mois après les IgG = 400 UI/ml :
 
 A] C'est une suspicion de séroconversion toxoplasmique.
 B] Il faut demander un dosage des IgM pour confirmer la séroconversion.
@@ -7206,7 +7206,7 @@ Correction officielle - Janvier 2021 Q44 = A,B,E
 
 # Janvier 2021 Q45 - toxo
 
-45. Le taux des IgM = 180Ul/ml {positif) :
+45. Le taux des IgM = 180 UI/ml (positif) :
 
 A] le diagnostic de séroconversion est maintenu
 B] proposer une interruption thérapeutique de grossesse
@@ -7357,7 +7357,7 @@ Correction officielle - Juillet 2021 Q6 = B,C,E
 7. L'oligoamnios :
 
 A] La grande citerne est < 2 cm
-B] pndex amniotique est < 8 cm
+B] L'index amniotique est < 8 cm
 C] Peut être révélée par une hauteur utérine diminuée
 D] Peut être à l'origine d'une hypoplasie pulmonaire
 E] Fait obligatoirement rechercher une rupture prématurée des membranes
@@ -7426,7 +7426,7 @@ Correction officielle - Juillet 2021 Q12 = B,C
 
 # Juillet 2021 Q13 - suites de couches normales et pathologiques
 
-13. Après un accouchement par voie basse,les consignes de sortie comportent
+13. Après un accouchement par voie basse, les consignes de sortie comportent
 
 A] Une rééducation périnéale peut être commencée 8 semaines après l'accouchement
 B] Une antibiothérapie systématique en cas d'épisiotomie
@@ -7946,7 +7946,7 @@ Correction officielle - Février 2020 Q5 = D
 
 # Février 2020 Q6 - maladie inflammatoire du pelvis
 
-6. Une jeune femme nullipare de 20 ans se présente aux urgences 4 heures après le début des nausées,des vomissements et des douleurs abdominales basses modérées. Sa dernière menstruation a eu lieu il y a 2 semaines. Elle signale trois partenaires sexuels au cours des 6 derniers mois et utilise des préservatifs par intermittence. Elle nie toute histoire d'infections sexuellement transmissibles. Sa température est de 38,0 ° C ,son pouls est de 96 / min et la PA est de 110/60 mm Hg. L'examen montre un abdomen souple et une sensibilité du quadrant inférieur sans défense. A l'examen pelvien, il y a un écoulement cervical purulent, une sensibilité modérée au mouvement de l'utérus. Les annexes sont sensibles. Quel est le diagnostic le plus probable?
+6. Une jeune femme nullipare de 20 ans se présente aux urgences 4 heures après le début des nausées, des vomissements et des douleurs abdominales basses modérées. Sa dernière menstruation a eu lieu il y a 2 semaines. Elle signale trois partenaires sexuels au cours des 6 derniers mois et utilise des préservatifs par intermittence. Elle nie toute histoire d'infections sexuellement transmissibles. Sa température est de 38,0 ° C ,son pouls est de 96 / min et la PA est de 110/60 mm Hg. L'examen montre un abdomen souple et une sensibilité du quadrant inférieur sans défense. A l'examen pelvien, il y a un écoulement cervical purulent, une sensibilité modérée au mouvement de l'utérus. Les annexes sont sensibles. Quel est le diagnostic le plus probable?
 
 A] Grossesse extra-utérine
 B] Maladie inflammatoire pelvienne
@@ -9434,7 +9434,7 @@ Correction officielle - Décembre 2017 Q28 = B,C,D
 
 A] Le diagnostic repose sur l'échographie
 B] Les anomalies du RCF peuvent être un signe révélateur
-C] Le degré Il correspond à un cordon affleurant la vulve
+C] Le degré II correspond à un cordon affleurant la vulve
 D] La césarienne est souvent indiquée
 E] La corticothérapie peut améliorer le pronostic foetal
 

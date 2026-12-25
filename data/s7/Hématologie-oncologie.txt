@@ -3200,7 +3200,7 @@ Correction officielle - session Novembre 2024 Q17 = C
 
 # session Novembre 2024 Q18 - CIVD
 
-18. quelle est la cause probable des résultats biologiques suivants : plaquettes :20000/mm2; TCA :70s (Témoin :30s); TP :25%; facteur V :25%; facteur II :60%, fibrinogène :0,40g/l; produits de dégradation du fibrinogène élevés.
+18. quelle est la cause probable des résultats biologiques suivants : plaquettes :20000/mm3; TCA :70s (Témoin :30s); TP :25%; facteur V :25%; facteur II :60%, fibrinogène :0,40g/l; produits de dégradation du fibrinogène élevés.
 
 A] insuffisance hépatocellulaire
 B] Coagulation intravasculaire disséminée
@@ -4228,7 +4228,7 @@ Correction officielle - normal 2022 Q2 = C
 
 # normal 2022 Q3 - Les leucémies
 
-3. Un homme de 50 ans consulte pour pâleur, asthénie et dyspnée d'effort. L'examen clinique ne montre qu'une splénomégalie modérée, Il est apyrétique.L'hémogramme montre: Hb = 10g/dl Ht = 30%, GR = 3300000/mm3, GB = 200000/mm3 (PNN 1%, Lc = 1%, monocytes = 15%, Pq = 110000/mm3. Réticulocytes = 0,8%. Blastes avec des corps d'Auer = 83%. Le bilan d'hémostase normal. La vie du malade est menacée à court terme dans les 24 heures par
+3. Un homme de 50 ans consulte pour pâleur, asthénie et dyspnée d'effort. L'examen clinique ne montre qu'une splénomégalie modérée, Il est apyrétique. L'hémogramme montre: Hb = 10g/dl Ht = 30%, GR = 3300000/mm3, GB = 200000/mm3 (PNN 1%, Lc = 1%, monocytes = 15%, Pq = 110000/mm3. Réticulocytes = 0,8%. Blastes avec des corps d'Auer = 83%. Le bilan d'hémostase normal. La vie du malade est menacée à court terme dans les 24 heures par
 
 A] une hémorragie cérébrale
 B] une CIVD
@@ -4364,7 +4364,7 @@ Correction officielle - normal 2022 Q13 = B
 
 A] une carence en fer
 B] une fragmentation des hématies
-C] une diminution de l'hémoglobine synthèse
+C] une diminution de l'hémoglobinosynthèse
 D] un défaut de synthèse de l'ADN
 E] une anomalie de la membrane des hématies avec fuite extracellulaire de sodium
 
@@ -5398,7 +5398,7 @@ Correction officielle - ratt 2022 Q49 = A,B,D,E
 
 50. Le dépistage est une mesure de prévention secondaire des cancers. Il permet de détecter des cancers asymptomatiques ou états précancéreux. Quelles sont les affirmations justes
 
-A] Selon le plan national cancer, les priorisés pour le Maroc sont le dépistage du cancer du sein et le dépistage du cancer du poumon
+A] Selon le plan national cancer, la priorité pour le Maroc est le dépistage du cancer du sein et le dépistage du cancer du poumon
 B] Le dépistage du cancer du col utérin est une priorité pour le Maroc
 C] Le dépistage fait appel des tests coûteux et invasifs mais efficaces
 D] Grâce au dépistage on peut prévenir tous les cancers
@@ -5712,7 +5712,7 @@ Correction officielle - normal 2021 Q25 = E
 
 # normal 2021 Q26 - Transfusion sanguine
 
-26. Pour prévenir une réaction de type frissons-hypothermie, il est recommandé d'administrer au patient :
+26. Pour prévenir une réaction de type frissons-hyperthermie, il est recommandé d'administrer au patient :
 
 A] Du sang total frais de moins de 72 heures
 B] Du culot érythrocytaire filtré (déleucocyté)
@@ -6304,7 +6304,7 @@ Correction officielle - normal 2020 Q24 = D
 
 # normal 2020 Q25 - CIVD
 
-25. quelle est la cause probable des résultats biologiques suivants : plaquettes : 10000/mm3; TCA : 70s (Témoin : 30s) ; TP : 25% ; facteur V : 25% ; facteur Il : 60%, fibrinogène : 0,40g/l ; produits de dégradation du fibrinogène élevés.
+25. quelle est la cause probable des résultats biologiques suivants : plaquettes : 10000/mm3; TCA : 70s (Témoin : 30s) ; TP : 25% ; facteur V : 25% ; facteur II : 60%, fibrinogène : 0,40g/l ; produits de dégradation du fibrinogène élevés.
 
 A] insuffisance hépatocellulaire
 B] Coagulation intravasculaire disséminée
@@ -6572,7 +6572,7 @@ Correction officielle - normal 2020 Q46 = A,D,E
 
 A] Des appareils dans lesquels sont accélérés des électrons
 B] Des appareils qui utilisent des radiations ionisantes à visée thérapeutique
-C] Des appareils de radiologie simulants ce qu’on va irradier
+C] Des appareils de radiologie simulant ce qu’on va irradier
 D] Des appareils qui utilisent une source de Cobalt 60
 E] Des appareils qui utilisent des radiations ionisantes à visée diagnostique
 
@@ -6972,7 +6972,7 @@ Correction officielle - normal 2019 Q29 = E
 
 A] est une hémolyse intratissulaire
 B] évolue le plus souvent défavorablement
-C] est d'apparition,tardive:après transfusion de culots globulaires
+C] est d'apparition tardive : après transfusion de culots globulaires
 D] ne se complique jamais de coagulation intravasculaire disséminée
 E] est très fréquente
 
@@ -7211,7 +7211,7 @@ Correction officielle - normal 2019 Q49 = D
 50. Un projecteur de sources radioactives :
 
 A] Est un accélérateur linéaire
-B] Est Un appareil de radiologie simulant ce qu'on,va irradier
+B] Est Un appareil de radiologie simulant ce qu'on va irradier
 C] Est un appareil utilisé en curiethérapie.
 D] Est un appareil qui utilise des radiations ionisantes à visée diagnostique
 E] Est un simulateur

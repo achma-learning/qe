@@ -1181,11 +1181,11 @@ Correction officielle - Rattrapage 2025 Q46 = D,E
 
 47. Les sévices à enfants :
 
-A] Sont obligatoirement signalés
-B] Le secret médical est levé
-C] Nécessite une hospitalisation systématique
-D] Le médecin doit soigner et protéger
-E] Toutes les réponses sont justes
+A] Est un phénomène très ancien
+B] Est un phénomène universel
+C] Intéresse seulement les enfants des milieux défavorisés
+D] Nécessite un interrogatoire focalisé sur l'évènement traumatique
+E] L'interrogatoire peut être filmé dans certains cas
 
 Correction officielle - Rattrapage 2025 Q47 = A,B,E
 
@@ -1859,7 +1859,7 @@ Correction officielle - Juin 2024 Q2 = C
 
 # Juin 2024 Q3 - Forme médico-légale de la mort : Certificat de décès
 
-3. Parmi les situations suivantes, quelle est celle ou quelles sont qui, a priori, qui constituent une mort médico-légale ?
+3. Parmi les situations suivantes, quelle est celle ou quelles sont celles qui, a priori, constituent une mort médico-légale ?
 
 A] Décès par méningite nosocomiale chez un patient hospitalisé pour traumatisme crânien
 B] Mort par toxi-infection alimentaire collective
@@ -2291,9 +2291,9 @@ Correction officielle - Juin 2024 Q38 = A,B,E
 
 # Juin 2024 Q39 - Éthique et dons d’organe
 
-39. La transplantation d'organes doit en perdre en considération les règles éthiques suivantes :
+39. La transplantation d'organes doit prendre en considération les règles éthiques suivantes :
 
-A] Accord préalable du donneur en été végétatif ou de sa famille
+A] Accord préalable du donneur en état végétatif ou de sa famille
 B] La coercition du donneur vivant
 C] La commercialisation des organes est interdite
 D] Privilégier le donneur vivant
@@ -2463,7 +2463,7 @@ Correction officielle - Juillet 2024 Q2 = C
 
 # Juillet 2024 Q3 - Forme médico-légale de la mort : Certificat de décès
 
-3. Parmi les situations suivantes, quelle est celle ou quelles sont qui, a priori, qui constituent une mort médico-légale ?
+3. Parmi les situations suivantes, quelle est celle ou quelles sont celles qui, a priori, constituent une mort médico-légale ?
 
 A] Décès par méningite nosocomiale chez un patient hospitalisé pour traumatisme crânien
 B] Mort par toxi-infection alimentaire collective
@@ -2895,9 +2895,9 @@ Correction officielle - Juillet 2024 Q38 = A,B,E
 
 # Juillet 2024 Q39 - Éthique et dons d’organe
 
-39. La transplantation d'organes doit en perdre en considération les règles éthiques suivantes :
+39. La transplantation d'organes doit prendre en considération les règles éthiques suivantes :
 
-A] Accord préalable du donneur en été végétatif ou de sa famille
+A] Accord préalable du donneur en état végétatif ou de sa famille
 B] La coercition du donneur vivant
 C] La commercialisation des organes est interdite
 D] Privilégier le donneur vivant
@@ -3111,7 +3111,7 @@ C] Le don émane d'un sentiment d'altruisme
 D] Le donneur peut être la personne qui soutient financièrement la famille
 E] Exposition d'une personne saine aux risques de la chirurgie
 
-Correction probable - Novembre 2024 Q6 = B,C,D,E
+Correction probable - Novembre 2024 Q6 = B,D,E
 
 # Novembre 2024 Q7 - Introduction et principe de l’éthique
 
@@ -3555,7 +3555,7 @@ C] Suspecte
 D] De cause évidente
 E] Médico-légale
 
-Correction probable - Novembre 2024 Q43 = C,E
+Correction probable - Novembre 2024 Q43 = E
 
 # Novembre 2024 Q44 - Forme médico-légale de la mort : Certificat de décès
 
@@ -3603,7 +3603,7 @@ C] Demander une réquisition pour examiner l'enfant et le protéger
 D] Faire le bilan complet et statuer en fonction des résultats
 E] Refuser de faire les soins à cet enfant en absence de ses parents
 
-Correction probable - Novembre 2024 Q47 = C
+Correction probable - Novembre 2024 Q47 = A
 
 # Novembre 2024 Q48 - Sévices à enfant + infanticide
 
@@ -3615,7 +3615,7 @@ C] Rédigez un certificat médico-légal avec détermination d'IPP
 D] Ne rédigez aucun certificat médico-légal
 E] Rédigez seulement un rapport sur l'état de l'enfant
 
-Correction probable - Novembre 2024 Q48 = B
+Correction probable - Novembre 2024 Q48 = A
 
 # Novembre 2024 Q49 - Forme médico-légale de la mort : Certificat de décès
 
@@ -3731,7 +3731,7 @@ Correction officielle - Mai 2023 Q7 = A,D,E
 
 # Mai 2023 Q8 - Prélèvement et transplantation d’organe
 
-8. Monsieur A B, âgé de 40 ans, sans antécédents médicaux, maçon, est découvert inconscient sur un chantier. Devant la gravité de son état, il a été transporté par le SAMU au service des urgences du CHU Mohammed VI. L'examen à l'admission a mis en évidence un traumatisme crânien sévère isolé avec à la tomodensitométrie cérébrale ; une fracture occipitale, des contusions hémorragiques diffuses et un œdème cérébral. Malgré une réanimation adaptée, l'évolution a été défavorable vers un tableau de mort encéphalique.En faveur de la mort cérébrale:
+8. Monsieur A B, âgé de 40 ans, sans antécédents médicaux, maçon, est découvert inconscient sur un chantier. Devant la gravité de son état, il a été transporté par le SAMU au service des urgences du CHU Mohammed VI. L'examen à l'admission a mis en évidence un traumatisme crânien sévère isolé avec à la tomodensitométrie cérébrale ; une fracture occipitale, des contusions hémorragiques diffuses et un œdème cérébral. Malgré une réanimation adaptée, l'évolution a été défavorable vers un tableau de mort encéphalique. En faveur de la mort cérébrale:
 
 A] Le coma profond, flasque aréactif
 B] Ventilation spontanée après épreuve d'hypercapnie
@@ -4371,7 +4371,7 @@ Correction officielle - Mai 2022 Q10 = C
 
 # Mai 2022 Q11 - Agressions sexuelle
 
-11. Une femme de 26 ans victime d'agression sexuelle sur la voie publique par trois personnes inconnues.Votre conduite comporte les attitudes suivantes sauf une laquelle :
+11. Une femme de 26 ans victime d'agression sexuelle sur la voie publique par trois personnes inconnues. Votre conduite comporte les attitudes suivantes sauf une laquelle :
 
 A] Recevoir la victime dans un cadre calme en dehors d'un service des urgences
 B] Faire un signalement immédiatement au procureur général malgré le refus de la victime
@@ -5902,7 +5902,7 @@ Correction officielle - Mai 2020 Q37 = A,B,C,D,E
 
 # Mai 2020 Q38 - Introduction et principe de l’éthique
 
-38. Le consentement éclairé est l'une des notions essentielles de l'éthique médicale. II correspond à/au:
+38. Le consentement éclairé est l'une des notions essentielles de l'éthique médicale. Il correspond à/au:
 
 A] L'accord donné par le médecin avant de prendre en charge un patient
 B] L'accord du patient avant toute action médicale

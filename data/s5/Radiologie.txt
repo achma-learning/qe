@@ -1647,7 +1647,7 @@ C] Une ostéolyse mitée
 D] Une ostéolyse perméative
 E] Une lésion maligne
 
-Correction officielle - 2024 N Q35 = A,C
+Correction officielle - 2024 N Q35 = Annulée
 
 # 2024 N Q36 - Les tumeurs osseuses bénignes
 
@@ -2615,7 +2615,7 @@ C] L'échographie est un examen fait en 2eme intention
 D] L'échographie permet de préciser l'origine rénale en cherchant le signe de l'éperon
 E] En imagerie, c'est une tumeur qui refoule les vaisseaux et thrombose les veines
 
-Correction probable - 2024 Exceptionnelle Q15 = A,B,D
+Correction probable - 2024 Exceptionnelle Q15 = A,B,D,E
 
 # 2024 Exceptionnelle Q16 - imagerie pediatrique
 
@@ -2627,7 +2627,7 @@ C] Peut-être révélé chez le nourrisson par une infection urinaire
 D] L'échographie montre une dilatation pyélo-calicielle marquée, avec uretère de calibre normal
 E] L'UIV est demandée en 1ère intention
 
-Correction probable - 2024 Exceptionnelle Q16 = A,C
+Correction probable - 2024 Exceptionnelle Q16 = A,C,D
 
 # 2024 Exceptionnelle Q17 - imagerie pediatrique
 
@@ -2639,7 +2639,7 @@ C] Est une masse tissulaire bien limitée
 D] Il s'associe souvent à un taux sanguin élevé de catécholamines.
 E] En écho-Doppler: la Thrombose portale est d'une grande valeur Diagnostique.
 
-Correction probable - 2024 Exceptionnelle Q17 = A,B,C
+Correction probable - 2024 Exceptionnelle Q17 = A,B,C,E
 
 # 2024 Exceptionnelle Q18 - imagerie pediatrique
 
@@ -2651,7 +2651,7 @@ C] Apparaît en imagerie sous forme d'une masse abdominale centrée par la lumi�
 D] La dernière anse iléale est le site le plus fréquent.
 E] En imagerie, il peut s'agir d'un épaississement intestinal transmural, circonférentiel.
 
-Correction probable - 2024 Exceptionnelle Q18 = A,B,D,E
+Correction probable - 2024 Exceptionnelle Q18 = A,B,C,D,E
 
 # 2024 Exceptionnelle Q19 - Imagerie du pancréas
 
@@ -2663,7 +2663,7 @@ C] Un aspect normal du scanner abdominal élimine une pancréatite
 D] En scanner, une densification de la graisse péri pancréatique est classée en stade C de Balthazar.
 E] Un faux kyste du pancréas est une complication tardive de la pancréatite aiguë
 
-Correction probable - 2024 Exceptionnelle Q19 = A,E
+Correction probable - 2024 Exceptionnelle Q19 = A,D,E
 
 # 2024 Exceptionnelle Q20 - Imagerie du tube digestif
 
@@ -2711,7 +2711,7 @@ C] L'hyperplasie nodulaire focale présente une cicatrice centrale fibreuse qui 
 D] Les contraceptifs oraux représentent un des facteurs de risque de l'adénome hépatique
 E] L'adénome hépatique ne dégénère jamais
 
-Correction probable - 2024 Exceptionnelle Q23 = C,D
+Correction probable - 2024 Exceptionnelle Q23 = A,C,D
 
 # 2024 Exceptionnelle Q24 - Imagerie du foie
 
@@ -2807,7 +2807,7 @@ C] Peut être en verre dépoli
 D] Peut être ronde à limite nette
 E] Peut être linéaire
 
-Correction probable - 2024 Exceptionnelle Q31 = C,E
+Correction probable - 2024 Exceptionnelle Q31 = C,D,E
 
 # 2024 Exceptionnelle Q32 - Le médiastin normal et pathologique
 
@@ -2819,7 +2819,7 @@ C] Une opacité de tonalité hydrique
 D] Une opacité périphérique
 E] Une opacité systématisée
 
-Correction probable - 2024 Exceptionnelle Q32 = A,C,E
+Correction probable - 2024 Exceptionnelle Q32 = A,C
 
 # 2024 Exceptionnelle Q33 - Syndrome bronchique et troubles de la ventilation
 
@@ -2831,7 +2831,7 @@ C] Un refoulement du médiastin vers le coté controlatéral
 D] L'élargissement des espaces intercostaux
 E] Une hyper-aération du poumon restant
 
-Correction probable - 2024 Exceptionnelle Q33 = A
+Correction probable - 2024 Exceptionnelle Q33 = A,E
 
 # 2024 Exceptionnelle Q34 - L'exploration radiologique du thorax
 
@@ -2843,7 +2843,7 @@ C] Repérage en vue de ponction d'une pleurésie cloisonnée
 D] Diagnostic d'une pleurésie de faible abondance chez un patient de réanimation
 E] Diagnostic étiologique d'une opacité alvéolaire
 
-Correction probable - 2024 Exceptionnelle Q34 = C,D
+Correction probable - 2024 Exceptionnelle Q34 = B,C,D
 
 # 2024 Exceptionnelle Q35 - Le médiastin normal et pathologique
 
@@ -2879,7 +2879,7 @@ C] Examen cytobactériologique des crachats
 D] TEP-scanner
 E] Une bronchoscopie souple.
 
-Correction probable - 2024 Exceptionnelle Q37 = A,C,E
+Correction probable - 2024 Exceptionnelle Q37 = A,C
 
 # 2024 Exceptionnelle Q38 - Imageries des infections pulmonaires
 
@@ -3011,7 +3011,7 @@ C] Les seins inflammatoires
 D] Les seins graisseux
 E] Les seins traités
 
-Correction probable - 2024 Exceptionnelle Q48 = A,C
+Correction probable - 2024 Exceptionnelle Q48 = A,B,C,E
 
 # 2024 Exceptionnelle Q49 - Exploration radiobiologique d’une masse pelvienne
 
@@ -4590,8 +4590,8 @@ Correction officielle - 2021 N Q28 = A,C,D,E
 29. Citez les signes radiologiques de l'ostéomyélite chronique:
 
 A] Les fistules
-B] L'ostéolyse mitée
-C] Les séquestres
+B] Les séquestres
+C] L'ostéolyse mitée
 D] Lacune avec une ostéosclérose marginale
 E] Une ostéocondensation
 
@@ -6647,7 +6647,7 @@ C] L'échographie abdominale
 D] L'IRM abdominale
 E] Le lavement aux hydrosolubles
 
-Correction officielle - 2020 R Q49 = D
+Correction officielle - 2020 R Q49 = C
 
 # 2020 R Q50 - imagerie pediatrique
 
@@ -6659,7 +6659,7 @@ C] L'image en double bulle
 D] Le pneumopéritoine
 E] L'olive pylorique
 
-Correction officielle - 2020 R Q50 = D
+Correction officielle - 2020 R Q50 = C
 
 ---
 
@@ -7778,8 +7778,8 @@ Correction officielle - 2019 R Q42 = B
 43. Une tumeur osseuse agressive se traduit par :
 
 A] Une ostéolyse géographique avec sclérose marginale
-B] Une ostéolyse ponctuée
-C] Une ostéolyse mitée
+B] Une ostéolyse mitée
+C] Une ostéolyse ponctuée
 D] Une réaction périostée homogène et pleine
 E] Une rupture de la corticale
 

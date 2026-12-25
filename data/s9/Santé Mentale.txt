@@ -100,7 +100,7 @@ Correction officielle - Normal 2026 Q6 = A,B,C,D,E
 
 # Normal 2026 Q7 - Bipolarité
 
-7. Patient âgé de 45 ans se présente au urgence amené par la police pour trouble de l’ordre publique, l’examen trouve un patient dénudé, en extrême agitation psychomotrice, logorrhéique, hypo syndrome, excité, joviale, délirant (avec délire mégalomaniaque et de persécution, présente une suite des idées et rapporte ues projets multiples.Quels sont les diagnostics à évoquer ?
+7. Patient âgé de 45 ans se présente au urgence amené par la police pour trouble de l’ordre publique, l’examen trouve un patient dénudé, en extrême agitation psychomotrice, logorrhéique, hypo syndrome, excité, joviale, délirant (avec délire mégalomaniaque et de persécution, présente une suite des idées et rapporte ues projets multiples. Quels sont les diagnostics à évoquer ?
 
 A] Trouble bipolaire
 B] La neurosyphilis
@@ -244,7 +244,7 @@ Correction officielle - Normal 2026 Q18 = A,B
 
 # Normal 2026 Q19 - Trouble des conduites
 
-19. Vous recevez en consultation un patient âgé de 62 ans, se plaignant de symptômes urinaires. Il est diabétique, ayant une coronaropathie, hypertendu mis sous traitement antihypertenseur.Quels sont les éléments évoquant des problèmes sexuels silencieux chez ce patient ?
+19. Vous recevez en consultation un patient âgé de 62 ans, se plaignant de symptômes urinaires. Il est diabétique, ayant une coronaropathie, hypertendu mis sous traitement antihypertenseur. Quels sont les éléments évoquant des problèmes sexuels silencieux chez ce patient ?
 
 A] Le diabète
 B] L’HTA
@@ -532,7 +532,7 @@ Correction officielle - Normal 2026 Q42 = A,B,E
 
 # Normal 2026 Q43 - Thérapeutique
 
-43. Mr B.D., 42 ans, marié, père de deux enfants, ingénieur aéronautique, consulte pour une humeur dépressive, une anecdote, une anxiété importante et des plaintes somatiques variées évoluant de façon continue depuis trois semaines. Il a un antécédent d’un état dépressif majeur il y’a deux ans. Vous diagnostiquez un état dépressif majeur (EDM) d’intensité modérée et vous posez l’indication d’un traitement antidépresseur (ATD).Parmi les psychotropes suivants, quelle est la molécule qui fait partie des antidépresseurs (ATD) et que vous pouvez prescrire pour Mr B.D ?
+43. Mr B.D., 42 ans, marié, père de deux enfants, ingénieur aéronautique, consulte pour une humeur dépressive, une anecdote, une anxiété importante et des plaintes somatiques variées évoluant de façon continue depuis trois semaines. Il a un antécédent d’un état dépressif majeur il y’a deux ans. Vous diagnostiquez un état dépressif majeur (EDM) d’intensité modérée et vous posez l’indication d’un traitement antidépresseur (ATD). Parmi les psychotropes suivants, quelle est la molécule qui fait partie des antidépresseurs (ATD) et que vous pouvez prescrire pour Mr B.D ?
 
 A] Aripiprazole (Abilify®)
 B] Bromazepam (Lexomil®)
@@ -580,7 +580,7 @@ Correction officielle - Normal 2026 Q46 = A
 
 # Normal 2026 Q47 - Thérapeutique
 
-47. Lors d’un entretien de contrôle, le patient rapporte l’installation depuis dix jours des troubles du sommeil à type d’insomnie d’endormissement. Il consomme aussi occasionnellement de l’alcool. Vous posez l’indication d’un traitement hypnotique.Quelle est la contre-indication absolue à rechercher chez Mr B.D avant la prescription ?
+47. Lors d’un entretien de contrôle, le patient rapporte l’installation depuis dix jours des troubles du sommeil à type d’insomnie d’endormissement. Il consomme aussi occasionnellement de l’alcool. Vous posez l’indication d’un traitement hypnotique. Quelle est la contre-indication absolue à rechercher chez Mr B.D avant la prescription ?
 
 A] Une insuffisance respiratoire sévère
 B] Une insuffisance rénale sévère
@@ -791,9 +791,9 @@ Correction officielle - Février 2025 Q13 = A,B,C,D
 
 14. Parmi les troubles neuropsychiatriques du cannabis on note :
 
-A] L'état subconfusionnels
+A] L'état subconfusionnel
 B] L'atteinte des facultés cognitives
-C] L'accès psychotique aiguë
+C] L'accès psychotique aigu
 D] L'attaque de panique
 E] Le syndrome de dépersonnalisation
 
@@ -2345,7 +2345,7 @@ Correction officielle - Janvier 2024 Q42 = B,D,E
 
 # Janvier 2024 Q43 - Thérapeutique
 
-43. Mr A.B, 56 ans, marié, père de trois enfants, directeur d'une agence bancaire, consulte pour des troubles du sommeil évoluant depuis deux semaines. Vous posez l'indication d'un traitement hypnotique.(Vous avez cinq (05) questions à choix unique en rapport avec ce cas clinique).Quelle est la contre-indication absolue à rechercher chez Mr A.B avant la prescription?
+43. Mr A.B, 56 ans, marié, père de trois enfants, directeur d'une agence bancaire, consulte pour des troubles du sommeil évoluant depuis deux semaines. Vous posez l'indication d'un traitement hypnotique.(Vous avez cinq (05) questions à choix unique en rapport avec ce cas clinique). Quelle est la contre-indication absolue à rechercher chez Mr A.B avant la prescription?
 
 A] Une insuffisance cardiaque sévère
 B] Une insuffisance rénale sévère
@@ -2557,7 +2557,7 @@ Correction officielle - Rattrapage Septembre 2024 Q9 = A,B,C,D
 
 A] Un trouble bipolaire
 B] Un syndrome amotivationnel
-C] Un accès psychotique aiguë
+C] Un accès psychotique aigu
 D] Une schizophrénie
 E] Des perturbations cognitives
 
@@ -2949,7 +2949,7 @@ Correction officielle - Rattrapage Septembre 2024 Q42 = B,C,D
 
 # Rattrapage Septembre 2024 Q43 - Thérapeutique
 
-43. Mr A.B, 44 ans, marié, père de deux enfants, chauffeur de bus, consulte la première fois en psychiatrie pour des troubles du sommeil évoluant depuis dix jours. Il est tabagique chronique et consomme occasionnellement de l'alcool.Vous posez l'indication d'un traitement hypnotique.Quelle est la contre-indication absolue à rechercher chez Mr A.B avant la prescription ?
+43. Mr A.B, 44 ans, marié, père de deux enfants, chauffeur de bus, consulte la première fois en psychiatrie pour des troubles du sommeil évoluant depuis dix jours. Il est tabagique chronique et consomme occasionnellement de l'alcool. Vous posez l'indication d'un traitement hypnotique. Quelle est la contre-indication absolue à rechercher chez Mr A.B avant la prescription ?
 
 A] Une insuffisance respiratoire sévère
 B] Une insuffisance rénale sévère
@@ -3070,7 +3070,7 @@ C] Mettre sous thymorégulateur
 D] Mettre sous neuroleptique
 E] Mettre sous antidépresseur
 
-Correction probable - Exceptionnelle Octobre 2024 Q2 = A,B,E
+Correction probable - Exceptionnelle Octobre 2024 Q2 = A,B,D,E
 
 # Exceptionnelle Octobre 2024 Q3 - Depression
 
@@ -3082,7 +3082,7 @@ C] Le risque d'un acte médicolégale
 D] Le risque de fugue
 E] Aucun risque
 
-Correction probable - Exceptionnelle Octobre 2024 Q3 = A,C
+Correction probable - Exceptionnelle Octobre 2024 Q3 = A,B,C,D
 
 # Exceptionnelle Octobre 2024 Q4 - Bipolarité
 
@@ -3106,7 +3106,7 @@ C] Arrêter les antidépresseurs
 D] Mettre sous antidépresseur
 E] Sismothérapie
 
-Correction probable - Exceptionnelle Octobre 2024 Q5 = C
+Correction probable - Exceptionnelle Octobre 2024 Q5 = B,C
 
 # Exceptionnelle Octobre 2024 Q6 - Depression
 
@@ -3166,7 +3166,7 @@ C] La diminution de la durée des accès
 D] Un trouble schizoaffectif
 E] La disparition total des accès
 
-Correction probable - Exceptionnelle Octobre 2024 Q10 = A,B,C
+Correction probable - Exceptionnelle Octobre 2024 Q10 = A,B,C,E
 
 # Exceptionnelle Octobre 2024 Q11 - Bipolarité
 
@@ -3220,9 +3220,9 @@ Correction probable - Exceptionnelle Octobre 2024 Q14 = A,C,D,E
 
 15. Parmi les troubles neuropsychiatriques du cannabis on note:
 
-A] L'état subconfusionnels
+A] L'état subconfusionnel
 B] L'atteinte des facultés cognitives
-C] L'accès psychotique aiguë
+C] L'accès psychotique aigu
 D] L'attaque de panique
 E] Le syndrome de dépersonnalisation
 
@@ -3238,7 +3238,7 @@ C] Est une urgence médico-psychiatrique
 D] Est due à un sevrage complet d'alcool
 E] Est due à une alcoolisation massive
 
-Correction probable - Exceptionnelle Octobre 2024 Q16 = A,B,C,D
+Correction probable - Exceptionnelle Octobre 2024 Q16 = B,C,D,E
 
 # Exceptionnelle Octobre 2024 Q17 - trouble du spectre de l'autisme
 
@@ -3286,7 +3286,7 @@ C] Une schizophrénie
 D] Une mélancolie du post partum
 E] Une manie du post partum
 
-Correction probable - Exceptionnelle Octobre 2024 Q20 = B
+Correction probable - Exceptionnelle Octobre 2024 Q20 = A
 
 # Exceptionnelle Octobre 2024 Q21 - Trouble de la femme enceinte
 
@@ -3310,7 +3310,7 @@ C] Prescrire un antidépresseur
 D] Prescrire un thymorégulateur
 E] Prescrire l'ECT si résistance au traitement
 
-Correction probable - Exceptionnelle Octobre 2024 Q22 = A,B,D,E
+Correction probable - Exceptionnelle Octobre 2024 Q22 = A,B,E
 
 # Exceptionnelle Octobre 2024 Q23 - Patient qui délire
 
@@ -3502,7 +3502,7 @@ C] La peur entraine des comportements d'évitement.
 D] La peur est présente mêmes en l'absence de l'objet ou la situation redoutés.
 E] La réaction du sujet face à l'objet ou la situation peut correspondre à une véritable attaque de panique.
 
-Correction probable - Exceptionnelle Octobre 2024 Q38 = C,D,E
+Correction probable - Exceptionnelle Octobre 2024 Q38 = C,E
 
 # Exceptionnelle Octobre 2024 Q39 - Trouble phobique
 
@@ -3554,7 +3554,7 @@ Correction probable - Exceptionnelle Octobre 2024 Q42 = A,C
 
 # Exceptionnelle Octobre 2024 Q43 - Thérapeutique
 
-43. Mr B. D, 50 ans, marié, père de deux enfants, banquier de fonction, consulte son médecin de famille pour une fatigue et une perte de poids importante. L'entretien psychiatrique objective l'existence d'une humeur dépressive avec une anhédonie, une anxiété importante, des plaintes somatiques variées et des troubles du sommeil. La symptomatologie évolue depuis plus d'un mois. Il a un antécédent d'un état dépressif majeur il y'à deux ans. Vous diagnostiquez un état dépressif majeur (EDM) d'intensité modérée et vous posez l'indication d'un traitement antidépresseur (ATD).Parmi les psychotropes suivants, quelle est la molécule qui fait partie des antidépresseurs (ATD) et que vous pouvez prescrire pour Mr B. D? (Une réponse)
+43. Mr B. D, 50 ans, marié, père de deux enfants, banquier de fonction, consulte son médecin de famille pour une fatigue et une perte de poids importante. L'entretien psychiatrique objective l'existence d'une humeur dépressive avec une anhédonie, une anxiété importante, des plaintes somatiques variées et des troubles du sommeil. La symptomatologie évolue depuis plus d'un mois. Il a un antécédent d'un état dépressif majeur il y a deux ans. Vous diagnostiquez un état dépressif majeur (EDM) d'intensité modérée et vous posez l'indication d'un traitement antidépresseur (ATD). Parmi les psychotropes suivants, quelle est la molécule qui fait partie des antidépresseurs (ATD) et que vous pouvez prescrire pour Mr B. D? (Une réponse)
 
 A] Aripiprazole (Abilify°)
 B] Bromazepam (Lexomil°)
@@ -3586,7 +3586,7 @@ C] 18 mois
 D] 24 mois
 E] > 24 mois
 
-Correction probable - Exceptionnelle Octobre 2024 Q45 = A
+Correction probable - Exceptionnelle Octobre 2024 Q45 = B
 
 # Exceptionnelle Octobre 2024 Q46 - Thérapeutique
 
@@ -3610,7 +3610,7 @@ C] Fluoxétine (Fluoxet°)
 D] Paroxétine (Deroxat°)
 E] Olanzapine (Zyprexa°)
 
-Correction probable - Exceptionnelle Octobre 2024 Q47 = E
+Correction probable - Exceptionnelle Octobre 2024 Q47 = B
 
 # Exceptionnelle Octobre 2024 Q48 - Thérapeutique
 
@@ -3622,7 +3622,7 @@ C] Une insuffisance cardiaque sévère
 D] Une maladie hématologique
 E] Une maladie métabolique
 
-Correction probable - Exceptionnelle Octobre 2024 Q48 = D
+Correction probable - Exceptionnelle Octobre 2024 Q48 = A
 
 # Exceptionnelle Octobre 2024 Q49 - Thérapeutique
 
@@ -3654,7 +3654,7 @@ Correction probable - Exceptionnelle Octobre 2024 Q50 = B
 
 # Exceptionnelle Novembre 2024 Q1 - Depression
 
-1. Patiente âgée de 30 ans, femme au foyer, mère de 3 enfants, depuis 2 mois, devenue triste, avec trouble du sommeil (hypersomnie la journée et réveil au petit matin), anhédonique, avec perte d'appétit, diminution de la libido, tendance à l'isolement, l'entretien trouve une patiente ralentie, délirante (délire de culpabilité et d'ensorcellement) avec idées suicidaires (suicide altruiste).Quel est le diagnostic le plus probable?
+1. Patiente âgée de 30 ans, femme au foyer, mère de 3 enfants, depuis 2 mois, devenue triste, avec trouble du sommeil (hypersomnie la journée et réveil au petit matin), anhédonique, avec perte d'appétit, diminution de la libido, tendance à l'isolement, l'entretien trouve une patiente ralentie, délirante (délire de culpabilité et d'ensorcellement) avec idées suicidaires (suicide altruiste). Quel est le diagnostic le plus probable?
 
 A] Dépression brève récurrente
 B] Dépression délirante
@@ -3894,7 +3894,7 @@ Correction officielle - Exceptionnelle Novembre 2024 Q20 = A,D
 
 # Exceptionnelle Novembre 2024 Q21 - Patient qui délire
 
-21. Quelles sont les propositions justes concernant l'Accès psychotique aiguë:
+21. Quelles sont les propositions justes concernant l'Accès psychotique aigu:
 
 A] Se manifeste par un début chronique
 B] Comprend un thème délirant unique
@@ -4258,7 +4258,7 @@ Correction officielle - Exceptionnelle Novembre 2024 Q50 = C,D,E
 
 # Janvier 2023 Q1 - Depression
 
-1. Patiente âgée de 40 ans, mère de 3 enfants, sans ATCD particulier, devenu depuis 1 mois triste, anhédonique, insomniaque, irritable, délirante (délire d'empoisonnement), à l'entretien patiente angoissée, se plaint de céphalées, menace de tuer sa voisine cette dernière cherche à empoisonner ses enfants dit-elle.Quel est votre diagnostic?
+1. Patiente âgée de 40 ans, mère de 3 enfants, sans ATCD particulier, devenu depuis 1 mois triste, anhédonique, insomniaque, irritable, délirante (délire d'empoisonnement), à l'entretien patiente angoissée, se plaint de céphalées, menace de tuer sa voisine cette dernière cherche à empoisonner ses enfants dit-elle. Quel est votre diagnostic?
 
 A] Une dysthymie
 B] Une dépression délirante
@@ -4486,7 +4486,7 @@ Correction officielle - Janvier 2023 Q19 = A,B,C,D,E
 
 # Janvier 2023 Q20 - Patient qui délire
 
-20. Vous recevez aux urgences un patient âgé de 52 ans, marié, enseignant de profession, n'ayant aucun antécédent personnel ou familial psychiatrique, ni toxique, ni médico-chirurgical. Depuis 3 jours, il est devenu agité, agressif, halluciné, il présente un délire polymorphe et une confusion.L'examen somatique est sans particularités. Quel(s) diagnostic(s) vous évoquez ?
+20. Vous recevez aux urgences un patient âgé de 52 ans, marié, enseignant de profession, n'ayant aucun antécédent personnel ou familial psychiatrique, ni toxique, ni médico-chirurgical. Depuis 3 jours, il est devenu agité, agressif, halluciné, il présente un délire polymorphe et une confusion. L'examen somatique est sans particularités. Quel(s) diagnostic(s) vous évoquez ?
 
 A] Une pathologie infectieuse
 B] Une pathologie métabolique
@@ -4762,7 +4762,7 @@ Correction officielle - Janvier 2023 Q42 = A,B,C,D
 
 # Janvier 2023 Q43 - Thérapeutique
 
-43. Mr B. D, 55 ans, marié, père de deux enfants, banquier de fonction, consulte son médecin de famille pour des plaintes somatiques variées avec une fatigue et une perte de poids importante. L'entretien psychiatrique objective l'existence d'une humeur dépressive avec une anhédonie, une anxiété importante et des troubles du sommeil. La symptomatologie évolue depuis plus d'un mois. Il a un antécédent d'un état dépressif majeur il y'à deux ans.Vous diagnostiquez un état dépressif majeur (EDM) d'intensité modérée et vous posez l'indication d'un traitement antidépresseur (ATD).Parmi les psychotropes suivants, quelle est la molécule qui fait partie des antidépresseurs (ATD) et que vous pouvez prescrire pour Mr B. D? (Une réponse)
+43. Mr B. D, 55 ans, marié, père de deux enfants, banquier de fonction, consulte son médecin de famille pour des plaintes somatiques variées avec une fatigue et une perte de poids importante. L'entretien psychiatrique objective l'existence d'une humeur dépressive avec une anhédonie, une anxiété importante et des troubles du sommeil. La symptomatologie évolue depuis plus d'un mois. Il a un antécédent d'un état dépressif majeur il y a deux ans. Vous diagnostiquez un état dépressif majeur (EDM) d'intensité modérée et vous posez l'indication d'un traitement antidépresseur (ATD). Parmi les psychotropes suivants, quelle est la molécule qui fait partie des antidépresseurs (ATD) et que vous pouvez prescrire pour Mr B. D? (Une réponse)
 
 A] Aripiprazole (Abilify°)
 B] Bromazepam (Lexomil°)
@@ -4810,7 +4810,7 @@ Correction officielle - Janvier 2023 Q46 = A
 
 # Janvier 2023 Q47 - Thérapeutique
 
-47. Vous recevez Mr B. D. après un mois de traitement pour une consultation de contrôle. Il est cette fois accompagné par son épouse qui vous renseigne que son état s'est aggravé. L'intensité est sévère avec une agitation importante. L'examen retrouve aussi des idées suicidaires. Le patient est alors hospitalisé en psychiatrie.Quelle est la molécule que vous allez préconiser dans ce cas précis ? (Une réponse)
+47. Vous recevez Mr B. D. après un mois de traitement pour une consultation de contrôle. Il est cette fois accompagné par son épouse qui vous renseigne que son état s'est aggravé. L'intensité est sévère avec une agitation importante. L'examen retrouve aussi des idées suicidaires. Le patient est alors hospitalisé en psychiatrie. Quelle est la molécule que vous allez préconiser dans ce cas précis ? (Une réponse)
 
 A] Bromazepam (Lexomil°)
 B] Clomipramine (Anafranil°)
@@ -5034,7 +5034,7 @@ Correction officielle - Juin 2023 Q14 = A,C,D,E
 
 A] L'état sub confusionnels
 B] L'atteinte des facultés cognitives
-C] L'accès psychotique aiguë
+C] L'accès psychotique aigu
 D] L'attaque de panique
 E] Le syndrome de dépersonnalisation
 
@@ -5694,7 +5694,7 @@ Correction officielle - Mai 2022 Q19 = A,B,C,D,E
 
 # Mai 2022 Q20 - Patient qui délire
 
-20. Vous recevez un patient de 18 ans aux urgences suite à une agitation psychomotrice. Il présente depuis une semaine une insomnie, il est devenu méfiant, dit qu'il entend ses voisins comploter contre lui, qu'il a une mission divine, il voit Dieu. Il était en fugue depuis 3 jours À l'entretien, le patient était angoissé, convaincu de ses dires, bien orienté dans le temps et dans l'espace.Quels sont les symptômes que présente le patient :
+20. Vous recevez un patient de 18 ans aux urgences suite à une agitation psychomotrice. Il présente depuis une semaine une insomnie, il est devenu méfiant, dit qu'il entend ses voisins comploter contre lui, qu'il a une mission divine, il voit Dieu. Il était en fugue depuis 3 jours À l'entretien, le patient était angoissé, convaincu de ses dires, bien orienté dans le temps et dans l'espace. Quels sont les symptômes que présente le patient :
 
 A] Une dépersonnalisation
 B] Un délire de persécution
@@ -6206,7 +6206,7 @@ Correction officielle - Juillet 2022 Q11 = A,B,C,D,E
 
 A] Un trouble bipolaire
 B] Un syndrome amotivationnel
-C] Un accès psychotique aiguë
+C] Un accès psychotique aigu
 D] Une schizophrénie
 E] Des perturbations cognitives
 
@@ -6310,7 +6310,7 @@ Correction officielle - Juillet 2022 Q20 = A
 
 # Juillet 2022 Q21 - Trouble de la femme enceinte
 
-21. L'examen somatique et les examens paracliniques sont normaux, notamment l'angio IRM cérébrale. La patiente est euthymique.Quel diagnostic retenez-vous ?
+21. L'examen somatique et les examens paracliniques sont normaux, notamment l'angio IRM cérébrale. La patiente est euthymique. Quel diagnostic retenez-vous ?
 
 A] Une thrombophlébite cérébrale
 B] Une psychose du post partum
@@ -6454,7 +6454,7 @@ Correction officielle - Juillet 2022 Q32 = A,B,C
 
 # Juillet 2022 Q33 - Trouble anxieux
 
-33. Mme M. Touria 33 ans, femme au foyer, consulte à la demande de son mari. << Elle ne cesse de m'appeler plusieurs fois au bureau pour savoir si tout va bien » rapporte le mari. << Elle appelle aussi l'école de ses enfants ». Leur santé et leur avenir la préoccupent énormément. Toute difficulté de routine constitue pour elle un véritable problème. Cela dure depuis quelques années et la rend tendue et irritable. L'examen somatique et le bilan paraclinique sont normaux.Quel est le diagnostic le plus probable?
+33. Mme M. Touria 33 ans, femme au foyer, consulte à la demande de son mari. << Elle ne cesse de m'appeler plusieurs fois au bureau pour savoir si tout va bien » rapporte le mari. << Elle appelle aussi l'école de ses enfants ». Leur santé et leur avenir la préoccupent énormément. Toute difficulté de routine constitue pour elle un véritable problème. Cela dure depuis quelques années et la rend tendue et irritable. L'examen somatique et le bilan paraclinique sont normaux. Quel est le diagnostic le plus probable?
 
 A] Un trouble panique.
 B] Une agoraphobie.
@@ -6490,7 +6490,7 @@ Correction officielle - Juillet 2022 Q35 = B,C
 
 # Juillet 2022 Q36 - tspt
 
-36. Monsieur X.Y a été victime il y a 2 semaines d'un AVP grave où il a pu mourir. La scène de l'accident lui revient de façon intrusive le long de la journée et même dans ses rêves l'empêchant de dormir. Il se sent tout le temps en alerte et sursaute au moindre bruit.Quels éléments sémiologiques pouvez-vous relever de la vignette clinique?
+36. Monsieur X.Y a été victime il y a 2 semaines d'un AVP grave où il a pu mourir. La scène de l'accident lui revient de façon intrusive le long de la journée et même dans ses rêves l'empêchant de dormir. Il se sent tout le temps en alerte et sursaute au moindre bruit. Quels éléments sémiologiques pouvez-vous relever de la vignette clinique?
 
 A] Les idées obsédantes.
 B] Les cauchemars traumatiques.
@@ -6834,7 +6834,7 @@ Correction officielle - Mai 2021 Q13 = E
 
 A] Un trouble bipolaire
 B] Un syndrome amotivationnel
-C] Un accès psychotique aiguë
+C] Un accès psychotique aigu
 D] Une schizophrénie
 E] Des perturbations cognitives
 
@@ -7238,7 +7238,7 @@ Correction officielle - Mai 2021 Q47 = B,E
 
 # Mai 2021 Q48 - depression de l'enfant et de l'adolescent
 
-48. Leila est une fille de 8 ans que vous recevez suite à un courrier de l'école. La maîtresse note un fléchissement récent des résultats scolaires chez une élève connue brillante. Les parents rapportent que depuis un mois Leila s'ennuie en classe, révise ses cours avec beaucoup de difficultés. Il arrive souvent qu'elle s'enrage facilement << pour un rien » et devient violente. Aussi, elle refuse de partir aux séances de natation qu'elle aimait pourtant et elle ne joue plus avec ses pairs. Par ailleurs elle a perdu l'appétit et elle se plaint de douleurs abdominales.Quel est le diagnostic psychiatrique à retenir chez Leila ?
+48. Leila est une fille de 8 ans que vous recevez suite à un courrier de l'école. La maîtresse note un fléchissement récent des résultats scolaires chez une élève connue brillante. Les parents rapportent que depuis un mois Leila s'ennuie en classe, révise ses cours avec beaucoup de difficultés. Il arrive souvent qu'elle s'enrage facilement << pour un rien » et devient violente. Aussi, elle refuse de partir aux séances de natation qu'elle aimait pourtant et elle ne joue plus avec ses pairs. Par ailleurs elle a perdu l'appétit et elle se plaint de douleurs abdominales. Quel est le diagnostic psychiatrique à retenir chez Leila ?
 
 A] La dépression de l'enfant
 B] L'échec scolaire
@@ -7278,7 +7278,7 @@ Correction officielle - Mai 2021 Q50 = A,B
 
 # Juin 2021 Q1 - Depression
 
-1. Patiente MF âgée de 35 ans, sans antécédents particuliers, présente depuis 2 mois une humeur triste, anhédonie, insomnie, irritabilité, délire d'ensorcellement et de persécution avec idées suicidaires.Quel est votre diagnostic?
+1. Patiente MF âgée de 35 ans, sans antécédents particuliers, présente depuis 2 mois une humeur triste, anhédonie, insomnie, irritabilité, délire d'ensorcellement et de persécution avec idées suicidaires. Quel est votre diagnostic?
 
 A] Une dépression délirante
 B] Une dysthymie
@@ -7722,7 +7722,7 @@ Correction officielle - Juin 2021 Q37 = A,B,C,D,E
 
 # Juin 2021 Q38 - Thérapeutique
 
-38. Mr K.B, 38 ans, marié, père de deux enfants, ingénieur informaticien, consulte pour une humeur dépressive, anhédonie, une anxiété importante et des plaintes somatiques variées évoluant de façon continue depuis trois semaines. Il a un antécédent d'un état dépressif majeur il y'à deux ans. Vous diagnostiquez un état dépressif majeur (EDM) d'intensité modérée et vous posez l'indication d'un traitement antidépresseur (ATD).Parmi les psychotropes suivants, quelles sont les molécules qui font partie des antidépresseurs (ATD) et que vous pouvez prescrire pour Mr K.B?
+38. Mr K.B, 38 ans, marié, père de deux enfants, ingénieur informaticien, consulte pour une humeur dépressive, anhédonie, une anxiété importante et des plaintes somatiques variées évoluant de façon continue depuis trois semaines. Il a un antécédent d'un état dépressif majeur il y a deux ans. Vous diagnostiquez un état dépressif majeur (EDM) d'intensité modérée et vous posez l'indication d'un traitement antidépresseur (ATD). Parmi les psychotropes suivants, quelles sont les molécules qui font partie des antidépresseurs (ATD) et que vous pouvez prescrire pour Mr K.B?
 
 A] Aripiprazole (Abilify*)
 B] Bromazepam (Lexomil*)
@@ -7882,7 +7882,7 @@ Correction officielle - Juin 2021 Q50 = A
 
 # Juillet 2020 Q1 - Bipolarité
 
-1. Patient âgé de 45 ans, amené aux urgences par la police pour une grande agitation psychomotrice, l'entretien trouve un patient excité, joviale, contact familier et hautain, logorrhéique, hypersyntone, halluciné (hallucinations auditives et cénesthésiques), délirant (délire de persécution, délire de mégalomanie). L'examen clinique trouve un patient déshydraté.Quels sont les diagnostics à évoquer ?
+1. Patient âgé de 45 ans, amené aux urgences par la police pour une grande agitation psychomotrice, l'entretien trouve un patient excité, joviale, contact familier et hautain, logorrhéique, hypersyntone, halluciné (hallucinations auditives et cénesthésiques), délirant (délire de persécution, délire de mégalomanie). L'examen clinique trouve un patient déshydraté. Quels sont les diagnostics à évoquer ?
 
 A] Accès psychotique aigu post toxique
 B] Neurosyphilis
@@ -7920,7 +7920,7 @@ Correction officielle - Juillet 2020 Q3 = A,B,C,D
 
 4. Le bilan fait s'est révélé normal, quel est le diagnostic à retenir ?
 
-A] Accès psychotique aiguë post toxique
+A] Accès psychotique aigu post toxique
 B] Neurosyphilis.
 C] Tumeur frontale,
 D] Dépression délirante
@@ -7930,7 +7930,7 @@ Correction officielle - Juillet 2020 Q4 = E
 
 # Juillet 2020 Q5 - Depression
 
-5. Patient âgé de 35 ans, divorcé, père de 3 enfants, sans ATCD psychiatrique, depuis 6 mois devenue triste, insomniaque, angoissé, anhédonique, se néglige sur le plan corporo vestimentaire, s'isole, avec consommation régulière d'alcool, présente des idées suicidaires.Quel est le diagnostic le plus probable:
+5. Patient âgé de 35 ans, divorcé, père de 3 enfants, sans ATCD psychiatrique, depuis 6 mois devenue triste, insomniaque, angoissé, anhédonique, se néglige sur le plan corporo vestimentaire, s'isole, avec consommation régulière d'alcool, présente des idées suicidaires. Quel est le diagnostic le plus probable:
 
 A] Un épisode dépressif majeur
 B] Un trouble bipolaire
@@ -8078,7 +8078,7 @@ Correction officielle - Juillet 2020 Q16 = A,C,E
 
 A] Une schizophrénie
 B] Un syndrome amotivationnel
-C] Un accès psychotique aiguë
+C] Un accès psychotique aigu
 D] Des perturbations cognitives
 E] Des problèmes somatiques
 
@@ -8597,7 +8597,7 @@ Correction officielle - Janvier 2019 Q9 = A,B,C,D,E
 10. Patient âgé de 45 ans se présente pour une grande agitation psychomotrice, l'entretien trouve un patient excité, hypersyntone, euphorique, délirant (délire mégalomaniaque, délire de persécution). La famille rapporte une insomnie sans fatigue, avec dépenses exagérées, désinhibition sexuelle et hétéroagressivité. Quels sont les diagnostics à évoquer :
 
 A] Trouble bipolaire
-B] Accès psychotique aiguë post toxique
+B] Accès psychotique aigu post toxique
 C] Neurosyphilis
 D] Tumeur cérébrale
 E] Une mélancolie
@@ -8621,7 +8621,7 @@ Correction officielle - Janvier 2019 Q11 = A,B,C
 12. Le bilan fait s'est révélé normal, quel est le diagnostic à retenir?
 
 A] Trouble bipolaire
-B] Accès psychotique aiguë post toxique
+B] Accès psychotique aigu post toxique
 C] Neurosyphilis
 D] Tumeur cérébrale
 E] Une mélancolie
@@ -8658,7 +8658,7 @@ Correction officielle - Janvier 2019 Q14 = A,B,C,D,E
 
 A] Des perturbations cognitives
 B] Un syndrome amotivationnel
-C] Un accès psychotique aiguë
+C] Un accès psychotique aigu
 D] Une schizophrénie
 E] Une démence
 
@@ -9090,7 +9090,7 @@ Correction officielle - Janvier 2019 Q50 = A,B,C,E
 
 # Janvier 2018 Q1 - Depression
 
-1. Patiente âgée de 35 ans femme au foyer, depuis 2 mois devenue insomniaque, triste, angoissée,anhédonique, avec des idées noires, ne prend plus en charge correctement sa famille, elle se culpabilise. Quel est le diagnostic le plus probable :
+1. Patiente âgée de 35 ans femme au foyer, depuis 2 mois devenue insomniaque, triste, angoissée, anhédonique, avec des idées noires, ne prend plus en charge correctement sa famille, elle se culpabilise. Quel est le diagnostic le plus probable :
 
 A] Une dysthymie
 B] Un trouble bipolaire
@@ -9234,11 +9234,11 @@ Correction officielle - Janvier 2018 Q12 = A
 
 # Janvier 2018 Q13 - Addictions
 
-13. Patient âgé de 45 ans alcoolique chronique depuis 20 ans se présente pour une grande agitation psychomotrice, confus, délirant avec des hallucinations visuelles, à l'examen physique on note une fièvre et des sueurs profuses.Quel est votre diagnostic:
+13. Patient âgé de 45 ans alcoolique chronique depuis 20 ans se présente pour une grande agitation psychomotrice, confus, délirant avec des hallucinations visuelles, à l'examen physique on note une fièvre et des sueurs profuses. Quel est votre diagnostic:
 
 A] Trouble bipolaire
 B] Trouble schizophréniforme
-C] Accès psychotique aiguë
+C] Accès psychotique aigu
 D] Delirium tremens
 E] Ivresse excitomotrice
 
@@ -9366,7 +9366,7 @@ Correction officielle - Janvier 2018 Q23 = D
 
 # Janvier 2018 Q24 - Trouble panique
 
-24. Une jeune fille âgée de 26 ans, consulte aux urgences pour une dyspnée avec sensation d'étouffement, une tachycardie, une douleur thoracique, survenant brutalement avec une peur intense et sensation de mort imminente.Quels sont les diagnostiques à évoquer devant ce tableau clinique :
+24. Une jeune fille âgée de 26 ans, consulte aux urgences pour une dyspnée avec sensation d'étouffement, une tachycardie, une douleur thoracique, survenant brutalement avec une peur intense et sensation de mort imminente. Quels sont les diagnostiques à évoquer devant ce tableau clinique :
 
 A] Une Crise d'hystérie
 B] Une phobie sociale
@@ -9378,7 +9378,7 @@ Correction officielle - Janvier 2018 Q24 = C,D,E
 
 # Janvier 2018 Q25 - Trouble panique
 
-25. L'examen clinique est normal, les bilans biologique et radiologique ne révèlent pas d'anomalies.A ce stade Quel est votre diagnostic :
+25. L'examen clinique est normal, les bilans biologique et radiologique ne révèlent pas d'anomalies. A ce stade Quel est votre diagnostic :
 
 A] Une Crise d'hystérie
 B] Une phobie sociale
@@ -9406,9 +9406,9 @@ Correction officielle - Janvier 2018 Q26 = D
 
 A] Clomipramine (Anafranil) à 75 mg/J
 B] Escitalopram (Seroplex) à 5 mg/J
-C] Fluoxétine (Prozac) 10 mg/3
+C] Fluoxétine (Prozac) 10 mg/j
 D] Sertraline (Zoloft) 10 mg/J
-E] Paroxétine (Deroxat) 20 mg/3
+E] Paroxétine (Deroxat) 20 mg/j
 
 Correction officielle - Janvier 2018 Q27 = E
 
@@ -9474,7 +9474,7 @@ Correction officielle - Janvier 2018 Q32 = B,C,E
 
 # Janvier 2018 Q33 - Patient qui délire
 
-33. Un patient âgé de 20 ans, est adressé aux urgences psychiatriques pour agitation psychomotrice, il a des propos incohérents, prétendant avoir des pouvoirs surnaturels et se sent suivi et menacé par des voisins. L'examen met en évidence une grisaille confusionnelle. La famille rapporte que depuis 03 jours, le patient est devenu anxieux et insomniaque. Le patient avait déjà présenté un épisode similaire il ya deux ans et il a bien évolué sous traitement.Quel est votre diagnostic:
+33. Un patient âgé de 20 ans, est adressé aux urgences psychiatriques pour agitation psychomotrice, il a des propos incohérents, prétendant avoir des pouvoirs surnaturels et se sent suivi et menacé par des voisins. L'examen met en évidence une grisaille confusionnelle. La famille rapporte que depuis 03 jours, le patient est devenu anxieux et insomniaque. Le patient avait déjà présenté un épisode similaire il y a deux ans et il a bien évolué sous traitement. Quel est votre diagnostic:
 
 A] Un État confusionnel
 B] Un État psychotique aigu
@@ -9722,7 +9722,7 @@ A] Des idées suicidaires actuelles
 B] ATCD familiaux de trouble de l'humeur
 C] ATCD personnels d'accès maniaque
 D] ATCD personnels d'accès hypomaniaque
-E] ATCD personnels de tentative de suicide Questions 4 – 33 QUESTIONS ISOLÉES
+E] ATCD personnels de tentative de suicide
 
 Correction officielle - Septembre 2020 Q3 = A,B,C,D,E
 
@@ -10118,7 +10118,7 @@ A] L'évolution par poussées / rémissions
 B] La possibilité d'épisodes dépressifs
 C] Le risque suicidaire
 D] Les actes médico-légaux
-E] La bonne réponse aux neuroleptiques Questions 37 – 50 QUESTIONS ISOLÉES
+E] La bonne réponse aux neuroleptiques
 
 Correction officielle - Septembre 2020 Q36 = A,B,C,D
 
@@ -10492,7 +10492,7 @@ A] Anxiolytique
 B] Neuroleptique
 C] Thymorégulateur
 D] Sismothérapie
-E] Antidépresseur QUESTIONS ISOLÉES Questions 18 – 50
+E] Antidépresseur
 
 Correction officielle - Juin 2017 Q17 = C
 

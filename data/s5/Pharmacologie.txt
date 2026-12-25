@@ -1723,7 +1723,7 @@ C] Étudient les effets tératogènes du médicament chez l'animal
 D] Étudient l'effet principal du médicament chez l'animal
 E] Étudient le mécanisme d'action du médicament chez l'animal
 
-Correction officielle - 2024 N Q1 = B,D,E
+Correction officielle - 2024 N Q1 = B,C,D,E
 
 # 2024 N Q2 - La vie du médicament
 
@@ -3063,7 +3063,7 @@ C] Est prévisible
 D] Se voit seulement à des posologies élevées du médicament
 E] Peut être de type idiosyncrasique
 
-Correction probable - 2024 Exceptionnel Q12 = B,E
+Correction probable - 2024 Exceptionnel Q12 = B,C,E
 
 # 2024 Exceptionnel Q13 - Effets indésirables des médicaments et Pharmacovigilance
 
@@ -3219,7 +3219,7 @@ C] Est la mesure des concentrations plasmatiques de ce médicament pour adapter 
 D] Est la surveillance clinique d'une prescription
 E] Permet d'augmenter la sécurité d'utilisation du médicament
 
-Correction probable - 2024 Exceptionnel Q25 = A,C,E
+Correction probable - 2024 Exceptionnel Q25 = A,B,C,E
 
 # 2024 Exceptionnel Q26 - Les diurétiques
 
@@ -3243,7 +3243,7 @@ C] Les médicaments temps-dépendants
 D] Les médicaments dont l'efficacité est liée à un pic de concentration
 E] les médicaments à index thérapeutique étroit
 
-Correction probable - 2024 Exceptionnel Q27 = B,D
+Correction probable - 2024 Exceptionnel Q27 = B,C,E
 
 # 2024 Exceptionnel Q28 - Bêta-lactamines
 
@@ -3339,7 +3339,7 @@ C] La pyrazinamide.
 D] La rifampicine
 E] La streptomycine.
 
-Correction probable - 2024 Exceptionnel Q35 = B,C,D
+Correction probable - 2024 Exceptionnel Q35 = C,D
 
 # 2024 Exceptionnel Q36 - Antitussifs
 
@@ -3471,7 +3471,7 @@ C] Une supplémentation en potassium
 D] Une supplémentation en calcium
 E] Un traitement antiviral en cas d'hépatite B
 
-Correction probable - 2024 Exceptionnel Q46 = A,B,D
+Correction probable - 2024 Exceptionnel Q46 = A,B,C,D,E
 
 # 2024 Exceptionnel Q47 - Les anti-inflammatoires
 
@@ -3483,7 +3483,7 @@ C] L'infection évolutive
 D] L'insuffisance hépatique sévère
 E] Le syndrome de Widal
 
-Correction probable - 2024 Exceptionnel Q47 = D,E
+Correction probable - 2024 Exceptionnel Q47 = B,D,E
 
 # 2024 Exceptionnel Q48 - Antiépileptiques
 
@@ -3495,7 +3495,7 @@ C] Les antidépresseurs
 D] Les antirétroviraux
 E] Les antalgiques
 
-Correction probable - 2024 Exceptionnel Q48 = A
+Correction probable - 2024 Exceptionnel Q48 = A,B,D
 
 # 2024 Exceptionnel Q49 - Anxiolytiques
 
@@ -3507,7 +3507,7 @@ C] Ont des propriétés pharmacologiques communes
 D] Ont une bonne efficacité
 E] Doivent être prescrits pendant une durée limitée
 
-Correction probable - 2024 Exceptionnel Q49 = B,C,E
+Correction probable - 2024 Exceptionnel Q49 = B,C,D,E
 
 # 2024 Exceptionnel Q50 - Antidépresseurs
 
@@ -8379,7 +8379,7 @@ C] On étudie le médicament chez l'homme
 D] On étudie l'efficacité thérapeutique du médicament
 E] On étudie la phase d'absorption d'un médicament
 
-Correction officielle - 2018 N Q2 = A
+Correction officielle - 2018 N Q2 = Annulée
 
 # 2018 N Q3 - Pharmacocinétique
 

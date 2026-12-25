@@ -1259,7 +1259,7 @@ Correction officielle - Normal 2025 Q2 = A,B,C,E
 
 3. Concernant le traitement par insuline :
 
-A] La dose d'insuline basale est généralement de 0,3 à 0,4 UI/Kg/l
+A] La dose d'insuline basale est généralement de 0,3 à 0,4 UI/Kg/j
 B] Les doses d'insuline rapide sont indépendantes des apports alimentaires et de l'activité physique
 C] Nécessite une éducation et une auto surveillance glycémique
 D] L'approche de l'insulinothérapie fonctionnelle permet une plus grande liberté alimentaire des diabétiques de type 1.
@@ -1305,7 +1305,7 @@ Correction officielle - Normal 2025 Q6 = A,B,C
 
 # Normal 2025 Q7 - Ains
 
-7. Un patient âgé de 60 ans, tabagique, ayant comme ATCD une artériopathie des membres inférieurs et un AVCI il y a 2 ans sous anti agrégants plaquettaires, se présente aux urgences pour soulèvement de charges lourdes . La prise en charge consiste en la prescription de : une lombosciatique gauche hyperalgique d'allure mécanique évoluant depuis 2 jours à la suite de soulèvement de charges lourdes ; La prise en charge consiste en la prescription de :
+7. Un patient âgé de 60 ans, tabagique, ayant comme ATCD une artériopathie des membres inférieurs et un AVCI il y a 2 ans sous anti agrégants plaquettaires, se présente aux urgences pour une lombosciatique gauche hyperalgique d'allure mécanique évoluant depuis 2 jours à la suite de soulèvement de charges lourdes. La prise en charge consiste en la prescription de :
 
 A] Coxib (Etoricoxib) à la dose de 120 mg par jour pendant 3 jours
 B] Coxib (Etoricoxib) à la dose de 90 mg par jour pendant 2 semaines
@@ -1367,9 +1367,9 @@ Correction officielle - Normal 2025 Q11 = B,D,E
 
 12. Une patiente de 40 ans enceinte de 3 mois; elle présente une migraine épisodique non handicapante, quel traitement prescrivez vous ?
 
-A] Carbamazépine 400 mg /i
+A] Carbamazépine 400 mg /j
 B] Ibuprofène 250 à 500 mg au début de la céphalée
-C] Elétriptan(Relpax) per os à la/fin de la céphalée
+C] Elétriptan(Relpax) per os à la fin de la céphalée
 D] Propanolol pendant 3 à 6 mois
 E] Paracétamol 500 mg au début de la céphalée
 
@@ -1559,7 +1559,7 @@ Correction officielle - Normal 2025 Q27 = D
 
 28. Parmi les propositions suivantes concernant le Rivaroxaban dans le traitement de l'embolie pulmonaire lesquelles sont vraies :
 
-A] Il inhibe le facteur Il de la coagulation
+A] Il inhibe le facteur II de la coagulation
 B] Il inhibe le facteur Xa de la coagulation
 C] Il est contre indiqué si le DFG < 15 ml/min/m2
 D] La dose recommandée est de 15 mg 2 fois/j pendant 07 jours, puis 20 mg 1 fois/j
@@ -4711,7 +4711,7 @@ Correction officielle - Mai 2023 Q38 = C,D
 
 # Mai 2023 Q39 - Épilepsie
 
-39. Parmi ces médicaments antiépileptiques,lequel (ou lesquels) est (sont) indiquée (s) chez la femme enceinte ?
+39. Parmi ces médicaments antiépileptiques, lequel (ou lesquels) est (sont) indiquée (s) chez la femme enceinte ?
 
 A] Lamotrigine
 B] Phénytoïne
@@ -4811,8 +4811,8 @@ Correction officielle - Mai 2023 Q46 = C,D
 
 A] L'hydrocortisone
 B] La méthylprednisolone
-C] La Dexaméthasone
-D] La prednisone
+C] La prednisone
+D] La Dexaméthasone
 E] La Bétaméthasone
 
 Correction officielle - Mai 2023 Q47 = C
@@ -5631,7 +5631,7 @@ Correction officielle - Mai 2022 Q14 = B,E
 
 # Mai 2022 Q15 - RGO
 
-15. Patient âgé de 65 ans, diabétique, hypertendu présentant un pyrosis récidivant depuis 5 mois avec des lésions d'œsophagite sévère à l'endoscopie.Son ordonnance doit comporter
+15. Patient âgé de 65 ans, diabétique, hypertendu présentant un pyrosis récidivant depuis 5 mois avec des lésions d'œsophagite sévère à l'endoscopie. Son ordonnance doit comporter
 
 A] Mesures hygiéno-diététiques et posturales
 B] Les inhibiteurs de la pompe à proton
@@ -6073,7 +6073,7 @@ A] 20 mg en 2 prises par jour (avant le repas matin et soir)
 B] 20 mg 2 fois par jour (avant le repas matin et soir)
 C] 20 mg en seule prise par jour (avant le repas matin)
 D] 40 mg en 2 prises par jour (avant le repas matin et soir)
-E] 40 mg en 2 par jour (avant le repas matin et soir)
+E] 40 mg en 2 fois par jour (avant le repas matin et soir)
 
 Correction officielle - Juin 2022 Q1 = E
 
@@ -6713,7 +6713,7 @@ A] Le vaccin contre la rougeole est programmé à 6 mois
 B] Le vaccin contre le rotavirus est programmé à partir de 6 mois
 C] Le vaccin contre l'hépatite B est fortement recommandé à j1 de vie
 D] Les rappels s'arrêtent à 18 mois
-E] Le vaccin contre la varicelle est donné à I an.
+E] Le vaccin contre la varicelle est donné à 1 an.
 
 Correction officielle - Mai 2021 Q4 = C
 
@@ -8427,7 +8427,7 @@ Correction officielle - Juin 2020 Q46 = A,B,C,D
 
 # Juin 2020 Q47 - HTA
 
-47. On découvre chez Mr A., 56ans, fumeur, porteur d'un diabète de type 2 depuis 2 ans, des chiffres de PA élevés en plusieurs occasions, fluctuant entre 150/90 et 159/95 mmHg. Il existe un antécédent d'HTA du côté paternel compliquée d'AVC, et de diabète avec surpoids chez la mère. L'auscultation cardiaque est normale. L'examen vasculaire n'a pas retrouvé d'anomalie et en particulier pas de souffle sur les trajets artériels. Le poids est de 85 kg pour 1.70 m. Le périmètre abdominal est 102 cm.On retient:
+47. On découvre chez Mr A., 56ans, fumeur, porteur d'un diabète de type 2 depuis 2 ans, des chiffres de PA élevés en plusieurs occasions, fluctuant entre 150/90 et 159/95 mmHg. Il existe un antécédent d'HTA du côté paternel compliquée d'AVC, et de diabète avec surpoids chez la mère. L'auscultation cardiaque est normale. L'examen vasculaire n'a pas retrouvé d'anomalie et en particulier pas de souffle sur les trajets artériels. Le poids est de 85 kg pour 1.70 m. Le périmètre abdominal est 102 cm. On retient:
 
 A] une HTA grade II
 B] une HTA grade 1
@@ -8529,8 +8529,8 @@ Correction officielle - Juin 2019 Q4 = C,E
 
 5. Au cours de l'anémie chez l'insuffisant rénal chronique, il faut :
 
-A] Démarrer les Agents stimulants l'érythropoïèse dès que l'hémoglobine < 10 g/dl
-B] Démarrer les Agents stimulants l'érythropoïèse dès que l'hémoglobine >11.5 g/dl
+A] Démarrer les Agents stimulant l'érythropoïèse dès que l'hémoglobine < 10 g/dl
+B] Démarrer les Agents stimulant l'érythropoïèse dès que l'hémoglobine >11.5 g/dl
 C] Viser un taux d'hémoglobine >13 g/dl
 D] Encourager les perfusions sanguines
 E] Corriger le déficit en fer
@@ -9301,8 +9301,8 @@ Correction officielle - Mai 2018 Q18 = B,C,E
 
 19. On peut individualiser le choix antihypertenseur en tenant compte de:
 
-A] I'HVG pour proposer un bêtabloquant
-B] I'HVG pour proposer un IEC
+A] l'HVG pour proposer un bêtabloquant
+B] l'HVG pour proposer un IEC
 C] La maladie rénale pour proposer un IEC ou ARAII
 D] La maladie rénale pour proposer un inhibiteur calcique
 E] l'obésité pour proposer un diurétique
@@ -9443,7 +9443,7 @@ Correction officielle - Mai 2018 Q30 = A,C,D
 
 # Mai 2018 Q31 - Antibiotiques
 
-31. Un homme de 55 ans est traité pour une méningite à pneumocoque sensible à la pénicilline par l'amoxicilline. Au 4 jours et devant la persistance de la fièvre et de l'apparition d'une hémiparésie droite on fait un scanner cérébral qui monte la présence d'un abcès cérébral de 5cm/3cm.La persistance de la fièvre :
+31. Un homme de 55 ans est traité pour une méningite à pneumocoque sensible à la pénicilline par l'amoxicilline. Au 4 jours et devant la persistance de la fièvre et de l'apparition d'une hémiparésie droite on fait un scanner cérébral qui monte la présence d'un abcès cérébral de 5cm/3cm. La persistance de la fièvre :
 
 A] Est due à la bactérie
 B] Est due au foyer infectieux
@@ -9518,7 +9518,7 @@ Correction officielle - Mai 2018 Q36 = B
 37. Un enfant qui pèse 10 kg ayant une angine peut prendre en première intention:
 
 A] 1 g d'amoxicilline en 3 prises
-B] Ig d'amoxicilline en 2 prises
+B] 1 g d'amoxicilline en 2 prises
 C] 500 mg d'amoxicilline en 2 prises
 D] Une amoxicilline protégée à 80 mg/kg/j
 E] Un macrolide
@@ -9663,7 +9663,7 @@ Correction officielle - Mai 2018 Q48 = A,C,E
 
 A] Un contrôle du Phosphore à moins de 50 mg/l
 B] Une restriction alimentaire en Calcium
-C] Une supplémentation en la OH-vitamine D3
+C] Une supplémentation en 1α-OH-vitamine D3
 D] Une prescription des complexant de Phosphore
 E] Un contrôle de la PTH entre 3 à 6 fois la valeur normale
 

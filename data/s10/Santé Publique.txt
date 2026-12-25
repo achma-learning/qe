@@ -657,7 +657,7 @@ Correction officielle - Normal 2025 Q3 = C,D
 
 # Normal 2025 Q4 - Prévention et promotion de santé
 
-4. A l'occasion de la semaine santé, vous participez avec un groupe d'étudiants et de bénévoles associatifs à un programme au profit des étudiants en médecine. Après sondage et focus groupe,les activités ont inclus des séances de sensibilisation, des compétitions sportives dans un jardin aménagé et de la mobilisation de partenaires. A la présentation du programme, on vous a posé les questions suivantes. Veuillez apporter les réponses appropriées ; De quel type d'intervention s'agit-il ?
+4. A l'occasion de la semaine santé, vous participez avec un groupe d'étudiants et de bénévoles associatifs à un programme au profit des étudiants en médecine. Après sondage et focus groupe, les activités ont inclus des séances de sensibilisation, des compétitions sportives dans un jardin aménagé et de la mobilisation de partenaires. A la présentation du programme, on vous a posé les questions suivantes. Veuillez apporter les réponses appropriées ; De quel type d'intervention s'agit-il ?
 
 A] Promotion de la santé
 B] Action de prévention
@@ -1287,7 +1287,7 @@ Correction officielle - juin 2024 Q8 = C,D
 
 # juin 2024 Q9 - Sécurité de soins
 
-9. L'évaluation des pratiques professionnelles permet la sécurité des soins. Notamment la conformité aux nouveautés scientifiques, et la surveillance de l'incidence des effets indésirables associés aux soins. L'avis du patient peut refléter d'autres dimensions de la qualité.D'après l'énoncé, cochez les méthodes d'amélioration de la qualité appropriées.
+9. L'évaluation des pratiques professionnelles permet la sécurité des soins. Notamment la conformité aux nouveautés scientifiques, et la surveillance de l'incidence des effets indésirables associés aux soins. L'avis du patient peut refléter d'autres dimensions de la qualité. D'après l'énoncé, cochez les méthodes d'amélioration de la qualité appropriées.
 
 A] Le patient traceur
 B] La recommandation de bonnes pratiques
@@ -1467,7 +1467,7 @@ Correction officielle - juin 2024 Q23 = B
 
 # juin 2024 Q24 - SANTE environmental
 
-24. Les preuves scientifiques se sont accumulées en rapport avec le lien entre l'exposition à l'amiante et le mésothéliome. Il s'agit d'une exposition professionnelle au long court pour laquelle la maladie se développe après une période de latence de plusieurs années.Par rapport à l'amiante, de quel type d'agent s'agit-il ?
+24. Les preuves scientifiques se sont accumulées en rapport avec le lien entre l'exposition à l'amiante et le mésothéliome. Il s'agit d'une exposition professionnelle au long court pour laquelle la maladie se développe après une période de latence de plusieurs années. Par rapport à l'amiante, de quel type d'agent s'agit-il ?
 
 A] Physique
 B] Biologique
@@ -1772,7 +1772,7 @@ C] Les avantages de la réussite du changement sont plus nombreux que les désav
 D] Les pressions sociales face à l'accomplissement du changement
 E] La constance entre le comportement et l'image de soi chez la personne
 
-Correction probable - Novembre 2024 Q1 = A,B,C,E
+Correction probable - Novembre 2024 Q1 = B,C
 
 # Novembre 2024 Q2 - Prévention et promotion de santé
 
@@ -1808,7 +1808,7 @@ C] Elle consiste à identifier les responsables et les former
 D] Elle consiste à identifier les mécanismes de gestion de risques
 E] Aucune des réponses précédentes n'est juste
 
-Correction probable - Novembre 2024 Q4 = A,C,D
+Correction probable - Novembre 2024 Q4 = A,D
 
 # Novembre 2024 Q5 - Intervention de santé
 
@@ -1820,7 +1820,7 @@ C] Développer les aptitudes malsaines des personnes
 D] Renforcer l'action communautaire
 E] Réorienter les services de santé.
 
-Correction probable - Novembre 2024 Q5 = B,D,E
+Correction probable - Novembre 2024 Q5 = D,E
 
 # Novembre 2024 Q6 - Intervention de santé
 
@@ -1832,7 +1832,7 @@ C] Mise en œuvre
 D] Évaluation
 E] Ajustement
 
-Correction probable - Novembre 2024 Q6 = C
+Correction probable - Novembre 2024 Q6 = A
 
 # Novembre 2024 Q7 - Intervention de santé
 
@@ -2097,7 +2097,7 @@ C] La voie d'entrée
 D] L'exposition
 E] Toutes les réponses sont fausses
 
-Correction probable - Novembre 2024 Q29 = A
+Correction probable - Novembre 2024 Q29 = B
 
 # Novembre 2024 Q30 - SANTE environmental
 
@@ -2109,7 +2109,7 @@ C] L'effet de l'environnement sur la santé de l'homme
 D] Les conséquences de la maladie comme le décès
 E] Toutes les réponses sont fausses
 
-Correction probable - Novembre 2024 Q30 = C
+Correction probable - Novembre 2024 Q30 = B
 
 # Novembre 2024 Q31 - Études cas témoins
 
@@ -3550,7 +3550,7 @@ Correction officielle - Mai 2021 Q4 = B,C
 
 # Mai 2021 Q5 - Sécurité de soins
 
-5. Un professionnel de santé a réalisé un prélèvement sanguin au lit d'un malade hospitalisé suite aux consignes du médecin traitant. Au niveau du site du prélèvement, le patient a présenté 2 jours après une inflammation et des douleurs faisant suspecter une infection.Une infection liée aux soins mais évitable a été confirmée chez le patient. Comment pouvez-vous la définir?
+5. Un professionnel de santé a réalisé un prélèvement sanguin au lit d'un malade hospitalisé suite aux consignes du médecin traitant. Au niveau du site du prélèvement, le patient a présenté 2 jours après une inflammation et des douleurs faisant suspecter une infection. Une infection liée aux soins mais évitable a été confirmée chez le patient. Comment pouvez-vous la définir?
 
 A] Il s'agit d'un évènement indésirable
 B] Il s'agit d'un résultat indésirable
@@ -3586,7 +3586,7 @@ Correction officielle - Mai 2021 Q7 = B,C,E
 
 # Mai 2021 Q8 - Intervention de santé
 
-8. Le Maroc est en phase de préparation de la compagne nationale de vaccination contre la COVID-19.Le programme vise durant la première phase les professionnels de santé, les enseignants et les sujets âgés. Un budget a été alloué au ministère de la santé pour sa réussite, et des séances de formation et de préparation des équipes ont eu lieu. Les structures sanitaires ont été équipées pour recevoir la population cible. Des spots de sensibilisation de la population marocaine sont diffusés via les médias audio-visuels. Le but final du programme est l'atteinte de la couverture vaccinale chez 60% de la population marocaine.Concernant la vaccination de la population contre la COVID-19, c'est quel type de mesure?
+8. Le Maroc est en phase de préparation de la compagne nationale de vaccination contre la COVID-19.Le programme vise durant la première phase les professionnels de santé, les enseignants et les sujets âgés. Un budget a été alloué au ministère de la santé pour sa réussite, et des séances de formation et de préparation des équipes ont eu lieu. Les structures sanitaires ont été équipées pour recevoir la population cible. Des spots de sensibilisation de la population marocaine sont diffusés via les médias audio-visuels. Le but final du programme est l'atteinte de la couverture vaccinale chez 60% de la population marocaine. Concernant la vaccination de la population contre la COVID-19, c'est quel type de mesure?
 
 A] Mesure de prévention Individuelle
 B] Mesure de prévention collective
@@ -4146,7 +4146,7 @@ Correction officielle - Mai 2020 Q5 = A,D,E
 
 # Mai 2020 Q6 - Intervention de santé
 
-6. Mme Fatima âgée de 57 ans, diabétique de type 2 sous insuline depuis 10 ans a été adressée par le médecin du centre de santé au Centre Hospitalier Interrégional pour une symptomatologie digestive présente depuis une semaine n'ayant pas répondu au traitement symptomatique. Mme Fatima est sans couverture médicale. Lors de la consultation effectuée par un endocrinologue,le médecin a décidé d'hospitaliser la patiente. L'offre de soins au Maroc est régie par un ensemble de principes. Quel principe fait défaut dans la description du cas?:
+6. Mme Fatima âgée de 57 ans, diabétique de type 2 sous insuline depuis 10 ans a été adressée par le médecin du centre de santé au Centre Hospitalier Interrégional pour une symptomatologie digestive présente depuis une semaine n'ayant pas répondu au traitement symptomatique. Mme Fatima est sans couverture médicale. Lors de la consultation effectuée par un endocrinologue, le médecin a décidé d'hospitaliser la patiente. L'offre de soins au Maroc est régie par un ensemble de principes. Quel principe fait défaut dans la description du cas?:
 
 A] L'égalité
 B] La solidarité
@@ -4404,7 +4404,7 @@ Correction officielle - Mai 2020 Q27 = C
 
 # Mai 2020 Q28 - SANTE environmental
 
-28. La figure suivante représente la multiplication de risque de survenue de cancer de poumon en conséquence à l'exposition à deux facteurs de risque : le tabac et l'amiante par rapport à la population générale non exposée à ces facteurs.La deuxième catégorie de sujets dans la figure correspond aux fumeurs non exposés à l'amiante. Il s'agit d'un déterminant:
+28. La figure suivante représente la multiplication de risque de survenue de cancer de poumon en conséquence à l'exposition à deux facteurs de risque : le tabac et l'amiante par rapport à la population générale non exposée à ces facteurs. La deuxième catégorie de sujets dans la figure correspond aux fumeurs non exposés à l'amiante. Il s'agit d'un déterminant:
 
 A] Environnemental
 B] Biologique
@@ -4752,7 +4752,7 @@ Correction officielle - Mai 2019 Q7 = A,B
 
 # Mai 2019 Q8 - SANTE environmental
 
-8. Le fameux accident nucléaire de Chernobyl a été causé par une explosion dans un réacteur nucléaire en Ukraine. Les populations de larges zones avoisinantes ont été exposées aux particules radioactives avec différents effets néfastes sur la santé. A titre d'exemples, plusieurs cas de cancers de la thyroïde,survenus des années après l'accident, ont été rattachés à cette exposition. De quel type d'agent s'agit-il ?
+8. Le fameux accident nucléaire de Chernobyl a été causé par une explosion dans un réacteur nucléaire en Ukraine. Les populations de larges zones avoisinantes ont été exposées aux particules radioactives avec différents effets néfastes sur la santé. A titre d'exemples, plusieurs cas de cancers de la thyroïde, survenus des années après l'accident, ont été rattachés à cette exposition. De quel type d'agent s'agit-il ?
 
 A] Biologique
 B] Chimique
@@ -5343,7 +5343,7 @@ Correction officielle - Juin 2019 Q7 = A,B
 
 # Juin 2019 Q8 - SANTE environmental
 
-8. Le fameux accident nucléaire de Chernobyl a été causé par une explosion dans un réacteur nucléaire en Ukraine. Les populations de larges zones avoisinantes ont été exposées aux particules radioactives avec différents effets néfastes sur la santé. A titre d'exemples, plusieurs cas de cancers de la thyroïde,survenus des années après l'accident, ont été rattachés à cette exposition. De quel type d'agent s'agit-il ?
+8. Le fameux accident nucléaire de Chernobyl a été causé par une explosion dans un réacteur nucléaire en Ukraine. Les populations de larges zones avoisinantes ont été exposées aux particules radioactives avec différents effets néfastes sur la santé. A titre d'exemples, plusieurs cas de cancers de la thyroïde, survenus des années après l'accident, ont été rattachés à cette exposition. De quel type d'agent s'agit-il ?
 
 A] Biologique
 B] Chimique
@@ -5955,7 +5955,7 @@ Correction officielle - Mai 2018 Q9 = B,D
 
 # Mai 2018 Q10 - Intervention de santé
 
-10. Dans l'intervention 2, les habitants des quartiers peuvent être considérés et impliqués comme une communauté.Quelle est la principale raison justifiant cette considération ?
+10. Dans l'intervention 2, les habitants des quartiers peuvent être considérés et impliqués comme une communauté. Quelle est la principale raison justifiant cette considération ?
 
 A] Ils ont les mêmes caractéristiques socio-économiques
 B] Ils habitent la même zone géographique

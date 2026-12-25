@@ -967,7 +967,7 @@ Correction officielle - Mai 2024 Q28 = D
 
 A] Est plus fréquent chez la femme.
 B] Peut-être bilatéral.
-C] Est dû à une compression du nerf médian au poignet.
+C] Est dû à une compression du nerf cubital au canal de Guyon.
 D] Correspond à un spasme des artères digitales.
 E] Peut révéler une polyarthrite rhumatoïde.
 
@@ -1471,7 +1471,7 @@ Correction probable - Juin 2024 Q20 = C,D,E
 
 # Juin 2024 Q21 - Tumeurs des parties molles
 
-21. Une patiente de 3 ans consulte pour une tuméfaction des parties molles de la face médiale du bras droit évoluant depuis 10 ans. L'examen Clinique Trouve une masse molle de 3cm de diamètre mobile par rapport au plan superficiel et profond.Le bilan radiologique de masse doit comporter en premier:
+21. Une patiente de 3 ans consulte pour une tuméfaction des parties molles de la face médiale du bras droit évoluant depuis 10 ans. L'examen Clinique Trouve une masse molle de 3cm de diamètre mobile par rapport au plan superficiel et profond. Le bilan radiologique de masse doit comporter en premier:
 
 A] Une imagerie par résonance magnétique
 B] Une tomodensitométrie
@@ -1483,7 +1483,7 @@ Correction probable - Juin 2024 Q21 = E
 
 # Juin 2024 Q22 - Traumatismes des nerfs périphériques
 
-22. Devant une atteinte du nerf fibulaire commun,on doit rechercher:
+22. Devant une atteinte du nerf fibulaire commun, on doit rechercher:
 
 A] une luxation du genou
 B] une perte de la dorsiflexion des orteils et de la cheville
@@ -2441,11 +2441,11 @@ Correction officielle - Novembre 2024 Q50 = B,C,D
 
 1. Les fractures de l'extrémité distale du fémur :
 
-A] Relevant souvent d'un mécanisme direct chez le sujet âgé
-B] Sont l'apanage des accélérations de sport
-C] Les fractures supra condylienne sont les plus fréquentes
+A] Relèvent souvent d'un mécanisme direct chez le sujet âgé
+B] Sont l'apanage des accidents de sport
+C] Les fractures supracondyliennes sont les plus fréquentes
 D] Peuvent s'accompagner d'une lésion du pédicule poplité
-E] Relevant souvent d'un traitement orthopédique
+E] Relèvent souvent d'un traitement orthopédique
 
 Correction officielle - Décembre 2024 Q1 = C,D
 
@@ -2475,11 +2475,11 @@ Correction officielle - Décembre 2024 Q3 = D
 
 # Décembre 2024 Q4 - Fracture de la jambe
 
-4. L'apparition de phlyctène en cas de fracture du plateau tibial :
+4. L'apparition de phlyctènes en cas de fracture du plateau tibial :
 
 A] Autorise l'ostéosynthèse par plaque vissée
 B] Contre indique l'abord chirurgical
-C] Peut être éviter par une ostéosynthèse urgente
+C] Peut être évitée par une ostéosynthèse urgente
 D] Traduit un syndrome de loge
 E] Traduit une lésion vasculaire
 
@@ -2487,7 +2487,7 @@ Correction officielle - Décembre 2024 Q4 = B,C
 
 # Décembre 2024 Q5 - Les traumatismes de la hanche
 
-5. Vous recevez aux urgences un homme âgé de 30 ans victime d'un AVP. L'examen clinique retrouve un membre inférieur droit raccourci, en adduction et rotation interne. La (les) diagnostic (s) à évoquer :
+5. Vous recevez aux urgences un homme âgé de 30 ans victime d'un AVP. L'examen clinique retrouve un membre inférieur droit raccourci, en adduction et rotation interne. Le (les) diagnostic(s) à évoquer :
 
 A] Une fracture pertrochantérienne
 B] Une fracture sous trochantérienne
@@ -2503,7 +2503,7 @@ Correction officielle - Décembre 2024 Q5 = D
 
 A] Est la plus utilisée pour les fractures trochantériennes
 B] Le type 1 désigne la fracture en coxa valga
-C] Le type 2 désigne la fracture en coxa vara
+C] Le type 4 désigne la fracture en coxa vara
 D] Le type 2 désigne la fracture non déplacée
 E] Intervient dans l'indication thérapeutique
 
@@ -2514,7 +2514,7 @@ Correction officielle - Décembre 2024 Q6 = B,D,E
 7. Le diagnostic différentiel d'une fracture de la patella peut se faire avec :
 
 A] Une fracture de Hoffa
-B] Une fixation du genou
+B] Une luxation du genou
 C] Une rupture du tendon patellaire
 D] Une fracture de Trélat
 E] Une patella tripartite
@@ -2523,7 +2523,7 @@ Correction officielle - Décembre 2024 Q7 = C,E
 
 # Décembre 2024 Q8 - Fracture humérale
 
-8. La complication à une fréquence des fractures de la diaphyse humérale :
+8. La complication la plus fréquente des fractures de la diaphyse humérale :
 
 A] L'atteinte du nerf Médian
 B] L'atteinte du nerf Ulnaire
@@ -2535,15 +2535,15 @@ Correction officielle - Décembre 2024 Q8 = C
 
 # Décembre 2024 Q9 - Fracture humérale
 
-9. Concernant les fractures Supra Condylienne de l'enfant :
+9. Concernant les fractures supracondyliennes de l'enfant :
 
-A] Résultant de se compliquer de syndrome de loge
-B] Le traitement est chirurgical si la fracture est non déplacée
-C] Le traitement est orthopédique si la fracture est non déplacée
-D] Le traitement est chirurgical si la fracture est déplacée
+A] Risquent de se compliquer de syndrome de loge
+B] Le traitement est chirurgical si la fracture est déplacée
+C] Le traitement est chirurgical si la fracture est non déplacée
+D] Le traitement est orthopédique si la fracture est non déplacée
 E] Le traitement est orthopédique si la fracture est déplacée
 
-Correction officielle - Décembre 2024 Q9 = A,C,D
+Correction officielle - Décembre 2024 Q9 = A,B,D
 
 # Décembre 2024 Q10 - Fractures et Luxations de la main
 
@@ -2564,7 +2564,7 @@ Correction officielle - Décembre 2024 Q10 = B,C,E
 A] Une Antibiothérapie seule
 B] Une Antibiothérapie Associée à une incision
 C] Une antibiothérapie associée à une excision
-D] Des soins locaux biquotidien seuls
+D] Des soins locaux biquotidiens seuls
 E] Une amputation
 
 Correction officielle - Décembre 2024 Q11 = C
@@ -2636,7 +2636,7 @@ Correction officielle - Décembre 2024 Q16 = A,B,D,E
 A] Elles sont rares
 B] Elles nécessitent souvent un traumatisme à haute énergie
 C] Elles surviennent suite à un mécanisme rotationnel
-D] Dans le type B de la classification de Danis Weber le trait fracturaire est intérigamente.
+D] Dans le type B de la classification de Danis Weber le trait fracturaire est interligamentaire.
 E] Les radios dynamiques de la cheville permettent d'explorer le faisceau profond du ligament deltoïdien
 
 Correction officielle - Décembre 2024 Q17 = C,D,E
@@ -2667,7 +2667,7 @@ Correction officielle - Décembre 2024 Q19 = A,D,E
 
 # Décembre 2024 Q20 - Traumatismes des nerfs périphériques
 
-20. Un homme de 25 ans se présente aux urgences pour plaie négligée de la face postéro-interne au coude gauche remontant à 3 mois, l'examen clinique doit rechercher :
+20. Un homme de 25 ans se présente aux urgences pour plaie négligée de la face postéro-interne du coude gauche remontant à 3 mois, l'examen clinique doit rechercher :
 
 A] Un déficit de la sensibilité du bord médial de la main gauche
 B] Une anesthésie du 5ème doigt gauche
@@ -2814,7 +2814,7 @@ Correction officielle - Décembre 2024 Q31 = A,B,D
 32. La définition ostéodensitométrique de l'ostéoporose post ménopausique est :
 
 A] Un T score > 2,5.
-B] Un T score ≤ 2,5.
+B] Un T score ≤ -2,5.
 C] Un Z score > 2,5.
 D] Un Z score < 2,5.
 E] Un T score > 2.
@@ -2847,12 +2847,12 @@ Correction officielle - Décembre 2024 Q34 = A,B,C,E
 
 # Décembre 2024 Q35 - rhumatisme inflammatoire
 
-35. une femme de 52 ans consulte pour des douleurs aux poignet et aux pieds évoluant depuis 4 mois avec une aggravation progressive provoquant 3 a 4 réveils nocturnes . Un débrouillage matinal d’environ 1 heures . Ces douleurs sont peu calmées par du Diclofénac et du Paracétamol. A l'examen physique, vous notez des articulations métacarpo phalangienne et interphalangienne proximales gonflées de façon bilatérale, et les 3e et 4e doigts présentent un aspect dit de doigt «en fuseau».Une douleur vive et provoquée à la pression latérale au niveau des métatarsophalangienne des 2 pieds . L'auscultation cardio-pulmonaire est normale. L'examen cutané ne montre pas d'anomalie. La patiente vous apporte les résultats biologiques suivants: Hb = 12,0 g/di ; Plaquettes = 450 000/mm3 ; VS = 48 mm ; CRP = 40 ; GB = 8000/mm3. Parmi les examens suivants, lequel est indispensable pour confirmer votre diagnostic (une seule réponse juste) :
+35. Une femme de 52 ans consulte pour des douleurs aux poignets et aux pieds évoluant depuis 4 mois avec une aggravation progressive provoquant 3 à 4 réveils nocturnes, un dérouillage matinal d’environ 1 heure. Ces douleurs sont peu calmées par du Diclofénac et du Paracétamol. A l'examen physique, vous notez des articulations métacarpophalangiennes et interphalangiennes proximales gonflées de façon bilatérale, et les 3e et 4e doigts présentent un aspect dit de doigt «en fuseau». Une douleur vive est provoquée à la pression latérale au niveau des métatarsophalangiennes des 2 pieds. L'auscultation cardio-pulmonaire est normale. L'examen cutané ne montre pas d'anomalie. La patiente vous apporte les résultats biologiques suivants: Hb = 12,0 g/dl ; Plaquettes = 450 000/mm3 ; VS = 48 mm ; CRP = 40 ; GB = 8000/mm3. Parmi les examens suivants, lequel est indispensable pour confirmer votre diagnostic (une seule réponse juste) :
 
 A] Anticorps anti-nucléaires
 B] Anticorps anti-peptides cycliques citrullinés (anti-CCP)
-C] Ponction articulaire d'une métacarpophalangienne pour examen du liquide synovial
-D] Biopsie synoviale d'une métacarpophalangienne
+C] Ponction articulaire d'une métatarsophalangienne pour examen du liquide synovial
+D] Biopsie synoviale d'une métatarsophalangienne
 E] Radiographie des poignets de face et profil
 
 Correction officielle - Décembre 2024 Q35 = B
@@ -2923,7 +2923,7 @@ Correction officielle - Décembre 2024 Q40 = A
 
 A] La réduction pondérale a un effet extrêmement bénéfique
 B] Les antalgiques simples de type paracétamol peuvent être prescrits au long cours
-C] Les ANS peuvent être prescrits au long cours
+C] Les AINS peuvent être prescrits au long cours
 D] Les injections de corticoïdes peuvent avoir un effet bénéfique
 E] L'exercice physique adapté est indiqué en dehors de poussées congestives
 
@@ -2936,14 +2936,14 @@ Correction officielle - Décembre 2024 Q41 = A,B,D,E
 A] La goutte est secondaire à des cristaux d'urate de sodium
 B] Le liquide articulaire au cours de la goutte est mécanique
 C] Il est inutile de demander une étude bactériologique sur ce liquide
-D] Les lithiases d'acide unique se voient très bien visibles sur des radiographies standards
-E] Un acide unique normal élimine un accès de goutte
+D] Les lithiases d'acide urique se voient très bien visibles sur des radiographies standards
+E] Un acide urique normal élimine un accès de goutte
 
 Correction officielle - Décembre 2024 Q42 = A
 
 # Décembre 2024 Q43 - Réadaptation fonctionnelle
 
-43. vous diagnostiquez une gonarthrose modérée
+43. Vous diagnostiquez une gonarthrose modérée.
 Les déficiences possibles sont :
 
 A] La douleur
@@ -2980,7 +2980,7 @@ Correction officielle - Décembre 2024 Q45 = A,B
 
 # Décembre 2024 Q46 - Réadaptation fonctionnelle
 
-46. Pour complément de prise en charge, vous adresser le cas chez :
+46. Pour complément de prise en charge, vous adressez le cas chez :
 
 A] Le kinésithérapeute
 B] L'ergothérapeute
@@ -4188,7 +4188,7 @@ Correction officielle - Juin 2023 Q45 = B,D
 
 # Juin 2023 Q46 - Réadaptation fonctionnelle
 
-46. Pour complément de prise en charge,vous adresser ce patient chez:
+46. Pour complément de prise en charge, vous adresser ce patient chez:
 
 A] L'orthophoniste
 B] L'orthoprothésiste
@@ -4940,7 +4940,7 @@ Correction officielle - Juin 2022 Q7 = B,C
 
 # Juin 2022 Q8 - Fracture du poignet
 
-8. Une dame âgée de 65ans diabétique se présente aux urgences pour traumatisme du poignet droit survenue subitement à la suite d'une chute de sa hauteur. L'examen initial retrouve : Une patiente consciente sans signes de détresse cardio respiratoire. Elle se plaint de douleur au niveau du poignet droit. L'inspection retrouve un poignet en dos de fourchette avec une impotence fonctionnelle.A cette étape quel(s) diagnostic(s) vous évoquez:
+8. Une dame âgée de 65ans diabétique se présente aux urgences pour traumatisme du poignet droit survenue subitement à la suite d'une chute de sa hauteur. L'examen initial retrouve : Une patiente consciente sans signes de détresse cardio respiratoire. Elle se plaint de douleur au niveau du poignet droit. L'inspection retrouve un poignet en dos de fourchette avec une impotence fonctionnelle. A cette étape quel(s) diagnostic(s) vous évoquez:
 
 A] Une fracture de Pouteau Colles
 B] Une fracture du scaphoïde carpien
@@ -5360,7 +5360,7 @@ Correction officielle - Juin 2022 Q42 = A,C,D,E
 
 # Juin 2022 Q43 - Réadaptation fonctionnelle
 
-43. Une patiente de 55 ans souffre de sa hanche, vous constatez, chez elle, une coxarthrose.Les déficiences possibles chez cette patiente sont:
+43. Une patiente de 55 ans souffre de sa hanche, vous constatez, chez elle, une coxarthrose. Les déficiences possibles chez cette patiente sont:
 
 A] La difficulté à aller à la mosquée
 B] La difficulté à marcher
@@ -5988,7 +5988,7 @@ Correction officielle - Mai 2021 Q44 = A,B,C,D,E
 
 # Mai 2021 Q45 - Réadaptation fonctionnelle
 
-45. Un homme de 29 ans, sans antécédents, consulte à J2 d'une entorse latérale de la cheville droite sans fracture, de gravité moyenne. Le traumatisme s'est produit lors d'une partie de football. Il est instituteur en primaire, père d'un enfant.Quelles sont les déficiences chez ce patient:
+45. Un homme de 29 ans, sans antécédents, consulte à J2 d'une entorse latérale de la cheville droite sans fracture, de gravité moyenne. Le traumatisme s'est produit lors d'une partie de football. Il est instituteur en primaire, père d'un enfant. Quelles sont les déficiences chez ce patient:
 
 A] Cheville limitée en flexion et en extension
 B] L'impossibilité à faire du sport.
@@ -6544,7 +6544,7 @@ Correction officielle - Juin 2021 Q40 = A,B,D,E
 
 # Juin 2021 Q41 - Réadaptation fonctionnelle
 
-41. Monsieur K. 38 ans, ingénieur en bâtiment, souffre particulièrement du dos. Sa douleur a des horaires mécaniques, survenant après la marche, mais également ressentie à la station assise prolongée et en position debout, avec gêne à la descente et montée escaliers. Il n'arrive pas à promener son chien ni à assurer son travail correctement. A l'examen vous trouvez une limitation de la flexion du rachis lombaire. Le reste de l'examen est normal. Il habite au 3ème étage sans ascenseur. Il est sédentaire et pèse 92 kilogrammes.Quelles sont les déficiences chez ce patient:
+41. Monsieur K. 38 ans, ingénieur en bâtiment, souffre particulièrement du dos. Sa douleur a des horaires mécaniques, survenant après la marche, mais également ressentie à la station assise prolongée et en position debout, avec gêne à la descente et montée escaliers. Il n'arrive pas à promener son chien ni à assurer son travail correctement. A l'examen vous trouvez une limitation de la flexion du rachis lombaire. Le reste de l'examen est normal. Il habite au 3ème étage sans ascenseur. Il est sédentaire et pèse 92 kilogrammes. Quelles sont les déficiences chez ce patient:
 
 A] Gêne à la marche
 B] L'impossibilité de travailler correctement
@@ -6740,7 +6740,7 @@ Correction officielle - Juin 2020 Q6 = A,B,C,D,E
 
 # Juin 2020 Q7 - Les traumatismes de la hanche
 
-7. Un patient âgé de 75 ans présente suite une chute de sa hauteur un traumatisme de la hanche droite occasionnant douleur et impotence fonctionnelle.Les deux diagnostics les plus probables sont :
+7. Un patient âgé de 75 ans présente suite une chute de sa hauteur un traumatisme de la hanche droite occasionnant douleur et impotence fonctionnelle. Les deux diagnostics les plus probables sont :
 
 A] Fracture du col du fémur.
 B] Fracture du rachis lombaire.
@@ -7196,7 +7196,7 @@ Correction officielle - Juin 2020 Q44 = A,C
 
 # Juin 2020 Q45 - Réadaptation fonctionnelle
 
-45. Le renforcement musculaire comprend plusieurs types.Choisir la bonne réponse.
+45. Le renforcement musculaire comprend plusieurs types. Choisir la bonne réponse.
 
 A] Dans le renforcement isométrique, il y a déplacement articulaire.
 B] Dans le renforcement isotonique, il n'y a pas de déplacement articulaire.
@@ -7608,7 +7608,7 @@ Correction officielle - Mai 2018 Q28 = A,B,D,E
 
 # Mai 2018 Q29 - Les traumatismes de la hanche
 
-29. Un patient âgé de 75 ans présente suite à une chute de sa hauteur un traumatisme de la hanche droite occasionnant douleur et impotence fonctionnelle.Les deux diagnostics les plus probables sont:
+29. Un patient âgé de 75 ans présente suite à une chute de sa hauteur un traumatisme de la hanche droite occasionnant douleur et impotence fonctionnelle. Les deux diagnostics les plus probables sont:
 
 A] fracture du col du fémur
 B] fracture du rachis lombaire
@@ -8440,7 +8440,7 @@ Correction officielle - Mai 2017 Q47 = C,D,E
 
 # Mai 2017 Q48 - Traumatismes des nerfs périphériques
 
-48. Un patient de 25ans admis aux urgences pour un traumatisme du membre supérieur gauche suite à un accident de moto, par traction excessive du rachis cervical. L'examen clinique retrouve un déficit moteur et sensitif de tout le membre supérieur avec présence d'un Syndrome de Claude Bernard Horner, sans lésions cutanées ni vasculaires et sans déformations ostéoarticulaires. Le reste de l'examen général était sans particularité.Devant ce tableau clinique, quel est votre diagnostic?
+48. Un patient de 25ans admis aux urgences pour un traumatisme du membre supérieur gauche suite à un accident de moto, par traction excessive du rachis cervical. L'examen clinique retrouve un déficit moteur et sensitif de tout le membre supérieur avec présence d'un Syndrome de Claude Bernard Horner, sans lésions cutanées ni vasculaires et sans déformations ostéoarticulaires. Le reste de l'examen général était sans particularité. Devant ce tableau clinique, quel est votre diagnostic?
 
 A] Fracture de la diaphyse humérale compliquée d'une paralysie du nerf radial
 B] Luxation de l'épaule compliquée d'une paralysie du plexus brachial
@@ -8464,7 +8464,7 @@ Correction officielle - Mai 2017 Q49 = B,D
 
 # Mai 2017 Q50 - Traumatismes des nerfs périphériques
 
-50. Un patient âgé de 28 ans se présente aux urgences pour un traumatisme du rachis cervical. L'interrogatoire retrouve un traumatisme par compression. L'examen clinique montre un rachis cervical raide sans troubles neurologiques associés.Quel serait votre conduite pour un meilleur diagnostic lésionnel ?
+50. Un patient âgé de 28 ans se présente aux urgences pour un traumatisme du rachis cervical. L'interrogatoire retrouve un traumatisme par compression. L'examen clinique montre un rachis cervical raide sans troubles neurologiques associés. Quel serait votre conduite pour un meilleur diagnostic lésionnel ?
 
 A] Un examen clinique du rachis cervical en flexion et extension passive
 B] Une radiographie du rachis cervical de face et profil prenant C7-D1

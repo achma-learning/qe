@@ -51,7 +51,7 @@ Read the root [`../CONTEXT.md`](../CONTEXT.md) first for the site and the questi
 ## 7. Current State
 - **Done:** S6, S7, S8, S9, S10, editions Texte and Original (table in [`README.md`](./README.md)).
 - **Next:**
-  1. **S5** (Anatomie pathologique, Parasitologie, Pharmacologie, Radiologie): scans sorted, about 70 papers, nothing built yet. The S5 bank also has shuffled options: run the scan comparison before using its keys.
+  1. **S5** (Anatomie pathologique, Parasitologie, Pharmacologie, Radiologie): scans sorted, about 70 papers, nothing built yet. The S5 bank was compared with the scans and the official sheets on 2026-12-25 (5 shuffled questions, 14 official answers and 37 « probable » ones corrected), so its keys can be used. Bank answers kept against the sheet, to explain in a « Note QE »: Anapath 2023 N Q7–10, Q12, Q17, Q20 and 2017 N Q29; Radio 2019 R Q49. The four 1re exceptionnelle 2024 sheets are student-made; the 2e exceptionnelle ones are official.
   2. **« Par cours » edition** (`*_Par-cours.pdf`; `index.py` and the page already expect it): bank text grouped by lesson with the per-question classification.
   3. Put the answer sheet on the Internet Archive (planned identifier `fmpm-feuille-reponses-qcm-a4`, needs the owner's account), then set `FEUILLE_ARCHIVE` in `../assets/app.js`.
   4. To decide with the owner: add the 146 typed papers to the question bank.

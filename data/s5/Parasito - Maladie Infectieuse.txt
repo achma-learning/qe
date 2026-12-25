@@ -626,7 +626,7 @@ Correction officielle - janvier 2026 Q50 = B,C,D,E
 
 # Janvier 2025 Q1 - Amibes et amibiases
 
-1. SD, enfant Marocain, âgé de 09 ans, se présente en consultation pédiatrique pour douleurs abdominales au niveau du cadre colique et des diarrhées (5 exonérations glairo-sanglantes par jours) depuis 3 jours dans un contexte apyrétique sans prise médicamenteuse.Quelle est l'étiologie parasitaire ou fongique compatible avec cette symptomatologie ?
+1. SD, enfant Marocain, âgé de 09 ans, se présente en consultation pédiatrique pour douleurs abdominales au niveau du cadre colique et des diarrhées (5 exonérations glairo-sanglantes par jours) depuis 3 jours dans un contexte apyrétique sans prise médicamenteuse. Quelle est l'étiologie parasitaire ou fongique compatible avec cette symptomatologie ?
 
 A] Une Giardiose
 B] Une Amibiase
@@ -962,7 +962,7 @@ Correction officielle - Janvier 2025 Q28 = A,D
 
 # Janvier 2025 Q29 - Toxico-infections alimentaires collectives (TIAC)
 
-29. Aux urgences, vous recevez 3 membres de la même famille, âgés de 43, de 22 et de 18 ans, victimes d'une toxi-infection alimentaire collective (TIAC). Ils présentent des diarrhées et des vomissements, évoluant depuis 4heures, survenus après avoir consommé un repas commandé à distance à un restaurant.Parmi les données cliniques suivantes, lesquelles peuvent orienter vers l'étiologie de la TIAC ?
+29. Aux urgences, vous recevez 3 membres de la même famille, âgés de 43, de 22 et de 18 ans, victimes d'une toxi-infection alimentaire collective (TIAC). Ils présentent des diarrhées et des vomissements, évoluant depuis 4heures, survenus après avoir consommé un repas commandé à distance à un restaurant. Parmi les données cliniques suivantes, lesquelles peuvent orienter vers l'étiologie de la TIAC ?
 
 A] L'âge des victimes
 B] La fièvre
@@ -1106,7 +1106,7 @@ Correction officielle - Janvier 2025 Q40 = C
 
 # Janvier 2025 Q41 - Rickettsiose - Fièvre Q
 
-41. Un patient de 40 ans consulte pour une éruption cutanée généralisée touchant aussi les paumes et les plantes et qui est apparue depuis 5 jours avec fièvre. Au niveau de la cuisse on retrouve aussi une ulcération d'un centimètre couverte d'une croute noirâtre.Cette lésion de la cuisse s'appelle :
+41. Un patient de 40 ans consulte pour une éruption cutanée généralisée touchant aussi les paumes et les plantes et qui est apparue depuis 5 jours avec fièvre. Au niveau de la cuisse on retrouve aussi une ulcération d'un centimètre couverte d'une croute noirâtre. Cette lésion de la cuisse s'appelle :
 
 A] Une tache rosée lenticulaire
 B] Un purpura
@@ -2461,7 +2461,7 @@ C] Le caractère hémorragique du LCR
 D] Un début progressif sur trois semaines
 E] Une hypoglycorachie
 
-Correction probable - 2024 Exceptionnel Q2 = A,B,C
+Correction probable - 2024 Exceptionnel Q2 = B,C
 
 # 2024 Exceptionnel Q3 - Le Choléra
 
@@ -2509,7 +2509,7 @@ C] La porte d'entrée
 D] La fièvre
 E] Les contractures généralisées
 
-Correction probable - 2024 Exceptionnel Q6 = A,B,C,D,E
+Correction probable - 2024 Exceptionnel Q6 = B,D
 
 # 2024 Exceptionnel Q7 - La rage humaine
 
@@ -2581,7 +2581,7 @@ C] Refaire la sérologie de l'hépatite B dans trois mois
 D] Refaire la sérologie VIH dans 6 semaines
 E] Arrêter le suivi médical
 
-Correction probable - 2024 Exceptionnel Q12 = D
+Correction probable - 2024 Exceptionnel Q12 = E
 
 # 2024 Exceptionnel Q13 - Les infections associées aux soins (IAS)
 
@@ -2617,7 +2617,7 @@ C] Dépister aussi l'épouse
 D] Ne dépister l'enfant que si l'épouse est infectée par le VIH
 E] Si l'infection VIH est confirmée chez l'épouse, démarrer la trithérapie chez elle après son accouchement
 
-Correction probable - 2024 Exceptionnel Q15 = A,B,C
+Correction probable - 2024 Exceptionnel Q15 = A,B,C,D
 
 # 2024 Exceptionnel Q16 - Leptospiroses
 
@@ -2629,7 +2629,7 @@ C] Une méningite avec prédominance de polynucléaires neutrophiles
 D] Une créatinémie à 50 mg/l (valeurs normales 6-12 mg/l)
 E] Des épistaxis
 
-Correction probable - 2024 Exceptionnel Q16 = A,B,E
+Correction probable - 2024 Exceptionnel Q16 = A,B,D,E
 
 # 2024 Exceptionnel Q17 - Toxico-infections alimentaires collectives (TIAC)
 
@@ -2761,7 +2761,7 @@ C] Production d'enzymes protéolytiques
 D] La lyse des hématies
 E] Une barrière mécanique au niveau du duodénum
 
-Correction probable - 2024 Exceptionnel Q27 = C,D
+Correction probable - 2024 Exceptionnel Q27 = C
 
 # 2024 Exceptionnel Q28 - Flagelloses digestives et urogénitales
 
@@ -2809,7 +2809,7 @@ C] S'interdire la consommation du poisson fumé
 D] Éviter de consommer les légumes frais
 E] Être mise sous Spiramycine à titre prophylactique
 
-Correction probable - 2024 Exceptionnel Q31 = B,D,E
+Correction probable - 2024 Exceptionnel Q31 = B
 
 # 2024 Exceptionnel Q32 - Toxoplasmoses
 
@@ -2833,7 +2833,7 @@ C] Splénomégalie
 D] Hémorragies
 E] Anémie hémolytique
 
-Correction probable - 2024 Exceptionnel Q33 = B,C,E
+Correction probable - 2024 Exceptionnel Q33 = B,C,D
 
 # 2024 Exceptionnel Q34 - Leishmanioses
 
@@ -2881,7 +2881,7 @@ C] La sérologie constitue le diagnostic de première intention
 D] La recherche du parasite se fait sur frottis sanguin associé à la goutte épaisse
 E] Les résultats de l'analyse parasitologique doivent être rendus en moins de 02 heures
 
-Correction probable - 2024 Exceptionnel Q37 = A,B,D,E
+Correction probable - 2024 Exceptionnel Q37 = B,D,E
 
 # 2024 Exceptionnel Q38 - Les Trypanosomiases : Maladie du sommeil et maladie de Chagas
 
@@ -2941,7 +2941,7 @@ C] Entamoeba histolytica.
 D] Giardia intestinalis.
 E] Trichuris trichiura.
 
-Correction probable - 2024 Exceptionnel Q42 = C
+Correction probable - 2024 Exceptionnel Q42 = A,C
 
 # 2024 Exceptionnel Q43 - oxyure
 
@@ -2953,7 +2953,7 @@ C] Est transmis à l'Homme par voie transcutanée active
 D] Est caractérisée une femelle parthénogénétique
 E] Peut déterminer une vulvo-vaginite chez la fillette
 
-Correction probable - 2024 Exceptionnel Q43 = D,E
+Correction probable - 2024 Exceptionnel Q43 = E
 
 # 2024 Exceptionnel Q44 - oxyure
 
@@ -3001,7 +3001,7 @@ C] Éviter le contact avec le mouton.
 D] Nettoyer correctement les vêtements et la laiterie.
 E] Traiter les chiens de compagnie par des vermifuges.
 
-Correction probable - 2024 Exceptionnel Q47 = C,E
+Correction probable - 2024 Exceptionnel Q47 = E
 
 # 2024 Exceptionnel Q48 - champignons filamenteux
 
@@ -4273,7 +4273,7 @@ C] La ponction lombaire
 D] La recherche de BK dans les expectorations
 E] L'intradermo-réaction à la tuberculine
 
-Correction officielle - 2021 N Q2 = B
+Correction officielle - 2021 N Q2 = C
 
 # 2021 N Q3 - Les méningites infectieuses de l'adulte
 
@@ -4377,8 +4377,8 @@ Correction officielle - 2021 N Q10 = A,B,C,D,E
 
 A] Une Goutte épaisse et un Frottis sanguin
 B] Une sérologie du paludisme
-C] Une PCR
-D] Des Hémocultures
+C] Des Hémocultures
+D] Une PCR
 E] Une Sérologie Martin et Petit
 
 Correction officielle - 2021 N Q11 = A
@@ -4712,7 +4712,7 @@ Correction officielle - 2021 N Q38 = B,C,D
 39. Au cours de l'Hydatidose, le cycle de développement du parasite admet:
 
 A] Echinococcus granulosus comme agent pathogène
-B] I'Homme comme hôte accidentel
+B] l'Homme comme hôte accidentel
 C] Le mouton comme hôte définitif
 D] Le chien comme hôte intermédiaire
 E] La larve enkystée comme élément infestant
@@ -5665,7 +5665,7 @@ Correction officielle - 2020 N Q17 = D
 
 # 2020 N Q18 - AES
 
-18. Mr Rachid est un infirmier aux urgences, il suturait une plaie quand il était victime d'un AES au niveau de l'index en se piquant par l'aiguille d’une seringue qui voulait recapuchonner. Au moment du geste, il portait des gants. II a pressé son doigt , puis il s'est lavé le doigt avec de l'eau et du savon. Ensuite il a désinfecté la plaie par une compresse imbibée de Bétadine pendant quelques secondes. L'infirmier s'est présenté une semaine après au service des maladies infectieuses pour la prise en charge de cet AES. Quelles sont les erreurs que l'infirmier a commises suite à cet AES :
+18. Mr Rachid est un infirmier aux urgences, il suturait une plaie quand il était victime d'un AES au niveau de l'index en se piquant par l'aiguille d’une seringue qui voulait recapuchonner. Au moment du geste, il portait des gants. Il a pressé son doigt , puis il s'est lavé le doigt avec de l'eau et du savon. Ensuite il a désinfecté la plaie par une compresse imbibée de Bétadine pendant quelques secondes. L'infirmier s'est présenté une semaine après au service des maladies infectieuses pour la prise en charge de cet AES. Quelles sont les erreurs que l'infirmier a commises suite à cet AES :
 
 A] Travailler avec des gants
 B] Recapuchonner l'aiguille
@@ -6013,7 +6013,7 @@ Correction officielle - 2020 N Q46 = B
 
 # 2020 N Q47 - champignons filamenteux
 
-47. Une fillette de 5 ans se présente en consultation dermatologique avec 2 lésions alopéciques du cuir chevelu, arrondies,de 1 cm et 1,5 cm de diamètre ; finement squameuses avec des cheveux coupés dès leur émergence. L'étude mycologique a permis l'identification de:
+47. Une fillette de 5 ans se présente en consultation dermatologique avec 2 lésions alopéciques du cuir chevelu, arrondies, de 1 cm et 1,5 cm de diamètre ; finement squameuses avec des cheveux coupés dès leur émergence. L'étude mycologique a permis l'identification de:
 
 A] Trichophyton violaceum
 B] Trichophyton schoenleinii
@@ -6365,7 +6365,7 @@ Correction officielle - 2020 R Q25 = B
 
 # 2020 R Q26 - Leptospiroses
 
-26. Mr Abdelkader, âgé de 40 ans, égoutier, de profession sans antécédent pathologique particulier. Il se présente aux urgences pour une symptomatologie clinique évoluant depuis 6 jours faite d’ictère généralisé, myalgies, arthralgies, hyperhémie conjonctivale bilatérale et un épisode d’épistaxis . L'examen clinique : patient conscient, fébrile à 39°C, tachycarde à 100 battements/min, normotendu à 13/6 cmhg, ictère cutanéo-muqueux généralisé, urines foncés avec oligurie. Le bilan demandé chez ce patient montre : Échographie abdominale normale, urée à 0,6 g/l; créatinine: 70 mg/l, natrémie : 135 mmol/l, kaliémie : 4 mmol/l, NFS: HB: 14,5 g/dl; GB: 17000/mm3; PNN: 14000/mm3, Ly:1600/mm3, Pq:80 000/mm3, ASAT: 130 Ul/l; ALAT: 100 Ul/l, BT: 50;BC: 30; BL: 22, CPK: 600, LDH : 500, CRP:100mg Quel est le diagnostic le plus probable :
+26. Mr Abdelkader, âgé de 40 ans, égoutier, de profession sans antécédent pathologique particulier. Il se présente aux urgences pour une symptomatologie clinique évoluant depuis 6 jours faite d’ictère généralisé, myalgies, arthralgies, hyperhémie conjonctivale bilatérale et un épisode d’épistaxis . L'examen clinique : patient conscient, fébrile à 39°C, tachycarde à 100 battements/min, normotendu à 13/6 cmhg, ictère cutanéo-muqueux généralisé, urines foncés avec oligurie. Le bilan demandé chez ce patient montre : Échographie abdominale normale, urée à 0,6 g/l; créatinine: 70 mg/l, natrémie : 135 mmol/l, kaliémie : 4 mmol/l, NFS: HB: 14,5 g/dl; GB: 17000/mm3; PNN: 14000/mm3, Ly:1600/mm3, Pq:80 000/mm3, ASAT: 130 UI/l; ALAT: 100 UI/l, BT: 50;BC: 30; BL: 22, CPK: 600, LDH : 500, CRP:100mg Quel est le diagnostic le plus probable :
 
 A] L'hépatite virale B
 B] Paludisme
@@ -7843,7 +7843,7 @@ A] Levures caractéristiques dans les crachats
 B] Filaments mycéliens dans le LCR
 C] Kystes dans le liquide du lavage broncho-alvéolaire
 D] Des anticorps spécifiques anti-Cryptococcus neoformans
-E] L'antigène capsulaire polysaccharidique spécifique dans le LCR Cas clinique : QCU 49 et 50 :
+E] L'antigène capsulaire polysaccharidique spécifique dans le LCR
 
 Correction officielle - 2019 R Q48 = E
 

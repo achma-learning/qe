@@ -106,7 +106,7 @@ C] La dilatation ventriculaire gauche
 D] L'hypertension pulmonaire précapillaire
 E] L'hypertension pulmonaire post capillaire
 
-Correction probable - Ratt 2025 Q7 = E
+Correction probable - Ratt 2025 Q7 = A
 
 Ratt 2025 Q8 - IA
 
@@ -2397,7 +2397,7 @@ Correction officielle - Novembre 2024 Q1 - RAA = D
 
 Novembre 2024 Q2 - RAA
 
-Ghizlane âgée de 07 ans, admise pour RAA sans cardite. Son poids-25 Kg. La prévention de la rechute du RAA fait appel à l l'extencilline à raison de :
+Ghizlane âgée de 07 ans, admise pour RAA sans cardite. Son poids-25 Kg. La prévention de la rechute du RAA fait appel à l'extencilline à raison de :
 
 A] 0.6 MUI/21 jours jusqu'à l'âge de 40 ans
 B] 0,6 MUI/ 21 jours jusqu'à l'âge de 21 ans
@@ -2445,7 +2445,7 @@ Correction officielle - Novembre 2024 Q5 - RM = C
 
 Novembre 2024 Q6 - Rao
 
-Brahim, 78 ans, suivi pour rétrécissement aortique serré.Comme conséquences en aval de cette valvulopathie on a :
+Brahim, 78 ans, suivi pour rétrécissement aortique serré. Comme conséquences en aval de cette valvulopathie on a :
 
 A] Une dilatation du ventricule gauche
 B] Une ischémie myocardique
@@ -2617,9 +2617,9 @@ Said, 48ans, tabagique et diabétique sous insuline admis aux urgences pour une 
 
 A] 250 mg Aspirine+ 150 mg Clopidogrel
 B] 250 mg Aspirine+ 600 mg Clopidogrel
-C] Ig Aspirine+ 75 mg Clopidogrel
-D] Ig Aspirine+ 300 mg
-E] Ig Aspirine+ 600 mg Clopidogrel
+C] 1 g Aspirine + 75 mg Clopidogrel
+D] 1 g Aspirine + 300 mg Clopidogrel
+E] 1 g Aspirine + 600 mg Clopidogrel
 
 Correction officielle - Novembre 2024 Q20 - sca st + = B
 
@@ -5553,7 +5553,7 @@ Correction officielle - Mai 2021 Q21 - RM = D
 
 Mai 2021 Q22 - IA
 
-Mourad, âgé de 36 ans admis en consultation pour dyspnée d'effort stade Il de NYHA. L'examen trouve un souffle. Sa PA est à 130/40 mmHg (Élargissement de la différentielle). Il s'agit d'un souffle de:
+Mourad, âgé de 36 ans admis en consultation pour dyspnée d'effort stade II de NYHA. L'examen trouve un souffle. Sa PA est à 130/40 mmHg (Élargissement de la différentielle). Il s'agit d'un souffle de:
 
 A] Rétrécissement aortique
 B] Insuffisance aortique
@@ -5725,7 +5725,7 @@ Correction officielle - Mai 2021 Q36 - hta = D
 
 Mai 2021 Q37 - insuffisance cardiaque + cardiomyopathie
 
-Said, 75 ans, diabétique, dyspnée stade Il. On dit que c'est une insuffisance cardiaque à fraction d'éjection du VG (FEVG) préservée si son echocoeur montre une FEVG :
+Said, 75 ans, diabétique, dyspnée stade II. On dit que c'est une insuffisance cardiaque à fraction d'éjection du VG (FEVG) préservée si son echocoeur montre une FEVG :
 
 A] >50%
 B] <60%
@@ -6059,10 +6059,10 @@ Correction officielle - Juin 2021 Q15 - RAA = C
 
 Juin 2021 Q16 - RAA
 
-Zouhair âgé de 16 ans, admis pour RM avec cardite sévère. Son poids = 50 kg. La prévention de la rechute du RAA fait appel à l'Extencilline à raison de :
+Zouhair âgé de 16 ans, admis pour RAA avec cardite sévère. Son poids = 50 kg. La prévention de la rechute du RAA fait appel à l'Extencilline à raison de :
 
 A] 1,2 M UI/ 21 jours jusqu'à l'âge de 40 ans
-B] 1,2 M Ut/ 21 jours jusqu'à l'âge de 21 ans
+B] 1,2 M UI/ 21 jours jusqu'à l'âge de 21 ans
 C] 0,6 M UI/ 21 jours pendant 5 ans
 D] 1,2 M UI/ 21 jours pendant 5 ans
 E] 0,6 M UI/ 21 Jours à vie
@@ -6119,7 +6119,7 @@ Correction officielle - Juin 2021 Q20 - mvte = A
 
 Juin 2021 Q21 - Rao
 
-Mourad, âgé de 36 ans admis en consultation pour dyspnée d'effort stade Il de NYHA. L'examen trouve un souffle au foyer aortique. L'écho-cœur montre une hypertrophie ventriculaire gauche. Il s'agit d'un :
+Mourad, âgé de 36 ans admis en consultation pour dyspnée d'effort stade II de NYHA. L'examen trouve un souffle au foyer aortique. L'écho-cœur montre une hypertrophie ventriculaire gauche. Il s'agit d'un :
 
 A] Rétrécissement aortique
 B] Insuffisance aortique
@@ -6303,7 +6303,7 @@ Correction officielle - Juin 2021 Q36 - hta = B
 
 Juin 2021 Q37 - insuffisance cardiaque + cardiomyopathie
 
-Said, 75 ans, diabétique, dyspnée stade Il. On dit que c'est une insuffisance cardiaque à fraction d'éjection du VG (FEVG) altérée si son écho-coeur montre une FEVG :
+Said, 75 ans, diabétique, dyspnée stade II. On dit que c'est une insuffisance cardiaque à fraction d'éjection du VG (FEVG) altérée si son écho-coeur montre une FEVG :
 
 A] >50%
 B] <60%
@@ -6482,7 +6482,7 @@ Correction officielle - Mai 2020 Q1 - risques cardiovasculaire = C
 
 Mai 2020 Q2 - risques cardiovasculaire
 
-Une patiente de 60 ans avec une maladie rénale chronique stade 3 et une HTA grade Il et une hypercholestérolémie à 2,60 g/l de cholestérol total a un risque cardiovasculaire :
+Une patiente de 60 ans avec une maladie rénale chronique stade 3 et une HTA grade II et une hypercholestérolémie à 2,60 g/l de cholestérol total a un risque cardiovasculaire :
 
 A] faible
 B] modéré
@@ -6906,7 +6906,7 @@ Mai 2020 Q39 - cardiopathie congenitale
 Walid, 7 ans, suivi pour tétralogie de Fallot . A L'écho-cœur on trouve en plus de l'aorte à cheval :
 
 A] Une communication inter-auriculaire, une sténose pulmonaire et une hypertrophie ventriculaire droite
-B] Une communication inter-auriculaire, une sténose aortique .. et une,hypertrophie ventriculaire droite
+B] Une communication inter-auriculaire, une sténose aortique et une hypertrophie ventriculaire droite
 C] Une communication inter-auriculaire, une sténose pulmonaire et une hypertrophie ventriculaire gauche
 D] Une communication inter-ventriculaire, une sténose pulmonaire et une hypertrophie ventriculaire droite
 E] Une communication inter-ventriculaire, une sténose pulmonaire et une dilatation ventriculaire droite
@@ -7282,7 +7282,7 @@ Correction officielle - Juin 2020 Q21 - trouble de conduction et de rythme = B
 
 Juin 2020 Q22 - trouble de conduction et de rythme
 
-En vue d'une stratégie de restauration médicamenteuse du rythme sinusal en cas de fibrillation atriale,on a recours à :
+En vue d'une stratégie de restauration médicamenteuse du rythme sinusal en cas de fibrillation atriale, on a recours à :
 
 A] la flécaïne
 B] l'amlodipine
@@ -7353,10 +7353,10 @@ Juin 2020 Q28 - endocardite infectieuse
 
 Ahmed, âgé de 9 ans porteur d'une cardiopathie congénitale cyanogène. Il est à haut risque d'endocardite infectieuse car :
 
-A] Il est âgé de moins 20 ans
+A] Il est âgé de moins de 20 ans
 B] Il est de sexe masculin
-C] Sa cardiopathie fait partie du groupe du groupe A
-D] Sa cardiopathie fait partie du groupe du groupe B
+C] Sa cardiopathie fait partie du groupe A
+D] Sa cardiopathie fait partie du groupe B
 E] Sa cardiopathie ne fait partie d’aucun groupe
 
 Correction officielle - Juin 2020 Q28 - endocardite infectieuse = C
@@ -7459,7 +7459,7 @@ Correction officielle - Juin 2020 Q36 - mvte = C
 
 Juin 2020 Q37 - cardiopathie congenitale
 
-Un nouveau-né,admis pour D-transposition des gros vaisseaux avec CIV large. Vous expliquez à la famille qu'il faut :
+Un nouveau-né, admis pour D-transposition des gros vaisseaux avec CIV large. Vous expliquez à la famille qu'il faut :
 
 A] Un Rashkind en urgence
 B] Une cure totale dans le mois
@@ -7581,13 +7581,13 @@ Juin 2020 Q47 - anevrysme de l'aorte abdominale
 
 Le dépistage de l'anévrisme de l'aorte abdominale sous rénale se fait :
 
-A] Chez le jeune de moins 40 ans
+A] Chez le jeune de moins de 40 ans
 B] Chez un jeune qui à une coarctation de l'aorte abdominale
-C] Chez un patient âgé avec facteurs de risque cardio-vasculaire
-D] Chez la femme enceinte
+C] Chez la femme enceinte
+D] Chez un patient âgé avec facteurs de risque cardio-vasculaire
 E] Par le scanner abdominal
 
-Correction officielle - Juin 2020 Q47 - anevrysme de l'aorte abdominale = C,E
+Correction officielle - Juin 2020 Q47 - anevrysme de l'aorte abdominale = D,E
 
 Juin 2020 Q48 - protheses valvulaires
 
@@ -7642,11 +7642,11 @@ Correction officielle - Mai 19 Q1 - pericardite = A
 
 Mai 19 Q2 - pericardite
 
-le diagnostic retenu chez cc même patient est la péricardite, le traitement de ce patient sera fait de (un seul choix) :
+le diagnostic retenu chez ce même patient est la péricardite, le traitement de ce patient sera fait de (un seul choix) :
 
 A] amoxicilline 1g trois par jour
 B] enoxaparine 0,1 mg /Kg /12 h
-C] aspirine lg trois fois par jour
+C] aspirine 1 g trois fois par jour
 D] clopidogrel 75 mg : un cp par jour
 
 Correction officielle - Mai 19 Q2 - pericardite = C
@@ -7822,7 +7822,7 @@ Parmi les facteurs de risque cardiovasculaires majeurs, on retrouve :
 
 A] le tabagisme
 B] l'alcoolisme
-C] l'hypertension artériel le
+C] l'hypertension artérielle
 D] l'hypercholestérolémie
 
 Correction officielle - Mai 19 Q18 - risques cardiovasculaire = A,C,D
@@ -7917,7 +7917,7 @@ Correction officielle - Mai 19 Q26 - hta = A,C
 
 Mai 19 Q27 - risques cardiovasculaire
 
-un patient de 65 ans, qui a une maladie rénale chronique stade 3, tabagique, hypertendue grade 1 (PA à 150/90 mmHg), avec HVG à l'ECG, a un risque cardiovasculaire globale :
+un patient de 65 ans, qui a une maladie rénale chronique stade 3, tabagique, hypertendue grade 1 (PA à 150/90 mmHg), avec HVG à l'ECG, a un risque cardiovasculaire global :
 
 A] faible vu le grade de l'HTA
 B] modéré
@@ -8577,7 +8577,7 @@ Correction officielle - Juin 19 Q33 - IM = C
 
 Juin 19 Q34 - IA
 
-Sanaa, âgée de 36 ans, admise en consultation pour dyspnée d'effort stade II de NYHA. L'examen est en faveur d'une insuffisance aortique. II s'agit d'un souffle (Une réponse juste) :
+Sanaa, âgée de 36 ans, admise en consultation pour dyspnée d'effort stade II de NYHA. L'examen est en faveur d'une insuffisance aortique. Il s'agit d'un souffle (Une réponse juste) :
 
 A] Systolique en rayon de roue
 B] Diastolique en rayon de roue

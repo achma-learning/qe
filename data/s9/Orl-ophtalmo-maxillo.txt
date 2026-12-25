@@ -1378,7 +1378,7 @@ Correction officielle - Rattrapage 2025 Q12 = A,B,C,D,E
 
 # Rattrapage 2025 Q13 - Cancer ORL
 
-13. Patient âgé de 50 ans, tabagique chronique, se plaignant de dysphonie chronique depuis deux mois. L’examen ORL montre une tumeur bourgeonnante des trois étages du larynx avec immobilité des cordes vocales, sans adénopathies cervicales.La conduite à tenir est :
+13. Patient âgé de 50 ans, tabagique chronique, se plaignant de dysphonie chronique depuis deux mois. L’examen ORL montre une tumeur bourgeonnante des trois étages du larynx avec immobilité des cordes vocales, sans adénopathies cervicales. La conduite à tenir est :
 
 A] Une TDM cervicale
 B] Une IRM cervicale
@@ -1750,7 +1750,7 @@ Correction officielle - Rattrapage 2025 Q43 = A,C,D,E
 
 # Rattrapage 2025 Q44 - Traumatisme du globe
 
-44. Un jeune patient consulte aux urgences suite à la projection d’un corps étranger lors d’un martèlement à la maison. Il accuse une cécité et une douleur de l’œil droit.La conduite à tenir en urgence :
+44. Un jeune patient consulte aux urgences suite à la projection d’un corps étranger lors d’un martèlement à la maison. Il accuse une cécité et une douleur de l’œil droit. La conduite à tenir en urgence :
 
 A] Le calmer et le rassurer
 B] Lui donner des antalgiques et le convoquer le lendemain
@@ -1841,7 +1841,7 @@ Correction officielle - Rattrapage 2025 Q50 = B,C,D
 1. Les signes cliniques suivants sont en faveur d'une otospongiose
 
 A] Un tympan mat a l'otoscopie .
-B] La présence de bulles d'air dernière la membrane tympanique .
+B] La présence de bulles d'air derrière la membrane tympanique .
 C] Une manoeuvre de valsalva positif
 D] Un tympanogramme ample
 E] Une surdité de transmission à l'audiométrie tonale liminaire
@@ -1850,7 +1850,7 @@ Correction officielle - Janvier 2024 Q1 = C,E
 
 # Janvier 2024 Q2 - Appareil otologique
 
-2. Une otite séro muqueuse unilatérale le diagnostic à rechercher en premier est:
+2. Devant une otite séromuqueuse unilatérale, le diagnostic à rechercher en premier est :
 
 A] otite chronique cholestéatomateuse .
 B] Une otite moyenne aiguë récidivante
@@ -2018,7 +2018,7 @@ Correction officielle - Janvier 2024 Q15 = A,B,D,E
 
 # Janvier 2024 Q16 - Conduite à tenir : ADP , nodule thyroïdien
 
-16. Une patiente de 40 ans présente un nodule thyroïdien de 7 mm avec des microcalcifications,découvert fortuitement lors d'une échographie, sans adénopathies cervicales. Le taux de TSH est normal. Que proposer en premier ?
+16. Une patiente de 40 ans présente un nodule thyroïdien de 7 mm avec des microcalcifications, découvert fortuitement lors d'une échographie, sans adénopathies cervicales. Le taux de TSH est normal. Que proposer en premier ?
 
 A] Chirurgie
 B] Cytoponction thyroïdienne
@@ -2198,7 +2198,7 @@ Correction officielle - Janvier 2024 Q30 = A,B,C
 
 # Janvier 2024 Q31 - Traumatisme du globe
 
-31. Une jeune patiente de 28 ans, se présente suite à la projection sur le visage de produit acide, elle dit qu'elle voit rien et qu'elle ne peut pas ouvrir son œil . votre conduite à tenir en urgence est:
+31. Une jeune patiente de 28 ans, se présente suite à la projection sur le visage de produit acide, elle dit qu'elle ne voit rien et qu'elle ne peut pas ouvrir son œil. Votre conduite à tenir en urgence est:
 
 A] prendre l'avis d'un plasticien et différer l'examen ophtalmologique après l'ouverture des paupières
 B] rassurer la patiente
@@ -4142,7 +4142,7 @@ Correction officielle - Novembre 2024 Q41 = A,B
 
 # Novembre 2024 Q42 - Cancer ORL
 
-42. Patient âgé de 50 ans, tabagique chronique, se plaint de dysphonie chronique depuis trois mois.Les diagnostic à évoquer sont :
+42. Patient âgé de 50 ans, tabagique chronique, se plaint de dysphonie chronique depuis trois mois. Les diagnostic à évoquer sont :
 
 A] Un cancer glottique
 B] Une laryngite chronique
@@ -4154,7 +4154,7 @@ Correction officielle - Novembre 2024 Q42 = A,B,C,E
 
 # Novembre 2024 Q43 - Cancer ORL
 
-43. La nasofibroscopie montre une tumeur bourgeonnante du tiers moyen de la corde vocale droite, avec une mobilité normale des cordes vocales, sans adénopathies cervicales.La conduite à tenir consiste à faire :
+43. La nasofibroscopie montre une tumeur bourgeonnante du tiers moyen de la corde vocale droite, avec une mobilité normale des cordes vocales, sans adénopathies cervicales. La conduite à tenir consiste à faire :
 
 A] Une laryngoscopie directe avec biopsie de la tumeur
 B] Une TDM cervicale
@@ -4362,7 +4362,7 @@ Correction officielle - Janvier 2023 Q9 = A,B,C,E
 
 # Janvier 2023 Q10 - Cancer ORL
 
-10. La nasofibroscopie montre une tumeur bourgeonnante du tiers moyen de la corde vocale droite,avec une mobilité normale des cordes vocales, sans adénopathies cervicales. La conduite à tenir consiste à faire :
+10. La nasofibroscopie montre une tumeur bourgeonnante du tiers moyen de la corde vocale droite, avec une mobilité normale des cordes vocales, sans adénopathies cervicales. La conduite à tenir consiste à faire :
 
 A] Une laryngoscopie directe avec biopsie de la tumeur
 B] Une TDM cervicale
@@ -4942,7 +4942,7 @@ Correction officielle - Rattrapage 2023 Q7 = C
 
 # Rattrapage 2023 Q8 - Glaucome
 
-8. Une femme de 50 ans hypermétrope consulte pour douleur oculaire droite intense avec baisse d'acuité visuel ,brutale. L'examen retrouve un cercle périkératique, un œdème de cornée et une pupille en semi-mydriase . Quel est le diagnostic le plus probable?
+8. Une femme de 50 ans hypermétrope consulte pour douleur oculaire droite intense avec baisse d'acuité visuelle brutale. L'examen retrouve un cercle périkératique, un œdème de cornée et une pupille en semi-mydriase. Quel est le diagnostic le plus probable?
 
 A] Un ulcère de cornée
 B] Une uvéite antérieure
@@ -5002,7 +5002,7 @@ Correction officielle - Rattrapage 2023 Q12 = A,B,C
 
 # Rattrapage 2023 Q13 - Traumatisme du globe
 
-13. un jeune patient de 12 ans qui lors d'un martèlement d'un clou accuse une douleur et une baisse de l'œil droit depuis 1 semaine il peut s'agir:
+13. un jeune patient de 12 ans qui lors d'un martèlement d'un clou accuse une douleur et une baisse de l'acuité visuelle de l'œil droit depuis 1 semaine il peut s'agir:
 
 A] d'une plaie de sclère
 B] d'une plaie de cornée
@@ -7658,7 +7658,7 @@ Correction officielle - Mai 2018 Q32 = C
 
 # Mai 2018 Q33 - Traumatisme du globe
 
-33. Le patient très inquiet consulte aux urgences ophtalmologiques. Le patient est agité et accuse une douleur importante.Quelle sera votre conduite en urgence?
+33. Le patient très inquiet consulte aux urgences ophtalmologiques. Le patient est agité et accuse une douleur importante. Quelle sera votre conduite en urgence?
 
 A] tenter la neutralisation
 B] instiller une goutte d'anesthésique
@@ -8490,7 +8490,7 @@ C] La rétinopathie pigmentaire
 D] La rétinopathie des soudeurs
 E] Aucune réponse
 
-Correction probable - Qe ophthalmologie regrouper 1 Q1 = B
+Correction probable - Qe ophthalmologie regrouper 1 Q1 = E
 
 # Qe ophthalmologie regrouper 1 Q2 - Ophtalmo revision
 
@@ -8586,7 +8586,7 @@ C] La cataracte corticale
 D] La cataracte nucléaire
 E] La cataracte sous capsulaire postérieure
 
-Correction probable - Qe ophthalmologie regrouper 1 Q9 = C
+Correction probable - Qe ophthalmologie regrouper 1 Q9 = D
 
 # Qe ophthalmologie regrouper 1 Q10 - Ophtalmo revision
 
@@ -8622,7 +8622,7 @@ C] La trisomie
 D] La variole
 E] Le glaucome
 
-Correction probable - Qe ophthalmologie regrouper 1 Q12 = A,B,C,D,E
+Correction probable - Qe ophthalmologie regrouper 1 Q12 = A,B,D,E
 
 # Qe ophthalmologie regrouper 1 Q13 - Ophtalmo revision
 
@@ -8634,7 +8634,7 @@ C] La cataracte corticale
 D] La cataracte sous capsulaire postérieure
 E] La cataracte polaire antérieure
 
-Correction probable - Qe ophthalmologie regrouper 1 Q13 = B
+Correction probable - Qe ophthalmologie regrouper 1 Q13 = D
 
 # Qe ophthalmologie regrouper 1 Q14 - Ophtalmo revision
 
@@ -8682,7 +8682,7 @@ C] ne peut être associée à un strabisme
 D] peut être associée à une amblyopie
 E] peut se manifester par une leucocorie
 
-Correction probable - Qe ophthalmologie regrouper 1 Q17 = B,D,E
+Correction probable - Qe ophthalmologie regrouper 1 Q17 = A,B,D,E
 
 # Qe ophthalmologie regrouper 1 Q18 - Ophtalmo revision
 
@@ -8778,7 +8778,7 @@ C] Est souvent symétrique
 D] Facile a observer en cas de myopie
 E] Temporal supérieur nasal inférieur
 
-Correction probable - Qe ophthalmologie regrouper 1 Q25 = A
+Correction probable - Qe ophthalmologie regrouper 1 Q25 = A,B
 
 # Qe ophthalmologie regrouper 1 Q26 - Ophtalmo revision
 
@@ -9042,7 +9042,7 @@ C] doit faire rechercher une néphropathie diabétique
 D] Le laser est le meilleur traitement préventif.
 E] La classification se base sur l'existence ou non d'une neo-vascularisation
 
-Correction probable - Qe ophthalmologie regrouper 1 Q47 = B,C,E
+Correction probable - Qe ophthalmologie regrouper 1 Q47 = B,C,D,E
 
 # Qe ophthalmologie regrouper 1 Q48 - Ophtalmo revision
 
@@ -9118,7 +9118,7 @@ C] La cataracte corticale
 D] L'uvéite antérieure
 E] La kératite herpétique
 
-Correction probable - Qe ophtalmologie regrouper 2 Q3 = A
+Correction probable - Qe ophtalmologie regrouper 2 Q3 = A,D,E
 
 # Qe ophtalmologie regrouper 2 Q4 - Ophtalmo revision
 
@@ -9130,7 +9130,7 @@ C] Un trachome
 D] Une conjonctivite virale
 E] Une uvéite
 
-Correction probable - Qe ophtalmologie regrouper 2 Q4 = A
+Correction probable - Qe ophtalmologie regrouper 2 Q4 = A,B
 
 # Qe ophtalmologie regrouper 2 Q5 - Ophtalmo revision
 
@@ -9307,7 +9307,7 @@ C] Est associée à une longueur axiale normale
 D] Est associée à une longueur axiale allongée
 E] Est associée à un cristallin normal
 
-Correction probable - Qe ophtalmologie regrouper 2 Q19 = A
+Correction probable - Qe ophtalmologie regrouper 2 Q19 = A,E
 
 # Qe ophtalmologie regrouper 2 Q20 - Ophtalmo revision
 
@@ -9354,7 +9354,7 @@ C] Doit faire éliminer une amblyopie associée
 D] N'est pas une urgence
 E] Peut régresser spontanément après l'âge de 5 ans
 
-Correction probable - Qe ophtalmologie regrouper 2 Q23 = A,B,C,D
+Correction probable - Qe ophtalmologie regrouper 2 Q23 = A,B,C
 
 # Qe ophtalmologie regrouper 2 Q24 - Ophtalmo revision
 
@@ -9377,7 +9377,7 @@ C] est très suffisant et satisfaisant
 D] nécessite une promotion
 E] le registre de dons est situé au sein de la wilaya
 
-Correction probable - Qe ophtalmologie regrouper 2 Q25 = A,D
+Correction probable - Qe ophtalmologie regrouper 2 Q25 = A,B,D
 
 # Qe ophtalmologie regrouper 2 Q26 - Ophtalmo revision
 
@@ -9497,7 +9497,7 @@ C] Un traitement médical uniquement
 D] Abstention thérapeutique et surveillance
 E] Aucune proposition n'est juste
 
-Correction probable - Qe ophtalmologie regrouper 2 Q35 = B
+Correction probable - Qe ophtalmologie regrouper 2 Q35 = A,B
 
 # Qe ophtalmologie regrouper 2 Q36 - Ophtalmo revision
 
@@ -9509,7 +9509,7 @@ C] La suture doit être faite en urgence
 D] Le bilan initial doit comporter une radio de l'orbite
 E] l'échographie oculaire n'est pas recommandée après suture
 
-Correction probable - Qe ophtalmologie regrouper 2 Q36 = A,C
+Correction probable - Qe ophtalmologie regrouper 2 Q36 = A,C,D
 
 # Qe ophtalmologie regrouper 2 Q37 - Ophtalmo revision
 
@@ -9521,7 +9521,7 @@ C] La phtyse
 D] La cataracte
 E] La taie de cornée
 
-Correction probable - Qe ophtalmologie regrouper 2 Q37 = A,B,C,D,E
+Correction probable - Qe ophtalmologie regrouper 2 Q37 = A,B,D,E
 
 # Qe ophtalmologie regrouper 2 Q38 - Ophtalmo revision
 
@@ -9545,7 +9545,7 @@ C] lavage chirurgical de l'hyphema
 D] surveillance à titre externe
 E] surveillance en hospitalier
 
-Correction probable - Qe ophtalmologie regrouper 2 Q39 = A,B,C,E
+Correction probable - Qe ophtalmologie regrouper 2 Q39 = A,B,C
 
 # Qe ophtalmologie regrouper 2 Q40 - Ophtalmo revision
 
@@ -9580,7 +9580,7 @@ C] l'irido donesis
 D] l'aspect du pôle postérieur
 E] aucune réponse n'est juste
 
-Correction probable - Qe ophtalmologie regrouper 2 Q42 = A,D
+Correction probable - Qe ophtalmologie regrouper 2 Q42 = D
 
 # Qe ophtalmologie regrouper 2 Q43 - Ophtalmo revision
 
@@ -9604,7 +9604,7 @@ C] traitement chirurgicale de La cataracte avec implantation
 D] La radiographie de l orbite n est pas obligatoire
 E] Antibio-prophylaxie n est pas recommandée
 
-Correction probable - Qe ophtalmologie regrouper 2 Q44 = A,B,D
+Correction probable - Qe ophtalmologie regrouper 2 Q44 = A,B
 
 # Qe ophtalmologie regrouper 2 Q45 - Ophtalmo revision
 
@@ -9627,7 +9627,7 @@ C] La présence d une cataracte contusive
 D] La présence de masses cristallinienne dans la chambre antérieure
 E] La présence d'une iridodialyse
 
-Correction probable - Qe ophtalmologie regrouper 2 Q46 = A,B,D
+Correction probable - Qe ophtalmologie regrouper 2 Q46 = A,B
 
 # Qe ophtalmologie regrouper 2 Q47 - Ophtalmo revision
 
@@ -9639,7 +9639,7 @@ C] La perfusion d antibiotiques est suffisante
 D] les collyres antibiotiques sont contre indiqués
 E] les antibiotiques per os peuvent être administrés
 
-Correction probable - Qe ophtalmologie regrouper 2 Q47 = A,B,E
+Correction probable - Qe ophtalmologie regrouper 2 Q47 = A
 
 # Qe ophtalmologie regrouper 2 Q48 - Ophtalmo revision
 
@@ -9703,7 +9703,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q52 = A,B,C
 
 # Qe ophtalmologie regrouper 2 Q53 - Ophtalmo revision
 
-53. Un patient de 32 ans consulte en urgence pour douleur oculaire par jet de pierre. L'examen retrouve un patient conscient mais présentant des malaises.L'examen ophtalmologique:
+53. Un patient de 32 ans consulte en urgence pour douleur oculaire par jet de pierre. L'examen retrouve un patient conscient mais présentant des malaises. L'examen ophtalmologique:
 
 A] doit se faire avant l'examen neurologique
 B] la mesure de l'acuité visuelle est obligatoire
@@ -9817,7 +9817,7 @@ C] Le lavage oculaire est le réflexe le plus important
 D] La neutralisation est le réflexe le plus important
 E] L'opacité de cornée néovascularisée est la complication la plus fréquente
 
-Correction probable - Qe ophtalmologie regrouper 2 Q62 = A,B,C
+Correction probable - Qe ophtalmologie regrouper 2 Q62 = A,B,C,E
 
 # Qe ophtalmologie regrouper 2 Q63 - Ophtalmo revision
 
@@ -9829,7 +9829,7 @@ C] l'hospitalisation est toujours indiquée
 D] une neutralisation
 E] ablation des corps étrangers
 
-Correction probable - Qe ophtalmologie regrouper 2 Q63 = B,D,E
+Correction probable - Qe ophtalmologie regrouper 2 Q63 = A,B,E
 
 # Qe ophtalmologie regrouper 2 Q64 - Ophtalmo revision
 
@@ -9845,7 +9845,7 @@ Correction probable - Qe ophtalmologie regrouper 2 Q64 = C
 
 # Qe ophtalmologie regrouper 2 Q65 - Ophtalmo revision
 
-65. Le patient très inquiet consulte aux urgences ophtalmologiques. Le patient est agité et accuse une douleur importante.Quelle sera votre conduite en urgence ?
+65. Le patient très inquiet consulte aux urgences ophtalmologiques. Le patient est agité et accuse une douleur importante. Quelle sera votre conduite en urgence ?
 
 A] tenter la neutralisation
 B] instiller une goutte d'anesthésique
@@ -9853,7 +9853,7 @@ C] le lavage oculaire abondant
 D] faire un lavage des voies lacrymales
 E] prescrire des antalgiques majeures et convoquer le patient le lendemain pour examen
 
-Correction probable - Qe ophtalmologie regrouper 2 Q65 = C
+Correction probable - Qe ophtalmologie regrouper 2 Q65 = B,C,D
 
 # Qe ophtalmologie regrouper 2 Q66 - Ophtalmo revision
 
@@ -9877,7 +9877,7 @@ C] un glaucome
 D] une neuropathie optique
 E] une aniridie
 
-Correction probable - Qe ophtalmologie regrouper 2 Q67 = A,B,C,D
+Correction probable - Qe ophtalmologie regrouper 2 Q67 = A,B,C
 
 # Qe ophtalmologie regrouper 2 Q68 - Ophtalmo revision
 
@@ -10179,7 +10179,7 @@ A] L'irathérapie
 B] La glossectomie
 C] Le curage ganglionnaire
 D] La radiothérapie externe
-E] La chimiothérapie Questions 21 – 35 OPHTALMOLOGIE II - Ophtalmologie
+E] La chimiothérapie
 
 Correction officielle - Juin 2017 Q20 = [pending]
 
@@ -10361,7 +10361,7 @@ A] Une taie de cornée
 B] Une perte anatomique de l'œil
 C] Une perte fonctionnelle de l'œil
 D] Un décollement de rétine rhegmatogène
-E] Une exophtalmie Questions 36 – 50 CHIRURGIE MAXILLO-FACIALE III - Chirurgie Maxillo-Faciale
+E] Une exophtalmie
 
 Correction officielle - Juin 2017 Q35 = [pending]
 

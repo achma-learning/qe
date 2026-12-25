@@ -182,10 +182,10 @@ Correction officielle - Normal 2025 Q13 = B,C
 14. Cochez les facteurs pronostiques d'un adénocarcinome colorectal
 
 A] Les emboles veineux
-B] Le budding
-C] L'emboles lymphatique
-D] L'envahissement ganglionnaire
-E] La taille tumorale
+B] L'emboles lymphatique
+C] La taille tumorale
+D] Le budding
+E] L'envahissement ganglionnaire
 
 Correction officielle - Normal 2025 Q14 = A,B,C,D,E
 
@@ -1558,12 +1558,12 @@ Correction probable - ratt 2024 Q27 = C
 28. Dans le cancer de l'estomac, l'Helicobacter pylori est incriminé dans :
 
 A] Le mélanome
-B] Le carcinome épidermoïde
-C] Le lymphome de MALT
+B] Le lymphome de MALT
+C] Le carcinome épidermoïde
 D] L'adénocarcinome
 E] La tumeur stromale gastro-intestinale
 
-Correction probable - ratt 2024 Q28 = C,D
+Correction probable - ratt 2024 Q28 = B,D
 
 # ratt 2024 Q29 - Tumeurs de l’estomac
 
@@ -1862,12 +1862,12 @@ Correction probable - Exceptionnelle 2024 Q2 = A,B,C,E
 3. Les facteurs pronostiques du carcinome infiltrant du sein sont :
 
 A] La taille tumorale
-B] Les récepteurs gastro-progestatifs
+B] Les récepteurs œstro-progestatifs
 C] Le contingent carcinome canalaire in situ de haut grade
 D] L’envahissement ganglionnaire
 E] Le statut HER2
 
-Correction probable - Exceptionnelle 2024 Q3 = A,C,D,E
+Correction probable - Exceptionnelle 2024 Q3 = A,B,D,E
 
 # Exceptionnelle 2024 Q4 - tumeurs mammaires
 
@@ -2102,12 +2102,12 @@ Correction probable - Exceptionnelle 2024 Q22 = A,C,D
 23. Cochez les nouveaux facteurs pronostiques d’un adénocarcinome colorectal
 
 A] Les emboles veineux
-B] L’emboles lymphatique
-C] La taille tumorale
-D] Le budding
-E] L’envahissement ganglionnaire
+B] Le budding
+C] L’emboles lymphatique
+D] L’envahissement ganglionnaire
+E] La taille tumorale
 
-Correction probable - Exceptionnelle 2024 Q23 = A,D
+Correction probable - Exceptionnelle 2024 Q23 = A,B
 
 # Exceptionnelle 2024 Q24 - tumeurs pulmonaires
 
@@ -2183,7 +2183,7 @@ Correction probable - Exceptionnelle 2024 Q29 = D
 
 # Exceptionnelle 2024 Q30 - Tumeurs de l’estomac
 
-30. S’il pèse de gastrectomie pour un Adénocarcinome gastrique, le pathologiste doit préciser :
+30. Sur pièce de gastrectomie pour un Adénocarcinome gastrique, le pathologiste doit préciser :
 
 A] La taille de la tumeur
 B] Le grade de la tumeur
@@ -2275,7 +2275,7 @@ C] Tumeur embryonnaire dérivée du blastème néphrogénique
 D] Peut-être mono, bi ou triphasique sur le plan histologique
 E] Tumeur embryonnaire dérivée du blastème néphrogénique
 
-Correction probable - Exceptionnelle 2024 Q37 = A,C,D
+Correction probable - Exceptionnelle 2024 Q37 = A,C,D,E
 
 # Exceptionnelle 2024 Q38 - Les tumeurs de la prostate
 
@@ -2487,13 +2487,13 @@ Correction officielle - Extraordinaire 2024 Q4 = A,B,C,D,E
 
 # Extraordinaire 2024 Q5 - tumeurs mammaires
 
-5. La classification DTNM des cancers mammaires :
+5. La classification pTNM des cancers mammaires :
 
 A] Est une classification anatomopathologique sur pièce opératoire
 B] Apprécie le nombre des ganglions métastatiques du curage ganglionnaire
 C] Apprécie la taille tumorale sur pièce opératoire
 D] Ne tient pas compte des métastases
-E] Est une modification clinique pré-opératoire
+E] Est une stadification clinique pré-opératoire
 
 Correction officielle - Extraordinaire 2024 Q5 = A,B,C
 
@@ -2779,8 +2779,8 @@ Correction officielle - Extraordinaire 2024 Q28 = A,B,C,E
 
 A] Le lymphome de MALT
 B] Le mélanome
-C] La tumeur stromale
-D] Carcinome épidermoïde
+C] Carcinome épidermoïde
+D] La tumeur stromale
 E] L'adénocarcinome
 
 Correction officielle - Extraordinaire 2024 Q29 = A,E
@@ -3144,7 +3144,7 @@ Correction officielle - Normal 2023 Q8 = A,B,C
 A] La tumeur mucineuse borderline
 B] Le cystadénocarcinome séreux
 C] Les tératomes matures
-D] La rumeur de Brenner maligne
+D] La tumeur de Brenner maligne
 E] Le choriocarcinome
 
 Correction officielle - Normal 2023 Q9 = A,B,D
@@ -3301,7 +3301,7 @@ A] L'âge jeune
 B] Il survient chez femme
 C] Il est de siège rectal
 D] Il est infracentimétrique
-E] II survient chez l'homme
+E] Il survient chez l'homme
 
 Correction officielle - Normal 2023 Q22 = C,E
 
@@ -4024,7 +4024,7 @@ Correction officielle - Ratt 2023 Q31 = A,B,C,D,E
 A] l'architecture est variable
 B] Peut être bien moyennement et peu différencié
 C] les cellules tumorales ne sont pas mucosécrétantes
-D] II faut rechercher des lésions de dysplasie à coté
+D] Il faut rechercher des lésions de dysplasie à coté
 E] L'EBO est souvent incriminé
 
 Correction officielle - Ratt 2023 Q32 = A,B,D,E
@@ -4758,10 +4758,10 @@ Correction officielle - Normal 2022 Q42 = E
 43. Devant une suspicion de lymphome lymphoblastique T, quels sont les 2 examens immunohistochimiques que vous allez demander pour le diagnostic?
 
 A] Bcl1
-B] Ki67
-C] CD3
-D] CD20
-E] Tdt
+B] CD3
+C] Tdt
+D] Ki67
+E] CD20
 
 Correction officielle - Normal 2022 Q43 = B,C
 
@@ -5679,8 +5679,8 @@ Correction officielle - Normal 2020 Q18 = A,B,C,D
 
 A] Anticorps anti CD15
 B] Anticorps anti CD3
-C] Anticorps anti CD30
-D] Anticorps anti pax5
+C] Anticorps anti pax5
+D] Anticorps anti CD30
 E] Anticorps anti CD20
 
 Correction officielle - Normal 2020 Q19 = A,C,D
@@ -6435,7 +6435,7 @@ Correction officielle - Normal 2019 Q31 = D
 
 # Normal 2019 Q32 - Tumeur de l’ovaire
 
-32. Vous recevez au laboratoire une pièce d'ovariectomie pour une tumeur de l'ovaire chez une jeune femme de 26 ans. A l'ouverture, vous notez la présence d'un mélange de sébum, cheveux avec un tissu plus dur ossifié.A ce stade, quel est le diagnostic le plus probable?
+32. Vous recevez au laboratoire une pièce d'ovariectomie pour une tumeur de l'ovaire chez une jeune femme de 26 ans. A l'ouverture, vous notez la présence d'un mélange de sébum, cheveux avec un tissu plus dur ossifié. A ce stade, quel est le diagnostic le plus probable?
 
 A] Un Dysgerminome
 B] Un Tératome
@@ -6615,7 +6615,7 @@ Correction officielle - Normal 2019 Q46 = D
 
 # Normal 2019 Q47 - Tumeur du testicule
 
-47. Vous recevez au laboratoire un prélèvement pour tumeur testiculaire. A la coupe, la tumeur est bien limitée,homogène de couleur beige-rosé.A ce stade, quel est le diagnostic le plus probable ?
+47. Vous recevez au laboratoire un prélèvement pour tumeur testiculaire. A la coupe, la tumeur est bien limitée, homogène de couleur beige-rosé. A ce stade, quel est le diagnostic le plus probable ?
 
 A] Le carcinome embryonnaire
 B] Le tératome

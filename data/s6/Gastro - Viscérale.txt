@@ -32,7 +32,7 @@ C] Une amputation abdominopelvienne
 D] Une radio chimiothérapie suivie d'une résection antérieure
 E] Comporte une colostomie première suivie de radiothérapie
 
-Correction probable - Ratt 2025 Q1 = D
+Correction probable - Ratt 2025 Q1 = A
 
 Ratt 2025 Q2 - cancer du colon
 
@@ -294,7 +294,7 @@ A] Repose essentiellement sur la chimiothérapie
 B] La chirurgie est le seul traitement curatif
 C] Les tumeurs superficielles peuvent êtres traités par résection endoscopique
 D] Le curage ganglionnaire est indispensable au traitement chirurgical.
-E] Le traitement néo adjuvant doit être proposé à tous les malades de stade lI ou plus
+E] Le traitement néo adjuvant doit être proposé à tous les malades de stade II ou plus
 
 Correction probable - Ratt 2025 Q23 = B,C,D,E
 
@@ -488,7 +488,7 @@ C] La gastropathie radique
 D] La maladie de biermer
 E] La gastrite à helicobacter pylori
 
-Correction probable - Ratt 2025 Q39 = A,B,C,D,E
+Correction probable - Ratt 2025 Q39 = A,B,C
 
 Ratt 2025 Q40 - cirrhose
 
@@ -560,7 +560,7 @@ C] Un prurit
 D] Une dysurie
 E] Une douleur abdominale
 
-Correction probable - Ratt 2025 Q45 = A,B,C
+Correction probable - Ratt 2025 Q45 = A,B,C,D
 
 Ratt 2025 Q46 - rgo
 
@@ -1896,7 +1896,7 @@ Correction officielle - Juin 2024 Q6 - tumeur du foie = A,B,C,D,E
 
 Juin 2024 Q7 - appendicites aigues
 
-Une patiente âgée de 28 ans présente des douleurs de la fosse iliaque droite depuis 2 jours avec des nausées et un épisode de vomissement. L'examen physique montre une température à 37.8°et une défense de la fosse iliaque droite.Les diagnostics à évoquer sont :
+Une patiente âgée de 28 ans présente des douleurs de la fosse iliaque droite depuis 2 jours avec des nausées et un épisode de vomissement. L'examen physique montre une température à 37.8°et une défense de la fosse iliaque droite. Les diagnostics à évoquer sont :
 
 A] Grossesse extra-utérine
 B] Un abcès appendiculaire
@@ -2500,7 +2500,7 @@ Correction officielle - Septembre 2024 Q6 - tumeur du foie = A,B,C,D,E
 
 Septembre 2024 Q7 - appendicites aigues
 
-Une patiente âgée de 28 ans présente des douleurs de la fosse iliaque droite depuis 2 jours avec des nausées et un épisode de vomissement. L'examen physique montre une température à 37,8° et une défense de la fosse iliaque droite.Les diagnostics à évoquer sont :
+Une patiente âgée de 28 ans présente des douleurs de la fosse iliaque droite depuis 2 jours avec des nausées et un épisode de vomissement. L'examen physique montre une température à 37,8° et une défense de la fosse iliaque droite. Les diagnostics à évoquer sont :
 
 A] Grossesse extra-utérine
 B] Un abcès appendiculaire
@@ -2764,7 +2764,7 @@ Correction officielle - Septembre 2024 Q28 - Hépatites = A,D
 
 Septembre 2024 Q29 - mici
 
-Cas clinique:Mr BB âgé de 30 ans consulte pour une diarrhée liquidienne évoluant depuis 1 mois. Quels sont les diagnostics à évoquer ?
+Cas clinique: Mr BB âgé de 30 ans consulte pour une diarrhée liquidienne évoluant depuis 1 mois. Quels sont les diagnostics à évoquer ?
 
 A] Une maladie cœliaque
 B] Une tuberculose intestinale
@@ -4468,7 +4468,7 @@ Correction officielle - Juin 2023 Q19 - cancer de l'estomac = A,B,C,D
 
 Juin 2023 Q20 - pancreatites aigues
 
-Mme Rachida, âgée de 32 ans, consulte pour épigastralgie aiguë. Vous évoquez le diagnostic de pancréatite aiguë. Quel(s) élément(s) sémiologique(s) allez-vous rechercher pour ce diagnostic :
+Mme Rachida, âgée de 34 ans, consulte pour épigastralgie aiguë. Vous évoquez le diagnostic de pancréatite aiguë. Quel(s) élément(s) sémiologique(s) allez-vous rechercher pour ce diagnostic :
 
 A] Son installation brutale
 B] Son irradiation transfixiante
@@ -5168,7 +5168,7 @@ Correction officielle - Mai 2022 Q27 - peritonite aigues = A,C,D
 
 Mai 2022 Q28 - appendicites aigues
 
-Un patient âgé de 56 ans se présente pour des douleurs de la fosse iliaque droite évoluant depuis 20 jours. L'examen montre une température à 37,4°C et une masse de la fosse iliaque droite indolore.Les diagnostics à évoquer sont:
+Un patient âgé de 56 ans se présente pour des douleurs de la fosse iliaque droite évoluant depuis 20 jours. L'examen montre une température à 37,4°C et une masse de la fosse iliaque droite indolore. Les diagnostics à évoquer sont:
 
 A] Une cholécystite aiguë
 B] Une appendicite aiguë
@@ -5324,7 +5324,7 @@ Correction officielle - Mai 2022 Q40 - kyste hydatique du foie = B,C,D
 
 Mai 2022 Q41 - occlusion intestinale aigu
 
-Souad est une jeune de 25 ans, opérée 3 ans auparavant pour appendicite aiguë. Elle est admise aux urgences pour distension, douleurs abdominales vives, intenses qui remontent à 3 heures de son admission, associées à des vomissements précoces et un arrêt total des matières et des gaz sans fièvre ou autres signes associés. L'occlusion intestinale aiguë est retenue comme un diagnostic positif.Quel est le diagnostic étiologique le plus probable?
+Souad est une jeune de 25 ans, opérée 3 ans auparavant pour appendicite aiguë. Elle est admise aux urgences pour distension, douleurs abdominales vives, intenses qui remontent à 3 heures de son admission, associées à des vomissements précoces et un arrêt total des matières et des gaz sans fièvre ou autres signes associés. L'occlusion intestinale aiguë est retenue comme un diagnostic positif. Quel est le diagnostic étiologique le plus probable?
 
 A] Adénopathie mésentérique compressive
 B] Corps étranger intraluminal
@@ -5772,7 +5772,7 @@ Correction officielle - Mai 2021 Q27 - appendicites aigues = A,D
 
 Mai 2021 Q28 - peritonite aigues
 
-Monsieur K., âgé de 42 ans, présente des douleurs abdominales aiguës, vomissements et arrêt des matières et des gaz. L'examen montre une température à 38 °C, une défense abdominale généralisée.Les trois diagnostics probables sont:
+Monsieur K., âgé de 42 ans, présente des douleurs abdominales aiguës, vomissements et arrêt des matières et des gaz. L'examen montre une température à 38 °C, une défense abdominale généralisée. Les trois diagnostics probables sont:
 
 A] Une péritonite appendiculaire
 B] Une pancréatite aiguë
@@ -6412,7 +6412,7 @@ Correction officielle - Juin 2021 Q30 - appendicites aigues = B,C,E
 
 Juin 2021 Q31 - appendicites aigues
 
-Un patient âgé de 64 ans se présente pour des douleurs de la fosse iliaque droite évoluant depuis 20 jours. L'examen montre une température à 37,4°C et une masse de la fosse iliaque droite indolore.Quels sont les deux diagnostics à évoquer :
+Un patient âgé de 64 ans se présente pour des douleurs de la fosse iliaque droite évoluant depuis 20 jours. L'examen montre une température à 37,4°C et une masse de la fosse iliaque droite indolore. Quels sont les deux diagnostics à évoquer :
 
 A] Une tumeur caecale
 B] Une appendicite aiguë
@@ -6604,7 +6604,7 @@ Correction officielle - Juin 2021 Q46 - cancer du colon = B
 
 Juin 2021 Q47 - occlusion intestinale aigu
 
-Une patiente de 52 ans ayant l'antécédent d'une césarienne il y a 18 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de Pfannenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités.Le premier diagnostic à évoquer est:
+Une patiente de 52 ans ayant l'antécédent d'une césarienne il y a 18 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de Pfannenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités. Le premier diagnostic à évoquer est:
 
 A] Une gastro entérite virale
 B] Une sténose gastrique pylorique
@@ -6992,7 +6992,7 @@ Correction officielle - Mai 2020 Q28 - ischemie intestinale aigu = Annulée
 
 Mai 2020 Q29 - lithiase de la vesicule biliaire
 
-Un homme de 47 ans consulte pour des douleurs abdominales évoluant depuis deux jours. L'examen physique montre une température à 38°C et une défense abdominale généralisée.Ces diagnostics sont possibles sauf un, lequel?
+Un homme de 47 ans consulte pour des douleurs abdominales évoluant depuis deux jours. L'examen physique montre une température à 38°C et une défense abdominale généralisée. Ces diagnostics sont possibles sauf un, lequel?
 
 A] Un infarctus mésentérique
 B] Une péritonite par perforation d'ulcère gastro-duodénal
@@ -7028,7 +7028,7 @@ Correction officielle - Mai 2020 Q31 - cancer du pancreas = D
 
 Mai 2020 Q32 - lithiase de la vesicule biliaire
 
-Madame Amina, âgée de 52 ans consulte pour douleur abdominale aiguë localisée à l'hypochondre droit.Quels sont les diagnostics probables chez cette patiente:
+Madame Amina, âgée de 52 ans consulte pour douleur abdominale aiguë localisée à l'hypochondre droit. Quels sont les diagnostics probables chez cette patiente:
 
 A] Une cholécystite aiguë
 B] Une appendicite aiguë sous hépatique
@@ -7064,7 +7064,7 @@ Correction officielle - Mai 2020 Q34 - lithiase de la vesicule biliaire = C
 
 Mai 2020 Q35 - tumeur du foie
 
-Mr Abdelilah, âgé de 62 ans, consulte pour douleur de l'hypochondre droit évoluant depuis 5 mois avec notion d'amaigrissement chiffré à 10 kg. Le bilan initial évoque une tumeur maligne du foie.Quels sont les diagnostics possibles chez ce patient:
+Mr Abdelilah, âgé de 62 ans, consulte pour douleur de l'hypochondre droit évoluant depuis 5 mois avec notion d'amaigrissement chiffré à 10 kg. Le bilan initial évoque une tumeur maligne du foie. Quels sont les diagnostics possibles chez ce patient:
 
 A] Une métastase hépatique
 B] Un kyste biliaire
@@ -7560,7 +7560,7 @@ Correction officielle - Mai 2019 Q25 - ulcéres gastro duodenales = B,C
 
 Mai 2019 Q26 - peritonite aigues
 
-Une femme âgée de 34 ans consulte pour des douleurs abdominales généralisées évoluant depuis 24 heures avec des nausées et des vomissements. L'examen physique montre une température à 38°C et une défense abdominale généralisée.Quels sont les diagnostics que vous allez évoquer ?
+Une femme âgée de 34 ans consulte pour des douleurs abdominales généralisées évoluant depuis 24 heures avec des nausées et des vomissements. L'examen physique montre une température à 38°C et une défense abdominale généralisée. Quels sont les diagnostics que vous allez évoquer ?
 
 A] Une occlusion intestinale aiguë
 B] Une péritonite par perforation d'ulcère duodénal
@@ -7668,7 +7668,7 @@ Correction officielle - Mai 2019 Q34 - cancer du colon = A
 
 Mai 2019 Q35 - occlusion intestinale aigu
 
-Une patiente de 40 ans ayant l'antécédent d'une césarienne il y a 8 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de pfannenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités.Le premier diagnostic à évoquer est :
+Une patiente de 40 ans ayant l'antécédent d'une césarienne il y a 8 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de pfannenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités. Le premier diagnostic à évoquer est :
 
 A] Une gastroentérite virale
 B] Une sténose gastrique pylorique
@@ -7752,7 +7752,7 @@ Correction officielle - Mai 2019 Q41 - Traumatisme de l'abdomen = A,C,D
 
 Mai 2019 Q42 - lithiase de la vesicule biliaire
 
-Mme Sanaa, 45 ans consulte pour un ictère d'installation progressive variable, évoluant depuis 3 semaines, accompagné d'urines foncées et de selles décolorées, avec un prurit:Quels sont les deux diagnostics les plus probables:
+Mme Sanaa, 45 ans consulte pour un ictère d'installation progressive variable, évoluant depuis 3 semaines, accompagné d'urines foncées et de selles décolorées, avec un prurit: Quels sont les deux diagnostics les plus probables:
 
 A] un cancer de la tête du pancréas
 B] un kyste hydatique du foie fistulisé au niveau des voies biliaires
@@ -7960,7 +7960,7 @@ Correction officielle - Juin 2019 Q8 - helicobacter pylori = B,D,E
 
 Juin 2019 Q9 - rgo
 
-Patient de 25 ans sans antécédents pathologiques particuliers qui se présente pour des brûlures rétro-sternale ascendante à point de départ épigastrique et des régurgitations acides sans hémorragies digestives ni altérations de l'état générale ni dysphagie et avec un examen clinique normal.Quel est le diagnostic le plus probable (une seule proposition):
+Patient de 25 ans sans antécédents pathologiques particuliers qui se présente pour des brûlures rétro-sternale ascendante à point de départ épigastrique et des régurgitations acides sans hémorragies digestives ni altérations de l'état générale ni dysphagie et avec un examen clinique normal. Quel est le diagnostic le plus probable (une seule proposition):
 
 A] une Achalasie
 B] un adénocarcinome gastrique
@@ -8068,7 +8068,7 @@ Correction officielle - Juin 2019 Q17 - helicobacter pylori = C
 
 Juin 2019 Q18 - ulcéres gastro duodenales
 
-Mr MM âgé de 54 ans, éthylique chronique, hypertendu non suivi et se présente aux urgences pour une douleur épigastrique d'installation récente paroxystique.Quels sont les diagnostics à évoquer chez ce patient?
+Mr MM âgé de 54 ans, éthylique chronique, hypertendu non suivi et se présente aux urgences pour une douleur épigastrique d'installation récente paroxystique. Quels sont les diagnostics à évoquer chez ce patient?
 
 A] Un ulcère gastroduodénal
 B] Une thrombose de la veine porte
@@ -8164,7 +8164,7 @@ Correction officielle - Juin 2019 Q25 - helicobacter pylori = A,B,C,D,E
 
 Juin 2019 Q26 - appendicites aigues
 
-Mme H.F., âgée de 27 ans, présente des douleurs abdominales d'installation brutale depuis 36 heures avec des nausées. L'examen montre une température à 38 °C, une défense abdominale localisée à la fosse iliaque droite.Ces diagnostics sont possibles sauf un:
+Mme H.F., âgée de 27 ans, présente des douleurs abdominales d'installation brutale depuis 36 heures avec des nausées. L'examen montre une température à 38 °C, une défense abdominale localisée à la fosse iliaque droite. Ces diagnostics sont possibles sauf un:
 
 A] Une sigmoïdite
 B] Une gastro-entérite
@@ -8248,7 +8248,7 @@ Correction officielle - Juin 2019 Q32 - appendicites aigues = C,D
 
 Juin 2019 Q33 - cancer du pancreas
 
-Mr Ahmed, 55 ans consulte pour un ictère d'installation progressive en un seul tenant évoluant depuis 40 jours, accompagné d'urines foncées et de selles décolorées, avec un prurit:Quels sont les deux diagnostics les plus probables:
+Mr Ahmed, 55 ans consulte pour un ictère d'installation progressive en un seul tenant évoluant depuis 40 jours, accompagné d'urines foncées et de selles décolorées, avec un prurit: Quels sont les deux diagnostics les plus probables:
 
 A] un cancer de la tête du pancréas
 B] un kyste hydatique du foie
@@ -8344,7 +8344,7 @@ Correction officielle - Juin 2019 Q40 - cancer du colon = B
 
 Juin 2019 Q41 - occlusion intestinale aigu
 
-Une patiente de 50 ans ayant l'antécédent d'une césarienne il y a 8 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de pfannenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités.Le premier diagnostic à évoquer est:
+Une patiente de 50 ans ayant l'antécédent d'une césarienne il y a 8 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de pfannenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités. Le premier diagnostic à évoquer est:
 
 A] Une sténose gastrique pylorique
 B] Une gastro-entérite
@@ -8684,7 +8684,7 @@ Correction officielle - Mai 2018 Q18 - cirrhose = A,C
 
 Mai 2018 Q19 - mici
 
-Mm HL âgée de 28 ans consulte pour une diarrhée glairo-sanglante évoluant depuis 3 semaines.Les diagnostics à évoquer sont
+Mm HL âgée de 28 ans consulte pour une diarrhée glairo-sanglante évoluant depuis 3 semaines. Les diagnostics à évoquer sont
 
 A] Une amibiase intestinale
 B] Une rectocolite hémorragique
@@ -8768,7 +8768,7 @@ Correction officielle - Mai 2018 Q25 - ulcéres gastro duodenales = A
 
 Mai 2018 Q26 - occlusion intestinale aigu
 
-Une patiente de 40 ans ayant l'antécédent d'une césarienne il y a 8 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de pfannenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités.Le premier diagnostic à évoquer est :
+Une patiente de 40 ans ayant l'antécédent d'une césarienne il y a 8 ans consulte aux urgences pour des douleurs abdominales depuis 24 heures, des vomissements postprandiaux alimentaires et un arrêt des gaz. L'examen abdominal note une cicatrice de pfannenstiel et des orifices herniaires libres, une légère distension abdominale. Le reste de l'examen est sans particularités. Le premier diagnostic à évoquer est :
 
 A] Une gastroentérite virale
 B] Une sténose gastrique pylorique
@@ -8840,7 +8840,7 @@ Correction officielle - Mai 2018 Q31 - Traumatisme de l'abdomen = C,D,E
 
 Mai 2018 Q32 - cancer du pancreas
 
-Mr Hassan, 65 ans consulte pour un ictère d'installation progressive en un seul tenant évoluant depuis 2 mois, accompagné d'urines foncées et de selles décolorées, avec un prurit:Quels sont les deux diagnostics les plus probables:
+Mr Hassan, 65 ans consulte pour un ictère d'installation progressive en un seul tenant évoluant depuis 2 mois, accompagné d'urines foncées et de selles décolorées, avec un prurit: Quels sont les deux diagnostics les plus probables:
 
 A] un cancer de la tête du pancréas
 B] un kyste hydatique du foie
@@ -8888,7 +8888,7 @@ Correction officielle - Mai 2018 Q35 - pancreatites aigues = A,D,E
 
 Mai 2018 Q36 - peritonite aigues
 
-Madame K.B, âgée de 32 ans, est admise en urgence pour des douleurs abdominales d'installation brutale depuis 36 heures avec des vomissements. L'examen montre un pouls à 112 battements par minute, une tension artérielle à 90/60 mmHg et une température à 38 °C. L'examen abdominal montre une défense abdominale généralisée.Le diagnostic peut être :
+Madame K.B, âgée de 32 ans, est admise en urgence pour des douleurs abdominales d'installation brutale depuis 36 heures avec des vomissements. L'examen montre un pouls à 112 battements par minute, une tension artérielle à 90/60 mmHg et une température à 38 °C. L'examen abdominal montre une défense abdominale généralisée. Le diagnostic peut être :
 
 A] Cholécystite aiguë
 B] Une péritonite par perforation d'ulcère duodénal
@@ -8912,7 +8912,7 @@ Correction officielle - Mai 2018 Q37 - peritonite aigues = D
 
 Mai 2018 Q38 - peritonite aigues
 
-Après bilan, le diagnostic retenu est une péritonite aiguë, le traitement consiste en:
+Après bilan, le diagnostic retenu est une pancréatite aiguë, le traitement consiste en:
 
 A] Une laparotomie par voie coelioscopique
 B] Un traitement ambulatoire par antibiothérapie
