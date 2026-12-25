@@ -58,6 +58,10 @@ Two ways to study: **Training** (correction after every question) and **Exam** (
 
 Also in the top bar: **Report** (turns your mistakes into one prompt for an AI tutor), **High-Yield** (analysis documents per module), **Curriculum** (the S1–S10 program), **Planner** (activity heatmap + daily plan), **Playlist**, **Data** (links to courses and archives) and **Poly d'exam** (every past exam of a module with its corrections in one printable PDF: S6 to S10 for now; these need a connection).
 
+## Poly d'exam: printable past papers
+
+[`poly/`](./poly/) holds one A4 black-and-white PDF per module (S6 to S10): every past paper with its correction sheet, a clickable contents page, the course list and a validation guide. Two editions: **Texte** (typeset questions) and **Original** (cleaned scans). Get them on the [Poly d'exam page](https://achma-learning.github.io/qe/poly.html) or from the list in [`poly/README.md`](./poly/README.md).
+
 ## Adding your own exams
 
 The questions are just text files under `data/sX/` — edit one and either push it or rebuild locally (needs Node):
@@ -85,6 +89,7 @@ No `LICENSE` file — this is a personal study project, so treat it as all-right
 ## See also
 
 - [`how-to-add-new-exam.md`](./how-to-add-new-exam.md) — the `.txt` format and its gotchas
+- [`poly/README.md`](./poly/README.md) — the printable exam PDFs
 - [`CHANGELOG.md`](./CHANGELOG.md) — what shipped when
 - [`RELEASE.md`](./RELEASE.md) — every APK you can download, and how to roll back
 - [`CONTEXT.md`](./CONTEXT.md) — for AI assistants joining the project

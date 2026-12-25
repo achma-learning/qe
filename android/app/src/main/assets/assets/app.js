@@ -6483,8 +6483,8 @@
   }
 
   // ====================  POLY D'EXAM (poly.html)  ======================
-  // Printable exam compilations per semester and module (docs/examens-<sem>/,
-  // built by tools/examens/). The list is data/_poly.js (tools/examens/index.py).
+  // Printable exam compilations per semester and module (poly/pdf/<sem>/,
+  // built by poly/outils/). The list is data/_poly.js (poly/outils/index.py).
   // Each module can have three versions; a missing one shows as "bientôt".
   // The PDFs weigh 15–70 MB: never bundled in the app nor cached by sw.js, and
   // sharing sends the link, not the file.

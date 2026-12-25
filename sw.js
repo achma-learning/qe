@@ -76,8 +76,8 @@ self.addEventListener('fetch', (event) => {
   try { url = new URL(req.url); } catch { return; }
   if (url.origin !== self.location.origin) return; // leave cross-origin alone
 
-  // Exam compilations (docs/examens-*/, 15-70 MB each): straight from the network, never cached.
-  if (/\/docs\/examens-/.test(url.pathname)) return;
+  // Exam compilations (poly/pdf/, 5-70 MB each): straight from the network, never cached.
+  if (/\/poly\/pdf\//.test(url.pathname)) return;
 
   // Page loads: network-first -> cache -> dashboard fallback.
   // Only successful responses are cached, so a transient 404/redirect can't get

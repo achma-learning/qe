@@ -88,7 +88,7 @@ change, refresh the assets before building:
 cp index.html report.html high-yield.html condensed.html curriculum.html playlist-fmpm.html \
    data.html planner.html validation.html poly.html feuille.html manifest.webmanifest icon.svg \
    android/app/src/main/assets/
-# docs/examens-*/ (poly.html) stays out on purpose: about 400 MB, the app opens those PDFs online.
+# poly/ (the PDFs of poly.html) stays out on purpose: more than 500 MB, the app opens those PDFs online.
 mkdir -p android/app/src/main/assets/docs/validation
 cp docs/validation/* android/app/src/main/assets/docs/validation/
 cp -r assets/app.js assets/modules.js assets/style.css android/app/src/main/assets/assets/
