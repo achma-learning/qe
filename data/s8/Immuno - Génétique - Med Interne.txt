@@ -189,7 +189,7 @@ C] Bilan lipidique
 D] Bilan immunologique
 E] Angioscanner des troncs supra-aortiques
 
-Correction officielle - normal 2025 Q14 = A,B,E
+Correction officielle - normal 2025 Q14 = A,B,D,E (Rectifiée — grille : A,B,E)
 
 # normal 2025 Q15 - Introduction aux vascularites systémiques et horton
 
@@ -301,7 +301,7 @@ Correction officielle - normal 2025 Q23 = A
 
 # normal 2025 Q24 - Les hypersensibilités
 
-24. Parmi les propositions suivantes, laquelle relève d'une hypersensibilité de type Il par allo-immunisation
+24. Parmi les propositions suivantes, laquelle relève d'une hypersensibilité de type II par allo-immunisation
 
 A] Lupus érythémateux systémique
 B] Glomérulonéphrite post-infectieuse
@@ -549,7 +549,7 @@ C] 46,XX,del(5)(p15)
 D] 46,XY,del(5)(p 15)
 E] 46,XX,del(6)(p21p23)
 
-Correction officielle - normal 2025 Q44 = B
+Correction officielle - normal 2025 Q44 = D (Rectifiée — grille : B)
 
 # normal 2025 Q45 - Généralités en génétique
 
@@ -585,7 +585,7 @@ C] Isochromosome
 D] Inversion péricentrique
 E] Translocation réciproque
 
-Correction officielle - normal 2025 Q47 = A,B,C,E
+Correction officielle - normal 2025 Q47 = A,B,C,D (Rectifiée — grille : A,B,C,E)
 
 # normal 2025 Q48 - Pathologie chromosomique
 
@@ -637,7 +637,7 @@ C] Maladie de Takayasu
 D] Maladie de Kawasaki
 E] Vascularite cryoglobulinémique
 
-Correction officielle - Mai 2024 Q1 = B
+Correction officielle - Mai 2024 Q1 = C
 
 # Mai 2024 Q2 - Maladie de BEHÇET
 
@@ -881,7 +881,7 @@ Correction officielle - Mai 2024 Q21 = A,D,E
 
 # Mai 2024 Q22 - Les hypersensibilités
 
-22. Sont liées à une hypersensibilité de type Il trois des pathologies suivantes :
+22. Sont liées à une hypersensibilité de type II trois des pathologies suivantes :
 
 A] Accident transfusionnel
 B] Maladie de Basedow
@@ -1069,7 +1069,7 @@ C] Mitochondrial
 D] Multifactoriel
 E] Récessif lié à l'X
 
-Correction officielle - Mai 2024 Q37 = [pending]
+Correction officielle - Mai 2024 Q37 = Annulée
 
 # Mai 2024 Q38 - Modes de transmission des maladies héréditaires
 
@@ -1081,7 +1081,7 @@ C] Mitochondrial
 D] Multifactoriel
 E] Récessif lié à l'X
 
-Correction officielle - Mai 2024 Q38 = [pending]
+Correction officielle - Mai 2024 Q38 = Annulée
 
 # Mai 2024 Q39 - Modes de transmission des maladies héréditaires
 
@@ -1289,7 +1289,7 @@ C] Les anti-scl 70 sont corrélés à la crise rénale
 D] Les anti-ARN polymérase sont corrélés à la fibrose pulmonaire
 E] Se complique d'une atteinte rénale glomérulaire
 
-Correction probable - Septembre 2024 Q5 = A,B,C,D
+Correction probable - Septembre 2024 Q5 = A,B
 
 # Septembre 2024 Q6 - Sclérodermie
 
@@ -1301,7 +1301,7 @@ C] De la colchicine
 D] Du Mycophénolate Mofétil
 E] De l'Imurel
 
-Correction probable - Septembre 2024 Q6 = A,D
+Correction probable - Septembre 2024 Q6 = A,D,E
 
 # Septembre 2024 Q7 - Sclérodermie
 
@@ -1601,7 +1601,7 @@ C] Un vaccin plutôt vivant atténué
 D] Un vaccin plutôt vectoriel
 E] Un vaccin plutôt inactivé
 
-Correction probable - Septembre 2024 Q32 = A,B
+Correction probable - Septembre 2024 Q32 = B,E
 
 # Septembre 2024 Q33 - Immuno-intervention
 
@@ -1613,7 +1613,7 @@ C] Endoxan
 D] Méthotrexate
 E] Mycophénolate
 
-Correction probable - Septembre 2024 Q33 = A,D,E
+Correction probable - Septembre 2024 Q33 = A,D
 
 # Septembre 2024 Q34 - Immuno-intervention
 
@@ -1637,7 +1637,7 @@ C] Les allèles à l'état hétérozygote composite portés par des autosomes
 D] Les gènes portés par le chromosome X chez le sexe féminin.
 E] Les gènes portés par le chromosome X chez le sexe masculin.
 
-Correction probable - Septembre 2024 Q35 = B,E
+Correction probable - Septembre 2024 Q35 = E
 
 # Septembre 2024 Q36 - Modes de transmission des maladies héréditaires
 
@@ -1661,7 +1661,7 @@ C] Mitochondrial
 D] Multifactoriel
 E] Récessif lié à l'X
 
-Correction probable - Septembre 2024 Q37 = E
+Correction probable - Septembre 2024 Q37 = C
 
 # Septembre 2024 Q38 - Modes de transmission des maladies héréditaires
 
@@ -1685,7 +1685,7 @@ C] Toutes les filles sont conductrices
 D] Tous les garçons sont atteints.
 E] Tous les garçons sont sains.
 
-Correction probable - Septembre 2024 Q39 = C
+Correction probable - Septembre 2024 Q39 = C,E
 
 # Septembre 2024 Q40 - Modes de transmission des maladies héréditaires
 
@@ -1721,7 +1721,7 @@ C] Un excès de la peau au niveau de la nuque.
 D] Une fente labio-palatine.
 E] Un pli palmaire transverse unique.
 
-Correction probable - Septembre 2024 Q42 = B,C,E
+Correction probable - Septembre 2024 Q42 = A,B,C,E
 
 # Septembre 2024 Q43 - Pathologie chromosomique
 
@@ -1793,7 +1793,7 @@ C] 15
 D] 13
 E] 11
 
-Correction probable - Septembre 2024 Q48 = C,D
+Correction probable - Septembre 2024 Q48 = A,C,D
 
 # Septembre 2024 Q49 - Diagnostic anténatal et Caryotype
 
@@ -1881,7 +1881,7 @@ C] Les anti-scl 70 sont corrélés à la crise rénale
 D] Les anti-ARN polymérase sont corrélés à la fibrose pulmonaire
 E] Se complique d'une atteinte rénale glomérulaire
 
-Correction probable - Novembre 2024 Q5 = A,B,C,D
+Correction probable - Novembre 2024 Q5 = A,B
 
 # Novembre 2024 Q6 - Sclérodermie
 
@@ -1893,7 +1893,7 @@ C] De la colchicine
 D] Du Mycophénolate Mofétil
 E] De l'Imurel
 
-Correction probable - Novembre 2024 Q6 = A,D
+Correction probable - Novembre 2024 Q6 = A,D,E
 
 # Novembre 2024 Q7 - Sclérodermie
 
@@ -2253,7 +2253,7 @@ C] Mitochondrial
 D] Multifactoriel
 E] Récessif lié à l'X
 
-Correction probable - Novembre 2024 Q37 = E
+Correction probable - Novembre 2024 Q37 = C
 
 # Novembre 2024 Q38 - Modes de transmission des maladies héréditaires
 
@@ -2277,7 +2277,7 @@ C] Toutes les filles sont conductrices
 D] Tous les garçons sont atteints.
 E] Tous les garçons sont sains.
 
-Correction probable - Novembre 2024 Q39 = C
+Correction probable - Novembre 2024 Q39 = C,E
 
 # Novembre 2024 Q40 - Modes de transmission des maladies héréditaires
 
@@ -2313,7 +2313,7 @@ C] Un excès de la peau au niveau de la nuque.
 D] Une fente labio-palatine.
 E] Un pli palmaire transverse unique.
 
-Correction probable - Novembre 2024 Q42 = B,C,E
+Correction probable - Novembre 2024 Q42 = A,B,C,E
 
 # Novembre 2024 Q43 - Pathologie chromosomique
 
@@ -2373,7 +2373,7 @@ C] Hypogonadisme d'origine haute.
 D] Ménopause précoce.
 E] Parents et familles d'enfants porteurs d'une anomalie chromosomique.
 
-Correction probable - Novembre 2024 Q47 = A,B,C,D
+Correction probable - Novembre 2024 Q47 = A,B,D,E
 
 # Novembre 2024 Q48 - Diagnostic anténatal et Caryotype
 
@@ -2869,7 +2869,7 @@ C] 1/4
 D] 1/2
 E] 100%
 
-Correction probable - Décembre 2024 Q38 = C
+Correction probable - Décembre 2024 Q38 = D
 
 # Décembre 2024 Q39 - Modes de transmission des maladies héréditaires
 
@@ -2913,7 +2913,7 @@ Correction probable - Décembre 2024 Q41 = C
 
 A] Il est obtenu au stade de télophase.
 B] Il permet de mettre en évidence les anomalies chromosomiques de nombre.
-C] II permet de mettre en évidence les anomalies chromosomiques de structure.
+C] Il permet de mettre en évidence les anomalies chromosomiques de structure.
 D] Il permet de mettre en évidence les variations de séquence (mutations géniques).
 E] La classification des chromosomes s'effectue en fonction de la taille, l'indice centromérique et les bandes chromosomiques.
 
@@ -2981,39 +2981,39 @@ Correction probable - Décembre 2024 Q47 = B,C
 
 # Décembre 2024 Q48 - Le conseil génétique
 
-48. la consanguinité augmente le risque de survenue de :
+48. La consanguinité augmente le risque de survenue de : (2 propositions justes)
 
 A] Maladies à transmission autosomique récessive
-B] Maladies à transmission dominante liée à l'X
-C] Maladies Chromosomiques
-D] Maladies à transmission autosomique dominante
-E] Maladies Multifactorielles
+B] Maladies à transmission récessive liée à l'X
+C] Maladies à transmission autosomique dominante
+D] Maladies multifactorielles
+E] Pathologies chromosomiques
 
-Correction probable - Décembre 2024 Q48 = A
+Correction probable - Décembre 2024 Q48 = A,D
 
 # Décembre 2024 Q49 - Le conseil génétique
 
-49. l’âge paternel avancé augmente le risque de survenue de :
+49. L'âge maternel avancé augmente le risque de survenue de : (1 proposition juste)
 
 A] Maladies à transmission autosomique dominante
 B] Maladies à transmission autosomique récessive
 C] Maladies à transmission dominante liée à l'X
-D] Maladies à transmission récessif liée à l'X
-E] Maladies Chromosomiques de nombres
+D] Maladies à transmission récessive liée à l'X
+E] Pathologies chromosomiques de nombre
 
-Correction probable - Décembre 2024 Q49 = A
+Correction probable - Décembre 2024 Q49 = E
 
 # Décembre 2024 Q50 - Pathologie chromosomique
 
-50. A propos des mécanismes de survenue d’une triploïdies, qu’elles sont les 3 propositions justes ?
+50. Parmi les propositions ci-dessous, quels sont les 3 mécanismes impliqués dans la survenue de la polyploïdie ?
 
-A] La non disjonction mitotique
-B] La digynie
-C] La non disjonction méiotique 1
-D] La dispermie
-E] La diplospermie
+A] La digynie
+B] La diplospermie
+C] La dispermie
+D] Une non disjonction mitotique
+E] Une non disjonction méiotique
 
-Correction probable - Décembre 2024 Q50 = B,C,D
+Correction probable - Décembre 2024 Q50 = A,B,C
 
 ---
 
@@ -3177,7 +3177,7 @@ Correction officielle - Mai 2023 Q13 = A,C
 
 # Mai 2023 Q14 - Phénomène de Raynaud
 
-14. Cas: 2. Patiente de 38 ans, se plaint d'un phénomène de Raynaud bilatéral des mains et des pieds depuis 3 ans consulte pour une dyspnée classe NYHA II. L'examen clinique note une sclérodactylie et des ulcérations pulpaires des doigts. Le bilan biologique objective des anticorps antinucléaires 1/160, spécificité anti topoisomérase I . la capillaroscopie: mégacapillaires. La TDM thorax: pneumopathie infiltrante diffuse débutante.Pour le bilan d'extension vous proposez
+14. Cas: 2. Patiente de 38 ans, se plaint d'un phénomène de Raynaud bilatéral des mains et des pieds depuis 3 ans consulte pour une dyspnée classe NYHA II. L'examen clinique note une sclérodactylie et des ulcérations pulpaires des doigts. Le bilan biologique objective des anticorps antinucléaires 1/160, spécificité anti topoisomérase I . la capillaroscopie: mégacapillaires. La TDM thorax: pneumopathie infiltrante diffuse débutante. Pour le bilan d'extension vous proposez
 
 A] Une échographie cardiaque
 B] Une manométrie oesophagienne
@@ -3401,7 +3401,7 @@ C] Consiste en l'expansion de lymphocytes T autologues spécifiques des cellules
 D] Se base sur des lymphocytes T dont le TCR a été génétiquement modifié
 E] Utilise des anticorps monoclonaux anti-checkpoints
 
-Correction officielle - Mai 2023 Q32 = D
+Correction officielle - Mai 2023 Q32 = C,D
 
 # Mai 2023 Q33 - Immuno-intervention
 
@@ -3581,7 +3581,7 @@ C] Les filles d'un homme hémophile
 D] Les sœurs d'un sujet hémophile
 E] Les mères de 2 enfants hémophiles
 
-Correction officielle - Mai 2023 Q47 = B
+Correction officielle - Mai 2023 Q47 = B,C,E
 
 # Mai 2023 Q48 - Modes de transmission des maladies héréditaires
 
@@ -4070,7 +4070,7 @@ Correction officielle - Normal 2022 Q37 = C
 
 # Normal 2022 Q38 - Modes de transmission des maladies héréditaires
 
-38. Soit une femme âgée de 28 ans ayant un père atteint d'hémophilie A (maladie récessive liée à I'X).Cette femme est enceinte d'un foetus de sexe masculin. Quelle est la probabilité pour ce dernier d'être atteint par l'hémophilie comme son grand père maternel?
+38. Soit une femme âgée de 28 ans ayant un père atteint d'hémophilie A (maladie récessive liée à l'X). Cette femme est enceinte d'un foetus de sexe masculin. Quelle est la probabilité pour ce dernier d'être atteint par l'hémophilie comme son grand père maternel?
 
 A] 0%
 B] 1/8
@@ -4174,7 +4174,7 @@ C] 45,X
 D] mos 45,X/46,XX
 E] Anomalies chromosomiques secondaires à un remaniement parental
 
-Correction officielle - Normal 2022 Q46 = B,C,D
+Correction officielle - Normal 2022 Q46 = A,B,C,D
 
 # Normal 2022 Q47 - Le conseil génétique
 
@@ -4670,7 +4670,7 @@ C] 2/25
 D] 1/100
 E] 1/200
 
-Correction officielle - Ratt 2022 Q37 = [pending]
+Correction probable - Ratt 2022 Q37 = C
 
 # Ratt 2022 Q38 - Pathologie chromosomique
 
@@ -4750,7 +4750,7 @@ Correction officielle - Ratt 2022 Q43 = B,C,E
 
 A] Le syndrome de Prader-Willi inclut un retard mental et des troubles psychiatriques.
 B] C'est une pathologie de l'empreinte parentale.
-C] II inclut une obésité congénitale.
+C] Il inclut une obésité congénitale.
 D] Il est du à une disomie uniparentale maternelle dans 20 à 30% des cas.
 E] Une microdélétion de la région SNRPN maternelle est impliquée dans 65% à 75% des cas.
 
@@ -4782,7 +4782,7 @@ Correction officielle - Ratt 2022 Q46 = E
 
 # Ratt 2022 Q47 - Pathologie chromosomique
 
-47. Vous recevez en consultation un nouveau né présentant une hypotrophie, des oreilles faunesques,un chevauchement des doigts, des pieds en piolet et un syndrome malformatif. Quel diagnostic vous suspectez?
+47. Vous recevez en consultation un nouveau né présentant une hypotrophie, des oreilles faunesques, un chevauchement des doigts, des pieds en piolet et un syndrome malformatif. Quel diagnostic vous suspectez?
 
 A] Le syndrome de Down
 B] Le syndrome d'Edwards
@@ -4790,7 +4790,7 @@ C] Le syndrome de Patau
 D] Le syndrome de Wolf-Hirschhorn
 E] Le syndrome de cri de chat
 
-Correction officielle - Ratt 2022 Q47 = B,D
+Correction officielle - Ratt 2022 Q47 = B
 
 # Ratt 2022 Q48 - Le conseil génétique
 
@@ -5002,7 +5002,7 @@ Correction officielle - Normal 2021 Q14 = A,D
 
 # Normal 2021 Q15 - Introduction aux vascularites systémiques et horton
 
-15. Cas clinique 3: Une patiente de 16 ans, sans antécédents notables est admise pour la prise en charge d'un pic hypertensif à 200/120 mmHg compliqué d'œdème aigu du poumon. Un scanner thoraco-abdomino- pelvien réalisé dans le cadre du bilan étiologique de l'hypertension artérielle secondaire trouve une sténose bilatérale des artères rénales avec épaississement pariétal de l'aorte abdominale et ses branches (tronc cœliaque et artère mésentérique supérieure).La maladie que vous évoquez est :
+15. Cas clinique 3: Une patiente de 16 ans, sans antécédents notables est admise pour la prise en charge d'un pic hypertensif à 200/120 mmHg compliqué d'œdème aigu du poumon. Un scanner thoraco-abdomino- pelvien réalisé dans le cadre du bilan étiologique de l'hypertension artérielle secondaire trouve une sténose bilatérale des artères rénales avec épaississement pariétal de l'aorte abdominale et ses branches (tronc cœliaque et artère mésentérique supérieure). La maladie que vous évoquez est :
 
 A] Une vascularite des petits vaisseaux liée aux ANCA
 B] Une maladie de Behçet
@@ -5226,7 +5226,7 @@ C] Peuvent être d'origine animale ou humaine.
 D] Ont une action exclusivement immunosuppressive
 E] Ont une action immunomodulatrice sur des maladies inflammatoires
 
-Correction officielle - Normal 2021 Q33 = A,B
+Correction officielle - Normal 2021 Q33 = A,C,E
 
 # Normal 2021 Q34 - Généralités en génétique
 
@@ -5365,9 +5365,9 @@ Correction officielle - Normal 2021 Q44 = B,D,E
 45. A propos du diagnostic anténatal, quelles sont les propositions justes?
 
 A] C'est un acte de médecine préventive
-B] II aide le praticien à planifier l'accouchement et la prise en charge à la naissance
+B] Il aide le praticien à planifier l'accouchement et la prise en charge à la naissance
 C] C'est une stratégie permettant de dépister in utéro la présence d'anomalies foetales, de maladies géniques ou chromosomiques.
-D] II permet de proposer un traitement in utero pour toutes les pathologies
+D] Il permet de proposer un traitement in utero pour toutes les pathologies
 E] Il permet à un couple de se préparer psychologiquement à la naissance d'un enfant affecté
 
 Correction officielle - Normal 2021 Q45 = B,C,E
@@ -5438,7 +5438,7 @@ Correction officielle - Normal 2021 Q50 = A,B,C,D,E
 
 # Ratt 2021 Q1 - Lupus érythémateux systémique
 
-1. Cas clinique : Patiente de 30 ans est admise pour polyarthralgies inflammatoires des petites articulations des mains et des genoux évoluant depuis 3mois . Dans ses antécédents on note une embolie pulmonaire il y’a 6mois . Les antécédents familiaux sont marquée par un suivi pour une polyarthrite rhumatoïde chez la grande mère , un psoriasis chez le père . A l’examen elle pèse 60Kg pour 1m65 elle n’est pas fébrile . L’auscultation cardiaque est normal . Au plan biologique : VS:90mm a la 1 ère heure ; CRP:20 mg/l GB:3000/mm3 ; PNN :900;LY:700;Hb:9; plaquette :90000/mm3; TP:80%; créatinine :8mg/l anticorps antinucléaire en IFI: 1/320 . Les antiSm sont positifs. Quelles étiologies évoquez-vous pour l'anémie ?
+1. Cas clinique : Patiente de 30 ans est admise pour polyarthralgies inflammatoires des petites articulations des mains et des genoux évoluant depuis 3 mois. Dans ses antécédents on note une embolie pulmonaire il y a 6 mois. Les antécédents familiaux sont marqués par un suivi pour une polyarthrite rhumatoïde chez la grand-mère, un psoriasis chez le père. A l’examen, elle pèse 60 kg pour 1 m 65, elle n’est pas fébrile. L’auscultation cardiaque est normale. Au plan biologique : VS : 90 mm à la 1ère heure ; CRP : 20 mg/l ; GB : 3000/mm3 ; PNN : 900 ; LY : 700 ; Hb : 9 ; plaquettes : 90000/mm3 ; TP : 80% ; créatinine : 8 mg/l ; anticorps antinucléaires en IFI : 1/320. Les anti-Sm sont positifs. Quelles étiologies évoquez-vous pour l'anémie ?
 
 A] Inflammatoire
 B] Hémolytique
@@ -5510,7 +5510,7 @@ Correction officielle - Ratt 2021 Q6 = A,C
 
 # Ratt 2021 Q7 - Syndrome de gougerot-sjogren
 
-7. Cas clinique : 2. Une femme de 48 ans, consulte pour des paresthésies en gants et en chaussettes, évoluant depuis 4 mois. L'interrogatoire a permis de retrouver une envie permanente de boire avec une sécheresse oculaire.Quels examens paracliniques vous paraissent importants pour éliminer certains diagnostics différentiels
+7. Cas clinique : 2. Une femme de 48 ans, consulte pour des paresthésies en gants et en chaussettes, évoluant depuis 4 mois. L'interrogatoire a permis de retrouver une envie permanente de boire avec une sécheresse oculaire. Quels examens paracliniques vous paraissent importants pour éliminer certains diagnostics différentiels
 
 A] Sérologie de l'hépatite C
 B] Sérologie VIH
@@ -5522,7 +5522,7 @@ Correction officielle - Ratt 2021 Q7 = A,B,C,D
 
 # Ratt 2021 Q8 - Syndrome de gougerot-sjogren
 
-8. La biopsie des glandes salivaire montre une sialadénite lymphocytaire stade IV de Chisholm.Quels examens immunologiques vous paraissent indispensables
+8. La biopsie des glandes salivaire montre une sialadénite lymphocytaire stade IV de Chisholm. Quels examens immunologiques vous paraissent indispensables
 
 A] Anti-SSA
 B] Anti-CCP
@@ -5945,8 +5945,8 @@ Correction officielle - Ratt 2021 Q42 = A,C,D
 43. Parmi les formules chromosomiques ci-dessous, quelles sont les 2 formules nécessitant la réalisation du caryotype constitutionnel des parents?
 
 A] 47,XX,+18
-B] 46,XY.del(4Xp16.3)
-C] 46,XX.1(14:21Xq10:q10)
+B] 46,XY,del(4)(p16.3)
+C] 46,XX,t(14;21)(q10;q10)
 D] 47,XXX
 E] mos47,XXY/46,XY
 
@@ -6126,7 +6126,7 @@ Correction officielle - Normal 2020 Q7 = A,B,C,D
 
 # Normal 2020 Q8 - Syndrome de gougerot-sjogren
 
-8. La biopsie des glandes salivaires montre une sialadénite lymphocytaire stade IV de Chisholm.Quel examen immunologique vous paraît indispensable pour le diagnostic ?
+8. La biopsie des glandes salivaires montre une sialadénite lymphocytaire stade IV de Chisholm. Quel examen immunologique vous paraît indispensable pour le diagnostic ?
 
 A] Anti-SSA
 B] Anti-CCP
@@ -6482,11 +6482,11 @@ C] Maladies chromosomiques
 D] Maladies à transmission autosomique dominante
 E] Maladies multifactorielles
 
-Correction officielle - Normal 2020 Q37 = A,D
+Correction officielle - Normal 2020 Q37 = A,E
 
 ---
 
-// Ratt 2020 (Correction collective) : https://www.e-qe.online/exam/a3c9a927-63a8-4fca-9da5-69dc624cb3dd
+// Ratt 2020 (Correction officielle) : https://www.e-qe.online/exam/a3c9a927-63a8-4fca-9da5-69dc624cb3dd
 
 # Ratt 2020 Q1 - Granulomatose de WEGENER
 
@@ -6498,7 +6498,7 @@ C] Un syndrome de Goodpasture
 D] Un syndrome hémolytique et urémique
 E] Une vascularite à ANCA
 
-Correction probable - Ratt 2020 Q1 = E
+Correction officielle - Ratt 2020 Q1 = E
 
 # Ratt 2020 Q2 - Granulomatose de WEGENER
 
@@ -6510,7 +6510,7 @@ C] Un myélogramme
 D] Des anticorps anti-cardiolipines
 E] Des CPK
 
-Correction probable - Ratt 2020 Q2 = A
+Correction officielle - Ratt 2020 Q2 = A
 
 # Ratt 2020 Q3 - Granulomatose de WEGENER
 
@@ -6522,7 +6522,7 @@ C] ORL
 D] Rénal
 E] Hépatique
 
-Correction probable - Ratt 2020 Q3 = A,C,D
+Correction officielle - Ratt 2020 Q3 = A,C,D
 
 # Ratt 2020 Q4 - Granulomatose de WEGENER
 
@@ -6534,7 +6534,7 @@ C] La corticothérapie
 D] L’Endoxan
 E] L'aspirine
 
-Correction probable - Ratt 2020 Q4 = C,D
+Correction officielle - Ratt 2020 Q4 = C,D
 
 # Ratt 2020 Q5 - Phénomène de Raynaud
 
@@ -6546,7 +6546,7 @@ C] Les anti-scl 70 sont corrélés à la crise rénale
 D] Les anti-ARN polymérase sont corrélés à la fibrose pulmonaire
 E] Peut induire des ischémies digitales
 
-Correction probable - Ratt 2020 Q5 = A,B,C,D
+Correction officielle - Ratt 2020 Q5 = A,B,E
 
 # Ratt 2020 Q6 - Phénomène de Raynaud
 
@@ -6558,7 +6558,7 @@ C] Se manifeste par des signes caractéristiques à l'examen clinique
 D] Est dépistée par l'échographie cardiaque
 E] Le cathétérisme cardiaque droit est nécessaire pour confirmer l'HTAP
 
-Correction probable - Ratt 2020 Q6 = B,D,E
+Correction officielle - Ratt 2020 Q6 = B,D,E
 
 # Ratt 2020 Q7 - Phénomène de Raynaud
 
@@ -6570,7 +6570,7 @@ C] De la prostacycline
 D] Du cyclophosphamide
 E] Des inhibiteurs des récepteurs de l'endothéline
 
-Correction probable - Ratt 2020 Q7 = C,E
+Correction officielle - Ratt 2020 Q7 = C,E
 
 # Ratt 2020 Q8 - Phénomène de Raynaud
 
@@ -6582,7 +6582,7 @@ C] Peut être responsable d'une cytopénie
 D] Peut induire un lupus
 E] Peut être responsable d'une cécité
 
-Correction probable - Ratt 2020 Q8 = C,D
+Correction officielle - Ratt 2020 Q8 = B,C,D
 
 # Ratt 2020 Q9 - Phénomène de Raynaud
 
@@ -6594,7 +6594,7 @@ C] Tubulo Interstitielle
 D] Peut entraîner une insuffisance rénale terminale
 E] Le captopril améliore la survie
 
-Correction probable - Ratt 2020 Q9 = A,D,E
+Correction officielle - Ratt 2020 Q9 = A,D,E
 
 # Ratt 2020 Q10 - Phénomène de Raynaud
 
@@ -6606,7 +6606,7 @@ C] Des engelures
 D] Une acrorhigose
 E] Un phénomène de Raynaud
 
-Correction probable - Ratt 2020 Q10 = E
+Correction officielle - Ratt 2020 Q10 = E
 
 # Ratt 2020 Q11 - Phénomène de Raynaud
 
@@ -6618,7 +6618,7 @@ C] Une Sclérodermie systémique
 D] Une dermatomyosite
 E] Une cryoglobulinémie
 
-Correction probable - Ratt 2020 Q11 = A,B,C,E
+Correction officielle - Ratt 2020 Q11 = C,D,E
 
 # Ratt 2020 Q12 - Phénomène de Raynaud
 
@@ -6630,7 +6630,7 @@ C] TSHus
 D] Une cryoglobulinémie
 E] Une vitesse de sédimentation globulaire
 
-Correction probable - Ratt 2020 Q12 = A,B,C,D,E
+Correction officielle - Ratt 2020 Q12 = A,B,C,D,E
 
 # Ratt 2020 Q13 - Phénomène de Raynaud
 
@@ -6642,7 +6642,7 @@ C] Une gangrène digitale
 D] Des surinfections d'ulcères
 E] Une hyperhidrose
 
-Correction probable - Ratt 2020 Q13 = B,C,D
+Correction officielle - Ratt 2020 Q13 = B,C,D
 
 # Ratt 2020 Q14 - Phénomène de Raynaud
 
@@ -6654,7 +6654,7 @@ C] La prescription des inhibiteurs calciques
 D] La prescription des bêtabloquants
 E] La corticothérapie
 
-Correction probable - Ratt 2020 Q14 = B,C
+Correction officielle - Ratt 2020 Q14 = A,B,C
 
 # Ratt 2020 Q15 - Myopathie Inflammatoire
 
@@ -6666,7 +6666,7 @@ C] Une atteinte du muscle cardiaque responsable de trouble de la conduction
 D] Un tracé neurogène à l'électromyogramme
 E] Un œdème lilacé des paupières
 
-Correction probable - Ratt 2020 Q15 = A,B,C,D
+Correction officielle - Ratt 2020 Q15 = B,C
 
 # Ratt 2020 Q16 - SAPL
 
@@ -6678,7 +6678,7 @@ C] La corticothérapie à forte dose
 D] Les immunosuppresseurs
 E] La surveillance échographique mensuelle
 
-Correction probable - Ratt 2020 Q16 = B
+Correction officielle - Ratt 2020 Q16 = B,E
 
 # Ratt 2020 Q17 - SAPL
 
@@ -6690,7 +6690,7 @@ C] La confirmation histologique de la microangiopathie
 D] La présence d'un anticoagulant circulant de type lupique
 E] La présence d'anticorps d'anti-cytoplasme des polynucléaires neutrophiles (ANCA)
 
-Correction probable - Ratt 2020 Q17 = A,B,C
+Correction officielle - Ratt 2020 Q17 = A,B,C,D
 
 # Ratt 2020 Q18 - Auto-immunité et maladie auto-immune
 
@@ -6702,7 +6702,7 @@ C] Ignorance immunologique
 D] Suppression par des lymphocytes T reg
 E] Apoptose par AICD (Activation Induced Cell Death)
 
-Correction probable - Ratt 2020 Q18 = B,E
+Correction officielle - Ratt 2020 Q18 = B
 
 # Ratt 2020 Q19 - Auto-immunité et maladie auto-immune
 
@@ -6714,7 +6714,7 @@ C] L'anémie hémolytique auto-immune
 D] La thrombopénie auto-immune
 E] Le Syndrome de Goodpasture
 
-Correction probable - Ratt 2020 Q19 = C,D
+Correction officielle - Ratt 2020 Q19 = C,D
 
 # Ratt 2020 Q20 - Lupus érythémateux systémique
 
@@ -6726,7 +6726,7 @@ C] Dosage des fractions C3 et C4 du complément
 D] Test de Coombs indirect
 E] Confrontation clinico-biologique
 
-Correction probable - Ratt 2020 Q20 = D
+Correction officielle - Ratt 2020 Q20 = D
 
 # Ratt 2020 Q21 - LES DÉFICITS IMMUNITAIRES
 
@@ -6738,7 +6738,7 @@ C] Un déficit immunitaire cellulaire fonctionnel
 D] Un déficit du système du complément
 E] Un déficit des phagocytes
 
-Correction probable - Ratt 2020 Q21 = A
+Correction officielle - Ratt 2020 Q21 = A
 
 # Ratt 2020 Q22 - LES DÉFICITS IMMUNITAIRES
 
@@ -6750,7 +6750,7 @@ C] Une neutropénie profonde
 D] Une thrombopénie avec microplaquettes
 E] Une hypocomplémentémie
 
-Correction probable - Ratt 2020 Q22 = A,B,C,E
+Correction officielle - Ratt 2020 Q22 = A,B,C,D
 
 # Ratt 2020 Q23 - Les hypersensibilités
 
@@ -6762,7 +6762,7 @@ C] Le type de manifestations cliniques.
 D] La nature de l'effecteur (s)
 E] L'âge du patient
 
-Correction probable - Ratt 2020 Q23 = A,B,C,D
+Correction officielle - Ratt 2020 Q23 = A,B,C,D
 
 # Ratt 2020 Q24 - Les hypersensibilités
 
@@ -6774,7 +6774,7 @@ C] La dermatite atopique
 D] Le Syndrome Hyper IgE
 E] La polysensibilisation allergique
 
-Correction probable - Ratt 2020 Q24 = A,B,C,D,E
+Correction officielle - Ratt 2020 Q24 = A,B,C,D,E
 
 # Ratt 2020 Q25 - Les hypersensibilités
 
@@ -6786,7 +6786,7 @@ C] Alvéolite allergique extrinsèque
 D] Eczéma de contact
 E] Maladie sérique
 
-Correction probable - Ratt 2020 Q25 = D
+Correction officielle - Ratt 2020 Q25 = D
 
 # Ratt 2020 Q26 - Les hypersensibilités
 
@@ -6798,7 +6798,7 @@ C] Thrombopénie auto-immune
 D] Syndrome de Goodpasture
 E] Maladies à complexes immuns
 
-Correction probable - Ratt 2020 Q26 = A,E
+Correction officielle - Ratt 2020 Q26 = A,E
 
 # Ratt 2020 Q27 - Les hypersensibilités
 
@@ -6810,7 +6810,7 @@ C] Permet d'éliminer une tuberculose latente
 D] Est systématique avant la mise sous anti-TNFα
 E] Peut être négatif en cas de déficit immunitaire
 
-Correction probable - Ratt 2020 Q27 = A,D,E
+Correction officielle - Ratt 2020 Q27 = C,D,E
 
 # Ratt 2020 Q28 - IMMUNITE ANTI-INFECTIEUSE
 
@@ -6822,7 +6822,7 @@ C] Camouflage
 D] Leurres antigéniques
 E] Inhibition du système du complément
 
-Correction probable - Ratt 2020 Q28 = B,C,D,E
+Correction officielle - Ratt 2020 Q28 = B,C,D
 
 # Ratt 2020 Q29 - IMMUNITE ANTI-INFECTIEUSE
 
@@ -6834,7 +6834,7 @@ C] IL-5
 D] IL-10
 E] TNF-α
 
-Correction probable - Ratt 2020 Q29 = B
+Correction officielle - Ratt 2020 Q29 = B
 
 # Ratt 2020 Q30 - IMMUNITE ANTI-INFECTIEUSE
 
@@ -6846,7 +6846,7 @@ C] La recherche et le titrage d'anticorps spécifiques de l'agent pathogène
 D] L'étude des réactions immunitaires de l'hôte
 E] L'étude de la résistance microbienne aux antibiotiques
 
-Correction probable - Ratt 2020 Q30 = C,D
+Correction officielle - Ratt 2020 Q30 = A,C,D
 
 # Ratt 2020 Q31 - IMMUNITE ANTI-TUMORALE
 
@@ -6858,7 +6858,7 @@ C] Les cellules NK
 D] Les lymphocytes T régulateurs
 E] Les lymphocytes T Cytotoxiques
 
-Correction probable - Ratt 2020 Q31 = C,E
+Correction officielle - Ratt 2020 Q31 = C,E
 
 # Ratt 2020 Q32 - Immuno-intervention
 
@@ -6870,7 +6870,7 @@ C] Consiste à activer les cellules NK
 D] Consiste à lever l'inhibition des lymphocytes T cytotoxiques
 E] Est dite anti-Checkpoints
 
-Correction probable - Ratt 2020 Q32 = A,D,E
+Correction officielle - Ratt 2020 Q32 = A,D,E
 
 # Ratt 2020 Q33 - Immuno-intervention
 
@@ -6882,7 +6882,7 @@ C] Exercent une action immunosuppressive exclusive
 D] Sont utilisés en cancérologie et en auto-immunité
 E] Sont contre-indiqués dans les maladies inflammatoires
 
-Correction probable - Ratt 2020 Q33 = D
+Correction officielle - Ratt 2020 Q33 = D
 
 # Ratt 2020 Q34 - Généralités en génétique
 
@@ -6894,7 +6894,7 @@ C] Génome.
 D] Allèle.
 E] Locus.
 
-Correction probable - Ratt 2020 Q34 = A
+Correction officielle - Ratt 2020 Q34 = A
 
 # Ratt 2020 Q35 - Pathologie chromosomique
 
@@ -6906,7 +6906,7 @@ C] 69,XXY
 D] 92,XXYY
 E] 23,X
 
-Correction probable - Ratt 2020 Q35 = D
+Correction officielle - Ratt 2020 Q35 = D
 
 # Ratt 2020 Q36 - Pathologie chromosomique
 
@@ -6918,7 +6918,7 @@ C] maladies chromosomiques
 D] maladies à transmission autosomique récessive
 E] maladies mitochondriales
 
-Correction probable - Ratt 2020 Q36 = A
+Correction officielle - Ratt 2020 Q36 = A
 
 # Ratt 2020 Q37 - Modes de transmission des maladies héréditaires
 
@@ -6930,7 +6930,7 @@ C] 1/2
 D] 1/8
 E] 0%
 
-Correction probable - Ratt 2020 Q37 = C
+Correction officielle - Ratt 2020 Q37 = C
 
 # Ratt 2020 Q38 - Modes de transmission des maladies héréditaires
 
@@ -6942,7 +6942,7 @@ C] La maladie apparaît en fonction de la quantité des mitochondries mutées.
 D] Elle est caractérisée par une transmission père fils.
 E] On parle d'homoplasmie quand il y'a un mélange d'ADN mitochondrial muté et sain dans la même mitochondrie.
 
-Correction probable - Ratt 2020 Q38 = A,C
+Correction officielle - Ratt 2020 Q38 = A,C
 
 # Ratt 2020 Q39 - Pathologie chromosomique
 
@@ -6954,7 +6954,7 @@ C] mos45,X/46,XX
 D] 46,X,r(X)
 E] mos47,XXX/46,XX
 
-Correction probable - Ratt 2020 Q39 = B,C,D
+Correction officielle - Ratt 2020 Q39 = B,C,D
 
 # Ratt 2020 Q40 - Pathologie chromosomique
 
@@ -6966,7 +6966,7 @@ C] Le syndrome de Patau
 D] Le syndrome de Wolf-Hirschhorn
 E] Le syndrome de cri de chat
 
-Correction probable - Ratt 2020 Q40 = C
+Correction officielle - Ratt 2020 Q40 = C
 
 # Ratt 2020 Q41 - Modes de transmission des maladies héréditaires
 
@@ -6978,7 +6978,7 @@ C] 1/4
 D] 1/100 x1/100 x1/2
 E] 1/100 x1/100 x1/4
 
-Correction probable - Ratt 2020 Q41 = E
+Correction officielle - Ratt 2020 Q41 = E
 
 # Ratt 2020 Q42 - Pathologie chromosomique
 
@@ -6990,7 +6990,7 @@ C] Syndrome de Wolf-Hirschhorn
 D] Syndrome d'Edwards
 E] Syndrome de Klinefelter
 
-Correction probable - Ratt 2020 Q42 = C
+Correction officielle - Ratt 2020 Q42 = C
 
 # Ratt 2020 Q43 - Pathologie chromosomique
 
@@ -7002,7 +7002,7 @@ C] Le tableau clinique inclut un retard mental, une dysmorphie faciale et une ma
 D] Le site fragile (Xq27) n'est pas toujours visible sur le caryotype
 E] C'est une maladie due à une expansion du triplet CGG au niveau du gène FMR1
 
-Correction probable - Ratt 2020 Q43 = C,D,E
+Correction officielle - Ratt 2020 Q43 = C,D,E
 
 # Ratt 2020 Q44 - Le conseil génétique
 
@@ -7014,7 +7014,7 @@ C] La prise de décision dépend du risque estimé et de la gravité de la malad
 D] Le conseil génétique a pour but de préciser le diagnostic.
 E] Le conseil génétique a pour but de préciser le mode de transmission et le pronostic.
 
-Correction probable - Ratt 2020 Q44 = A,C,D,E
+Correction officielle - Ratt 2020 Q44 = C,D,E
 
 # Ratt 2020 Q45 - Diagnostic anténatal et Caryotype
 
@@ -7026,7 +7026,7 @@ C] Un impubérisme
 D] Un syndrome dysmorphique
 E] Une aménorrhée primaire
 
-Correction probable - Ratt 2020 Q45 = A,D
+Correction officielle - Ratt 2020 Q45 = A,D
 
 # Ratt 2020 Q46 - Modes de transmission des maladies héréditaires
 
@@ -7038,7 +7038,7 @@ C] Ne pas tenir compte du conseil génétique
 D] Adopter un enfant
 E] Avoir un enfant avec un autre conjoint
 
-Correction probable - Ratt 2020 Q46 = B,D,E
+Correction officielle - Ratt 2020 Q46 = B,C,D,E
 
 # Ratt 2020 Q47 - Modes de transmission des maladies héréditaires
 
@@ -7050,7 +7050,7 @@ C] 50%
 D] 75%
 E] 100%
 
-Correction probable - Ratt 2020 Q47 = B
+Correction officielle - Ratt 2020 Q47 = B
 
 # Ratt 2020 Q48 - Pathologie chromosomique
 
@@ -7062,7 +7062,7 @@ C] Isochromosome
 D] Chromosome en anneau
 E] inversion péricentrique
 
-Correction probable - Ratt 2020 Q48 = A,C,D,E
+Correction officielle - Ratt 2020 Q48 = A,C,D,E
 
 # Ratt 2020 Q49 - Pathologie chromosomique
 
@@ -7074,7 +7074,7 @@ C] Une aménorrhée primaire ou secondaire
 D] Une malformation rénale
 E] Des organes génitaux de type infantile
 
-Correction probable - Ratt 2020 Q49 = A,B,C,D,E
+Correction officielle - Ratt 2020 Q49 = A,B,C,D,E
 
 # Ratt 2020 Q50 - Modes de transmission des maladies héréditaires
 
@@ -7090,7 +7090,7 @@ E] Autosomique dominant
 
 // Normal 2019 (Correction collective) : https://www.e-qe.online/exam/a7389ab1-275e-41e3-9221-d3e10687d435
 
-Correction probable - Ratt 2020 Q50 = C
+Correction officielle - Ratt 2020 Q50 = D
 
 # Normal 2019 Q1 - Maladie de BEHÇET
 
@@ -7190,7 +7190,7 @@ Correction probable - Normal 2019 Q8 = A,C,E
 
 # Normal 2019 Q9 - Phénomène de Raynaud
 
-9. Cas clinique:2 Mile B. âgée de 24 ans sans antécédents pathologiques particulier présente une sensibilité des doigts au froid qui deviennent blancs puis bleus, l'examen clinique ne trouve aucune anomalie trophique ou vasculaire.Quel est votre diagnostic?
+9. Cas clinique:2 Mile B. âgée de 24 ans sans antécédents pathologiques particulier présente une sensibilité des doigts au froid qui deviennent blancs puis bleus, l'examen clinique ne trouve aucune anomalie trophique ou vasculaire. Quel est votre diagnostic?
 
 A] acrocyanose
 B] erythemalgie
@@ -7214,7 +7214,7 @@ Correction probable - Normal 2019 Q10 = A,B
 
 # Normal 2019 Q11 - SAPL
 
-11. Cas clinique: 3. Mme âgée de 36 ans souffre depuis hier d'une jambe gauche augmentée de volume douloureuse et dont l'échodoppler veineux montre une phlébite surale I 'anamnèse nous apprend qu'elle a des antécédents de 3 avortements à répétitions, et une thrombophlébite du membre inférieure droit il ya 2 ans, sa tension artérielle est à 120/70 mmhg. Quel est votre diagnostic?
+11. Cas clinique: 3. Mme âgée de 36 ans souffre depuis hier d'une jambe gauche augmentée de volume douloureuse et dont l'échodoppler veineux montre une phlébite surale I 'anamnèse nous apprend qu'elle a des antécédents de 3 avortements à répétitions, et une thrombophlébite du membre inférieure droit il y a 2 ans, sa tension artérielle est à 120/70 mmhg. Quel est votre diagnostic?
 
 A] une cryoglobulinémie
 B] une polyangéite microscopique
@@ -7534,7 +7534,7 @@ C] 50%
 D] 75%
 E] 100%
 
-Correction probable - Normal 2019 Q37 = A
+Correction probable - Normal 2019 Q37 = C
 
 # Normal 2019 Q38 - Pathologie chromosomique
 
@@ -7582,7 +7582,7 @@ C] Récessif lié à l'x
 D] Dominant lié à l'x
 E] Autosomique récessif
 
-Correction probable - Normal 2019 Q41 = E
+Correction probable - Normal 2019 Q41 = C
 
 # Normal 2019 Q42 - Pathologie chromosomique
 
@@ -7594,7 +7594,7 @@ C] L'individu porteur de cette anomalie a un risque de 10% d'avoir un enfant tri
 D] Ce caryotype correspond à une translocation robertsonienne équilibrée entre les deux chromosomes 21.
 E] L'individu porteur de cette anomalie a une chance de 50% d'avoir un enfant normal
 
-Correction probable - Normal 2019 Q42 = A,E
+Correction probable - Normal 2019 Q42 = D
 
 # Normal 2019 Q43 - Pathologie chromosomique
 
@@ -7642,7 +7642,7 @@ C] 46,XY,(9;17)
 D] 46,XY,del(7)(p13p13)
 E] 46,X,r(X)(p22.2q26)
 
-Correction probable - Normal 2019 Q46 = B,E
+Correction probable - Normal 2019 Q46 = B
 
 # Normal 2019 Q47 - Pathologie chromosomique
 
@@ -7806,7 +7806,7 @@ Correction officielle - Ratt 2019 Q9 = A,D,E
 
 # Ratt 2019 Q10 - Artérite de takayasu
 
-10. Cas clinique: 3. Mme B. âgée de 40 ans,sans antécédents pathologique particulier souffre depuis 3 mois d'une Claudication intermittente du membre supérieur droit (MSD) avec à l'examen diminution du pouls radial droit. Quel diagnostic évoquez- vous en premier ?
+10. Cas clinique: 3. Mme B. âgée de 40 ans, sans antécédents pathologique particulier souffre depuis 3 mois d'une Claudication intermittente du membre supérieur droit (MSD) avec à l'examen diminution du pouls radial droit. Quel diagnostic évoquez- vous en premier ?
 
 A] Artérite à cellule géante
 B] Maladie de Behçet
@@ -7821,8 +7821,8 @@ Correction officielle - Ratt 2019 Q10 = C
 11. Quels examens complémentaires proposez vous pour votre diagnostic?
 
 A] Écho Doppler artériel du tronc supra-aortique et du MSD
-B] Angio TDM du tronc supra-aortique
-C] Angio- IRM du tronc supra-aortique
+B] Angio- IRM du tronc supra-aortique
+C] Angio TDM du tronc supra-aortique
 D] Artériographie
 E] Aucune réponse juste
 
@@ -7878,7 +7878,7 @@ Correction officielle - Ratt 2019 Q15 = C
 
 # Ratt 2019 Q16 - SAPL
 
-16. Cas clinique : 5. Mme B. âgée de 30 ans suivie en médecine interne pour lupus systémique, se présente aux urgences pour douleur thoracique et le diagnostic d'embolie pulmonaire est confirmé par l'Angio-scanner thoracique,vous suspectez un syndrome des anti-phospholipides associé. quels bilans immunologiques utiles prescrivez-vous à votre patiente ?
+16. Cas clinique : 5. Mme B. âgée de 30 ans suivie en médecine interne pour lupus systémique, se présente aux urgences pour douleur thoracique et le diagnostic d'embolie pulmonaire est confirmé par l'Angio-scanner thoracique, vous suspectez un syndrome des anti-phospholipides associé. quels bilans immunologiques utiles prescrivez-vous à votre patiente ?
 
 A] Anticorps anti mitochondrie
 B] Anticoagulant circulant de type lupique

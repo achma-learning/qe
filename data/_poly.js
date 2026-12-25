@@ -1,4 +1,4 @@
-// Généré par tools/examens/index.py — ne pas modifier à la main.
+// Généré par poly/outils/index.py — ne pas modifier à la main.
 window.QE_POLY = {
  "s6": [
   {
@@ -6,13 +6,13 @@ window.QE_POLY = {
    "nom": "Pathologie cardiovasculaire",
    "versions": {
     "texte": {
-     "file": "docs/examens-s6/S6_Examens_Pathologie-Cardiovasculaire_Texte.pdf",
-     "pages": 231,
-     "mo": 13.1
+     "file": "poly/pdf/s6/S6_Examens_Pathologie-Cardiovasculaire_Texte.pdf",
+     "pages": 237,
+     "mo": 9.9
     },
     "original": {
-     "file": "docs/examens-s6/S6_Examens_Pathologie-Cardiovasculaire.pdf",
-     "pages": 207,
+     "file": "poly/pdf/s6/S6_Examens_Pathologie-Cardiovasculaire.pdf",
+     "pages": 208,
      "mo": 31.9
     }
    },
@@ -26,14 +26,14 @@ window.QE_POLY = {
    "nom": "Pathologie digestive",
    "versions": {
     "texte": {
-     "file": "docs/examens-s6/S6_Examens_Pathologie-Digestive_Texte.pdf",
-     "pages": 200,
-     "mo": 7.7
+     "file": "poly/pdf/s6/S6_Examens_Pathologie-Digestive_Texte.pdf",
+     "pages": 206,
+     "mo": 5.8
     },
     "original": {
-     "file": "docs/examens-s6/S6_Examens_Pathologie-Digestive.pdf",
-     "pages": 198,
-     "mo": 27.9
+     "file": "poly/pdf/s6/S6_Examens_Pathologie-Digestive.pdf",
+     "pages": 199,
+     "mo": 28.0
     }
    },
    "sessions": 24,
@@ -46,14 +46,14 @@ window.QE_POLY = {
    "nom": "Pathologie respiratoire",
    "versions": {
     "texte": {
-     "file": "docs/examens-s6/S6_Examens_Pathologie-Respiratoire_Texte.pdf",
-     "pages": 172,
-     "mo": 22.6
+     "file": "poly/pdf/s6/S6_Examens_Pathologie-Respiratoire_Texte.pdf",
+     "pages": 179,
+     "mo": 7.9
     },
     "original": {
-     "file": "docs/examens-s6/S6_Examens_Pathologie-Respiratoire.pdf",
-     "pages": 181,
-     "mo": 44.6
+     "file": "poly/pdf/s6/S6_Examens_Pathologie-Respiratoire.pdf",
+     "pages": 182,
+     "mo": 44.7
     }
    },
    "sessions": 22,
@@ -62,19 +62,163 @@ window.QE_POLY = {
    "corriges": 22
   }
  ],
+ "s7": [
+  {
+   "slug": "s7-glandes-endocrines-revetement",
+   "nom": "Glandes endocrines et revêtement cutané",
+   "versions": {
+    "texte": {
+     "file": "poly/pdf/s7/S7_Examens_Dermatologie-Endocrinologie_Texte.pdf",
+     "pages": 140,
+     "mo": 4.3
+    },
+    "original": {
+     "file": "poly/pdf/s7/S7_Examens_Dermatologie-Endocrinologie.pdf",
+     "pages": 132,
+     "mo": 8.3
+    }
+   },
+   "sessions": 15,
+   "de": 2019,
+   "a": 2026,
+   "corriges": 14
+  },
+  {
+   "slug": "s7-hematologie-oncologie",
+   "nom": "Hématologie – Oncologie",
+   "versions": {
+    "texte": {
+     "file": "poly/pdf/s7/S7_Examens_Hematologie-Oncologie_Texte.pdf",
+     "pages": 140,
+     "mo": 4.3
+    },
+    "original": {
+     "file": "poly/pdf/s7/S7_Examens_Hematologie-Oncologie.pdf",
+     "pages": 128,
+     "mo": 7.6
+    }
+   },
+   "sessions": 16,
+   "de": 2019,
+   "a": 2026,
+   "corriges": 15
+  },
+  {
+   "slug": "s7-maladie-enfant",
+   "nom": "Maladies de l’enfant",
+   "versions": {
+    "texte": {
+     "file": "poly/pdf/s7/S7_Examens_Maladies-Enfant_Texte.pdf",
+     "pages": 158,
+     "mo": 4.5
+    },
+    "original": {
+     "file": "poly/pdf/s7/S7_Examens_Maladies-Enfant.pdf",
+     "pages": 155,
+     "mo": 8.2
+    }
+   },
+   "sessions": 18,
+   "de": 2017,
+   "a": 2026,
+   "corriges": 17
+  },
+  {
+   "slug": "s7-neuro-neurochir",
+   "nom": "Neurologie – Neurochirurgie",
+   "versions": {
+    "texte": {
+     "file": "poly/pdf/s7/S7_Examens_Neurologie-Neurochirurgie_Texte.pdf",
+     "pages": 181,
+     "mo": 4.9
+    },
+    "original": {
+     "file": "poly/pdf/s7/S7_Examens_Neurologie-Neurochirurgie.pdf",
+     "pages": 179,
+     "mo": 8.5
+    }
+   },
+   "sessions": 21,
+   "de": 2017,
+   "a": 2026,
+   "corriges": 20
+  }
+ ],
+ "s8": [
+  {
+   "slug": "s8-anapath-2",
+   "nom": "Anatomie pathologique spéciale",
+   "versions": {
+    "texte": {
+     "file": "poly/pdf/s8/S8_Examens_Anatomie-Pathologique_Texte.pdf",
+     "pages": 200,
+     "mo": 6.1
+    },
+    "original": {
+     "file": "poly/pdf/s8/S8_Examens_Anatomie-Pathologique.pdf",
+     "pages": 171,
+     "mo": 12.3
+    }
+   },
+   "sessions": 27,
+   "de": 2015,
+   "a": 2025,
+   "corriges": 23
+  },
+  {
+   "slug": "s8-appareil-locomoteur",
+   "nom": "Pathologie de l’appareil locomoteur",
+   "versions": {
+    "texte": {
+     "file": "poly/pdf/s8/S8_Examens_Appareil-Locomoteur_Texte.pdf",
+     "pages": 187,
+     "mo": 6.2
+    },
+    "original": {
+     "file": "poly/pdf/s8/S8_Examens_Appareil-Locomoteur.pdf",
+     "pages": 184,
+     "mo": 12.2
+    }
+   },
+   "sessions": 22,
+   "de": 2015,
+   "a": 2025,
+   "corriges": 19
+  },
+  {
+   "slug": "s8-immuno-genetique-med-interne",
+   "nom": "Immunopathologie, génétique et maladies de système",
+   "versions": {
+    "texte": {
+     "file": "poly/pdf/s8/S8_Examens_Immunopathologie-Genetique_Texte.pdf",
+     "pages": 279,
+     "mo": 11.0
+    },
+    "original": {
+     "file": "poly/pdf/s8/S8_Examens_Immunopathologie-Genetique.pdf",
+     "pages": 266,
+     "mo": 17.0
+    }
+   },
+   "sessions": 32,
+   "de": 2015,
+   "a": 2025,
+   "corriges": 28
+  }
+ ],
  "s9": [
   {
    "slug": "s9-orl-ophtalmo-maxillo",
    "nom": "ORL · Ophtalmologie · Chirurgie maxillo-faciale",
    "versions": {
     "texte": {
-     "file": "docs/examens-s9/S9_Examens_ORL-Ophtalmo-Maxillo_Texte.pdf",
-     "pages": 212,
-     "mo": 6.6
+     "file": "poly/pdf/s9/S9_Examens_ORL-Ophtalmo-Maxillo_Texte.pdf",
+     "pages": 214,
+     "mo": 4.4
     },
     "original": {
-     "file": "docs/examens-s9/S9_Examens_ORL-Ophtalmo-Maxillo.pdf",
-     "pages": 211,
+     "file": "poly/pdf/s9/S9_Examens_ORL-Ophtalmo-Maxillo.pdf",
+     "pages": 212,
      "mo": 25.6
     }
    },
@@ -88,14 +232,14 @@ window.QE_POLY = {
    "nom": "Gynécologie · Obstétrique",
    "versions": {
     "texte": {
-     "file": "docs/examens-s9/S9_Examens_Gyneco-Obstetrique_Texte.pdf",
-     "pages": 201,
-     "mo": 5.9
+     "file": "poly/pdf/s9/S9_Examens_Gyneco-Obstetrique_Texte.pdf",
+     "pages": 204,
+     "mo": 4.2
     },
     "original": {
-     "file": "docs/examens-s9/S9_Examens_Gyneco-Obstetrique.pdf",
-     "pages": 206,
-     "mo": 34.3
+     "file": "poly/pdf/s9/S9_Examens_Gyneco-Obstetrique.pdf",
+     "pages": 207,
+     "mo": 34.4
     }
    },
    "sessions": 25,
@@ -108,13 +252,13 @@ window.QE_POLY = {
    "nom": "Santé mentale · Psychiatrie",
    "versions": {
     "texte": {
-     "file": "docs/examens-s9/S9_Examens_Sante-Mentale_Texte.pdf",
-     "pages": 225,
-     "mo": 7.4
+     "file": "poly/pdf/s9/S9_Examens_Sante-Mentale_Texte.pdf",
+     "pages": 231,
+     "mo": 5.3
     },
     "original": {
-     "file": "docs/examens-s9/S9_Examens_Sante-Mentale.pdf",
-     "pages": 225,
+     "file": "poly/pdf/s9/S9_Examens_Sante-Mentale.pdf",
+     "pages": 226,
      "mo": 29.9
     }
    },
@@ -128,14 +272,14 @@ window.QE_POLY = {
    "nom": "Urgences · Réanimation · Chirurgie plastique · Soins palliatifs",
    "versions": {
     "texte": {
-     "file": "docs/examens-s9/S9_Examens_Urgences-Rea-Plastique-Palliatifs_Texte.pdf",
-     "pages": 205,
-     "mo": 5.8
+     "file": "poly/pdf/s9/S9_Examens_Urgences-Rea-Plastique-Palliatifs_Texte.pdf",
+     "pages": 215,
+     "mo": 4.3
     },
     "original": {
-     "file": "docs/examens-s9/S9_Examens_Urgences-Rea-Plastique-Palliatifs.pdf",
-     "pages": 177,
-     "mo": 27.7
+     "file": "poly/pdf/s9/S9_Examens_Urgences-Rea-Plastique-Palliatifs.pdf",
+     "pages": 178,
+     "mo": 27.8
     }
    },
    "sessions": 23,
@@ -150,13 +294,13 @@ window.QE_POLY = {
    "nom": "Médecine légale · Médecine du travail · Éthique et déontologie",
    "versions": {
     "texte": {
-     "file": "docs/examens-s10/S10_Examens_Medecine-Legale-Travail-Ethique_Texte.pdf",
-     "pages": 177,
-     "mo": 24.0
+     "file": "poly/pdf/s10/S10_Examens_Medecine-Legale-Travail-Ethique_Texte.pdf",
+     "pages": 170,
+     "mo": 7.0
     },
     "original": {
-     "file": "docs/examens-s10/S10_Examens_Medecine-Legale-Travail-Ethique.pdf",
-     "pages": 186,
+     "file": "poly/pdf/s10/S10_Examens_Medecine-Legale-Travail-Ethique.pdf",
+     "pages": 187,
      "mo": 48.4
     }
    },
@@ -170,14 +314,14 @@ window.QE_POLY = {
    "nom": "Néphrologie · Urologie",
    "versions": {
     "texte": {
-     "file": "docs/examens-s10/S10_Examens_Nephrologie-Urologie_Texte.pdf",
-     "pages": 202,
-     "mo": 15.5
+     "file": "poly/pdf/s10/S10_Examens_Nephrologie-Urologie_Texte.pdf",
+     "pages": 204,
+     "mo": 6.0
     },
     "original": {
-     "file": "docs/examens-s10/S10_Examens_Nephrologie-Urologie.pdf",
-     "pages": 189,
-     "mo": 46.1
+     "file": "poly/pdf/s10/S10_Examens_Nephrologie-Urologie.pdf",
+     "pages": 190,
+     "mo": 46.2
     }
    },
    "sessions": 23,
@@ -190,13 +334,13 @@ window.QE_POLY = {
    "nom": "Médecine communautaire · Santé publique",
    "versions": {
     "texte": {
-     "file": "docs/examens-s10/S10_Examens_Sante-Publique_Texte.pdf",
+     "file": "poly/pdf/s10/S10_Examens_Sante-Publique_Texte.pdf",
      "pages": 140,
-     "mo": 14.8
+     "mo": 6.5
     },
     "original": {
-     "file": "docs/examens-s10/S10_Examens_Sante-Publique.pdf",
-     "pages": 137,
+     "file": "poly/pdf/s10/S10_Examens_Sante-Publique.pdf",
+     "pages": 138,
      "mo": 30.3
     }
    },
@@ -210,13 +354,13 @@ window.QE_POLY = {
    "nom": "Synthèse thérapeutique",
    "versions": {
     "texte": {
-     "file": "docs/examens-s10/S10_Examens_Synthese-Therapeutique_Texte.pdf",
+     "file": "poly/pdf/s10/S10_Examens_Synthese-Therapeutique_Texte.pdf",
      "pages": 219,
-     "mo": 28.8
+     "mo": 7.7
     },
     "original": {
-     "file": "docs/examens-s10/S10_Examens_Synthese-Therapeutique.pdf",
-     "pages": 209,
+     "file": "poly/pdf/s10/S10_Examens_Synthese-Therapeutique.pdf",
+     "pages": 210,
      "mo": 53.2
     }
    },

@@ -3096,7 +3096,7 @@ L'abcès du poumon:
 
 A] Est une maladie rare
 B] Est souvent d'origine parasitaire
-C] II survient souvent sur un terrain immunocompétent
+C] Il survient souvent sur un terrain immunocompétent
 D] Il peut se compliquer de DDB
 E] La durée du traitement antibiotique est prolongée (4 à 8 semaines)
 
@@ -5327,7 +5327,7 @@ JUIN 2021 Q41 - Hypertension pulmonaire
 L'HTP précapillaire est caractérisée par :
 
 A] une PAPm ≥ 20 mmHg
-B] Une pep ≥ 15 mmHg
+B] Une PCP ≤ 15 mmHg
 C] Un Débit cardiaque normal ou diminué
 D] Complique les affections respiratoires chroniques
 E] Une PCP > 15 mmHg

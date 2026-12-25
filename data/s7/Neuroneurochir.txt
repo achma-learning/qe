@@ -1039,7 +1039,7 @@ Correction officielle - Normal 2025 Q31 = A,E
 
 # Normal 2025 Q32 - Pathologies neurologiques périphériques
 
-32. Étude d u LCR montrait une protéinorachie à 0,9 g/L, cellules à 1 éléments, quel(s)traitement (s) proposeriez-vous ?
+32. Étude du LCR montrait une protéinorachie à 0,9 g/L, cellules à 1 éléments, quel(s)traitement (s) proposeriez-vous ?
 
 A] Hospitalisation dans une unité de soins intensifs
 B] Cure d'Immunoglobulines ou séances de plasmaphérèse
@@ -1883,7 +1883,7 @@ C] Des troubles sensitifs syringomyéliques
 D] Paralysie faciale périphérique
 E] Un syndrome de sclérose combinée de la moelle
 
-Correction officielle - Ratt 2024 Q1 = [pending]
+Correction officielle - Ratt 2024 Q1 = A,B,E
 
 # Ratt 2024 Q2 - Les épilepsies
 
@@ -2315,7 +2315,7 @@ C] L'apparition d'un déficit neurologique
 D] Un hématome épidural
 E] Une fistule du LCR
 
-Correction officielle - Ratt 2024 Q37 = A,B,C,D
+Correction officielle - Ratt 2024 Q37 = A,B,C,D,E
 
 # Ratt 2024 Q38 - Spina bifida
 
@@ -2487,7 +2487,7 @@ C] Le BK est un bacille acido alcoolo résistant
 D] Le diagnostic de confirmation est la mise en évidence de nécrose caséeuse
 E] Le traitement est uniquement médical
 
-Correction probable - Octobre 2024 Q1 = B,C
+Correction probable - Octobre 2024 Q1 = B,C,D
 
 # Octobre 2024 Q2 - Pathologies infectieuses du système nerveux central
 
@@ -2511,7 +2511,7 @@ C] L'absence de vaccination par le BCG
 D] Le contage tuberculeux
 E] L'antécédent personnel ou familial de tuberculose
 
-Correction probable - Octobre 2024 Q3 = C,D,E
+Correction probable - Octobre 2024 Q3 = A,C,D,E
 
 # Octobre 2024 Q4 - Pathologies infectieuses du système nerveux central
 
@@ -2667,7 +2667,7 @@ C] L'oligodendrogliome
 D] Le médulloblastome
 E] Le kyste épidermoïde
 
-Correction probable - Octobre 2024 Q16 = D
+Correction probable - Octobre 2024 Q16 = D,E
 
 # Octobre 2024 Q17 - Sciatique par hernie discale
 
@@ -2715,7 +2715,7 @@ C] Une syphilis
 D] Un traitement médical par la vitamine K
 E] Une tumeur cérébrale
 
-Correction probable - Octobre 2024 Q20 = A,E
+Correction probable - Octobre 2024 Q20 = A,C,E
 
 # Octobre 2024 Q21 - Syndrome de compression médullaire
 
@@ -2737,9 +2737,9 @@ A] Elles découlent d'une malformation au cours du deuxième trimestre de la gro
 B] Le risque de retard psychomoteur est mineur.
 C] Les Méningocèles sont de bon pronostic neurologique.
 D] Le diagnostic positif peut être effectué par une échographie ou une IRM anténatale
-E] Le traitement préventif repose sur la vitamine
+E] Le traitement préventif repose sur la vitamine C
 
-Correction probable - Octobre 2024 Q22 = C,D,E
+Correction probable - Octobre 2024 Q22 = C,D
 
 # Octobre 2024 Q23 - Les hydrocéphalies
 
@@ -2751,7 +2751,7 @@ C] Le regard en coucher de soleil est un signe précoce
 D] L'échographie transfontanellaire permet de poser le diagnostic
 E] La dérivation ventriculo-péritonéale et la ventriculocisternostomie sont les moyens thérapeutiques les plus utilisés
 
-Correction probable - Octobre 2024 Q23 = A,C,D,E
+Correction probable - Octobre 2024 Q23 = A,D,E
 
 # Octobre 2024 Q24 - Les hydrocéphalies
 
@@ -2763,7 +2763,7 @@ C] Des céphalées
 D] Des vomissements
 E] Un oedème papillaire au fond d'oeil
 
-Correction probable - Octobre 2024 Q24 = A,C,D,E
+Correction probable - Octobre 2024 Q24 = C,D,E
 
 # Octobre 2024 Q25 - Malformations congénitales du système nerveux central
 
@@ -2818,12 +2818,12 @@ Correction probable - Octobre 2024 Q28 = A
 29. La prise en charge de ce patient nécessite :
 
 A] Une prise en charge multidisciplinaire
-B] Un Traitement par périndopril pour ralentir l'évolution de l'atteinte cardiaque
-C] Une kinésithérapie pour prévenir les rétractions
+B] Une kinésithérapie pour prévenir les rétractions
+C] Un Traitement par périndopril pour ralentir l'évolution de l'atteinte cardiaque
 D] Un bilan cardiaque
 E] Un bilan respiratoire
 
-Correction probable - Octobre 2024 Q29 = A,C,D,E
+Correction probable - Octobre 2024 Q29 = A,B,C,D,E
 
 # Octobre 2024 Q30 - Pathologies neurologiques périphériques
 
@@ -2871,7 +2871,7 @@ C] Electroneuromyographie
 D] Étude du liquide cérébro spinale LCR,
 E] Biopsie musculaire
 
-Correction probable - Octobre 2024 Q33 = A,B,C
+Correction probable - Octobre 2024 Q33 = A,B,C,D
 
 # Octobre 2024 Q34 - Pathologies neurologiques périphériques
 
@@ -2919,7 +2919,7 @@ C] Neurobehçet
 D] SEP
 E] Processus infectieux
 
-Correction probable - Octobre 2024 Q37 = A,C,D,E
+Correction probable - Octobre 2024 Q37 = C,D,E
 
 # Octobre 2024 Q38 - Neuro-behçet
 
@@ -2935,7 +2935,7 @@ Correction probable - Octobre 2024 Q38 = C
 
 # Octobre 2024 Q39 - Le syndrom Parkinsonien
 
-39. Patient âgé 66 ans, se plaint depuis 8 ans une lourdeur des 4 membres. L'examen clinique révèle un tremblement léger de repos des 4 membres. La marche est perturbée avec un ralentissement marqué, perte du ballant des deux MS et un freezing. II existe une raideur plus marquée à droite avec une bradykinésie aussi plus marquée à droite. La réponse au test à la L-dopa est à 80% mais avec une fluctuation d'efficacité importante et des dyskinésies dopa induites. Les éléments en faveur d'un syndrome parkinsonien typique dans ce cas sont :
+39. Patient âgé 66 ans, se plaint depuis 8 ans une lourdeur des 4 membres. L'examen clinique révèle un tremblement léger de repos des 4 membres. La marche est perturbée avec un ralentissement marqué, perte du ballant des deux MS et un freezing. Il existe une raideur plus marquée à droite avec une bradykinésie aussi plus marquée à droite. La réponse au test à la L-dopa est à 80% mais avec une fluctuation d'efficacité importante et des dyskinésies dopa induites. Les éléments en faveur d'un syndrome parkinsonien typique dans ce cas sont :
 
 A] Le sexe
 B] Le freezing
@@ -2943,7 +2943,7 @@ C] L'asymétrie du degré d'atteinte
 D] Le tremblement de repos
 E] La réponse à la L-dopa
 
-Correction probable - Octobre 2024 Q39 = C,D,E
+Correction probable - Octobre 2024 Q39 = B,C,D,E
 
 # Octobre 2024 Q40 - Le syndrom Parkinsonien
 
@@ -2955,7 +2955,7 @@ C] Dosage des métaux lourds
 D] Le bilan cuprique
 E] Aucun bilan n'est nécessaire
 
-Correction probable - Octobre 2024 Q40 = A,B,D
+Correction probable - Octobre 2024 Q40 = E
 
 # Octobre 2024 Q41 - Le syndrom Parkinsonien
 
@@ -2967,7 +2967,7 @@ C] L'amantadine
 D] Les anticholinergiques
 E] La chirurgie
 
-Correction probable - Octobre 2024 Q41 = A,B,C,E
+Correction probable - Octobre 2024 Q41 = A,B,C,D,E
 
 # Octobre 2024 Q42 - La SEP
 
@@ -3003,7 +3003,7 @@ C] 100 mg d'Aspirine
 D] De l'extencilline pendant 2 mois
 E] Un traitement anticoagulant à visée hypocoagulante
 
-Correction probable - Octobre 2024 Q44 = A,B,C,D
+Correction probable - Octobre 2024 Q44 = B,C
 
 # Octobre 2024 Q45 - Les AVCs
 
@@ -3015,7 +3015,7 @@ C] Une thrombolyse
 D] Un anti hypertenseur
 E] Un traitement anticoagulant à visée hypocoagulante, si absence de troubles de conscience
 
-Correction probable - Octobre 2024 Q45 = A,D
+Correction probable - Octobre 2024 Q45 = A,B
 
 # Octobre 2024 Q46 - Les démences
 
@@ -3039,7 +3039,7 @@ C] Un état intellectuel inférieur à la normale
 D] Une sensibilité uniquement aux nouveaux produits antiépileptiques
 E] Réponse positive au traitement dans 50%
 
-Correction probable - Octobre 2024 Q47 = A,E
+Correction probable - Octobre 2024 Q47 = A
 
 # Octobre 2024 Q48 - Les démences
 
@@ -3051,7 +3051,7 @@ C] Troubles mnésiques minimes ne gênant pas l'activité de patient depuis 1 an
 D] Troubles confusionnels gênant le patient
 E] Isolement du patient, refus de répondre aux questions et idées noires depuis 7 mois
 
-Correction probable - Octobre 2024 Q48 = A,B
+Correction probable - Octobre 2024 Q48 = A
 
 # Octobre 2024 Q49 - Les épilepsies
 
@@ -3519,8 +3519,8 @@ Correction officielle - Novembre 2024 Q36 = C
 
 A] AVCI
 B] Tumeur du tronc cérébral
-C] SEP
-D] Neurobehçet
+C] Neurobehçet
+D] SEP
 E] Processus infectieux
 
 Correction officielle - Novembre 2024 Q37 = C,D,E
@@ -3595,7 +3595,7 @@ C] Une radiographie de crâne
 D] Une IRM encéphalique
 E] Des Ac anti DNA natifs et anti SSA, SSB
 
-Correction officielle - Novembre 2024 Q43 = B,C,D,E
+Correction officielle - Novembre 2024 Q43 = B,D,E
 
 # Novembre 2024 Q44 - Les AVCs
 
@@ -3884,7 +3884,7 @@ Correction officielle - Normal 2023 Q16 = A,B,C,D,E
 A] Est multidisciplinaire
 B] La kinésithérapie permet de prévenir les rétractions
 C] La corticothérapie retarde la perte de la marche
-D] Le périndopril râlent révolution d'atteinte cardiaque
+D] Le périndopril ralentit l'évolution de l'atteinte cardiaque
 E] Aucune proposition
 
 Correction officielle - Normal 2023 Q17 = A,B,C,D
@@ -4839,7 +4839,7 @@ C] Se développe souvent dans les ventricules
 D] Peut-être révélé par une cécité
 E] Nécessite rarement un traitement chirurgical
 
-Correction officielle - Normal 2022 Q46 = A
+Correction officielle - Normal 2022 Q46 = A,D
 
 # Normal 2022 Q47 - Pathologies tumorales du système nerveux central
 
@@ -5163,7 +5163,7 @@ Correction officielle - Normal 2021 Q22 = B
 
 A] Une narcolepsie
 B] Un syndrome d'apnée de sommeil
-C] État de long donneur
+C] État de long dormeur
 D] Une épilepsie frontale
 E] Des cauchemars.
 
@@ -5347,7 +5347,7 @@ C] une régression de la douleur par un traitement médical
 D] une fuite urinaire
 E] Une raideur rachidienne lombaire
 
-Correction officielle - Normal 2021 Q38 = A,B,C,D,E
+Correction officielle - Normal 2021 Q38 = A,D
 
 # Normal 2021 Q39 - Syndrome de queue de cheval
 
@@ -5513,7 +5513,7 @@ Correction officielle - Normal 2020 Q1 = B
 
 2. Parmi les lésions suivantes, la ou lesquelles nécessite(ent) un traitement chirurgical ?
 
-A] Un hémorragie sous dural aigu avec effet de masse sur la ligne médiane
+A] Un hématome sous-dural aigu avec effet de masse sur la ligne médiane
 B] Une plaie craniocérébrale
 C] Un hématome sous dural chronique
 D] Une brèche ostéoméningée avec rhinorrhée
@@ -5707,7 +5707,7 @@ Correction officielle - Normal 2020 Q17 = A,C,E
 
 A] Le diagnostic est basé essentiellement sur L'IRM médullaire
 B] Le méningiome est une étiologie intradurale extramédullaire
-C] La ponction lombaire ,s'impose en urgence
+C] La ponction lombaire, s'impose en urgence
 D] Les troubles sphinctériens sont précoces
 E] L'atteinte neurologique peut être irréversible
 
@@ -7407,7 +7407,7 @@ Correction officielle - Normal 2018 Q8 = A,C,E
 
 # Normal 2018 Q9 - Pathologies neuromusculaires
 
-9. Parmi les causes de décompensation de la myasthénie généralisée, on ,trouve :
+9. Parmi les causes de décompensation de la myasthénie généralisée, on trouve :
 
 A] Une prise d’anxiolytique
 B] Une fièvre
@@ -7999,7 +7999,7 @@ Correction probable - Ratt 2018 Q7 = B,E
 
 # Ratt 2018 Q8 - Pathologies traumatiques
 
-8. Un patient est admis en urgence pour un traumatisme crânien. II ne parle pas, n'ouvre pas les yeux et réagit en décérébration. Son score de glasgow est de :
+8. Un patient est admis en urgence pour un traumatisme crânien. Il ne parle pas, n'ouvre pas les yeux et réagit en décérébration. Son score de glasgow est de :
 
 A] 3/1 5
 B] 4/15

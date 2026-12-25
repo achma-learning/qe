@@ -1,0 +1,305 @@
+% T|2014-2015;4|Epreuve de Génétique|4^ème année – Session Janvier 2015|~(L'épreuve comporte 50 QCM)
+1. La position d'un gène sur un chromosome est appelée :
+A. Phénotype.
+B. Génotype.
+C. Génome.
+D. Allèle.
+E. Locus.
+2. Parmi les formules chromosomiques ci-dessous laquelle correspond à un fœtus tétraploïde ?
+A. 46,XX
+B. 47,XX,+18
+C. 92,XXXX
+D. 69,XXX
+E. 48,XXXY
+3. L'âge maternel avancé augmente le risque de survenue de :
+A. maladies à transmission autosomique récessive
+B. maladies à transmission récessive liée à l'X
+C. maladies chromosomiques de nombre par non disjonction méiotique
+D. maladies à transmission autosomique dominante
+E. maladies multifactorielles
+4. La consanguinité augmente le risque de survenue de :
+A. maladies à transmission autosomique récessive
+B. maladies à transmission récessive liée à l'X
+C. maladies chromosomiques
+D. maladies à transmission autosomique dominante
+E. maladies multifactorielles
+5. L'arbre généalogique ci-dessous correspond à quel mode de transmission héréditaire
+! imm:209:0.21,0.69,0.58,0.808
+A. Multifactoriel
+B. Mitochondrial
+C. Récessif lié à l'X
+D. Dominant lié à l'X
+E. Autosomique dominant
+6. L'arbre généalogique ci-dessous correspond à quel mode de transmission héréditaire
+! imm:210:0.20,0.155,0.70,0.273
+A. Multifactoriel
+B. Mitochondrial
+C. Récessif lié à l'X
+D. Dominant lié à l'X
+E. Autosomique dominant
+7. La fibrose kystique est une maladie autosomique récessive la fréquence des hétérozygotes est de 1/25. Quel est le risque d'avoir un enfant atteint si les parents ne sont pas apparentés ?
+A. 1/25
+B. 1/25 x 1/25 x 1/4
+C. 1/25 x 1/25 x 1/2
+D. 1/25 x 1/25
+E. 1/4
+8. Si un hétérozygote pour la fibrose kystique se marie avec sa cousine germaine, quel est le risque d'avoir un enfant atteint par cette même pathologie ?
+A. 1
+B. 1/32
+C. 1/16
+D. 1/8
+E. 1/4
+9. L'amyotrophie spinale infantile est une maladie autosomique récessive dont l'incidence est 1/6400. Quelle est la fréquence des hétérozygotes ?
+A. 1/50
+B. 1/64
+C. 1/40
+D. 1/80
+E. 1/3200
+10. Une femme est conductrice obligatoire pour la myopathie de Duchenne. Quel est le risque d'avoir une fille conductrice pour la même pathologie ?
+A. 1
+B. 1/2
+C. 1/4
+D. 1/16
+E. 1/32
+11. Dans la descendance d'un homme atteint d'hémophilie B :
+A. Tous les garçons sont atteints.
+B. Tous les garçons sont sains.
+C. La moitié des filles est malade.
+D. La moitié des filles est conductrice.
+E. Toutes les filles sont conductrices.
+12. Une femme atteinte d'une maladie autosomique récessive, se marie avec un homme hétérozygote pour la même pathologie. Quel est le risque de survenue de la maladie dans leur descendance ?
+A. 25%
+B. 50%
+C. 75%
+D. 100%
+E. 0%
+13. Quel est le coefficient de consanguinité du sujet IV1 ?
+! imm:211:0.19,0.37,0.48,0.50
+A. 1/4
+B. 1/8
+C. 1/16
+D. 1/32
+E. 1/64
+14. A quelle anomalie chromosomique correspond le caryotype 46,XY, del (2)(q21;qter) :
+A. Duplication chromosomique
+B. Inversion péricentrique du chromosome 2
+C. Inversion paracentrique du chromosome 2
+D. Délétion terminale au niveau du bras long du chromosome 2
+E. Délétion terminale au niveau du bras court du chromosome 2
+15. Vous recevez en consultation de génétique, un couple ayant une fille trisomique 21 par translocation robertsonienne (13;21) transmise par la mère. Quelle est la formule chromosomique de la mère (cette dernière a un phénotype normal) ?
+A. 46,XX
+B. 46,XX, rob (13;21)(q10;q10)
+C. 46,XX, rob (13;21)(q10;q10),+21
+D. 45,XX, rob (13;21)(q10;q10)
+E. 45,XX, rob (13;21)(q10;q10),+21
+16. Quelle est la formule chromosomique de la fille trisomique 21 (Suite QCM 15) ?
+A. 46,XX
+B. 46,XX,rob(13;21)(q10;q10)
+C. 46,XX, rob (13;21)(q10;q10),+21
+D. 45,XX, rob (13;21)(q10;q10)
+E. 45,XX,rob(13;21)(q10;q10),+21
+17. Quelles sont les 3 principales explorations (radiologiques et biologiques) à effectuer chez cette enfant trisomique 21 (Suite QCM 15) ?
+A. Le bilan thyroïdien
+B. L'échocœur.
+C. La tomodensitométrie cérébrale
+D. L'échographie rénale
+E. L'IRM cérébrale
+18. Quels sont les différents types de zygotes pouvant être conçus par ce couple (Suite QCM 15) ?
+A. Trisomie 13
+B. Trisomie 21
+C. Monosomie 13 à l'origine d'une fausse couche spontanée
+D. Monosomie 21 à l'origine d'une fausse couche spontanée
+E. zygote à caryotype normal
+19. Quelles sont les possibilités offertes à ce couple (Suite QCM 15) ?
+A. Avoir un enfant après diagnostic anténatal chromosomique.
+B. Avoir un enfant après diagnostic préimplantatoire.
+C. Avoir un enfant après diagnostic moléculaire indirect.
+D. Avoir un enfant après diagnostic moléculaire direct.
+E. Ne pas tenir compte du conseil génétique.
+20. Parmi les signes ci-dessous, lesquels sont retrouvés dans le syndrome de Prader-Willi ?
+A. L'obésité congénitale.
+B. L'obésité d'installation à partir de l'âge de 18 mois.
+C. L'hypotonie néonatale.
+D. Le pied en piolet.
+E. Le retard mental et les troubles psychiatriques (obsession pour la nourriture et les accès de colère).
+21. Quels sont les mécanismes génétiques impliqués dans la survenue du syndrome de Prader-Willi ?
+A. Une disomie uniparentale maternelle dans 25 à 30% des cas.
+B. Une disomie uniparentale paternelle dans 25 à 30% des cas.
+C. Une microdélétion du SNRPN maternel dans 70% des cas.
+D. Une microdélétion du SNRPN paternel dans 70% des cas.
+E. Une mutation du centre de l'empreinte dans 2 à 5% des cas.
+22. Quelle est l'exploration génétique à demander en première intention pour confirmer le diagnostic du syndrome de Prader-Willi ?
+A. L'hybridation in situ en fluorescence.
+B. Le caryotype constitutionnel postnatal.
+C. L'utilisation des marqueurs microsatellites.
+D. Le Séquençage.
+E. L'étude de la méthylation de la région proximale 15q par PCR ou southern blot.
+23. Quelle est l'exploration génétique à demander en deuxième intention pour mettre en évidence la disomie uniparentale impliquée dans le syndrome de Prader-Willi ?
+A. L'hybridation in situ en fluorescence.
+B. Le caryotype constitutionnel postnatal.
+C. L'utilisation des marqueurs microsatellites.
+D. Le Séquençage.
+E. L'étude de la méthylation de la région proximale 15q par PCR ou southern blot.
+24. Chez un sujet phénotypiquement normal dont le caryotype est à 46 chromosomes, quelles sont les anomalies que l'on peut observer ?
+A. Une délétion chromosomique
+B. Une inversion chromosomique
+C. Une translocation robertsonienne équilibrée
+D. Une translocation réciproque équilibrée
+E. Une trisomie libre
+25. Parmi les formules chromosomiques ci-dessous, lesquelles correspondent à des anomalies de structure ?
+A. 47,XX,+18
+B. 46,XY, del (9p)
+C. 46,XY,t(7;11),(q23;p23)
+D. 47,XXY
+E. 46,XY, dup (8)(p21p23)
+26. A propos du syndrome de Turner, quelle est la formule chromosomique associée à un retard mental ?
+A. 46,X,i(Xq)
+B. 46,X,del(Xq)
+C. 45,X/47,XXX/46,XX
+D. 46,X,r(X) « petit anneau ne contenant pas le gène XIST »
+E. 45,X
+27. Vous recevez en consultation de génétique un nourrisson de sexe masculin présentant un retard de croissance intra-utérin, une dysmorphie faciale en casque de guerrier grec et un syndrome malformatif. Quel diagnostic vous suspectez ?
+A. Syndrome de Down
+B. Syndrome de Patau
+C. Syndrome de Cri de chat
+D. Syndrome d'Edwards
+E. Syndrome de Wolf-Hirschhorn
+28. Quelle est l'anomalie chromosomique impliquée dans ce syndrome (suite QCM 27) ?
+A. 47,XY,+21
+B. 47,XY,+18
+C. 47,XY,+13
+D. Délétion 4p16
+E. Délétion 5p15
+29. Le caryotype constitutionnel sanguin chez ce patient revient normal. Quel test génétique de 2^ème intention allez-vous demander pour confirmer le diagnostic suspecté (suite QCM 27) ?
+A. La méthyl PCR
+B. Le southern blot
+C. L'hybridation in situ en fluorescence
+D. Le séquençage d'ADN
+E. L'utilisation des marqueurs microsatellites.
+30. Parmi les mécanismes ci-dessous, lequel est à l'origine des anomalies chromosomiques constitutionnelles de nombre en mosaïque :
+A. La digynie.
+B. La non disjonction mitotique post-zygotique.
+C. La non disjonction méiotique I.
+D. La non disjonction méiotique II.
+E. La dispermie.
+31. Vous recevez en consultation un nouveau né présentant une fente labio-palatine bilatérale, une microphtalmie, une hexadactylie et une holoprosencéphalie. Quel diagnostic vous suspectez ?
+A. Syndrome de Down
+B. Syndrome de Patau
+C. Syndrome de Cri de chat
+D. Syndrome d'Edwards
+E. Syndrome de Wolf-Hirschhorn
+32. A propos de la trisomie 18, quelles sont les propositions justes ?
+A. Le tableau clinique inclut un syndrome dysmorphique et malformatif.
+B. Elle est caractérisée par un bon pronostic vital (moyenne de survie au-delà de 20 ans).
+C. Dans 80% des cas la trisomie 18 est libre et homogène.
+D. Le caryotype des parents doit être réalisé quelle que soit la formule chromosomique de l'enfant trisomique 18.
+E. L'incidence est de l'ordre de 1/8000 naissances.
+33. Le sujet II 1 âgé de 15 ans, est adressé en consultation de génétique pour un retard mental modéré. Cliniquement, il présente une dysmorphie faciale incluant un visage allongé et des oreilles décollées. Quel est le diagnostic à évoquer ?
+! imm:214:0.27,0.523,0.51,0.635
+A. Syndrome de Down
+B. Syndrome de Patau
+C. Syndrome d'X Fragile
+D. Syndrome d'Edwards
+E. Syndrome de Wolf-Hirschhorn
+34. Pour compléter la triade de Martin et Bell chez ce patient (suite QCM 33), quel autre signe clinique doit-on rechercher ?
+A. La gynécomastie
+B. La macro-orchidie
+C. Les oreilles faunesques
+D. Le pied en piolet
+E. Une fente palatine
+35. Quel est le mode de transmission de ce syndrome évoqué (suite QCM 33) ?
+A. Multifactoriel
+B. Mitochondrial
+C. Récessif lié à l'X
+D. Dominant lié à l'X
+E. Autosomique dominant
+36. Quel est le risque de II2 d'être conductrice pour ce syndrome (suite QCM 33) ?
+A. 0%
+B. 1/8
+C. 1/4
+D. 1/2
+E. 100%
+37. La forme longiligne du syndrome de Klinefelter inclut ?
+A. Un hypogonadisme
+B. Un diamètre bitrochantérien > au diamètre biacromial
+C. Une répartition féminine de la pilosité
+D. Une infertilité
+E. Un risque du cancer du sein multiplié par 50
+38. Parmi les signes cliniques ci-dessous, lesquels doivent faire suspecter un syndrome de Turner ?
+A. Un pterygium colli
+B. Une hexadactylie
+C. Une implantation basse des cheveux dans le cou
+D. Un retard statural chez une fille
+E. Un cubitus valgus
+39. A propos du caryotype, quelles sont les propositions justes ?
+A. La classification des chromosomes s'effectue en fonction de la taille, l'indice centromérique et les bandes chromosomiques.
+B. Le caryotype est obtenu au stade de télophase.
+C. Il permet de mettre en évidence les mutations géniques.
+D. Il permet l'observation et la classification de l'ensemble des chromosomes d'une cellule au stade de métaphase ou de prométaphase.
+E. Il permet de mettre en évidence les anomalies chromosomiques de nombre ou de structure.
+40. Le conseil génétique est indiqué dans les situations suivantes :
+A. En cas d'âge maternel avancé
+B. En cas d'apparenté atteint
+C. En cas de consanguinité et d'endogamie
+D. Avant la réalisation d'une procréation médicalement assistée
+E. En cas d'antécédents de fausses couches et de morts nés
+41. Parmi les pathologies ci-dessous, lesquelles sont à transmission récessive liée à l'X ?
+A. Xéroderma pigmentosum
+B. Déficit en G6PD
+C. Daltonisme
+D. Syndrome de RETT
+E. Syndrome de Marfan
+42. A propos de l'hérédité mitochondriale, quelles sont les propositions justes ?
+A. On parle d'hétéroplasmie si tout l'ADN d'une mitochondrie est muté ou bien tout l'ADN est sain.
+B. C'est une hérédité mendélienne.
+C. Les mutations de l'ADN mitochondrial sont transmises par la mère.
+D. Les mutations de l'ADN mitochondrial sont responsables de pathologies neurologiques et neuromusculaires.
+E. Le tableau clinique est variable en fonction de l'âge et du tissu.
+43. A propos de la trisomie 13, quelles sont les formules chromosomiques nécessitant la réalisation du caryotype des parents ?
+A. 47,XY,+13
+B. 47,XY,+13/46,XY
+C. 46,XY, der (13;14)(q10;q10),+13
+D. 46,XX,der(13;15)(q10;q10),+13
+E. 46,XY,i(13)(q10),+13
+44. A propos du conseil génétique, quelle est la proposition fausse ?
+A. C'est une consultation spécialisée de médecine préventive.
+B. Il a pour but d'évaluer le risque de survenue ou de récurrence d'une pathologie
+C. Il doit être effectué en dehors d'une situation d'urgence.
+D. Les considérations éthiques et religieuses ne sont pas prises en considération dans la prise de décision.
+E. La prise de décision dépend de la gravité de la maladie et des possibilités thérapeutiques.
+45. Le conseil génétique est difficile à calculer en cas de :
+A. Trisomie 21 libre et homogène.
+B. Maladies par expansion de triplets
+C. Hétérogénéité génétique
+D. Pathologies acquises
+E. Maladies à empreinte parentale
+46. A propos des indications du caryotype constitutionnel chez l'adulte, quelle est la proposition fausse :
+A. La maladie abortive
+B. L'aménorrhée
+C. Les anomalies du spermogramme
+D. Les antécédents personnels et familiaux de morts fœtales ou de malformations récurrentes
+E. Un hypogonadisme d'origine haute
+47. A propos du diagnostic préconceptionnel, quelles sont les 2 propositions justes :
+A. Il est indiqué pour écarter les ovocytes porteurs d'anomalies de structure
+B. Il est indiqué pour écarter les ovocytes porteurs d'aneuploïdies
+C. Il est effectué pour écarter les ovocytes porteurs de mutations géniques
+D. C'est un test facile et non onéreux
+E. Il est basé sur une analyse génétique des 1^er et 2^ème globules polaires de l'ovocyte.
+48. A propos de la notion de conductrice obligatoire d'une maladie récessive liée à l'X, quelles sont les propositions justes ?
+A. La mère d'un garçon atteint d'une maladie récessive liée à l'X, mais n'ayant pas des antécédents familiaux est une conductrice obligatoire.
+B. La fille d'un homme atteint d'une maladie récessive liée à l'X est une conductrice obligatoire.
+C. Une femme ayant des antécédents familiaux d'une maladie récessive liée à l'X mais n'ayant pas encore donné naissance à un garçon atteint, est une conductrice obligatoire.
+D. Une femme ayant un garçon atteint et un frère atteint est une conductrice obligatoire.
+E. Une femme ayant un garçon atteint et un oncle maternel atteint est une conductrice obligatoire.
+49. Les 3 indications de l'utilisation de la FISH sur amniocytes en anténatal sont ?
+A. Le diagnostic des aneuploïdies (X,Y,13,18 et 21)
+B. Le diagnostic des maladies monogéniques
+C. Le diagnostic de sexe
+D. Le diagnostic du syndrome d'X Fragile
+E. Le diagnostic des syndromes microdélétionnels
+50. Concernant les moyens utilisés en diagnostic anténatal, quelle est la proposition fausse ?
+A. La biopsie de trophoblastes comporte un risque de fausse couche de 1 à 2%
+B. Le caryotype anténatal sur trophoblastes permet un diagnostic précoce à la 12 – 14^ème Semaine d'aménorrhée
+C. Le diagnostic moléculaire direct est réalisé si le gène est localisé mais non identifié
+D. Le caryotype anténatal sur amniocytes est réalisé à la 14 – 17^ème Semaine d'Aménorrhée
+E. L'échographie permet le diagnostic d'un syndrome malformatif

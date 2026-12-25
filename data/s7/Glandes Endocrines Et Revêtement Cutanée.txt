@@ -3988,7 +3988,7 @@ C] Est due à une atteinte virale du pancréas endocrine
 D] Est due à une anomalie de l'effet incrétine
 E] Est aggravé par l'augmentation de la réabsorption rénale du glucose
 
-Correction officielle - normal 2021 Q29 = A,D
+Correction officielle - normal 2021 Q29 = A,D,E
 
 # normal 2021 Q30 - Diabète
 
@@ -4524,7 +4524,7 @@ Correction officielle - ratt 2021 Q23 = B,D
 
 # ratt 2021 Q24 - Diabète
 
-24. Dans Le diabète de type l, les anticorps responsable du processus auto immuns sont :
+24. Dans Le diabète de type I, les anticorps responsable du processus auto immuns sont :
 
 A] Les anti-TPO
 B] Les anti-DNA
@@ -4632,7 +4632,7 @@ Correction officielle - ratt 2021 Q32 = A,B,C,E
 
 # ratt 2021 Q33 - les IST
 
-33. Patiente Fatiha âgée de 26 ans, mariée, vous consulte pour un prurit vulvaire et des leucorrhées, blanchâtres crémeuses avec des douleurs périnéales, dyspareunie, et brûlures mictionnelles. L'examen clinique retrouvait une muqueuse érythémateuse, érosive par endroits avec œdème de la muqueuse vulvo-vaginale. Ces lésions débordent sur la face cutanée des grandes lèvres et sur les plis inguinaux. Le diagnostic que vous évoquez en premier :
+33. Patiente Fatiha âgée de 26 ans, mariée, vous consulte pour un prurit vulvaire et des leucorrhées blanchâtres crémeuses avec des douleurs périnéales, dyspareunie, et brûlures mictionnelles. L'examen clinique retrouvait une muqueuse érythémateuse, érosive par endroits, recouverte de dépôts blanchâtres avec œdème de la muqueuse vulvo-vaginale. Ces lésions débordent sur la face cutanée des grandes lèvres et sur les plis inguinaux. Le diagnostic que vous évoquez en premier :
 
 A] Vulvovaginite herpétique
 B] Eczéma vulvaire
@@ -4652,7 +4652,7 @@ C] Est située sur la région céphalique chez le nouveau né
 D] Est traitée par des antibiotiques locaux
 E] Est localisée aux jambes chez la femme jeune
 
-Correction officielle - ratt 2021 Q34 = B,C
+Correction officielle - ratt 2021 Q34 = A,B,C
 
 # ratt 2021 Q35 - Mycoses
 
@@ -4878,7 +4878,7 @@ Correction officielle - normal 2020 Q2 = C,D,E
 
 3. Le diabète de type 2 :
 
-A] Atteint 0,6% de la population marocaine
+A] Atteint 10,6% de la population marocaine
 B] Est secondaire à une hypersécrétion des hormones de la corticosurrénale
 C] Est secondaire à une atteinte autoimmune du pancréas endocrine
 D] Est associé à une insulinorésistance et une diminution de l'effet incrétine
@@ -4932,7 +4932,7 @@ C] la réalisation systématique d'une échographie cervicale
 D] la classification de ce nodule selon le système BIRADS
 E] le recours à une cytoponction échoguidée systématique
 
-Correction officielle - normal 2020 Q7 = C
+Correction probable - normal 2020 Q7 = C
 
 # normal 2020 Q8 - Pathologie thyroïdienne
 
@@ -5236,7 +5236,7 @@ Correction officielle - normal 2020 Q32 = A,B,C,E
 
 # normal 2020 Q33 - Infections cutanées
 
-33. Mr Yassine âgé de 24 ans, tabagique, sans antécédent pathologique particulier, qui présente depuis 48 heures une éruption vésiculeuse sur un fond d'érythème, située sur le territoire sensitif cutané de la branche supérieure du nerf trijumeau (Vl). Quel diagnostic évoquez-vous en premier?
+33. Mr Yassine âgé de 24 ans, tabagique, sans antécédent pathologique particulier, qui présente depuis 48 heures une éruption vésiculeuse sur un fond d'érythème, située sur le territoire sensitif cutané de la branche supérieure du nerf trijumeau (V1). Quel diagnostic évoquez-vous en premier?
 
 A] Eczéma aigu du visage
 B] Primo-infection herpétique
@@ -5272,7 +5272,7 @@ Correction officielle - normal 2020 Q35 = D
 
 # normal 2020 Q36 - Infections cutanées
 
-36. Nourrisson Ayman, âgé de 16 mois, sans antécédent pathologique particulier, vous consulte pour une gingivostomatite et œdème labiale sans dépôts blanchâtre, avec une température à 39°C, adénopathie cervicale à droite. La maman présente des lésions crouteuses péribuccales. Vous retenez le diagnostic de primo-infection herpétique.Votre prise en charge doit contenir :
+36. Nourrisson Ayman, âgé de 16 mois, sans antécédent pathologique particulier, vous consulte pour une gingivostomatite et œdème labiale sans dépôts blanchâtre, avec une température à 39°C, adénopathie cervicale à droite. La maman présente des lésions crouteuses péribuccales. Vous retenez le diagnostic de primo-infection herpétique. Votre prise en charge doit contenir :
 
 A] Une recherche de déficit immunitaire primitif chez Ayman
 B] Un traitement topique chez la maman
@@ -6485,8 +6485,8 @@ Correction officielle - ratt 2019 Q35 = D
 A] Pénicilline M 2g par jour pendant 10 jours
 B] Érythromycine 500 mg par jour pendant 10 jours
 C] Roxithromycine 300 m par jour pendant 10 jours
-D] Griséofulvine lg par jour pendant 1 mois
-E] Griséofulvine lg par jour pendant 3 mois
+D] Griséofulvine 1 g par jour pendant 1 mois
+E] Griséofulvine 1 g par jour pendant 3 mois
 
 Correction officielle - ratt 2019 Q36 = A
 
@@ -6604,7 +6604,7 @@ Correction officielle - ratt 2019 Q45 = B
 
 A] Non contagieuse
 B] Due au HSV2
-C] Plus discrète cliniquement chez I’homme que chez la femme
+C] Plus discrète cliniquement chez l'homme que chez la femme
 D] contre-indique l’accouchement par voie basse
 E] Associée à des signes généraux
 

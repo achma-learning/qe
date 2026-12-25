@@ -1,0 +1,132 @@
+% T|2016-2017;4|Epreuve de Génétique|4^ème année – Session Juin 2017|~(L'épreuve comporte 20 QCM + 3 cas cliniques)
+1. La constitution génétique du gamète, du zygote ou de l'individu est appelée :
+A. Phénotype
+B. Allèle
+C. Locus
+D. Gène
+E. Génotype
+2. Parmi les formules chromosomiques suivantes, laquelle correspond à un fœtus tétraploïde ?
+A. 46,XX
+B. 48,XXXY
+C. 69,XXY
+D. 92,XXYY
+E. 23,Y
+3. La version ou la forme différente d'un gène est appelée :
+A. Phénotype
+B. Allèle
+C. Locus
+D. Gène
+E. Génotype
+4. Le syndrome de cri de chat chez un garçon correspond à quelle formule chromosomique ?
+A. 46,XX,del(4p)
+B. 46,XY, del (5p)
+C. 46,XY, del (5p)
+D. 46,XY, del (16p)
+E. 46,XY, del (7)(q31.1q32)
+5. Concernant les formules chromosomiques ci-dessous retrouvées chez des enfants malades, laquelle nécessite la réalisation du caryotype des parents ?
+A. 47,XY,+13
+B. 47,XY,+21/46,XY
+C. 46,XY,t(9;17)(q23,p11)
+D. 45,XY, der (14;21)
+E. 47,XYY
+6. La mucoviscidose est une maladie autosomique récessive dont l'incidence est de 1/2500. Quelle est la fréquence des hétérozygotes ?
+A. 1/50
+B. 1/25
+C. 1/40
+D. 1/250
+E. 1/200
+7. La galactosémie est une maladie autosomique récessive dont la fréquence des hétérozygotes est 1/100. Quel est le risque d'avoir un enfant atteint si les parents ne sont pas apparentés ?
+A. 1/4
+B. 1/2
+C. 1/100 x 1/100 = 1/10000
+D. 1/100 x 1/100 x 1/4 = 1/40000
+E. 1/100 x 1/100 x 1/2 = 1/20000
+8. Si un hétérozygote pour la galactosémie se marie avec sa cousine germaine, quel est le risque d'avoir un enfant atteint ?
+A. 1/4
+B. 1/2
+C. 1/16
+D. 1/32
+E. 1/48
+9. Parmi les signes cliniques ci-dessous, lesquels doivent faire rechercher un syndrome de Turner ?
+A. Un pterygium colli chez une fille
+B. Une coarctation de l'aorte chez une fille
+C. Un retard statural chez une fille
+D. Un lymphœdème du dos des mains et des pieds chez un nouveau né de sexe masculin
+E. Une aménorrhée
+10. Vous recevez en consultation un nouveau né présentant une hypotrophie, des oreilles faunesques, un chevauchement des doigts, des pieds en piolet et un syndrome malformatif. Quel diagnostic vous suspectez ?
+A. Le syndrome de Down
+B. Le syndrome d'Edwards
+C. Le syndrome de Patau
+D. Le syndrome de Wolf-Hirschhorn
+E. Le syndrome de cri de chat
+11. A propos des mutations silencieuses, quelles sont les propositions justes ?
+A. Elles peuvent être dues à un changement au niveau de l'ADN non codant
+B. Les mutations silencieuses ont un retentissement phénotypique
+C. Elles peuvent correspondre à des mutations récessives à l'état homozygote
+D. Elles peuvent correspondre à des mutations iso-sémantiques
+E. Elles peuvent correspondre à des mutations récessives à l'état hétérozygote
+12. Parmi les formules chromosomiques ci-dessous, laquelle ou lesquelles évoquent un syndrome de Klinefelter ?
+A. 47,XXY
+B. 47,XXY/46,XY
+C. 49,XXXXY
+D. 48,XXXY
+E. 47,XYY
+13. Le caryotype constitutionnel est indiqué chez l'enfant dans les situations suivantes :
+A. Retard psychomoteur.
+B. Maladies cassantes
+C. Anomalies de la différenciation sexuelle
+D. Syndrome dysmorphique
+E. Retard mental
+14. Le diagnostic moléculaire indirect est indiqué en anténatal :
+A. Pour le diagnostic des maladies monogéniques
+B. Pour le diagnostic des anomalies chromosomiques
+C. Si le gène est localisé mais non identifié
+D. Si la mutation est non identifiée chez la famille
+E. En l'existence de plusieurs mutations le long d'un gène
+15. A propos du conseil génétique, quelles sont les propositions justes ?
+A. Le conseil génétique est une consultation spécialisée de médecine prédictive.
+B. Le conseil génétique peut être effectué en situation d'urgence
+C. La prise de décision dépend du risque estimé et de la gravité de la maladie.
+D. Le conseil génétique a pour but de préciser le diagnostic
+E. Le conseil génétique a pour but de préciser le mode de transmission et le pronostic
+16. A propos des mécanismes de survenue d'une triploïdie, quelles sont les propositions justes ?
+A. La non disjonction mitotique
+B. La digynie
+C. La non disjonction méiotique I
+D. La dispermie
+E. La diplospermie
+17. Les indications de l'utilisation de la FISH sur amniocytes en anténatal sont ?
+A. Le diagnostic de sexe
+B. Le diagnostic des maladies monogéniques
+C. Le diagnostic des aneuploïdies (X,Y,13,18 et 21)
+D. Le diagnostic de la myopathie de Duchenne
+E. Le diagnostic des syndromes microdélétionnels
+18. Le conseil génétique est facile à calculer en cas :
+A. Syndrome d'X fragile
+B. Anomalies monogéniques
+C. Maladie mitochondriale
+D. Maladies acquises
+E. Hétérogénéité génétique
+19. A propos du syndrome de Klinefelter, quelles sont les propositions justes ?
+A. La gynécomastie fait partie du tableau clinique
+B. Le risque du cancer du sein est multiplié par 50
+C. L'hypogonadisme fait partie du tableau clinique
+D. Il inclut une répartition féminine de la pilosité
+E. L'X supplémentaire est d'origine maternelle dans 100% des cas
+20. La mise en évidence des délétions intragéniques impliquées dans la myopathie de Duchenne se fait par :
+A. PCR digestion
+B. PCR multiplex
+C. Caryotype
+D. Hybridation in situ en fluorescence
+E. Séquençage d'ADN
+@ Cas clinique 1 :
+~ Vous recevez en consultation de génétique, un couple ayant un garçon trisomique 21 par translocation robertsonienne (13;13) transmise par la mère.
+~ a) Ecrivez la formule chromosomique de la mère.¶b) Ecrivez la formule chromosomique de l'enfant.¶c) Quels sont les différents types de zygotes pouvant être conçus par ce couple.¶d) Ce même couple souhaite avoir une descendance normale. Que devez vous leur conseiller.
+@ Cas clinique 2
+! imm:188:0.15,0.07,0.80,0.28
+~ Les sujets II1, III2, III4 et III7 sont atteints d'une Hémophilie B.
+~ a) D'après cet arbre généalogique, quel est le mode de transmission de cette pathologie ? Justifiez votre réponse.¶b) Quel est le risque de II2 et II5 d'être conductrices ? Justifiez votre réponse.¶c) Quel est le risque de III5 d'être conductrice ? Justifiez votre réponse.¶d) Quel est le risque de III5 d'avoir un garçon atteint d'hémophilie ? Justifiez votre réponse.
+@ Cas clinique 3 :
+! imm:188:0.15,0.53,0.58,0.65
+~ Le sujet II 3 âgé de 15 ans est adressé en consultation de génétique pour un retard mental modéré. Cliniquement, il présente une dysmorphie faciale incluant un visage allongé et une macro-orchidie. Vous suspectez un syndrome de l'X fragile.
+~ a) Pour compléter la triade diagnostique de Martin Bell chez ce patient, quel autre signe clinique doit-on rechercher ?¶b) Quel est le mode de transmission du syndrome de l'X Fragile ?¶c) Quel est le type de mutation moléculaire retrouvé dans le syndrome d'X fragile ?¶d) Un caryotype effectué chez ce patient n'a pas mis en évidence de site fragile au niveau du chromosome X. Ce résultat permet-il d'exclure le diagnostic de l'X fragile (Justifiez votre réponse)¶e) Quel autre examen peut-on demander afin de confirmer le diagnostic chez le sujet II3¶f) Quel est le risque de II1 d'être conductrice pour le syndrome d'X fragile ? Justifiez votre réponse.

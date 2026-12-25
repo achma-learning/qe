@@ -1683,7 +1683,7 @@ Correction officielle - ratt 2025 Q37 = B,E
 
 A] Permet l'étude des pressions vésicales lors du remplissage et de la vidange
 B] Permet de diagnostiquer une baisse de la compliance vésicale
-C] Permet de déceler des pics d'hypertension vésicale
+C] Permet de déceler des pics d'hyperpression vésicale
 D] Permet de déceler une hypertonie sphinctérienne
 E] N'est pas utile pour le diagnostic d'une dyssynergie vésico-sphinctérienne
 
@@ -2036,7 +2036,7 @@ Correction officielle - Normal 2025 Q16 = A,E
 A] Hématurie microscopique familiale
 B] Atrophie rénale brutale en quelques jours
 C] Surdité de perception chez un jeune adulte
-D] HTA sévère d'apparition récente à 30 ans
+D] HTA sévère d'apparition récente à 70 ans
 E] Colique néphrétique
 
 Correction officielle - Normal 2025 Q17 = A,C
@@ -2115,7 +2115,7 @@ Correction officielle - Normal 2025 Q23 = A,B
 
 # Normal 2025 Q24 - Nephro diabétique
 
-24. Un homme de 55 ans, diabétique de type 2, sous metformine lg par jour, présente une albuminurie persistante à 45 mg/mmol et un DFG estimé à 75 mL/min/1,73 m2. Quelles sont les premières mesures recommandées
+24. Un homme de 55 ans, diabétique de type 2, sous metformine 1g par jour, présente une albuminurie persistante à 45 mg/mmol et un DFG estimé à 75 mL/min/1,73 m2. Quelles sont les premières mesures recommandées
 
 A] Prescrire un inhibiteur du SGLT2
 B] Proposer une éducation thérapeutique ciblée
@@ -3175,7 +3175,7 @@ C] une anomalie fonctionnelle de l'arbre urinaire
 D] un sujet diabétique
 E] une anomalie organique de l'arbre urinaire.
 
-Correction probable - Juin 2024 Q11 = A,C,D,E
+Correction probable - Juin 2024 Q11 = A,C,E
 
 # Juin 2024 Q12 - Anurie obstructive
 
@@ -3259,7 +3259,7 @@ C] doit chercher d'éventuelles étiologies de la maladie lithiasique.
 D] comprends des examens biologiques sanguins et urinaires.
 E] joue un rôle essentiel dans la prise en charge du patient lithiasique.
 
-Correction probable - Juin 2024 Q18 = C,D,E
+Correction probable - Juin 2024 Q18 = B,C,D,E
 
 # Juin 2024 Q19 - Incontinence urinaire
 
@@ -3271,7 +3271,7 @@ C] par urgenturie est précédée ou accompagnée d'urgence mictionnelle.
 D] peut survenir chez l'homme en rétention chronique d'urine.
 E] est diagnostiquée cliniquement
 
-Correction probable - Juin 2024 Q19 = A,B,C,D,E
+Correction probable - Juin 2024 Q19 = A,B,C,E
 
 # Juin 2024 Q20 - Cancérologies
 
@@ -3295,7 +3295,7 @@ C] permet de classer les patients en très symptomatiques entre 20 et 35.
 D] permet de classer les patients en peu symptomatiques entre 8 et 19.
 E] ne permet pas de suggérer une corrélation entre le degré des symptômes et le volume de la prostate.
 
-Correction probable - Juin 2024 Q21 = C,D,E
+Correction probable - Juin 2024 Q21 = C,E
 
 # Juin 2024 Q22 - Incontinence urinaire
 
@@ -3331,7 +3331,7 @@ C] L'extension tumorale est très rapide.
 D] Le traitement peut être conservateur dans une grande majorité des cas.
 E] Des marges chirurgicales négatives lors de la biopsie sont d'une nécessité absolue.
 
-Correction probable - Juin 2024 Q24 = A,D
+Correction probable - Juin 2024 Q24 = D,E
 
 # Juin 2024 Q25 - Cancérologies
 
@@ -3355,7 +3355,7 @@ C] Donne un tableau clinique de pyélonéphrite aiguë récidivante aseptique tr
 D] Est toujours diagnostiquée par la mise en évidence du bacille tuberculeux dans les urines.
 E] Nécessite un bilan lésionnel par une uro-tomodensitométrie.
 
-Correction probable - Juin 2024 Q26 = A,B,C,E
+Correction probable - Juin 2024 Q26 = A,B,E
 
 # Juin 2024 Q27 - GNA
 
@@ -3367,7 +3367,7 @@ C] un âge supérieur à 14 ans
 D] une hématurie macroscopique
 E] une anurie pendant plus de 3 jours
 
-Correction probable - Juin 2024 Q27 = A,E
+Correction probable - Juin 2024 Q27 = C,E
 
 # Juin 2024 Q28 - GNA
 
@@ -3379,7 +3379,7 @@ C] le repos au lit
 D] un régime normo salé
 E] la restriction hydrique
 
-Correction probable - Juin 2024 Q28 = A,C,E
+Correction probable - Juin 2024 Q28 = A,B,C
 
 # Juin 2024 Q29 - Glomerulonephrite membrano proliferatif
 
@@ -3391,7 +3391,7 @@ C] les anomalies de la voie alterne du complément
 D] les dépôts de complexes immuns monoclonaux
 E] une IgA 1 circulante anormale
 
-Correction probable - Juin 2024 Q29 = A,B,C,D
+Correction probable - Juin 2024 Q29 = A,C,D
 
 # Juin 2024 Q30 - Glomerulonephrite extra membraneuse
 
@@ -3415,7 +3415,7 @@ C] les anticalcineurines
 D] le rituximab
 E] les bolus de méthylprednisolone
 
-Correction probable - Juin 2024 Q31 = A,E
+Correction probable - Juin 2024 Q31 = A
 
 # Juin 2024 Q32 - Nephro a igA
 
@@ -3439,7 +3439,7 @@ C] le virus de l'immunodéficience humaine
 D] les hépatites virales
 E] la cirrhose alcoolique
 
-Correction probable - Juin 2024 Q33 = B,D
+Correction probable - Juin 2024 Q33 = C,E
 
 # Juin 2024 Q34 - HSF
 
@@ -3451,7 +3451,7 @@ C] le parvovirus B19
 D] l'obésité
 E] les anomalies génétiques des protéines podocytaires
 
-Correction probable - Juin 2024 Q34 = A,B,D,E
+Correction probable - Juin 2024 Q34 = A,B,C,D,E
 
 # Juin 2024 Q35 - HSF
 
@@ -3475,7 +3475,7 @@ C] augmentation de la créatinine sérique de plus de 3 mg/l en 48 heures
 D] L’augmentation de la créatinine sérique de plus de 50% en 7 jours
 E] une polyurie pendant plus de 6 heures
 
-Correction probable - Juin 2024 Q36 = A,B,C
+Correction probable - Juin 2024 Q36 = B,C,D
 
 # Juin 2024 Q37 - Néphropathie tubulo interstitiel
 
@@ -3499,7 +3499,7 @@ C] Amylose
 D] Hémolyse
 E] Métastases osseuses
 
-Correction probable - Juin 2024 Q38 = A
+Correction probable - Juin 2024 Q38 = A,C,D
 
 # Juin 2024 Q39 - Néphropathie tubulo interstitiel
 
@@ -3523,7 +3523,7 @@ C] Hydronéphrose bilatérale
 D] La goutte
 E] Diabète
 
-Correction probable - Juin 2024 Q40 = A,E
+Correction probable - Juin 2024 Q40 = A,D
 
 # Juin 2024 Q41 - Nephro lupique
 
@@ -3631,7 +3631,7 @@ C] Est représentée par les angéites nécrosantes dans 10% des cas
 D] Nécessite un traitement immunosuppresseur associé à une corticothérapie
 E] Nécessite un traitement par corticothérapie seule
 
-Correction probable - Juin 2024 Q49 = A,C,D
+Correction probable - Juin 2024 Q49 = A,D
 
 # Juin 2024 Q50 - Glomerunephrite extra capillaire
 
@@ -3659,7 +3659,7 @@ C] Donne un tableau clinique de pyélonéphrite aiguë récidivante aseptique tr
 D] Est toujours diagnostiquée par la mise en évidence du bacille tuberculeux dans les urines.
 E] Nécessite un bilan lésionnel par une uro-tomodensitométrie.
 
-Correction probable - Novembre 2024 Q1 = A,B,C,E
+Correction probable - Novembre 2024 Q1 = A,B,E
 
 # Novembre 2024 Q2 - Cancérologies
 
@@ -3695,7 +3695,7 @@ C] L'extension tumorale est très rapide.
 D] Le traitement peut être conservateur dans une grande majorité des cas.
 E] Des marges chirurgicales négatives lors de la biopsie sont d'une nécessité absolue.
 
-Correction probable - Novembre 2024 Q4 = A,D
+Correction probable - Novembre 2024 Q4 = D,E
 
 # Novembre 2024 Q5 - Infection urinaire
 
@@ -3707,7 +3707,7 @@ C] une anomalie fonctionnelle de l'arbre urinaire.
 D] un sujet diabétique.
 E] une anomalie organique de l'arbre urinaire.
 
-Correction probable - Novembre 2024 Q5 = A,C,D,E
+Correction probable - Novembre 2024 Q5 = A,C,E
 
 # Novembre 2024 Q6 - Anurie obstructive
 
@@ -3827,7 +3827,7 @@ C] permet de classer les patients en très symptomatiques entre 20 et 35.
 D] permet de classer les patients en peu symptomatiques entre 8 et 19.
 E] ne permet pas de suggérer une corrélation entre le degré des symptômes et le volume de la prostate.
 
-Correction probable - Novembre 2024 Q15 = C,D,E
+Correction probable - Novembre 2024 Q15 = C,E
 
 # Novembre 2024 Q16 - Incontinence urinaire
 
@@ -3935,7 +3935,7 @@ C] doit chercher d'éventuelles étiologies de la maladie lithiasique.
 D] comprend des examens biologiques sanguins et urinaires.
 E] joue un rôle essentiel dans la prise en charge du patient lithiasique.
 
-Correction probable - Novembre 2024 Q24 = C,D,E
+Correction probable - Novembre 2024 Q24 = B,C,D,E
 
 # Novembre 2024 Q25 - Incontinence urinaire
 
@@ -3947,7 +3947,7 @@ C] par urgenturie est précédée ou accompagnée d'urgence mictionnelle.
 D] peut survenir chez l'homme en rétention chronique d'urine.
 E] est diagnostiquée cliniquement.
 
-Correction probable - Novembre 2024 Q25 = A,B,C,D,E
+Correction probable - Novembre 2024 Q25 = A,B,C,E
 
 # Novembre 2024 Q26 - Cancérologies
 
@@ -3971,7 +3971,7 @@ C] le parvovirus B19
 D] l'obésité
 E] les anomalies génétiques des protéines podocytaires
 
-Correction probable - Novembre 2024 Q27 = A,B,D,E
+Correction probable - Novembre 2024 Q27 = A,B,C,D,E
 
 # Novembre 2024 Q28 - Glomerunephrite extra capillaire
 
@@ -3995,7 +3995,7 @@ C] Amylose.
 D] Hémolyse.
 E] Métastases osseuses.
 
-Correction probable - Novembre 2024 Q29 = A
+Correction probable - Novembre 2024 Q29 = A,C,D
 
 # Novembre 2024 Q30 - MRC
 
@@ -4007,7 +4007,7 @@ C] Hydronéphrose bilatérale.
 D] La goutte.
 E] Diabète.
 
-Correction probable - Novembre 2024 Q30 = A,E
+Correction probable - Novembre 2024 Q30 = A,D
 
 # Novembre 2024 Q31 - GNA
 
@@ -4019,7 +4019,7 @@ C] un âge supérieur à 14 ans
 D] une hématurie macroscopique
 E] une anurie pendant plus de 3 jours
 
-Correction probable - Novembre 2024 Q31 = A,E
+Correction probable - Novembre 2024 Q31 = C,E
 
 # Novembre 2024 Q32 - Amylose
 
@@ -4055,7 +4055,7 @@ C] les anomalies de la voie alterne du complément
 D] les dépôts de complexes immuns monoclonaux
 E] une IgA 1 circulante anormale
 
-Correction probable - Novembre 2024 Q34 = A,B,C,D
+Correction probable - Novembre 2024 Q34 = A,C,D
 
 # Novembre 2024 Q35 - Néphropathie tubulo interstitiel
 
@@ -4115,7 +4115,7 @@ C] le virus de l'immunodéficience humaine
 D] les hépatites virales
 E] la cirrhose alcoolique
 
-Correction probable - Novembre 2024 Q39 = B,D
+Correction probable - Novembre 2024 Q39 = C,E
 
 # Novembre 2024 Q40 - Nephro lupique
 
@@ -4139,7 +4139,7 @@ C] les anticalcineurines
 D] le rituximab
 E] les bolus de méthylprednisolone
 
-Correction probable - Novembre 2024 Q41 = A,E
+Correction probable - Novembre 2024 Q41 = A
 
 # Novembre 2024 Q42 - Nephro diabétique
 
@@ -4163,7 +4163,7 @@ C] le repos au lit
 D] un régime normo salé
 E] la restriction hydrique
 
-Correction probable - Novembre 2024 Q43 = A,C,E
+Correction probable - Novembre 2024 Q43 = A,B,C
 
 # Novembre 2024 Q44 - Nephro diabétique
 
@@ -4235,7 +4235,7 @@ C] l'augmentation de la créatinine sérique de plus de 3 mg/l en 48 heures
 D] l'augmentation de la créatinine sérique de plus de 50% en 7 jours
 E] une polyurie pendant plus de 6 heures
 
-Correction probable - Novembre 2024 Q49 = A,B,C
+Correction probable - Novembre 2024 Q49 = B,C,D
 
 # Novembre 2024 Q50 - Nephro héréditaire
 
@@ -5907,7 +5907,7 @@ Correction officielle - Juin 2023 Q37 = A,B,C,D
 
 # Juin 2023 Q38 - RVR
 
-38. Une jeune patiente âgée de 25 ans consulte pour un reflux vésico-urétral droit unilatéral persistant et des douleurs récidivantes au niveau lombaire. La cystographie objective une opacification urétérale et pyélo-calicielle avec une dilatation modérée des cavités rénales. Ce reflux vésico-urétral est classé :
+38. Une jeune patiente âgée de 25 ans consulte pour un reflux vésico-rénal droit unilatéral persistant et des douleurs récidivantes au niveau lombaire. La cystographie objective une opacification urétérale et pyélo-calicielle avec une dilatation modérée des cavités rénales. Ce reflux vésico-rénal est classé :
 
 A] Stade 1
 B] Stade 2
@@ -7781,8 +7781,8 @@ Correction officielle - Mai 2021 Q42 = A,B,C,E
 
 43. Le bilan de première intention à demander chez un homme infertile comprend :
 
-A] Testostéronémie
-B] LDH
+A] LDH
+B] Testostéronémie
 C] Échographie scrotale
 D] FSH
 E] Spermogramme
@@ -8109,7 +8109,7 @@ Correction officielle - Juin 2021 Q19 = B,C,D
 
 20. L'insuffisance rénale aiguë se définit par:
 
-A] Une augmentation de la créatinine sérique de plus de 3 mg.l en 48 heures
+A] Une augmentation de la créatinine sérique de plus de 3 mg/l en 48 heures
 B] Une baisse du débit de filtration glomérulaire pendant plus de 3 mois
 C] Une augmentation de la créatinine sérique de plus de 50% pendant plus de 7 jours
 D] Une baisse de la diurèse de plus de 0.5 ml.kg.h pendant plus de 6 heures
@@ -8136,8 +8136,8 @@ Correction officielle - Juin 2021 Q21 = A,E
 A] Lithiases rénales
 B] Amylose
 C] Diabète
-D] HTA
-E] Polykystose autosomique dominante
+D] Polykystose autosomique dominante
+E] HTA
 
 Correction officielle - Juin 2021 Q22 = D
 
@@ -8618,8 +8618,8 @@ Correction officielle - Juin 2020 Q11 = B,D,E
 12. Les causes de l'insuffisance rénale aiguë parenchymateuse sont :
 
 A] La nécrose tubulaire aiguë
-B] La glomérulonéphrite extracapillaire
-C] L'insuffisance rénale aiguë fonctionnelle
+B] L'insuffisance rénale aiguë fonctionnelle
+C] La glomérulonéphrite extracapillaire
 D] L'insuffisance rénale aiguë obstructive
 E] La néphrite interstitielle aiguë
 
@@ -9319,7 +9319,7 @@ Correction officielle - Septembre 2020 Q19 = A,B,C,E
 
 A] L'augmentation de la créatinine sérique de plus de 50% en 48 heures
 B] Une diurèse inférieure à 0.5 ml.kg.h pendant plus de 6 heures
-C] L'augmentation de la créatinine sérique de plus de 3 mg.l en 48 heures
+C] L'augmentation de la créatinine sérique de plus de 3 mg/l en 48 heures
 D] L'augmentation de la créatinine sérique de plus de 50% en 7 jours
 E] Une polyurie pendant plus de 6 heures
 
@@ -9699,7 +9699,7 @@ C] Permet de classer les patients en très symptomatiques entre 20 et 35
 D] Permet de classer les patients en peu symptomatiques entre 8 et 19
 E] Ne Permet pas de suggérer une corrélation entre le degré des symptômes et le volume de la prostate
 
-Correction probable - Mai 2019 Q2 = A,C,D,E
+Correction probable - Mai 2019 Q2 = A,C,E
 
 # Mai 2019 Q3 - HBP
 
@@ -9735,7 +9735,7 @@ C] Hypertrophie bénigne de la prostate
 D] Cancer de la prostate
 E] Tumeur de la voie excrétrice supérieure
 
-Correction probable - Mai 2019 Q5 = B,E
+Correction probable - Mai 2019 Q5 = A,B,E
 
 # Mai 2019 Q6 - Cancérologies
 
@@ -10155,7 +10155,7 @@ C] Se traduit par une maculopathie pigmentaire
 D] Se traduit par une hématurie macroscopique récidivante
 E] Est une excellente indication à la transplantation rénale à partir de donneur vivant.
 
-Correction probable - Mai 2019 Q40 = B,C,E
+Correction probable - Mai 2019 Q40 = B,C,D
 
 # Mai 2019 Q41 - GNA
 

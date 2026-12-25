@@ -1,0 +1,19 @@
+% V|2014-2015;5|EPREUVE DE MEDECINE COMMUNAUTAIRE, SANTE PUBLIQUE ET ECONOMIE DE LA SANTE|SESSION JUIN 2015
+@ Partie I
+~ Cette section est notée sur 12 points. Le temps imparti pour cette section est de 40 minutes. Répondez sur la double feuille blanche
+1. (1 point) Quelles sont les implications de la définition de la santé présentée par l'organisation mondiale de la santé pour la pratique médicale ?
+2. (1 point) Citez deux catégories de déterminants de la santé pouvant être associés à la survenue d'une coronaropathie, en donnant un exemple précis pour chaque catégorie.
+3. (3 points) Un nouveau test biologique pour poser le diagnostic d'une maladie M a été mis au point récemment. Pour le valider, ce test a été appliqué à une population de 2500 personnes. La prévalence de cette maladie au sein de cette population est de 10%. Le test a une sensibilité de 80% et une spécificité de 60%.¶3.1. Calculer et interpréter la valeur prédictive d'un résultat positif (VPP) et la valeur prédictive d'un résultat négatif (VPN)¶3.2. Si ce test biologique est appliqué à une autre population où la prévalence de la maladie est de 20%, que se passera-t-il aux indices de validité du test ? (sans faire de calcul)¶A. La spécificité va augmenter¶B. La sensibilité va diminuer¶C. La VPN va augmenter¶D. La VPN va diminuer¶E. La VPP va augmenter¶F. La VPP va diminuer¶G. La VPP et la VPN ne vont pas changer¶3.3. Indiquez 2 situations pratiques pour privilégier le choix d'un test sensible.
+4. (1 point) Parmi les propositions suivantes, laquelle ou lesquelles est (sont) vraie(s) ?
+A. Dans une étude de cohorte, les sujets participant à l'étude doivent être indemnes de la maladie à l'étude au moment de l'inclusion
+B. Un risque relatif inférieur à 1 indique que le facteur d'exposition étudié pourrait être un facteur protecteur contre la maladie étudiée
+C. Dans une étude cas-témoins, les participants sont sélectionnés selon la présence ou l'absence de la maladie étudiée
+D. La randomisation dans les essais cliniques permet de rendre comparables les participants à l'étude
+E. Toutes les propositions sont justes
+5. (4 points)¶5.1. Qu'est-ce qu'une intervention en santé ?¶5.2. Citez et expliquez brièvement les types d'interventions en santé selon le moment d'intervention par rapport à l'histoire naturelle de la maladie.¶5.3. Dans le département de santé publique, on doit participer aux efforts pour la lutte contre le tabagisme. Proposez une intervention de promotion de la santé dans ce sens et précisez l'approche que vous adopterez (en se référant à la charte d'Ottawa).¶5.4. Citez trois acteurs qui seront impliqués dans votre intervention et le rôle correspondant à chacun.
+6. (2 points) Des chercheurs ont mené une étude cas-témoins pour explorer la relation entre la consommation de graisses animales et l'obésité abdominale. Dans cette étude, l'odds ratio était de 1,8 avec un intervalle de confiance à 95% de [1,1 ; 2,4].¶6.1. Comment interpréter ce résultat ?¶6.2. A partir de ce résultat, les auteurs affirment que « la consommation de graisses animales est une cause de l'obésité abdominale ». Que pensez-vous de cette affirmation ? Justifiez votre réponse.
+@ Partie II
+~ Cette section est notée sur 08 points. Le temps imparti pour cette section est de 20 minutes. Répondez sur la double feuille rose
+1. (2 points) Quelles sont les mesures à préconiser lors d'une suspicion de 4 cas de méningite communautaire survenant dans deux classes d'une école primaire ?
+2. (3 points) Quelles sont les mesures nutritionnelles et d'hygiène à préconiser à un patient qui a fait une intoxication alimentaire
+3. (3 points) Quelle prise en charge pour un homme de 40 ans directeur d'une agence bancaire présentant un syndrome métabolique (HDL à 0,35 g/l ; HTA à 140/95, une GAJ 1,3 g/l et HbA1c à 6% ; un tour de taille à 115 cm et un IMC à 31 kg/m²).

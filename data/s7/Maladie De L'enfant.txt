@@ -683,7 +683,7 @@ C] Tachycardie
 D] Fréquence respiratoire supérieure à 60 cycles par minutes
 E] Toutes les réponses sont justes
 
-Correction officielle - normal 2025 Q5 = [pending]
+Correction officielle - normal 2025 Q5 = A,B,C,D,E (Annulée)
 
 # normal 2025 Q6 - Gastroentérologie pédiatrique
 
@@ -1299,7 +1299,7 @@ C] La ceftriaxone 4 g par jour
 D] La ceftriaxone en deux prise par jour
 E] La ceftriaxone en une prise par jour.
 
-Correction officielle - normal 2024 Q6 = [pending]
+Correction officielle - normal 2024 Q6 = Annulée
 
 # normal 2024 Q7 - Déficit immunitaire
 
@@ -2279,7 +2279,7 @@ Correction officielle - Ratt 2024 Q37 = B,C,E
 
 # Ratt 2024 Q38 - Urologie pédiatrique
 
-38. Un garçon de 14 ans est admis aux urgences pour une grosse bourse gauche douloureuse évoluant 2 heures avant l'admission associée à des vomissements
+38. Un garçon de 4 ans est admis aux urgences pour une grosse bourse gauche douloureuse évoluant 2 heures avant l'admission associée à des vomissements
 
 A] Vous demandez une échographie scrotale.
 B] Vous pensez à un hydrocèle gauche.
@@ -2287,7 +2287,7 @@ C] Vous réalisez une Trans illumination.
 D] Vous pensez à une torsion du cordon spermatique.
 E] Vous demandez une scintigraphie scrotale.
 
-Correction officielle - Ratt 2024 Q38 = A,C,D
+Correction officielle - Ratt 2024 Q38 = C,D
 
 # Ratt 2024 Q39 - Chirurgie digestive et abdominale pédiatrique
 
@@ -2459,7 +2459,7 @@ C] Le Klebsiella pneumoniae
 D] Le streptocoque B
 E] L'Escherichia Coli
 
-Correction probable - Octobre 2024 Q2 = D,E
+Correction probable - Octobre 2024 Q2 = B,C,D,E
 
 # Octobre 2024 Q3 - Réanimation et soins immédiats du nouveau-né
 
@@ -2471,7 +2471,7 @@ C] L'EEG d'amplitude
 D] L'EEG standard.
 E] La gazométrie sanguine.
 
-Correction probable - Octobre 2024 Q3 = B,E
+Correction probable - Octobre 2024 Q3 = C,E
 
 # Octobre 2024 Q4 - Réanimation et soins immédiats du nouveau-né
 
@@ -2483,7 +2483,7 @@ C] Des bruits hydro-aériques à gauche
 D] Un souffle amphorique à droite.
 E] Diminution des murmures vésiculaires à droite.
 
-Correction probable - Octobre 2024 Q4 = A,C,E
+Correction probable - Octobre 2024 Q4 = A,C
 
 # Octobre 2024 Q5 - Pathologies infectieuses et métaboliques du nouveau-né
 
@@ -2495,7 +2495,7 @@ C] L'hypothyroïdie.
 D] Déficit en G6PD.
 E] Déficit en alpha 1 antitrypsine.
 
-Correction probable - Octobre 2024 Q5 = A,B,D
+Correction probable - Octobre 2024 Q5 = A,D
 
 # Octobre 2024 Q6 - Les convulsions néonatales
 
@@ -2543,7 +2543,7 @@ C] Un bilan biologique
 D] Une échographie cardiaque
 E] Une échographie transfontanellaire
 
-Correction probable - Octobre 2024 Q9 = D
+Correction probable - Octobre 2024 Q9 = B
 
 # Octobre 2024 Q10 - Cardiologie néonatale et du nourrisson
 
@@ -2891,7 +2891,7 @@ C] Un flessum extra articulaire de la hanche
 D] Une radiographie du rachis lombaire standard souvent normale
 E] Une hypofixation à la scintigraphie osseuse
 
-Correction probable - Octobre 2024 Q38 = A,B,D
+Correction probable - Octobre 2024 Q38 = A,B,C
 
 # Octobre 2024 Q39 - Orthopédie pédiatrique
 
@@ -3013,17 +3013,16 @@ E] Une sténose ulcéreuse bulbaire.
 
 Correction probable - Octobre 2024 Q48 = C
 
-# Octobre 2024 Q49 - Hormonothérapie
+# Octobre 2024 Q49 - Chirurgie digestive et abdominale pédiatrique
+49. Quel examen paraclinique demandez-vous ?
 
-49. L'hormonothérapie des cancers :
+A] Un abdomen sans préparation orthostatique.
+B] Une vérification de la perméabilité de l'œsophage.
+C] Une échographie abdominale.
+D] Une fibroscopie digestive haute.
+E] Un abdomen sans préparation couché.
 
-A] S'adresse aux cancers hormonodépendants  
-B] Permet d'agir par effet cytotoxique et cytostatique en même temps  
-C] Est un traitement efficace pour tous les cancers du sein  
-D] Peut consister en l'administration de certaines hormones (effet additif)  
-E] Ne présente aucun risque sur les patients  
-
-Correction probable - Octobre 2024 Q49 = A,D
+Correction probable - Octobre 2024 Q49 = C
 
 # Octobre 2024 Q50 - Malformations congénitales
 
@@ -3679,7 +3678,7 @@ C] L'absence du contaminateur intra-familial
 D] La fréquence des formes extra-pulmonaires
 E] La rareté des formes ganglionnaires
 
-Correction officielle - Normal 2023 Q3 = A
+Correction officielle - Normal 2023 Q3 = A,D
 
 # Normal 2023 Q4 - La fièvre
 
@@ -3959,7 +3958,7 @@ Correction officielle - Normal 2023 Q26 = A,B,C
 
 # Normal 2023 Q27 - Hématologie et oncologie pédiatrique
 
-27. L'examen clinique a montré un ictère conjonctival, une splénomégalie à 6 cm du rebord costal gauche, une hépatomégalie à 3 cm du rebord costal droit. L'hémogramme a montré: hémoglobine = 6,4 g/dl, VGM = 52 FI; CCMH = 23,3. Plaquettes= 450 000/mm3, Globules blancs = 8329 PNN = 3973, Ly = 3590, Eosino = 83, Baso = 92, Mono =591. Le diagnostic le plus à évoquer :
+27. L'examen clinique a montré un ictère conjonctival, une splénomégalie à 6 cm du rebord costal gauche, une hépatomégalie à 3 cm du rebord costal droit. L'hémogramme a montré: hémoglobine = 3,4 g/dl, VGM = 52 FI; CCMH = 23,3. Plaquettes= 450 000/mm3, Globules blancs = 8329 PNN = 3973, Ly = 3590, Eosino = 83, Baso = 92, Mono =591. Le diagnostic le plus à évoquer :
 
 A] Une anémie par carence en fer
 B] Une drépanocytose
@@ -4263,7 +4262,7 @@ Correction officielle - Normal 2022 Q1 = A,D
 
 # Normal 2022 Q2 - Réanimation et soins immédiats du nouveau-né
 
-2. II faut anticiper la réanimation d'un nouveau-né à la salle de naissance devant les situations suivantes :
+2. Il faut anticiper la réanimation d'un nouveau-né à la salle de naissance devant les situations suivantes :
 
 A] En cas de retard de croissance intra-utérin.
 B] En cas d'oligoamnios ou polyhydramnios
@@ -4999,7 +4998,7 @@ Correction officielle - Normal 2021 Q12 = C,D
 
 # Normal 2021 Q13 - pneumologie pédiatrique
 
-13. Une dyspnée obstructive respiratoire du nourrisson peut être en rapport avec :
+13. Une dyspnée obstructive inspiratoire du nourrisson peut être en rapport avec :
 
 A] Une acidocétose diabétique.
 B] Une laryngite aiguë.
@@ -5091,7 +5090,7 @@ C] Le pronostic dépend de la précocité de l'antibiothérapie
 D] Le traitement se base seulement sur l'antibiothérapie
 E] Risque de se compliquer de surdité.
 
-Correction officielle - Normal 2021 Q20 = B,C
+Correction officielle - Normal 2021 Q20 = B,C,E
 
 # Normal 2021 Q21 - Déficit immunitaire
 
@@ -5263,7 +5262,7 @@ Correction officielle - Normal 2021 Q34 = A,E
 
 # Normal 2021 Q35 - Chirurgie digestive et abdominale pédiatrique
 
-35. Un enfant de 15 jours de sexe masculin est amené aux urgences pour l'apparition de vomissements verdâtres, avec arrêt de transit depuis 6h, La grossesse sans incidents, l'accouchement par voie basse sans complications. A la naissance, l'examen du pédiatre ne trouve aucune anomalie.L'examen note un enfant apyrétique, hypotonique, temps de recoloration normal, pas de signe de déshydratation avec un abdomen d'aspect normal.Une radiographie est faite et montre deux niveaux hydroaériques centraux. Vous pensez à quel diagnostic :
+35. Un enfant de 15 jours de sexe masculin est amené aux urgences pour l'apparition de vomissements verdâtres, avec arrêt de transit depuis 6h, La grossesse sans incidents, l'accouchement par voie basse sans complications. A la naissance, l'examen du pédiatre ne trouve aucune anomalie. L'examen note un enfant apyrétique, hypotonique, temps de recoloration normal, pas de signe de déshydratation avec un abdomen d'aspect normal. Une radiographie est faite et montre deux niveaux hydroaériques centraux. Vous pensez à quel diagnostic :
 
 A] Une atrésie duodénale
 B] Une sténose duodénale
@@ -6531,7 +6530,7 @@ Correction probable - Juin 2019 Q39 = C
 
 # Juin 2019 Q40 - Urologie pédiatrique
 
-40. Un nourrisson de 4 mois est amené en consultation pour une grosse bourse gauche, évoluant depuis la naissance. Après examen, le diagnostic retenu est une hydrocèle gauche non communicante.Quels éléments ont permis de retenir ce diagnostic et d'éliminer les autres pathologies du canal péritonéo-vaginal ?
+40. Un nourrisson de 4 mois est amené en consultation pour une grosse bourse gauche, évoluant depuis la naissance. Après examen, le diagnostic retenu est une hydrocèle gauche non communicante. Quels éléments ont permis de retenir ce diagnostic et d'éliminer les autres pathologies du canal péritonéo-vaginal ?
 
 A] La liberté de l'orifice inguinal profond.
 B] Le siège scrotal de la tuméfaction.
@@ -6567,7 +6566,7 @@ Correction probable - Juin 2019 Q42 = D
 
 # Juin 2019 Q43 - Chirurgie digestive et abdominale pédiatrique
 
-43. Un nouveau-né âgé 15jours sans ATCD particulier est amené aux urgences:car il a commencé à vomir bilieux depuis 12 heures avec un arrêt du transit . la maman .est inquiète il n'a jamais vomis avant. Son examen note des signes de déshydratation, une température normale des constantes vitales normales, abdomen non distendu.Votre diagnostic le plus probable est :
+43. Un nouveau-né âgé 15jours sans ATCD particulier est amené aux urgences: car il a commencé à vomir bilieux depuis 12 heures avec un arrêt du transit . la maman .est inquiète il n'a jamais vomis avant. Son examen note des signes de déshydratation, une température normale des constantes vitales normales, abdomen non distendu. Votre diagnostic le plus probable est :
 
 A] Péritonite méconiale
 B] Volvulus sur mésentère commun
@@ -6775,7 +6774,7 @@ Correction officielle - Normal 2018 Q9 = D
 
 # Normal 2018 Q10 - Néphrologie pédiatrique
 
-10. Un garçon de 6 ans se présente pour une glomérulonéphrite aiguë post infectieuse. Quelle est ,parmi les manifestations suivantes celle qui est constante :
+10. Un garçon de 6 ans se présente pour une glomérulonéphrite aiguë post infectieuse. Quelle est, parmi les manifestations suivantes celle qui est constante :
 
 A] L'œdème aiguë du poumon
 B] L'hypertension artérielle
@@ -6791,7 +6790,7 @@ Correction officielle - Normal 2018 Q10 = D
 
 A] Il faut vérifier sa fonction rénale en urgence
 B] Il faut perfuser du furosémide en urgence
-C] II faut programmer une ponction biopsie rénale
+C] Il faut programmer une ponction biopsie rénale
 D] Il faut chercher un syndrome néphrotique
 E] Il peut s'agir d'une glomérulonéphrite aiguë compliquée
 
@@ -7456,7 +7455,7 @@ Correction probable - Ratt 2018 Q15 = B
 A] Une maladie des membranes hyalines
 B] Une inhalation méconiale
 C] Une tétralogie de fallot
-D] Une Transposition ,des gros vaisseaux
+D] Une Transposition, des gros vaisseaux
 E] Une atrésie tricuspide
 
 Correction probable - Ratt 2018 Q16 = D
@@ -7925,7 +7924,7 @@ Correction officielle - Normal 2017 Q4 = A,B,C,E
 
 5. Un nouveau-né présente un ictère à bilirubine libre (indirecte) ; quels sont les étiologies probables :
 
-A] Une incompatibilité dans Ie·système Rhésus.
+A] Une incompatibilité dans le système Rhésus.
 B] Une incompatibilité dans le système OAB.
 C] Un syndrome d'Alagile.
 D] Une hypothyroïdie congénitale.
@@ -8046,7 +8045,7 @@ Correction officielle - Normal 2017 Q14 = A,C,D
 15. Quels sont les propositions exactes concernant le traitement de la méningite tuberculeuse :
 
 A] Le schéma thérapeutique est de 2RHZE/10RH
-B] Le schéma thérapeutique est:de 2RHZ/10RH
+B] Le schéma thérapeutique est: de 2RHZ/10RH
 C] Le schéma thérapeutique est de 2RHZE/4RH
 D] La dose maximale de l'isoniazide est de 300 mg/J
 E] La rifampicine et dosée à la dose de 15 mg/Kg/J

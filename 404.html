@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page introuvable</title>
+<script>
+// The exam PDFs moved from docs/examens-<sem>/ to poly/pdf/<sem>/ (December 2026): keep the links people already shared.
+// GitHub Pages serves this file for any missing address, so paths are rebuilt from the address, not relative.
+(function () {
+  var m = location.pathname.match(/^(.*\/)docs\/examens-(s\d+)\/([^\/]+\.pdf)$/);
+  if (m) location.replace(m[1] + 'poly/pdf/' + m[2] + '/' + m[3] + location.search + location.hash);
+})();
+</script>
+<style>body{font:17px/1.6 system-ui,sans-serif;margin:15vh auto;max-width:30em;padding:0 1.2em;color:#222;background:#fff}@media (prefers-color-scheme:dark){body{color:#ddd;background:#15171b}a{color:#8ab4ff}}</style>
+</head>
+<body>
+<h1>Page introuvable</h1>
+<p>Cette adresse n'existe pas ou a changé.</p>
+<p><a id="h" href="./">Retour à l'accueil</a></p>
+<script>
+// On github.io the site lives in the first folder of the address (/qe/).
+document.getElementById('h').href = /\.github\.io$/.test(location.hostname) ? '/' + location.pathname.split('/')[1] + '/' : '/';
+</script>
+</body>
+</html>

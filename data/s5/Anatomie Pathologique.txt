@@ -1514,7 +1514,7 @@ C] L'anticorps anti cytokératine oriente vers un lymphome
 D] L'anticorps anti TTF1 peut orienter vers une origine pulmonaire seule
 E] Est réalisée sur un tissu fixé et inclus en paraffine
 
-Correction officielle - Normal 2024 Q24 = B,D
+Correction officielle - Normal 2024 Q24 = B,E
 
 # Normal 2024 Q25 - Introduction à la pathologie tumorale
 
@@ -2509,7 +2509,7 @@ C] Inhibe l'autolyse et la putréfaction
 D] N'est pas nécessaire dans la préparation des échantillons anatomo-pathologique
 E] Permet de conserver la structure cellulaire et tissulaire, aussi proche de l'état vivant
 
-Correction probable - Exceptionnelle 2024 Q7 = A,C,E
+Correction probable - Exceptionnelle 2024 Q7 = A,B,C,E
 
 # Exceptionnelle 2024 Q8 - Techniques en anatomie pathologique
 
@@ -2533,7 +2533,7 @@ C] Montre une croissance autonome et indépendante de la tumeur primitive
 D] Leurs voies de dissémination sont différentes de la tumeur primitive
 E] Peuvent être révélatrice de la tumeur primitive
 
-Correction probable - Exceptionnelle 2024 Q9 = B,C,E
+Correction probable - Exceptionnelle 2024 Q9 = B,C,D,E
 
 # Exceptionnelle 2024 Q10 - Métastases
 
@@ -2653,7 +2653,7 @@ C] Toujours kystique
 D] Échappent aux règles biologiques de la croissance cellulaire
 E] Régresse et disparaît à l'arrêt du stimulus
 
-Correction probable - Exceptionnelle 2024 Q19 = D
+Correction probable - Exceptionnelle 2024 Q19 = A,D
 
 # Exceptionnelle 2024 Q20 - Introduction à la pathologie tumorale
 
@@ -2713,7 +2713,7 @@ C] Contient des vaisseaux sanguins, des lymphocytes et des nerfs
 D] Est sous la dépendance du tissu tumoral
 E] Présente les caractères génétiques de la cellule tumorale en cas de cancer héréditaire
 
-Correction probable - Exceptionnelle 2024 Q24 = B,C,D
+Correction probable - Exceptionnelle 2024 Q24 = B,C,D,E
 
 # Exceptionnelle 2024 Q25 - Introduction à la pathologie tumorale
 
@@ -2893,7 +2893,7 @@ C] Une lésion caséo-folliculaire
 D] Une caverne fibreuse
 E] Une caverne à paroi exsudative
 
-Correction probable - Exceptionnelle 2024 Q39 = D,E
+Correction probable - Exceptionnelle 2024 Q39 = D
 
 # Exceptionnelle 2024 Q40 - La cicatrisation
 
@@ -3341,7 +3341,7 @@ C] La cellule NK
 D] La cellule de Wirchow
 E] Le mastocyte X
 
-Correction officielle - 2023 N Q26 = B
+Correction officielle - 2023 N Q26 = Annulée
 
 # 2023 N Q27 - L’inflammation granulomateuse
 
@@ -5265,7 +5265,7 @@ C] Des mastocytes
 D] Des polynucléaires
 E] Des plaquettes
 
-Correction officielle - 2020 N Q36 = C
+Correction officielle - 2020 N Q36 = D
 
 # 2020 N Q37 - L’inflammation granulomateuse
 
@@ -5911,13 +5911,13 @@ Correction officielle - 2019 N Q39 = D
 
 40. Cette capacité est caractéristique :
 
-A] Des macrophages
-B] Des fibroblastes
-C] Des mastocytes
-D] Des plaquettes
-E] Des lymphocytes
+A] Des lymphocytes
+B] Des macrophages
+C] Des fibroblastes
+D] Des mastocytes
+E] Des plaquettes
 
-Correction officielle - 2019 N Q40 = A
+Correction officielle - 2019 N Q40 = B
 
 # 2019 N Q41 - L'inflammation
 
@@ -6173,7 +6173,7 @@ C] Fibrose
 D] Augmentation du rapport nucléocytoplasmique
 E] Amylose
 
-Correction officielle - 2019 R Q11 = A,C,D
+Correction officielle - 2019 R Q11 = A,B,D
 
 # 2019 R Q12 - Introduction à la pathologie tumorale
 
@@ -6313,9 +6313,9 @@ Correction officielle - 2019 R Q22 = A,B,C,D
 
 A] Veineuse
 B] Lymphatique
-C] Artérielle
-D] Péri-nerveuse
-E] Canalaire
+C] Canalaire
+D] Artérielle
+E] Péri-nerveuse
 
 Correction officielle - 2019 R Q23 = B
 
@@ -6528,7 +6528,7 @@ Correction officielle - 2019 R Q40 = D
 41. Concernant l'évolution des lésions tuberculeuses, les 2 voies possibles d'évolution d'une lésion caséo-folliculaire sont; Les cellules épithélioïdes
 
 A] Le follicule simple
-B] l a caverne fibreuse
+B] la caverne fibreuse
 C] La caverne caséo-folliculaire
 D] La lésion caséo-fibreuse
 E] La caverne à paroi exsudative
@@ -6717,7 +6717,7 @@ C] L'utilisation de récipients adéquats
 D] Le Bouin pour la réalisation d'une étude de biologie moléculaire ultérieure
 E] Un conditionnement des pièces opératoires pleines en feuillet de livre
 
-Correction officielle - 2018 N Q6 = A,C,D,E
+Correction officielle - 2018 N Q6 = A,B,C,E
 
 # 2018 N Q7 - Généralités sur les tumeurs bénignes
 
@@ -7183,7 +7183,7 @@ A] Le Complément
 B] Les Kinines
 C] Les·prostaglandines
 D] L'Histamine
-E] Le facteur Il de Hageman
+E] Le facteur II de Hageman
 
 Correction officielle - 2018 N Q45 = A,B,E
 
@@ -7225,7 +7225,7 @@ Correction officielle - 2018 N Q48 = C,D,E
 
 # 2018 N Q49 - L'inflammation
 
-49. Parmi les, ce!Iules suivantes, quelle est celle qui caractérise l’inflammation aiguë ?
+49. Parmi les cellules suivantes, quelle est celle qui caractérise l’inflammation aiguë ?
 
 A] le lymphocyte
 B] le Polynucléaires neutrophile
@@ -7477,7 +7477,7 @@ C] Est un tissu tumoral
 D] Est un Tissu provenant de l'hôte
 E] Est présent dans les carcinomes in situ
 
-Correction officielle - 2017 N Q19 = A,B,C,D,E
+Correction officielle - 2017 N Q19 = A,D
 
 # 2017 N Q20 - Stroma tumorale
 
@@ -7825,7 +7825,7 @@ C] A l'hépatite virale C
 D] A Actinomycose
 E] A l'Human Papillomavirus HPV
 
-Correction officielle - 2017 N Q48 = D
+Correction officielle - 2017 N Q48 = E
 
 # 2017 N Q49 - L’inflammation spécifique
 
