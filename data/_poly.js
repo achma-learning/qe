@@ -7,12 +7,12 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s6/S6_Examens_Pathologie-Cardiovasculaire_Texte.pdf",
-     "pages": 236,
+     "pages": 237,
      "mo": 9.9
     },
     "original": {
      "file": "docs/examens-s6/S6_Examens_Pathologie-Cardiovasculaire.pdf",
-     "pages": 207,
+     "pages": 208,
      "mo": 31.9
     }
    },
@@ -27,13 +27,13 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s6/S6_Examens_Pathologie-Digestive_Texte.pdf",
-     "pages": 205,
+     "pages": 206,
      "mo": 5.8
     },
     "original": {
      "file": "docs/examens-s6/S6_Examens_Pathologie-Digestive.pdf",
-     "pages": 198,
-     "mo": 27.9
+     "pages": 199,
+     "mo": 28.0
     }
    },
    "sessions": 24,
@@ -47,13 +47,13 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s6/S6_Examens_Pathologie-Respiratoire_Texte.pdf",
-     "pages": 178,
-     "mo": 7.8
+     "pages": 179,
+     "mo": 7.9
     },
     "original": {
      "file": "docs/examens-s6/S6_Examens_Pathologie-Respiratoire.pdf",
-     "pages": 181,
-     "mo": 44.6
+     "pages": 182,
+     "mo": 44.7
     }
    },
    "sessions": 22,
@@ -69,13 +69,13 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s7/S7_Examens_Dermatologie-Endocrinologie_Texte.pdf",
-     "pages": 139,
-     "mo": 4.2
+     "pages": 140,
+     "mo": 4.3
     },
     "original": {
      "file": "docs/examens-s7/S7_Examens_Dermatologie-Endocrinologie.pdf",
-     "pages": 131,
-     "mo": 8.2
+     "pages": 132,
+     "mo": 8.3
     }
    },
    "sessions": 15,
@@ -89,12 +89,12 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s7/S7_Examens_Hematologie-Oncologie_Texte.pdf",
-     "pages": 139,
+     "pages": 140,
      "mo": 4.3
     },
     "original": {
      "file": "docs/examens-s7/S7_Examens_Hematologie-Oncologie.pdf",
-     "pages": 127,
+     "pages": 128,
      "mo": 7.6
     }
    },
@@ -109,12 +109,12 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s7/S7_Examens_Maladies-Enfant_Texte.pdf",
-     "pages": 157,
-     "mo": 4.4
+     "pages": 158,
+     "mo": 4.5
     },
     "original": {
      "file": "docs/examens-s7/S7_Examens_Maladies-Enfant.pdf",
-     "pages": 154,
+     "pages": 155,
      "mo": 8.2
     }
    },
@@ -129,13 +129,13 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s7/S7_Examens_Neurologie-Neurochirurgie_Texte.pdf",
-     "pages": 180,
+     "pages": 181,
      "mo": 4.9
     },
     "original": {
      "file": "docs/examens-s7/S7_Examens_Neurologie-Neurochirurgie.pdf",
-     "pages": 178,
-     "mo": 8.4
+     "pages": 179,
+     "mo": 8.5
     }
    },
    "sessions": 21,
@@ -151,13 +151,13 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s8/S8_Examens_Anatomie-Pathologique_Texte.pdf",
-     "pages": 199,
+     "pages": 200,
      "mo": 6.1
     },
     "original": {
      "file": "docs/examens-s8/S8_Examens_Anatomie-Pathologique.pdf",
-     "pages": 170,
-     "mo": 12.2
+     "pages": 171,
+     "mo": 12.3
     }
    },
    "sessions": 27,
@@ -171,12 +171,12 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s8/S8_Examens_Appareil-Locomoteur_Texte.pdf",
-     "pages": 186,
+     "pages": 187,
      "mo": 6.2
     },
     "original": {
      "file": "docs/examens-s8/S8_Examens_Appareil-Locomoteur.pdf",
-     "pages": 183,
+     "pages": 184,
      "mo": 12.2
     }
    },
@@ -191,12 +191,12 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s8/S8_Examens_Immunopathologie-Genetique_Texte.pdf",
-     "pages": 278,
-     "mo": 10.9
+     "pages": 279,
+     "mo": 11.0
     },
     "original": {
      "file": "docs/examens-s8/S8_Examens_Immunopathologie-Genetique.pdf",
-     "pages": 265,
+     "pages": 266,
      "mo": 17.0
     }
    },
@@ -213,12 +213,12 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s9/S9_Examens_ORL-Ophtalmo-Maxillo_Texte.pdf",
-     "pages": 212,
-     "mo": 6.6
+     "pages": 214,
+     "mo": 4.4
     },
     "original": {
      "file": "docs/examens-s9/S9_Examens_ORL-Ophtalmo-Maxillo.pdf",
-     "pages": 211,
+     "pages": 212,
      "mo": 25.6
     }
    },
@@ -233,13 +233,13 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s9/S9_Examens_Gyneco-Obstetrique_Texte.pdf",
-     "pages": 201,
-     "mo": 5.9
+     "pages": 204,
+     "mo": 4.2
     },
     "original": {
      "file": "docs/examens-s9/S9_Examens_Gyneco-Obstetrique.pdf",
-     "pages": 206,
-     "mo": 34.3
+     "pages": 207,
+     "mo": 34.4
     }
    },
    "sessions": 25,
@@ -253,12 +253,12 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s9/S9_Examens_Sante-Mentale_Texte.pdf",
-     "pages": 225,
-     "mo": 7.4
+     "pages": 231,
+     "mo": 5.3
     },
     "original": {
      "file": "docs/examens-s9/S9_Examens_Sante-Mentale.pdf",
-     "pages": 225,
+     "pages": 226,
      "mo": 29.9
     }
    },
@@ -273,13 +273,13 @@ window.QE_POLY = {
    "versions": {
     "texte": {
      "file": "docs/examens-s9/S9_Examens_Urgences-Rea-Plastique-Palliatifs_Texte.pdf",
-     "pages": 205,
-     "mo": 5.8
+     "pages": 215,
+     "mo": 4.3
     },
     "original": {
      "file": "docs/examens-s9/S9_Examens_Urgences-Rea-Plastique-Palliatifs.pdf",
-     "pages": 177,
-     "mo": 27.7
+     "pages": 178,
+     "mo": 27.8
     }
    },
    "sessions": 23,

@@ -8,7 +8,7 @@ from concurrent.futures import ProcessPoolExecutor
 import numpy as np, pymupdf
 from PIL import Image
 from scipy import ndimage as nd
-import scans
+import scans, validation
 SEM, W = sys.argv[1], pathlib.Path(sys.argv[2]).resolve()
 ICI = pathlib.Path(__file__).resolve().parent; RAC = ICI.parent.parent; DOC = RAC/f'docs/examens-{SEM}'
 sys.path.insert(0, str(ICI/SEM))
@@ -29,6 +29,7 @@ PARTIES = getattr(entetes, 'PARTIES', {}) # intertitres du sujet : [(première q
 NIV = getattr(sessions, 'NIVEAU', 5)      # année d'études
 LEGENDES = getattr(entetes, 'LEGENDES', {})   # {(module, titre, question): note sous l'énoncé}, ex. figure absente du scan
 COURS = 2                                 # page « Programme du module », juste après le sommaire
+GUIDE = 3                                 # page « Guide de validation », juste après le programme
 nbq = lambda s: 42 if s['note'] == 'F' else s.get('n', 50)
 A4 = (595.28, 841.89); ECH = .925; HAUT = 40   # page d'origine entière, réduite à 92,5 % pour laisser les bandeaux
 F = '/usr/share/fonts/opentype/inter/'; FR, FB = F+'Inter-Medium.otf', F+'Inter-Bold.otf'
@@ -282,7 +283,7 @@ def h_grille(mod, s, g, Q):
 def h_sommaire(mod, L, total, tx=False):
     AN = [re.search(r'20\d\d', e['titre'])[0] for e in L]
     M = MODULES[mod]; n = len(L); h = min(24.2, 610/(n+1)); prec = None
-    rows = f'<tr class=pg><td class=an></td><td class=t>Programme du module<small>liste des cours</small></td><td colspan=2><a class=bt href="https://aller.a/{COURS}">Liste des cours<b>{COURS}</b></a></td></tr>'
+    rows = f'<tr class=pg><td class=an></td><td class=t>Le module<small>programme et règles de validation</small></td><td><a class=bt href="https://aller.a/{COURS}">Cours<b>{COURS}</b></a></td><td><a class=bt href="https://aller.a/{GUIDE}">Guide de validation<b>{GUIDE}</b></a></td></tr>'
     for i, e in enumerate(L):
         an = re.search(r'20\d\d', e['titre'])[0]; new = an != prec; prec = an
         c = f'<a class="bt pl" href="https://aller.a/{e["pc"]}">{e["lc"]}<b>{e["pc"]}</b></a>' if e['pc'] else '<span class="bt no">Pas de corrigé</span>'
@@ -324,10 +325,13 @@ li i{{flex:none;width:8.5pt;height:8.5pt;border:.8pt solid #000;border-radius:1.
 .ft{{margin-top:auto;border-top:.6pt solid #000;padding-top:5pt;font-size:7.2pt;line-height:1.5}}'''
     return css, f'''<div class=p><h1>Programme du module</h1><div class=s>{esc(M["nom"])} &nbsp;·&nbsp; {NIV}<sup>e</sup> année, semestre {SEM[1:]} &nbsp;·&nbsp; {N} cours</div>{c}
 <div class=ft>Case à cocher : cours révisé. Nombre à droite : questions tombées sur ce cours dans les {len({q["exam"] for q in Q})} sessions de la banque QE ({an[0]}–{an[-1]}), classement fait par QE ; une question peut compter pour deux cours. Intitulés du programme de la FMPM.</div></div>'''
+def h_guide(mod):
+    M = MODULES[mod]; qr = (ICI/'commun/qr-feuille.svg').read_text()
+    return validation.corps(SEM, mod, M, NIV, lecons(M['cle']), esc, qr)
 def pdfs(jobs, d):
     """jobs {nom: (css, corps)} -> d/nom.pdf via Chromium"""
     d.mkdir(exist_ok=True)
-    for n, (c, b) in jobs.items(): pathlib.Path(d/f'{n}.html').write_text(f'<!doctype html><html lang=fr><meta charset=utf-8><style>{CSS if n not in ("sommaire", "programme") else CSS0}{c}</style>{b}')
+    for n, (c, b) in jobs.items(): pathlib.Path(d/f'{n}.html').write_text(f'<!doctype html><html lang=fr><meta charset=utf-8><style>{CSS if n not in ("sommaire", "programme", "guide") else CSS0}{c}</style>{b}')
     js = "const{chromium}=require('playwright');(async()=>{const b=await chromium.launch();for(const n of %s){const p=await b.newPage();await p.goto('file://%s/'+n+'.html');await p.evaluate(()=>document.fonts.ready);await p.pdf({path:'%s/'+n+'.pdf',preferCSSPageSize:true,printBackground:true});await p.close()}await b.close()})()" % (json.dumps(list(jobs)), d, d)
     subprocess.run(['node', '-e', js], check=True)
 
@@ -381,9 +385,9 @@ def construit(mod, pool, tx=False):
         if s['src']:
             for p in s['pages']:
                 if isinstance(p, str): jobs[f'r{i}'] = ('', h_page(mod, p.split(':', 1)[1], Q))
-    jobs['programme'] = h_programme(mod, Q); pdfs(jobs, d)
+    jobs['programme'] = h_programme(mod, Q); jobs['guide'] = h_guide(mod); pdfs(jobs, d)
     norm = lambda src, p: (src, *(p if isinstance(p, tuple) else (p, 0)))
-    plan = []; L = []; n = COURS+1; scanl = []
+    plan = []; L = []; n = GUIDE+1; scanl = []
     for i, s in enumerate(M['sessions']):
         ps = n; su = [('PDF', f'r{i}', 0) if isinstance(p, str) else norm(s['src'], p) for p in s['pages']] if s['src'] else [('PDF', f's{i}', k) for k in range(len(pymupdf.open(d/f's{i}.pdf')))]
         co = [] if not s['corr'] else [('PDF', f'c{i}', k) for k in range(len(pymupdf.open(d/f'c{i}.pdf')))] if s['g'] else [norm(s['corr'].split(':')[0], int(s['corr'].split(':')[1]))]
@@ -394,21 +398,23 @@ def construit(mod, pool, tx=False):
         N = nbq(s); k = sum(v[1] != 'na' for v in s['g'].values()) if s['g'] else N; assert k, s['titre']
         prob = s['g'] and {v[1] for v in s['g'].values()} == {'prob'}
         lc = 'Corrigé proposé' if s.get('recopie') == 'propose' else 'Corrigé recopié' if s.get('recopie') else 'Corrigé' if k == N and not prob else 'Corrigé probable' if prob else f'Partiel {k}/{N}'
-        rem = {'T': 'sujet recomposé', 'R': 'sujet recomposé', 'R1': 'sujet recomposé', 'F': 'fragments recomposés', 'M1': 'questions 1 à 12 manquantes', 'M2': 'questions 26 à 34 manquantes', 'M3': 'questions 38 à 50 manquantes', 'Q': 'rédactionnel'}.get(s['note'], '')
+        rem = {'T': 'sujet recomposé', 'R': 'sujet recomposé', 'R1': 'sujet recomposé', 'F': 'fragments recomposés', 'M1': 'questions 1 à 12 manquantes', 'M2': 'questions 26 à 34 manquantes', 'M3': 'questions 38 à 50 manquantes', 'M4': 'questions 27 à 33 manquantes', 'Q': 'rédactionnel'}.get(s['note'], '')
         if s.get('recopie'): rem = 'corrigé d’étudiants' if s['recopie'] == 'propose' else 'corrigé recopié, non officiel'
         if s['src'] and any(isinstance(p, str) for p in s['pages']): rem = 'une page recomposée'
-        if s['g'] and s['corr'] != 'texte' and (s['src'] or s.get('scan')): rem = 'grille recomposée'
+        if s['g'] and s['corr'] != 'texte' and (s['src'] or s.get('scan')) and not str(s['note']).startswith('M'): rem = 'grille recomposée'
         if tx and s['src']: rem = 'scan' + (' · '+rem if rem else '')
         L.append(dict(titre=s['titre'], ps=ps, pc=pc, lc=lc, rem=rem))
-    total = n-1; pro = pymupdf.open(d/'programme.pdf'); assert len(pro) == 1, 'programme > 1 page'; pdfs({'sommaire': h_sommaire(mod, L, total, tx)}, d)
+    total = n-1; pro = pymupdf.open(d/'programme.pdf'); assert len(pro) == 1, 'programme > 1 page'; gui = pymupdf.open(d/'guide.pdf'); assert len(gui) == 1, 'guide > 1 page'; pdfs({'sommaire': h_sommaire(mod, L, total, tx)}, d)
     som = pymupdf.open(d/'sommaire.pdf'); assert len(som) == 1, 'sommaire > 1 page'
     out = pymupdf.open(); out.insert_pdf(som, links=False)
     for _ in range(total-1): out.new_page(width=A4[0], height=A4[1])
     for l in som[0].get_links():
         out[0].insert_link({'kind': pymupdf.LINK_GOTO, 'from': l['from'], 'page': int(l['uri'].rstrip('/').rsplit('/', 1)[1])-1, 'to': pymupdf.Point(0, 0)})
     img = dict(zip(scanl, pool.map(nettoie, scanl, chunksize=4))); ouv = {}
-    out[COURS-1].show_pdf_page(out[COURS-1].rect, pro, 0); habille(out[COURS-1], M, 'Programme du module', 'Liste des cours', COURS, total, None)
-    for no, (s, t, k, nb, x, ps, pc) in enumerate(plan, COURS+1):
+    out[COURS-1].show_pdf_page(out[COURS-1].rect, pro, 0); habille(out[COURS-1], M, 'Programme du module', 'Liste des cours', COURS, total, ('Validation', GUIDE))
+    pg = out[GUIDE-1]; pg.show_pdf_page(pg.rect, gui, 0); habille(pg, M, 'Guide de validation', f'Semestre {SEM[1:]}', GUIDE, total, ('Programme', COURS))
+    for l in gui[0].get_links(): pg.insert_link({'kind': pymupdf.LINK_URI, 'from': l['from'], 'uri': l['uri']})   # QR code cliquable
+    for no, (s, t, k, nb, x, ps, pc) in enumerate(plan, GUIDE+1):
         pg = out[no-1]
         if x[0] == 'PDF':
             src = ouv.setdefault(x[1], pymupdf.open(d/f'{x[1]}.pdf')); pg.show_pdf_page(pg.rect, src, x[2])
@@ -421,7 +427,7 @@ def construit(mod, pool, tx=False):
               pg.show_pdf_page(r, o, 0, clip=pymupdf.Rect(b[0]*R.width/w, b[1]*R.height/h, b[2]*R.width/w, b[3]*R.height/h), keep_proportion=False)
             pg.insert_image(r, stream=im)
         habille(pg, M, s['titre'], ('Sujet' + (f' · {k+1}/{nb}' if nb > 1 else '')) if t == 'S' else 'Corrigé proposé par des étudiants, non officiel' if s.get('recopie') == 'propose' else 'Corrigé recopié par des étudiants, non officiel' if s.get('recopie') else 'Corrigé', no, total, (('Corrigé', pc) if pc else None) if t == 'S' else ('Sujet', ps), NOTES.get((mod, s['titre']), '') if t == 'C' else '')
-    toc = [[1, 'Sommaire', 1], [1, 'Programme du module', COURS]]
+    toc = [[1, 'Sommaire', 1], [1, 'Programme du module', COURS], [1, 'Guide de validation', GUIDE]]
     for e in L:
         toc.append([1, e['titre'], e['ps']]); toc.append([2, 'Sujet', e['ps']])
         if e['pc']: toc.append([2, e['lc'], e['pc']])

@@ -16,12 +16,19 @@ def clics(chemin, d):
         b = {w[4]: w for w in pg.get_text('words', clip=(0, 0, 200, 33))} if pg.number else {}; q = p2[pg.number]; h = q.get_height()
         if pg.number: test('Sommaire' in b, 'bouton Sommaire absent', pg.number+1)
         for l in pg.get_links():
+            if l['kind'] == pymupdf.LINK_URI: test(pg.number+1 == GUIDE and l['uri'] == validation.FEUILLE, 'lien externe', pg.number+1, l.get('uri')); continue
             r = l['from']; k = pdfium.FPDFLink_GetLinkAtPoint(q, (r.x0+r.x1)/2, h-(r.y0+r.y1)/2); test(k, 'clic sans effet', pg.number+1)
             if k: nb += 1; test(pdfium.FPDFDest_GetDestPageIndex(p2, pdfium.FPDFLink_GetDest(p2, k)) == l['page'], 'mauvaise page', pg.number+1)
         if 'Sommaire' in b:
             w = b['Sommaire']; k = pdfium.FPDFLink_GetLinkAtPoint(q, (w[0]+w[2])/2, h-(w[1]+w[3])/2)
             test(k and pdfium.FPDFDest_GetDestPageIndex(p2, pdfium.FPDFLink_GetDest(p2, k)) == 0, 'Sommaire inactif', pg.number+1)
     return nb
+def lit_qr(pg):
+    """adresse lue dans le QR code de la page, rendue comme à l'impression (None si OpenCV n'est pas installé)"""
+    try: import cv2
+    except ImportError: return None
+    p = pg.get_pixmap(dpi=200, clip=pymupdf.Rect(400, 560, 595, 842), colorspace='gray')
+    return cv2.QRCodeDetector().detectAndDecode(np.frombuffer(p.samples, np.uint8).reshape(p.h, p.stride)[:, :p.w].copy())[0]
 BR = bruts()
 for ed, mod, M in [(t, *x) for t in (0, 1) for x in MODULES.items() if len(sys.argv) < 4 or x[0] in sys.argv[3:]]:
     if ed:
@@ -31,21 +38,28 @@ for ed, mod, M in [(t, *x) for t in (0, 1) for x in MODULES.items() if len(sys.a
             test(not s['src'], s['titre'], 'sujet encore en scan')
     f = DOC/(M['fichier'].replace('.pdf', '_Texte.pdf') if ed else M['fichier']); d = pymupdf.open(f); n = len(d); nc = clics(f, d); Q = banque(M['cle']); T = d.get_toc()
     ss = {}; cur = None
-    test(T[1] == [1, 'Programme du module', COURS], 'signet du programme')
-    for lv, t, p in T[2:]:
+    test(T[1] == [1, 'Programme du module', COURS], 'signet du programme'); test(T[2] == [1, 'Guide de validation', GUIDE], 'signet du guide')
+    for lv, t, p in T[3:]:
         if lv == 1: cur = ss.setdefault(t, {})
         else: cur['S' if t == 'Sujet' else 'C'] = p
     test(list(ss) == [s['titre'] for s in M['sessions']], 'ordre des sessions')
-    att = sorted([COURS]+[p for v in ss.values() for p in v.values()]); som = sorted(l['page']+1 for l in d[0].get_links())
+    att = sorted([COURS, GUIDE]+[p for v in ss.values() for p in v.values()]); som = sorted(l['page']+1 for l in d[0].get_links())
     test(att == som, 'boutons du sommaire', set(att) ^ set(som))
     for l in d[0].get_links():   # le numéro imprimé dans le bouton = la page visée
         test(re.findall(r'\d+', d[0].get_textbox(l['from']))[-1:] == [str(l['page']+1)], 'bouton', d[0].get_textbox(l['from']))
     deb = sorted((v['S'], t) for t, v in ss.items())
     P = d[COURS-1]; tx = re.sub(r'\W', '', P.get_text()); LC = lecons(M['cle'])['lessons']   # page « Programme du module »
-    test('Programme du module' in P.get_text(clip=(200, 0, 595, 32)) and {l['page'] for l in P.get_links()} == {0}, 'page programme')
+    test('Programme du module' in P.get_text(clip=(200, 0, 595, 32)) and {l['page'] for l in P.get_links()} == {0, GUIDE-1}, 'page programme')
     for l in LC: test(re.sub(r'\W', '', l) in tx, 'cours absent du programme', l)
     bas = [w for w in P.get_text('words') if w[3] > 810]; test(len({round(w[3]) for w in bas}) == 1 and not re.search('sessions|classement', ' '.join(w[4] for w in bas)), 'liste des cours trop longue pour la page')
-    for p in range(COURS+1, n+1):
+    V = d[GUIDE-1]; tx = V.get_text(); g = validation.GUIDE[SEM][mod]; z = re.sub(r'\s', '', tx)   # page « Guide de validation »
+    test('Guide de validation' in V.get_text(clip=(200, 0, 595, 32)) and sorted((l['kind'], l.get('page', -1)) for l in V.get_links()) == sorted([(pymupdf.LINK_GOTO, 0), (pymupdf.LINK_GOTO, COURS-1), (pymupdf.LINK_URI, -1)]), 'page guide', V.get_links())
+    for a, k, _ in g.get('el', [('Module entier', 50, 0)])+([('Épreuve entière', 50, 0)] if g.get('el') else []):
+        test(re.search(re.escape(re.sub(r'\s', '', a))+rf'\d+{k}\d+à{k}min≈?{validation.seuil(k, 10)[0]}/{k}≈?{validation.seuil(k, 7)[0]}/{k}', z), 'seuils du guide', a, k)
+    test(sum(e[1] for e in g.get('el', [(0, 50)])) == 50, 'guide : total des questions'); test(('divisé en' in tx, 'pas divisé en' in tx) == (True, not g.get('el')), 'guide : organisation')
+    test(max(w[3] for w in V.get_text('words') if w[1] < 822) < 812, 'guide trop long pour la page')
+    qr = lit_qr(V); test(qr in (None, validation.FEUILLE), 'QR code', qr)
+    for p in range(GUIDE+1, n+1):
         t = [b for a, b in deb if a <= p][-1]; v = ss[t]; tx = d[p-1].get_text(clip=(200, 0, 595, 32)); bt = d[p-1].get_text(clip=(0, 0, 200, 32))
         test(t in tx, 'bandeau', p, repr(tx)); lk = {l['page']+1 for l in d[p-1].get_links()}
         c = v.get('C') == p; test(('Corrigé' if c else 'Sujet') in tx, 'partie', p); test('C' not in v or ('Sujet' if c else 'Corrigé') in bt, 'bouton de l’autre partie', p)
@@ -80,5 +94,5 @@ for ed, mod, M in [(t, *x) for t in (0, 1) for x in MODULES.items() if len(sys.a
             nb += 1; g = grille(mod, s, Q, BR)
             for q in Q:
                 if q['exam'] == s['banque'] and g[q['qn']][1] != 'ann': test(g[q['qn']][0] == ''.join(q['correct']), 'grille', s['titre'], q['qn'])
-    print(f'{mod}{" texte" if ed else ""} : {n} pages, {len(ss)} sessions, {len(som)} boutons, {nb} grilles banque, {ret} sujets retranscrits, {prop} propositions relues, {len(LC)} cours, {nc} clics testés, {len(d[0].get_images())} image(s) p.1')
+    print(f'{mod}{" texte" if ed else ""} : {n} pages, {len(ss)} sessions, {len(som)} boutons, {nb} grilles banque, {ret} sujets retranscrits, {prop} propositions relues, {len(LC)} cours, {nc} clics testés, {len(d[0].get_images())} image(s) p.1, QR {"lu" if qr else "non lu (OpenCV absent)"}')
 print('OK' if not ko else f'{ko} échec(s)'); sys.exit(bool(ko))

@@ -25,7 +25,7 @@ MODULES = {
  S('Mai 2017', 'orlO', r(47,53), B, 'Mai 2017'),
  S('Juin 2017', 'orlO', r(55,62), 'grille', 'Juin 2017'),
  S('Mai 2016', 'orlO', r(64,69), 'orlO:70'),
- S('Juin 2016', 'orlO', r(71,77), 'grille'),
+ S('Juin 2016', 'orlO', r(71,77), 'grille', note='M4'),
  S('Mai 2015', 'orlO', [79,80,82,81,92,93], 'orlO:83', note='M1'),
  S('Juin 2015', 'orlO', [84,85,88,89,90,91,86,87], 'orlO:94'),
  S('Mai 2014', 'orlO', r(95,101), 'orlO:102'),

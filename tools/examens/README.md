@@ -28,6 +28,8 @@ créer son dossier sur le modèle de `s8/` (`NIVEAU` = année d'études, 5 par d
 - `verifie.py` — contrôle des PDF produits : un objet lien par page (un lien partagé entre pages ne marche que sur la
   première dans beaucoup de lecteurs), clic sur chaque bouton avec PDFium, liens, folios, toutes les questions, chaque proposition et chaque mot
   d'énoncé de la banque présents sur la page, grilles = banque.
+- `validation.py` — page 3 « Guide de validation » : `GUIDE[semestre][module]` = sous-modules (nom, nombre de questions, groupes de cours) ; barème officiel lu dans `assets/app.js` ;
+  adresse du QR code dans `FEUILLE` (image `commun/qr-feuille.svg`, à refaire avec `segno` si l'adresse change).
 - `index.py` — écrit `data/_poly.js`, la liste lue par `poly.html`. À relancer après chaque construction.
 - `s9/data/*.txt` — trois sujets ORL retranscrits car leur scan est noir ou taché (juin 2019, 2e session 2019, juillet 2018).
 - `data/grilles.json` — fiches officielles abîmées relues à la main (`?` illisible, `~` peu sûr, `X` annulée).

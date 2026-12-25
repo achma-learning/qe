@@ -1824,6 +1824,7 @@
     items.push({ icon: '📈', title: 'High-yield analysis', sub: 'ranked high-yield docs per module', run: go(onViewer ? '../high-yield.html' : 'high-yield.html') });
     items.push({ icon: '🗂️', title: 'Data — liens utiles', sub: 'archives, drives, linktrees', run: go(onViewer ? '../data.html' : 'data.html') });
     items.push({ icon: '🖨️', title: 'Poly d\'exam', sub: 'examens et corrigés à imprimer, version texte ou originale', run: go(onViewer ? '../poly.html' : 'poly.html') });
+    items.push({ icon: '📝', title: 'Feuille réponse A4', sub: 'feuille de réponses QCM vierge, à imprimer', run: go(onViewer ? '../feuille.html' : 'feuille.html') });
     items.push({ icon: '⚖️', title: 'Validation des modules', sub: 'règles FMPM, seuils par module, barème, documents à partager', run: go(onViewer ? '../validation.html' : 'validation.html') });
     items.push({ icon: '⚙️', title: 'Settings', hint: 'S', run: showSettings });
     items.push({ icon: '⌨️', title: 'Keyboard shortcuts', hint: '?', run: showHelp });
@@ -6440,6 +6441,47 @@
     }, true);
   }
 
+  // ====================  ANSWER SHEET (feuille.html)  ==================
+  // Landing page of the QR code printed on the « Guide de validation » page of
+  // every poly: the blank A4 answer sheet, to print or download. The QR opens
+  // feuille.html?qr. Once the sheet is on Internet Archive, put its address in
+  // FEUILLE_ARCHIVE: printed QR codes then lead there, no PDF has to be rebuilt.
+  const FEUILLE_PDF = 'docs/validation/feuille-reponses-qcm.pdf';
+  const FEUILLE_ARCHIVE = '';   // e.g. https://archive.org/details/fmpm-feuille-reponses-qcm-a4
+  function bootFeuille() {
+    if (FEUILLE_ARCHIVE && !IN_APP && new URLSearchParams(location.search).has('qr')) { location.replace(FEUILLE_ARCHIVE); return; }
+    buildTopbar({ search: false, active: 'validation', crumbHtml: `<a href="index.html">Dashboard</a> · <a href="validation.html">Validation</a> · <b>Feuille réponse</b>` });
+    const root = document.getElementById('qe-root') || document.body.appendChild(Object.assign(document.createElement('div'), { id: 'qe-root' }));
+    const title = 'Feuille de réponses QCM';
+    root.innerHTML = `
+      <div class="container dl-page fe-page">
+        <div class="hero dl-hero">
+          <h1>📝 Feuille réponse A4</h1>
+          <p>Au format de celle de l'examen : Q1 à Q50, propositions A à E. Imprimez-la, prenez une session du
+             <a href="poly.html">Poly d'exam</a> et donnez-vous 1 heure : 45 à 50 minutes pour répondre, 10 pour vérifier.</p>
+          <div class="va-hero-actions">
+            ${IN_APP ? '' : '<button class="dl-btn fe-print" type="button">🖨️ Imprimer</button>'}
+            <a class="${IN_APP ? 'dl-btn' : 'dl-copy'}" href="${FEUILLE_PDF}" target="_blank" rel="noopener">Ouvrir le PDF ↗</a>
+            ${IN_APP ? '' : `<a class="dl-copy" href="${FEUILLE_PDF}" download>⬇ Télécharger</a>`}
+            <button class="dl-copy fe-share" type="button">↗ Partager</button>
+            ${FEUILLE_ARCHIVE ? `<a class="dl-copy" href="${escapeHtml(FEUILLE_ARCHIVE)}" target="_blank" rel="noopener">Internet Archive ↗</a>` : ''}
+          </div>
+        </div>
+        <img class="fe-sheet" src="docs/validation/feuille-reponses-qcm.svg" width="595" height="842" alt="Feuille de réponses vierge : code candidat, nom, prénom, puis 50 lignes de cases A à E">
+        <div class="dl-foot">Combien de bonnes réponses faut-il ? <a href="validation.html">Règles et seuils de validation ›</a></div>
+      </div>`;
+    const p = root.querySelector('.fe-print');
+    if (p) p.addEventListener('click', () => window.print());
+    root.querySelector('.fe-share').addEventListener('click', () => shareFile(FEUILLE_PDF, title));
+    document.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K')) { e.preventDefault(); toggleCommandPalette(); return; }
+      if (handleOverlayKeys(e)) return;
+      if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+      if (handleGlobalKeys(e)) return;
+      if (e.key === '0' || (e.key === 'd' && !e.ctrlKey && !e.metaKey)) { e.preventDefault(); window.location.href = 'index.html'; }
+    }, true);
+  }
+
   // ====================  POLY D'EXAM (poly.html)  ======================
   // Printable exam compilations per semester and module (docs/examens-<sem>/,
   // built by tools/examens/). The list is data/_poly.js (tools/examens/index.py).
@@ -6448,7 +6490,7 @@
   // sharing sends the link, not the file.
   const SITE_URL = 'https://achma-learning.github.io/qe/';
   const POLY_VERSIONS = [
-    { key: 'texte',    name: 'Texte',     desc: 'Sujets retapés, plus nets ; scan gardé si l\'année manque dans la banque' },
+    { key: 'texte',    name: 'Texte',     desc: 'Questions en texte, nettes à l\'impression ; corrigés officiels scannés' },
     { key: 'original', name: 'Original',  desc: 'Scans de la faculté, nettoyés en noir et blanc' },
     { key: 'cours',    name: 'Par cours', desc: 'Questions regroupées par leçon' },
   ];
@@ -6504,8 +6546,8 @@
         <div class="hero dl-hero">
           <h1>🖨️ Poly d'exam</h1>
           <p>Tous les examens d'un module dans un seul PDF A4 en noir et blanc, prêt à imprimer : chaque sujet
-             est suivi de son corrigé, avec un sommaire cliquable et des signets.</p>
-          ${keys.length > 1 ? `<div class="va-hero-actions">${keys.map(k => `<a class="dl-btn" href="#${escapeHtml(k)}">${escapeHtml(sems[k] || k.toUpperCase())}</a>`).join('')}</div>` : ''}
+             est suivi de son corrigé, avec un sommaire cliquable, le programme du module et un guide de validation.</p>
+          <div class="va-hero-actions">${keys.length > 1 ? keys.map(k => `<a class="dl-btn" href="#${escapeHtml(k)}">${escapeHtml(sems[k] || k.toUpperCase())}</a>`).join('') : ''}<a class="dl-copy" href="feuille.html">📝 Feuille réponse A4</a></div>
         </div>
         ${keys.map(k => `
           <section class="dl-group" id="${escapeHtml(k)}">
@@ -6800,6 +6842,7 @@
     bootData,
     bootValidation,
     bootPoly,
+    bootFeuille,
     bootPlanner,
     showHelp,
     showSettings,

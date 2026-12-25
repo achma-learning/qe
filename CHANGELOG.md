@@ -16,8 +16,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+- 🎯 **« Guide de validation », page 3 of every poly (S6–S9, both editions).** One page written for each module: how it is organised (one exam, or 2–3 sub-modules inside the same 50 questions), how many good answers give 10/20 and 7/20 for the whole paper and for each sub-module, how to validate, how to use the hour (answer in 45–50 min, keep 10 min to check), and four steps to train with a real answer sheet. It has its own line on the contents page, a « Programme » button and a bookmark.
+  - Thresholds are the faculty's marking scale (50, 40, 30 or 20 questions). For other sizes (25, 10, 7…) the page gives an estimate, marked « ≈ », and says how it was made: 60 % of good answers for 10/20, 65 % under 20 questions.
+  - Rules come from the « Règlement des études et des évaluations » (articles 28–32) and the « La réforme médicale, quelques questions pratiques » poster: no compensation between sub-modules, a sub-module under 7/20 is retaken, two modules at most compensated at the end of the year.
+  - Texts and splits are in `tools/examens/validation.py`; the scale is read from `assets/app.js`, so site and PDFs cannot differ. `verifie.py` checks the thresholds, the links and decodes the QR code.
+- 📝 **`feuille.html`, the A4 answer sheet (Q1–Q50, A–E)**: print or download, linked from poly.html and the command palette. The QR code of every guide opens it. The download is now a clean vector PDF (`docs/validation/feuille-reponses-qcm.pdf`, 4 KB). The QR address is ours on purpose: once the sheet is on the Internet Archive, setting `FEUILLE_ARCHIVE` in `app.js` sends scanned visitors there without reprinting any PDF.
+
 ### Changed
-- 📝 **Poly d'exam, édition Texte: no scanned question page any more in S6, S7 and S8.** The 78 papers that the bank does not have (S6 25, S7 16, S8 37) are now real text, typed from the original scan: two OCR engines compared word by word, the bank used as third voice when it has the same question, then doubtful lines read on the image. Correction sheets stay scans, as the faculty published them. S9 and S10 follow.
+- 📝 **Poly d'exam, édition Texte: no scanned question page any more in S6, S7, S8 and S9.** The 107 papers that the bank does not have (S6 25, S7 16, S8 37, S9 29) are now real text, typed from the original scan: two OCR engines compared word by word, the bank used as third voice when it has the same question, then doubtful lines read on the image. Correction sheets stay scans, as the faculty published them. S9 and S10 follow.
   - Photos, ECGs and family trees that a question needs are cut from the scan and placed under it.
   - Each of these papers says on its first page that it is a transcription. Text left unreadable on the scan is marked, never guessed.
   - Each paper is one text file in `tools/examens/<sem>/sujets/`; `verifie.py` now fails if a Texte PDF still has a scanned question page or if one transcribed line is missing on the page.

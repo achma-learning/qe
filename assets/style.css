@@ -1986,3 +1986,13 @@ html.light .pl-row:nth-child(even) { background: rgba(0,0,0,.018); }
 @media print { .hy-print { padding: 0; max-width: none; } @page { size: A4; margin: 14mm 13mm; } }
 .hy-print .hp-keys { column-count: 2; column-gap: 22px; }
 .hy-print .hp-keys .hp-lesson { column-span: all; }
+/* feuille.html: preview of the blank answer sheet; printing the page prints the sheet alone, full A4 */
+.fe-sheet { display: block; width: 100%; max-width: 595px; height: auto; margin: 18px auto; background: #fff; border: 1px solid var(--border); border-radius: 6px; }
+.fe-page .va-hero-actions a.dl-copy, .po-page .va-hero-actions a.dl-copy { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+@media print {
+  body:has(.fe-page) > *:not(#qe-root), .fe-page > *:not(.fe-sheet) { display: none !important; }
+  body:has(.fe-page), .fe-page { margin: 0 !important; padding: 0 !important; max-width: none !important; background: #fff !important; }
+  .fe-page .fe-sheet { width: 210mm; max-width: none; height: 296mm; margin: 0; border: 0; border-radius: 0; }
+}
+@page feuille { size: A4; margin: 0; }
+.fe-sheet { page: feuille; }
