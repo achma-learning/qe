@@ -14,6 +14,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+- 🔗 **The QR code of every PDF now opens the answer sheet on the Internet Archive** (`https://archive.org/download/fmpm-training-paper-qcm/training%20paper%20QCM.pdf`, uploaded by the owner; compared with ours: same sheet). Only `FEUILLE_ARCHIVE` in `../assets/app.js` changed: the PDFs already printed or downloaded follow, because their QR code goes through `feuille.html?qr`. The address of a single server (`ia600504.us.archive.org`) is not used: it can change.
+
+---
+
+## 2026-12-25 — S7 and S8, validation guide, text editions without scans, `poly/` folder (PR #89) ✅
+
 ### Added
 - 📁 **One folder for everything: `poly/`** (owner's request), with this file, a README and a CONTEXT. The PDFs moved from `docs/examens-<sem>/` to `pdf/<sem>/`, the typed papers from `tools/examens/<sem>/sujets/` to `sujets/<sem>/`, the builder from `tools/examens/` to `outils/`.
   - Links already shared keep working: `404.html` forwards `docs/examens-<sem>/<file>.pdf` to the new address, and `/poly/` opens the page.
@@ -22,7 +29,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   - Thresholds are the faculty's marking scale (50, 40, 30 or 20 questions). For other sizes (25, 10, 7…) the page gives an estimate, marked « ≈ », and says how it was made: 60 % of good answers for 10/20, 65 % under 20 questions.
   - Rules come from the « Règlement des études et des évaluations » (articles 28–32) and the « La réforme médicale, quelques questions pratiques » poster: no compensation between sub-modules, a sub-module under 7/20 is retaken, two modules at most compensated at the end of the year.
   - Texts and splits are in `poly/outils/validation.py`; the scale is read from `assets/app.js`, so site and PDFs cannot differ. `verifie.py` checks the thresholds, the links and decodes the QR code.
-- 📝 **`feuille.html`, the A4 answer sheet (Q1–Q50, A–E)**: print or download, linked from poly.html and the command palette. The QR code of every guide opens it. The download is now a clean vector PDF (`docs/validation/feuille-reponses-qcm.pdf`, 4 KB). The QR address is ours on purpose: once the sheet is on the Internet Archive, setting `FEUILLE_ARCHIVE` in `app.js` sends scanned visitors there without reprinting any PDF.
+- 📝 **`feuille.html`, the A4 answer sheet (Q1–Q50, A–E)**: print or download, linked from poly.html and the command palette. The QR code of every guide opens it. The download is now a clean vector PDF (`docs/validation/feuille-reponses-qcm.pdf`, 4 KB). The QR address is ours on purpose: `FEUILLE_ARCHIVE` in `app.js` decides where scanned visitors go, without reprinting any PDF.
 - 📄 **Examens S8 imprimables** — `poly/pdf/s8/`: Anatomie pathologique spéciale (27 sessions), Appareil locomoteur (22), Immunopathologie – Génétique – Maladies de système (32), from 2015 to 2025, original and text editions (44 of the 81 sessions typeset from the bank, with 17 family trees taken from the scans). 70 MB for 6 files. S8 now appears on poly.html.
   - **37 papers exist as scans but are not in the bank**, printed as scans in both editions: the 13 older Anapath papers (spéciale I and II, 2015–2019, 3 of them essay papers); Locomoteur septembre 2025, both 2019 sessions, juin 2017, 2016 and 2015; Immuno septembre 2025, juin 2023, 4e exceptionnelle 2024, Génétique juin 2017 to 2015, and the 8 « Maladies systémiques » papers of 2015–2018.
   - **Known gaps:** no key for 11 papers; the student keys (Locomoteur 2e exceptionnelle 2024, Immuno 2024 ×4 and 1re session 2019) are labelled as such; the last page of Immuno juillet 2020 (questions 38–50) is missing everywhere. The black Anapath sheet of janvier 2022 was read box by box (50/50 identical to the bank) and typeset.

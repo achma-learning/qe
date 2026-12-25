@@ -81,6 +81,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - ✅ **Several accepted answers per question:** `= B,C,D,E | B,C,D`. Any accepted answer counts as fully correct, in training and in exams, and the correction shows "B, C, D, E ou B, C, D". First use: Gynéco Décembre 2016 Q8 (hématome rétroplacentaire), owner's decision. Gynéco Rattrapage Juin 2017 Q13 is annulled (struck on the scan).
 
 ### Changed
+- 🔗 **The printed QR codes open the answer sheet on the Internet Archive** (`archive.org/details/fmpm-training-paper-qcm`): `FEUILLE_ARCHIVE` is set in `assets/app.js`, and `feuille.html` shows the link. In the Android app the sheet stays the bundled one. `sw.js` → `qe-v16`.
 - 🏷️ **S9 exams renamed to their real session names**, as in the official annales, so the app and the annales match:
   - "Normal 2025" → "Février 2025" in all 4 modules.
   - Gynéco: Septembre 2025, Rattrapage Octobre / Novembre 2024, Juillet 2021, Février 2020, Décembre 2017.

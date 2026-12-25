@@ -53,8 +53,7 @@ Read the root [`../CONTEXT.md`](../CONTEXT.md) first for the site and the questi
 - **Next:**
   1. **S5** (Anatomie pathologique, Parasitologie, Pharmacologie, Radiologie): scans sorted, about 70 papers, nothing built yet. The S5 bank was compared with the scans and the official sheets on 2026-12-25 (5 shuffled questions, 14 official answers and 37 « probable » ones corrected), so its keys can be used. Bank answers kept against the sheet, to explain in a « Note QE »: Anapath 2023 N Q7–10, Q12, Q17, Q20 and 2017 N Q29; Radio 2019 R Q49. The four 1re exceptionnelle 2024 sheets are student-made; the 2e exceptionnelle ones are official.
   2. **« Par cours » edition** (`*_Par-cours.pdf`; `index.py` and the page already expect it): bank text grouped by lesson with the per-question classification.
-  3. Put the answer sheet on the Internet Archive (planned identifier `fmpm-feuille-reponses-qcm-a4`, needs the owner's account), then set `FEUILLE_ARCHIVE` in `../assets/app.js`.
-  4. To decide with the owner: add the 146 typed papers to the question bank.
+  3. To decide with the owner: add the 146 typed papers to the question bank.
 - **Missing papers and keys, wanted from classmates:**
   - **S6:** scans of juin 2025 and rattrapage 2025 (Pneumo rattrapage 2025 missing entirely); every 2026 session; Pneumo exceptionnelle septembre/octobre 2024; 2e session 2022 of Digestif and Pneumo; Digestif 2e session 2020; juin 2018 of all three; Pneumo juin 2017; official sheets of Cardio and Pneumo novembre 2024.
   - **S7:** scans of the 2026 normal session and of 2017–2019; keys of décembre 2024; official keys of octobre 2024; four photos of Dermato 2026, three of Dermato juillet 2024.
