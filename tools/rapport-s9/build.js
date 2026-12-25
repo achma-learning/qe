@@ -172,7 +172,7 @@ function ruleBlock(d) {
   const th = thresholds(d);
   return `<div class="rule-mod" style="border-color:${d.cfg.color}">
       <table class="tbl mini">
-        <thead><tr><th>${th[0].bareme ? 'Épreuve' : 'Élément'}</th><th class="num">Q</th><th class="num">Valider</th><th class="num">${th[0].bareme ? 'Compensable' : 'Plancher (sinon éliminé)'}</th></tr></thead>
+        <thead><tr><th>${th[0].bareme ? 'Épreuve' : 'Élément'}</th><th class="num">Q</th><th class="num">Valider</th><th class="num">Compensation</th></tr></thead>
         <tbody>${th.map(t => `<tr><td>${esc(t.name)}</td><td class="num">${esc(t.nq)}</td><td class="num"><span class="chip val">≥ ${esc(t.val)}</span></td><td class="num"><span class="chip comp">≥ ${esc(t.comp)}</span></td></tr>`).join('')}</tbody>
       </table>
       ${d.cfg.ruleNote ? `<p class="note">${d.cfg.ruleNote}</p>` : ''}
@@ -183,7 +183,7 @@ const RULES_SHORT = `<ul class="rules-short">
   <li><b>Module acquis</b> = note du module ≥ 10/20 <b>et</b> chaque élément ≥ 7/20. Un élément &lt; 7/20 est éliminatoire (rattrapage de cet élément).</li>
   <li>Module &lt; 10/20 : tous ses éléments repassent au rattrapage. Pas de compensation entre éléments d'un même module.</li>
   <li><b>Compensation</b> : module ≥ 7/20 et moyenne de l'année ≥ 10/20, 2 modules au maximum, décidée à la délibération de fin d'année.</li>
-  <li>Seuils en bonnes réponses : élément noté linéairement (valider ⌈50 %⌉, plancher ⌈35 %⌉) ; épreuve unique de 50 Q au barème (30 = 10/20, 22 = 7,25/20). L'affichage officiel de la faculté fait foi.</li>
+  <li>Seuils en bonnes réponses : élément noté linéairement (valider ⌈50 %⌉, compensation ⌈35 %⌉) ; épreuve unique de 50 Q au barème (30 = 10/20, 22 = 7,25/20). L'affichage officiel de la faculté fait foi.</li>
 </ul>`;
 
 function moduleExtra(d) {
