@@ -35,8 +35,16 @@ créer son dossier sur le modèle de `s8/` (`NIVEAU` = année d'études, 5 par d
 
 Un sujet ou une grille recomposés le disent toujours sur la page : ce ne sont pas des originaux.
 
-Deux éditions : `*.pdf` (scans d'origine) et `*_Texte.pdf` (`--texte`, sujets composés depuis le texte de la banque :
-48 sessions sur 73 en S6, 54 sur 70 en S7, 44 sur 81 en S8, 70 sur 102 en S9, 56 sur 95 en S10, le reste en scan ou retranscrit). Même sommaire, mêmes corrigés.
+Deux éditions : `*.pdf` (scans d'origine) et `*_Texte.pdf` (`--texte`) : **dans l'édition Texte, aucune page de questions
+n'est un scan** ; seule la fiche de correction officielle reste une image. Le texte vient de la banque quand le sujet y est,
+sinon du fichier `<sem>/sujets/<module>/<session>.txt`, retranscrit d'après le scan (deux moteurs OCR comparés, puis relecture sur l'image).
+Même sommaire, mêmes corrigés.
+
+Format d'un sujet retranscrit : `% style|année[;niveau]|en-tête` puis, une ligne par élément, `@ partie`, `~ cas clinique ou consigne`,
+`& note de l'éditeur`, `1. énoncé` (`6b.` = « 6 bis »), `A. proposition` (A à F ; aucune pour une question rédactionnelle),
+`! source:page:x0,y0,x1,y1` (figure découpée dans le scan, en fractions de page). `¶` = retour à la ligne, `^ème` = exposant.
+`verifie.py` échoue si un sujet est encore en scan ou si une ligne du fichier n'est pas imprimée.
+
 Prévue : `*_Par-cours.pdf`, texte seul, questions groupées par leçon.
 
     python3 build.py <s6|s7|s8|s9|s10> <travail> [modules] [--texte]   # Python 3 + pymupdf, pypdfium2, pillow, numpy, scipy ; Node + Playwright

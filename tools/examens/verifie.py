@@ -27,6 +27,8 @@ for ed, mod, M in [(t, *x) for t in (0, 1) for x in MODULES.items() if len(sys.a
     if ed:
         for s in M['sessions']:
             if s['titre'] in ENTETES[mod]: s.update(orig=ENTETES[mod][s['titre']][0], src=None)
+            elif t := retranscrit(mod, s): s.update(trans=t, src=None)
+            test(not s['src'], s['titre'], 'sujet encore en scan')
     f = DOC/(M['fichier'].replace('.pdf', '_Texte.pdf') if ed else M['fichier']); d = pymupdf.open(f); n = len(d); nc = clics(f, d); Q = banque(M['cle']); T = d.get_toc()
     ss = {}; cur = None
     test(T[1] == [1, 'Programme du module', COURS], 'signet du programme')
@@ -48,10 +50,20 @@ for ed, mod, M in [(t, *x) for t in (0, 1) for x in MODULES.items() if len(sys.a
         test(t in tx, 'bandeau', p, repr(tx)); lk = {l['page']+1 for l in d[p-1].get_links()}
         c = v.get('C') == p; test(('Corrigé' if c else 'Sujet') in tx, 'partie', p); test('C' not in v or ('Sujet' if c else 'Corrigé') in bt, 'bouton de l’autre partie', p)
         test(lk == {1, v['S'] if c else v.get('C', 1)}, 'liens', p, lk); test(f'{p} / {n}' in d[p-1].get_text(), 'folio', p)
-    nb = 0; prop = 0
+    if ed:   # aucune page de questions n'est une image
+        for t, v in ss.items():
+            for p in range(v['S'], v.get('C', min([x['S'] for x in ss.values() if x['S'] > v['S']]+[n+1]))):
+                test(not any(pymupdf.Rect(i['bbox']).get_area() > .5*d[p-1].rect.get_area() for i in d[p-1].get_image_info()), 'page de questions scannée', t, p)
+    nb = 0; prop = 0; ret = 0
     for s in M['sessions']:
         v = ss[s['titre']]
-        if not s['src']:
+        if s.get('trans'):   # sujet retranscrit : chaque ligne du fichier est imprimée, dans l'ordre
+            ret += 1; i = 0
+            pl = re.sub(r'\W', '', '\n'.join(re.sub(r'\n\s*\d{1,2}\s*$', '', d[p].get_text(clip=(0, 36, 595, 800)).rstrip()) for p in range(v['S']-1, v.get('C', n+1)-1)))
+            for b in sujet(s['trans'])[3]:
+                for z in ([b[2]]+b[4] if b[0] == 'q' else [b[1]] if b[0] in '@~&' else []):
+                    z = re.sub(r'\W', '', net(z)); j = pl.find(z, i); prop += 1; test(j >= 0, 'texte perdu', s['titre'], b[1], z[:60]); i = j+len(z) if j >= 0 else i
+        elif not s['src']:
             fin = v.get('C', n+1); tx = '\n'.join(d[p].get_text() for p in range(v['S']-1, fin-1)); N = nbq(s)
             a = STY[mod][0].format('X')[-1]; nums = [int(x) for x in re.findall(rf'^\s*(\d+)\*?{re.escape(a)}', tx, re.M)]
             manq = [k for k in range(1, N+1) if k not in nums and k not in s.get('trous', ())]; test(not manq, s['titre'], 'questions absentes', manq)
@@ -68,5 +80,5 @@ for ed, mod, M in [(t, *x) for t in (0, 1) for x in MODULES.items() if len(sys.a
             nb += 1; g = grille(mod, s, Q, BR)
             for q in Q:
                 if q['exam'] == s['banque'] and g[q['qn']][1] != 'ann': test(g[q['qn']][0] == ''.join(q['correct']), 'grille', s['titre'], q['qn'])
-    print(f'{mod}{" texte" if ed else ""} : {n} pages, {len(ss)} sessions, {len(som)} boutons, {nb} grilles banque, {prop} propositions relues, {len(LC)} cours, {nc} clics testés, {len(d[0].get_images())} image(s) p.1')
+    print(f'{mod}{" texte" if ed else ""} : {n} pages, {len(ss)} sessions, {len(som)} boutons, {nb} grilles banque, {ret} sujets retranscrits, {prop} propositions relues, {len(LC)} cours, {nc} clics testés, {len(d[0].get_images())} image(s) p.1')
 print('OK' if not ko else f'{ko} échec(s)'); sys.exit(bool(ko))

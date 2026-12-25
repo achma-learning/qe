@@ -1,0 +1,304 @@
+% T|2015-2016;4|Epreuve de Génétique|4^ème année – Session Janvier 2016|~(L'épreuve comporte 50 QCM)
+1. A propos du phénomène d'anticipation, quelles sont les propositions justes ?
+A. Ce phénomène se voit dans les maladies par expansion de triplets.
+B. C'est une particularité de l'expression variable des maladies dominantes liées à l'X.
+C. Il se caractérise par une apparition de plus en plus tardive de la maladie au cours des générations successives.
+D. Il s'accompagne d'une aggravation du tableau clinique au cours des générations successives.
+E. C'est une particularité de l'expression variable des maladies autosomiques récessives.
+2. Parmi les formules chromosomiques ci-dessous laquelle ou lesquelles correspond(ent) à un fœtus triploïde ?
+A. 46,XY
+B. 47,XX,+13
+C. 69,XXX
+D. 92,XXYY
+E. 23,Y
+3. A propos des maladies congénitales, quelles sont les propositions exactes ?
+A. Une maladie congénitale est toujours présente à la naissance.
+B. Une maladie congénitale peut se déclarer tardivement.
+C. La cause est exclusivement génétique
+D. La cause peut être génétique ou non génétique
+E. Une maladie congénitale peut être létale avant la naissance.
+4. La constitution génétique du gamète, du zygote ou de l'individu est appelée :
+A. Locus
+B. Allèle
+C. Phénotype
+D. Gène
+E. Génotype
+5. A propos de l'hétérogénéité allélique, quelles sont les propositions justes ?
+A. C'est une hétérogénéité intralocus.
+B. C'est une hétérogénéité interlocus.
+C. Elle concerne les maladies génétiques dues à la même mutation d'un même gène.
+D. Elle concerne les maladies génétiques dues à des mutations alléliques d'un même gène.
+E. Elle concerne les maladies génétiques dues à des mutations délétères dans des gènes différents non alléliques.
+6. A propos de la pénétrance d'une maladie autosomique dominante, quelle est la proposition fausse ?
+A. C'est un concept statistique qui illustre le % de porteurs de gène muté et qui n'expriment pas la maladie.
+B. La pénétrance dépend des gènes modificateurs.
+C. La pénétrance dépend de l'âge du sujet atteint
+D. La pénétrance dépend du sexe du sujet atteint
+E. La pénétrance dépend des méthodes d'exploration
+7. Concernant les conditions nécessaires à l'application de la loi de Hardy Weinberg, quelles sont les propositions justes ?
+A. L'effectif doit être limité
+B. Il n'y a pas de migration
+C. Les mariages s'effectuent au hasard
+D. Il n'y a pas de mutation des gènes responsables du caractère étudié.
+E. Présence de sélection favorisant les divers génotypes dont dépendent les différents phénotypes du caractère étudié.
+8. La drépanocytose est une maladie autosomique récessive dont la fréquence des hétérozygotes est [barré sur l'original] chez la population afro-américaine. Quelle est la fréquence des hétérozygotes ?
+A. 1/25
+B. 1/50
+C. 2/25
+D. 1/100
+E. 1/200
+9. Quel est le risque pour un homme atteint d'hémophilie A et marié à sa cousine germaine d'avoir un fils hémophile ?
+A. 100%
+B. 75%
+C. 50%
+D. 25%
+E. 0%
+10. Si une hétérozygote pour la galactosémie se marie avec son cousin germain, quel est le risque d'avoir un enfant atteint ?
+A. 1/4
+B. 1 (100%)
+C. 1/2
+D. 1/16
+E. 1/32
+11. Concernant la consanguinité, quelles sont les propositions justes ?
+A. L'effet est d'autant plus sensible si la maladie récessive est rare
+B. Le risque dépend du degré du lien de parenté
+C. Le risque dépend de l'existence de maladies autosomiques récessives dans la famille
+D. Le risque dépend de l'existence de maladies multifactorielles dans la famille
+E. Le mariage entre apparentés est jugé à risque si Fi<1/16 avec coexistence de maladies autosomiques récessives
+12. Une femme atteinte de drépanocytose, se marie avec un homme hétérozygote pour la même pathologie. Quel est le risque de survenue de la maladie dans leur descendance ?
+A. 25%
+B. 50%
+C. 75%
+D. 100%
+E. 0%
+13. Un couple a trois enfants atteints de Xéroderma Pigmentosum (pathologie autosomique récessive). Quel est le risque pour ce couple d'avoir un quatrième enfant atteint de la même pathologie :
+A. 1/4
+B. 1(100%)
+C. 1/2
+D. 1/8
+E. 0%
+14. A quelle anomalie chromosomique correspond le caryotype 46,XY, del (7)(q31.1q32) ?
+A. Duplication chromosomique
+B. Inversion péricentrique du chromosome 7
+C. Inversion paracentrique du chromosome 7
+D. Délétion interstitielle au niveau du bras long du chromosome 7
+E. Délétion terminale au niveau du bras long du chromosome 7
+15. A propos des variants chromosomiques, quelles sont les propositions justes ?
+A. Ce sont des variations morphologiques portant sur des régions d'euchromatine.
+B. Elles sont sans conséquence phénotypique
+C. Elles sont à transmission autosomique dominante
+D. Elles peuvent concerner les centromères et les constrictions secondaires
+E. Elles peuvent concerner les télomères
+16. A quelle anomalie chromosomique correspond le caryotype 46,XX, inv (1)(p11q31) ?
+A. Délétion chromosomique
+B. Inversion péricentrique du chromosome 1
+C. Inversion paracentrique du chromosome 1
+D. Duplication au niveau du bras long du chromosome 1
+E. Duplication au niveau du bras court du chromosome 1
+17. Quelles sont les propositions exactes concernant le caryotype 45,XX, der (13;13) ?
+A. Le porteur de cette anomalie chromosomique est un sujet trisomique 13
+B. Ce caryotype correspond à une translocation robertsonienne déséquilibrée entre les deux chromosomes 13.
+C. L'individu porteur de cette anomalie a un risque de 50% d'avoir un enfant trisomique 13
+D. Ce caryotype correspond à une translocation robertsonienne équilibrée entre les deux chromosomes 13.
+E. L'individu porteur de cette anomalie a une chance de 50% d'avoir un enfant normal
+18. Entre deux cousins germains, quel est le coefficient de parenté ?
+A. 1/4
+B. 1/8
+C. 1/16
+D. 1/6
+E. 1/2
+19. Le caryotype constitutionnel post-natal est obtenu au stade de :
+A. Interphase.
+B. Prophase.
+C. Métaphase ou prométaphase.
+D. Anaphase.
+E. Télophase.
+20. L'arbre généalogique ci-dessous correspond à quel mode de transmission héréditaire ?
+! imm:191:0.20,0.503,0.61,0.67
+A. Multifactoriel
+B. Mitochondrial
+C. Récessif lié à l'X
+D. Dominant lié à l'X
+E. Autosomique dominant
+21. L'arbre généalogique ci-dessous correspond à quel mode de transmission héréditaire ?
+! imm:192:0.17,0.078,0.83,0.305
+A. Multifactoriel
+B. Mitochondrial
+C. Récessif lié à l'X
+D. Dominant lié à l'X
+E. Autosomique dominant
+22. Quel est le risque pour le sujet IV2 d'être atteint (suite QCM 21)
+A. 1/4
+B. 1(100%)
+C. 1/2
+D. 1/8
+E. 0%
+23. Parmi les caryotypes suivants, lequel correspond à une aneuploïdie ?
+A. 92,XXXX
+B. 46,XX
+C. 47,XXX
+D. 23,X
+E. 69,XXX
+24. A propos du syndrome d'X Fragile chez une fille, quelles sont les propositions justes ?
+A. La dysmorphie faciale est rare
+B. Le retard mental est observé dans 50 à 70% des cas
+C. Elle a reçu l'X fragile de son père
+D. Le tableau clinique est souvent discret
+E. Le retard mental est modéré
+25. A propos de la myopathie de Duchenne, quelles sont les propositions exactes ?
+A. Les signes fonctionnels sont essentiellement musculaires
+B. Le tableau Clinique inclut une faiblesse musculaire, le signe de Gowers et la pseudohypertrophie des mollets
+C. Un retard mental modéré est retrouvé chez tous les patients
+D. Le taux de CPK est augmenté chez 1/3 des femmes conductrices
+E. Le décès survient à l'âge de 20-25 ans par insuffisance cardiovasculaire
+26. A propos de la génétique de la myopathie de Duchenne, quelles sont les propositions justes ?
+A. C'est une maladie récessive liée à l'X
+B. Le gène impliqué est le DMD codant pour la dystrophine
+C. La maladie est due à une néomutation dans 1/3 des cas
+D. Les sujets atteints peuvent avoir une descendance
+E. Les délétions dans l'exon 52 sont associées à un retard mental
+27. La mise en évidence des délétions intragéniques impliquées dans la myopathie de Duchenne se fait par :
+A. PCR digestion
+B. PCR multiplex
+C. Caryotype
+D. Hybridation in situ en fluorescence
+E. Séquençage d'ADN
+28. Concernant les formules chromosomiques ci-dessous retrouvées chez des enfants malades, laquelle nécessite la réalisation du caryotype des parents ?
+A. 47,XY,+13
+B. 47,XX,+18/46,XX
+C. 46,XX,der(13;15),+13
+D. 45,XY, der (21;22)
+E. 48,XXXY
+29. Tous les syndromes suivants sont liés à des anomalies du nombre des chromosomes sauf un. Lequel ?
+A. Syndrome de Down
+B. Syndrome de Patau
+C. Syndrome de Wolf-Hirschhorn
+D. Syndrome d'Edwards
+E. Syndrome de Klinefelter
+30. Vous recevez en consultation de génétique, un couple ayant une fille trisomique 21 par translocation robertsonienne (21;21) transmise par le père. Quelle est la formule chromosomique du père (ce dernier a un phénotype normal) ?
+A. 46,XY
+B. 46,XY, rob (21;21)(q10;q10)
+C. 46,XY,rob(21;21)(q10;q10),+21
+D. 45,XY, rob (21;21)(q10;q10)
+E. 45,XY,rob(21;21)(q10;q10),+21
+31. Quelle est la formule chromosomique de la fille trisomique 21 (Suite QCM 30) ?
+A. 46,XX
+B. 46,XX,rob(21;21)(q10;q10)
+C. 46,XX,rob(21;21)(q10;q10),+21
+D. 45,XX,rob(21;21)(q10;q10)
+E. 45,XX, rob (21;21)(q10;q10),+21
+32. Quelles sont les 3 principales explorations (radiologiques et biologiques) à effectuer chez cette enfant trisomique 21 (Suite QCM 30) ?
+A. La radiographie du rachis cervical
+B. L'échocœur.
+C. La tomodensitométrie cérébrale
+D. Bilan thyroïdien
+E. L'IRM cérébrale
+33. Quels sont les différents types de zygotes pouvant être conçus par ce couple (Suite QCM 30) ?
+A. Zygote à caryotype normal
+B. Trisomie 21
+C. Zygote avec le même caryotype du père
+D. Monosomie 21 à l'origine d'une fausse couche spontanée
+E. Toutes les propositions ci-dessus sont exactes
+34. Quelles sont les possibilités offertes à ce couple (Suite QCM 30) ?
+A. L'adoption.
+B. Avoir un enfant après diagnostic préimplantatoire.
+C. Avoir un enfant après diagnostic anténatal chromosomique.
+D. Le père peut avoir un enfant normal avec un autre conjoint.
+E. Ne pas tenir compte du conseil génétique.
+35. Vous recevez en consultation de Génétique, un enfant de sexe masculin et présentant un retard mental. Quels sont les 2 tests génétiques à réaliser en première intention ?
+A. La PCR multiplex du gène DMD.
+B. La FISH à la recherche d'une microdélétion du chromosome 4
+C. Un caryotype constitutionnel postnatal
+D. La méthyl PCR du gène FMR1.
+E. Le séquençage entier du génome de ce patient
+36. A propos du syndrome d'X fragile, quel est le test génétique permettant de déterminer le statut prémuté ou de mutation complète chez une conductrice ?
+A. La PCR multiplex.
+B. Le Southern blot
+C. Un caryotype constitutionnel postnatal
+D. La méthyl PCR du gène FMR1.
+E. Le séquençage
+37. Parmi les formules chromosomiques ci-dessous, lesquelles correspondent à un syndrome de Turner :
+A. 47,XXY
+B. 45,X
+C. 45,X/46,XX
+D. 46,X,r(X)
+E. 47,XXX/46,XX
+38. A propos du syndrome de Turner, quelle est la formule chromosomique nécessitant une gonadectomie :
+A. 46,X,del(Xp)
+B. 46,X,del(Xq)
+C. 45,X/46,XX/47,XXX
+D. 45,X/46,XY
+E. 46,X,i(Xq)
+39. Vous recevez en consultation un nourrisson présentant une hypotrophie, une dysmorphie cranio-faciale, des oreilles faunesques, un chevauchement des doigts, un pied en piolet et un syndrome malformatif. Quel diagnostic vous suspectez ?
+A. Le syndrome de Down
+B. Le syndrome d'Edwards
+C. Le syndrome de Patau
+D. Le syndrome de Wolf-Hirschhorn
+E. Le syndrome de cri de chat
+40. Le risque génétique est difficile à calculer en cas de :
+A. maladie à transmission autosomique récessive
+B. maladie par expansion de triplets
+C. diagnostic imprécis
+D. maladie mitochondriale
+E. maladie à transmission autosomique dominante
+41. A propos du diagnostic anténatal, quelle est la proposition fausse ?
+A. Il permet à un couple de se préparer psychologiquement à la naissance d'un enfant affecté
+B. Il aide le praticien à planifier l'accouchement et la prise en charge à la naissance
+C. C'est une stratégie permettant de dépister in utéro la présence d'anomalies fœtales de maladies géniques ou chromosomiques.
+D. Il permet de proposer un traitement in utero pour toutes les pathologies
+E. Est un acte de médecine prédictive
+42. A propos du syndrome d'X fragile, quels sont les signes cliniques constituant la triade de Martin et Bell ?
+A. Le retard mental.
+B. Le trouble du langage.
+C. La dysmorphie faciale
+D. L'hyperactivité
+E. La macro-orchidie
+43. A propos du caryotype anténatal, quelles sont les propositions justes ?
+A. Il peut être obtenu à partir d'une culture d'amniocytes ou de trophoblastes
+B. Il est indiqué pour le diagnostic de sexe dans les pathologies récessives liées à l'X
+C. Il est justifié en cas de remaniement chromosomique équilibré chez l'un des parents
+D. Il est indiqué en cas d'antécédent d'enfant porteur d'une pathologie autosomique récessive
+E. Il est indiqué en cas d'âge paternel avancé.
+44. Les indications du caryotype constitutionnel chez le nouveau né sont :
+A. Un impubérisme
+B. Un retard mental
+C. Une anomalie de la différenciation sexuelle
+D. Un syndrome dysmorphique
+E. Un syndrome malformatif
+45. Le diagnostic moléculaire indirect est indiqué en anténatal :
+A. Pour le diagnostic des maladies monogéniques
+B. En l'existence de plusieurs mutations le long d'un gène
+C. Si le gène est localisé mais non identifié
+D. Si la mutation est non identifiée chez la famille
+E. Pour le diagnostic des anomalies chromosomiques
+46. Parmi les anomalies de structure ci-dessous, lesquelles correspondent à une anomalie portant sur un seul chromosome ?
+A. Isochromosome
+B. Translocation robertsonienne
+C. Délétion interstitielle
+D. Chromosome en anneau
+E. Inversion paracentrique
+47. Parmi les formules chromosomiques ci-dessous, laquelle ou lesquelles correspondent à un syndrome de Klinefelter en mosaïque :
+A. 47,XXY
+B. 47,XXY/46,XY
+C. 45,X/46,XX
+D. 46,X,r(X)
+E. 48,XXXY/46,XY
+48. A propos de l'hémophilie A, quelles sont les propositions justes ?
+A. C'est une maladie récessive liée à l'X
+B. C'est une maladie dominante liée à l'X
+C. Dans 50% des cas, elle est due à une duplication au niveau du gène du facteur VIII de la coagulation
+D. Dans 50% des cas, elle est due à une inversion au niveau du gène du facteur VIII de la coagulation
+E. Toutes les propositions ci-dessus sont justes
+49. L'arbre généalogique ci-dessous correspond à quel mode de transmission héréditaire ?
+! imm:195:0.09,0.687,0.56,0.80
+A. Multifactoriel
+B. Autosomique récessif
+C. Récessif lié à l'X
+D. Dominant lié à l'X
+E. Autosomique dominant
+50. A propos des mutations géniques, quelles sont les propositions justes ?
+A. Les mutations germinales sont transmises à la descendance
+B. Les mutations géniques peuvent être mises en évidence par le caryotype
+C. Une mutation élongation est à l'origine d'un codon stop qui devient signifiant
+D. Une mutation non sens est à l'origine de la création d'un codon stop prématuré
+E. Les mutations ponctuelles affectent une base ou quelques bases

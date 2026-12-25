@@ -16,6 +16,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+- 📝 **Poly d'exam, édition Texte: no scanned question page any more in S6, S7 and S8.** The 78 papers that the bank does not have (S6 25, S7 16, S8 37) are now real text, typed from the original scan: two OCR engines compared word by word, the bank used as third voice when it has the same question, then doubtful lines read on the image. Correction sheets stay scans, as the faculty published them. S9 and S10 follow.
+  - Photos, ECGs and family trees that a question needs are cut from the scan and placed under it.
+  - Each of these papers says on its first page that it is a transcription. Text left unreadable on the scan is marked, never guessed.
+  - Each paper is one text file in `tools/examens/<sem>/sujets/`; `verifie.py` now fails if a Texte PDF still has a scanned question page or if one transcribed line is missing on the page.
+
+### Fixed
+- 🐛 **Two mistakes in the S6 PDFs already online:** the « Rattrapage 2025 » papers carried the header of the S9 psychiatry exam, and one page of the digestive paper of janvier 2016 (questions 48–50) was printed in juin 2017.
+
 ### Added
 - 📝 **Three S6 papers added to the bank** (150 questions, 16,342 → 16,492): Cardio « Exceptionnelle Décembre 2024 » and « Juin 2022 » (2e session), Pneumo « Exceptionnelle Décembre 2024 ». Typed from the scans and checked against the page images; the 150 answers come from the official sheets, each read twice (by eye and by measuring the ticked boxes, no difference).
   - The papers are at the end of their module, so saved answers keep their place. All 150 are classified by cours; repeated questions joined their Condensé items (Cardio 377 items, Pneumo 152), so those merged items open again as « non fait » in the Condensé.

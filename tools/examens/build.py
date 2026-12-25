@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Construit les recueils d'examens d'un semestre (docs/examens-<sem>/*.pdf).
 usage : python3 build.py <s5|s6|s7|s8|s9|s10> <dossier de travail> [modules]
-option --texte : édition texte (*_Texte.pdf), sujets recomposés depuis la banque, scans seulement là où elle n'a rien.
+option --texte : édition texte (*_Texte.pdf), sujets recomposés depuis la banque ou, là où elle n'a rien, depuis <sem>/sujets/ (retranscription du scan) ; seuls les corrigés restent des scans.
 Le dossier de travail contient src/<nom>.pdf (scans) et ocr/<nom>-PPP.pdf (calque texte Tesseract)."""
-import io, sys, re, json, html, base64, subprocess, pathlib
+import io, sys, re, json, html, base64, subprocess, pathlib, unicodedata
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np, pymupdf
 from PIL import Image
@@ -68,6 +68,22 @@ def texte(nom):
             rv = next((x[1:] for x in a[2:] if x[:1] == '>'), ''); rp = next((x[1:] for x in a[2:] if x[:1] == '='), '')
             o.append(('q', int(m[1]), m[2], a[1], [x for x in a[2:] if x[:1] not in '>='], rv, rp))
     return o
+def sujet(f):
+    """sujet retranscrit (<sem>/sujets/<module>/<session>.txt) -> (style, année, en-tête, blocs)
+    % style|année[;niveau]|en-tête   @ partie   ~ cas clinique ou consigne   & note de l'éditeur   1. énoncé (6b. = second n° 6 de l'original)   A. proposition   ! scan:page:x0,y0,x1,y1 figure   = réponse à rédiger"""
+    st, an, t = 'N', '', ''; o = []
+    for l in f.read_text(encoding='utf-8').splitlines():
+        if not l.strip(): continue
+        if l[0] == '%': st, an, t = l[1:].strip().split('|', 2)
+        elif l[0] in '@~&': o.append((l[0], l[1:].strip().replace('¶', '\n')))
+        elif l[0] == '!':
+            f_, p_, c = l[1:].strip().split(':'); o[-1][3].append((f_, int(p_), *map(float, c.split(',')))) if o[-1][0] == 'q' else o.append(('!', [(f_, int(p_), *map(float, c.split(',')))]))
+        elif m := re.match(r'(\d+)(b?)\. ?(.*)$', l): o.append(('q', int(m[1]) if not m[2] else m[1]+' bis', m[3].replace('¶', '\n'), [], []))
+        elif m := re.match(r'([A-F])\. ?(.*)$', l): assert len(o[-1][4]) == 'ABCDEF'.index(m[1]), (f.name, l); o[-1][4].append(m[2])
+        else: raise SystemExit(f'{f} : ligne inconnue « {l} »')
+    return st, an, t, o
+def simple(t): return re.sub(r'[^a-z0-9]+', '-', ''.join(c for c in unicodedata.normalize('NFD', t) if unicodedata.category(c) != 'Mn').lower()).strip('-')
+def retranscrit(mod, s): f = ICI/SEM/'sujets'/mod/f"{simple(s['titre'])}.txt"; return f if f.exists() else None
 def grille(mod, s, Q, BR):
     """{n: (lettres, statut, source)} ; statuts off prob jum lu ann na"""
     g = {n: ('', 'na', '') for n in range(1, nbq(s)+1)}
@@ -145,9 +161,9 @@ def vignette(t):
         if len(a) > 110 and not b.startswith('•'): return a, b
         m = re.match(r'(.{100,}[.:)?])\s+((?:Quel|Que |Parmi|Comment|Votre)[^.]{5,220})$', t, re.S)
     return (m[1], m[2]) if m else ('', t)
-def h_q(mod, n, stem, opts, lettres='ABCDE', rv='', fig=''):
+def h_q(mod, n, stem, opts, lettres='ABCDEF', rv='', fig='', tel=False):
     a, b = STY[mod]
-    cas, stem = coupe(stem) if fig and opts else vignette(stem); stem = enumere(stem)
+    cas, stem = ('', stem) if tel else coupe(stem) if fig and opts else vignette(stem); stem = enumere(stem)
     if cas and cas == VU.get('cas'): cas = ''                 # cas répété par la banque : imprimé une fois, comme l'original
     elif cas: VU['cas'] = cas; cas = f'<div class=cas>{br(cas)}</div>'
     if fig and (m := re.match(r'(Figure ?\d ?:.*?)\s+(?=(?:De|Quel)\w* )', stem)): fig += f'<div class=leg>{br(m[1])}</div>'; stem = stem[m.end():]
@@ -157,9 +173,11 @@ def h_q(mod, n, stem, opts, lettres='ABCDE', rv='', fig=''):
 def annee(t):
     y = int(re.search(r'20\d\d', t)[0]); m = t.lower()
     return f'{y}-{y+1}' if re.search('décembre 2016|décembre 2017', m) else f'{y-1}-{y}'
-def h_entete(mod, s):
-    _, st, an, t = ENTETES[mod][s['titre']]; x = lambda z: re.sub(r'\^(ème|ère|er|ER|re|e)(?!\w)', r'<sup>\1</sup>', esc(z))
+def h_entete(mod, s, e=None):
+    _, st, an, t = e or ENTETES[mod][s['titre']]; an, _, nv = an.partition(';'); NIV = nv or globals()['NIV']; x = lambda z: re.sub(r'\^(ème|ère|er|ER|re|e)(?!\w)', r'<sup>\1</sup>', esc(z))
     ent = {'T': f'<div class=ent><div>UNIVERSITE CADI AYYAD<br>FACULTE DE MEDECINE ET DE PHARMACIE<br>MARRAKECH</div><div>{"Année universitaire "+an if an else ""}<br>{f"{NIV}<sup>ème</sup> Année" if an else ""}</div></div>',
+           'U': '<div class=ent style="border-bottom:1pt dashed #000;padding-bottom:5pt"><div>UNIVERSITE CADI AYYAD<br>MARRAKECH</div><div style="text-align:left">FACULTÉ DE MEDECINE<br>ET DE PHARMACIE</div></div>',
+           'V': '<div class=tit style="font-style:italic;margin:0 0 5pt;padding-bottom:5pt;border-bottom:1.2pt solid #000">UNIVERSITE CADI AYYAD<br>FACULTE DE MEDECINE ET DE PHARMACIE<br>MARRAKECH</div>'+(f'<div class=ent style="margin-bottom:8pt;font-weight:normal"><div>Année Universitaire {an}</div><div>{NIV}<sup>ème</sup> Année</div></div>' if an else ''),
            'C': '<div class="lg ce">'+logo(0, .335, 60)+logo(.40, 1, 60)+'</div>', 'G': '<div class="lg gr">'+logo(0, .335, 78)+logo(.40, 1, 78)+'</div>',
            'D': '<div class="lg dx">'+logo(0, .335, 62)+logo(.40, 1, 62)+'</div>', 'N': '',
            'A': '<div class="lg dx" style="margin-bottom:8pt">'+logo(0, .335, 62)+logo(.40, 1, 62)+f'</div><div class=ent><div>Année universitaire {an}</div><div>{NIV}<sup>ème</sup> année</div></div>',
@@ -169,9 +187,10 @@ def h_entete(mod, s):
            'P': '<div class=ent style="margin-bottom:12pt"><div>Université Cadi Ayyad<br>Faculté de médecine et de Pharmacie</div><div class=lg>'+logo(0, 1, 34)+'</div></div>'}[st]
     if st == 'B': return ent.replace('¦', '<br>'), ''
     if st == 'E': return ent, ''
-    return ent, '<br>'.join(f'<u>{x(l[1:])}</u>' if l[0] == '_' else f'<span class=nn>{x(l[1:])}</span>' if l[0] == '~' else x(l) for l in t.split('|'))
+    return ent, '<br>'.join(f'<u>{x(l[1:])}</u>' if l[:1] == '_' else f'<span class=nn>{x(l[1:])}</span>' if l[:1] == '~' else x(l) for l in t.split('|'))
 def figure(mod, s, q):
     k = (mod, s['titre'], q['qn'])
+    if 'fig' in q: FIGURES[k] = q['fig']
     if k in TABLEAUX: return '<table class=tb>'+''.join('<tr>'+''.join(f'<td>{esc(c)}</td>' for c in l)+'</tr>' for l in TABLEAUX[k])+'</table>'
     f = FIGURES.get(k); o = f'<div class=leg>{esc(LEGENDES[k])}</div>' if k in LEGENDES else ''
     for f, p, a, b, c, d, *lg in f if isinstance(f, list) else [f] if f else []:
@@ -200,7 +219,19 @@ def h_page(mod, ref, Q):
     ex, ab = ref.split(':'); a, b = map(int, ab.split('-')); VU.clear()
     return f'<body class={STYLE[mod]}><div class=note style="margin:0 0 12pt">Page recomposée à partir de la banque QE (questions {a} à {b}) : elle manque dans le scan.</div>'+h_questions(mod, {'titre': ''}, sorted((q for q in Q if q['exam'] == ex and a <= q['qn'] <= b), key=lambda q: q['qn']))
 SANS = lambda mod, s: 'scan' in s and not s['scan'] and not s['texte']      # session qui n'existe que dans la banque
+def h_transcrit(mod, s):
+    """sujet absent de la banque, retranscrit d'après le scan"""
+    st, an, t, B_ = sujet(s['trans']); VU.clear(); ent, tit = h_entete(mod, s, ('', st, an, t)); c = ''
+    for b in B_:
+        if b[0] == '@': c += f'<div class=ti>{br(b[1])}</div>'
+        elif b[0] == '~': c += f'<div class=cas>{br(b[1])}</div>'
+        elif b[0] == '&': c += f'<div class=note>{br(b[1])}</div>'
+        elif b[0] == '!': c += figure(mod, s, {'qn': 0, 'fig': b[1]})
+        else: c += h_q(mod, b[1], b[2], b[4], fig=figure(mod, s, {'qn': b[1], 'fig': b[3]}), tel=True)
+    c = re.sub(r'\^(ème|ère|er|ER|re|e)(?!\w)', r'<sup>\1</sup>', c)
+    return f'<body class={STYLE[mod]}>{ent}'+(f'<div class=tit>{tit}</div>' if tit else '')+f'<div class=note{"" if tit else " style=margin-top:0"}>Texte retranscrit d’après le sujet original (version « Original » de ce recueil).</div>{c}'
 def h_sujet(mod, s, Q):
+    if s.get('trans'): return h_transcrit(mod, s)
     VU.clear()
     an = annee(s['titre']); ses = {'Session normale 2026': 'SESSION NORMALE 2026', 'Rattrapage 2025': 'SESSION DE RATTRAPAGE 2025'}.get(s['titre']) if SEM == 's9' else None
     ent = f'<div class=ent><div>UNIVERSITE CADI AYYAD<br>FACULTE DE MEDECINE ET DE PHARMACIE<br>MARRAKECH</div><div>Année universitaire {an}<br>{NIV}<sup>ème</sup> Année</div></div>'
@@ -265,7 +296,7 @@ td:nth-child(3){{width:88pt}}td:nth-child(4){{width:122pt}}
 .ft{{margin-top:auto;border-top:.6pt solid #000;padding-top:5pt;font-size:7.2pt;line-height:1.5}}'''
     return css, f'''<div class=p><div class=lg><img class=f src="{FM}"><div>{NIV}<sup>e</sup> année de médecine<br><b>Semestre {SEM[1:]}</b></div><img class=u src="{UC}"></div>
 <div class=tt><div class=k>Recueil des examens et corrigés</div><h1>{esc(M["nom"])}</h1><p>{n} sessions, de {min(AN)} à {max(AN)} &nbsp;·&nbsp; {total} pages</p></div><table>{rows}</table>
-<div class=ft>Cliquez sur un bouton pour ouvrir le sujet ou le corrigé ; le nombre est la page du document. Chaque page a un bouton « Sommaire ». {'Recueil d’étude, pas un document de la faculté : sujets recomposés à partir du texte de la banque QE ; la mention « scan » indique les sessions qui n’existent qu’en image. Les corrigés sont les fiches scannées, sauf mention « grille recomposée ».' if tx else 'Recueil d’étude : les sujets sont les scans d’origine nettoyés pour l’impression ; les pages <b>recomposées</b> et les <b>grilles recomposées</b> sont signalées et ne sont pas des documents de la faculté.'}</div></div>'''
+<div class=ft>Cliquez sur un bouton pour ouvrir le sujet ou le corrigé ; le nombre est la page du document. Chaque page a un bouton « Sommaire ». {'Recueil d’étude, pas un document de la faculté : tous les sujets sont en texte, repris de l’original et de la banque QE'+(' ; la mention « scan » indique les sessions encore en image' if any(e['rem'].startswith('scan') for e in L) else '')+'. Les corrigés sont les fiches d’origine scannées, sauf mention « grille recomposée ».' if tx else 'Recueil d’étude : les sujets sont les scans d’origine nettoyés pour l’impression ; les pages <b>recomposées</b> et les <b>grilles recomposées</b> sont signalées et ne sont pas des documents de la faculté.'}</div></div>'''
 
 def lecons(cle):
     """leçons du module d'après data/_lessons.js (groups, lessons, lessonGroup, qs)"""
@@ -341,6 +372,7 @@ def construit(mod, pool, tx=False):
     if tx:
         for s in M['sessions']:
             if s['titre'] in ENTETES[mod]: s.update(orig=ENTETES[mod][s['titre']][0], scan=s['src'], src=None)
+            elif f := retranscrit(mod, s): s.update(trans=f, scan=s['src'], src=None)
     for i, s in enumerate(M['sessions']):
         s['g'] = None
         if not s['src']: jobs[f's{i}'] = ('', h_sujet(mod, s, Q))
