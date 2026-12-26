@@ -20,6 +20,7 @@ Read the root [`../CONTEXT.md`](../CONTEXT.md) first for the site and the questi
 - `pdf/<sem>/` — the PDFs. File names are public addresses: never rename one without a redirect in `../404.html`.
 - `sujets/<sem>/<module>/<session>.txt` — 185 papers the bank does not have (S5 39, S6 25, S7 16, S8 37, S9 29, S10 39), typed from the scans. Format: `outils/README.md`.
 - `outils/` — `build.py`, `scans.py` (cleaning), `validation.py` (page 3), `verifie.py`, `index.py`, `commun/` (logos, QR), and one folder per semester: `sessions.py` (order, pages, source of each key, `NOTES`), `entetes.py` (headers, figures, layout fixes), `data/` (keys read by hand).
+- `to-do.md` — what is still missing, as boxes to tick.
 - `index.html` — sends `/poly/` to `poly.html`.
 - Outside: `../poly.html` + `bootPoly()` in `../assets/app.js`, `../data/_poly.js` (generated), `../feuille.html` (answer sheet behind the QR code), the `/poly/pdf/` rule in `../sw.js` (never cached).
 
@@ -55,14 +56,8 @@ Read the root [`../CONTEXT.md`](../CONTEXT.md) first for the site and the questi
 - **Next:**
   1. **« Par cours » edition** (`*_Par-cours.pdf`; `index.py` and the page already expect it): bank text grouped by lesson with the per-question classification.
   2. To decide with the owner: add the 185 typed papers to the question bank.
-- **Missing papers and keys, wanted from classmates:**
-  - **S5:** scans of janvier 2025 and janvier 2026 (typeset from the bank); Radio juin 2023 page 4 (questions 27–35, a pharmacology page is in its place); keys of the two 3e exceptionnelle papers (Parasito novembre 2024: 34 of 50 answers found in identical questions; Pharmaco décembre 2024: 32 of 50); official keys of the four 1re exceptionnelle 2024 (student sheets); 3 Anapath essay papers have no key. Not included on purpose: the « Toxicologie » paper of 2025 (40 questions, in the Pharmacologie bank as « toxico pharma s6 2025 N »), a paper labelled S6.
-  - **S6:** scans of juin 2025 and rattrapage 2025 (Pneumo rattrapage 2025 missing entirely); every 2026 session; Pneumo exceptionnelle septembre/octobre 2024; 2e session 2022 of Digestif and Pneumo; Digestif 2e session 2020; juin 2018 of all three; Pneumo juin 2017; official sheets of Cardio and Pneumo novembre 2024.
-  - **S7:** scans of the 2026 normal session and of 2017–2019; keys of décembre 2024; official keys of octobre 2024; four photos of Dermato 2026, three of Dermato juillet 2024.
-  - **S8:** 11 keys; the last page of Immuno juillet 2020 (questions 38–50); official keys of Locomoteur 2e exceptionnelle 2024 and of Immuno 2024.
-  - **S9:** ORL mai 2015 Q1–12; Santé mentale juin 2013 Q26–34; official key of Santé mentale octobre 2024.
-  - **S10:** official sheet of Synthèse septembre 2025; Synthèse juillet 2024 page 3; official sheets of Légale and Santé publique octobre and novembre 2024; rattrapage 2026 of these two modules.
-- **Unreadable question stems (3):** S7 Enfant juillet 2020 Q22, S9 Santé mentale juin 2018 Q30, S10 Synthèse juin 2016 Q22.
+- **Missing exams, scans, answer sheets and pages:** all in [`to-do.md`](./to-do.md), by semester and module (also the 3 unreadable questions). It is the only list: never copy it here.
+- **Left out on purpose:** the « Toxicologie » paper of 2025 (40 questions, in the Pharmacologie bank as « toxico pharma s6 2025 N »), a paper labelled S6.
 
 ## 8. Update Protocol
-> **For the AI Assistant:** when `poly/` changes, rewrite this file (do not append), refresh the `_Last synced_` date, add the change to [`CHANGELOG.md`](./CHANGELOG.md), and run `outils/index.py` so the README table follows. Keep the root `CONTEXT.md` to a pointer and one status line.
+> **For the AI Assistant:** when `poly/` changes, rewrite this file (do not append), refresh the `_Last synced_` date, add the change to [`CHANGELOG.md`](./CHANGELOG.md), run `outils/index.py` so the README table follows, and tick what the change brings in [`to-do.md`](./to-do.md). Keep the root `CONTEXT.md` to a pointer and one status line.
