@@ -1,6 +1,6 @@
 # Poly d'exam
 
-> Every past exam of a module in one A4 black-and-white PDF, ready to print: each paper followed by its correction sheet. FMPM Marrakech, S6 to S10.
+> Every past exam of a module in one A4 black-and-white PDF, ready to print: each paper followed by its correction sheet. FMPM Marrakech, S5 to S10.
 
 **Quick start:** open <https://achma-learning.github.io/qe/poly.html>, pick your semester, press **Ouvrir** or **Télécharger**. Or take the file directly in [`pdf/`](./pdf/).
 
@@ -27,8 +27,12 @@
 | **S6** | Pathologie cardiovasculaire | 27 | 2014–2025 | [237 p. · 10 MB](pdf/s6/S6_Examens_Pathologie-Cardiovasculaire_Texte.pdf) | [208 p. · 32 MB](pdf/s6/S6_Examens_Pathologie-Cardiovasculaire.pdf) |
 |  | Pathologie digestive | 24 | 2014–2025 | [206 p. · 6 MB](pdf/s6/S6_Examens_Pathologie-Digestive_Texte.pdf) | [199 p. · 28 MB](pdf/s6/S6_Examens_Pathologie-Digestive.pdf) |
 |  | Pathologie respiratoire | 22 | 2014–2025 | [179 p. · 8 MB](pdf/s6/S6_Examens_Pathologie-Respiratoire_Texte.pdf) | [182 p. · 45 MB](pdf/s6/S6_Examens_Pathologie-Respiratoire.pdf) |
+| **S5** | Anatomie pathologique générale | 20 | 2015–2026 | [143 p. · 5 MB](pdf/s5/S5_Examens_Anatomie-Pathologique_Texte.pdf) | [130 p. · 10 MB](pdf/s5/S5_Examens_Anatomie-Pathologique.pdf) |
+|  | Parasitologie – Mycologie – Maladies infectieuses | 27 | 2015–2026 | [227 p. · 8 MB](pdf/s5/S5_Examens_Parasitologie-Maladies-Infectieuses_Texte.pdf) | [237 p. · 16 MB](pdf/s5/S5_Examens_Parasitologie-Maladies-Infectieuses.pdf) |
+|  | Pharmacologie | 25 | 2014–2026 | [203 p. · 8 MB](pdf/s5/S5_Examens_Pharmacologie_Texte.pdf) | [197 p. · 18 MB](pdf/s5/S5_Examens_Pharmacologie.pdf) |
+|  | Radiologie – Imagerie médicale | 21 | 2016–2026 | [179 p. · 7 MB](pdf/s5/S5_Examens_Radiologie_Texte.pdf) | [178 p. · 12 MB](pdf/s5/S5_Examens_Radiologie.pdf) |
 
-36 PDFs, 421 exams, 585 MB.
+44 PDFs, 514 exams, 669 MB.
 <!-- liste:fin -->
 
 **Which edition?**

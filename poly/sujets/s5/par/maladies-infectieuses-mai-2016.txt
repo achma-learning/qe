@@ -1,0 +1,302 @@
+% T|2015-2016;3|EPREUVE DES MALADIES INFECTIEUSES|SESSION MAI 2016
+1. Le mode de transmission le plus dominant de l'infection par le VIH au Maroc est :
+A. Homosexuel
+B. Hétérosexuel
+C. Périnatal
+D. La transfusion sanguine
+E. L'accident d'exposition au sang
+2. Le virus de l'immunodéficience humaine (VIH) :
+A. Est un rétrovirus
+B. Existe en deux types VIH1 et VIH2
+C. Sa principale cible est les polynucléaires neutrophiles
+D. Sa pénétration dans la cellule humaine nécessite sa reconnaissance par des récepteurs cellulaires
+E. Il intègre le génome de la cellule infectée
+3. Concernant l'évolution naturelle de l'infection par le VIH :
+A. Elle évolue en trois phases
+B. La réplication virale est très faible dans la phase terminale
+C. La primo-infection peut être asymptomatique
+D. L'évolution du taux des CD4 est inversement proportionnel à celui de la charge virale
+E. La survenue des infections opportunistes dépend du taux des CD4
+4. Les situations devant lesquelles il faut proposer un test VIH sont :
+A. Un cancer broncho-pulmonaire
+B. La leucoplasie chevelue de la langue
+C. Une syphilis
+D. Une tuberculose péritonéale
+E. Une lymphopénie
+5. La confirmation de l'infection par le VIH se fait par :
+A. La PCR
+B. L'ELISA
+C. Le test rapide
+D. Les hémocultures
+E. Le western blot
+6. Les antirétroviraux sont indiqués :
+A. Pour prévenir la transmission materno-fœtale du VIH
+B. Seulement quand le taux des CD4 est inférieur à 350 cellules/mm3 au cours de l'infection VIH
+C. Seulement quand le taux des CD4 est inférieur à 500 cellules/mm3 au cours de l'infection VIH
+D. Quel que soit le taux des CD4 au cours de l'infection VIH
+E. Pour prévenir la transmission de l'infection VIH après un accident d'exposition au sang
+7. Dans la fièvre typhoïde :
+A. Le Début est brutal
+B. Le pouls augmente parallèlement à la température
+C. Il existe des taches rosées lenticulaires
+D. Il existe une angine vésiculeuse
+E. La fosse iliaque droite est gargouillante
+8. Parmi ces anomalies biologiques lesquelles sont caractéristiques de la fièvre typhoïde ?
+A. Une hyperleucocytose
+B. Une hyperneutrophilie
+C. Une vitesse de sédimentation peu accélérée
+D. Une vitesse de sédimentation normale
+E. Une thrombopénie
+9. Parmi ces antibiotiques lesquels peuvent être utilisés dans le traitement de la fièvre typhoïde :
+A. L'amoxicilline
+B. Le métronidazole
+C. La ciprofloxacine
+D. Le cotrimoxazole
+E. L'extencilline
+10. La fièvre typhoïde peut évoluer vers :
+A. Les hématémèses
+B. Un portage chronique
+C. Des melænas
+D. Une ostéo-arthrite
+E. Une encéphalite
+11. Concernant la prophylaxie de la méningite à méningocoque :
+A. La vaccination anti-méningocoque est indiquée si voyage vers un pays de la ceinture africaine de la méningite
+B. Repose sur l'administration de l'amoxicilline à l'entourage
+C. Se fait par l'Extencilline 1,2 MUI en une injection intramusculaire
+D. Se fait par la Rifampicine 600mg x 2/j pendant 2 jours
+E. La vaccination contre le méningocoque est obligatoire chez les pèlerins
+12. Lesquels de ces éléments sont en faveur d'une méningite tuberculeuse ?
+A. Syndrome méningé fébrile évoluant depuis 24 H
+B. Prédominance des polynucléaires neutrophiles dans le LCR
+C. Une glycorachie à 0,1g/l pour une glycémie concomitante à 1g/l
+D. Une albuminorachie à 4g/l
+E. Présence de cocci Gram positif dans le LCR
+13. En faveur d'une méningite à pneumocoque, on retient :
+A. Début rapidement progressif
+B. Antécédent d'un traumatisme crânien
+C. Existence d'un trouble de conscience
+D. Aspect clair du LCR
+E. Présence de Cocci Gram positif au niveau des hémocultures
+14. La chimioprophylaxie par la rifampicine est indiquée chez l'entourage d'un cas de :
+A. Méningo-encéphalite herpétique
+B. Méningite à méningocoque A
+C. Méningite tuberculeuse
+D. Méningite à pneumocoque
+E. Méningite à méningocoque W135
+15. Parmi les situations suivantes, lesquelles sont considérées des accidents d'exposition au sang (AES) :
+A. Piqûre par une intranule qui a servi à la perfusion
+B. Contact de la peau saine avec du sang
+C. Blessure par bistouri stérile avant son utilisation sur malade
+D. Projection oculaire du liquide amniotique
+E. Piqûre par une seringue qui a servi à une injection intramusculaire
+~ Cas clinique (QCM du 16 au 20) :¶Un chirurgien s'est fait blesser par un bistouri au cours d'une cholécystectomie.
+16. Quels sont les gestes que vous lui conseillez de ne pas faire :
+A. Confier le soin en cause à un collègue
+B. Laver la plaie à l'eau et au savon
+C. Presser la plaie pour la faire saigner
+D. Tremper la plaie dans de l'eau de javel pur
+E. Déclarer l'AES comme un accident du travail
+17. Quels sont les examens à demander pour la personne source ?
+A. L'Ag Hbs
+B. Les Ac anti-HVC
+C. Les transaminases
+D. Le test rapide VIH
+E. La sérologie de l'hépatite A
+18. Quels sont les examens à demander pour le chirurgien sachant qu'il a déjà été vacciné contre l'hépatite B et que le taux de ces Ac anti-Hbs est < 10UI/L ?
+A. L'Ag Hbs
+B. Les Ac anti-HVC
+C. Les transaminases
+D. Le test rapide VIH
+E. La sérologie hépatite A
+19. Vous récupérez le lendemain de l'AES les résultats des examens effectués pour le chirurgien et le malade source. Pour le malade seule la sérologie VIH était positive et pour le chirurgien tout était négatif. Quelle est votre conduite à tenir vis à vis du chirurgien ?
+A. Démarrer les immunoglobulines anti-hépatite B
+B. Démarrer le traitement contre l'hépatite C
+C. Démarrer la trithérapie anti-VIH
+D. Faire la déclaration de l'accident de travail
+E. L'abstention thérapeutique
+20. Quel suivi vous prescrivez au chirurgien :
+A. Une sérologie VIH à 6 semaines
+B. Une sérologie VIH à 2 mois
+C. Une sérologie VIH à 4 mois
+D. Une sérologie de l'hépatite B à 3 mois
+E. Une sérologie de l'hépatite A à 3 mois
+21. La porte d'entrée du tétanos peut être :
+A. Ombilicale
+B. Digestive suite à une toxi-infection alimentaire
+C. Utérine
+D. Une plaie négligée
+E. Une injection intramusculaire
+22. Dans la phase d'état d'un tétanos généralisé les contractures musculaires sont :
+A. Localisées
+B. Permanentes
+C. Indolores
+D. Invincibles
+E. Réalisent un opisthotonos
+23. Dans le score de Dakar, la gravité du tétanos est évaluée par les facteurs suivants :
+A. La durée d'incubation
+B. La tension artérielle
+C. Le type de la porte d'entrée
+D. La durée d'invasion
+E. Le taux de leucocytes
+24. Le diagnostic positif du tétanos repose sur :
+A. Les hémocultures
+B. La PCR
+C. Le prélèvement de la porte d'entrée
+D. La clinique
+E. La sérologie
+25. Le tétanos peut être prévenu par :
+A. La vaccination de toutes les femmes en âge de procréation
+B. Le parage des plaies
+C. L'administration des immunoglobulines quel que soit l'état vaccinal
+D. La vaccination antitétanique en cas de morsure d'animal
+E. La stérilisation correcte du matériel chirurgical
+26. En faveur de la leptospirose ictéro-hémorragique on retient les éléments suivants :
+A. Travailler dans les abattoirs
+B. L'anurie
+C. Une méningite purulente
+D. L'ictère
+E. Troubles du rythme cardiaque
+27. La leptospirose ictéro-hémorragique est confirmée par :
+A. La mise en évidence du leptospire dans le sang
+B. Une sérologie de Widal et Félix positive
+C. Une sérologie de Martin et Petit positive
+D. Un taux de créatinine et de l'urée élevé
+E. Une PCR positive
+28. Parmi ces antibiotiques lesquels peuvent être utilisés dans le traitement de la leptospirose ictéro-hémorragique ?
+A. La doxycycline
+B. La gentamycine
+C. La pénicilline G
+D. La ceftriaxone
+E. L'amoxicilline
+29. Parmi ces 5 espèces du paludisme le (ou lesquelles) a un réservoir animal ?
+A. P.falciparum
+B. P.vivax
+C. P.ovale
+D. P.malariae
+E. P.knowlesi
+30. Dans l'accès palustre périodique :
+A. L'évolution se fait en cinq phases
+B. Les accès se répètent tous les 24H pour P. malariae
+C. Les accès se répètent tous les 48H pour P.ovale
+D. Les accès se répètent tous les 48H pour P.knowlesi
+E. L'hépatosplénomégalie est inconstante
+31. Les signes de gravité du paludisme sont :
+A. Un score de Glasgow à 10/15
+B. Un taux de leucocytes à 4000/mm3
+C. Un taux d'hémoglobine à 5g/dl
+D. Présence de convulsion
+E. L'insuffisance rénale
+32. La confirmation du paludisme est obtenue par :
+A. Les hémocultures
+B. La goutte épaisse
+C. Le frottis sanguin
+D. La sérologie
+E. La PCR
+33. Dans un accès pernicieux grave (malade comateux) le traitement de première intention à donner est (une seule proposition) :
+A. La Chloroquine (nivaquine)
+B. L'association (Artemether-Lumefantrine) : Coartem®
+C. Les cyclines
+D. L'artésunate injectable
+E. La primaquine
+34. En cas de voyage dans un pays du groupe 3, la prophylaxie contre le paludisme :
+A. Assure une protection totale
+B. Comporte une chimioprophylaxie à démarrer dès l'arrivée au pays de destination
+C. Comporte le port de vêtements longs la nuit
+D. Consiste à l'application de répulsifs
+E. Implique l'utilisation d'insecticide dans la pièce d'habitation
+35. Une infection associée aux soins peut être :
+A. Acquise lors d'un soin à visée diagnostique
+B. Acquise lors d'un soin à visée thérapeutique
+C. Acquise lors d'un soin à visée préventive
+D. Acquise même lors d'un soin effectué à domicile
+E. En incubation au moment de l'hospitalisation
+36. Parmi ces infections lesquelles ne sont pas associées aux soins ?
+A. Une varicelle qui se déclare 4 jours après l'hospitalisation
+B. L'infection d'une prothèse qui se déclare 6 mois après sa mise en place
+C. Une colonisation urinaire
+D. Une infection de la paroi qui se déclare 15 jours après une césarienne
+E. Une infection secondaire à un soin auto-prescrit
+37. La friction hygiénique des mains par solution hydro-alcoolique :
+A. Remplace le lavage au savon si accident d'exposition au sang
+B. Elimine les souillures
+C. Elimine la flore transitoire et résidente
+D. Exige le non port de bagues
+E. Nécessite un séchage à la fin
+38. Le port de gants :
+A. Est exigé pour l'examen d'une muqueuse
+B. Protège le patient contre la flore du soignant.
+C. Protège l'utilisateur vis à vis des produits agressifs et des germes du patient
+D. Dispense de l'hygiène des mains
+E. Est obligatoire si examen clinique d'un patient infecté par le VIH même si sa peau est saine
+39. La rage peut se transmettre suite à :
+A. Une morsure
+B. Une griffure
+C. Un léchage d'une peau saine
+D. Un léchage des lèvres
+E. Une contamination aérienne
+40. Pour la rage dans sa forme furieuse, les propositions justes sont :
+A. La période d'incubation peut atteindre plusieurs mois
+B. La période d'incubation est plus courte si morsure du visage
+C. S'associe à une photophobie
+D. S'associe avec une hydrophobie
+E. Est caractérisée par une excitation psychomotrice exagérée
+41. La prévention de la rage repose sur :
+A. La vaccination antirabique en pré-exposition
+B. La vaccination antirabique après exposition
+C. L'administration des immunoglobulines si léchage d'une peau saine
+D. Le lavage de la morsure avec de l'eau et du savon
+E. La vaccination antitétanique
+42. Le choléra :
+A. Peut causer une pandémie
+B. Réalise un sepsis à point de départ digestif
+C. Donne une diarrhée glairo-sanglante
+D. N'altère pas rapidement l'état de conscience
+E. Peut évoluer vers un portage chronique du germe
+43. La prise en charge du choléra nécessite :
+A. La réhydratation orale
+B. La réhydratation intraveineuse
+C. L'apport d'électrolytes
+D. L'administration de la pénicilline G
+E. L'administration de cycline
+44. Lors d'une toxi-infection alimentaire collective (TIAC) ces propositions sont justes :
+A. Le nombre de patients peut être de trois
+B. Les manifestations cliniques peuvent être extra-digestives
+C. Pas d'intérêt d'une investigation épidémiologique
+D. La déclaration est obligatoire
+E. L'agent pathogène en cause peut être identifié à partir de l'aliment consommé
+45. Lors d'une TIAC à Shigella :
+A. La durée d'incubation est de 3 heures
+B. Le mécanisme est essentiellement toxinique
+C. La diarrhée est glairo-sanglante
+D. La température est normale
+E. Les localisations extradigestives sont possibles
+46. Dans la fièvre boutonneuse méditerranéenne :
+A. L'agent pathogène est une bactérie intracellulaire
+B. La transmission se fait par un moustique qui pique la nuit
+C. La piqûre du vecteur est indolore
+D. L'exanthème touche les paumes et les plantes
+E. La tache noire est pathognomonique
+47. Les antibiotiques qui peuvent être utilisés pour le traitement de la fièvre boutonneuse méditerranéenne sont :
+A. La pénicilline G
+B. La doxycycline
+C. La vancomycine
+D. La josamycine
+E. La ciprofloxacine
+48. La fièvre persistante :
+A. Est une fièvre supérieure à 38,3°C
+B. Évolue depuis deux semaines
+C. Peut être secondaire à une endocardite
+D. Peut être secondaire à un lupus
+E. Peut être idiopathique
+49. Quelle est votre conduite à tenir devant toute fièvre persistante ?
+A. Arrêt de tous les antibiotiques
+B. Dosage de la C réactive protéine
+C. Faire un myélogramme
+D. Faire une sérologie VIH
+E. Établir une courbe de température
+50. La bilharziose uro-génitale peut se manifester par :
+A. Une hématurie microscopique
+B. Une hématurie au début de la miction
+C. Une hématurie macroscopique
+D. Une hématurie récidivante
+E. Une prostatite chronique

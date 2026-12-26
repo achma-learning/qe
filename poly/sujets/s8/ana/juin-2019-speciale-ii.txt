@@ -165,7 +165,7 @@ E. Un néphroblastome
 A. Un score de Gleason de 7
 B. Un grade de Fuhrman de III
 C. Un grade Gleason de 4
-D. Un grade de Fuhrman de Il
+D. Un grade de Fuhrman de II
 E. Un grade de Fuhrman de I
 29. Une tumeur caractérisée par un noyau volumineux, un nucléole visible au grossissement 100 sans cellules monstrueuses, correspond au grade de Fuhrman :
 A. I
@@ -295,7 +295,7 @@ D. CD30
 E. Tdt
 50. Concernant le carcinome embryonnaire testiculaire, quel est l'anticorps immunohistochimique utile au diagnostic ?
 A. bHCG
-B. aFP 2
+B. αFP
 C. PLAP
 D. CD30
 E. Tdt

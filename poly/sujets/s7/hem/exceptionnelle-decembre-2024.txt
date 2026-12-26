@@ -14,7 +14,7 @@ D. Dysgueusie
 E. diarrhée
 3. Parmi les causes suivantes, laquelle est la plus fréquente d'anémie par carence martiale chez un enfant de moins de 5 ans ?
 A. malabsorption intestinale
-B. infections parasitaires C
+B. infections parasitaires
 C. croissance rapide
 D. régime pauvre en fer
 E. perte sanguine
@@ -37,7 +37,7 @@ C. diarrhée
 D. réactions allergiques
 E. constipation
 7. Quel est le type d'hémoglobine le plus caractéristique de la bêta-thalassémie majeure ?
-A. hémoglobine Al
+A. hémoglobine A1
 B. hémoglobine A2
 C. hémoglobine F
 D. hémoglobine H
@@ -46,7 +46,7 @@ E. hémoglobine S
 A. transfusions sanguines régulières sans chélation
 B. splénectomie systématique
 C. chélation du fer associée à des transfusions régulières
-D. supplémentation en fer E
+D. supplémentation en fer
 E. anticoagulants prophylactiques
 9. Dans les thalassémies, l'anémie est due principalement À une carence en fer
 A. à une carence en fer
@@ -175,10 +175,10 @@ C. une thalassémie
 D. une maladie d'Hodgkin
 E. une anémie par carence martiale
 30. Les critères de sévérité d'une aplasie médullaire sont appelés :
-A. critères de Camitta B
+A. critères de Camitta
 B. score de Matutes
 C. score de Durie et Salmon
-D. Score d'Ann Arbor E
+D. Score d'Ann Arbor
 E. aucune réponse n'est juste
 @ II- Oncologie :
 31. Le terme chimiothérapie regroupe plusieurs molécules cytotoxiques appartenant à plusieurs familles, parmi ces familles on trouve :
@@ -209,7 +209,7 @@ E. La toxicité neurologique est une complication commune à toutes les molécul
 A. Ce sont des traitements dirigés contre une cible moléculaire impliquée dans la cancérogenèse
 B. Elles comportent deux classes : la famille des anticorps monoclonaux et la famille des petites molécules
 C. Ce sont des traitements spécifiques de la cellule tumorale
-D. n'anticorps monoclonal et une petite molécule peuvent avoir la même cible E
+D. Un anticorps monoclonal et une petite molécule peuvent avoir la même cible
 E. Les thérapies ciblées se caractérisent par un spectre de toxicité particulier
 36. Les inhibiteurs du cycle cellulaire sont des thérapies ciblées inhibant les cyclines-dépendant-kinases (cdk4/6). Quelles sont les affirmations justes ?
 A. Ce sont des anticorps monoclonaux.
@@ -267,7 +267,7 @@ D. S'adresse à tous les patients avec un cancer de la prostate au stade métast
 E. Ne peut jamais être confrontée à des résistances
 45. Le Tamoxifène :
 A. Est un moyen d'hormonothérapie compétitive
-B. Se fixe sur le récepteur à l'œstrogène et le détruit C
+B. Se fixe sur le récepteur à l'œstrogène et le détruit
 C. Est prescrit pour traiter le cancer de la prostate en stade avancé
 D. N'augmente pas le risque du cancer de l'endomètre
 E. Augmente la fragilité osseuse et renforce l'atrophie

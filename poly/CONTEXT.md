@@ -4,13 +4,13 @@ _Last synced: 2026-12-25_
 Read the root [`../CONTEXT.md`](../CONTEXT.md) first for the site and the question bank. This file covers only `poly/`.
 
 ## 1. What This Is (Plain English)
-- **In one sentence:** printable A4 black-and-white PDFs with every past exam of a module, each paper followed by its correction sheet, for S6 to S10 of FMPM (Marrakech).
+- **In one sentence:** printable A4 black-and-white PDFs with every past exam of a module, each paper followed by its correction sheet, for S5 to S10 of FMPM (Marrakech).
 - **Why it exists:** the owner and classmates revise on paper; the old compilations are dark phone scans, unsorted and incomplete.
 - **Three editions planned per module:** **Texte** (questions typeset), **Original** (the faculty's pages, cleaned), **« Par cours »** (text only, grouped by lesson; not built yet).
 - **Where people get them:** the page `../poly.html`, linked from the top bar of the site.
 
 ## 2. How To Run It
-- **Build:** `python3 poly/outils/build.py <s6|s7|s8|s9|s10> <work dir> [modules] [--texte]` → `poly/pdf/<sem>/`. Needs pymupdf, pypdfium2, pillow, numpy, scipy, Node + Playwright, and `<work dir>/src` + `<work dir>/ocr` (the scans and their OCR layer, **not in the repo**).
+- **Build:** `python3 poly/outils/build.py <s5|s6|s7|s8|s9|s10> <work dir> [modules] [--texte]` → `poly/pdf/<sem>/`. Needs pymupdf, pypdfium2, pillow, numpy, scipy, Node + Playwright, and `<work dir>/src` + `<work dir>/ocr` (the scans and their OCR layer, **not in the repo**).
 - **Check:** `python3 poly/outils/verifie.py <sem> <work dir> [modules]` — run it after every build, both editions.
 - **List for the page and the README:** `python3 poly/outils/index.py` → `../data/_poly.js` + the table of `README.md`. Then copy `data/_poly.js` to `android/app/src/main/assets/data/`.
 - **Order matters:** rebuild the bank data first (`node tools/build-data.js`), then the PDFs. Never rebuild the bank while a PDF is being built: `build.py` reads `data/<slug>.data.js` at start.
@@ -18,7 +18,7 @@ Read the root [`../CONTEXT.md`](../CONTEXT.md) first for the site and the questi
 
 ## 3. Folder Map
 - `pdf/<sem>/` — the PDFs. File names are public addresses: never rename one without a redirect in `../404.html`.
-- `sujets/<sem>/<module>/<session>.txt` — 146 papers the bank does not have (S6 25, S7 16, S8 37, S9 29, S10 39), typed from the scans. Format: `outils/README.md`.
+- `sujets/<sem>/<module>/<session>.txt` — 185 papers the bank does not have (S5 39, S6 25, S7 16, S8 37, S9 29, S10 39), typed from the scans. Format: `outils/README.md`.
 - `outils/` — `build.py`, `scans.py` (cleaning), `validation.py` (page 3), `verifie.py`, `index.py`, `commun/` (logos, QR), and one folder per semester: `sessions.py` (order, pages, source of each key, `NOTES`), `entetes.py` (headers, figures, layout fixes), `data/` (keys read by hand).
 - `index.html` — sends `/poly/` to `poly.html`.
 - Outside: `../poly.html` + `bootPoly()` in `../assets/app.js`, `../data/_poly.js` (generated), `../feuille.html` (answer sheet behind the QR code), the `/poly/pdf/` rule in `../sw.js` (never cached).
@@ -42,6 +42,8 @@ Read the root [`../CONTEXT.md`](../CONTEXT.md) first for the site and the questi
 ## 6. Fragile Bits & Landmines
 - **One link object per page.** `garbage=4` merges identical links, and strict readers then activate them once only. `liens_uniques()` must run before every save.
 - **Option order.** The bank had 14 S6–S10 questions with shuffled options, so the official letters pointed at the wrong sentences. Compare the order with the scan before trusting a key.
+- **Marks on the paper become letters.** OCR reads a tick as « V/ », « ff » or « Gp », and glues the next option's letter or a section title to the end of a line. After typing a paper, compare each option with the scan lines under **its own** question, not with the whole paper (that is how « L'âge » passed for « La taille »).
+- **The one-page course list** switches to two columns per group when it would overflow (S5 Radiologie: 36 cours in 6 groups).
 - **Session names differ** between the bank and the printed papers (all of 2024 in S6, for example). The mapping is in `entetes.py`.
 - **The cleaning cache** (`<work dir>/cache/`) follows `scans.py` only: delete a page's cache after changing `FORT`, `TAMPONS` or `CADRES`.
 - **Renaming an exam in a `.txt`** also means renaming its keys in `data/liste cours/classification/<slug>.json`.
@@ -49,12 +51,12 @@ Read the root [`../CONTEXT.md`](../CONTEXT.md) first for the site and the questi
 - **Old addresses:** the PDFs were in `docs/examens-<sem>/` until December 2026; `../404.html` forwards those links.
 
 ## 7. Current State
-- **Done:** S6, S7, S8, S9, S10, editions Texte and Original (table in [`README.md`](./README.md)).
+- **Done:** S5, S6, S7, S8, S9, S10 (22 modules), editions Texte and Original (table in [`README.md`](./README.md)).
 - **Next:**
-  1. **S5** (Anatomie pathologique, Parasitologie, Pharmacologie, Radiologie): scans sorted, about 70 papers, nothing built yet. The S5 bank was compared with the scans and the official sheets on 2026-12-25 (5 shuffled questions, 14 official answers and 37 « probable » ones corrected), so its keys can be used. Bank answers kept against the sheet, to explain in a « Note QE »: Anapath 2023 N Q7–10, Q12, Q17, Q20 and 2017 N Q29; Radio 2019 R Q49. The four 1re exceptionnelle 2024 sheets are student-made; the 2e exceptionnelle ones are official.
-  2. **« Par cours » edition** (`*_Par-cours.pdf`; `index.py` and the page already expect it): bank text grouped by lesson with the per-question classification.
-  3. To decide with the owner: add the 146 typed papers to the question bank.
+  1. **« Par cours » edition** (`*_Par-cours.pdf`; `index.py` and the page already expect it): bank text grouped by lesson with the per-question classification.
+  2. To decide with the owner: add the 185 typed papers to the question bank.
 - **Missing papers and keys, wanted from classmates:**
+  - **S5:** scans of janvier 2025 and janvier 2026 (typeset from the bank); Radio juin 2023 page 4 (questions 27–35, a pharmacology page is in its place); keys of the two 3e exceptionnelle papers (Parasito novembre 2024: 34 of 50 answers found in identical questions; Pharmaco décembre 2024: 32 of 50); official keys of the four 1re exceptionnelle 2024 (student sheets); 3 Anapath essay papers have no key. Not included on purpose: the « Toxicologie » paper of 2025 (40 questions, in the Pharmacologie bank as « toxico pharma s6 2025 N »), a paper labelled S6.
   - **S6:** scans of juin 2025 and rattrapage 2025 (Pneumo rattrapage 2025 missing entirely); every 2026 session; Pneumo exceptionnelle septembre/octobre 2024; 2e session 2022 of Digestif and Pneumo; Digestif 2e session 2020; juin 2018 of all three; Pneumo juin 2017; official sheets of Cardio and Pneumo novembre 2024.
   - **S7:** scans of the 2026 normal session and of 2017–2019; keys of décembre 2024; official keys of octobre 2024; four photos of Dermato 2026, three of Dermato juillet 2024.
   - **S8:** 11 keys; the last page of Immuno juillet 2020 (questions 38–50); official keys of Locomoteur 2e exceptionnelle 2024 and of Immuno 2024.

@@ -928,7 +928,7 @@ Correction officielle - 2026 N Q35 = A,B,C,E
 
 # 2026 N Q36 - Antitussifs
 
-36. Parmi les propositions suivantes , laquelle est correcte concernant les antitussifs ?
+36. Parmi les propositions suivantes, laquelle est correcte concernant les antitussifs ?
 
 A] Les antitussifs opioïdes comme la codéine agissent en stimulant le réflexe de la toux
 B] La dextrométhorphane est un antitussif non opioïde qui agit sur le centre de la toux
@@ -1627,7 +1627,7 @@ Correction officielle - 2025 N Q43 = C
 
 # 2025 N Q44 - Les anti-inflammatoires
 
-44. Dans le mécanisme d'action des glucocorticoïdes, quel effet est minéralo- corticoïde :
+44. Dans le mécanisme d'action des glucocorticoïdes, quel effet est minéralocorticoïde :
 
 A] Augmentation de perte musculaire
 B] Augmentation de l'excrétion rénale du potassium
@@ -3631,7 +3631,7 @@ C] Modification de l'équilibre ionique
 D] Modification de l'absorption
 E] Effet sur les mêmes récepteurs.
 
-Correction officielle - 2023 N Q9 = B,C
+Correction officielle - 2023 N Q9 = B,C (Rectifiée — grille : C)
 
 # 2023 N Q10 - Pharmacocinétique
 
@@ -3955,7 +3955,7 @@ C] Le salmétérol
 D] La terbutaline
 E] La théophylline
 
-Correction officielle - 2023 N Q36 = E
+Correction officielle - 2023 N Q36 = E (Rectifiée — grille : C)
 
 # 2023 N Q37 - cas clinique en cardio
 
@@ -4039,7 +4039,7 @@ C] ne sont pas irritants
 D] ne peuvent pas provoquer de colites
 E] sont dépourvus d'effets indésirables
 
-Correction officielle - 2023 N Q43 = A
+Correction officielle - 2023 N Q43 = A (Rectifiée — grille : E)
 
 # 2023 N Q44 - laxatifs
 
@@ -5771,7 +5771,7 @@ Correction officielle - 2021 N Q36 = C
 
 # 2021 N Q37 - cas clinique en cardio
 
-37. Patiente présente une embolie pulmonaire sous antivitamines K. Son INR est à 8 . Que faire ?
+37. Patiente présente une embolie pulmonaire sous antivitamines K. Son INR est à 8. Que faire ?
 
 A] Garder la même dose du traitement
 B] Ajouter une fondaparinux
@@ -7207,7 +7207,7 @@ C] Se font chez des sujets sains
 D] Se font chez des sujets malades
 E] Se font après les études chez l'animal
 
-Correction officielle - 2019 N Q5 = [pending]
+Correction probable - 2019 N Q5 = B
 
 # 2019 N Q6 - Les essais cliniques
 

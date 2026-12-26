@@ -14,6 +14,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+- 📄 **Examens S5 imprimables** — `poly/pdf/s5/`: Anatomie pathologique (20 sessions), Parasitologie – Mycologie – Maladies infectieuses (27), Pharmacologie (25), Radiologie (21), from 2014 to 2026, same design, editions Texte and Original. 85 MB for 8 files. Every semester from S5 to S10 is now on poly.html: 22 modules, 44 PDFs.
+  - **39 papers are not in the bank** and were typed from the scans (Anapath 7, Parasitologie 14, Pharmacologie 11, Radiologie 7), with two OCR engines and a reading on the image; the 54 others come from the bank, compared with their scan.
+  - **Two papers without any sheet got a partial key** (« Partiel » on the contents page): Parasitologie 3e exceptionnelle novembre 2024 (34 answers of 50) and Pharmacologie 3e exceptionnelle décembre 2024 (32). Each answer comes from a word-for-word identical question with an official key, and the grid names that session and question. The other boxes stay grey.
+  - A « Note QE » is printed under the sheet where the bank keeps a better answer or where a mark is doubtful (Anapath janvier 2023 and janvier 2017, Radiologie juin 2019 Q49…).
+  - **Known gaps:** no scan of janvier 2025 and janvier 2026 (typeset from the bank, labelled « recomposé »); Radiologie juin 2023 lacks page 4 (questions 27–35: the source has a pharmacology page there); the four 1re exceptionnelle 2024 sheets were made by students and say so; three Anapath essay papers have no key; Anapath janvier 2026 Q35 has no answer. The 2025 toxicology paper labelled S6 is left out.
+
+### Fixed
+- 🐛 **Stray letters removed from 21 typed papers of S6, S7, S8 and S10, Texte edition (42 lines).** OCR had read students' ticks as text (« une dysphagie V/ », « Les pollens vi », « La profession Gp »), glued the next option's letter to the line (« critères de Camitta B », Hématologie décembre 2024) or a section title to the last option (« Une ostéoporose EPREUVE DE READAPTATION FONCTIONNELLE »). One word was cut (« n'anticorps » → « Un anticorps ») and one arrow lost (« ADN viral ↑↑ »).
+  - Cause: the check compared each line with the **whole** paper, so a wrong ending found elsewhere on the page passed. All 185 typed papers were checked again, each option against the scan lines under its own question, and the endings where the two OCR engines disagree were read on the image. No option was missing and no answer letter is affected.
+- 📐 **The one-page course list no longer overflows** when a module has many groups (S5 Radiologie, 36 cours in 6 groups): the groups go to two columns. Caught by `verifie.py` before release.
+
 ### Changed
 - 🔗 **The QR code of every PDF now opens the answer sheet on the Internet Archive** (`https://archive.org/download/fmpm-training-paper-qcm/training%20paper%20QCM.pdf`, uploaded by the owner; compared with ours: same sheet). Only `FEUILLE_ARCHIVE` in `../assets/app.js` changed: the PDFs already printed or downloaded follow, because their QR code goes through `feuille.html?qr`. The address of a single server (`ia600504.us.archive.org`) is not used: it can change.
 
