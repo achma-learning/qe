@@ -38,7 +38,7 @@ Read the root [`../CONTEXT.md`](../CONTEXT.md) first for the site and the questi
 ## 5. Validation Guide (page 3)
 - Rules come from the « Règlement des études et des évaluations » (art. 28–32) and the poster « La réforme médicale » (`../docs/validation/`). A module is validated at 10/20 with no sub-module under 7/20; at year end at most two modules can be compensated, each ≥ 7/20.
 - Good answers needed for 10/20 and 7/20, official scale: 50 questions 30 and 22; 40 questions 22 and 18; 30 questions 18 and 15; 20 questions 13 and 11. Other sizes are estimates, marked « ≈ ».
-- **Open point:** the site's exam mode grades S9 sub-modules in proportion (Urgences 20/40), the guide uses the official scale (22/40), which is stricter. The owner has not chosen yet.
+- The site's exam mode uses the same marks since 26 December 2026 (owner's choice): `seuil()` here and `elementGrade()` in `../assets/app.js` must stay in step.
 
 ## 6. Fragile Bits & Landmines
 - **One link object per page.** `garbage=4` merges identical links, and strict readers then activate them once only. `liens_uniques()` must run before every save.

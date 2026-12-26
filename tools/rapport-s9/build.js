@@ -86,18 +86,24 @@ function moduleData(cfg) {
 }
 const DATA = INFO.modules.map(moduleData);
 
-// ---- Seuils (règles FMPM, identiques au mode Examen : élément linéaire ⌈50 %⌉ / ⌈35 %⌉, épreuve unique au barème 50 Q)
-const need = (p, n) => Math.ceil(p * n - 1e-9);
-function rangeTxt(nq, p) {
-  if (Array.isArray(nq)) { const a = need(p, nq[0]), b = need(p, nq[1]); return a === b ? `${a}` : `${a}–${b}`; }
-  return `${need(p, nq)}`;
+// ---- Seuils (règles FMPM, identiques au mode Examen) : barème officiel, lu dans assets/app.js (`elementGrade`)
+const APP = fs.readFileSync(path.join(ROOT, 'assets/app.js'), 'utf8');
+const BAREME = Object.fromEntries([50, 40, 30, 20].map(n => [n, JSON.parse(APP.match(new RegExp(`^    ${n}: (\\[[^\\]]*\\])`, 'm'))[1])]));
+function need(n, note20) { // bonnes réponses pour atteindre note20 dans un élément de n questions
+  const col = BAREME[n] ? n : n < 20 ? 20 : 30;
+  for (let c = 0; c <= n; c++) if (BAREME[col][Math.floor(c * col / n + 1e-9)] >= note20) return c;
+  return n;
+}
+function rangeTxt(nq, note20) {
+  const [a, b] = (Array.isArray(nq) ? nq : [nq, nq]).map(n => need(n, note20));
+  return a === b ? `${a}` : `${a}–${b}`;
 }
 function thresholds(d) {
   const ex = d.mod.exam || {};
-  if (!ex.subs) return [{ name: 'Épreuve unique (50 Q, barème officiel)', nq: '50', val: '30', comp: '22', bareme: true }];
+  if (!ex.subs) return [{ name: 'Épreuve unique (50 Q, barème officiel)', nq: '50', val: '30', comp: '22', sign: '≥', bareme: true }];
   return ex.subs.map(s => ({
     name: s.name, nq: Array.isArray(s.nq) ? `${s.nq[0]}–${s.nq[1]}` : `${s.nq}`,
-    val: rangeTxt(s.nq, 0.5), comp: rangeTxt(s.nq, 0.35),
+    val: rangeTxt(s.nq, 10), comp: rangeTxt(s.nq, 7), sign: BAREME[s.nq] ? '≥' : '≈',
   }));
 }
 
@@ -144,7 +150,7 @@ function modulePage(d) {
     </div>
     <div class="mod-sum">
       <div><b>Format</b> ${esc(d.cfg.format)}</div>
-      <div><b>Pour valider</b> ${thresholds(d).map(t => `${esc(t.name.split(' (')[0])} ≥ ${esc(t.val)}/${esc(t.nq)}`).join(' · ')}</div>
+      <div><b>Pour valider</b> ${thresholds(d).map(t => `${esc(t.name.split(' (')[0])} ${t.sign} ${esc(t.val)}/${esc(t.nq)}`).join(' · ')}</div>
       <div><b>Historique</b> ${d.total} questions classées sur ${d.sessions} épreuves (2016 → 2026)</div>
     </div>
     ${intel.length ? `<div class="mod-intel">${intel.map(x => `<b>${esc(x.prof)}</b> : ${x.short}`).join('<br>')}</div>` : ''}
@@ -173,7 +179,7 @@ function ruleBlock(d) {
   return `<div class="rule-mod" style="border-color:${d.cfg.color}">
       <table class="tbl mini">
         <thead><tr><th>${th[0].bareme ? 'Épreuve' : 'Élément'}</th><th class="num">Q</th><th class="num">Valider</th><th class="num">Compensation</th></tr></thead>
-        <tbody>${th.map(t => `<tr><td>${esc(t.name)}</td><td class="num">${esc(t.nq)}</td><td class="num"><span class="chip val">≥ ${esc(t.val)}</span></td><td class="num"><span class="chip comp">≥ ${esc(t.comp)}</span></td></tr>`).join('')}</tbody>
+        <tbody>${th.map(t => `<tr><td>${esc(t.name)}</td><td class="num">${esc(t.nq)}</td><td class="num"><span class="chip val">${t.sign} ${esc(t.val)}</span></td><td class="num"><span class="chip comp">${t.sign} ${esc(t.comp)}</span></td></tr>`).join('')}</tbody>
       </table>
       ${d.cfg.ruleNote ? `<p class="note">${d.cfg.ruleNote}</p>` : ''}
     </div>`;
@@ -183,7 +189,7 @@ const RULES_SHORT = `<ul class="rules-short">
   <li><b>Module acquis</b> = note du module ≥ 10/20 <b>et</b> chaque élément ≥ 7/20. Un élément &lt; 7/20 est éliminatoire (rattrapage de cet élément).</li>
   <li>Module &lt; 10/20 : tous ses éléments repassent au rattrapage. Pas de compensation entre éléments d'un même module.</li>
   <li><b>Compensation</b> : module ≥ 7/20 et moyenne de l'année ≥ 10/20, 2 modules au maximum, décidée à la délibération de fin d'année.</li>
-  <li>Seuils en bonnes réponses : élément noté linéairement (valider ⌈50 %⌉, compensation ⌈35 %⌉) ; épreuve unique de 50 Q au barème (30 = 10/20, 22 = 7,25/20). L'affichage officiel de la faculté fait foi.</li>
+  <li>Seuils en bonnes réponses, au barème officiel : 50 Q, 30 = 10/20 et 22 = 7,25/20 ; 40 Q, 22 et 18. « ≈ » : pas de colonne officielle pour cette taille, estimation à 60 % et 50 % (65 % et 55 % sous 20 Q). L'affichage officiel de la faculté fait foi.</li>
 </ul>`;
 
 function moduleExtra(d) {
@@ -246,7 +252,7 @@ function tldr() {
       <div class="tl-h"><b>${esc(dateFr(d.cfg.date, false))}</b> · <span>${esc(d.cfg.title)}</span>
         <span class="tl-l">${link(folderUrl(d.cfg.driveFolder), 'Cours')}${link(d.cfg.qe, 'QE')}${d.cfg.exam2026 ? link(d.cfg.exam2026, 'Épreuve 2026') : ''}${d.cfg.poly ? link(d.cfg.poly, 'Annales') : ''}</span></div>
       <div class="tl-row"><b class="lb">Format</b> ${esc(d.cfg.format)}</div>
-      <div class="tl-row"><b class="lb">Valider</b> ${th.map(t => `${esc(t.name.split(' (')[0])} <b class="v">≥ ${esc(t.val)}/${esc(t.nq)}</b> <span class="pf">(jamais &lt; ${esc(t.comp)})</span>`).join(' · ')}</div>
+      <div class="tl-row"><b class="lb">Valider</b> ${th.map(t => `${esc(t.name.split(' (')[0])} <b class="v">${t.sign} ${esc(t.val)}/${esc(t.nq)}</b> <span class="pf">(jamais &lt; ${esc(t.comp)})</span>`).join(' · ')}</div>
       ${intel.map(x => `<div class="tl-row tl-i"><b>⚑ ${esc(x.prof)}</b> ${x.short}</div>`).join('')}
       ${groups[0]}</div>
       ${groups.slice(1).join('')}
