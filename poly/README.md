@@ -61,7 +61,8 @@ When something is not an original, the page says so: typeset paper, key proposed
 ```
 poly/
 ├── README.md       this page
-├── CONTEXT.md      how it works, rules, what is missing, next steps
+├── to-do.md        exams, scans, answer sheets and pages still missing, to tick
+├── CONTEXT.md      how it works, rules, next steps
 ├── CHANGELOG.md    history
 ├── pdf/            the PDFs, one folder per semester
 ├── sujets/         papers typed from the scans because the question bank does not have them
@@ -75,4 +76,4 @@ Elsewhere in the repo: the page itself is [`../poly.html`](../poly.html), the qu
 
 - **In a question or an answer:** correct the module's `.txt` in [`../data/`](../data/) if the paper is in the question bank, else its file in [`sujets/`](./sujets/).
 - **Then rebuild the PDF:** see [`outils/README.md`](./outils/README.md). It needs the original scans, which are not in the repo.
-- **Have a missing scan or answer sheet?** The list of what we are looking for is in [`CONTEXT.md`](./CONTEXT.md#7-current-state).
+- **Have a missing scan or answer sheet?** What we are looking for is in [`to-do.md`](./to-do.md), module by module.

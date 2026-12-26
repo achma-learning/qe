@@ -15,6 +15,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added
+- ☑️ **`to-do.md`: everything still missing, as boxes to tick**, by semester and module: exams, scans, answer sheets, pages. Built from the session lists of the 22 modules, 2014 to 2026, two sessions a year. A « ? » marks a session that no module of the semester has. It replaces the paragraph of `CONTEXT.md`, which named only part of the missing exams.
 - 📄 **Examens S5 imprimables** — `poly/pdf/s5/`: Anatomie pathologique (20 sessions), Parasitologie – Mycologie – Maladies infectieuses (27), Pharmacologie (25), Radiologie (21), from 2014 to 2026, same design, editions Texte and Original. 85 MB for 8 files. Every semester from S5 to S10 is now on poly.html: 22 modules, 44 PDFs.
   - **39 papers are not in the bank** and were typed from the scans (Anapath 7, Parasitologie 14, Pharmacologie 11, Radiologie 7), with two OCR engines and a reading on the image; the 54 others come from the bank, compared with their scan.
   - **Two papers without any sheet got a partial key** (« Partiel » on the contents page): Parasitologie 3e exceptionnelle novembre 2024 (34 answers of 50) and Pharmacologie 3e exceptionnelle décembre 2024 (32). Each answer comes from a word-for-word identical question with an official key, and the grid names that session and question. The other boxes stay grey.
