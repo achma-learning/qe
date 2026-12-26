@@ -1,0 +1,300 @@
+% V||~Année universitaire 2016-2017|~2^ème session juin 2017 : Epreuve de pharmacologie|~3^ème année
+1. L'obtention d'une nouvelle molécule de médicament lors de la phase de découverte peut se faire :
+A. A partir d'une plante
+B. A partir des essais cliniques
+C. A partir d'un tirage aléatoire
+D. A partir des études de toxicologie animale
+E. Par génie-génétique
+2. Les études de pharmacodynamie chez l'animal :
+A. Étudient la distribution des médicaments chez l'animal
+B. Étudient la pharmacocinétique des médicaments chez l'animal
+C. Étudient les propriétés pharmacologiques des médicaments chez l'animal
+D. Étudient la toxicité des médicaments chez l'animal
+E. Étudient l'absorption des médicaments chez l'animal
+3. Les études des fonctions de reproduction :
+A. Étudient la phase d'absorption d'un médicament chez l'animal
+B. Étudient l'effet mutagène du médicament chez l'animal
+C. Étudient le développement post natal chez l'animal après la prise d'un médicament
+D. Étudient l'efficacité thérapeutique du médicament
+E. Étudient la fertilité chez l'animal après la prise d'un médicament
+4. Les essais cliniques :
+A. Sont des essais faits chez le rat
+B. Sont des essais faits lors de la phase de découverte d'un médicament
+C. Sont des essais faits chez l'homme
+D. Peuvent être faits en double aveugle
+E. Peuvent être faits en comparaison avec un groupe témoin
+5. Lors des essais des médicaments chez l'homme :
+A. Le médicament peut être administré pour chercher son efficacité
+B. Le médicament peut être administré pour chercher sa toxicité
+C. On fait une recherche de la dose efficace
+D. On fait des études de génotoxicité
+E. On fait des études de cancérogenèse
+6. Les essais de phase 1 :
+A. Étudient la tolérance du médicament chez l'homme
+B. Étudient les effets indésirables d'apparition tardive
+C. Peuvent comprendre des enquêtes prospectives
+D. Peuvent comprendre des enquêtes rétrospectives
+E. Permettent l'étude de la pharmacocinétique du médicament chez l'homme
+7. Les interactions médicamenteuses :
+A. Peuvent aboutir à l'augmentation de l'effet d'un médicament associé
+B. Peuvent être responsables de l'inefficacité du traitement
+C. Sont toujours néfastes
+D. Peuvent être utilisées en thérapeutique pour leur effet de potentialisation
+E. Peuvent être d'origine compétitive
+8. Une interaction médicamenteuse :
+A. Peut survenir par le biais d'un effet sur la même fonction physiologique
+B. Peut se faire par induction enzymatique
+C. Peut être de type pharmacocinétique
+D. Peut être de type pharmacodynamique
+E. Ne se fait pas par inhibition enzymatique
+9. L'absorption d'un médicament :
+A. Est la première étape de la pharmacocinétique
+B. Peut être à l'origine d'une variabilité importante à la réponse au médicament
+C. Comprend une étape de distribution
+D. Peut être modifiée par une interaction médicamenteuse
+E. Comprend une étape d'élimination
+10. Le transport actif des médicaments est un transport :
+A. Qui peut être modifié par une interaction médicamenteuse
+B. Qui est non saturable
+C. Qu'on peut trouver lors d'un franchissement des membranes digestives
+D. Se fait contre un gradient de concentration
+E. Se fait à travers les jonctions cellulaires
+11. La biodisponibilité d'un médicament :
+A. Est le volume de distribution de ce médicament
+B. Est la clairance de ce médicament.
+C. Est le passage du médicament de son site d'action à la circulation générale
+D. Est la filtration glomérulaire de ce médicament
+E. Se mesure comparativement à une voie de référence
+12. Les paramètres d'élimination d'un médicament sont :
+A. La clairance
+B. La demi-vie
+C. Le premier passage hépatique
+D. La phase galénique
+E. Le transport actif
+13. Lors du métabolisme d'un médicament on peut avoir une interaction par :
+A. Compétition au niveau de la fixation protéique
+B. Induction enzymatique
+C. Inhibition enzymatique
+D. Interférence avec un transport actif
+E. Modification du pH du liquide gastrique
+14. La distribution d'un médicament :
+A. Comprend l'étape de la fixation protéique
+B. Est l'étape de diffusion des médicaments vers les tissus
+C. Nécessite un franchissement des membranes
+D. Se fait essentiellement par réaction enzymatique
+E. Se fait par diffusion passive
+15. Concernant l'effet indésirable médicamenteux quelles sont les réponses justes ?
+A. Il apparaît à des posologies normales d'utilisation des médicaments
+B. Il peut concerner tous les médicaments
+C. Il peut apparaître spécifiquement chez certains patients
+D. Il peut poser un problème de diagnostic différentiel
+E. Il peut se présenter sous des tableaux cliniques variables
+16. Un effet indésirable médicamenteux :
+A. Est toujours d'origine immuno-allergique
+B. Peut gêner l'observance au traitement
+C. Peut être responsable de l'abandon du traitement par le patient
+D. Peut prolonger l'hospitalisation d'un patient
+E. Peut laisser des séquelles chez un patient
+17. L'atteinte hépatique médicamenteuse :
+A. Peut être cytolytique
+B. Peut être favorisée par une induction enzymatique
+C. Est favorisée par une dénutrition
+D. Peut être favorisée par un surdosage
+E. Est toujours d'évolution défavorable
+18. Les ordonnances sécurisées :
+A. Comportent un numéro d'identification
+B. Sont faites en papier normal
+C. Sont faites en papier filigrané
+D. Sont réservées aux patients qui ont une affection de longue durée
+E. Sont réservées aux médicaments d'exception
+19. Une ordonnance pour un traitement d'angines
+A. Comporte un numéro d'identification
+B. Doit être lisible
+C. Doit comporter l'adresse du médecin
+D. Doit comporter la signature du médecin
+E. Est faite en papier filigrané
+20. La prescription médicamenteuse :
+A. Est obligatoire pour un médicament non listé
+B. Peut être faite par un chirurgien dentiste
+C. Peut être faite par une sage-femme
+D. Peut être faite sur une ordonnance spéciale pour les affections de longues durées
+E. Peut être faite sur une ordonnance sécurisée
+21. L'observance médicamenteuse :
+A. concerne la façon dont le malade suit le traitement.
+B. Peut être influencée par la non acceptation de la maladie par le patient
+C. Doit être recherchée lors de la surveillance du traitement
+D. Peut expliquer certains échecs thérapeutiques
+E. Peut être influencée par le nombre de médicaments mis sur l'ordonnance.
+22. Une ordonnance prescrite pour un enfant doit comporter :
+A. l'âge
+B. le nom
+C. la taille
+D. l'adresse de l'enfant
+E. l'adresse du médecin prescripteur
+23. Concernant le passage des médicaments dans le lait maternel, quelles sont les propositions vraies ?
+A. Le transport actif est le mode de transport prédominant
+B. Il est influencé par la concentration du médicament dans le sang maternel
+C. Il est influencé par la liaison protéique
+D. Concerne les médicaments les plus liposolubles
+E. Il est influencé par le poids moléculaire de la molécule
+24. Parmi les médicaments suivants lesquels sont tératogènes ?
+A. Les anti-inflammatoires non stéroïdiens
+B. La carbamazépine
+C. Les Inhibiteurs de l'enzyme de conversion
+D. Les bêtabloquants
+E. La thalidomide
+25. Le suivi thérapeutique pharmacologique :
+A. Augmente la sécurité d'utilisation d'un médicament
+B. Peut augmenter l'efficacité d'un médicament
+C. Est indiqué pour des médicaments particuliers
+D. Peut remplacer le suivi clinique
+E. Est indiqué pour des médicaments à marge thérapeutique large
+26. La méthode de dose d'adaptation de la posologie d'entretien concerne les médicaments :
+A. A index thérapeutique étroit
+B. A index thérapeutique large
+C. Temps-dépendant
+D. À demi-vie courte
+E. A demi-vie longue
+27. Les facteurs liés au patient favorisant la toxicité rénale des médicaments sont :
+A. Le débit sanguin rénal élevé
+B. L'âge avancé
+C. La cirrhose
+D. L'allergie médicamenteuse
+E. La néphrotoxicité propre du médicament
+28. La résistance aux antibiotiques :
+A. Peut être une diminution d'activité pharmacologique de l'antibiotique
+B. Peut être une absence d'activité pharmacologique de l'antibiotique
+C. Quand elle est naturelle, elle résulte de l'acquisition de gène de résistance
+D. Quand elle est acquise, elle peut être secondaire à une transmission par conjugaison
+E. Résulte seulement d'une mutation génétique
+29. Les propositions justes pour l'amoxicilline sont :
+A. Elle diffuse bien dans la prostate
+B. Le groupe bactérien « KES » lui est résistant
+C. Elle est éliminée principalement dans les urines
+D. Elle est prescrite dans le traitement des angines érythémateuses
+E. Sa biodisponibilité n'est pas modifiée par la prise alimentaire
+30. Devant une infection à Staphylocoque aureus résistant à la méticilline que proposez-vous pour le traitement :
+A. La pénicilline G
+B. La vancomycine
+C. La ceftriaxone
+D. L'association Amoxicilline-Ac clavulanique
+E. La teicoplanine
+31. La Ciprofloxacine est une quinolone de 2^ème génération qui :
+A. Agit par inhibition de la synthèse d'ADN
+B. Est bactériostatique
+C. A un effet anti-pneumococcique
+D. A une très bonne absorption orale
+E. Peut provoquer une rupture tendineuse
+32. La doxycycline :
+A. Est un antibiotique bactériostatique
+B. Diffuse en intra et extracellulaire
+C. Diffuse bien dans le LCR
+D. Peut être prescrite chez un enfant de 4 ans
+E. Est prescrite en 2^ème intention pour le traitement de la syphilis
+33. La gentamicine (un aminoside) :
+A. Inhibe la synthèse du peptidoglycane
+B. Sa cible d'action est le ribosome
+C. Est efficace sur les germes anaérobies
+D. Possède un effet post-antibiotique
+E. Doit être administrée par voie sous cutanée
+34. La Rifampicine :
+A. est un antibacillaire Mineur
+B. a un effet bactéricide
+C. diffuse faiblement dans le LCR sauf en cas d'inflammation
+D. est prescrite à la dose moyenne de 5 mg/kg
+E. est un puissant inducteur enzymatique
+35. La streptomycine est :
+A. est un antituberculeux majeur
+B. contre-indiquée en cas d'insuffisance rénale.
+C. est un aminoside
+D. est résistante au M. Bovis
+E. est prescrite à la dose de 15 mg/kg
+36. Les antitussifs d'action centrale sont contre-indiqués en cas de :
+A. Toux productive
+B. Toux sèche
+C. Asthme
+D. BPCO
+E. Insuffisant respiratoire chronique
+37. L'association Acide acétylsalicylique-clopidogrel :
+A. Est une association synergique
+B. A un effet anticoagulant supérieur
+C. Est préconisée dans l'angioplastie coronaire
+D. Est préconisée dans le traitement des thromboses veineuses profondes
+E. Nécessite une surveillance biologique
+38. Un patient âgé de 50 ans, avec antécédent de tuberculose pulmonaire en cours du traitement antituberculeux, présente une fibrillation atriale, mis sous héparine et antivitamine K (AVK) à raison d'un comprimé/jour (4mg). Son TP est à 40%, INR à 1,5 :
+A. Le patient est en sous dosage
+B. Une interférence médicamenteuse est possible
+C. L'héparinothérapie doit être arrêtée
+D. Un antiagrégant plaquettaire doit être associé
+E. Il faut ajuster le traitement AVK
+39. Un patient âgé de 65 ans est admis pour infarctus de myocarde à la première heure. L'examen note une TA à 220/110 mmhg et une FC à 100 battements /mn, le reste de l'examen est sans anomalie. Les traitements suivants sont indiqués :
+A. Trinitrine
+B. Thrombolytique
+C. Bêtabloquant
+D. Association acide acétylsalicylique et clopidogrel
+E. Statine
+40. Les associations suivantes sont synergiques et conseillées :
+A. Inhibiteur de l'enzyme de conversion (IEC)-antialdostérone
+B. Inhibiteur de l'enzyme de conversion-inhibiteur calcique
+C. Dérivé nitré-inhibiteur de la phosphodiestérase 5
+D. Digoxine-diurétique de l'anse
+E. IEC-antagoniste des récepteurs de l'angiotensine 2
+41. Les béta bloquants sont des anti-angoreux comme suit :
+A. Diminuent la tension intrapariétale
+B. Diminuent la fréquence cardiaque
+C. Diminuent la contractilité
+D. Augmentent les apports myocardiques en oxygène
+E. Agissent par approche métabolique mitochondriale
+42. Les effets indésirables des inhibiteurs calciques dihydropyridiniques sont :
+A. Les céphalées
+B. Un bloc auriculo-ventriculaire
+C. Les œdèmes des membres inférieurs
+D. Un effet rebond
+E. L'hypertension artérielle
+43. La toxicité musculaire des statines peut être favorisée par :
+A. L'hyperthyroïdie
+B. Le tabagisme
+C. L'alcoolisme
+D. L'association avec les fibrates
+E. L'insuffisance rénale
+44. Les laxatifs stimulants :
+A. sont appelés aussi laxatifs purgatifs
+B. ont une action motrice uniquement
+C. peuvent provoquer des diarrhées
+D. peuvent provoquer des troubles hydro-électrolytiques
+E. peuvent provoquer une dépendance
+45. Les anti-histaminiques :
+A. suppriment complètement la sécrétion acide
+B. peuvent être administrés par voie orale
+C. doivent être administrés le matin
+D. sont éliminés par le rein
+E. ne présentent jamais d'interactions médicamenteuses
+46. Parmi les précautions d'emploi des anti-inflammatoires non stéroïdiens, on note :
+A. Une autorisation de prescription en cas d'allaitement
+B. Une éviction chez la femme enceinte au premier trimestre
+C. Une autorisation de prescription chez la femme enceinte
+D. Une association avec précaution aux anticoagulants
+E. Une association avec précaution aux inhibiteurs de la pompe à proton
+47. Parmi les effets secondaires des glucocorticoïdes, on note :
+A. Une ostéoporose
+B. Une ostéonécrose aseptique
+C. Un diabète
+D. Une insuffisance surrénale aiguë
+E. Une fragilité cutanée
+48. L'association des médicaments antiépileptiques est contre-indiquée avec :
+A. Les antirétroviraux
+B. Les antifongiques
+C. Les contraceptifs
+D. Les antibiotiques
+E. Les neuroleptiques
+49. Parmi les indications des anxiolytiques on trouve :
+A. La dépression
+B. L'insomnie
+C. La schizophrénie
+D. L'anxiété
+50. Les classes suivantes appartiennent à la famille des antidépresseurs :
+A. Les inhibiteurs des monoamines oxydases
+B. Les inhibiteurs de la recapture de la sérotonine
+C. Les inhibiteurs de la recapture de la sérotonine et de la noradrénaline
+D. Les inhibiteurs de phosphodiestérases
+E. Les tricycliques

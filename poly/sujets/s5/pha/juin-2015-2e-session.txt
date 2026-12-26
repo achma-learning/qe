@@ -1,0 +1,301 @@
+% V||~Année universitaire 2014-2015|~Epreuve de pharmacologie : 2^ème session juin 2015|~Durée : 1 heure|~Nombre de QCM : 50
+1. Le médicament est un produit :
+A. Qui nécessite d'être étudié par des études précliniques
+B. Qui nécessite d'être étudié par des études cliniques
+C. Dont le développement se fait sur une courte durée
+D. Dont le site d'action peut être une enzyme
+E. Dont le site d'action peut être un récepteur
+2. Les études de toxicologie animale :
+A. Comprennent des études de toxicité en administration unique
+B. Peuvent se faire en administration répétée
+C. Étudient l'effet mutagène du médicament chez l'animal
+D. Étudient l'effet cancérigène du médicament chez l'animal
+E. Sont des études de pharmacodynamie
+3. Les études des fonctions de reproduction :
+A. Étudient l'effet cancérigène du médicament chez l'animal
+B. Étudient l'effet mutagène du médicament chez l'animal
+C. Étudient le développement post natal chez l'animal après la prise d'un médicament
+D. Étudient les effets pharmacocinétiques du médicament chez l'animal
+E. Étudient la fertilité chez l'animal après la prise d'un médicament
+4. Les essais cliniques :
+A. Sont des études qui se font en phases successives
+B. Sont précédés par des études chez l'animal
+C. Étudient l'effet cancérigène du médicament chez l'animal
+D. Étudient la pharmacocinétique du médicament chez l'animal
+E. Évaluent les effets indésirables fréquents du médicament chez l'homme
+5. Les essais de phase II
+A. Étudient les propriétés pharmacocinétiques du médicament chez l'homme
+B. Comportent 3 phases (II A, II B et II C)
+C. Étudient l'efficacité du médicament chez un grand nombre de patients
+D. Étudient la tolérance du médicament chez l'homme
+E. Sont des études de courte durée
+6. Un essai thérapeutique est dit fait en aveugle lorsque :
+A. le malade ignore le type de traitement A ou B qu'il reçoit
+B. le médecin ignore le type de traitement A ou B que le malade reçoit
+C. la répartition des malades est faite au hasard par tirage au sort
+D. un placebo est utilisé
+E. On effectue la randomisation lors de cet essai.
+7. L'absorption d'un médicament :
+A. Est la dernière étape de la pharmacocinétique
+B. Est le passage du médicament de son site d'administration aux tissus
+C. Comprend une phase galénique
+D. Nécessite un franchissement de membranes
+E. Est influencée par la lipophilie du médicament
+8. La diffusion passive d'un médicament est un transport qui :
+A. Est non saturable
+B. Se fait contre le gradient de concentration
+C. Se fait à travers les membranes cellulaires
+D. Se fait à travers les transporteurs cellulaires
+E. Peut subir des phénomènes de compétition
+9. La biodisponibilité :
+A. Est le paramètre quantifiant l'absorption d'un médicament
+B. Est le paramètre quantifiant l'élimination d'un médicament
+C. Est le passage du médicament de son site d'action à la circulation générale
+D. Est la capacité d'un médicament à se lier à une protéine
+E. Se fait par mesure du volume de distribution d'un médicament
+10. La distribution d'un médicament :
+A. Est l'étape de passage des médicaments de leurs sites d'administration vers la circulation générale
+B. Nécessite un franchissement des membranes
+C. Se fait essentiellement par diffusion passive
+D. Comprend l'étape de la fixation protéique
+E. Comprend une phase de réabsorption tubulaire
+11. Lors du métabolisme d'un médicament :
+A. Les médicaments peuvent être métabolisés en 3 phases
+B. Les médicaments peuvent être métabolisés en 2 phases
+C. Le lieu privilégié de la biotransformation est le rein
+D. Les métabolites peuvent être actifs
+E. Les métabolites peuvent être inactifs
+12. Un effet indésirable médicamenteux :
+A. Peut être une réaction idiosyncrasique
+B. Peut être lié à l'état du patient
+C. Est sans liaison avec la dose administrée du médicament
+D. Peut se produire avec des posologies normales d'utilisation du médicament
+E. Peut être lié à une propriété pharmacologique du médicament
+13. Un effet indésirable médicamenteux :
+A. Peut être responsable de l'arrêt du traitement par le patient
+B. Peut être bénin
+C. Peut être grave
+D. Peut donner des séquelles
+E. N'est pas évitable
+14. Les éléments suivants sont pris en compte lors de l'imputabilité d'un effet indésirable à un médicament :
+A. Le délai d'apparition de l'effet après la prise du médicament
+B. L'évolution des troubles à l'arrêt du médicament
+C. La gravité de l'effet indésirable
+D. Les résultats du dosage du médicament suspect
+E. La sémiologie de l'effet indésirable
+15. L'atteinte hépatique médicamenteuse :
+A. Peut être cholestatique
+B. Concerne la plupart des médicaments
+C. Est favorisée par une dénutrition
+D. Peut être asymptomatique
+E. Est toujours d'évolution défavorable
+16. Concernant l'hépatite par surdosage :
+A. Elle s'accompagne de signes d'hypersensibilité
+B. Apparaît précocement après l'ingestion du médicament
+C. Est toujours due à une intoxication involontaire au médicament
+D. Peut se voir lors d'une tentative de suicide
+E. Peut avoir un facteur favorisant.
+17. L'ordonnance
+A. Peut être renouvelable
+B. Doit être lisible
+C. Doit comporter le nom du patient
+D. Doit être expliquée au patient
+E. Doit comporter le diagnostic
+18. Les ordonnances sécurisées :
+A. Sont en papier filigrané
+B. Doivent comporter le nom du médecin
+C. Doivent comporter la signature du médecin
+D. Comportent un numéro d'identification
+E. Sont réservées aux patients qui ont une affection de longue durée
+19. La prescription médicamenteuse :
+A. Peut être obligatoire
+B. Peut être facultative
+C. Peut se faire sur une ordonnance simple
+D. Peut être faite sur une ordonnance bi-zone
+E. Ne peut pas être faite par un chirurgien dentiste
+20. Lors de la prescription chez le sujet âgé :
+A. L'accumulation des médicaments à élimination rénale est possible
+B. La posologie de certains médicaments doit être adaptée à l'état rénal
+C. Il faut débuter le traitement par la posologie minimale efficace
+D. Il faut débuter le traitement par la posologie maximale
+E. Les médicaments à demi-vie courte sont privilégiés
+21. Les modifications pharmacocinétiques chez le sujet âgé :
+A. Tendent à augmenter la demi-vie plasmatique des médicaments
+B. Tendent à diminuer les concentrations plasmatiques des médicaments
+C. Ne concernent pas la distribution des médicaments lipophiles
+D. Peuvent concerner le métabolisme des médicaments
+E. Peuvent concerner l'élimination des médicaments
+22. Le passage des médicaments dans le lait maternel est influencé par :
+A. La liposolubilité du médicament
+B. La quantité du lait ingérée par l'enfant
+C. L'âge de la mère
+D. Le poids moléculaire du médicament
+E. La liaison protéique du médicament
+23. Les médicaments suivants sont tératogènes :
+A. Anti-inflammatoires non stéroïdiens
+B. Carbamazépine
+C. Benzodiazépines
+D. Acide valproïque
+E. Thalidomide
+24. Concernant le suivi thérapeutique pharmacologique des médicaments :
+A. Il permet de contrôler l'observance thérapeutique
+B. Il est indiqué chez les patients présentant des signes de sous-dosage
+C. Il est indiqué chez les patients présentant des signes de sur-dosage
+D. Le dosage du médicament se fait à l'état d'équilibre
+E. Le temps du prélèvement n'est pas important à prendre en considération
+25. Une interaction médicamenteuse :
+A. Peut causer une inefficacité du traitement
+B. Ne peut pas être bénéfique
+C. Peut donner un effet synergique
+D. Peut être de type pharmacocinétique
+E. Peut être de type pharmacodynamique
+26. Le salbutamol est :
+A. Un béta 2 mimétique de courte durée d'action
+B. Un béta 2 mimétique de longue durée d'action
+C. Une théophylline
+D. Un Antitussif
+E. Un Anti cholinergique
+27. Les bronchodilatateurs :
+A. Sont indiqués dans le traitement de crise de l'asthme
+B. Ont un effet anti-inflammatoire
+C. Ont un effet inhibiteur de la perméabilité vasculaire
+D. Ont un effet broncho-constricteur
+E. Inhibent la prolifération des muscles lisses des voies aériennes
+28. Parmi les antibacillaires cités, précisez ceux qui ont une activité bactéricide ?
+A. Rifampicine
+B. Isoniazide
+C. Pyrazinamide
+D. Streptomycine
+E. Ethambutol
+29. La rifampicine est :
+A. Un antibacillaire mineur
+B. Administré à la dose moyenne de 10 mg/Kg
+C. Administré par voie intra-musculaire
+D. Un puissant inducteur enzymatique
+E. Contre-indiquée en cas d'accident immuno-allergique majeur
+30. Parmi les antihistaminiques H1, ceux qui sont sédatifs sont :
+A. Hydroxyzine Atarax* cp
+B. Desloratadine AERIUS* cp
+C. Prométhazine PHÉNERGAN* cp
+D. Lévocétirizine XYZALL* cp
+E. Cétirizine ZYRTEC* cp
+31. Les antihistaminiques H1 :
+A. Provoquent une vasodilatation
+B. Se fixent sur les récepteurs de l'histamine
+C. Peuvent déclencher des crises de glaucome
+D. Peuvent avoir un effet anticholinergique
+E. Peuvent avoir un effet antinaupathique
+32. Devant une infection à staphylocoque aureus résistant à la méticilline quel ou quels antibiotiques vous proposez pour le traitement :
+A. La Ceftriaxone
+B. La vancomycine
+C. La pénicilline M
+D. L'association Amoxicilline-Ac clavulanique
+E. La pénicilline G
+33. Parmi ces molécules laquelle est active sur le virus de la grippe :
+A. Le fluconazole
+B. L'interféron pégylé
+C. Les antiprotéases
+D. L'oséltamivir (tamiflu)
+E. La ribavirine
+34. L'acide clavulanique :
+A. Est un inhibiteur de bêtalactamases
+B. Diffuse très bien dans les méninges
+C. Est toujours utilisé en association
+D. Peut être indiqué dans les infections urinaires
+E. Ne donne pas d'effets secondaires digestifs
+35. Les modes d'action des antibiotiques sont :
+A. L'efflux
+B. L'inhibition de la synthèse du peptidoglycane
+C. L'inhibition de la synthèse protéique
+D. L'inhibition de la synthèse de l'ADN
+E. L'inhibition de la synthèse de la membrane cytoplasmique
+36. Concernant l'activité antibactérienne des antibiotiques quelles sont les propositions justes ?
+A. Elle est déterminée par l'antibiogramme
+B. La concentration minimale inhibitrice est la plus faible concentration d'antibiotique qui laisse une croissance visible à l'œil nu de la souche bactérienne étudiée
+C. Un effet postantibiotique est la persistance de l'inhibition de la croissance bactérienne même après l'arrêt de l'antibiotique
+D. La concentration minimale bactéricide est la plus faible concentration d'antibiotique qui laisse un nombre de bactéries survivantes égal ou inférieur à 0,01%
+E. Permet de classer les antibiotiques en bactéricide et bactériostatique
+37. Les aminosides :
+A. Agissent au niveau de la paroi bactérienne
+B. Sont bactéricides temps dépendant
+C. Sont contre-indiqués en cas de myasthénie
+D. Agissent sur les anaérobies
+E. Sont souvent utilisés en association avec d'autres antibiotiques
+38. Le fluconazole :
+A. Est un antimycosique
+B. Est un dérivé azolé
+C. A une demi-vie d'une heure
+D. Agit sur candida albicans
+E. Est très efficace sur l'aspergillus
+39. Les mécanismes de toxicité rénale des médicaments sont :
+A. Une augmentation de la perfusion rénale
+B. Une diminution de la perfusion rénale
+C. Un effet cytotoxique direct des médicaments
+D. Des dépôts obstructifs dans la lumière tubulaire
+E. Une réaction d'hypersensibilité
+40. Les facteurs de sensibilité rénale à la toxicité des médicaments sont :
+A. Un système de contre-courant médullaire
+B. Un faible débit sanguin
+C. Un débit sanguin élevé
+D. Une grande surface d'endothélium
+E. Des protéines de transport en petit nombre
+41. Les deux principales indications des diurétiques sont :
+A. L'hypercalcémie
+B. L'insuffisance cardiaque
+C. Le glaucome
+D. L'hypertension artérielle
+E. Le syndrome néphrotique
+42. Les 4 classes de diurétiques sont :
+A. Les diurétiques de l'anse
+B. Les diurétiques thiazidiques
+C. Les diurétiques proximaux
+D. Les diurétiques du tube collecteur cortical
+E. Les diurétiques du tube collecteur médullaire
+43. Les effets secondaires des diurétiques sont :
+A. L'hyperkaliémie pour les diurétiques de l'anse
+B. L'hyponatrémie pour les diurétiques thiazidiques
+C. Les accidents allergiques pour les diurétiques thiazidiques
+D. La déplétion volémique
+E. L'hypouricémie
+44. Concernant les bêtabloquants :
+A. Ils antagonisent les récepteurs bêta 1 et 2 adrénergiques
+B. Ils ont un effet inotrope négatif
+C. L'insuffisance rénale est une contre indication à leur utilisation
+D. Ils peuvent donner comme effet secondaire une bradycardie
+E. Ils sont indiqués comme traitement de l'insuffisance cardiaque chronique stable
+45. Les inhibiteurs de l'enzyme de conversion :
+A. Entraînent une accumulation plasmatique d'angiotensine 1
+B. Leur élimination est hépatique
+C. Sont indiqués dans l'hypertension artérielle
+D. Ne peuvent pas être donnés en cas d'insuffisance rénale avec une clairance de la créatinine < 30 ml/min
+E. Les œdèmes des membres inférieurs constituent un de leurs effets secondaires
+46. Concernant la digoxine :
+A. Elle a une origine végétale : la digitale pourprée
+B. L'hyperkaliémie augmente sa fixation myocardique
+C. Elle a un effet inotrope positif
+D. Elle est indiquée en cas d'insuffisance cardiaque en fibrillation atriale
+E. Les troubles de conduction myocardique peuvent être des effets secondaires de cette molécule
+47. Les statines :
+A. Sont des inhibiteurs de l'HMG CoA réductase (3-hydroxy 3-méthyl-glutaryl coenzyme A réductase)
+B. Leur élimination se fait essentiellement par voie rénale
+C. Parmi leurs actions une augmentation du LDL cholestérol
+D. Doivent être prescrites chez tout patient de plus de 45 ans
+E. Peuvent être responsables d'une toxicité hépatique
+48. Concernant les inhibiteurs calciques :
+A. Ils diminuent l'entrée du calcium au cours du plateau du potentiel d'action
+B. Ils peuvent être utilisés pour traiter une poussée hypertensive
+C. Ils sont indiqués pour la prévention de crises angineuses
+D. Les dihydropyridines ont une action vasculaire préférentielle
+E. Parmi les effets secondaires des dihydropyridines il y a les œdèmes des membres inférieurs
+49. Concernant l'aspirine :
+A. Elle inhibe la voie de la thromboxane A2
+B. Elle inhibe la cyclooxygénase de type 1
+C. Sa posologie anti-agrégante est de 1g/j
+D. Sa toxicité est dose-dépendante
+E. Elle est indiquée dans le traitement de la thrombose veineuse profonde
+50. Les contre-indications des thrombolytiques sont :
+A. L'accident vasculaire cérébral hémorragique
+B. La péricardite
+C. L'embolie pulmonaire
+D. La dissection aortique
+E. L'endocardite infectieuse

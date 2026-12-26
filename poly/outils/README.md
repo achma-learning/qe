@@ -1,4 +1,4 @@
-# Outils des recueils d'examens (S6 à S10)
+# Outils des recueils d'examens (S5 à S10)
 
 Vue d'ensemble : [`../README.md`](../README.md). Règles, manques et suite : [`../CONTEXT.md`](../CONTEXT.md).
 
@@ -7,7 +7,7 @@ sujets **complets, session par session**, avec leur fiche de correction. À ne p
 (QCM classés par cours).
 
 Commun aux semestres : `build.py`, `scans.py`, `verifie.py`, `index.py`, `commun/` (logos N&B).
-Propre à un semestre : `s6/` … `s10/` avec `sessions.py`, `entetes.py` et `data/`. Pour un nouveau semestre,
+Propre à un semestre : `s5/` … `s10/` avec `sessions.py`, `entetes.py` et `data/`. Pour un nouveau semestre,
 créer son dossier sur le modèle de `s8/` (`NIVEAU` = année d'études, 5 par défaut).
 
 - `sessions.py` — ordre des sessions, pages de chaque scan, origine du corrigé.
@@ -51,11 +51,11 @@ Format d'un sujet retranscrit : `% style|année[;niveau]|en-tête` puis, une lig
 
 Prévue : `*_Par-cours.pdf`, texte seul, questions groupées par leçon.
 
-    python3 poly/outils/build.py <s6|s7|s8|s9|s10> <travail> [modules] [--texte]   # Python 3 + pymupdf, pypdfium2, pillow, numpy, scipy ; Node + Playwright
-    python3 poly/outils/verifie.py <s6|s7|s8|s9|s10> <travail> [modules]
+    python3 poly/outils/build.py <s5|s6|s7|s8|s9|s10> <travail> [modules] [--texte]   # Python 3 + pymupdf, pypdfium2, pillow, numpy, scipy ; Node + Playwright
+    python3 poly/outils/verifie.py <s5|s6|s7|s8|s9|s10> <travail> [modules]
     python3 poly/outils/index.py
 
-`<travail>` contient `src/<nom>.pdf` (scans ; S6 : `car car22r carN gas gasN pne pneN cor` ; S7 : `der hem enf neu` ; S8 : `ana loc imm` ; S9 : `orlN orlO gynN gynO gynR26 psyN psyO urgN urgO` ; S10 : `leg leg20 legN nep
+`<travail>` contient `src/<nom>.pdf` (scans ; S5 : `anaA anaB parA parB parC phaA phaB phaC radA radB radC` ; S6 : `car car22r carN gas gasN pne pneN cor` ; S7 : `der hem enf neu` ; S8 : `ana loc imm` ; S9 : `orlN orlO gynN gynO gynR26 psyN psyO urgN urgO` ; S10 : `leg leg20 legN nep
 nepN26 nepR26 pub pubN26 syn synN26 synR26`)
 et `ocr/<nom>-PPP.pdf` (Tesseract `-l fra -c textonly_pdf=1`, 170 dpi ; suffixe `r` pour les pages tournées). Les scans
 ne sont pas dans le dépôt.

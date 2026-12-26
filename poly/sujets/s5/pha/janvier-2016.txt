@@ -1,0 +1,301 @@
+% V||~Année universitaire 2015-2016|~1^ère session janvier 2016 : Epreuve de pharmacologie
+1. Le médicament :
+A. Nécessite d'être étudié avant sa commercialisation
+B. Nécessite un suivi après sa commercialisation.
+C. Passe par une phase préclinique
+D. Passe par une phase clinique.
+E. Est un produit dont le développement se fait sur une courte durée
+2. Les études de pharmacodynamie chez l'animal :
+A. Comportent des études de toxicité
+B. Étudient la pharmacocinétique des médicaments chez l'animal
+C. Étudient les propriétés pharmacologiques des médicaments chez l'animal
+D. Étudient le mécanisme d'action des médicaments chez l'animal
+E. Étudient l'absorption des médicaments chez l'animal
+3. Les études de toxicologie animale :
+A. Comprennent des études de toxicité aiguë
+B. Comprennent des études en administration répétée
+C. Comprennent des études sur la fonction de reproduction
+D. Étudient la pharmacocinétique du médicament chez l'animal
+E. Étudient les propriétés pharmacologiques du médicament chez l'animal
+4. Les essais cliniques :
+A. Étudient l'effet thérapeutique du médicament chez l'homme
+B. Étudient les effets indésirables du médicament chez l'homme.
+C. Étudient les médicaments sur les organes isolés
+D. Sont des études effectuées avant la commercialisation d'un médicament
+E. Sont précédés par des études chez l'animal
+5. Un essai thérapeutique est dit randomisé lorsque :
+A. La répartition des sujets ou malades est faite au hasard par tirage au sort
+B. Le malade ignore le type de traitement qu'il reçoit
+C. L'essai est multicentrique
+D. L'essai est effectué selon des critères d'inclusion et d'exclusion
+E. L'essai est fait en double aveugle
+6. La méthodologie des essais cliniques repose sur 3 principes majeurs :
+A. L'aveugle
+B. La comparativité
+C. La randomisation
+D. L'utilisation du placebo
+E. Les critères d'inclusions
+7. L'absorption d'un médicament :
+A. Est le passage du médicament de son site d'action à la circulation générale
+B. Comprend une phase galénique
+C. Peut être à l'origine d'une variabilité importante de la réponse au médicament
+D. Peut être faite par diffusion passive
+E. Peut être influencée par une induction enzymatique
+8. Le franchissement des membranes au cours de la phase d'absorption peut se faire :
+A. Contre le gradient de concentration des molécules de médicament
+B. Dans le sens d'un gradient de concentration des molécules de médicament
+C. En utilisant un transporteur
+D. Par consommation de l'énergie
+E. Par liaison aux protéines plasmatiques
+9. Le phénomène de 1^er passage
+A. Est surtout marqué pour les médicaments hydrosolubles
+B. Peut conduire à une perte importante du médicament.
+C. Peut conduire à une diminution de l'effet thérapeutique.
+D. Peut conduire à des variations interindividuelles de la réponse au médicament
+E. Se fait essentiellement au niveau du poumon
+10. Le métabolisme des médicaments
+A. Est influencé par le facteur génétique
+B. Généralement aboutit à une inactivation du principe actif
+C. Peut être influencé par une induction enzymatique
+D. Se déroule en 3 phases
+E. Se fait par les enzymes du cytochrome P450
+11. Les paramètres d'élimination d'un médicament sont :
+A. La clairance
+B. La biodisponibilité
+C. La demi-vie
+D. Le premier passage hépatique
+E. Le volume de distribution
+12. Un effet indésirable médicamenteux d'origine immuno-allergique :
+A. Peut survenir à des posologies normales du médicament
+B. Survient seulement lors d'une prise de doses élevées du médicament
+C. Peut se manifester par une atteinte cutanée
+D. Peut donner une atteinte hépatique
+E. Est lié au mécanisme d'action du médicament
+13. Un effet indésirable médicamenteux :
+A. Peut être lié à une propriété pharmacologique principale du médicament
+B. Peut être lié à une propriété pharmacologique accessoire du médicament
+C. Est inévitable
+D. Peut être un effet dose dépendant
+E. Peut apparaître spécifiquement chez certains patients
+14. L'atteinte hépatique médicamenteuse :
+A. Concerne la plupart des médicaments
+B. Est d'évolution favorable dans tous les cas
+C. Peut être prévisible
+D. Peut poser un problème dans la prise en charge du patient
+E. Peut s'accompagner de signes d'hypersensibilité
+15. Une atteinte hépatique médicamenteuse :
+A. Peut être favorisée par des facteurs génétiques
+B. Peut être favorisée par un état de jeûne
+C. Peut être favorisée par une inhibition enzymatique
+D. Peut être favorisée par une dénutrition
+E. Peut être favorisée par une interaction médicamenteuse
+16. La prescription médicamenteuse :
+A. Est toujours obligatoire
+B. Doit être conforme à l'autorisation de mise sur le marché
+C. Peut être facultative
+D. Peut être faite par un chirurgien dentiste
+E. Peut être faite sur une ordonnance simple
+17. Une ordonnance simple
+A. Doit être lisible
+B. Doit comporter l'adresse du médecin
+C. Doit comporter la signature du médecin
+D. Comporte un numéro d'identification
+E. Est réservée aux médicaments d'exception
+18. Les médicaments de la liste 1
+A. Peuvent être livrés en pharmacie sans ordonnance
+B. Peuvent provoquer des indésirables graves
+C. Nécessitent une surveillance médicale
+D. Sont de prescription obligatoire
+E. Présentent une toxicité faible
+19. Lors de la prescription chez un enfant :
+A. Il faut privilégier les médicaments dotés d'une AMM pédiatrique
+B. Il faut choisir une forme galénique adaptée à l'enfant
+C. Le poids de l'enfant n'est pas important à prendre en compte
+D. Les modifications pharmacocinétiques dues à l'âge sont importantes à prendre en compte
+E. L'ordonnance doit comporter l'âge du patient
+20. Lors de la prescription chez le sujet âgé :
+A. Il faut rechercher une automédication
+B. Il faut augmenter le nombre de prises du médicament dans la journée
+C. Il faut débuter le traitement par la plus faible posologie
+D. Les médicaments sont prescrits à la même posologie que chez l'adulte jeune
+E. Les médicaments à demi-vie courte sont privilégiés
+21. Le passage des médicaments dans le lait maternel est influencé par :
+A. La concentration du médicament dans le sang maternel
+B. La qualité du lait maternel
+C. Le poids de la mère
+D. La liposolubilité de la molécule
+E. La liaison protéique du médicament
+22. Lors de la prescription médicamenteuse chez une femme enceinte :
+A. Il faut prescrire la dose maximale du médicament
+B. Il faut prescrire les médicaments récemment mis sur le marché
+C. Il faut tenir compte des données humaines disponibles sur le médicament
+D. Il faut tenir compte des modifications pharmacocinétiques liées à la grossesse
+E. La dose du médicament est un élément à prendre en compte.
+23. Concernant le suivi thérapeutique pharmacologique des médicaments :
+A. Il est indiqué pour les médicaments à marge thérapeutique large
+B. Il est indiqué chez les patients présentant des signes de sur-dosage
+C. Il permet d'augmenter l'efficacité du médicament
+D. Le dosage du médicament se fait à l'état d'équilibre
+E. Le temps du prélèvement doit être respecté
+24. Une interaction médicamenteuse :
+A. Peut causer l'élévation des concentrations sanguines d'un médicament
+B. Peut se faire par induction enzymatique
+C. Peut être de type pharmacocinétique
+D. Peut être de type pharmacodynamique
+E. Ne se fait pas par inhibition enzymatique
+25. Les interactions pharmacocinétiques
+A. Peuvent augmenter la forme libre du médicament
+B. Peuvent intéresser le transport actif des médicaments
+C. Peuvent se faire au niveau de la liaison protéique
+D. Peuvent survenir par le biais d'une modification de l'équilibre ionique
+E. Peuvent survenir par le biais d'un effet sur la même fonction physiologique
+26. Le mode d'action des bétalactamines est :
+A. L'efflux
+B. L'inhibition de la synthèse du peptidoglycane
+C. L'inhibition de la synthèse protéique
+D. L'inhibition de la synthèse de l'ADN
+E. L'inhibition de la synthèse de la membrane cytoplasmique
+27. L'Ampicilline :
+A. Est une aminoside
+B. Diffuse bien au niveau de la prostate
+C. Agit sur le staphylocoque
+D. N'agit pas sur Pseudomonas aeruginosa
+E. Est éliminée par voie urinaire principalement
+28. La pénicilline G :
+A. Est une bétalactamine
+B. N'est pas absorbée par voie digestive
+C. Existe sous forme retard
+D. Peut provoquer un choc anaphylactique
+E. Les bacilles Gram négatifs lui sont naturellement résistants
+29. Devant une infection à Staphylocoque aureus résistant à la méticilline que proposez-vous pour le traitement :
+A. La Céfotaxime
+B. La vancomycine
+C. L'oxacilline
+D. L'association Amoxicilline-Ac clavulanique
+E. La teicoplanine
+30. Le Tiamphénicol :
+A. Est bactériostatique
+B. Est une quinolone
+C. Diffuse bien au niveau du parenchyme cérébral
+D. Peut donner une toxicité hématologique
+E. Est contre-indiqué au cours de la grossesse
+31. Le Ganciclovir :
+A. Agit sur le virus de l'immunodéficience acquise (VIH)
+B. Agit sur l'herpès simplex virus
+C. Agit sur le cytomégalovirus
+D. Est contre-indiqué en cas de neutropénie inférieure à 500 / mm³
+E. Est administré par voie intraveineuse
+32. L'acide acétylsalicylique est un antiagrégant plaquettaire indiqué dans :
+A. La prévention des complications athérothrombotiques
+B. La prévention des complications thromboemboliques veineux
+C. La prévention des accidents vasculaires cérébraux ischémiques
+D. La fibrillation auriculaire
+E. L'angioplastie coronaire
+33. La statine :
+A. Stimule l'hydroxy-méthyl-glutaryl coenzyme A réductase
+B. A une action équivalente sur le LDL cholestérol et l'HDL cholestérol
+C. A un effet dose dépendante
+D. Nécessite systématiquement un dosage régulier des enzymes musculaires
+E. Nécessite systématiquement un dosage régulier des enzymes hépatiques
+34. Un patient est mis sous antivitamine K (AVK) à raison d'un comprimé/jour (4mg) pour une fibrillation atriale. Son TP est à 45%, INR à 1,5 et TCA iso (1x témoin) :
+A. Le patient est en surdosage
+B. On augmente la dose de l'AVK
+C. Le TCA est un examen utile pour surveiller l'AVK
+D. L'INR cible est entre 2 et 3
+E. Une période de chevauchement avec l'héparine est nécessaire
+35. Les anti-angoreux suivants diminuent les besoins myocardiques en oxygène :
+A. Trinitrine
+B. Diltiazem
+C. Bétabloquants
+D. Trimétazidine
+E. Ivabradine
+36. Les inhibiteurs de l'enzyme de conversion et les antagonistes des récepteurs de l'angiotensine 2 ont des effets indésirables communs sauf :
+A. Toux
+B. Hypotension
+C. Angiooedème
+D. Hyperkaliémie
+E. Aucune réponse juste
+37. Les contre-indications des béta bloquants sont :
+A. asthme
+B. Insuffisance rénale
+C. Insuffisance cardiaque congestive
+D. Insuffisance coronaire
+E. Syndrome de Raynaud
+38. Effet rebond :
+A. Est la réapparition de symptômes intenses à l'arrêt progressif du traitement
+B. Impose le sevrage progressif du médicament
+C. Se voit avec les bétabloquants
+D. Se voit avec les inhibiteurs de l'enzyme de conversion
+E. Se voit avec les dérivés nitrés
+39. L'élimination rénale des médicaments par filtration glomérulaire :
+A. concerne les médicaments liés aux protéines
+B. se fait à un débit de 120 ml/mn
+C. concerne les médicaments de petite taille
+D. concerne les médicaments de grande taille
+E. transfert les médicaments du sang vers l'urine
+40. L'adaptation thérapeutique selon la méthode de la dose concerne les médicaments :
+A. à index thérapeutique large
+B. à index thérapeutique étroit
+C. à efficacité dose-dépendante
+D. à efficacité concentration-dépendante
+E. à demi-vie courte
+41. Les contre-indications communes des diurétiques sont :
+A. l'hypertension artérielle
+B. l'obstacle sur les voies urinaires
+C. la grossesse
+D. l'hypervolémie
+E. l'encéphalopathie hépatique
+42. Le tiotropium est :
+A. Un Béta 2 mimétique courte durée d'action
+B. Un Béta 2 mimétique longue durée d'action
+C. Une théophylline
+D. Un Antitussif
+E. Un anti cholinergique longue durée d'action
+43. La théophylline :
+A. Est un β2 mimétique
+B. A un effet anti-inflammatoire
+C. Diminue la fatigabilité du diaphragme
+D. Inhibe les récepteurs muscariniques
+E. A une meilleure action que le salbutamol
+44. La codéine :
+A. Est un antitussif d'action centrale
+B. Est un antitussif d'action périphérique
+C. Peut entraîner un bronchospasme
+D. Est indiquée en cas de toux productive
+E. Est contre-indiquée dans la broncho-pneumopathie obstructive
+45. Parmi les effets secondaires des glucocorticoïdes, on note :
+A. Une ostéoporose
+B. Un diabète
+C. Une hypothyroïdie
+D. Une insuffisance surrénale aiguë
+E. Une fragilité cutanée
+46. Les effets indésirables digestifs des anti-inflammatoires non stéroïdiens sont :
+A. Secondaires à la prise orale uniquement
+B. Représentés essentiellement par des troubles fonctionnels
+C. À type de poussée évolutive d'entérocolopathie inflammatoire
+D. À type d'ulcère gastroduodénal
+E. Moindres en association aux corticoïdes
+47. Les laxatifs stimulants :
+A. ont une action motrice
+B. ont une action sécrétoire
+C. ne sont pas irritants
+D. peuvent provoquer des colites
+E. sont dénués d'effets indésirables
+48. Les médicaments antiépileptiques :
+A. Appartiennent tous à une seule génération
+B. Agissent sur les canaux ioniques sodiques
+C. Ont un pouvoir inducteur enzymatique
+D. Peuvent être indiqués dans certaines pathologies psychiatriques
+E. Peuvent être contre-indiqués en cas d'insuffisance respiratoire sévère
+49. Les anxiolytiques ont un effet :
+A. Amnésiant
+B. Antipsychotique
+C. Anticonvulsivant
+D. Myorelaxant
+E. Sédatif
+50. Les médicaments antidépresseurs agissent :
+A. En favorisant la recapture de la sérotonine
+B. En bloquant la recapture de la noradrénaline
+C. En bloquant les récepteurs présynaptiques
+D. En stimulant l'action des MAO (monoamines oxydases)
+E. En inhibant l'action des MAO

@@ -311,12 +311,13 @@ def h_programme(mod, Q):
         for k in v if isinstance(v, list) else [v]: nb[k] = nb.get(k, 0)+1
     N = len(P['lessons']); G = P['groups'] or ['']; lg = P['lessonGroup'] or [0]*N; col = N > 14; c = ''
     an = sorted({int(y) if len(y) == 4 else 2000+int(y) for x in {q['exam'] for q in Q} for y in re.findall(r'\b(20\d\d|\d\d)\b', x)[-1:]})
-    k = 0
+    k = 0; H = sum(0 if not n else 37+18*(n if n < 10 else (n+1)//2) for n in map(lg.count, range(len(G)))); deux = 9 if H < 690 else 6   # une colonne par groupe tant que la page suffit
     for i, g in enumerate(G):
         L_ = [j for j in range(N) if lg[j] == i]
         if not L_: continue
-        c += f'<h2>{esc(g)}<span>{len(L_)} cours</span></h2><ol class="{"d" if len(L_) > 9 else ""}" start={k+1}>'+''.join(f'<li value={k+1+z}><i></i><em>{k+1+z}</em><b>{esc(P["lessons"][j])}</b><u>{nb.get(j, 0) or "–"}</u></li>' for z, j in enumerate(L_))+'</ol>'; k += len(L_)
+        c += f'<h2>{esc(g)}<span>{len(L_)} cours</span></h2><ol class="{"d" if len(L_) > deux else ""}" start={k+1}>'+''.join(f'<li value={k+1+z}><i></i><em>{k+1+z}</em><b>{esc(P["lessons"][j])}</b><u>{nb.get(j, 0) or "–"}</u></li>' for z, j in enumerate(L_))+'</ol>'; k += len(L_)
     t, e = (9.4, 4.2) if N < 34 else (8.6, 3.4) if N < 56 else (8.2, 2.3)
+    if deux == 6: e = 2.8
     css = f'''@page{{size:A4;margin:0}}.p{{width:595pt;height:841pt;padding:52pt 40pt 34pt;font-family:Inter,sans-serif;display:flex;flex-direction:column;overflow:hidden}}
 h1{{font:700 15pt/1.25 Inter;margin:0 0 2pt;text-align:center;letter-spacing:-.2pt}}.s{{text-align:center;font-size:8.4pt;margin:0 0 6pt;padding-bottom:8pt;border-bottom:1.2pt solid #000}}
 h2{{font:700 11pt Inter;margin:11pt 0 5pt;padding:4pt 8pt;background:#e4e4e4;border-radius:4pt;display:flex;justify-content:space-between}}h2 span{{font-weight:500;font-size:8.4pt}}

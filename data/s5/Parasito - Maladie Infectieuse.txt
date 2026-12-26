@@ -22,7 +22,7 @@ Janvier 2025 = 50/50 Questions
 
 # janvier 2026 Q1 - Leptospiroses
 
-1. Cas clinique question 1,2,3 : un patient de 25 ans présente une fièvre aiguë a 40 C, des myalgies intenses prédominant aux membres inférieurs , un ictère conjonctivale et des céphalées. Il est ouvrier agricole dans la région de Marrakech . Quel argument épidémiologique oriente vers une leptospirose ?
+1. Cas clinique question 1,2,3 : un patient de 25 ans présente une fièvre aiguë à 40 °C, des myalgies intenses prédominant aux membres inférieurs, un ictère conjonctival et des céphalées. Il est ouvrier agricole dans la région de Marrakech. Quel argument épidémiologique oriente vers une leptospirose ?
 
 A] L’âge jeune
 B] L’origine géographique
@@ -58,7 +58,7 @@ Correction officielle - janvier 2026 Q3 = B
 
 # janvier 2026 Q4 - La méningo-encéphalite herpétique
 
-4. Cas clinique (question 4,5) un étudiant présente un trouble du comportement d’installation brutal fait de confusion et de délire . Une crise convulsif est rapportée par l’entourage. L’examen clinique note principalement un fièvre . L’examen neurologique ne retrouve pas de raideur méningée . Quel élément clinique permet d’exclure une encéphalite herpétique ?
+4. Cas clinique (question 4,5) un étudiant présente un trouble du comportement d’installation brutal fait de confusion et de délire. Une crise convulsive est rapportée par l’entourage. L’examen clinique note principalement une fièvre. L’examen neurologique ne retrouve pas de raideur méningée. Quel élément clinique permet d’exclure une encéphalite herpétique ?
 
 A] Aucun élément clinique cité dans l’énoncé ne permet d’exclure ce diagnostic
 B] L’absence d’herpès labial
@@ -1957,7 +1957,7 @@ Correction officielle - 2024 R Q10 = B,E
 
 # 2024 R Q11 - AES
 
-11. Vous recevez un infirmier victime d'un accident d'exposition au sang par blessure profonde au niveau de son doigt. Le patient source a une hépatite B au stade de cirrhose mais il est négatif pour l'infection VIH et l'hépatite C . Pour l'infirmier, ses Ac anti-Hbs sont à 100 UI/ml. Quelle attitude préconisez-vous pour l'infirmier ?
+11. Vous recevez un infirmier victime d'un accident d'exposition au sang par blessure profonde au niveau de son doigt. Le patient source a une hépatite B au stade de cirrhose mais il est négatif pour l'infection VIH et l'hépatite C. Pour l'infirmier, ses Ac anti-Hbs sont à 100 UI/ml. Quelle attitude préconisez-vous pour l'infirmier ?
 
 A] Prescrire les immunoglobulines anti-hépatite B
 B] Faire un rappel du vaccin de l'hépatite B
@@ -3389,7 +3389,7 @@ C] Manger de la viande bien cuite
 D] Éviter le contact avec le sol et la terre
 E] Ne plus avoir des chats à l'intérieur du domicile
 
-Correction officielle - 2023 N Q29 = B
+Correction officielle - 2023 N Q29 = B (Annulée)
 
 # 2023 N Q30 - Flagelloses digestives et urogénitales
 
@@ -3413,7 +3413,7 @@ C] admet le kyste comme forme de résistance
 D] est éliminé sous forme d'oocyste dans les selles des personnes malades
 E] admet le chien comme hôte intermédiaire
 
-Correction officielle - 2023 N Q31 = B,C
+Correction officielle - 2023 N Q31 = B,C,E (Rectifiée — grille : B,C)
 
 # 2023 N Q32 - Toxoplasmoses
 
@@ -3557,7 +3557,7 @@ C] La contamination est liée à la nage dans les barrages.
 D] La parasitose est considérée comme une impasse parasitaire.
 E] L'auto Infestation entretient l'infection parasitaire.
 
-Correction officielle - 2023 N Q43 = B,E
+Correction officielle - 2023 N Q43 = B,D (Rectifiée — grille : B,E)
 
 # 2023 N Q44 - Le diagnostique des parasites
 
@@ -3629,7 +3629,7 @@ C] Est une pathologie contagieuse.
 D] Admet l'animal comme réservoir.
 E] Est une infection cosmopolite
 
-Correction officielle - 2023 N Q49 = B,E
+Correction officielle - 2023 N Q49 = B,C,E (Rectifiée — grille : B,E)
 
 # 2023 N Q50 - Levures et levuroses
 
@@ -5461,7 +5461,7 @@ Correction officielle - 2021 R Q50 = A,E
 
 # 2020 N Q1 - La rage humaine
 
-1. Mr Mustapha; 45 ans; est gardien de voitures depuis 20 ans . Il a été mordu par un chien il y a 9 mois au niveau de la jambe droite occasionnant chez lui une petite plaie d'un cm. le patient· n'avait pas consulté à l'époque et n'a pas reçu de vaccination antirabique : Le patient est ramené aujourd'hui par sa famille car depuis 5 jours il est devenu très excité, il ne dort pas, il n'a pas bu depuis 2 jours, il a une hypersalivation et il crache partout, parfois il crie à des personnes inexistantes, le reste est sans anomalies par contre il devient très anxieux quand votre collègue de garde ouvre brutalement la porte et pénètre dans la salle. D'après cet énoncé, quels sont les éléments en faveur de la rage chez Mr Mustapha?
+1. Mr Mustapha; 45 ans; est gardien de voitures depuis 20 ans. Il a été mordu par un chien il y a 9 mois au niveau de la jambe droite occasionnant chez lui une petite plaie d'un cm. le patient· n'avait pas consulté à l'époque et n'a pas reçu de vaccination antirabique : Le patient est ramené aujourd'hui par sa famille car depuis 5 jours il est devenu très excité, il ne dort pas, il n'a pas bu depuis 2 jours, il a une hypersalivation et il crache partout, parfois il crie à des personnes inexistantes, le reste est sans anomalies par contre il devient très anxieux quand votre collègue de garde ouvre brutalement la porte et pénètre dans la salle. D'après cet énoncé, quels sont les éléments en faveur de la rage chez Mr Mustapha?
 
 A] La morsure de chien
 B] les hallucinations
@@ -5525,7 +5525,7 @@ Correction officielle - 2020 N Q5 = B,C,D,E
 
 A] Une hémorragie digestive basse
 B] Un abcès hépatique
-C] Une cholécystite ,
+C] Une cholécystite,
 D] Une perforation intestinale
 E] Une occlusion intestinale
 
@@ -5653,7 +5653,7 @@ Correction officielle - 2020 N Q16 = B,C,D
 
 # 2020 N Q17 - AES
 
-17. Vous démarrez la trithérapie chez un soignant victime d'un AES à partir d'un malade infecté par le VIH . La durée nécessaire de cette prophylaxie est de:
+17. Vous démarrez la trithérapie chez un soignant victime d'un AES à partir d'un malade infecté par le VIH. La durée nécessaire de cette prophylaxie est de:
 
 A] 2 mois
 B] 3 mois
@@ -5665,7 +5665,7 @@ Correction officielle - 2020 N Q17 = D
 
 # 2020 N Q18 - AES
 
-18. Mr Rachid est un infirmier aux urgences, il suturait une plaie quand il était victime d'un AES au niveau de l'index en se piquant par l'aiguille d’une seringue qui voulait recapuchonner. Au moment du geste, il portait des gants. Il a pressé son doigt , puis il s'est lavé le doigt avec de l'eau et du savon. Ensuite il a désinfecté la plaie par une compresse imbibée de Bétadine pendant quelques secondes. L'infirmier s'est présenté une semaine après au service des maladies infectieuses pour la prise en charge de cet AES. Quelles sont les erreurs que l'infirmier a commises suite à cet AES :
+18. Mr Rachid est un infirmier aux urgences, il suturait une plaie quand il était victime d'un AES au niveau de l'index en se piquant par l'aiguille d’une seringue qui voulait recapuchonner. Au moment du geste, il portait des gants. Il a pressé son doigt, puis il s'est lavé le doigt avec de l'eau et du savon. Ensuite il a désinfecté la plaie par une compresse imbibée de Bétadine pendant quelques secondes. L'infirmier s'est présenté une semaine après au service des maladies infectieuses pour la prise en charge de cet AES. Quelles sont les erreurs que l'infirmier a commises suite à cet AES :
 
 A] Travailler avec des gants
 B] Recapuchonner l'aiguille
@@ -6365,7 +6365,7 @@ Correction officielle - 2020 R Q25 = B
 
 # 2020 R Q26 - Leptospiroses
 
-26. Mr Abdelkader, âgé de 40 ans, égoutier, de profession sans antécédent pathologique particulier. Il se présente aux urgences pour une symptomatologie clinique évoluant depuis 6 jours faite d’ictère généralisé, myalgies, arthralgies, hyperhémie conjonctivale bilatérale et un épisode d’épistaxis . L'examen clinique : patient conscient, fébrile à 39°C, tachycarde à 100 battements/min, normotendu à 13/6 cmhg, ictère cutanéo-muqueux généralisé, urines foncés avec oligurie. Le bilan demandé chez ce patient montre : Échographie abdominale normale, urée à 0,6 g/l; créatinine: 70 mg/l, natrémie : 135 mmol/l, kaliémie : 4 mmol/l, NFS: HB: 14,5 g/dl; GB: 17000/mm3; PNN: 14000/mm3, Ly:1600/mm3, Pq:80 000/mm3, ASAT: 130 UI/l; ALAT: 100 UI/l, BT: 50;BC: 30; BL: 22, CPK: 600, LDH : 500, CRP:100mg Quel est le diagnostic le plus probable :
+26. Mr Abdelkader, âgé de 40 ans, égoutier, de profession sans antécédent pathologique particulier. Il se présente aux urgences pour une symptomatologie clinique évoluant depuis 6 jours faite d’ictère généralisé, myalgies, arthralgies, hyperhémie conjonctivale bilatérale et un épisode d’épistaxis. L'examen clinique : patient conscient, fébrile à 39°C, tachycarde à 100 battements/min, normotendu à 13/6 cmhg, ictère cutanéo-muqueux généralisé, urines foncés avec oligurie. Le bilan demandé chez ce patient montre : Échographie abdominale normale, urée à 0,6 g/l; créatinine: 70 mg/l, natrémie : 135 mmol/l, kaliémie : 4 mmol/l, NFS: HB: 14,5 g/dl; GB: 17000/mm3; PNN: 14000/mm3, Ly:1600/mm3, Pq:80 000/mm3, ASAT: 130 UI/l; ALAT: 100 UI/l, BT: 50;BC: 30; BL: 22, CPK: 600, LDH : 500, CRP:100mg Quel est le diagnostic le plus probable :
 
 A] L'hépatite virale B
 B] Paludisme
@@ -6401,7 +6401,7 @@ Correction officielle - 2020 R Q28 = C
 
 # 2020 R Q29 - Les méningites infectieuses de l'adulte
 
-29. Au cours de votre garde, vous recevez Mr Hicham, 35ans, célibataire, commerçant de profession, ayant un antécédent de traumatisme crânien il y a 3 ans, présente depuis hier soir des céphalés intenses avec photophobie, vomissements et fièvre . L'examen clinique: température: 38,5° ; pouls: 100 battements/min ; FR : 19/min, TA: l3/8 cmhg, score Glasgow= 15/15, raideur de la nuque, Signe de brudzinski négatif, signe de kernig positif Tous ces signes sont en faveur du syndrome méningée sauf :
+29. Au cours de votre garde, vous recevez Mr Hicham, 35ans, célibataire, commerçant de profession, ayant un antécédent de traumatisme crânien il y a 3 ans, présente depuis hier soir des céphalés intenses avec photophobie, vomissements et fièvre. L'examen clinique: température: 38,5° ; pouls: 100 battements/min ; FR : 19/min, TA: l3/8 cmhg, score Glasgow= 15/15, raideur de la nuque, Signe de brudzinski négatif, signe de kernig positif Tous ces signes sont en faveur du syndrome méningée sauf :
 
 A] La raideur de la nuque
 B] La photophobie
@@ -6437,7 +6437,7 @@ Correction officielle - 2020 R Q31 = A
 
 # 2020 R Q32 - Les méningites infectieuses de l'adulte
 
-32. Le bilan fait montre : NFS: GB : 18000/mm3 PNN:15000/mm3, HB: 13g/dl, Pq:150000/mm3, CRP: 200 mg, ASAT: 30 UI/L, ALAT: 25 UI/L, glycémie : 1 g/l, hémocultures : en cours, l'étude cytobactériologique du LCR : 500 éléments/mm3, examen direct : Cocci gram positif, culture en cours, chimie : albuminorachie: 0,60 g/l, glycorachie: 0,3g/l . Quel est votre diagnostic?
+32. Le bilan fait montre : NFS: GB : 18000/mm3 PNN:15000/mm3, HB: 13g/dl, Pq:150000/mm3, CRP: 200 mg, ASAT: 30 UI/L, ALAT: 25 UI/L, glycémie : 1 g/l, hémocultures : en cours, l'étude cytobactériologique du LCR : 500 éléments/mm3, examen direct : Cocci gram positif, culture en cours, chimie : albuminorachie: 0,60 g/l, glycorachie: 0,3g/l. Quel est votre diagnostic?
 
 A] Méningite à Listéria monocytogenes
 B] Méningite à Haemophilus influenzae
@@ -6490,7 +6490,7 @@ Correction officielle - 2020 R Q35 = E
 A] L'installation aiguë
 B] La paralysie des nerfs oculo-moteurs
 C] La prédominance des polynucléaires dans le LCR
-D] Une albuminorachie à 0,4 g/l .
+D] Une albuminorachie à 0,4 g/l.
 E] Une glucorachie à 0,5 g/l pour une glycémie concomitante à 0,8 g/l
 
 Correction officielle - 2020 R Q36 = B
@@ -6509,7 +6509,7 @@ Correction officielle - 2020 R Q37 = C
 
 # 2020 R Q38 - Le paludisme infectieuse
 
-38. un bilan a été déjà demandé aux urgences : NFS: GB: 6000/mm3; Hb: 9 g/dl; Pq: 80000/mm3; lym: 1700/mm3; PNN: 4000/mm3, Urée: 0,7 g/l: créatinine: 35mg/l, ASAT: 70UI/L; ALAT: 100 UI/L, CRP: 90 mg/l . Quel est l'examen que vous allez demander pour confirmer votre diagnostic:
+38. un bilan a été déjà demandé aux urgences : NFS: GB: 6000/mm3; Hb: 9 g/dl; Pq: 80000/mm3; lym: 1700/mm3; PNN: 4000/mm3, Urée: 0,7 g/l: créatinine: 35mg/l, ASAT: 70UI/L; ALAT: 100 UI/L, CRP: 90 mg/l. Quel est l'examen que vous allez demander pour confirmer votre diagnostic:
 
 A] Sérologie de Widal et Félix
 B] Hémocultures

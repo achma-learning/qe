@@ -34,7 +34,7 @@ E. Une alcoolémie
 6. Un reflux gastro-œsophagien peut se manifester par
 A. Un pyrosis
 B. Une laryngite récidivante
-C. Une toux asthmatiforme vi
+C. Une toux asthmatiforme
 D. Une masse épigastrique
 E. Une adénopathie sus claviculaire
 7. Les critères de diagnostic de certitude de l'achalasie sont :
@@ -117,7 +117,7 @@ E. une brûlure épigastrique
 19. Au cours d'une dyspepsie fonctionnelle, on doit réaliser une exploration par fibroscopie digestive si on retrouve un des signes suivants :
 A. une réplétion post-prandiale
 B. une hémorragie digestive
-C. une dysphagie V/
+C. une dysphagie
 D. un amaigrissement important
 E. une anémie
 20. Les signes échographiques en faveur de l'hypertension portale sont :
@@ -193,7 +193,7 @@ A. Une échographie abdominale
 B. Une écho-endoscopie
 C. Une tomodensitométrie abdominale,
 D. Un bilan hépatique
-E. Une Bili IRM P,
+E. Une Bili IRM
 ~ Le bilan demandé montre une dilatation de la voie biliaire principale à 13 mm, sans pouvoir montrer la nature de l'obstacle biliaire.
 32. Quels examens pourraient montrer la nature de l'obstacle :
 A. Une écho-endoscopie
@@ -208,7 +208,7 @@ C. Une lithiase de la voie biliaire principale
 D. Un ampullome vatérien
 E. Un cholangiocarcinome
 34. Le bilan d'extension d'un cancer du tiers supérieur de l'œsophage comporte :
-A. La recherche d'adénopathies cervicales V/
+A. La recherche d'adénopathies cervicales
 B. Un examen ORL
 C. Une TDM thoraco-abdominale
 D. Une TDM cérébrale si troubles de la marche
@@ -216,7 +216,7 @@ E. Une fibroscopie trachéo-bronchique
 35. Le cancer du colon :
 A. Est le plus souvent un adénocarcinome
 B. Survient souvent en cas de régime riche en fibres végétales
-C. Peut se révéler par une rectorragie V/
+C. Peut se révéler par une rectorragie
 D. Peut se compliquer d'une occlusion intestinale
 E. Nécessite obligatoirement une hémi colectomie droite quand la tumeur est située sur le cæcum.
 ~ Mme A., âgée de 42 ans, se présente aux urgences pour des douleurs abdominales aiguës et des vomissements. L'examen montre une température à 38 °C, une défense abdominale généralisée.
@@ -228,7 +228,7 @@ D. Une péritonite d'origine gynécologique
 E. Un infarctus mésentérique
 37. Les deux examens paracliniques à demander en premier sont :
 A. Une tomodensitométrie abdominale
-B. Une radiographie d'abdomen sans préparation V
+B. Une radiographie d'abdomen sans préparation
 C. Une échographie abdominale
 D. Une lipasémie
 E. Une angiographie mésentérique supérieure
@@ -310,5 +310,5 @@ E. Gastrotomie + dilatation de l'œsophage aux bougies
 A. Est favorisé par un colon sigmoïde long
 B. Se manifeste par des vomissements alimentaires précoces
 C. L'examen clinique trouve un abdomen distendu
-D. L'ASP montre des niveaux hydroaériques plus haut que large V
+D. L'ASP montre des niveaux hydroaériques plus haut que large
 E. Peut être traitée par détorsion endoscopique

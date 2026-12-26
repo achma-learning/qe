@@ -19,7 +19,7 @@ GUIDE = {
   'ana': dict(parts=[('anatomie pathologique générale et oncologie', 25), ('pathologie générale', 25)]),
   'par': dict(el=[('Parasitologie, mycologie', 25, ['Parasitologie - Mycologie']), ('Maladies infectieuses', 25, ['Maladies infectieuses'])]),
   'pha': dict(parts=[('pharmacologie générale', 25), ('pharmacologie spécifique', 25)]),
-  'rad': dict(parts=[('imagerie thoracique et cardiaque', 14), ('ostéo-articulaire', 9), ('uro-génitale et pelvienne', 9), ('digestive', 8), ('neuroradiologie', 6), ('pédiatrique', 4)])},
+  'rad': dict(parts=[('thorax et cœur', 14), ('locomoteur', 9), ('uro-gynécologie', 9), ('digestif', 8), ('neuro', 6), ('pédiatrie', 4)])},
  's6': {
   'car': dict(el=[('Cardiologie', 40, ['Médecine']), ('Chirurgie cardiovasculaire', 10, ['Chirurgie'])]),
   'gas': dict(el=[('Pathologie médicale digestive', 25, ['Médecine']), ('Pathologie chirurgicale digestive', 25, ['Chirurgie'])]),

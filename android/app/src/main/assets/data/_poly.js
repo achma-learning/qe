@@ -1,5 +1,87 @@
 // Généré par poly/outils/index.py — ne pas modifier à la main.
 window.QE_POLY = {
+ "s5": [
+  {
+   "slug": "s5-anatomie-pathologique",
+   "nom": "Anatomie pathologique générale",
+   "versions": {
+    "texte": {
+     "file": "poly/pdf/s5/S5_Examens_Anatomie-Pathologique_Texte.pdf",
+     "pages": 143,
+     "mo": 5.4
+    },
+    "original": {
+     "file": "poly/pdf/s5/S5_Examens_Anatomie-Pathologique.pdf",
+     "pages": 130,
+     "mo": 10.3
+    }
+   },
+   "sessions": 20,
+   "de": 2015,
+   "a": 2026,
+   "corriges": 17
+  },
+  {
+   "slug": "s5-parasito-maladie-infectieuse",
+   "nom": "Parasitologie – Mycologie – Maladies infectieuses",
+   "versions": {
+    "texte": {
+     "file": "poly/pdf/s5/S5_Examens_Parasitologie-Maladies-Infectieuses_Texte.pdf",
+     "pages": 227,
+     "mo": 7.7
+    },
+    "original": {
+     "file": "poly/pdf/s5/S5_Examens_Parasitologie-Maladies-Infectieuses.pdf",
+     "pages": 237,
+     "mo": 16.0
+    }
+   },
+   "sessions": 27,
+   "de": 2015,
+   "a": 2026,
+   "corriges": 27
+  },
+  {
+   "slug": "s5-pharmacologie",
+   "nom": "Pharmacologie",
+   "versions": {
+    "texte": {
+     "file": "poly/pdf/s5/S5_Examens_Pharmacologie_Texte.pdf",
+     "pages": 203,
+     "mo": 7.9
+    },
+    "original": {
+     "file": "poly/pdf/s5/S5_Examens_Pharmacologie.pdf",
+     "pages": 197,
+     "mo": 17.7
+    }
+   },
+   "sessions": 25,
+   "de": 2014,
+   "a": 2026,
+   "corriges": 25
+  },
+  {
+   "slug": "s5-radiologie",
+   "nom": "Radiologie – Imagerie médicale",
+   "versions": {
+    "texte": {
+     "file": "poly/pdf/s5/S5_Examens_Radiologie_Texte.pdf",
+     "pages": 179,
+     "mo": 6.8
+    },
+    "original": {
+     "file": "poly/pdf/s5/S5_Examens_Radiologie.pdf",
+     "pages": 178,
+     "mo": 12.4
+    }
+   },
+   "sessions": 21,
+   "de": 2016,
+   "a": 2026,
+   "corriges": 21
+  }
+ ],
  "s6": [
   {
    "slug": "s6-cardio-ccv",

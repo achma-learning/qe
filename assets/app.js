@@ -6444,10 +6444,12 @@
   // ====================  ANSWER SHEET (feuille.html)  ==================
   // Landing page of the QR code printed on the « Guide de validation » page of
   // every poly: the blank A4 answer sheet, to print or download. The QR opens
-  // feuille.html?qr. Once the sheet is on Internet Archive, put its address in
-  // FEUILLE_ARCHIVE: printed QR codes then lead there, no PDF has to be rebuilt.
+  // feuille.html?qr, which forwards to the copy on the Internet Archive: change
+  // FEUILLE_ARCHIVE to move every printed QR code at once ('' = stay on our page).
+  // Use the /download/ address: ia600504.us.archive.org and the like are single
+  // servers that can change.
   const FEUILLE_PDF = 'docs/validation/feuille-reponses-qcm.pdf';
-  const FEUILLE_ARCHIVE = '';   // e.g. https://archive.org/details/fmpm-feuille-reponses-qcm-a4
+  const FEUILLE_ARCHIVE = 'https://archive.org/download/fmpm-training-paper-qcm/training%20paper%20QCM.pdf';
   function bootFeuille() {
     if (FEUILLE_ARCHIVE && !IN_APP && new URLSearchParams(location.search).has('qr')) { location.replace(FEUILLE_ARCHIVE); return; }
     buildTopbar({ search: false, active: 'validation', crumbHtml: `<a href="index.html">Dashboard</a> · <a href="validation.html">Validation</a> · <b>Feuille réponse</b>` });

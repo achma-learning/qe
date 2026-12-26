@@ -60,7 +60,7 @@ Also in the top bar: **Report** (turns your mistakes into one prompt for an AI t
 
 ## Poly d'exam: printable past papers
 
-[`poly/`](./poly/) holds one A4 black-and-white PDF per module (S6 to S10): every past paper with its correction sheet, a clickable contents page, the course list and a validation guide. Two editions: **Texte** (typeset questions) and **Original** (cleaned scans). Get them on the [Poly d'exam page](https://achma-learning.github.io/qe/poly.html) or from the list in [`poly/README.md`](./poly/README.md).
+[`poly/`](./poly/) holds one A4 black-and-white PDF per module (S5 to S10): every past paper with its correction sheet, a clickable contents page, the course list and a validation guide. Two editions: **Texte** (typeset questions) and **Original** (cleaned scans). Get them on the [Poly d'exam page](https://achma-learning.github.io/qe/poly.html) or from the list in [`poly/README.md`](./poly/README.md).
 
 ## Adding your own exams
 
