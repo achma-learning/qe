@@ -243,43 +243,60 @@
     return html;
   }
 
-  // Fewest good answers whose barème note reaches `note20` on a `total`-question paper.
-  function examGradeThreshold(total, note20) {
-    for (let c = 0; c <= total; c++) if (examGrade(c, total) >= note20) return c;
+  // Grade /20 of one élément de module (sous-module) of `n` questions: the same
+  // official barème, not a proportion. The sheet only has columns for 20 / 30 /
+  // 40 / 50 questions; any other size reads the share of good answers off the
+  // 30 column (the 20 column under 20 questions), rounded down. So 10/20 takes
+  // 60 % (65 % under 20 questions) and 7/20 takes 50 % (55 %): exactly the rule
+  // printed on the « Guide de validation » of the PDFs (poly/outils/validation.py,
+  // `seuil`). Keep the two in step.
+  function elementGrade(correct, n) {
+    if (!n || n <= 0) return 0;
+    const c = Math.max(0, Math.min(n, correct | 0));
+    const col = BAREME[n] ? n : n < 20 ? 20 : 30;
+    return BAREME[col][Math.floor(c * col / n + 1e-9)];
+  }
+
+  // Fewest good answers whose note reaches `note20` on a `total`-question paper
+  // (`grade` = examGrade) or element (elementGrade).
+  function examGradeThreshold(total, note20, grade = examGrade) {
+    for (let c = 0; c <= total; c++) if (grade(c, total) >= note20) return c;
     return total;
   }
 
   // ----- FMPM validation thresholds (docs/validation, validation.html) -----
   // Validation ≥ 10/20, compensation ≥ 7/20 — and 7/20 is also the floor every
-  // élément de module must reach (no compensation between elements). An
-  // element is graded linearly (correct / n × 20), so its thresholds are
-  // ⌈50 % · n⌉ and ⌈35 % · n⌉ (25 Q → 13 / 9, 40 → 20 / 14, 10 → 5 / 4); a
-  // single paper uses the official barème (50 Q → 30 / 22).
+  // élément de module must reach (no compensation between elements). Paper and
+  // elements are both read on the official barème (50 Q → 30 / 22, 40 → 22 / 18,
+  // 25 → ≈ 15 / 13, 10 → ≈ 7 / 6; « ≈ » = no official column for that size).
   const RULE_VAL20 = 10, RULE_ELIM20 = 7;
-  const ruleNeed = (r, n) => Math.max(0, Math.ceil(r * n - 1e-9));
+  const RULE_APPROX = '≈ : estimation, le barème officiel n’a de colonne que pour 20, 30, 40 et 50 questions.';
+  const elementNeed = (n, note20) => examGradeThreshold(n, note20, elementGrade);
   // `nq` from assets/modules.js: a number, or [min, max] when it varies by year.
   function ruleNqRange(nq) { return Array.isArray(nq) ? nq : (nq ? [nq, nq] : null); }
   function ruleSpan(a, b) { return a === b ? String(a) : `${a}–${b}`; }
   // One row per element of the module's paper (or a single row for one paper):
-  //   { name, nq: '25' | '17–19' | '', val, comp }  (val / comp in good answers)
+  //   { name, nq: '25' | '17–19' | '', val, comp, sign, split }
+  // val / comp in good answers; sign = '≥', or '≈' without an official column.
   function moduleRuleRows(m) {
     const ex = (m && m.exam) || {};
     if (ex.subs && ex.subs.length) {
       return ex.subs.map(d => {
         const r = ruleNqRange(d.nq);
-        const vr = d.val || RULE_VAL20 / 20, cr = d.comp || RULE_ELIM20 / 20;
+        const need = (note20) => r ? ruleSpan(elementNeed(r[0], note20), elementNeed(r[1], note20)) : '—';
         return {
           name: d.name,
           nq: r ? ruleSpan(r[0], r[1]) : '',
-          val: r ? ruleSpan(ruleNeed(vr, r[0]), ruleNeed(vr, r[1])) : Math.round(vr * 100) + ' %',
-          comp: r ? ruleSpan(ruleNeed(cr, r[0]), ruleNeed(cr, r[1])) : Math.round(cr * 100) + ' %',
-          linear: true,
+          val: need(RULE_VAL20),
+          comp: need(RULE_ELIM20),
+          sign: r && r.every(n => BAREME[n]) ? '≥' : '≈',
+          split: true,
         };
       });
     }
     const n = ex.nq || 50;
     return [{ name: 'Épreuve unique', nq: String(n), val: String(examGradeThreshold(n, RULE_VAL20)),
-              comp: String(examGradeThreshold(n, RULE_ELIM20)), linear: false }];
+              comp: String(examGradeThreshold(n, RULE_ELIM20)), sign: '≥', split: false }];
   }
 
   // Build a bubble-sheet style correction grid that mirrors the FMPM answer
@@ -3222,20 +3239,20 @@
     }
 
     // ===== FMPM validation rules (docs/validation: "La réforme médicale") =====
-    // Élément de module (sous-module) note = correct / n × 20. It cannot be
-    // acquired below 7/20, and elements never compensate each other.
+    // Élément de module (sous-module) note = the official barème on its own
+    // questions (elementGrade). It cannot be acquired below 7/20, and elements
+    // never compensate each other.
     // Module note = the official barème for a single paper; for a paper split
     // into elements (assets/modules.js `exam.subs`), the mean of the element
-    // notes weighted by their number of questions.
+    // notes weighted by their number of questions (règlement FMPM, art. 27).
     //   validé       : module ≥ 10 and every element ≥ 7
     //   élément(s)   : module ≥ 10 but an element < 7 → only it is retaken
     //   compensable  : 7 ≤ module < 10, every element ≥ 7 (needs a yearly
     //                  average ≥ 10, at most 2 modules)
     //   rattrapage   : anything else
     // Each question goes to its element on the real paper (lessonInfo.el), else
-    // to the sous-module of its first classified cours; element
-    // thresholds scale with the questions it has in this paper, rounded up
-    // (25 → 13 / 9, 40 → 20 / 14, 10 → 5 / 4, 17 → 9 / 6).
+    // to the sous-module of its first classified cours; the thresholds of an
+    // element are those of the number of questions it has in this paper.
     const VAL20 = RULE_VAL20, ELIM20 = RULE_ELIM20;
     const examRule = module.exam || {};
     const ruleSplit = !!(examRule.subs && lessonInfo);
@@ -3252,7 +3269,7 @@
       const sc = examScore(ei);
       let parts = [], unassigned = 0, note;
       if (ruleSplit) {
-        parts = examRule.subs.map(d => ({ name: d.name, val: d.val || VAL20 / 20, comp: d.comp || ELIM20 / 20, n: 0, correct: 0 }));
+        parts = examRule.subs.map(d => ({ name: d.name, n: 0, correct: 0 }));
         for (let j = 0; j < grp.questions.length; j++) {
           const kind = evaluateExamLocal(ei, j).kind;
           const si = ruleSubOf(start + j);
@@ -3262,13 +3279,14 @@
         }
         parts = parts.filter(p => p.n > 0);
         parts.forEach(p => {
-          p.note = 20 * p.correct / p.n;
-          p.needVal = ruleNeed(p.val, p.n);
-          p.needComp = ruleNeed(p.comp, p.n);
-          p.status = p.correct >= p.needVal ? 'val' : p.correct >= p.needComp ? 'comp' : 'fail';
+          p.note = elementGrade(p.correct, p.n);
+          p.needVal = elementNeed(p.n, VAL20);
+          p.needComp = elementNeed(p.n, ELIM20);
+          p.sign = BAREME[p.n] ? '≥' : '≈';
+          p.status = p.note >= VAL20 ? 'val' : p.note >= ELIM20 ? 'comp' : 'fail';
         });
         const nn = parts.reduce((a, p) => a + p.n, 0);
-        note = nn ? 20 * parts.reduce((a, p) => a + p.correct, 0) / nn : 0;
+        note = nn ? Math.round(100 * parts.reduce((a, p) => a + p.note * p.n, 0) / nn) / 100 : 0;
       } else {
         note = examGrade(sc.correct, sc.total);
       }
@@ -3288,9 +3306,9 @@
       const rows = moduleRuleRows(module);
       const relRoot = /\/modules\//.test(location.pathname) ? '../' : '';
       const link = `<a href="${relRoot}validation.html#${encodeURIComponent(module.slug)}">Règles de validation ›</a>`;
-      if (rows[0].linear) {
-        const parts = rows.map(r => `<b>${escapeHtml(r.name)}</b>${r.nq ? ` (${escapeHtml(r.nq)} Q)` : ''} ≥ ${escapeHtml(r.val)} · non élim. ≥ ${escapeHtml(r.comp)}`).join(' &nbsp;|&nbsp; ');
-        return `<div class="exam-rule-info">⚖️ ${rows.length} éléments, chacun noté sur 20 : ${parts}. Module validé à ≥ 10/20 avec chaque élément ≥ 7/20 ; compensable entre 7 et 10. ${link}</div>`;
+      if (rows[0].split) {
+        const parts = rows.map(r => `<b>${escapeHtml(r.name)}</b>${r.nq ? ` (${escapeHtml(r.nq)} Q)` : ''} ${r.sign} ${escapeHtml(r.val)} · non élim. ${r.sign} ${escapeHtml(r.comp)}`).join(' &nbsp;|&nbsp; ');
+        return `<div class="exam-rule-info">⚖️ ${rows.length} éléments, chacun noté sur 20 au barème FMPM : ${parts}. Module validé à ≥ 10/20 avec chaque élément ≥ 7/20 ; compensable entre 7 et 10. ${link}</div>`;
       }
       const r = rows[0];
       return `<div class="exam-rule-info">⚖️ Épreuve unique au barème FMPM : <b>validation</b> ≥ 10/20 (${escapeHtml(r.val)}/${escapeHtml(r.nq)}) · <b>compensable</b> ≥ 7/20 (${escapeHtml(r.comp)}/${escapeHtml(r.nq)}, si moyenne annuelle ≥ 10) · en dessous : rattrapage. ${link}</div>`;
@@ -3563,8 +3581,8 @@
             <td class="er-name">${escapeHtml(p.name)}</td>
             <td class="er-num"><b>${p.correct}</b>/${p.n}</td>
             <td class="er-num">${f2(p.note)}</td>
-            <td class="er-num">≥ ${p.needVal}</td>
-            <td class="er-num">≥ ${p.needComp}</td>
+            <td class="er-num">${p.sign} ${p.needVal}</td>
+            <td class="er-num">${p.sign} ${p.needComp}</td>
             <td><span class="er-chip ${p.status}">${PART_LABEL[p.status]}</span>${missV ? ` <small>· manque ${missV}</small>` : ''}</td>
           </tr>`;
       };
@@ -3573,7 +3591,7 @@
               <thead><tr><th>Élément</th><th>Bonnes</th><th>/20</th><th>Valid. 10</th><th>Élim. 7</th><th></th></tr></thead>
               <tbody>${rv.parts.map(ruleRow).join('')}</tbody>
             </table>
-            <div class="ev-note">Élément de chaque question = sa partie dans l’épreuve (annales), à défaut le sous-module de son cours ; seuils proportionnels à son nombre de questions dans cette épreuve.${rv.unassigned ? ` ${rv.unassigned} question(s) sans élément, non comptée(s).` : ''}</div>`;
+            <div class="ev-note">Élément de chaque question = sa partie dans l’épreuve (annales), à défaut le sous-module de son cours ; seuils du barème FMPM pour son nombre de questions dans cette épreuve.${rv.parts.some(p => p.sign === '≈') ? ' ' + RULE_APPROX : ''}${rv.unassigned ? ` ${rv.unassigned} question(s) sans élément, non comptée(s).` : ''}</div>`;
       const verdictWord = { val: 'module validé', elem: 'élément à repasser', comp: 'module compensable', fail: 'non validé — rattrapage' }[rv.overall];
       const verdictIcon = { ok: '✅ ', comp: '🟠 ', no: '❌ ' }[verdictCls];
       const relRoot = /\/modules\//.test(location.pathname) ? '../' : '';
@@ -6264,19 +6282,19 @@
     });
     const modRow = (m) => {
       const rows = moduleRuleRows(m);
-      const split = rows[0].linear;
+      const split = rows[0].split;
       const body = rows.map(r => `
         <tr>
           <td>${escapeHtml(r.name)}</td>
           <td class="er-num">${escapeHtml(r.nq || '—')}</td>
-          <td class="er-num"><span class="er-chip val">≥ ${escapeHtml(r.val)}</span></td>
-          <td class="er-num"><span class="er-chip comp">≥ ${escapeHtml(r.comp)}</span></td>
+          <td class="er-num"><span class="er-chip val">${r.sign} ${escapeHtml(r.val)}</span></td>
+          <td class="er-num"><span class="er-chip comp">${r.sign} ${escapeHtml(r.comp)}</span></td>
         </tr>`).join('');
       return `
         <div class="va-mod" id="${escapeHtml(m.slug)}">
           <div class="va-mod-head">
             <a href="modules/${escapeHtml(m.slug)}.html">${escapeHtml(m.name)}</a>
-            <span class="va-mod-kind">${split ? rows.length + ' éléments · note linéaire par élément' : 'épreuve unique · barème officiel'}</span>
+            <span class="va-mod-kind">${split ? rows.length + ' éléments · barème officiel par élément' : 'épreuve unique · barème officiel'}</span>
           </div>
           <table class="exam-rules va-rules">
             <thead><tr><th>${split ? 'Élément' : 'Épreuve'}</th><th>Questions</th><th>Validation ≥ 10/20</th><th>${split ? 'Non éliminatoire ≥ 7/20' : 'Compensation ≥ 7/20'}</th></tr></thead>
@@ -6363,13 +6381,13 @@
 
         <section class="dl-group">
           <h2 class="dl-group-title">🧮 Calculateur de note</h2>
-          <p class="dl-group-note">Épreuve unique : barème officiel (colonnes 50 / 40 / 30 / 20 Q, les autres tailles ramenées sur 50).
-            Élément de module : note linéaire, bonnes ÷ questions × 20.</p>
+          <p class="dl-group-note">Barème officiel dans les deux cas (colonnes 50 / 40 / 30 / 20 Q). Les autres tailles sont une estimation :
+            une épreuve entière est ramenée sur 50 ; un élément de module demande 60 % de bonnes réponses pour 10/20 et 50 % pour 7/20 (65 % et 55 % sous 20 questions).</p>
           <div class="va-calc">
             <label>Questions <input id="va-n" type="number" min="1" max="200" value="50" inputmode="numeric"></label>
             <label>Bonnes réponses <input id="va-c" type="number" min="0" max="200" value="30" inputmode="numeric"></label>
             <label>Notation
-              <select id="va-mode"><option value="bareme">Barème (épreuve unique)</option><option value="lin">Linéaire (élément)</option></select>
+              <select id="va-mode"><option value="bareme">Épreuve entière</option><option value="elem">Élément de module</option></select>
             </label>
             <div class="va-out" id="va-out" aria-live="polite"></div>
           </div>
@@ -6377,8 +6395,7 @@
 
         <section class="dl-group">
           <h2 class="dl-group-title">🎯 Seuils par module</h2>
-          <p class="dl-group-note">En nombre de bonnes réponses. Élément : validation ⌈50 %⌉, élimination sous ⌈35 %⌉ des questions.
-            Épreuve unique de 50 Q au barème : 30 = 10,00/20 · 22 = 7,25/20. Les questions annulées par la faculté sont pour l'instant corrigées comme les autres (bandeau « Question annulée »).
+          <p class="dl-group-note">En nombre de bonnes réponses, au barème officiel : 50 Q → 30 = 10,00/20 · 22 = 7,25/20 ; élément de 40 Q → 22 et 18. ${RULE_APPROX} Les questions annulées par la faculté sont pour l'instant corrigées comme les autres (bandeau « Question annulée »).
             Quand le nombre de questions d'un élément varie d'une année à l'autre, le mode Examen recalcule les seuils sur l'épreuve réelle.</p>
           ${semKeys.map(semBlock).join('')}
         </section>
@@ -6393,15 +6410,16 @@
     function calc() {
       const n = Math.max(1, Math.min(200, parseInt(nI.value, 10) || 0));
       const c = Math.max(0, Math.min(n, parseInt(cI.value, 10) || 0));
-      const lin = mI.value === 'lin';
-      const note = lin ? 20 * c / n : examGrade(c, n);
-      const needV = lin ? ruleNeed(0.5, n) : examGradeThreshold(n, RULE_VAL20);
-      const needC = lin ? ruleNeed(0.35, n) : examGradeThreshold(n, RULE_ELIM20);
+      const elem = mI.value === 'elem', grade = elem ? elementGrade : examGrade;
+      const note = grade(c, n);
+      const needV = examGradeThreshold(n, RULE_VAL20, grade);
+      const needC = examGradeThreshold(n, RULE_ELIM20, grade);
       const cls = note >= RULE_VAL20 ? 'val' : note >= RULE_ELIM20 ? 'comp' : 'fail';
-      const word = note >= RULE_VAL20 ? 'validé' : note >= RULE_ELIM20 ? (lin ? 'élément acquis, module à compléter' : 'compensable') : (lin ? 'élément éliminatoire' : 'rattrapage');
+      const word = note >= RULE_VAL20 ? 'validé' : note >= RULE_ELIM20 ? (elem ? 'élément acquis, module à compléter' : 'compensable') : (elem ? 'élément éliminatoire' : 'rattrapage');
+      const sign = BAREME[n] ? '≥' : '≈';
       out.innerHTML = `<b class="va-note ${cls}">${note.toFixed(2)}<small>/20</small></b>
         <span class="er-chip ${cls}">${escapeHtml(word)}</span>
-        <span class="va-need">validation ≥ ${needV} · ${lin ? 'élimination &lt; ' + needC : 'compensation ≥ ' + needC} sur ${n}</span>`;
+        <span class="va-need">validation ${sign} ${needV} · ${elem ? 'élimination &lt; ' + needC : `compensation ${sign} ${needC}`} sur ${n}</span>`;
     }
     [nI, cI, mI].forEach(el => el.addEventListener('input', calc));
     calc();

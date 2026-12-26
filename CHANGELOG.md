@@ -61,9 +61,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   - Compensable: module 7–10 with no element < 7.
   - Rattrapage: otherwise.
 - S9 elements are set in `assets/modules.js` (`exam.subs`, `nq`):
-  - Gynéco: Gynécologie / Obstétrique, 13/25 and 9/25 each.
-  - Urgences: Urgences-Réa + Chir plastique 20/40 and 14/40; Soins palliatifs 5/10 and 4/10.
-  - ORL / Maxillo / Ophtalmo: 50 % and 35 % each.
+  - Gynéco: Gynécologie / Obstétrique; Urgences: Urgences-Réa + Chir plastique / Soins palliatifs; ORL / Maxillo / Ophtalmo. First marked in proportion, now on the barème (see Changed).
   - Santé mentale: one paper on the barème, 30/50 and 22/50.
   - Every other module: one paper on the barème.
 - The exam picker of every module shows its validation line, with a link to the page.
@@ -81,6 +79,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - ✅ **Several accepted answers per question:** `= B,C,D,E | B,C,D`. Any accepted answer counts as fully correct, in training and in exams, and the correction shows "B, C, D, E ou B, C, D". First use: Gynéco Décembre 2016 Q8 (hématome rétroplacentaire), owner's decision. Gynéco Rattrapage Juin 2017 Q13 is annulled (struck on the scan).
 
 ### Changed
+- ⚖️ **S9 elements are marked on the official barème, like the PDF guides** (owner's choice). Each sous-module was marked in proportion (half of the questions = 10/20), which could show « validé » where the faculty's scale would not.
+  - Good answers for 10/20 and 7/20: Gynécologie and Obstétrique ≈ 15 and 13 of 25 (were 13 and 9); Urgences-Réa + Chir plastique 22 and 18 of 40 (20 and 14); Soins palliatifs ≈ 7 and 6 of 10 (5 and 4); ORL ≈ 12 and 10 of 18 (9 and 7); Maxillo ≈ 10 and 8 of 14 (7 and 5).
+  - The barème only has columns for 20, 30, 40 and 50 questions. Other sizes are estimates, marked « ≈ »: 60 % for 10/20 and 50 % for 7/20 (65 % and 55 % under 20 questions), the rule printed in the PDFs. One function for both, `elementGrade` in `assets/app.js`, compared with `seuil` of `poly/outils/validation.py` from 1 to 60 questions.
+  - The module's note stays the average of its elements weighted by their questions (règlement, art. 27). Santé mentale and the modules of the other semesters do not change.
+  - Papers already submitted are judged again with the new marks: a past « validé » can become « compensable » or « rattrapage ». The answers themselves are untouched.
+  - Same marks on `validation.html` and its calculator, on the exam picker, and in the five PDFs of `docs/rapport-s9/`. `sw.js` → `qe-v17`.
 - 🔗 **The printed QR codes open the answer sheet on the Internet Archive** (`archive.org/details/fmpm-training-paper-qcm`): `FEUILLE_ARCHIVE` is set in `assets/app.js`, and `feuille.html` shows the link. In the Android app the sheet stays the bundled one. `sw.js` → `qe-v16`.
 - 🏷️ **S9 exams renamed to their real session names**, as in the official annales, so the app and the annales match:
   - "Normal 2025" → "Février 2025" in all 4 modules.

@@ -5,10 +5,9 @@
 // verdict (FMPM rules, see validation.html): { subs: [{ name, groups }] }. `groups` are
 // sous-module names from the curriculum; each question goes to its element through its
 // classified cours (data/_lessons.js). Each element needs ≥ 7/20 (never compensated) and
-// counts for its validation at ≥ 10/20; thresholds scale with its questions in that paper,
-// rounded up (25 Q → 13 / 9, 40 → 20 / 14, 10 → 5 / 4). Optional `val` / `comp` per element
-// override the 10/20 and 7/20 shares. Without `subs` the paper is one element graded on
-// the official barème (50 Q: validation 30, compensation 22). `nq` (number or [min, max])
+// counts for its validation at ≥ 10/20, both read on the official barème for the number of
+// questions it has in that paper (40 Q → 22 / 18, 25 → ≈ 15 / 13, 10 → ≈ 7 / 6). Without
+// `subs` the whole paper is one note on the barème (50 Q: validation 30, compensation 22). `nq` (number or [min, max])
 // = the usual number of questions of the paper / element — display only (validation.html,
 // exam picker); the verdict always counts the questions actually in the paper.
 window.QE_MODULES = [
